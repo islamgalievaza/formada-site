@@ -1,0 +1,9 @@
+---
+// Иконки видов спорта: линейный набор Tabler Icons (MIT, src/icons/LICENSE-tabler.txt), цвет и толщина — наши.
+const files = import.meta.glob('../icons/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+interface Props { name: string; size?: number; stroke?: number }
+const { name, size = 28, stroke = 1.75 } = Astro.props;
+const raw = files[`../icons/${name}.svg`] ?? '';
+const inner = raw.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/<path stroke="none"[^>]*\/>/, '');
+---
+<svg class="ico" xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width={stroke} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={inner} />

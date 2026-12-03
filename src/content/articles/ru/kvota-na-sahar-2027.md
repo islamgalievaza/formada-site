@@ -15,7 +15,7 @@ photo:
 rubric: news
 date: 2026-12-03
 botTag: news_sugar
-cta: Решил есть меньше сахара? Ugly Duck подскажет замены и будет считать сладкое
+cta: Решил есть меньше сахара? Тренер Formada подскажет замены и будет считать сладкое
 sources:
   - title: "Gazeta.uz: производители напитков призвали пересмотреть квоты на импорт сахара, 24.11.2026"
     url: https://www.gazeta.uz/ru/2026/11/24/sugar-uzbekistan/

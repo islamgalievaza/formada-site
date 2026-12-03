@@ -1,8 +1,8 @@
 // Вставляет приглашение в бота перед вторым подзаголовком длинной статьи (3+ подзаголовка h2).
 // Ссылка несёт метку статьи: t.me/Formada_app?start=f_mid_<slug>.
 const TEXT = {
-  ru: { p: 'Считать калории вручную надоедает за неделю. Ugly Duck считает по фото тарелки и напоминает, когда ты пропал.', b: 'Попробовать в Telegram' },
-  uz: { p: 'Kaloriyani qoʻlda hisoblash bir haftada joningizga tegadi. Ugly Duck likopcha suratidan hisoblaydi va yoʻqolib qolsangiz eslatadi.', b: 'Telegramda sinab koʻrish' },
+  ru: { p: 'Считать калории вручную надоедает за неделю. Тренер Formada считает по фото тарелки и напоминает, когда ты пропал.', b: 'Попробовать в Telegram' },
+  uz: { p: 'Kaloriyani qoʻlda hisoblash bir haftada joningizga tegadi. Formada murabbiyi likopcha suratidan hisoblaydi va yoʻqolib qolsangiz eslatadi.', b: 'Telegramda sinab koʻrish' },
 };
 export default function rehypeMidCta() {
   return (tree, file) => {

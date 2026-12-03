@@ -15,7 +15,7 @@ photo:
 rubric: news
 date: 2026-12-03
 botTag: news_protein
-cta: Ugly Duck соберёт меню с нужным белком под твой бюджет
+cta: Тренер Formada соберёт меню с нужным белком под твой бюджет
 sources:
   - title: "Gazeta.uz: ощущаемая инфляция выросла до 10,2%, 30.11.2026"
     url: https://www.gazeta.uz/ru/2026/11/30/perceived-inflation/

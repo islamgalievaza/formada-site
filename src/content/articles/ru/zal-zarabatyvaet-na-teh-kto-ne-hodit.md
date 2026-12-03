@@ -16,7 +16,7 @@ photo:
 rubric: engineer
 date: 2026-12-03
 botTag: art_abonement
-cta: Ugly Duck считает твои походы в зал и пишет, когда ты пропал. Чтобы абонемент не сгорел
+cta: Тренер Formada считает твои походы в зал и пишет, когда ты пропал. Чтобы абонемент не сгорел
 sources:
   - title: "DellaVigna, Malmendier. Paying Not to Go to the Gym. American Economic Review, 2006"
     url: https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694

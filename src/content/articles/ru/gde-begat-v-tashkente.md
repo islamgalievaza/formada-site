@@ -20,7 +20,7 @@ photo:
 rubric: sport
 date: 2026-12-03
 botTag: guide_running
-cta: "Хочешь начать бегать? Ugly Duck составит план с нуля до 5 км за 6 недель"
+cta: "Хочешь начать бегать? Тренер Formada составит план с нуля до 5 км за 6 недель"
 sources:
   - title: "We Project: бег в Ташкенте — клубы, локации и старты, май 2026"
     url: https://www.weproject.media/articles/detail/beg-v-tashkente-kluby-glavnye-lokatsii-i-starty-stolitsy/

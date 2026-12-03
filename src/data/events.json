@@ -59,7 +59,7 @@
  {
   "id": "sky-grace-cup-2026",
   "title": "SKY GRACE CUP 2026 — художественная гимнастика",
-  "type": "other",
+  "type": "gymnastics",
   "date": "2026-12-04",
   "end_date": "2026-12-06",
   "time": null,
@@ -77,7 +77,7 @@
  {
   "id": "kubok-mira-shpaga-2026",
   "title": "Этап Кубка мира по фехтованию на шпагах",
-  "type": "other",
+  "type": "fencing",
   "date": "2026-12-03",
   "end_date": "2026-12-06",
   "time": null,
@@ -187,7 +187,7 @@
  {
   "id": "katok-tashkent-city-2026",
   "title": "Открытый каток в Tashkent City Mall",
-  "type": "other",
+  "type": "skating",
   "date": "2026-12-07",
   "end_date": "2027-02-07",
   "time": "15:00",

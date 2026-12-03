@@ -39,7 +39,7 @@ const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ fro
     </section>
   )}
   <p class="note">{official > 0 ? `${official} из ${c.dishes.length} позиций — данные самой сети, остальные — оценка редакции по составу.` : 'Сеть не публикует калорийность: все цифры — оценка редакции по составу и весу из меню.'} {c.site && <>Меню: <a href={c.site} rel="nofollow noopener">{new URL(c.site).hostname}</a>.</>}</p>
-  <BotCta lang="ru" tag={`cafe_${c.slug.replace(/-/g, '_')}`} text={`Заказал в ${c.chain}? Сфоткай — Ugly Duck посчитает и скажет, сколько осталось на день`} />
+  <BotCta lang="ru" tag={`cafe_${c.slug.replace(/-/g, '_')}`} text={`Заказал в ${c.chain}? Сфоткай — тренер Formada посчитает и скажет, сколько осталось на день`} />
   <section>
     <h2>Другие сети</h2>
     <ul class="chips">{others.map((x) => <li><a href={`/ru/kaloriya/kafe/${x.slug}/`}>{x.chain}</a></li>)}</ul>

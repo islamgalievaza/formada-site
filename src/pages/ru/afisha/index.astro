@@ -114,6 +114,8 @@ const ld = list.map((e) => ({
         apply();
       }),
     );
-    apply();
+    const h = location.hash.slice(1);
+    const pre = h && document.querySelector<HTMLButtonElement>(`.filters .chip[data-f="${h}"]`);
+    if (pre) pre.click(); else apply();
   </script>
 </Base>

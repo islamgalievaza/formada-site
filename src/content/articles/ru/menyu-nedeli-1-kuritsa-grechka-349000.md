@@ -16,7 +16,7 @@ photo:
 rubric: menu
 date: 2026-12-07
 botTag: menu_1
-cta: Получи это меню и список покупок в Telegram. Ugly Duck подстроит порции под твой вес
+cta: Получи это меню и список покупок в Telegram. Тренер Formada подстроит порции под твой вес
 sources:
   - title: "Korzinka: каталог акций, выпуск 02.12–15.12.2026"
     url: https://korzinka.uz/ru/catalog

@@ -1,0 +1,57 @@
+---
+// Мини-игра «Что калорийнее?»: две реальные порции из нашей базы, серия угаданных подряд и рекорд в браузере.
+import { dishes, kcalFor } from '../data';
+import { allCafeDishes } from '../data/cafes';
+const pool = [
+  ...dishes.map((d) => { const v = d.variants[0]; const p = v.portions[0]; return { n: d.name.ru, s: `${p.ru}, ${p.g} г`, k: kcalFor(v, p.g), u: `/ru/kaloriya/${d.slug}/` }; }),
+  ...allCafeDishes.map((d) => ({ n: d.name, s: `${d.chain}, ${d.grams} г`, k: d.kcal, u: `/ru/kaloriya/kafe/${d.chainSlug}/` })),
+];
+---
+<section class="duel" aria-labelledby="duel-h">
+  <div class="duel-head">
+    <div class="duel-title"><span class="hand">игра на 30 секунд</span><h2 id="duel-h">Что калорийнее?</h2></div>
+    <dl class="duel-score"><div><dt>Серия</dt><dd id="duel-streak">0</dd></div><div><dt>Рекорд</dt><dd id="duel-best">0</dd></div></dl>
+  </div>
+  <div class="duel-cards">
+    <button type="button" class="duel-card" data-side="0"><span class="duel-n"></span><span class="duel-s"></span><span class="duel-k"></span></button>
+    <span class="duel-vs" aria-hidden="true">или</span>
+    <button type="button" class="duel-card" data-side="1"><span class="duel-n"></span><span class="duel-s"></span><span class="duel-k"></span></button>
+  </div>
+  <p class="duel-msg" id="duel-msg" aria-live="polite">Нажмите на блюдо, в котором, по-вашему, больше калорий.</p>
+  <script is:inline type="application/json" id="duel-data" set:html={JSON.stringify(pool)}></script>
+</section>
+<script>
+  type Item = { n: string; s: string; k: number; u: string };
+  const pool: Item[] = JSON.parse(document.getElementById('duel-data')!.textContent || '[]');
+  const cards = [...document.querySelectorAll<HTMLButtonElement>('.duel-card')];
+  const msg = document.getElementById('duel-msg')!;
+  const streakEl = document.getElementById('duel-streak')!;
+  const bestEl = document.getElementById('duel-best')!;
+  let streak = 0, best = Number(localStorage.getItem('formada-duel-best') || 0), pair: Item[] = [], locked = false;
+  bestEl.textContent = String(best);
+  const pick = () => pool[Math.floor(Math.random() * pool.length)];
+  function next() {
+    let a = pick(), b = pick(), guard = 0;
+    while ((a === b || Math.abs(a.k - b.k) < 40) && guard++ < 50) b = pick();
+    pair = [a, b];
+    cards.forEach((c, i) => {
+      c.classList.remove('win', 'lose');
+      c.querySelector('.duel-n')!.textContent = pair[i].n;
+      c.querySelector('.duel-s')!.textContent = pair[i].s;
+      c.querySelector('.duel-k')!.textContent = '? ккал';
+    });
+    locked = false;
+  }
+  cards.forEach((c, i) => c.addEventListener('click', () => {
+    if (locked) return; locked = true;
+    const ok = pair[i].k >= pair[1 - i].k;
+    cards.forEach((x, j) => { x.querySelector('.duel-k')!.textContent = `${pair[j].k} ккал`; x.classList.add(pair[j].k >= pair[1 - j].k ? 'win' : 'lose'); });
+    streak = ok ? streak + 1 : 0;
+    if (streak > best) { best = streak; localStorage.setItem('formada-duel-best', String(best)); }
+    streakEl.textContent = String(streak); bestEl.textContent = String(best);
+    const diff = Math.abs(pair[0].k - pair[1].k);
+    msg.innerHTML = ok ? `Верно! Разница ${diff} ккал. <a href="${pair[i].u}">Откуда цифры</a>` : `Мимо: разница ${diff} ккал. Серия обнулилась.`;
+    setTimeout(next, ok ? 1400 : 2200);
+  }));
+  next();
+</script>

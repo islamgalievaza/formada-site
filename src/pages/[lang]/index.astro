@@ -11,21 +11,26 @@ import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
 import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles';
 import { cafes, allCafeDishes } from '../../data/cafes';
 import { upcoming, TYPES, price } from '../../data/events';
+import SportHome from '../../components/SportHome.astro';
+import KcalDuel from '../../components/KcalDuel.astro';
+import People from '../../components/People.astro';
 const soon = upcoming().slice(0, 4);
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const s = t[lang];
 const all = await articles(lang);
-const lead = all.find((a) => a.data.rubric !== 'news');
+import live from '../../data/live.json';
+const boardSlug = live.match.url.split('/').filter(Boolean).pop();
+const lead = all.find((a) => a.data.rubric !== 'news' && (lang !== 'ru' || a.data.slug !== boardSlug));
 const news = all.filter((a) => a.data.rubric === 'news' && a !== lead).slice(0, 4);
 const more = all.filter((a) => a !== lead && a.data.rubric !== 'news').slice(0, 3);
 const realGyms = gyms.filter((g) => !g.demo);
 const areas = districts.filter((d) => gymsIn(d.slug).some((g) => !g.demo));
 const c = {
   ru: {
-    title: 'Formada — калории узбекских блюд, залы Ташкента и журнал о здоровье',
-    desc: 'Сколько калорий в плове и самсе, калькулятор нормы, фитнес-залы Ташкента по районам, меню недели с ценами Korzinka и новости о здоровье.',
+    title: 'Formada — спортивная жизнь Узбекистана: афиша, результаты, калории и залы',
+    desc: 'Куда пойти заниматься спортом в Ташкенте на этой неделе, результаты наших спортсменов, калории плова и фастфуда, залы по районам и новости.',
     eyebrow: 'Ташкент · еда · тренировки',
     h1: 'Худеть в Ташкенте <mark>по цифрам</mark>, а не на глаз',
     hand: 'и без чудо-диет',
@@ -56,43 +61,73 @@ const c = {
 }[lang];
 ---
 <Base lang={lang} title={c.title} description={c.desc} route="">
-  <section class="hero">
-    <span class="eyebrow">{c.eyebrow}</span>
-    <h1 set:html={c.h1} />
-    <span class="hand hero-hand">{c.hand}</span>
-    <p class="lead">{c.lead}</p>
-  </section>
-
-  {lead && (
-    <section class="front">
-      <LeadArticle lang={lang} a={lead} />
-      {news.length > 0 && (
-        <aside class="newsbox" style={`--rc:${rubricColor.news}`}>
-          <h2><span class="rdot"></span>{c.news}</h2>
-          <ul>
-            {news.map((n) => (
-              <li><a href={href(lang, 'zhurnal', n.data.slug)}><span class="meta">{fmtDateShort(lang, n.data.date)}</span>{n.data.title}</a></li>
-            ))}
-          </ul>
-          <a class="more" href={href(lang, 'rubrika', 'novosti')}>{c.allNews} →</a>
-        </aside>
+  {lang === 'ru' ? (
+    <>
+      <SportHome lead={lead} />
+      {(news.length > 0 || more.length > 0) && (
+        <section class="feed">
+          <h2>Новости и разборы</h2>
+          <div class="feed-grid">
+            {more.length > 0 && <ArticleList lang={lang} items={more} layout="grid" />}
+            {news.length > 0 && (
+              <aside class="newsbox" style={`--rc:${rubricColor.news}`}>
+                <h2><span class="rdot"></span>{c.news}</h2>
+                <ul>
+                  {news.map((n) => (
+                    <li><a href={href(lang, 'zhurnal', n.data.slug)}><span class="meta">{fmtDateShort(lang, n.data.date)}</span>{n.data.title}</a></li>
+                  ))}
+                </ul>
+                <a class="more" href={href(lang, 'rubrika', 'novosti')}>{c.allNews} →</a>
+              </aside>
+            )}
+          </div>
+        </section>
       )}
+      <KcalDuel />
+      <People />
+    </>
+  ) : (
+    <>
+  <section class="hero">
+      <span class="eyebrow">{c.eyebrow}</span>
+      <h1 set:html={c.h1} />
+      <span class="hand hero-hand">{c.hand}</span>
+      <p class="lead">{c.lead}</p>
     </section>
-  )}
-
-  {lang === 'ru' && soon.length > 0 && (
-    <section>
-      <h2>Куда пойти</h2>
-      <div class="soon">
-        {soon.map((e) => (
-          <a class="soon-item" href="/ru/afisha/" style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
-            <span class="soon-date"><b>{new Date(e.date + 'T00:00:00').getDate()}</b>{new Date(e.date + 'T00:00:00').toLocaleDateString('ru-RU', { month: 'short' })}</span>
-            <span class="soon-text"><span class="ev-type">{TYPES[e.type]?.ru}</span><strong>{e.title}</strong><span class="s">{e.place} · {price(e)}</span></span>
-          </a>
-        ))}
-      </div>
-      <a class="more" href="/ru/afisha/">Вся спортивная афиша →</a>
-    </section>
+  
+    {lead && (
+      <section class="front">
+        <LeadArticle lang={lang} a={lead} />
+        {news.length > 0 && (
+          <aside class="newsbox" style={`--rc:${rubricColor.news}`}>
+            <h2><span class="rdot"></span>{c.news}</h2>
+            <ul>
+              {news.map((n) => (
+                <li><a href={href(lang, 'zhurnal', n.data.slug)}><span class="meta">{fmtDateShort(lang, n.data.date)}</span>{n.data.title}</a></li>
+              ))}
+            </ul>
+            <a class="more" href={href(lang, 'rubrika', 'novosti')}>{c.allNews} →</a>
+          </aside>
+        )}
+      </section>
+    )}
+  
+    {lang === 'ru' && soon.length > 0 && (
+      <section>
+        <h2>Куда пойти</h2>
+        <div class="soon">
+          {soon.map((e) => (
+            <a class="soon-item" href="/ru/afisha/" style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+              <span class="soon-date"><b>{new Date(e.date + 'T00:00:00').getDate()}</b>{new Date(e.date + 'T00:00:00').toLocaleDateString('ru-RU', { month: 'short' })}</span>
+              <span class="soon-text"><span class="ev-type">{TYPES[e.type]?.ru}</span><strong>{e.title}</strong><span class="s">{e.place} · {price(e)}</span></span>
+            </a>
+          ))}
+        </div>
+        <a class="more" href="/ru/afisha/">Вся спортивная афиша →</a>
+      </section>
+    )}
+  
+      </>
   )}
 
   <section>
@@ -122,7 +157,7 @@ const c = {
     </section>
   )}
 
-  {more.length > 0 && <section><h2>{c.read}</h2><ArticleList lang={lang} items={more} layout={more.length >= 3 ? "grid" : "list"} /></section>}
+  {lang !== 'ru' && more.length > 0 && <section><h2>{c.read}</h2><ArticleList lang={lang} items={more} layout={more.length >= 3 ? "grid" : "list"} /></section>}
 
   <section>
     <h2>{c.dishes}</h2>

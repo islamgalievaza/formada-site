@@ -16,6 +16,9 @@ export const TYPES: Record<string, { ru: string; color: string; bot?: string }> 
   cycling: { ru: 'Велосипед', color: '#0b7285' },
   tennis: { ru: 'Теннис и падел', color: '#a16207' },
   kids: { ru: 'Для детей', color: '#c2410c' },
+  gymnastics: { ru: 'Гимнастика', color: '#db2777' },
+  fencing: { ru: 'Фехтование', color: '#334155' },
+  skating: { ru: 'Каток', color: '#0284c7' },
   other: { ru: 'Другое', color: '#5b6961' },
 };
 export const LEVEL: Record<string, string> = { beginner: 'для новичков', all: 'для всех', advanced: 'для подготовленных', spectator: 'смотреть' };

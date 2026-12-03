@@ -1,0 +1,34 @@
+---
+// Табло главного матча: счёт, отсчёт до следующей партии (считается в браузере), ссылка на материал.
+import live from '../data/live.json';
+const m = live.match;
+---
+<a class="board" href={m.url}>
+  <span class="board-top"><span class="board-live">матч</span>{m.title}</span>
+  <span class="board-row">
+    <span class="board-side"><span class="board-flag">{m.a.flag}</span><span class="board-name">{m.a.name}</span></span>
+    <span class="board-score"><b>{m.a.score}</b><i>:</i><b>{m.b.score}</b></span>
+    <span class="board-side r"><span class="board-flag">{m.b.flag}</span><span class="board-name">{m.b.name}</span></span>
+  </span>
+  <span class="board-after">{m.after}</span>
+  <span class="board-next" data-games={JSON.stringify(m.games)}><span class="board-next-l">следующая партия</span><span class="board-cd">—</span></span>
+  <span class="board-watch">{m.watch}</span>
+</a>
+<script>
+  document.querySelectorAll<HTMLElement>('.board-next').forEach((el) => {
+    const games: { n: number; start: string }[] = JSON.parse(el.dataset.games || '[]');
+    const label = el.querySelector('.board-next-l')!, cd = el.querySelector('.board-cd')!;
+    const tick = () => {
+      const now = Date.now();
+      const live = games.find((g) => now >= +new Date(g.start) && now < +new Date(g.start) + 6 * 3600e3);
+      if (live) { label.textContent = `${live.n}-я партия`; cd.textContent = 'идёт сейчас'; el.classList.add('on'); return; }
+      const g = games.find((x) => +new Date(x.start) > now);
+      if (!g) { el.hidden = true; return; }
+      const s = Math.floor((+new Date(g.start) - now) / 1000);
+      const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), mi = Math.floor((s % 3600) / 60), se = s % 60;
+      label.textContent = `${g.n}-я партия через`;
+      cd.textContent = d > 0 ? `${d} д ${h} ч ${mi} мин` : `${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}:${String(se).padStart(2, '0')}`;
+    };
+    tick(); setInterval(tick, 1000);
+  });
+</script>

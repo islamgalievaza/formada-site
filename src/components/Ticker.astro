@@ -4,6 +4,8 @@ import { href, fmt, type Lang } from '../i18n';
 import { dishes, districts, gyms, gymsIn, kcalFor } from '../data';
 import { articles } from '../articles';
 import { allCafeDishes } from '../data/cafes';
+import live from '../data/live.json';
+import { upcoming } from '../data/events';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const ru = lang === 'ru';
@@ -14,7 +16,10 @@ const areas = districts.filter((d) => gymsIn(d.slug).some((g) => !g.demo)).lengt
 const all = await articles('ru');
 const menu = all.find((a) => a.data.rubric === 'menu');
 const air = all.find((a) => a.data.slug.startsWith('vozduh'));
+const m = live.match;
+const free = upcoming().filter((e) => e.price_uzs === 0).length;
 const items = [
+  ...(ru ? [{ n: `${m.a.score} : ${m.b.score}`, t: `${m.a.name} — ${m.b.name}`, u: m.url }, { n: String(free), t: 'бесплатных тренировок и забегов в афише', u: '/ru/afisha/#free' }] : []),
   { n: `${fmt(lang, kcalFor(plov.variants[0], 350))} ${ru ? 'ккал' : 'kkal'}`, t: ru ? 'тарелка плова' : 'bir likopcha palov', u: href(lang, 'kaloriya', 'plov') },
   { n: `${kcalFor(samsa.variants[0], 120)} ${ru ? 'ккал' : 'kkal'}`, t: ru ? 'одна самса' : 'bitta somsa', u: href(lang, 'kaloriya', 'samsa') },
   ...(menu && ru ? [{ n: menu.data.kicker ?? '', t: 'неделя еды на одного', u: href(lang, 'zhurnal', menu.data.slug) }] : []),

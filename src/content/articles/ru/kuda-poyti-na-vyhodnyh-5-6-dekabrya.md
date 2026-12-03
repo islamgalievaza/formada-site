@@ -11,7 +11,7 @@ summary:
 rubric: sport
 date: 2026-12-03
 botTag: weekend_0506
-cta: Собираешься на первую пробежку? Ugly Duck подскажет темп и разминку
+cta: Собираешься на первую пробежку? Тренер Formada подскажет темп и разминку
 sources:
   - title: "Tashkent Runners: RUNshanba"
     url: https://t.me/tashkentrunners/4436

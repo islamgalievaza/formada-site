@@ -9,7 +9,7 @@ const s = t[lang];
 const ru = lang === 'ru';
 const title = ru ? 'Как работает редакция Formada' : 'Formada tahririyati qanday ishlaydi';
 const desc = ru
-  ? 'Откуда мы берём цифры и фото, где новости, а где мнение, как исправляем ошибки и как Formada связана с тренером Ugly Duck.'
+  ? 'Откуда мы берём цифры и фото, где новости, а где мнение, как исправляем ошибки и как сайт Formada связан с тренером Formada в Telegram.'
   : 'Raqam va suratlarni qayerdan olamiz, yangilik va fikr qayerda, xatolarni qanday tuzatamiz.';
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: title }];
 const rules = ru
@@ -20,7 +20,7 @@ const rules = ru
       ['Калории — оценка', 'Калорийность блюд мы считаем по типичной рецептуре. Плов у каждой хозяйки свой, поэтому цифры — ориентир, и на странице блюда это написано.'],
       ['Не заменяем врача', 'Мы пишем о питании и тренировках для здоровых взрослых. При болезнях, беременности и в подростковом возрасте решения принимает врач.'],
       ['Исправляем ошибки открыто', 'Нашли ошибку — напишите в Telegram-канал Formada.uz. Исправленная статья получает пометку «обновлено» с датой.'],
-      ['Связь с Ugly Duck', 'Formada делает та же команда, что и тренера Ugly Duck в Telegram. Кнопки «Открыть в Telegram» ведут в него. Залы и магазины не платят за упоминание в статьях; если появится платное размещение, оно будет помечено.'],
+      ['Связь с тренером в Telegram', 'Сайт и тренера в Telegram (@Formada_app) делает одна команда. Кнопки «Открыть в Telegram» ведут к тренеру. Залы и магазины не платят за упоминание в статьях; если появится платное размещение, оно будет помечено.'],
     ]
   : [
       ['Har bir raqam — havola bilan', 'Narxlar, statistika va qonunlarni birlamchi manbalardan olamiz. Havolalar har bir maqola oxirida.'],
@@ -29,7 +29,7 @@ const rules = ru
       ['Kaloriya — taxminiy', 'Taomlar kaloriyasi odatiy retsept boʻyicha hisoblangan.'],
       ['Shifokor oʻrnini bosmaymiz', 'Kasallik va homiladorlikda qarorni shifokor qabul qiladi.'],
       ['Xatolarni ochiq tuzatamiz', 'Xato topsangiz, Formada.uz Telegram kanaliga yozing.'],
-      ['Ugly Duck bilan aloqa', 'Formada va Ugly Duck murabbiyini bitta jamoa yaratadi.'],
+      ['Formada murabbiyi bilan aloqa', 'Sayt va Telegramdagi Formada murabbiyini (@Formada_app) bitta jamoa yaratadi.'],
     ];
 ---
 <Base lang={lang} title={`${title} — Formada`} description={desc} route="kak-my-rabotaem">

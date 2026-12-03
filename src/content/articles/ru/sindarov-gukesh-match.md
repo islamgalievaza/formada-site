@@ -20,7 +20,7 @@ photo:
 rubric: sport
 date: 2026-12-03
 botTag: sport_chess
-cta: Шахматы — нагрузка для головы, а телу тоже нужно движение. Ugly Duck подберёт 20-минутную тренировку между партиями
+cta: Шахматы — нагрузка для головы, а телу тоже нужно движение. Тренер Formada подберёт 20-минутную тренировку между партиями
 sources:
   - title: "FIDE: Гукеш и Синдаров — матч за звание чемпиона мира"
     url: https://fide.com/gukesh-and-sindarov-set-for-world-championship-showdown
