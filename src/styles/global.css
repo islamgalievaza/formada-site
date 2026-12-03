@@ -1,6 +1,6 @@
 /* Formada: светлая бумага с зелёным акцентом, заголовки Unbounded, текст Manrope.
    Сетка: узкая колонка для чтения, широкая для витрин. */
-:root{
+:root{color-scheme:light;
   --bg:#f4f6f3; --surface:#fff; --fg:#16201a; --muted:#5b6961; --line:#d8dfd9;
   --accent:#1f7a54; --accent-ink:#fff; --accent-soft:#e0efe7; --warn-soft:#fbeadb; --warn:#9a4a0c;
   --display:"Unbounded","Manrope",system-ui,sans-serif;
@@ -8,9 +8,7 @@
   --rc:var(--accent);
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){:root{
-  --bg:#101512; --surface:#171f1a; --fg:#e5ebe7; --muted:#98a69e; --line:#2a342f;
-  --accent:#4fc48d; --accent-ink:#0b1a12; --accent-soft:#1b3227; --warn-soft:#3a2818; --warn:#f0a25a; color-scheme:dark}}
+
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--body)}
@@ -232,7 +230,7 @@ footer{background:var(--ink);border-top:0;color:var(--on-ink-muted);padding-bott
 .foot-mark{font-family:var(--display);font-weight:700;font-size:clamp(44px,11vw,140px);letter-spacing:-.04em;line-height:.8;color:rgba(255,255,255,.07);margin-top:28px;white-space:nowrap;user-select:none}
 .foot-mark span{color:rgba(198,240,94,.25)}
 .avatar{background:var(--ink);color:var(--lime)}
-@media (prefers-color-scheme:dark){:root{--ink:#0b2a20;--ink-2:#103b2c}.eyebrow{color:var(--lime)}.card .k{color:var(--lime)}}
+
 .tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 7px;border-radius:5px;white-space:nowrap}
 .tag.ok{background:var(--accent-soft);color:var(--accent)}
 .tag.est{background:var(--warn-soft);color:var(--warn)}
@@ -240,7 +238,7 @@ footer{background:var(--ink);border-top:0;color:var(--on-ink-muted);padding-bott
 
 /* ===== Направление «Свои люди»: рукописные пометки, наклейки, светофор, люди ===== */
 :root{--hand:"Caveat","Comic Sans MS",cursive;--sun:#ffd23f;--coral:#e4572e;--lilac:#f1ecff;--lilac-ink:#5b46c9}
-@media (prefers-color-scheme:dark){:root{--lilac:#231d3d;--lilac-ink:#c3b6ff}}
+
 .hand{font-family:var(--hand);font-weight:600;font-size:24px;line-height:1;color:var(--coral)}
 .hero-hand{font-size:clamp(30px,3.6vw,40px);transform:rotate(-3deg);display:inline-block;margin:-6px 0 4px 6px;align-self:flex-start}
 .sticker{display:inline-block;background:var(--sun);color:#14201a;font-family:var(--display);font-weight:700;font-size:14px;line-height:1.15;padding:6px 11px;border-radius:10px;transform:rotate(-5deg);box-shadow:0 3px 0 rgba(0,0,0,.18)}
@@ -253,7 +251,7 @@ footer{background:var(--ink);border-top:0;color:var(--on-ink-muted);padding-bott
 .ldot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
 .light-g .ldot{background:#2fb35a}.light-y .ldot{background:#f5b800}.light-r .ldot{background:#ef4b45}
 .light-g{color:#1f7a3f}.light-y{color:#8a6700}.light-r{color:#b42c27}
-@media (prefers-color-scheme:dark){.light-g{color:#6ad38c}.light-y{color:#ffd35c}.light-r{color:#ff8a85}}
+
 .legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font-size:14px;max-width:none}
 .legend .hand{font-size:22px}
 .legend .light{font-weight:600;color:var(--muted)}
@@ -506,7 +504,7 @@ section>h2::before{width:12px;height:12px;margin-top:.08em}
 .board-score{grid-area:s;justify-content:center;font-size:clamp(56px,6vw,76px)}
 .wk-tags .ev-type,.wk-when{font-size:12px;font-weight:700;padding:.55em .7em}
 .md-score{font-family:var(--display);font-weight:700;font-size:24px;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
-@media (prefers-color-scheme:dark){.md-score{color:var(--lime)}}
+
 /* виды спорта: кольцо — это рамка внутри кружка, а не тень снаружи, поэтому прокрутка его не режет; запас под увеличение при наведении */
 .kinds{padding:var(--sp-3) var(--sp-2) var(--sp-3);scroll-padding-inline:var(--sp-2)}
 .kinds a{width:92px}
