@@ -6,19 +6,19 @@ const people = (sport.people as any[]).slice(0, 8);
 const kind: Record<string, string> = { athlete: 'атлет', blogger: 'блогер', coach: 'тренер' };
 ---
 <section class="people">
-  <h2>Люди спорта</h2>
+  <h2>Люди спорта <a class="h-more" href="/ru/lyudi/">все →</a></h2>
   <div class="people-wrap">
     <div class="people-row">
       {people.map((p) => (
-        <figure class="pp">
+        <a class="pp" href={`/ru/lyudi/${p.slug}/`}>
           <img src={p.photo.src} alt={p.name} width="500" height="600" loading="lazy" decoding="async" />
           <figcaption>
             <span class="pp-k">{p.sport}{p.kind !== 'athlete' && ` · ${kind[p.kind]}`}</span>
             <strong>{p.name}</strong>
             <span class="pp-why">{p.line}</span>
           </figcaption>
-          <a class="pp-credit" data-lint-ok href={p.photo.url} rel="nofollow noopener" title={`Фото: ${p.photo.author}, ${p.photo.license}`}>фото: {p.photo.author}, {p.photo.license}</a>
-        </figure>
+          <span class="pp-credit" title={`Фото: ${p.photo.author}, ${p.photo.license}`}>фото: {p.photo.author}, {p.photo.license}</span>
+        </a>
       ))}
     </div>
     <aside class="people-join">

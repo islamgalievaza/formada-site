@@ -116,7 +116,7 @@ const c = {
         <h2>Куда пойти</h2>
         <div class="soon">
           {soon.map((e) => (
-            <a class="soon-item" href="/ru/afisha/" style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+            <a class="soon-item" href={`/ru/afisha/${e.id}/`} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
               <span class="soon-date"><b>{new Date(e.date + 'T00:00:00').getDate()}</b>{new Date(e.date + 'T00:00:00').toLocaleDateString('ru-RU', { month: 'short' })}</span>
               <span class="soon-text"><span class="ev-type">{TYPES[e.type]?.ru}</span><strong>{e.title}</strong><span class="s">{e.place} · {price(e)}</span></span>
             </a>

@@ -1,0 +1,27 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { INBOX } from '../../../i18n';
+import sport from '../../../data/sport.json';
+const people = sport.people as any[];
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта' }];
+---
+<Base lang="ru" title="Люди спорта Узбекистана: чемпионы, тренеры и атлеты | Formada" description="Синдаров, Жалолов, Абдусатторов, Келдиёрова и другие: кто они, чего добились и последние результаты. Коротко и с источниками." route="lyudi" alts={['ru']}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Люди спорта</h1>
+    <p class="lead">Наши чемпионы, тренеры и атлеты: кто они и что происходит у них сейчас.</p>
+  </section>
+  <div class="people-grid">
+    {people.map((p) => (
+      <a class="pp" href={`/ru/lyudi/${p.slug}/`}>
+        <img src={p.photo.src} alt={p.name} width="500" height="600" loading="lazy" />
+        <figcaption><span class="pp-k">{p.sport}</span><strong>{p.name}</strong><span class="pp-why">{p.line}</span></figcaption>
+      </a>
+    ))}
+  </div>
+  <aside class="cta">
+    <p>Вы тренер, атлет или фитнес-блогер? Поделитесь результатами — лучшие истории попадут в подборку и в наш канал.</p>
+    <a class="btn" href={INBOX} rel="noopener">Рассказать о себе</a>
+  </aside>
+</Base>

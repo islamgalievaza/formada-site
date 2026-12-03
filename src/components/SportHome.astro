@@ -46,7 +46,7 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
     <h2>Куда пойти на этой неделе</h2>
     <div class="week-strip">
       {strip.map((e) => (
-        <a class="wk" href="/ru/afisha/" style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`} data-start={e.date} data-end={e.end_date ?? e.date}>
+        <a class="wk" href={`/ru/afisha/${e.id}/`} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`} data-start={e.date} data-end={e.end_date ?? e.date}>
           <span class="wk-tags"><span class="wk-when" data-when>{fmtD(e.date)}</span><span class="ev-type">{TYPES[e.type]?.ru ?? e.type}</span></span>
           <strong>{e.title}</strong>
           <span class="wk-meta">{e.time && `${e.time} · `}{e.place}</span>

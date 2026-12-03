@@ -25,6 +25,9 @@ for (const l of ['ru', 'uz']) {
     pub[l][r] = (pub[l][r] || 0) + 1;
   }
 }
+// События: прошедшие не отдаём в sitemap (страница остаётся с noindex)
+const todayTash = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
+const pastEvents = new Set(read('events.json').filter((e) => (e.end_date ?? e.date) < todayTash).map((e) => e.id));
 const pubCount = (l) => Object.values(pub[l]).reduce((a, b) => a + b, 0);
 
 export default defineConfig({
@@ -41,6 +44,8 @@ export default defineConfig({
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
         if (d) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;
+        const ev = p.match(/^\/ru\/afisha\/([^/]+)\/$/);
+        if (ev) return !pastEvents.has(ev[1]);
         const j = p.match(/^\/(ru|uz)\/zhurnal\/$/);
         if (j) return pubCount(j[1]) > 0;
         const r = p.match(/^\/(ru|uz)\/rubrika\/([^/]+)\/$/);

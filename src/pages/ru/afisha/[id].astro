@@ -1,0 +1,83 @@
+---
+// Страница одного события афиши: под запросы вида «турнир по паделу Ташкент 6 декабря».
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import { INBOX } from '../../../i18n';
+import { districts } from '../../../data';
+import { events, TYPES, LEVEL, price, type SportEvent } from '../../../data/events';
+import { articles } from '../../../articles';
+
+export function getStaticPaths() {
+  return events.map((e) => ({ params: { id: e.id }, props: { e } }));
+}
+const { e } = Astro.props as { e: SportEvent };
+const live = new Set((await articles('ru')).map((a) => a.data.slug));
+const today = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
+const past = (e.end_date ?? e.date) < today;
+const T = TYPES[e.type] ?? TYPES.other;
+const ICON: Record<string, string> = { run: 'run', chess: 'chess-knight', football: 'ball-football', fight: 'karate', tennis: 'ball-tennis', yoga: 'yoga', workout: 'barbell' };
+const dname = districts.find((d) => d.slug === e.district)?.ru;
+const d = (iso: string, o: Intl.DateTimeFormatOptions) => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', o);
+const when = e.end_date ? `${d(e.date, { day: 'numeric', month: 'long' })} — ${d(e.end_date, { day: 'numeric', month: 'long' })}` : d(e.date, { weekday: 'long', day: 'numeric', month: 'long' });
+const short = d(e.date, { day: 'numeric', month: 'long' });
+const title = `${e.title} — ${short}${e.time ? `, ${e.time}` : ''} · Ташкент | Formada`;
+const description = `${e.title}: ${when}${e.time ? `, начало в ${e.time}` : ''}, ${e.place}. ${price(e)[0].toUpperCase() + price(e).slice(1)}. ${e.desc}`.slice(0, 200);
+const more = events.filter((x) => x.id !== e.id && x.type === e.type && (x.end_date ?? x.date) >= today).slice(0, 3);
+const others = more.length ? more : events.filter((x) => x.id !== e.id && (x.end_date ?? x.date) >= today).slice(0, 3);
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
+  startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
+  eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.address ?? e.place, addressLocality: 'Ташкент', addressCountry: 'UZ' } },
+  ...(e.price_uzs !== null ? { offers: { '@type': 'Offer', price: String(e.price_uzs), priceCurrency: 'UZS', url: e.reg_url ?? e.source_url, availability: 'https://schema.org/InStock' } } : {}),
+  organizer: { '@type': 'Organization', name: e.source, url: e.source_url },
+  url: `https://formada.uz/ru/afisha/${e.id}/`,
+}];
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Афиша', url: '/ru/afisha/' }, { name: e.title }];
+const fmtD = (iso: string) => d(iso, { day: 'numeric', month: 'short' });
+---
+<Base lang="ru" title={title} description={description} route={`afisha/${e.id}`} alts={['ru']} noindex={past} jsonld={ld}>
+  <article class="evp" style={`--tc:${T.color}`}>
+    <Crumbs items={items} />
+    <div class="evp-head">
+      <span class="evp-ico"><Icon name={ICON[e.type] ?? 'run'} size={30} /></span>
+      <span class="evp-type">{T.ru}{e.repeat && ` · ${e.repeat}`}</span>
+    </div>
+    <h1>{e.title}</h1>
+    {past && <p class="evp-past">Это событие уже прошло. Ближайшие — в <a href="/ru/afisha/">афише</a>.</p>}
+    <dl class="evp-facts">
+      <div><dt>Когда</dt><dd>{when}{e.time && <><br /><b>{e.time}</b></>}</dd></div>
+      <div><dt>Где</dt><dd>{e.place}{e.address && <><br />{e.address}</>}{dname && <><br />{dname} район</>}</dd></div>
+      <div><dt>Цена</dt><dd><b>{price(e)}</b>{e.price_note && <><br />{e.price_note}</>}</dd></div>
+      <div><dt>Уровень</dt><dd>{LEVEL[e.level] ?? 'для всех'}</dd></div>
+    </dl>
+    <p class="evp-desc">{e.desc}</p>
+    <div class="evp-actions">
+      {e.reg_url && !past && <a class="btn" href={e.reg_url} rel="nofollow noopener">Регистрация</a>}
+      {e.article && live.has(e.article) && <a class="chip" href={`/ru/zhurnal/${e.article}/`}>Читать материал</a>}
+      <a class="evp-src" href={e.source_url} rel="nofollow noopener">Анонс организатора ↗</a>
+    </div>
+    <p class="note">Данные из анонса организатора на {d(today, { day: 'numeric', month: 'long' })}. Время и цены иногда меняются — перед выходом сверьтесь со ссылкой на регистрацию.</p>
+  </article>
+
+  {others.length > 0 && (
+    <section>
+      <h2>Ещё в афише</h2>
+      <div class="week-strip">
+        {others.map((x) => (
+          <a class="wk" href={`/ru/afisha/${x.id}/`} style={`--tc:${TYPES[x.type]?.color ?? '#5b6961'}`}>
+            <span class="wk-tags"><span class="wk-when">{fmtD(x.date)}</span><span class="ev-type">{TYPES[x.type]?.ru ?? x.type}</span></span>
+            <strong>{x.title}</strong>
+            <span class="wk-meta">{x.time && `${x.time} · `}{x.place}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <aside class="cta">
+    <p>Проводите забег, турнир или открытую тренировку? Пришлите анонс — бесплатно добавим в афишу.</p>
+    <a class="btn" href={INBOX} rel="noopener">Прислать анонс</a>
+  </aside>
+</Base>

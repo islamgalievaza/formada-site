@@ -1,0 +1,76 @@
+---
+// Страница человека: лицо, кто это, главное своими словами, результаты из «Итогов недели», материалы.
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { INBOX } from '../../../i18n';
+import sport from '../../../data/sport.json';
+import live from '../../../data/live.json';
+
+export function getStaticPaths() {
+  return (sport.people as any[]).map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: any };
+const kind: Record<string, string> = { athlete: 'Спортсмен', blogger: 'Блогер', coach: 'Тренер' };
+const surname = p.name.split(' ').pop().slice(0, -1);
+const results = (sport.results as any[]).filter((r) => r.who.includes(surname)).slice(0, 6);
+const match = live.match.a.name && p.name.includes(live.match.a.name) ? live.match : null;
+const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' });
+const others = (sport.people as any[]).filter((x) => x.slug !== p.slug).slice(0, 4);
+const title = `${p.name}: ${p.sport.toLowerCase()}, результаты и новости | Formada`;
+const description = `${p.name} — ${kind[p.kind].toLowerCase()}, ${p.sport.toLowerCase()}. ${p.line}`.slice(0, 200);
+const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: kind[p.kind], nationality: { '@type': 'Country', name: 'Узбекистан' }, image: `https://formada.uz${p.photo.src}`, description: p.why, url: `https://formada.uz/ru/lyudi/${p.slug}/` }];
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта', url: '/ru/lyudi/' }, { name: p.name }];
+---
+<Base lang="ru" title={title} description={description} route={`lyudi/${p.slug}`} alts={['ru']} image={p.photo.src} jsonld={ld}>
+  <Crumbs items={items} />
+  <article class="who">
+    <figure class="who-pic">
+      <img src={p.photo.src} alt={p.name} width="500" height="600" />
+      <figcaption>Фото: <a href={p.photo.url} rel="nofollow noopener">{p.photo.author}</a>, {p.photo.license}</figcaption>
+    </figure>
+    <div class="who-text">
+      <span class="pp-k">{p.sport} · {kind[p.kind].toLowerCase()}</span>
+      <h1>{p.name}</h1>
+      <p class="who-line">{p.line}</p>
+      <p>{p.why}</p>
+      {match && (
+        <a class="who-match" href={match.url}><span>{match.title}</span><b>{match.a.score} : {match.b.score}</b><span>{match.a.name} — {match.b.name} · {match.after}</span></a>
+      )}
+      <a class="evp-src" href={p.source_url} rel="nofollow noopener">Источник ↗</a>
+    </div>
+  </article>
+
+  {results.length > 0 && (
+    <section class="medals">
+      <h2>Последние результаты</h2>
+      <div class="medal-grid">
+        {results.map((r) => (
+          <article class="md">
+            <span class="md-top"><span class="md-sport">{r.sport}</span><span class="md-date">{fmtD(r.date)}</span></span>
+            <strong>{r.title}</strong>
+            {r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}
+            <span class="md-what">{r.text}</span>
+            <a class="md-src" href={r.source_url} rel="nofollow noopener" aria-label="Источник" title="Источник">↗</a>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="people">
+    <h2>Ещё люди спорта</h2>
+    <div class="people-row">
+      {others.map((x) => (
+        <a class="pp" href={`/ru/lyudi/${x.slug}/`}>
+          <img src={x.photo.src} alt={x.name} width="500" height="600" loading="lazy" />
+          <figcaption><span class="pp-k">{x.sport}</span><strong>{x.name}</strong></figcaption>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <aside class="cta">
+    <p>Тренируете, выступаете или ведёте блог о спорте в Узбекистане? Расскажите о своих результатах.</p>
+    <a class="btn" href={INBOX} rel="noopener">Рассказать о себе</a>
+  </aside>
+</Base>

@@ -376,7 +376,8 @@
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_(cropped).jpg"
    },
-   "line": "Играет за шахматную корону и ведёт у действующего чемпиона мира."
+   "line": "Играет за шахматную корону и ведёт у действующего чемпиона мира.",
+   "slug": "javokhir-sindarov"
   },
   {
    "id": "nodirbek-abdusattorov",
@@ -394,7 +395,8 @@
     "license": "CC BY-SA 2.0",
     "url": "https://commons.wikimedia.org/wiki/File:Nodirbek_Abdusattorov_in_2025.jpg"
    },
-   "line": "Чемпион мира по рапиду 2021. В Самарканде взял личное золото на первой доске."
+   "line": "Чемпион мира по рапиду 2021. В Самарканде взял личное золото на первой доске.",
+   "slug": "nodirbek-abdusattorov"
   },
   {
    "id": "bakhodir-jalolov",
@@ -412,7 +414,8 @@
     "license": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Bakhodir_Jalolov_(2023-05-12)_(cropped).jpg"
    },
-   "line": "Дважды олимпийский чемпион. В профи — ни одного поражения."
+   "line": "Дважды олимпийский чемпион. В профи — ни одного поражения.",
+   "slug": "bakhodir-jalolov"
   },
   {
    "id": "abdukodir-khusanov",
@@ -430,7 +433,8 @@
     "license": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Abdukodir_Khusanov.jpg"
    },
-   "line": "Защитник «Манчестер Сити» и сборной Узбекистана."
+   "line": "Защитник «Манчестер Сити» и сборной Узбекистана.",
+   "slug": "abdukodir-khusanov"
   },
   {
    "id": "akbar-djuraev",
@@ -448,7 +452,8 @@
     "license": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Akbar_Djuraev_(UZB)_2021.jpg"
    },
-   "line": "Три золота чемпионата мира-2026 и мировые рекорды в весе до 110 кг."
+   "line": "Три золота чемпионата мира-2026 и мировые рекорды в весе до 110 кг.",
+   "slug": "akbar-djuraev"
   },
   {
    "id": "diyora-keldiyorova",
@@ -466,7 +471,8 @@
     "license": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg"
    },
-   "line": "Первая олимпийская чемпионка Узбекистана в летних видах. Осенью вернулась на татами."
+   "line": "Первая олимпийская чемпионка Узбекистана в летних видах. Осенью вернулась на татами.",
+   "slug": "diyora-keldiyorova"
   },
   {
    "id": "mikhail-volinkin",
@@ -484,7 +490,8 @@
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Mikhail_Volinkin_Arnold_Amateuer_Classics_USA_2018.jpg"
    },
-   "line": "Первый культурист из Центральной Азии с профессиональной картой IFBB."
+   "line": "Первый культурист из Центральной Азии с профессиональной картой IFBB.",
+   "slug": "mikhail-volinkin"
   },
   {
    "id": "rustam-kasimdzhanov",
@@ -502,7 +509,8 @@
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Kasimdzhanov,Rustam_2016_Baden-Baden.jpeg"
    },
-   "line": "Тренер сборной, которая выиграла Шахматную олимпиаду в Самарканде."
+   "line": "Тренер сборной, которая выиграла Шахматную олимпиаду в Самарканде.",
+   "slug": "rustam-kasimdzhanov"
   }
  ]
 }

@@ -64,7 +64,7 @@ const ld = list.map((e) => ({
                   {e.repeat && <span class="ev-repeat">{e.repeat}</span>}
                   <span class:list={['ev-price', { free: e.price_uzs === 0 }]}>{price(e)}</span>
                 </div>
-                <h2>{e.title}</h2>
+                <h2><a class="ev-link" href={`/ru/afisha/${e.id}/`}>{e.title}</a></h2>
                 <p>{e.desc}</p>
                 <p class="ev-place">{e.place}{e.address && `, ${e.address}`}{dname(e.district) && ` · ${dname(e.district)}`}{e.end_date && ` · до ${new Date(e.end_date + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' })}`}</p>
                 <div class="ev-actions">
