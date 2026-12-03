@@ -25,8 +25,9 @@ const kinds = [
 const medalName: Record<string, string> = { gold: 'золото', silver: 'серебро', bronze: 'бронза' };
 const sportIcon: Record<string, string> = { 'Футбол': 'ball-football', 'Шахматы': 'chess-knight' };
 const sportColor: Record<string, string> = { 'Футбол': '#1f7a54', 'Шахматы': '#14201a', 'Бокс': '#d61f69', 'Дзюдо': '#2459d6', 'Тхэквондо': '#7b61ff', 'Паратхэквондо': '#0d8f8a' };
+const personOf = (who: string) => (sport.people as any[]).find((p) => who.includes(p.name.split(' ').pop().slice(0, -1)));
 const seen = new Set<string>();
-const results = (sport.results as any[]).filter((r) => (seen.has(r.who) ? false : (seen.add(r.who), true))).slice(0, 8);
+const results = (sport.results as any[]).filter((r) => (seen.has(r.who) ? false : (seen.add(r.who), true))).slice(0, 8).map((r) => { const pp = personOf(r.who); return { ...r, link: pp ? `/ru/lyudi/${pp.slug}/` : r.source_url, ext: !pp }; });
 const people = (sport.people as any[]).slice(0, 8);
 const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short' });
 ---
@@ -56,7 +57,7 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
           {e.price_uzs !== null ? <span class:list={['wk-price', { free: e.price_uzs === 0 }]}>{price(e)}</span> : e.repeat && <span class="wk-price muted">{e.repeat}</span>}
         </a>
       ))}
-      <a class="wk wk-all" href="/ru/afisha/"><strong>Вся афиша</strong><span>забеги, турниры, йога и открытые тренировки</span><span class="wk-arrow">→</span></a>
+      <a class="wk wk-all" href="/ru/afisha/"><strong>Вся афиша</strong><span>забеги, турниры, йога и открытые тренировки</span></a>
     </div>
   </section>
 )}
@@ -66,7 +67,7 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
     <h2>Итоги недели: наши</h2>
     <div class="medal-grid">
       {results.map((r) => (
-        <article class="md">
+        <a class="md" href={r.link} rel={r.ext ? "nofollow noopener" : undefined} target={r.ext ? "_blank" : undefined} data-src={r.ext ? "1" : undefined}>
           <span class="md-top">
             <span class="md-ico" style={`--kc:${sportColor[r.sport] ?? '#0f3a2b'}`}><Icon name={sportIcon[r.sport] ?? 'karate'} size={18} stroke={2} /></span>
             <span class="md-sport">{r.sport}</span>
@@ -76,8 +77,7 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
           <strong>{r.title}</strong>
           {r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}
           <span class="md-what">{r.text}</span>
-          <a class="md-src" href={r.source_url} rel="nofollow noopener" aria-label="Источник" title="Источник">↗</a>
-        </article>
+        </a>
       ))}
     </div>
   </section>

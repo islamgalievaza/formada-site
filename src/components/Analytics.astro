@@ -19,7 +19,7 @@ import { METRIKA_ID } from '../analytics';
         else if(/t\.me\/Formada_app/i.test(h)) fmGoal('bot',{tag:(h.match(/start=([^&]+)/)||[])[1]||'',from:location.pathname});
         else if(/t\.me\/share/.test(h)) fmGoal('share_tg',{from:location.pathname});
         else if(a.closest('.ev-actions')&&a.classList.contains('btn')) fmGoal('afisha_reg',{to:h});
-        else if(a.classList.contains('md-src')||a.closest('.sources')) fmGoal('source',{to:h});
+        else if(a.dataset.src||a.closest('.sources')) fmGoal('source',{to:h});
       },true);
     </script>
     <noscript><div><img src={`https://mc.yandex.ru/watch/${METRIKA_ID}`} style="position:absolute;left:-9999px" alt="" /></div></noscript>

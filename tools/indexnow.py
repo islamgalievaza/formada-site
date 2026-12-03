@@ -7,7 +7,10 @@ key = re.search(r"INDEXNOW_KEY = '([0-9a-f]+)'", (ROOT / "src/analytics.ts").rea
 try:
     urllib.request.urlopen(f"https://formada.uz/{key}.txt", timeout=15).read()
 except Exception as e:
-    sys.exit(f"formada.uz пока не открывается ({e.__class__.__name__}) — IndexNow пропущен")
+    # локальный DNS мог закешировать старый ответ — проверяем напрямую через сервер GitHub Pages
+    ok = subprocess.run(["curl", "-sf", "--resolve", "formada.uz:443:185.199.108.153", f"https://formada.uz/{key}.txt"], capture_output=True).returncode == 0
+    if not ok:
+        sys.exit(f"formada.uz пока не открывается ({e.__class__.__name__}) — IndexNow пропущен")
 urls = re.findall(r"<loc>([^<]+)</loc>", (ROOT / "dist/sitemap-0.xml").read_text())
 if "--all" not in sys.argv:
     changed = subprocess.run(["git", "diff", "--name-only", "HEAD~1"], cwd=ROOT, capture_output=True, text=True).stdout

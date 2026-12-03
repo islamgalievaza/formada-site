@@ -18,11 +18,9 @@ const invite: Record<string, { t: string; s: string }> = {
   <a class:list={['ad', `ad-${slot}`]} href={url} rel="sponsored noopener" data-ad={slot} data-brand={b.brand}>
     {b.image && <img src={b.image} alt="" width="320" height="200" loading="lazy" />}
     <span class="ad-body"><span class="ad-label">Реклама · {b.brand}</span><strong>{b.title}</strong>{b.text && <span class="ad-text">{b.text}</span>}</span>
-    <span class="ad-go" aria-hidden="true">→</span>
   </a>
 ) : (
   <a class:list={['ad', 'ad-free', `ad-${slot}`]} href={url} data-ad-free={slot}>
     <span class="ad-body"><span class="ad-label">Для брендов</span><strong>{invite[slot].t}</strong><span class="ad-text">{invite[slot].s}</span></span>
-    <span class="ad-go" aria-hidden="true">→</span>
   </a>
 )}

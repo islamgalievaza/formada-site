@@ -36,7 +36,7 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта'
       {match && (
         <a class="who-match" href={match.url}><span>{match.title}</span><b>{match.a.score} : {match.b.score}</b><span>{match.a.name} — {match.b.name} · {match.after}</span></a>
       )}
-      <a class="evp-src" href={p.source_url} rel="nofollow noopener">Источник ↗</a>
+      <a class="evp-src" href={p.source_url} rel="nofollow noopener">Источник</a>
     </div>
   </article>
 
@@ -45,13 +45,12 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта'
       <h2>Последние результаты</h2>
       <div class="medal-grid">
         {results.map((r) => (
-          <article class="md">
+          <a class="md" href={r.source_url} rel="nofollow noopener" target="_blank" data-src="1">
             <span class="md-top"><span class="md-sport">{r.sport}</span><span class="md-date">{fmtD(r.date)}</span></span>
             <strong>{r.title}</strong>
             {r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}
             <span class="md-what">{r.text}</span>
-            <a class="md-src" href={r.source_url} rel="nofollow noopener" aria-label="Источник" title="Источник">↗</a>
-          </article>
+          </a>
         ))}
       </div>
     </section>
