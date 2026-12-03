@@ -10,8 +10,12 @@ summary:
   - "2,5 км можно пройти, чередуя бег и шаг"
 photo:
   src: /images/zhurnal/zabeg-8-dekabrya-botanicheskiy-sad.jpg
-  author: "RUN 4 FFWPU"
-  url: https://www.pexels.com/photo/man-and-woman-in-blue-shirts-jogging-together-10417368/
+  caption: "Вход в Ботанический сад Ташкента. Фото сделано летом"
+  author: "MinaUktamova"
+  url: https://commons.wikimedia.org/wiki/File:Tashkent_Botanical_garden.jpg
+  license: "CC BY 4.0"
+  licenseUrl: https://creativecommons.org/licenses/by/4.0/
+  source: "Wikimedia Commons"
 rubric: news
 date: 2026-12-03
 botTag: news_run0812

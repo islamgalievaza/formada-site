@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { t, href, langPaths, type Lang } from '../../i18n';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t[lang];
+const ru = lang === 'ru';
+const title = ru ? 'Как работает редакция Formada' : 'Formada tahririyati qanday ishlaydi';
+const desc = ru
+  ? 'Откуда мы берём цифры и фото, где новости, а где мнение, как исправляем ошибки и как Formada связана с тренером Ugly Duck.'
+  : 'Raqam va suratlarni qayerdan olamiz, yangilik va fikr qayerda, xatolarni qanday tuzatamiz.';
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: title }];
+const rules = ru
+  ? [
+      ['Каждая цифра — со ссылкой', 'Цены, статистика, даты и законы берём из первоисточников: сайты ведомств, официальные Telegram-каналы, крупные издания, каталоги магазинов. Ссылки стоят в конце каждой статьи. Если источник не подтверждает цифру, мы её не пишем.'],
+      ['Новости отдельно от мнения', 'Новости пересказывают факты и отвечают на вопрос «что это значит для тебя». Рубрика «Как это устроено» — разбор и мнение редакции, это видно по названию рубрики.'],
+      ['Фото — настоящие', 'Если статья про Ташкент, фото тоже из Ташкента. Под каждым фото написано, что на нём, когда снято, кто автор и по какой лицензии мы его используем. Фото из чужих новостей без разрешения не берём. Сгенерированные картинки не выдаём за снимки еды, залов или улиц.'],
+      ['Калории — оценка', 'Калорийность блюд мы считаем по типичной рецептуре. Плов у каждой хозяйки свой, поэтому цифры — ориентир, и на странице блюда это написано.'],
+      ['Не заменяем врача', 'Мы пишем о питании и тренировках для здоровых взрослых. При болезнях, беременности и в подростковом возрасте решения принимает врач.'],
+      ['Исправляем ошибки открыто', 'Нашли ошибку — напишите в Telegram-канал Formada.uz. Исправленная статья получает пометку «обновлено» с датой.'],
+      ['Связь с Ugly Duck', 'Formada делает та же команда, что и тренера Ugly Duck в Telegram. Кнопки «Открыть в Telegram» ведут в него. Залы и магазины не платят за упоминание в статьях; если появится платное размещение, оно будет помечено.'],
+    ]
+  : [
+      ['Har bir raqam — havola bilan', 'Narxlar, statistika va qonunlarni birlamchi manbalardan olamiz. Havolalar har bir maqola oxirida.'],
+      ['Yangilik va fikr alohida', 'Yangiliklar faktlarni aytadi. «Bu qanday ishlaydi» ruknida tahririyat fikri.'],
+      ['Suratlar — haqiqiy', 'Toshkent haqidagi maqolada surat ham Toshkentdan. Har bir suratda nima tasvirlangani, muallif va litsenziya yozilgan.'],
+      ['Kaloriya — taxminiy', 'Taomlar kaloriyasi odatiy retsept boʻyicha hisoblangan.'],
+      ['Shifokor oʻrnini bosmaymiz', 'Kasallik va homiladorlikda qarorni shifokor qabul qiladi.'],
+      ['Xatolarni ochiq tuzatamiz', 'Xato topsangiz, Formada.uz Telegram kanaliga yozing.'],
+      ['Ugly Duck bilan aloqa', 'Formada va Ugly Duck murabbiyini bitta jamoa yaratadi.'],
+    ];
+---
+<Base lang={lang} title={`${title} — Formada`} description={desc} route="kak-my-rabotaem">
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>{title}</h1>
+    <p class="lead">{desc}</p>
+  </section>
+  <ol class="rules">
+    {rules.map(([h, p]) => (
+      <li><h2>{h}</h2><p>{p}</p></li>
+    ))}
+  </ol>
+  <p class="note">{ru ? 'Связаться с редакцией:' : 'Tahririyat bilan aloqa:'} <a href="https://t.me/formada_uzb">t.me/formada_uzb</a></p>
+</Base>

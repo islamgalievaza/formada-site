@@ -57,7 +57,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
     {d.photo && (
       <figure class="a-photo">
         <img src={d.photo.src} srcset={heroSrcset(a)} sizes="(max-width: 1080px) 100vw, 1048px" width="1600" height="840" alt="" loading="eager" decoding="async" />
-        <figcaption>{lang === 'ru' ? 'Фото' : 'Surat'}: <a href={d.photo.url} rel="nofollow noopener">{d.photo.author} / Pexels</a></figcaption>
+        <figcaption>{d.photo.caption && <span>{d.photo.caption}. </span>}{lang === 'ru' ? 'Фото' : 'Surat'}: <a href={d.photo.url} rel="nofollow noopener">{d.photo.author}, {d.photo.source}</a>, <a href={d.photo.licenseUrl} rel="license nofollow noopener">{d.photo.license}</a>{d.photo.source !== 'Pexels' && (lang === 'ru' ? ', кадрировано' : '')}</figcaption>
       </figure>
     )}
 
@@ -97,7 +97,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
     <section class="sources">
       <h2>{L.src}</h2>
       <ol>{d.sources.map((x) => <li><a href={x.url} rel="nofollow noopener">{x.title}</a></li>)}</ol>
-      <p class="note">{L.note}</p>
+      <p class="note">{L.note} <a href={href(lang, 'kak-my-rabotaem')}>{lang === 'ru' ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></p>
     </section>
   )}
 

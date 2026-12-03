@@ -10,8 +10,12 @@ summary:
   - "Правительство обсуждает отмену уличных занятий в грязные дни"
 photo:
   src: /images/zhurnal/vozduh-tashkent-trenirovki-na-ulice.jpg
-  author: "Egg thing"
-  url: https://www.pexels.com/photo/panoramic-view-of-skyscrapers-in-smog-16576646/
+  caption: "Смог на площади Дружбы народов, Ташкент, январь 2024 года"
+  author: "Muzaffar Murodovich"
+  url: https://commons.wikimedia.org/wiki/File:Smog_at_square_of_Friendship_of_Nations,_Tashkent.jpg
+  license: "CC BY-SA 4.0"
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: "Wikimedia Commons"
 rubric: news
 date: 2026-12-03
 botTag: news_air

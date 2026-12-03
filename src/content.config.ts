@@ -22,7 +22,14 @@ const articles = defineCollection({
     reviewedBy: z.string().optional(),
     sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
     /** фото с правом использования: путь, автор, ссылка на оригинал */
-    photo: z.object({ src: z.string(), author: z.string(), url: z.string().url() }).optional(),
+    photo: z.object({
+      src: z.string(), author: z.string(), url: z.string().url(),
+      /** что на фото на самом деле: место, дата, событие */
+      caption: z.string().optional(),
+      license: z.string().default('Pexels License'),
+      licenseUrl: z.string().url().default('https://www.pexels.com/license/'),
+      source: z.string().default('Pexels'),
+    }).optional(),
     botTag: z.string().optional(),
     cta: z.string().optional(),
     draft: z.boolean().default(true),

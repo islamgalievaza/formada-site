@@ -1,0 +1,24 @@
+{
+  "rss": [
+    {"name": "Kun.uz", "url": "https://kun.uz/ru/news/rss", "lang": "ru"},
+    {"name": "Kun.uz (uz)", "url": "https://kun.uz/news/rss", "lang": "uz"},
+    {"name": "Gazeta.uz", "url": "https://www.gazeta.uz/ru/rss/", "lang": "ru"},
+    {"name": "Gazeta.uz (uz)", "url": "https://www.gazeta.uz/oz/rss/", "lang": "uz"},
+    {"name": "Daryo", "url": "https://daryo.uz/ru/feed", "lang": "ru"},
+    {"name": "Daryo (uz)", "url": "https://daryo.uz/rss/", "lang": "uz"},
+    {"name": "Spot.uz", "url": "https://www.spot.uz/ru/rss/", "lang": "ru"},
+    {"name": "Podrobno.uz", "url": "https://podrobno.uz/rss/", "lang": "ru"},
+    {"name": "UzA", "url": "https://uza.uz/ru/rss", "lang": "ru"},
+    {"name": "Afisha.uz", "url": "https://www.afisha.uz/ru/rss", "lang": "ru"},
+    {"name": "Nuz.uz", "url": "https://nuz.uz/feed", "lang": "ru"},
+    {"name": "UzDaily", "url": "https://www.uzdaily.uz/ru/rss", "lang": "ru"},
+    {"name": "UPL", "url": "https://upl.uz/rss.xml", "lang": "ru"}
+  ],
+  "telegram": [
+    {"name": "Минздрав (ssvuz)", "channel": "ssvuz"},
+    {"name": "Минспорт (minsportuz)", "channel": "minsportuz"},
+    {"name": "Ekologiya.uz", "channel": "ekologiya_uz"},
+    {"name": "Afisha.uz", "channel": "afishauz"},
+    {"name": "Korzinka", "channel": "korzinkauz"}
+  ]
+}
