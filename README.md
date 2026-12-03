@@ -36,3 +36,9 @@
 - Статьи: `src/content/articles/<ru|uz>/<slug>.md`. Рубрики: news, menu, engineer, story, compare.
 - Всё новое пишется с `draft: true`: видно только в превью, в сборку не попадает.
 - Одобрить: `tools/approve.sh <slug>`. Залы: `python3 -I tools/import_gyms.py import/*.json`.
+
+## Выкладка (с 03.12.2026)
+- Сайт: https://formada.uz — GitHub Pages, репозиторий islamgalievaza/formada-site, ветка gh-pages.
+- Выложить изменения: `tools/deploy.sh` (собирает и отправляет; ключ из ~/.github_key не печатается).
+- DNS у Billur: A @ → 185.199.108–111.153, CNAME www → islamgalievaza.github.io.
+- Ночная автосборка: `tools/ci/deploy.yml.disabled` — включить, когда у токена будет право workflow.
