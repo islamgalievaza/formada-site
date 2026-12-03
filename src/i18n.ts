@@ -18,7 +18,7 @@ export const CHECKED = '2026-12-03';
 export const t = {
   ru: {
     langName: 'Русский',
-    nav: { mag: 'Журнал', kcal: 'Калории блюд', calc: 'Калькулятор', gyms: 'Залы Ташкента' },
+    nav: { afisha: 'Афиша', mag: 'Журнал', kcal: 'Калории блюд', calc: 'Калькулятор', gyms: 'Залы Ташкента' },
     tagline: 'Справочник о питании и тренировках в Ташкенте',
     coach: 'Тренер — Ugly Duck',
     footer: 'Formada — справочник о питании и тренировках в Ташкенте. Цифры по блюдам — ориентир по типичной рецептуре, а не медицинская рекомендация.',
@@ -39,7 +39,7 @@ export const t = {
   },
   uz: {
     langName: 'Oʻzbekcha',
-    nav: { mag: 'Jurnal', kcal: 'Taomlar kaloriyasi', calc: 'Kalkulyator', gyms: 'Toshkent zallari' },
+    nav: { afisha: 'Afisha', mag: 'Jurnal', kcal: 'Taomlar kaloriyasi', calc: 'Kalkulyator', gyms: 'Toshkent zallari' },
     tagline: 'Toshkentda ovqatlanish va mashgʻulotlar haqida maʼlumotnoma',
     coach: 'Murabbiy — Ugly Duck',
     footer: 'Formada — Toshkentda ovqatlanish va mashgʻulotlar haqida maʼlumotnoma. Taomlar boʻyicha raqamlar odatiy retsept boʻyicha taxminiy, tibbiy tavsiya emas.',

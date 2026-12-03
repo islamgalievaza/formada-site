@@ -2,16 +2,17 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import type { Lang } from './i18n';
 
 export type Article = CollectionEntry<'articles'>;
-export const RUBRICS = ['news', 'menu', 'engineer', 'story', 'compare'] as const;
+export const RUBRICS = ['news', 'sport', 'menu', 'engineer', 'story', 'compare'] as const;
 export type Rubric = (typeof RUBRICS)[number];
-export const rubricSlug: Record<string, string> = { news: 'novosti', menu: 'menyu-nedeli', engineer: 'kak-eto-ustroeno', story: 'istorii', compare: 'zamery' };
+export const rubricSlug: Record<string, string> = { news: 'novosti', sport: 'sport', menu: 'menyu-nedeli', engineer: 'kak-eto-ustroeno', story: 'istorii', compare: 'zamery' };
 export const rubricName = {
-  ru: { news: 'Новости', menu: 'Меню недели', engineer: 'Как это устроено', story: 'Истории', compare: 'Замеры' },
-  uz: { news: 'Yangiliklar', menu: 'Hafta menyusi', engineer: 'Bu qanday ishlaydi', story: 'Hikoyalar', compare: 'Oʻlchovlar' },
+  ru: { news: 'Новости', sport: 'Спорт', menu: 'Меню недели', engineer: 'Как это устроено', story: 'Истории', compare: 'Замеры' },
+  uz: { news: 'Yangiliklar', sport: 'Sport', menu: 'Hafta menyusi', engineer: 'Bu qanday ishlaydi', story: 'Hikoyalar', compare: 'Oʻlchovlar' },
 } as Record<Lang, Record<string, string>>;
 /** Цвет рубрики: фон обложки и метка. Тёмные насыщенные тона, белый текст читается на всех. */
 export const rubricColor: Record<string, string> = {
   news: '#2459d6',
+  sport: '#d61f69',
   menu: '#e4572e',
   engineer: '#0f3a2b',
   story: '#7b61ff',

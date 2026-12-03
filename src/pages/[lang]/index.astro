@@ -10,6 +10,8 @@ const botLinkHero = botLink('hero');
 import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
 import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles';
 import { cafes, allCafeDishes } from '../../data/cafes';
+import { upcoming, TYPES, price } from '../../data/events';
+const soon = upcoming().slice(0, 4);
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -75,6 +77,21 @@ const c = {
           <a class="more" href={href(lang, 'rubrika', 'novosti')}>{c.allNews} →</a>
         </aside>
       )}
+    </section>
+  )}
+
+  {lang === 'ru' && soon.length > 0 && (
+    <section>
+      <h2>Куда пойти</h2>
+      <div class="soon">
+        {soon.map((e) => (
+          <a class="soon-item" href="/ru/afisha/" style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+            <span class="soon-date"><b>{new Date(e.date + 'T00:00:00').getDate()}</b>{new Date(e.date + 'T00:00:00').toLocaleDateString('ru-RU', { month: 'short' })}</span>
+            <span class="soon-text"><span class="ev-type">{TYPES[e.type]?.ru}</span><strong>{e.title}</strong><span class="s">{e.place} · {price(e)}</span></span>
+          </a>
+        ))}
+      </div>
+      <a class="more" href="/ru/afisha/">Вся спортивная афиша →</a>
     </section>
   )}
 

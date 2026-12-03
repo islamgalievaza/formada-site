@@ -1,0 +1,25 @@
+import raw from './events.json';
+export type SportEvent = {
+  id: string; title: string; type: string; date: string; end_date: string | null; time: string | null;
+  place: string; address: string | null; district: string | null; price_uzs: number | null; price_note: string | null;
+  level: string; desc: string; reg_url: string | null; source_url: string; source: string; article?: string | null; repeat?: string;
+};
+export const TYPES: Record<string, { ru: string; color: string; bot?: string }> = {
+  run: { ru: 'Бег', color: '#2459d6', bot: 'Подготовь меня к забегу' },
+  chess: { ru: 'Шахматы', color: '#14201a' },
+  football: { ru: 'Футбол', color: '#1f7a54' },
+  fight: { ru: 'Единоборства', color: '#d61f69' },
+  ski: { ru: 'Лыжи и сноуборд', color: '#0d8f8a', bot: 'Подготовь ноги к сезону' },
+  hike: { ru: 'Походы', color: '#7a5a1f', bot: 'Составь план подготовки к походу' },
+  workout: { ru: 'Тренировки', color: '#e4572e', bot: 'Составь план тренировок' },
+  yoga: { ru: 'Йога', color: '#7b61ff' },
+  cycling: { ru: 'Велосипед', color: '#0b7285' },
+  tennis: { ru: 'Теннис и падел', color: '#a16207' },
+  kids: { ru: 'Для детей', color: '#c2410c' },
+  other: { ru: 'Другое', color: '#5b6961' },
+};
+export const LEVEL: Record<string, string> = { beginner: 'для новичков', all: 'для всех', advanced: 'для подготовленных', spectator: 'смотреть' };
+export const events = (raw as SportEvent[]).sort((a, b) => a.date.localeCompare(b.date) || (a.time ?? '').localeCompare(b.time ?? ''));
+/** Будущие события относительно даты сборки (сайт пересобирается каждый день). */
+export const upcoming = (today = new Date().toISOString().slice(0, 10)) => events.filter((e) => (e.end_date ?? e.date) >= today);
+export const price = (e: SportEvent) => (e.price_uzs === 0 ? 'бесплатно' : e.price_uzs ? `${new Intl.NumberFormat('ru-RU').format(e.price_uzs)} сум` : 'цену уточняйте');

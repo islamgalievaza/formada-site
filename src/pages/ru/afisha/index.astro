@@ -1,0 +1,119 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { botLink } from '../../../i18n';
+import { districts } from '../../../data';
+import { upcoming, TYPES, LEVEL, price, type SportEvent } from '../../../data/events';
+import { articles } from '../../../articles';
+const live = new Set((await articles('ru')).map((a) => a.data.slug));
+
+const today = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10); // Ташкент UTC+5
+const list = upcoming(today);
+const NOW = 'now';
+const byDate = new Map<string, SportEvent[]>();
+for (const e of list) {
+  const key = e.date < today ? NOW : e.date; // начались раньше и ещё идут
+  byDate.set(key, [...(byDate.get(key) ?? []), e]);
+}
+const order = [...byDate.keys()].sort((x, y) => (x === NOW ? -1 : y === NOW ? 1 : x.localeCompare(y)));
+const types = [...new Set(list.map((e) => e.type))];
+const dname = (slug: string | null) => districts.find((d) => d.slug === slug)?.ru;
+const fmtDay = (iso: string) => {
+  const d = new Date(iso + 'T00:00:00');
+  return { num: d.getDate(), mon: d.toLocaleDateString('ru-RU', { month: 'long' }).replace(/^./, (c) => c), wd: d.toLocaleDateString('ru-RU', { weekday: 'long' }), dow: d.getDay() };
+};
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Афиша' }];
+const ld = list.map((e) => ({
+  '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
+  startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
+  eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.address ?? e.place, addressLocality: 'Ташкент', addressCountry: 'UZ' } },
+  ...(e.price_uzs !== null ? { offers: { '@type': 'Offer', price: String(e.price_uzs), priceCurrency: 'UZS', url: e.reg_url ?? e.source_url } } : {}),
+  url: e.reg_url ?? e.source_url,
+}));
+---
+<Base lang="ru" title="Спортивная афиша Ташкента: забеги, турниры, тренировки — Formada" description="Куда пойти заниматься спортом в Ташкенте: забеги, шахматные турниры, открытые тренировки, походы и горнолыжный сезон. Даты, цены, регистрация." route="afisha" alts={['ru']} noindex={list.length === 0} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Спортивная афиша Ташкента</h1>
+    <p class="lead">Забеги, турниры, открытые тренировки и выезды в горы. Только события, которые мы нашли у организаторов, — с датой, ценой и ссылкой на регистрацию.</p>
+    <span class="hand">обновляем каждый день</span>
+  </section>
+
+  <div class="filters" role="group" aria-label="Фильтры афиши">
+    <button type="button" class="chip on" data-f="all">Все</button>
+    <button type="button" class="chip" data-f="weekend">На выходных</button>
+    <button type="button" class="chip" data-f="free">Бесплатно</button>
+    {types.map((t) => <button type="button" class="chip" data-f={`t-${t}`}><span class="ldot" style={`background:${TYPES[t]?.color}`}></span>{TYPES[t]?.ru ?? t}</button>)}
+  </div>
+
+  <div class="days" id="days">
+    {order.map((date) => {
+      const evs = byDate.get(date)!;
+      const d = date === NOW ? null : fmtDay(date);
+      return (
+        <section class="day" data-date={date}>
+          {d ? <div class="day-head"><span class="day-num">{d.num}</span><span><b>{d.mon}</b><br />{d.wd}</span></div>
+             : <div class="day-head"><span class="day-num now">идёт</span><span><b>сейчас</b><br />уже начались</span></div>}
+          <div class="day-list">
+            {evs.map((e) => (
+              <article class="ev" data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+                <div class="ev-top">
+                  <span class="ev-type">{TYPES[e.type]?.ru ?? e.type}</span>
+                  {e.time && <span class="ev-time">{e.time}</span>}
+                  {e.repeat && <span class="ev-repeat">{e.repeat}</span>}
+                  <span class:list={['ev-price', { free: e.price_uzs === 0 }]}>{price(e)}</span>
+                </div>
+                <h2>{e.title}</h2>
+                <p>{e.desc}</p>
+                <p class="ev-place">{e.place}{e.address && `, ${e.address}`}{dname(e.district) && ` · ${dname(e.district)}`}{e.end_date && ` · до ${new Date(e.end_date + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' })}`}</p>
+                <div class="ev-actions">
+                  {e.reg_url && <a class="btn" href={e.reg_url} rel="nofollow noopener">Регистрация</a>}
+                  {TYPES[e.type]?.bot && <a class="chip" href={botLink(`ev_${e.id}`.slice(0, 60))} rel="noopener">{TYPES[e.type].bot}</a>}
+                  {e.article && live.has(e.article) && <a class="chip" href={`/ru/zhurnal/${e.article}/`}>Подробнее</a>}
+                  <span class="note">{LEVEL[e.level] ?? ''} · <a href={e.source_url} rel="nofollow noopener">{e.source}</a>{e.price_note && ` · ${e.price_note}`}</span>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+  <p class="empty" id="empty" hidden>По этому фильтру событий нет. Попробуйте «Все».</p>
+
+  <aside class="cta">
+    <p>Проводите забег, турнир или открытую тренировку в Ташкенте? Пришлите анонс — бесплатно добавим в афишу.</p>
+    <a class="btn" href="https://t.me/formada_uzb" rel="noopener">Написать в Telegram</a>
+  </aside>
+
+  <script>
+    const today = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10); // Ташкент UTC+5
+    const d0 = new Date(today + 'T00:00:00Z');
+    const toSat = (6 - d0.getUTCDay() + 7) % 7;
+    const sat = new Date(d0.getTime() + toSat * 864e5).toISOString().slice(0, 10);
+    const sun = new Date(d0.getTime() + (toSat + 1) * 864e5).toISOString().slice(0, 10);
+    const evs = [...document.querySelectorAll<HTMLElement>('.ev')];
+    let filter = 'all';
+    function apply() {
+      let shown = 0;
+      for (const e of evs) {
+        const { type, date = '', end = '', free } = e.dataset;
+        const past = end < today;
+        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}`;
+        e.hidden = past || !ok;
+        if (!e.hidden) shown++;
+      }
+      document.querySelectorAll<HTMLElement>('.day').forEach((d) => (d.hidden = !d.querySelector('.ev:not([hidden])')));
+      (document.getElementById('empty') as HTMLElement).hidden = shown > 0;
+    }
+    document.querySelectorAll<HTMLButtonElement>('.filters .chip').forEach((b) =>
+      b.addEventListener('click', () => {
+        filter = b.dataset.f ?? 'all';
+        document.querySelectorAll('.filters .chip').forEach((x) => x.classList.toggle('on', x === b));
+        apply();
+      }),
+    );
+    apply();
+  </script>
+</Base>
