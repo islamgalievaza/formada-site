@@ -1,0 +1,53 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import Light from '../../../../components/Light.astro';
+import LightLegend from '../../../../components/LightLegend.astro';
+import { crumbsLd } from '../../../../crumbs';
+import raw from '../../../../data/products.json';
+
+type P = { group: string; name: string; kcal: number; p: number; f: number; c: number; g: number; src: string; note: string };
+const products = raw as P[];
+const groups = [...new Set(products.map((x) => x.group))];
+const per100 = (x: P) => (x.kcal > 0 ? Math.round((x.p / x.kcal) * 1000) / 10 : 0);
+const topProtein = [...products].filter((x) => x.p >= 5).sort((a, b) => per100(b) - per100(a)).slice(0, 5);
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блюд', url: '/ru/kaloriya/' }, { name: 'Продукты' }];
+---
+<Base lang="ru" title="Калорийность продуктов: таблица КБЖУ на 100 г и на порцию — Formada" description={`Калории, белки, жиры и углеводы ${products.length} обычных продуктов: крупы, мясо, яйца, творог, овощи. Где больше белка на калорию.`} route="kaloriya/produkty" alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, '/ru/kaloriya/produkty/')]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>Калорийность продуктов</h1>
+    <p class="lead">{products.length} продуктов, из которых складывается обычный день: крупы, курица, яйца, творог, овощи. На 100 г и на привычную порцию.</p>
+  </section>
+
+  <section>
+    <h2>Где больше белка на калорию</h2>
+    <p>Если худеешь, важно не только сколько калорий, но и сколько белка ты за них получаешь. Вот лидеры — грамм белка на каждые 100 ккал:</p>
+    <ol class="podium">{topProtein.map((x) => <li><b>{per100(x)} г</b> {x.name}</li>)}</ol>
+    <span class="hand">для сравнения: плов — около 3 г на 100 ккал</span>
+  </section>
+
+  <LightLegend />
+  {groups.map((g) => (
+    <section>
+      <h2>{g}</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>Продукт</th><th class="n">Ккал на 100 г</th><th class="n">Б</th><th class="n">Ж</th><th class="n">У</th><th class="n">Белок на 100 ккал</th><th>Порция</th><th>Данные</th></tr></thead>
+        <tbody>
+          {products.filter((x) => x.group === g).map((x) => (
+            <tr>
+              <td><Light kcal100={x.kcal} /> {x.name}</td>
+              <td class="n"><b>{x.kcal}</b></td><td class="n">{x.p}</td><td class="n">{x.f}</td><td class="n">{x.c}</td>
+              <td class="n">{per100(x)} г</td>
+              <td>{x.g} г — {Math.round((x.kcal * x.g) / 100)} ккал</td>
+              <td><span class:list={['tag', x.src === 'типичные значения' ? 'est' : 'ok']}>{x.src}</span>{x.note && <span class="note"> {x.note}</span>}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+    </section>
+  ))}
+  <BotCta lang="ru" tag="products" text="Не хочешь взвешивать? Сфоткай тарелку — Ugly Duck посчитает калории и белок" />
+  <p class="note">USDA — база Министерства сельского хозяйства США (FoodData Central). «Этикетка» — данные производителя. «Типичные значения» — средние по разным производителям, у конкретной упаковки цифры могут отличаться. <a href="/ru/kak-my-rabotaem/">Как мы работаем</a></p>
+</Base>

@@ -1,41 +1,525 @@
 [
-  {"slug":"plov","name":{"ru":"Плов","uz":"Palov"},"gen":"плова","aliases":{"ru":["ош","палов"],"uz":["osh","palov"]},
-   "variants":[
-     {"id":"home","label":{"ru":"Домашний","uz":"Uy palovi"},"kcal":200,"p":6.5,"f":9,"c":24,"portions":[{"g":350,"ru":"порция (тарелка)","uz":"porsiya (likopcha)"}]},
-     {"id":"cafe","label":{"ru":"В кафе, чайхане","uz":"Kafe, choyxonada"},"kcal":250,"p":7,"f":13,"c":25,"portions":[{"g":350,"ru":"порция (тарелка)","uz":"porsiya (likopcha)"}]}
+ {
+  "slug": "plov",
+  "name": {
+   "ru": "Плов",
+   "uz": "Palov"
+  },
+  "gen": "плова",
+  "aliases": {
+   "ru": [
+    "ош",
+    "палов"
    ],
-   "note":{"ru":"Плов в кафе обычно жирнее домашнего примерно на четверть.","uz":"Kafedagi palov odatda uydagidan taxminan chorak baravar yogʻliroq."}},
-  {"slug":"lagman","name":{"ru":"Лагман","uz":"Lagʻmon"},"gen":"лагмана","aliases":{"ru":[],"uz":["lagmon"]},
-   "variants":[{"id":"soup","label":{"ru":"Суповой","uz":"Shoʻrvali"},"kcal":130,"p":6,"f":5,"c":15,"portions":[{"g":450,"ru":"коса","uz":"kosa"}]}],
-   "note":{"ru":"Жареный лагман калорийнее: около 180 ккал на 100 г.","uz":"Qovurilgan lagʻmon kaloriyaliroq: 100 g da taxminan 180 kkal."}},
-  {"slug":"samsa","name":{"ru":"Самса","uz":"Somsa"},"gen":"самсы","aliases":{"ru":["самсы"],"uz":["samsa"]},
-   "variants":[{"id":"meat","label":{"ru":"С мясом","uz":"Goʻshtli"},"kcal":320,"p":10,"f":18,"c":30,"portions":[{"g":120,"ru":"1 штука","uz":"1 dona"}]}],
-   "note":null},
-  {"slug":"manty","name":{"ru":"Манты","uz":"Manti"},"gen":"мантов","aliases":{"ru":["манту"],"uz":["manti"]},
-   "variants":[{"id":"meat","label":{"ru":"С мясом","uz":"Goʻshtli"},"kcal":220,"p":10,"f":11,"c":20,"portions":[{"g":50,"ru":"1 штука","uz":"1 dona"},{"g":250,"ru":"5 штук","uz":"5 dona"}]}],
-   "note":null},
-  {"slug":"shurpa","name":{"ru":"Шурпа","uz":"Shoʻrva"},"gen":"шурпы","aliases":{"ru":["шорпа"],"uz":["shorva"]},
-   "variants":[{"id":"main","label":{"ru":"С мясом и овощами","uz":"Goʻsht va sabzavotli"},"kcal":75,"p":5,"f":4,"c":4,"portions":[{"g":400,"ru":"коса","uz":"kosa"}]}],
-   "note":null},
-  {"slug":"naryn","name":{"ru":"Нарын","uz":"Norin"},"gen":"нарына","aliases":{"ru":["норин"],"uz":["norin"]},
-   "variants":[{"id":"main","label":{"ru":"Классический","uz":"Klassik"},"kcal":220,"p":12,"f":9,"c":22,"portions":[{"g":300,"ru":"порция","uz":"porsiya"}]}],
-   "note":null},
-  {"slug":"chuchvara","name":{"ru":"Чучвара","uz":"Chuchvara"},"gen":"чучвары","aliases":{"ru":[],"uz":[]},
-   "variants":[{"id":"main","label":{"ru":"С мясом","uz":"Goʻshtli"},"kcal":210,"p":9,"f":9,"c":22,"portions":[{"g":250,"ru":"порция","uz":"porsiya"}]}],
-   "note":null},
-  {"slug":"dimlama","name":{"ru":"Димлама","uz":"Dimlama"},"gen":"димламы","aliases":{"ru":[],"uz":[]},
-   "variants":[{"id":"main","label":{"ru":"С мясом и овощами","uz":"Goʻsht va sabzavotli"},"kcal":95,"p":5,"f":5,"c":7,"portions":[{"g":400,"ru":"порция","uz":"porsiya"}]}],
-   "note":null},
-  {"slug":"mastava","name":{"ru":"Мастава","uz":"Mastava"},"gen":"маставы","aliases":{"ru":[],"uz":[]},
-   "variants":[{"id":"main","label":{"ru":"С рисом и мясом","uz":"Guruch va goʻshtli"},"kcal":80,"p":3.5,"f":2.5,"c":11,"portions":[{"g":400,"ru":"коса","uz":"kosa"}]}],
-   "note":null},
-  {"slug":"shashlyk","name":{"ru":"Шашлык","uz":"Shashlik"},"gen":"шашлыка","aliases":{"ru":["кабоб"],"uz":["kabob"]},
-   "variants":[
-     {"id":"lamb","label":{"ru":"Из баранины","uz":"Qoʻy goʻshtidan"},"kcal":260,"p":22,"f":19,"c":0,"portions":[{"g":200,"ru":"порция","uz":"porsiya"}]},
-     {"id":"chicken","label":{"ru":"Из курицы","uz":"Tovuqdan"},"kcal":190,"p":25,"f":9,"c":1,"portions":[{"g":200,"ru":"порция","uz":"porsiya"}]}
+   "uz": [
+    "osh",
+    "palov"
+   ]
+  },
+  "variants": [
+   {
+    "id": "home",
+    "label": {
+     "ru": "Домашний",
+     "uz": "Uy palovi"
+    },
+    "kcal": 200,
+    "p": 6.5,
+    "f": 9,
+    "c": 24,
+    "portions": [
+     {
+      "g": 350,
+      "ru": "порция (тарелка)",
+      "uz": "porsiya (likopcha)"
+     }
+    ]
+   },
+   {
+    "id": "cafe",
+    "label": {
+     "ru": "В кафе, чайхане",
+     "uz": "Kafe, choyxonada"
+    },
+    "kcal": 250,
+    "p": 7,
+    "f": 13,
+    "c": 25,
+    "portions": [
+     {
+      "g": 350,
+      "ru": "порция (тарелка)",
+      "uz": "porsiya (likopcha)"
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ru": "Плов в кафе обычно жирнее домашнего примерно на четверть.",
+   "uz": "Kafedagi palov odatda uydagidan taxminan chorak baravar yogʻliroq."
+  }
+ },
+ {
+  "slug": "lagman",
+  "name": {
+   "ru": "Лагман",
+   "uz": "Lagʻmon"
+  },
+  "gen": "лагмана",
+  "aliases": {
+   "ru": [],
+   "uz": [
+    "lagmon"
+   ]
+  },
+  "variants": [
+   {
+    "id": "soup",
+    "label": {
+     "ru": "Суповой",
+     "uz": "Shoʻrvali"
+    },
+    "kcal": 130,
+    "p": 6,
+    "f": 5,
+    "c": 15,
+    "portions": [
+     {
+      "g": 450,
+      "ru": "коса",
+      "uz": "kosa"
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ru": "Жареный лагман калорийнее: около 180 ккал на 100 г.",
+   "uz": "Qovurilgan lagʻmon kaloriyaliroq: 100 g da taxminan 180 kkal."
+  }
+ },
+ {
+  "slug": "samsa",
+  "name": {
+   "ru": "Самса",
+   "uz": "Somsa"
+  },
+  "gen": "самсы",
+  "aliases": {
+   "ru": [
+    "самсы"
    ],
-   "note":{"ru":"Шашлык с курдюком заметно калорийнее.","uz":"Dumba qoʻshilgan shashlik ancha kaloriyaliroq."}},
-  {"slug":"non","name":{"ru":"Лепёшка (нон)","uz":"Non"},"gen":"лепёшки","aliases":{"ru":["лепешка","нон"],"uz":["non"]},
-   "variants":[{"id":"main","label":{"ru":"Узбекская лепёшка","uz":"Oʻzbek noni"},"kcal":280,"p":9,"f":3.5,"c":54,"portions":[{"g":100,"ru":"кусок","uz":"boʻlak"}]}],
-   "note":null}
+   "uz": [
+    "samsa"
+   ]
+  },
+  "variants": [
+   {
+    "id": "meat",
+    "label": {
+     "ru": "С мясом",
+     "uz": "Goʻshtli"
+    },
+    "kcal": 320,
+    "p": 10,
+    "f": 18,
+    "c": 30,
+    "portions": [
+     {
+      "g": 120,
+      "ru": "1 штука",
+      "uz": "1 dona"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "manty",
+  "name": {
+   "ru": "Манты",
+   "uz": "Manti"
+  },
+  "gen": "мантов",
+  "aliases": {
+   "ru": [
+    "манту"
+   ],
+   "uz": [
+    "manti"
+   ]
+  },
+  "variants": [
+   {
+    "id": "meat",
+    "label": {
+     "ru": "С мясом",
+     "uz": "Goʻshtli"
+    },
+    "kcal": 220,
+    "p": 10,
+    "f": 11,
+    "c": 20,
+    "portions": [
+     {
+      "g": 50,
+      "ru": "1 штука",
+      "uz": "1 dona"
+     },
+     {
+      "g": 250,
+      "ru": "5 штук",
+      "uz": "5 dona"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "shurpa",
+  "name": {
+   "ru": "Шурпа",
+   "uz": "Shoʻrva"
+  },
+  "gen": "шурпы",
+  "aliases": {
+   "ru": [
+    "шорпа"
+   ],
+   "uz": [
+    "shorva"
+   ]
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "С мясом и овощами",
+     "uz": "Goʻsht va sabzavotli"
+    },
+    "kcal": 75,
+    "p": 5,
+    "f": 4,
+    "c": 4,
+    "portions": [
+     {
+      "g": 400,
+      "ru": "коса",
+      "uz": "kosa"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "naryn",
+  "name": {
+   "ru": "Нарын",
+   "uz": "Norin"
+  },
+  "gen": "нарына",
+  "aliases": {
+   "ru": [
+    "норин"
+   ],
+   "uz": [
+    "norin"
+   ]
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "Классический",
+     "uz": "Klassik"
+    },
+    "kcal": 220,
+    "p": 12,
+    "f": 9,
+    "c": 22,
+    "portions": [
+     {
+      "g": 300,
+      "ru": "порция",
+      "uz": "porsiya"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "chuchvara",
+  "name": {
+   "ru": "Чучвара",
+   "uz": "Chuchvara"
+  },
+  "gen": "чучвары",
+  "aliases": {
+   "ru": [],
+   "uz": []
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "С мясом",
+     "uz": "Goʻshtli"
+    },
+    "kcal": 210,
+    "p": 9,
+    "f": 9,
+    "c": 22,
+    "portions": [
+     {
+      "g": 250,
+      "ru": "порция",
+      "uz": "porsiya"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "dimlama",
+  "name": {
+   "ru": "Димлама",
+   "uz": "Dimlama"
+  },
+  "gen": "димламы",
+  "aliases": {
+   "ru": [],
+   "uz": []
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "С мясом и овощами",
+     "uz": "Goʻsht va sabzavotli"
+    },
+    "kcal": 95,
+    "p": 5,
+    "f": 5,
+    "c": 7,
+    "portions": [
+     {
+      "g": 400,
+      "ru": "порция",
+      "uz": "porsiya"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "mastava",
+  "name": {
+   "ru": "Мастава",
+   "uz": "Mastava"
+  },
+  "gen": "маставы",
+  "aliases": {
+   "ru": [],
+   "uz": []
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "С рисом и мясом",
+     "uz": "Guruch va goʻshtli"
+    },
+    "kcal": 80,
+    "p": 3.5,
+    "f": 2.5,
+    "c": 11,
+    "portions": [
+     {
+      "g": 400,
+      "ru": "коса",
+      "uz": "kosa"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "shashlyk",
+  "name": {
+   "ru": "Шашлык",
+   "uz": "Shashlik"
+  },
+  "gen": "шашлыка",
+  "aliases": {
+   "ru": [
+    "кабоб"
+   ],
+   "uz": [
+    "kabob"
+   ]
+  },
+  "variants": [
+   {
+    "id": "lamb",
+    "label": {
+     "ru": "Из баранины",
+     "uz": "Qoʻy goʻshtidan"
+    },
+    "kcal": 260,
+    "p": 22,
+    "f": 19,
+    "c": 0,
+    "portions": [
+     {
+      "g": 200,
+      "ru": "порция",
+      "uz": "porsiya"
+     }
+    ]
+   },
+   {
+    "id": "chicken",
+    "label": {
+     "ru": "Из курицы",
+     "uz": "Tovuqdan"
+    },
+    "kcal": 190,
+    "p": 25,
+    "f": 9,
+    "c": 1,
+    "portions": [
+     {
+      "g": 200,
+      "ru": "порция",
+      "uz": "porsiya"
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ru": "Шашлык с курдюком заметно калорийнее.",
+   "uz": "Dumba qoʻshilgan shashlik ancha kaloriyaliroq."
+  }
+ },
+ {
+  "slug": "non",
+  "name": {
+   "ru": "Лепёшка (нон)",
+   "uz": "Non"
+  },
+  "gen": "лепёшки",
+  "aliases": {
+   "ru": [
+    "лепешка",
+    "нон"
+   ],
+   "uz": [
+    "non"
+   ]
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "Узбекская лепёшка",
+     "uz": "Oʻzbek noni"
+    },
+    "kcal": 280,
+    "p": 9,
+    "f": 3.5,
+    "c": 54,
+    "portions": [
+     {
+      "g": 100,
+      "ru": "кусок",
+      "uz": "boʻlak"
+     }
+    ]
+   }
+  ],
+  "note": null
+ },
+ {
+  "slug": "achichuk",
+  "name": {
+   "ru": "Ачичук",
+   "uz": "Achchiq-chuchuk"
+  },
+  "gen": "ачичука",
+  "aliases": {
+   "ru": [
+    "салат помидоры лук"
+   ],
+   "uz": [
+    "achchiq chuchuk"
+   ]
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "Помидоры с луком",
+     "uz": "Pomidor va piyoz"
+    },
+    "kcal": 25,
+    "p": 1,
+    "f": 1,
+    "c": 3.5,
+    "portions": [
+     {
+      "g": 150,
+      "ru": "тарелка",
+      "uz": "likopcha"
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ru": "Самый лёгкий спутник плова: тарелка ачичука почти не добавляет калорий.",
+   "uz": "Palovning eng yengil hamrohi."
+  }
+ },
+ {
+  "slug": "belyash",
+  "name": {
+   "ru": "Беляш",
+   "uz": "Belyash"
+  },
+  "gen": "беляша",
+  "aliases": {
+   "ru": [
+    "беляши"
+   ],
+   "uz": [
+    "belyash"
+   ]
+  },
+  "variants": [
+   {
+    "id": "main",
+    "label": {
+     "ru": "С мясом, жареный",
+     "uz": "Goʻshtli, qovurilgan"
+    },
+    "kcal": 290,
+    "p": 9,
+    "f": 16,
+    "c": 26,
+    "portions": [
+     {
+      "g": 100,
+      "ru": "1 штука",
+      "uz": "1 dona"
+     }
+    ]
+   }
+  ],
+  "note": null
+ }
 ]
