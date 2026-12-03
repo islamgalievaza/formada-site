@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
+import AdSlot from '../../../components/AdSlot.astro';
 import ArticleList from '../../../components/ArticleList.astro';
 import { t, href, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
@@ -81,6 +82,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
   </article>
 
   <BotCta lang={lang} tag={d.botTag ?? `art_${d.slug}`} text={d.cta ?? s.cta.article} />
+  {lang === 'ru' && <AdSlot slot="article" />}
 
   <div class="share">
     <span>{L.share}</span>

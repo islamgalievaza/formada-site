@@ -105,6 +105,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
         <ul class="foot-links">
           <li><a href="https://t.me/formada_uzb">Telegram · Formada.uz</a></li>
           {BOT_ON && <li><a href="https://t.me/Formada_app">{s.coach}</a></li>}
+          {lang === 'ru' && <li><a href="/ru/reklama/">Реклама на Formada</a></li>}
           <li><a href={href(lang, 'kak-my-rabotaem')}>{lang === 'ru' ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></li>
           {lang === 'ru' && <li><a href="/ru/rss.xml">RSS</a></li>}
         </ul>

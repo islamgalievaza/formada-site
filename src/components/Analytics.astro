@@ -1,7 +1,7 @@
 ---
 // Счётчик Яндекс Метрики + цели по кликам. Ничего не рендерит, пока METRIKA_ID не задан.
 // Цели: tg_channel (канал), tg_inbox (написать в редакцию), bot (тренер, с меткой start), afisha_reg (регистрация на событие),
-// source (переход к источнику), duel (ответ в игре — шлёт KcalDuel), share_tg (поделиться статьёй).
+// source (переход к источнику), ad_click (клик по рекламе), ad_invite (клик «Реклама на Formada»), duel (ответ в игре — шлёт KcalDuel), share_tg (поделиться статьёй).
 import { METRIKA_ID } from '../analytics';
 ---
 {METRIKA_ID && (
@@ -12,6 +12,8 @@ import { METRIKA_ID } from '../analytics';
       window.fmGoal=function(g,p){try{ym(id,'reachGoal',g,p||{})}catch(e){}};
       document.addEventListener('click',function(ev){
         var a=ev.target.closest&&ev.target.closest('a[href]'); if(!a) return; var h=a.href;
+        if(a.dataset.ad){fmGoal('ad_click',{slot:a.dataset.ad,brand:a.dataset.brand});return;}
+        if(a.dataset.adFree){fmGoal('ad_invite',{slot:a.dataset.adFree});return;}
         if(/t\.me\/formada_uzb\?direct/.test(h)) fmGoal('tg_inbox',{from:location.pathname});
         else if(/t\.me\/formada_uzb/.test(h)) fmGoal('tg_channel',{from:location.pathname});
         else if(/t\.me\/Formada_app/i.test(h)) fmGoal('bot',{tag:(h.match(/start=([^&]+)/)||[])[1]||'',from:location.pathname});

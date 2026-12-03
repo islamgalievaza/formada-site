@@ -1,0 +1,28 @@
+---
+// Рекламное место. Занято — карточка бренда с пометкой «Реклама» (закон о рекламе: реклама должна быть распознаваема).
+// Свободно — приглашение для брендов, ведёт на /ru/reklama/.
+import ads from '../data/ads.json';
+interface Props { slot: 'home' | 'afisha' | 'article' }
+const { slot } = Astro.props;
+const s = (ads.slots as any)[slot];
+const today = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
+const b = s?.booking && (!s.booking.until || s.booking.until >= today) ? s.booking : null;
+const url = b ? `${b.url}${b.url.includes('?') ? '&' : '?'}utm_source=formada&utm_medium=banner&utm_campaign=${slot}` : '/ru/reklama/';
+const invite: Record<string, { t: string; s: string }> = {
+  home: { t: 'Здесь может быть ваш бренд', s: 'Партнёр недели на главной Formada — для залов, спортпита, экипировки и клубов.' },
+  afisha: { t: 'Станьте партнёром афиши', s: '«Афиша при поддержке…» — ваш бренд рядом с забегами и турнирами Ташкента.' },
+  article: { t: 'Расскажите о себе читателям Formada', s: 'Блок в статьях по вашей теме: питание, бег, залы, шахматы.' },
+};
+---
+{b ? (
+  <a class:list={['ad', `ad-${slot}`]} href={url} rel="sponsored noopener" data-ad={slot} data-brand={b.brand}>
+    {b.image && <img src={b.image} alt="" width="320" height="200" loading="lazy" />}
+    <span class="ad-body"><span class="ad-label">Реклама · {b.brand}</span><strong>{b.title}</strong>{b.text && <span class="ad-text">{b.text}</span>}</span>
+    <span class="ad-go" aria-hidden="true">→</span>
+  </a>
+) : (
+  <a class:list={['ad', 'ad-free', `ad-${slot}`]} href={url} data-ad-free={slot}>
+    <span class="ad-body"><span class="ad-label">Для брендов</span><strong>{invite[slot].t}</strong><span class="ad-text">{invite[slot].s}</span></span>
+    <span class="ad-go" aria-hidden="true">→</span>
+  </a>
+)}

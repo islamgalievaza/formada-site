@@ -1,0 +1,8 @@
+{
+  "note": "Рекламные места. Пустое место (booking: null или срок прошёл) показывает приглашение «Реклама на Formada». Бронь: {brand, title, text, url, image?, until: YYYY-MM-DD}. Ссылка получает utm автоматически, клик — цель ad_click в Метрике.",
+  "slots": {
+    "home": { "name": "Партнёр недели на главной", "booking": null },
+    "afisha": { "name": "Афиша при поддержке", "booking": null },
+    "article": { "name": "Блок в статьях", "booking": null }
+  }
+}

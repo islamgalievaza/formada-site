@@ -611,3 +611,28 @@ a.pp:hover img{transform:scale(1.04)}
 .who-match b{font-family:var(--display);font-size:40px;line-height:1;color:var(--lime)}
 .who-match span{font-size:14px;color:var(--on-ink-muted)}
 .ev-link{display:block;padding-block:6px}
+/* рекламные места */
+.ad{display:flex;align-items:center;gap:var(--sp-4);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--sp-4) var(--sp-5);text-decoration:none;color:var(--fg)}
+.ad:hover{border-color:var(--ink)}
+.ad img{width:120px;height:76px;object-fit:cover;border-radius:var(--r-md);flex:none}
+.ad-body{display:flex;flex-direction:column;gap:var(--sp-1);min-width:0;flex:1}
+.ad-label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.2}
+.ad strong{font-family:var(--display);font-size:17px;line-height:var(--lh-snug)}
+.ad-text{font-size:14px;color:var(--muted);line-height:1.4}
+.ad-go{font-family:var(--display);font-size:22px;color:var(--ink);flex:none}
+.ad-free{background:transparent;border-style:dashed}
+.ad-free .ad-label{color:var(--accent)}
+@media (max-width:560px){.ad{padding:var(--sp-3) var(--sp-4)}.ad img{width:88px;height:60px}}
+/* медиакит */
+.kit-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:var(--sp-3)}
+.kit-facts div{background:var(--ink);color:var(--on-ink);border-radius:var(--r-lg);padding:var(--sp-4);display:flex;flex-direction:column;gap:var(--sp-1)}
+.kit-facts b{font-family:var(--display);font-size:36px;line-height:1;color:var(--lime);font-variant-numeric:tabular-nums}
+.kit-facts span{font-size:14px;color:var(--on-ink-muted);line-height:1.35}
+.kit-formats{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--sp-3)}
+.kit-f{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-2)}
+.kit-ico{width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--lime);display:grid;place-items:center;margin-bottom:var(--sp-1)}
+.kit-f strong{font-family:var(--display);font-size:18px;line-height:var(--lh-snug)}
+.kit-where{font-size:13px;font-weight:700;color:var(--accent)}
+.kit-f p{font-size:15px;line-height:1.5}
+.kit-who{margin-top:auto;padding-top:var(--sp-2);font-size:13px;color:var(--muted)}
+.kit-rules{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:var(--sp-2);max-width:72ch}

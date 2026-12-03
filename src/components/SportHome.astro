@@ -2,6 +2,7 @@
 // Верх главной (только ru): дата дня, табло матча + главный материал, полоса видов спорта, афиша на 7 дней, итоги недели, люди спорта.
 import Matchboard from './Matchboard.astro';
 import Icon from './Icon.astro';
+import AdSlot from './AdSlot.astro';
 import LeadArticle from './LeadArticle.astro';
 import { upcoming, TYPES, price } from '../data/events';
 import sport from '../data/sport.json';
@@ -40,6 +41,8 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
 <nav class="kinds" aria-label="Виды спорта">
   {kinds.map((k) => <a href={k.u} style={`--kc:${k.c}`}><span class="kinds-i"><Icon name={k.i} size={30} /></span><span>{k.t}</span></a>)}
 </nav>
+
+<AdSlot slot="home" />
 
 {strip.length > 0 && (
   <section class="week">

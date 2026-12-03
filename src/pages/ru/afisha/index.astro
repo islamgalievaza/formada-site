@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
+import AdSlot from '../../../components/AdSlot.astro';
 import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
 import { upcoming, TYPES, LEVEL, price, type SportEvent } from '../../../data/events';
@@ -39,6 +40,8 @@ const ld = list.map((e) => ({
     <p class="lead">Забеги, турниры, открытые тренировки и выезды в горы. Только события, которые мы нашли у организаторов, — с датой, ценой и ссылкой на регистрацию.</p>
     <span class="hand">обновляем каждый день</span>
   </section>
+
+  <AdSlot slot="afisha" />
 
   <div class="filters" role="group" aria-label="Фильтры афиши">
     <button type="button" class="chip on" data-f="all">Все</button>
