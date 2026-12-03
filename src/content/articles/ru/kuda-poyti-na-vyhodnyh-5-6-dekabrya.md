@@ -9,7 +9,7 @@ summary:
   - "В Humo Arena — международный турнир по художественной гимнастике"
   - "В воскресенье вечером — 10-я партия Синдарова, смотреть можно вместе"
 rubric: sport
-date: 2026-12-04
+date: 2026-12-03
 botTag: weekend_0506
 cta: Собираешься на первую пробежку? Ugly Duck подскажет темп и разминку
 sources:
@@ -25,7 +25,7 @@ sources:
     url: https://centralasia.media/art:64753
   - title: "Podrobno.uz: фан-зона в университете Вебстер (на правах рекламы)"
     url: https://podrobno.uz/cat/obchestvo/v-universitete-vebster-v-tashkente-organizovana-fan-zona-dlya-prosmotra-partiy-dzhavokhira-sindarova
-draft: true
+draft: false
 ---
 
 Собрали всё, что нашли у организаторов на эти выходные. Полный список с фильтрами — в [спортивной афише](/ru/afisha/).
