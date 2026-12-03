@@ -10,6 +10,14 @@ SENT = ROOT / "Канал" / "Отправлено.json"
 TOKEN = (pathlib.Path.home() / ".formada_tg_key").read_text().strip()
 API = f"https://api.telegram.org/bot{TOKEN}/"
 
+import re
+def utm(text, pid):
+    """Ссылки formada.uz/… в тексте → ссылки с меткой канала: в Метрике видно, какой пост привёл человека."""
+    def rep(m):
+        path = m.group(1) or "/"
+        return f'<a href="https://formada.uz{path}?utm_source=telegram&utm_medium=channel&utm_campaign={pid}">formada.uz{m.group(1) or ""}</a>'
+    return re.sub(r'(?<![/"\w.])formada\.uz(/[\w\-/]*)?', rep, text)
+
 def call(method, fields, file=None, field="photo"):
     if file:
         b = uuid.uuid4().hex; body = b""
@@ -33,7 +41,7 @@ def main():
         if p.get("edit") and "--edit" in sys.argv:   # заменить картинку и текст уже вышедшего поста
             if only and p["id"] not in only: continue
             if dry: print("DRY edit", p["id"], "→", p["edit"]); continue
-            media = {"type": "photo", "media": "attach://pic", "caption": p["text"], "parse_mode": "HTML"}
+            media = {"type": "photo", "media": "attach://pic", "caption": utm(p["text"], p["id"]), "parse_mode": "HTML"}
             call("editMessageMedia", {"chat_id": CHAT, "message_id": p["edit"], "media": json.dumps(media, ensure_ascii=False)}, (ROOT / p["photo"]).read_bytes(), field="pic")
             print("заменено", p["id"], "→ t.me/formada_uzb/" + str(p["edit"])); continue
         if (only and p["id"] not in only) or p["id"] in sent:
@@ -41,9 +49,9 @@ def main():
         if dry:
             print("DRY", p["id"], len(p["text"])); continue
         if p.get("photo"):
-            msg = call("sendPhoto", {"chat_id": CHAT, "caption": p["text"], "parse_mode": "HTML"}, (ROOT / p["photo"]).read_bytes())
+            msg = call("sendPhoto", {"chat_id": CHAT, "caption": utm(p["text"], p["id"]), "parse_mode": "HTML"}, (ROOT / p["photo"]).read_bytes())
         else:
-            msg = call("sendMessage", {"chat_id": CHAT, "text": p["text"], "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}})
+            msg = call("sendMessage", {"chat_id": CHAT, "text": utm(p["text"], p["id"]), "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}})
         if p.get("pin"):
             call("pinChatMessage", {"chat_id": CHAT, "message_id": msg["message_id"], "disable_notification": True})
         sent[p["id"]] = {"message_id": msg["message_id"], "date": msg["date"]}

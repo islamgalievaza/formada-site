@@ -2,6 +2,7 @@
 # Сборка и выкладка Formada на GitHub Pages (ветка gh-pages). Ключ берётся из ~/.github_key и не печатается.
 set -e
 cd "$(dirname "$0")/.."
+ROOT=$(pwd)
 export PATH="$HOME/.local/bin:$PATH"
 npx astro build >/dev/null
 K=$(cat ~/.github_key)
@@ -14,3 +15,5 @@ git -c user.name="Azamat Islamgaliev" -c user.email="islamgalievaza@users.norepl
 git push -q -f "https://x-access-token:${K}@github.com/islamgalievaza/formada-site.git" gh-pages 2>&1 | sed "s/${K}/***/g"
 cd / && rm -rf "$T"
 echo "выложено: https://formada.uz"
+# сообщить Яндексу/Bing о новых страницах (сработает, когда домен откроется)
+sleep 45; (cd "$ROOT" && python3 tools/indexnow.py) || true

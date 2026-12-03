@@ -47,6 +47,7 @@ const pool = [
     const ok = pair[i].k >= pair[1 - i].k;
     cards.forEach((x, j) => { x.querySelector('.duel-k')!.textContent = `${pair[j].k} ккал`; x.classList.add(pair[j].k >= pair[1 - j].k ? 'win' : 'lose'); });
     streak = ok ? streak + 1 : 0;
+    (window as any).fmGoal?.('duel', { ok, streak });
     if (streak > best) { best = streak; localStorage.setItem('formada-duel-best', String(best)); }
     streakEl.textContent = String(streak); bestEl.textContent = String(best);
     const diff = Math.abs(pair[0].k - pair[1].k);

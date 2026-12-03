@@ -8,6 +8,7 @@ import '@fontsource/caveat/600.css';
 import '../styles/global.css';
 import { t, href, BOT_ON, type Lang } from '../i18n';
 import Ticker from '../components/Ticker.astro';
+import Analytics from '../components/Analytics.astro';
 
 interface Props {
   lang: Lang;
@@ -45,6 +46,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
       <meta name="robots" content="noindex, follow" />
     ) : (
       <>
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <link rel="canonical" href={abs(lang)} />
         {alts.length > 1 && <>
           <link rel="alternate" hreflang="ru" href={abs('ru')} />
@@ -67,6 +69,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {lang === 'ru' && <link rel="alternate" type="application/rss+xml" title="Formada — журнал" href="/ru/rss.xml" />}
     {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+    <Analytics />
   </head>
   <body>
     <header class="top">
