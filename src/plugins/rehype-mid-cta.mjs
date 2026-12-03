@@ -4,7 +4,9 @@ const TEXT = {
   ru: { p: 'Считать калории вручную надоедает за неделю. Тренер Formada считает по фото тарелки и напоминает, когда ты пропал.', b: 'Попробовать в Telegram' },
   uz: { p: 'Kaloriyani qoʻlda hisoblash bir haftada joningizga tegadi. Formada murabbiyi likopcha suratidan hisoblaydi va yoʻqolib qolsangiz eslatadi.', b: 'Telegramda sinab koʻrish' },
 };
+const BOT_ON = false; // 03.12.2026: тренер в Telegram пока скрыт с сайта
 export default function rehypeMidCta() {
+  if (!BOT_ON) return () => {};
   return (tree, file) => {
     const path = String(file?.path ?? file?.history?.[0] ?? '');
     const m = path.match(/articles\/(ru|uz)\/([a-z0-9-]+)\.md$/);

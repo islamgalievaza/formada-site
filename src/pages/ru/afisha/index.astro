@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
-import { botLink } from '../../../i18n';
+import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
 import { upcoming, TYPES, LEVEL, price, type SportEvent } from '../../../data/events';
 import { articles } from '../../../articles';
@@ -69,7 +69,7 @@ const ld = list.map((e) => ({
                 <p class="ev-place">{e.place}{e.address && `, ${e.address}`}{dname(e.district) && ` · ${dname(e.district)}`}{e.end_date && ` · до ${new Date(e.end_date + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' })}`}</p>
                 <div class="ev-actions">
                   {e.reg_url && <a class="btn" href={e.reg_url} rel="nofollow noopener">Регистрация</a>}
-                  {TYPES[e.type]?.bot && <a class="chip" href={botLink(`ev_${e.id}`.slice(0, 60))} rel="noopener">{TYPES[e.type].bot}</a>}
+                  {BOT_ON && TYPES[e.type]?.bot && <a class="chip" href={botLink(`ev_${e.id}`.slice(0, 60))} rel="noopener">{TYPES[e.type].bot}</a>}
                   {e.article && live.has(e.article) && <a class="chip" href={`/ru/zhurnal/${e.article}/`}>Подробнее</a>}
                   <span class="note">{LEVEL[e.level] ?? ''} · <a href={e.source_url} rel="nofollow noopener">{e.source}</a>{e.price_note && ` · ${e.price_note}`}</span>
                 </div>
@@ -84,7 +84,7 @@ const ld = list.map((e) => ({
 
   <aside class="cta">
     <p>Проводите забег, турнир или открытую тренировку в Ташкенте? Пришлите анонс — бесплатно добавим в афишу.</p>
-    <a class="btn" href="https://t.me/formada_uzb" rel="noopener">Написать в Telegram</a>
+    <a class="btn" href={INBOX} rel="noopener">Прислать анонс</a>
   </aside>
 
   <script>

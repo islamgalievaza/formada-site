@@ -2,6 +2,10 @@ export const LANGS = ['ru', 'uz'] as const;
 export type Lang = (typeof LANGS)[number];
 export const langPaths = () => LANGS.map((lang) => ({ params: { lang } }));
 
+/** 03.12.2026: тренер в Telegram пока скрыт с сайта (решение Азамата). Включить — true. */
+export const BOT_ON = false;
+/** Входящие редакции: личные сообщения канала Formada.uz — контакты Азамата не светятся. */
+export const INBOX = 'https://t.me/formada_uzb?direct';
 export const BOT = 'Formada_app';
 /** Ссылка в бота с меткой страницы: видно, какая страница привела человека. */
 export const botLink = (tag: string) =>

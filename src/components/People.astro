@@ -1,7 +1,7 @@
 ---
 // «Люди спорта»: лица наших атлетов (фото Wikimedia Commons, свободные лицензии, автор подписан), коротко своими словами.
 import sport from '../data/sport.json';
-import { botLink } from '../i18n';
+import { INBOX } from '../i18n';
 const people = (sport.people as any[]).slice(0, 8);
 const kind: Record<string, string> = { athlete: 'атлет', blogger: 'блогер', coach: 'тренер' };
 ---
@@ -24,8 +24,8 @@ const kind: Record<string, string> = { athlete: 'атлет', blogger: 'блог
     <aside class="people-join">
       <span class="hand">для своих</span>
       <h3>Вы тренер, атлет или фитнес-блогер?</h3>
-      <p>Расскажите о своих результатах — добавим в подборку и напишем, когда будет повод. Только с вашего согласия.</p>
-      <a class="btn" href={botLink('people')} rel="noopener">Попасть в Formada</a>
+      <p>Поделитесь своими результатами. Лучшие истории попадут в «Людей спорта» и в наш канал — публикуем только с вашего согласия.</p>
+      <a class="btn" href={INBOX} rel="noopener">Рассказать о себе</a>
     </aside>
   </div>
 </section>

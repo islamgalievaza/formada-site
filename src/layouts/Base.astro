@@ -6,7 +6,7 @@ import '@fontsource/unbounded/600.css';
 import '@fontsource/unbounded/700.css';
 import '@fontsource/caveat/600.css';
 import '../styles/global.css';
-import { t, href, type Lang } from '../i18n';
+import { t, href, BOT_ON, type Lang } from '../i18n';
 import Ticker from '../components/Ticker.astro';
 
 interface Props {
@@ -100,7 +100,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
         </ul>
         <ul class="foot-links">
           <li><a href="https://t.me/formada_uzb">Telegram · Formada.uz</a></li>
-          <li><a href="https://t.me/Formada_app">{s.coach}</a></li>
+          {BOT_ON && <li><a href="https://t.me/Formada_app">{s.coach}</a></li>}
           <li><a href={href(lang, 'kak-my-rabotaem')}>{lang === 'ru' ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></li>
           {lang === 'ru' && <li><a href="/ru/rss.xml">RSS</a></li>}
         </ul>

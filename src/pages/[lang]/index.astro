@@ -5,8 +5,7 @@ import LeadArticle from '../../components/LeadArticle.astro';
 import ArticleList from '../../components/ArticleList.astro';
 import { t, href, langPaths, type Lang } from '../../i18n';
 import Light from '../../components/Light.astro';
-import { botLink } from '../../i18n';
-const botLinkHero = botLink('hero');
+import { INBOX } from '../../i18n';
 import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
 import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles';
 import { cafes, allCafeDishes } from '../../data/cafes';
@@ -146,7 +145,7 @@ const c = {
         <span class="hand">новая рубрика</span>
         <h2>Что я ем за неделю</h2>
         <p>Ищем героев из Ташкента: студентов, мам, таксистов, айтишников. Вы присылаете, что едите неделю, мы считаем калории, белок и сколько это стоит, и публикуем дневник с вашим именем или без — как скажете.</p>
-        <a class="btn" href={botLinkHero} rel="noopener">Стать героем</a>
+        <a class="btn" href={INBOX} rel="noopener">Стать героем</a>
       </div>
       <div class="heroes-card" aria-hidden="true">
         <span class="sticker">пример</span>
