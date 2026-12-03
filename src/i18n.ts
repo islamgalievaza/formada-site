@@ -23,9 +23,9 @@ export const t = {
   ru: {
     langName: 'Русский',
     nav: { afisha: 'Афиша', mag: 'Журнал', kcal: 'Калории блюд', calc: 'Калькулятор', gyms: 'Залы' },
-    tagline: 'Справочник о питании и тренировках в Ташкенте',
+    tagline: 'Formada — спортивная жизнь Узбекистана',
     coach: 'Тренер — Formada',
-    footer: 'Formada — справочник о питании и тренировках в Ташкенте. Цифры по блюдам — ориентир по типичной рецептуре, а не медицинская рекомендация.',
+    footer: 'Афиша, результаты наших спортсменов, залы и калории нашей еды. Калории считаем по обычному домашнему рецепту — у каждого повара порция своя.',
     cta: {
       dish: 'Сфоткай тарелку — тренер Formada посчитает калории за тебя',
       calc: 'Получить план питания под эту цифру в Telegram',
@@ -44,9 +44,9 @@ export const t = {
   uz: {
     langName: 'Oʻzbekcha',
     nav: { afisha: 'Afisha', mag: 'Jurnal', kcal: 'Taomlar kaloriyasi', calc: 'Kalkulyator', gyms: 'Toshkent zallari' },
-    tagline: 'Toshkentda ovqatlanish va mashgʻulotlar haqida maʼlumotnoma',
+    tagline: 'Formada — Oʻzbekiston sport hayoti',
     coach: 'Murabbiy — Formada',
-    footer: 'Formada — Toshkentda ovqatlanish va mashgʻulotlar haqida maʼlumotnoma. Taomlar boʻyicha raqamlar odatiy retsept boʻyicha taxminiy, tibbiy tavsiya emas.',
+    footer: 'Afisha, sportchilarimiz natijalari, zallar va taomlarimiz kaloriyasi. Kaloriyani odatiy uy retsepti boʻyicha hisoblaymiz.',
     cta: {
       dish: 'Likopchani suratga ol — Formada murabbiyi kaloriyani oʻzi hisoblaydi',
       calc: 'Shu raqamga mos ovqatlanish rejasini Telegramda ol',

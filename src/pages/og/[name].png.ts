@@ -5,7 +5,7 @@ import { articles, rubricName, rubricColor, type Article } from '../../articles'
 export async function getStaticPaths() {
   const all = await articles();
   return [
-    { params: { name: 'default' }, props: { title: 'Калории, залы и журнал о здоровье Ташкента', label: 'Еда · тренировки · залы', color: '#1f6b4a' } },
+    { params: { name: 'default' }, props: { title: 'Спортивная жизнь Узбекистана', label: 'Афиша · результаты · залы · калории', color: '#0f3a2b' } },
     ...all.flatMap((a: Article) => {
       const base = { title: a.data.title, label: rubricName[a.data.lang][a.data.rubric], kicker: a.data.kicker, color: rubricColor[a.data.rubric], photo: a.data.photo?.src };
       return [

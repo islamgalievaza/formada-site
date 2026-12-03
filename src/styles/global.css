@@ -637,3 +637,8 @@ a.pp:hover img{transform:scale(1.04)}
 .kit-who{margin-top:auto;padding-top:var(--sp-2);font-size:13px;color:var(--muted)}
 .kit-rules{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:var(--sp-2);max-width:72ch}
 .md{position:relative;text-decoration:none;color:var(--fg);transition:border-color .15s,transform .15s}.md:hover{border-color:var(--ink);transform:translateY(-2px)}.md-what{padding-right:0}.md strong{padding-right:0}
+/* плашка-призыв: текст слева, кнопка прижата вправо */
+.cta{justify-content:space-between}
+.cta p{max-width:none;flex:1 1 320px}
+.cta .btn{margin-left:auto;flex:none}
+@media (max-width:560px){.cta .btn{margin-left:0;width:100%;text-align:center}}
