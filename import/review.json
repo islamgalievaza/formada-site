@@ -1,0 +1,125 @@
+[
+ {
+  "why": "нет района или адреса",
+  "raw": {
+   "brand": "BeFit",
+   "branch": "BeFit PRO",
+   "address_ru": "Ташкент, ул. Бешагач 10Б, ориентир: напротив Humo Arena",
+   "district": null,
+   "phone": "+998 95 000 00 01",
+   "hours": [
+    {
+     "code": "Mo-Fr",
+     "open": "07:00",
+     "close": "23:00"
+    },
+    {
+     "code": "Sa-Su",
+     "open": "08:00",
+     "close": "22:00"
+    }
+   ],
+   "types": [
+    "gym",
+    "pool",
+    "yoga",
+    "pilates",
+    "crossfit",
+    "boxing",
+    "group"
+   ],
+   "prices": [],
+   "website": "https://befit.uz",
+   "instagram": "https://www.instagram.com/befit.uz/",
+   "source": "https://befit.uz/contacts/",
+   "confidence": "high",
+   "notes": "на сайте одновременно Чиланзарский и Шайхантахурский район"
+  }
+ },
+ {
+  "why": "нет района или адреса",
+  "raw": {
+   "brand": "Shakti",
+   "branch": "Shakti",
+   "address_ru": "Ташкент, площадь Хамида Алимджана, 11А",
+   "district": null,
+   "phone": "+998 92 098 16 16",
+   "hours": [],
+   "types": [
+    "yoga",
+    "pilates",
+    "group"
+   ],
+   "prices": [],
+   "website": null,
+   "instagram": null,
+   "source": "https://www.1fit.app/en/tashkent/studios/255-shakti",
+   "confidence": "medium",
+   "notes": "граница Мирабада и Юнусабада"
+  }
+ },
+ {
+  "why": "нет района или адреса",
+  "raw": {
+   "brand": "Chekhov Sport Clubs",
+   "branch": "Chekhov Moms & Kids",
+   "address_ru": "Ташкент, ул. Олой Бозори, 60/1",
+   "district": null,
+   "phone": "+998 90 126 77 88",
+   "hours": [
+    {
+     "code": "Mo-Fr",
+     "open": "08:00",
+     "close": "21:00"
+    },
+    {
+     "code": "Sa-Su",
+     "open": "09:00",
+     "close": "21:00"
+    }
+   ],
+   "types": [
+    "gym",
+    "group",
+    "pool"
+   ],
+   "prices": [],
+   "website": "https://chekhov.uz/clubs/moms-kids",
+   "instagram": "https://instagram.com/chekhovsportclubs",
+   "source": "https://chekhov.uz/clubs/moms-kids",
+   "confidence": "high",
+   "notes": "район не указан: граница Юнусабада и Мирабада"
+  }
+ },
+ {
+  "why": "нет района или адреса",
+  "raw": {
+   "brand": "Chekhov Sport Clubs",
+   "branch": "Chekhov Reformer",
+   "address_ru": "Ташкент, проспект Амира Темура, 28",
+   "district": null,
+   "phone": "+998 90 830 88 87",
+   "hours": [
+    {
+     "code": "Mo-Fr",
+     "open": "07:00",
+     "close": "21:00"
+    },
+    {
+     "code": "Sa-Su",
+     "open": "09:00",
+     "close": "21:00"
+    }
+   ],
+   "types": [
+    "pilates"
+   ],
+   "prices": [],
+   "website": "https://chekhov.uz/clubs/reformer",
+   "instagram": "https://instagram.com/chekhovsportclubs",
+   "source": "https://chekhov.uz/clubs/reformer",
+   "confidence": "high",
+   "notes": "район не указан"
+  }
+ }
+]

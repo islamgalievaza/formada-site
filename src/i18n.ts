@@ -1,0 +1,64 @@
+export const LANGS = ['ru', 'uz'] as const;
+export type Lang = (typeof LANGS)[number];
+export const langPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+
+export const BOT = 'uglyduck_game';
+/** Ссылка в бота с меткой страницы: видно, какая страница привела человека. */
+export const botLink = (tag: string) =>
+  `https://t.me/${BOT}?start=${('f_' + tag).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 64)}`;
+
+/** /ru/kaloriya/plov/ */
+export const href = (lang: Lang, ...parts: string[]) => '/' + [lang, ...parts.filter(Boolean)].join('/') + '/';
+
+export const fmt = (lang: Lang, n: number) => new Intl.NumberFormat('ru-RU').format(n);
+export const som = (lang: Lang, n: number) => `${fmt(lang, n)} ${lang === 'uz' ? 'soʻm' : 'сум'}`;
+
+export const CHECKED = '2026-12-03';
+
+export const t = {
+  ru: {
+    langName: 'Русский',
+    nav: { mag: 'Журнал', kcal: 'Калории блюд', calc: 'Калькулятор', gyms: 'Залы Ташкента' },
+    tagline: 'Справочник о питании и тренировках в Ташкенте',
+    coach: 'Тренер — Ugly Duck',
+    footer: 'Formada — справочник о питании и тренировках в Ташкенте. Цифры по блюдам — ориентир по типичной рецептуре, а не медицинская рекомендация.',
+    cta: {
+      dish: 'Сфоткай тарелку — Ugly Duck посчитает калории за тебя',
+      calc: 'Получить план питания под эту цифру в Telegram',
+      gym: 'Хочешь ходить в зал и не бросить? Ugly Duck напомнит и составит программу',
+      btn: 'Открыть в Telegram',
+      article: 'Ugly Duck — тренер в Telegram: считает калории по фото, ведёт тренировки и напоминает, когда ты пропал',
+    },
+    per100: 'на 100 г', kcal: 'ккал', p: 'Белки', f: 'Жиры', c: 'Углеводы', g: 'г',
+    portion: 'Порция', variant: 'Вариант', inPortion: 'в порции',
+    source: 'Источник: база блюд Ugly Duck, оценка по типичной рецептуре. Проверено',
+    related: 'Другие блюда',
+    crumbs: { home: 'Formada', kcal: 'Калории блюд', gyms: 'Залы' },
+    gymTypes: { gym: 'Тренажёрный зал', group: 'Групповые занятия', pool: 'Бассейн', yoga: 'Йога', pilates: 'Пилатес', boxing: 'Бокс', crossfit: 'Кроссфит' } as Record<string, string>,
+    priceKinds: { single: 'Разовое посещение', trial: 'Пробная тренировка', month: 'Абонемент на месяц', year: 'Абонемент на год' } as Record<string, string>,
+  },
+  uz: {
+    langName: 'Oʻzbekcha',
+    nav: { mag: 'Jurnal', kcal: 'Taomlar kaloriyasi', calc: 'Kalkulyator', gyms: 'Toshkent zallari' },
+    tagline: 'Toshkentda ovqatlanish va mashgʻulotlar haqida maʼlumotnoma',
+    coach: 'Murabbiy — Ugly Duck',
+    footer: 'Formada — Toshkentda ovqatlanish va mashgʻulotlar haqida maʼlumotnoma. Taomlar boʻyicha raqamlar odatiy retsept boʻyicha taxminiy, tibbiy tavsiya emas.',
+    cta: {
+      dish: 'Likopchani suratga ol — Ugly Duck kaloriyani oʻzi hisoblaydi',
+      calc: 'Shu raqamga mos ovqatlanish rejasini Telegramda ol',
+      gym: 'Zalga borishni tashlamaslik kerakmi? Ugly Duck eslatadi va dastur tuzadi',
+      btn: 'Telegramda ochish',
+      article: 'Ugly Duck — Telegramdagi murabbiy: suratdan kaloriyani hisoblaydi, mashgʻulotlarni yuritadi va yoʻqolib qolsangiz eslatadi',
+    },
+    per100: '100 g da', kcal: 'kkal', p: 'Oqsil', f: 'Yogʻ', c: 'Uglevod', g: 'g',
+    portion: 'Porsiya', variant: 'Turi', inPortion: 'porsiyada',
+    source: 'Manba: Ugly Duck taomlar bazasi, odatiy retsept boʻyicha baho. Tekshirilgan sana',
+    related: 'Boshqa taomlar',
+    crumbs: { home: 'Formada', kcal: 'Taomlar kaloriyasi', gyms: 'Zallar' },
+    gymTypes: { gym: 'Trenajyor zali', group: 'Guruh mashgʻulotlari', pool: 'Basseyn', yoga: 'Yoga', pilates: 'Pilates', boxing: 'Boks', crossfit: 'Krossfit' } as Record<string, string>,
+    priceKinds: { single: 'Bir martalik tashrif', trial: 'Sinov mashgʻuloti', month: 'Oylik abonement', year: 'Yillik abonement' } as Record<string, string>,
+  },
+};
+
+export const date = (lang: Lang, iso: string) =>
+  new Date(iso + 'T00:00:00').toLocaleDateString(lang === 'uz' ? 'uz-Latn-UZ' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });

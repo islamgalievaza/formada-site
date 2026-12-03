@@ -1,0 +1,45 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import { t, href, som, LANGS, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { districts, gymsIn, MIN_GYMS, type District } from '../../../data';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => districts.map((d) => ({ params: { lang, district: d.slug }, props: { d } })));
+}
+const lang = Astro.params.lang as Lang;
+const { d } = Astro.props as { d: District };
+const s = t[lang];
+const list = gymsIn(d.slug);
+const real = list.filter((g) => !g.demo);
+const noindex = real.length < MIN_GYMS;
+const name = d[lang];
+const c = lang === 'ru'
+  ? { title: `Фитнес-залы в районе ${name}, Ташкент: цены и адреса — Formada`, desc: `Тренажёрные залы и фитнес-клубы района ${name}: цены абонементов, часы работы, адреса и контакты.`, h1: `Фитнес-залы в районе ${name}`, empty: 'В этом районе мы ещё проверяем залы. Скоро здесь появятся цены и адреса.', from: 'от', month: 'в месяц' }
+  : { title: `${name} tumanidagi sport zallari, Toshkent: narxlar va manzillar — Formada`, desc: `${name} tumanidagi trenajyor zallari va fitnes klublar: abonement narxlari, ish vaqti, manzil va aloqa.`, h1: `${name} tumanidagi sport zallari`, empty: 'Bu tumandagi zallarni hali tekshiryapmiz. Tez orada narx va manzillar paydo boʻladi.', from: 'dan', month: 'oyiga' };
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name }];
+const here = href(lang, 'zallar', d.slug);
+const monthPrice = (g: (typeof list)[number]) => g.prices.find((p) => p.kind === 'month')?.amount;
+---
+<Base lang={lang} title={c.title} description={c.desc} route={`zallar/${d.slug}`} noindex={noindex} jsonld={[crumbsLd(Astro.site!, items, here)]}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{c.h1}</h1>
+  </section>
+  {list.length === 0 ? <p class="lead">{c.empty}</p> : (
+    <div class="grid">
+      {list.map((g) => (
+        <a class="card" href={href(lang, 'zal', g.slug)}>
+          <strong>{g.name[lang]}</strong>
+          <span class="s">{g.address[lang]}</span>
+          <span class="s">{g.types.map((x) => s.gymTypes[x] ?? x).join(' · ')}</span>
+          {monthPrice(g) && <span class="k">{lang === 'ru' ? `${c.from} ${som(lang, monthPrice(g)!)}` : `${som(lang, monthPrice(g)!)} ${c.from}`}</span>}
+          {monthPrice(g) && <span class="s">{c.month}</span>}
+        </a>
+      ))}
+    </div>
+  )}
+  <BotCta lang={lang} tag={`area_${d.slug}`} text={s.cta.gym} />
+</Base>

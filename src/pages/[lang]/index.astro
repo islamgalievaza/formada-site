@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import BotCta from '../../components/BotCta.astro';
+import { t, href, langPaths, type Lang } from '../../i18n';
+import { dishes, districts, gymsIn, kcalFor } from '../../data';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t[lang];
+const copy = {
+  ru: {
+    title: 'Formada — калории узбекских блюд, калькулятор и залы Ташкента',
+    desc: 'Сколько калорий в плове, самсе и лагмане, калькулятор нормы калорий и фитнес-залы Ташкента по районам.',
+    h1: 'Калории узбекских блюд, калькулятор и залы Ташкента',
+    lead: 'Считаем то, что мы едим на самом деле: плов, самсу, манты. Подбираем зал рядом с домом.',
+    dishes: 'Калории блюд', calc: 'Калькулятор калорий', calcText: 'Сколько есть в день, чтобы худеть без голода.',
+    gyms: 'Залы по районам', more: 'Все блюда',
+  },
+  uz: {
+    title: 'Formada — oʻzbek taomlari kaloriyasi, kalkulyator va Toshkent zallari',
+    desc: 'Palov, somsa va lagʻmonda qancha kaloriya bor, kunlik kaloriya kalkulyatori va Toshkent tumanlaridagi sport zallari.',
+    h1: 'Oʻzbek taomlari kaloriyasi, kalkulyator va Toshkent zallari',
+    lead: 'Biz haqiqatda yeydigan narsalarni hisoblaymiz: palov, somsa, manti. Uyingizga yaqin zalni topamiz.',
+    dishes: 'Taomlar kaloriyasi', calc: 'Kaloriya kalkulyatori', calcText: 'Ochlik qilmasdan ozish uchun kuniga qancha yeyish kerak.',
+    gyms: 'Tumanlar boʻyicha zallar', more: 'Barcha taomlar',
+  },
+}[lang];
+---
+<Base lang={lang} title={copy.title} description={copy.desc} route="">
+  <section>
+    <h1>{copy.h1}</h1>
+    <p class="lead">{copy.lead}</p>
+  </section>
+
+  <section>
+    <h2>{copy.dishes}</h2>
+    <div class="grid">
+      {dishes.map((d) => {
+        const v = d.variants[0]; const p = v.portions[0];
+        return (
+          <a class="card" href={href(lang, 'kaloriya', d.slug)}>
+            <strong>{d.name[lang]}</strong>
+            <span class="k">{kcalFor(v, p.g)} {s.kcal}</span>
+            <span class="s">{p[lang]}, {p.g} {s.g}</span>
+          </a>
+        );
+      })}
+    </div>
+    <p><a href={href(lang, 'kaloriya')}>{copy.more} →</a></p>
+  </section>
+
+  <section>
+    <h2>{copy.calc}</h2>
+    <p>{copy.calcText} <a href={href(lang, 'kalkulyator', 'kalorii')}>{copy.calc} →</a></p>
+  </section>
+
+  <section>
+    <h2>{copy.gyms}</h2>
+    <ul class="chips">
+      {districts.map((d) => <li><a href={href(lang, 'zallar', d.slug)}>{d[lang]}</a>{gymsIn(d.slug).length > 0 && ` · ${gymsIn(d.slug).length}`}</li>)}
+    </ul>
+  </section>
+
+  <BotCta lang={lang} tag="home" text={s.cta.dish} />
+</Base>

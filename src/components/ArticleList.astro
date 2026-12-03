@@ -1,0 +1,15 @@
+---
+import { href, type Lang } from '../i18n';
+import { rubricName, fmtDate, type Article } from '../articles';
+interface Props { lang: Lang; items: Article[] }
+const { lang, items } = Astro.props;
+---
+<div class="alist">
+  {items.map((a) => (
+    <a class="aitem" href={href(lang, 'zhurnal', a.data.slug)}>
+      <span class="meta">{rubricName[lang][a.data.rubric]} · {fmtDate(lang, a.data.date)}{a.data.draft && ' · черновик'}</span>
+      <strong>{a.data.title}</strong>
+      <span class="s">{a.data.description}</span>
+    </a>
+  ))}
+</div>

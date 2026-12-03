@@ -1,0 +1,107 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import { t, href, fmt, date, CHECKED, LANGS, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { dishes, kcalFor, type Dish } from '../../../data';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => dishes.map((dish) => ({ params: { lang, slug: dish.slug }, props: { dish } })));
+}
+const lang = Astro.params.lang as Lang;
+const { dish } = Astro.props as { dish: Dish };
+const s = t[lang];
+const v0 = dish.variants[0];
+const p0 = v0.portions[0];
+const k0 = kcalFor(v0, p0.g);
+const name = dish.name[lang];
+const nameLow = lang === 'ru' ? dish.gen : name;
+
+const copy = lang === 'ru'
+  ? {
+      title: `Калорийность ${nameLow}: сколько калорий в порции и в 100 г — Formada`,
+      desc: `В 100 г ${nameLow} около ${v0.kcal} ккал, в порции ${p0.g} г — около ${k0} ккал. Белки, жиры, углеводы и варианты приготовления.`,
+      h1: `Калорийность ${nameLow}`,
+      answer: `В 100 г ${nameLow} около <b>${v0.kcal} ккал</b>. ${p0.ru[0].toUpperCase() + p0.ru.slice(1)}, ${p0.g} г — около <b>${fmt(lang, k0)} ккал</b>.`,
+      q1: `Сколько калорий в одной порции ${nameLow}?`,
+      a1: dish.variants.map((v) => v.portions.map((p) => `${v.label.ru.toLowerCase()}, ${p.ru} (${p.g} г) — около ${kcalFor(v, p.g)} ккал`).join('; ')).join('; ') + '.',
+      q2: `Можно ли есть ${dish.name.ru.toLowerCase()} на похудении?`,
+      a2: `Можно, если блюдо помещается в дневную норму калорий. Посчитайте свою норму в калькуляторе и сравните с порцией: ${k0} ккал — это примерно ${Math.round((k0 / 1800) * 100)}% от нормы 1800 ккал.`,
+      macros: 'Белки, жиры и углеводы',
+    }
+  : {
+      title: `${name} kaloriyasi: bir porsiya va 100 g da qancha kaloriya — Formada`,
+      desc: `100 g ${name.toLowerCase()}da taxminan ${v0.kcal} kkal, ${p0.g} g porsiyada taxminan ${k0} kkal. Oqsil, yogʻ, uglevod va tayyorlash turlari.`,
+      h1: `${name} kaloriyasi`,
+      answer: `100 g ${name.toLowerCase()}da taxminan <b>${v0.kcal} kkal</b> bor. ${p0.uz[0].toUpperCase() + p0.uz.slice(1)}, ${p0.g} g — taxminan <b>${fmt(lang, k0)} kkal</b>.`,
+      q1: `Bir porsiya ${name.toLowerCase()}da qancha kaloriya bor?`,
+      a1: dish.variants.map((v) => v.portions.map((p) => `${v.label.uz.toLowerCase()}, ${p.uz} (${p.g} g) — taxminan ${kcalFor(v, p.g)} kkal`).join('; ')).join('; ') + '.',
+      q2: `Ozish paytida ${name.toLowerCase()} yesa boʻladimi?`,
+      a2: `Boʻladi, agar taom kunlik kaloriya meʼyoriga sigʻsa. Kalkulyatorda oʻz meʼyoringizni hisoblang va porsiya bilan solishtiring: ${k0} kkal — 1800 kkal meʼyorining taxminan ${Math.round((k0 / 1800) * 100)}%.`,
+      macros: 'Oqsil, yogʻ va uglevod',
+    };
+
+const items = [
+  { name: s.crumbs.home, url: href(lang) },
+  { name: s.crumbs.kcal, url: href(lang, 'kaloriya') },
+  { name },
+];
+const here = href(lang, 'kaloriya', dish.slug);
+const faqLd = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: [[copy.q1, copy.a1], [copy.q2, copy.a2]].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+const related = dishes.filter((d) => d.slug !== dish.slug).slice(0, 6);
+---
+<Base lang={lang} title={copy.title} description={copy.desc} route={`kaloriya/${dish.slug}`} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{copy.h1}</h1>
+    <p class="answer" set:html={copy.answer} />
+  </section>
+
+  <section>
+    <h2>{copy.macros}</h2>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>{s.variant}</th><th class="n">{s.kcal} {s.per100}</th><th class="n">{s.p}</th><th class="n">{s.f}</th><th class="n">{s.c}</th></tr></thead>
+        <tbody>
+          {dish.variants.map((v) => (
+            <tr><td>{v.label[lang]}</td><td class="n"><b>{v.kcal}</b></td><td class="n">{v.p} {s.g}</td><td class="n">{v.f} {s.g}</td><td class="n">{v.c} {s.g}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>{s.portion}</th><th class="n">{s.g}</th><th class="n">{s.kcal}</th><th class="n">{s.p}</th></tr></thead>
+        <tbody>
+          {dish.variants.flatMap((v) => v.portions.map((p) => (
+            <tr>
+              <td>{p[lang]}{dish.variants.length > 1 && <span class="note"> · {v.label[lang]}</span>}</td>
+              <td class="n">{p.g}</td>
+              <td class="n"><b>{kcalFor(v, p.g)}</b></td>
+              <td class="n">{Math.round((v.p * p.g) / 100)} {s.g}</td>
+            </tr>
+          )))}
+        </tbody>
+      </table>
+    </div>
+    {dish.note && <p>{dish.note[lang]}</p>}
+  </section>
+
+  <BotCta lang={lang} tag={`dish_${dish.slug}`} text={s.cta.dish} />
+
+  <section class="faq">
+    <h3>{copy.q1}</h3><p>{copy.a1}</p>
+    <h3>{copy.q2}</h3><p>{copy.a2} <a href={href(lang, 'kalkulyator', 'kalorii')}>{s.nav.calc} →</a></p>
+  </section>
+
+  <section>
+    <h2>{s.related}</h2>
+    <ul class="chips">{related.map((d) => <li><a href={href(lang, 'kaloriya', d.slug)}>{d.name[lang]}</a></li>)}</ul>
+  </section>
+
+  <p class="note">{s.source} {date(lang, CHECKED)}.</p>
+</Base>

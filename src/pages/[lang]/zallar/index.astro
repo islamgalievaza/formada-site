@@ -1,0 +1,32 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { t, href, langPaths, type Lang } from '../../../i18n';
+import { districts, gymsIn, MIN_GYMS } from '../../../data';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t[lang];
+const live = districts.filter((d) => gymsIn(d.slug).filter((g) => !g.demo).length >= MIN_GYMS);
+const c = {
+  ru: { title: 'Фитнес-залы Ташкента по районам: цены и адреса — Formada', desc: 'Тренажёрные залы и фитнес-клубы Ташкента по районам: цены абонементов, часы работы, адреса.', h1: 'Фитнес-залы Ташкента по районам', lead: 'Выберите район: покажем залы рядом, цены абонементов и часы работы.', soon: 'Каталог наполняется: мы проверяем каждый зал по официальному сайту или напрямую у клуба.', gyms: 'залов' },
+  uz: { title: 'Toshkent sport zallari tumanlar boʻyicha: narxlar va manzillar — Formada', desc: 'Toshkent tumanlaridagi trenajyor zallari va fitnes klublar: abonement narxlari, ish vaqti, manzillar.', h1: 'Toshkent sport zallari tumanlar boʻyicha', lead: 'Tumanni tanlang: yaqin zallar, abonement narxlari va ish vaqtini koʻrsatamiz.', soon: 'Katalog toʻldirilmoqda: har bir zalni rasmiy sayt yoki klubning oʻzi orqali tekshiramiz.', gyms: 'ta zal' },
+}[lang];
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms }];
+---
+<Base lang={lang} title={c.title} description={c.desc} route="zallar" noindex={live.length === 0}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.lead}</p>
+  </section>
+  <div class="grid">
+    {districts.map((d) => (
+      <a class="card" href={href(lang, 'zallar', d.slug)}>
+        <strong>{d[lang]}</strong>
+        <span class="s">{gymsIn(d.slug).length} {c.gyms}</span>
+      </a>
+    ))}
+  </div>
+  {live.length === 0 && <p class="note">{c.soon}</p>}
+</Base>

@@ -1,0 +1,50 @@
+// Formada: статический сайт. Каждая страница собирается в готовый HTML.
+import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
+import fs from 'node:fs';
+
+const read = (f) => JSON.parse(fs.readFileSync(new URL(`./src/data/${f}`, import.meta.url), 'utf8'));
+const gyms = read('gyms.json').filter((g) => !g.demo);
+const districts = read('districts.json');
+export const MIN_GYMS = 3; // страница района индексируется, только если в ней 3+ зала
+const liveDistricts = new Set(
+  districts.filter((d) => gyms.filter((g) => g.district === d.slug).length >= MIN_GYMS).map((d) => d.slug)
+);
+
+// Опубликованные статьи: язык → рубрика → число. Пустые разделы не идут в sitemap.
+const RUB = { novosti: 'news', 'menyu-nedeli': 'menu', 'inzhener-razbiraet': 'engineer', istorii: 'story', zamery: 'compare' };
+const pub = { ru: {}, uz: {} };
+for (const l of ['ru', 'uz']) {
+  const dir = new URL(`./src/content/articles/${l}/`, import.meta.url);
+  if (!fs.existsSync(dir)) continue;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md'))) {
+    const fm = fs.readFileSync(new URL(f, dir), 'utf8');
+    if (/^draft:\s*true/m.test(fm)) continue;
+    const r = (fm.match(/^rubric:\s*(\w+)/m) || [])[1];
+    pub[l][r] = (pub[l][r] || 0) + 1;
+  }
+}
+const pubCount = (l) => Object.values(pub[l]).reduce((a, b) => a + b, 0);
+
+export default defineConfig({
+  site: 'https://formada.uz',
+  trailingSlash: 'always',
+  build: { inlineStylesheets: 'always' },
+  integrations: [
+    sitemap({
+      i18n: { defaultLocale: 'ru', locales: { ru: 'ru', uz: 'uz-Latn' } },
+      filter: (page) => {
+        const p = new URL(page).pathname;
+        if (p === '/' || p.includes('/404')) return false;
+        const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
+        if (d) return liveDistricts.has(d[2]);
+        if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;
+        const j = p.match(/^\/(ru|uz)\/zhurnal\/$/);
+        if (j) return pubCount(j[1]) > 0;
+        const r = p.match(/^\/(ru|uz)\/rubrika\/([^/]+)\/$/);
+        if (r) return (pub[r[1]][RUB[r[2]]] || 0) >= 3;
+        return true;
+      },
+    }),
+  ],
+});

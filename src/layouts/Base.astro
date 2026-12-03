@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+import { t, href, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** путь без языка, например "kaloriya/plov" */
+  route: string;
+  noindex?: boolean;
+  jsonld?: object[];
+  /** на каких языках есть эта страница (по умолчанию на обоих) */
+  alts?: Lang[];
+}
+const { lang, title, description, route, noindex = false, jsonld = [], alts = ['ru', 'uz'] } = Astro.props;
+const parts = route.split('/').filter(Boolean);
+const abs = (l: Lang) => new URL(href(l, ...parts), Astro.site).href;
+const other: Lang = lang === 'ru' ? 'uz' : 'ru';
+const s = t[lang];
+---
+<!doctype html>
+<html lang={lang === 'uz' ? 'uz-Latn' : 'ru'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex ? (
+      <meta name="robots" content="noindex, follow" />
+    ) : (
+      <>
+        <link rel="canonical" href={abs(lang)} />
+        {alts.length > 1 && <>
+          <link rel="alternate" hreflang="ru" href={abs('ru')} />
+          <link rel="alternate" hreflang="uz-Latn" href={abs('uz')} />
+          <link rel="alternate" hreflang="x-default" href={abs('ru')} />
+        </>}
+      </>
+    )}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Formada" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={abs(lang)} />
+    <meta property="og:locale" content={lang === 'uz' ? 'uz_UZ' : 'ru_RU'} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Unbounded:wght@600;700&display=swap" />
+    {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+  </head>
+  <body>
+    <header class="top">
+      <div class="in">
+        <a class="logo" href={href(lang)}>Formada</a>
+        <nav aria-label={s.tagline}>
+          <a href={href(lang, 'zhurnal')}>{s.nav.mag}</a>
+          <a href={href(lang, 'kaloriya')}>{s.nav.kcal}</a>
+          <a href={href(lang, 'kalkulyator', 'kalorii')}>{s.nav.calc}</a>
+          <a href={href(lang, 'zallar')}>{s.nav.gyms}</a>
+        </nav>
+        <a class="lang" href={alts.includes(other) ? href(other, ...parts) : href(other, 'zhurnal')} hreflang={other === 'uz' ? 'uz-Latn' : 'ru'} lang={other}>{t[other].langName}</a>
+      </div>
+    </header>
+    <main class="in">
+      <slot />
+    </main>
+    <footer>
+      <div class="in">
+        <span>{s.footer}</span>
+        <span>{s.coach} · <a href="https://t.me/uglyduck_game">@uglyduck_game</a></span>
+      </div>
+    </footer>
+  </body>
+</html>

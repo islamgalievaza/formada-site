@@ -1,0 +1,24 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ArticleList from '../../../components/ArticleList.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { t, href, LANGS, type Lang } from '../../../i18n';
+import { articles, RUBRICS, rubricName, rubricSlug } from '../../../articles';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => RUBRICS.map((r) => ({ params: { lang, rubric: rubricSlug[r] }, props: { r } })));
+}
+const lang = Astro.params.lang as Lang;
+const { r } = Astro.props as { r: string };
+const items = (await articles(lang)).filter((a) => a.data.rubric === r);
+const name = rubricName[lang][r];
+const s = t[lang];
+const items2 = [{ name: s.crumbs.home, url: href(lang) }, { name: s.nav.mag, url: href(lang, 'zhurnal') }, { name }];
+---
+<Base lang={lang} title={`${name} — Formada`} description={`${name}: ${lang === 'ru' ? 'материалы журнала Formada' : 'Formada jurnali materiallari'}`} route={`rubrika/${rubricSlug[r]}`} noindex={items.filter((a) => !a.data.draft).length < 3}>
+  <section>
+    <Crumbs items={items2} />
+    <h1>{name}</h1>
+  </section>
+  <ArticleList lang={lang} items={items} />
+</Base>

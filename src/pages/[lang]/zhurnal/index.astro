@@ -1,0 +1,22 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ArticleList from '../../../components/ArticleList.astro';
+import { t, href, langPaths, type Lang } from '../../../i18n';
+import { articles, RUBRICS, rubricName, rubricSlug } from '../../../articles';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const items = await articles(lang);
+const c = {
+  ru: { title: 'Журнал Formada: питание, тренировки и здоровье в Узбекистане', desc: 'Новости, меню недели с ценами, разборы фитнес-индустрии и истории людей, которые худеют в Ташкенте.', h1: 'Журнал', lead: 'Новости, меню недели с реальными ценами, разборы и истории людей. Всё про Ташкент и нашу еду.', empty: 'Первые материалы скоро.' },
+  uz: { title: 'Formada jurnali: Oʻzbekistonda ovqatlanish, mashgʻulot va salomatlik', desc: 'Yangiliklar, narxlari bilan hafta menyusi, fitnes sohasi tahlili va Toshkentda ozayotgan odamlar hikoyalari.', h1: 'Jurnal', lead: 'Yangiliklar, haqiqiy narxlar bilan hafta menyusi, tahlillar va odamlar hikoyalari.', empty: 'Birinchi materiallar tez orada.' },
+}[lang];
+---
+<Base lang={lang} title={c.title} description={c.desc} route="zhurnal" noindex={items.length === 0}>
+  <section>
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.lead}</p>
+    <ul class="chips">{RUBRICS.map((r) => <li><a href={href(lang, 'rubrika', rubricSlug[r])}>{rubricName[lang][r]}</a></li>)}</ul>
+  </section>
+  {items.length ? <ArticleList lang={lang} items={items} /> : <p>{c.empty}</p>}
+</Base>

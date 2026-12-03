@@ -1,0 +1,9 @@
+---
+import { t, botLink, type Lang } from '../i18n';
+interface Props { lang: Lang; tag: string; text: string }
+const { lang, tag, text } = Astro.props;
+---
+<aside class="cta">
+  <p>{text}</p>
+  <a class="btn" href={botLink(tag)} rel="noopener">{t[lang].cta.btn}</a>
+</aside>

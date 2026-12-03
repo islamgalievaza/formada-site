@@ -1,0 +1,101 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import { t, href, langPaths, botLink, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t[lang];
+const c = {
+  ru: {
+    title: 'Калькулятор калорий для похудения: норма в день — Formada',
+    desc: 'Посчитайте, сколько калорий нужно в день, чтобы держать вес или худеть. Формула Миффлина — Сан Жеора, учёт активности, норма белка.',
+    h1: 'Калькулятор калорий: сколько нужно в день',
+    lead: 'Введите пол, возраст, рост, вес и активность. Калькулятор покажет, сколько калорий держит ваш вес и сколько есть, чтобы спокойно худеть.',
+    sex: 'Пол', m: 'Мужчина', w: 'Женщина', age: 'Возраст, лет', height: 'Рост, см', weight: 'Вес, кг', act: 'Активность',
+    acts: ['Сидячая работа, без спорта', 'Спорт 1–3 раза в неделю', 'Спорт 3–5 раз в неделю', 'Тяжёлые тренировки почти каждый день'],
+    keep: 'Держать вес', lose: 'Худеть', protein: 'Белок в день', perDay: 'ккал в день', g: 'г',
+    plovNote: (n: string) => `Это примерно ${n} порции домашнего плова.`,
+    how: 'Как считаем',
+    howText: 'Базовый обмен — по формуле Миффлина — Сан Жеора: для мужчин 10 × вес + 6,25 × рост − 5 × возраст + 5, для женщин то же минус 161. Умножаем на коэффициент активности от 1,2 до 1,725. Для похудения берём дефицит 15%, но не ниже 1500 ккал для мужчин и 1200 ккал для женщин. Белок — 1,6 г на килограмм веса.',
+    warn: 'Это ориентир для здоровых взрослых. При болезнях, беременности и в подростковом возрасте норму подбирает врач.',
+    crumb: 'Калькулятор калорий',
+  },
+  uz: {
+    title: 'Ozish uchun kaloriya kalkulyatori: kunlik meʼyor — Formada',
+    desc: 'Vaznni saqlash yoki ozish uchun kuniga qancha kaloriya kerakligini hisoblang. Mifflin — San Jeor formulasi, faollik va oqsil meʼyori.',
+    h1: 'Kaloriya kalkulyatori: kuniga qancha kerak',
+    lead: 'Jinsingiz, yoshingiz, boʻyingiz, vazningiz va faolligingizni kiriting. Kalkulyator vaznni saqlash va xotirjam ozish uchun qancha yeyish kerakligini koʻrsatadi.',
+    sex: 'Jinsi', m: 'Erkak', w: 'Ayol', age: 'Yosh', height: 'Boʻy, sm', weight: 'Vazn, kg', act: 'Faollik',
+    acts: ['Oʻtirib ishlash, sportsiz', 'Haftasiga 1–3 marta sport', 'Haftasiga 3–5 marta sport', 'Deyarli har kuni ogʻir mashgʻulot'],
+    keep: 'Vaznni saqlash', lose: 'Ozish', protein: 'Kunlik oqsil', perDay: 'kkal kuniga', g: 'g',
+    plovNote: (n: string) => `Bu taxminan ${n} porsiya uy palovi.`,
+    how: 'Qanday hisoblaymiz',
+    howText: 'Asosiy almashinuv Mifflin — San Jeor formulasi boʻyicha: erkaklar uchun 10 × vazn + 6,25 × boʻy − 5 × yosh + 5, ayollar uchun xuddi shu minus 161. Natija faollik koeffitsiyentiga (1,2 dan 1,725 gacha) koʻpaytiriladi. Ozish uchun 15% kamomad olinadi, lekin erkaklar uchun 1500 kkal va ayollar uchun 1200 kkal dan kam emas. Oqsil — har kilogramm vaznga 1,6 g.',
+    warn: 'Bu sogʻlom kattalar uchun taxminiy hisob. Kasallik, homiladorlik va oʻsmirlik davrida meʼyorni shifokor belgilaydi.',
+    crumb: 'Kaloriya kalkulyatori',
+  },
+}[lang];
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: c.crumb }];
+const here = href(lang, 'kalkulyator', 'kalorii');
+const appLd = {
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: c.crumb, applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any', inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru', offers: { '@type': 'Offer', price: '0', priceCurrency: 'UZS' },
+};
+const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g: c.g, plov: c.plovNote('{n}'), locale: 'ru-RU' };
+---
+<Base lang={lang} title={c.title} description={c.desc} route="kalkulyator/kalorii" jsonld={[crumbsLd(Astro.site!, items, here), appLd]}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.lead}</p>
+  </section>
+
+  <form class="calc" id="calc">
+    <label for="sex">{c.sex}<select id="sex"><option value="m">{c.m}</option><option value="w">{c.w}</option></select></label>
+    <label for="age">{c.age}<input id="age" type="number" inputmode="numeric" min="16" max="90" value="30" /></label>
+    <label for="height">{c.height}<input id="height" type="number" inputmode="numeric" min="120" max="230" value="175" /></label>
+    <label for="weight">{c.weight}<input id="weight" type="number" inputmode="decimal" min="35" max="250" value="85" /></label>
+    <label for="act">{c.act}<select id="act">
+      <option value="1.2">{c.acts[0]}</option><option value="1.375" selected>{c.acts[1]}</option>
+      <option value="1.55">{c.acts[2]}</option><option value="1.725">{c.acts[3]}</option>
+    </select></label>
+  </form>
+
+  <div class="res" id="res" aria-live="polite">
+    <div class="card"><span class="s">{c.keep}</span><span class="k" id="r-keep">2 470</span><span class="s">{c.perDay}</span></div>
+    <div class="card"><span class="s">{c.lose}</span><span class="k" id="r-lose">2 100</span><span class="s" id="r-plov">{c.perDay}</span></div>
+    <div class="card"><span class="s">{c.protein}</span><span class="k" id="r-prot">136 {c.g}</span><span class="s">1,6 {c.g}/kg</span></div>
+  </div>
+
+  <BotCta lang={lang} tag="calc_kcal" text={s.cta.calc} />
+
+  <section>
+    <h2>{c.how}</h2>
+    <p>{c.howText}</p>
+    <p class="note">{c.warn}</p>
+    <p><a href={href(lang, 'kaloriya')}>{s.nav.kcal} →</a></p>
+  </section>
+
+  <script define:vars={{ ui }}>
+    const $ = (id) => document.getElementById(id);
+    const nf = new Intl.NumberFormat(ui.locale);
+    function run() {
+      const sex = $('sex').value, age = +$('age').value, h = +$('height').value, w = +$('weight').value, act = +$('act').value;
+      if (!age || !h || !w) return;
+      const bmr = 10 * w + 6.25 * h - 5 * age + (sex === 'm' ? 5 : -161);
+      const keep = Math.round((bmr * act) / 10) * 10;
+      const floor = sex === 'm' ? 1500 : 1200;
+      const lose = Math.max(floor, Math.round((keep * 0.85) / 10) * 10);
+      $('r-keep').textContent = nf.format(keep);
+      $('r-lose').textContent = nf.format(lose);
+      $('r-prot').textContent = nf.format(Math.round(w * 1.6)) + ' ' + ui.g;
+      $('r-plov').textContent = ui.plov.replace('{n}', (lose / 700).toFixed(1).replace('.', ','));
+    }
+    $('calc').addEventListener('input', run);
+    $('calc').addEventListener('submit', (e) => e.preventDefault());
+    run();
+  </script>
+</Base>

@@ -1,0 +1,51 @@
+---
+import { render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import ArticleList from '../../../components/ArticleList.astro';
+import { t, href, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { articles, rubricName, rubricSlug, fmtDate, type Article } from '../../../articles';
+
+export async function getStaticPaths() {
+  const all = await articles();
+  return all.map((a) => ({ params: { lang: a.data.lang, slug: a.data.slug }, props: { a, alts: all.filter((x) => x.data.slug === a.data.slug).map((x) => x.data.lang) } }));
+}
+const lang = Astro.params.lang as Lang;
+const { a, alts } = Astro.props as { a: Article; alts: Lang[] };
+const { Content } = await render(a);
+const s = t[lang];
+const d = a.data;
+const here = href(lang, 'zhurnal', d.slug);
+const crumbs = [{ name: s.crumbs.home, url: href(lang) }, { name: s.nav.mag, url: href(lang, 'zhurnal') }, { name: rubricName[lang][d.rubric], url: href(lang, 'rubrika', rubricSlug[d.rubric]) }, { name: d.title }];
+const ld = {
+  '@context': 'https://schema.org', '@type': d.rubric === 'news' ? 'NewsArticle' : 'Article',
+  headline: d.title, description: d.description, inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru',
+  datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
+  author: { '@type': 'Person', name: d.author }, publisher: { '@type': 'Organization', name: 'Formada', url: new URL('/', Astro.site).href },
+  mainEntityOfPage: new URL(here, Astro.site).href,
+};
+const related = (await articles(lang)).filter((x) => x.data.slug !== d.slug).slice(0, 3);
+const L = lang === 'ru' ? { by: 'Автор', rev: 'Проверил', src: 'Источники', more: 'Ещё в журнале', upd: 'обновлено', draft: 'Черновик. На сайт не попадёт, пока не одобришь.' } : { by: 'Muallif', rev: 'Tekshirdi', src: 'Manbalar', more: 'Jurnalda yana', upd: 'yangilangan', draft: 'Qoralama.' };
+---
+<Base lang={lang} title={`${d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
+  {d.draft && <p class="demo">{L.draft}</p>}
+  <article class="article">
+    <header>
+      <Crumbs items={crumbs} />
+      <h1>{d.title}</h1>
+      <p class="lead">{d.description}</p>
+      <p class="byline">{L.by}: {d.author} · {fmtDate(lang, d.date)}{d.updated && ` · ${L.upd} ${fmtDate(lang, d.updated)}`}{d.reviewedBy && ` · ${L.rev}: ${d.reviewedBy}`}</p>
+    </header>
+    <div class="prose"><Content /></div>
+  </article>
+  <BotCta lang={lang} tag={d.botTag ?? `art_${d.slug}`} text={d.cta ?? s.cta.article} />
+  {d.sources.length > 0 && (
+    <section class="sources">
+      <h2>{L.src}</h2>
+      <ol>{d.sources.map((x) => <li><a href={x.url} rel="nofollow noopener">{x.title}</a></li>)}</ol>
+    </section>
+  )}
+  {related.length > 0 && <section><h2>{L.more}</h2><ArticleList lang={lang} items={related} /></section>}
+</Base>

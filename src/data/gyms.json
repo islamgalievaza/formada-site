@@ -1,0 +1,1244 @@
+[
+ {
+  "slug": "demo-zal-chilonzor",
+  "demo": true,
+  "brand": "Демо-зал",
+  "name": {
+   "ru": "Демо-зал на Чиланзаре",
+   "uz": "Chilonzordagi demo-zal"
+  },
+  "district": "chilonzor",
+  "types": [
+   "gym",
+   "group"
+  ],
+  "address": {
+   "ru": "Ташкент, Чиланзар, пример адреса",
+   "uz": "Toshkent, Chilonzor, manzil namunasi"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "phone": "+998 00 000 00 00",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000
+   },
+   {
+    "kind": "month",
+    "amount": 450000
+   }
+  ],
+  "source": {
+   "url": null,
+   "checked": "2026-12-03"
+  }
+ },
+ {
+  "slug": "chekhov-farhad",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Farhad",
+   "uz": "Chekhov Farhad"
+  },
+  "district": "chilonzor",
+  "types": [
+   "group",
+   "gym",
+   "pool"
+  ],
+  "address": {
+   "ru": "Ташкент, Чиланзарский район, Малая кольцевая дорога, 25, ТЦ Scopus Mall",
+   "uz": "Ташкент, Чиланзарский район, Малая кольцевая дорога, 25, ТЦ Scopus Mall"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 90 915 99 55",
+  "bookingUrl": "https://chekhov.uz/clubs/farhad",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/farhad",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "chekhov-gagarin",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Gagarin",
+   "uz": "Chekhov Gagarin"
+  },
+  "district": "chilonzor",
+  "types": [
+   "group",
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, улица Чиланзар, 55",
+   "uz": "Ташкент, улица Чиланзар, 55"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 90 916 99 55",
+  "bookingUrl": "https://chekhov.uz/clubs/gagarin",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/gagarin",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "nika-sport-integro",
+  "brand": "Nika Sport",
+  "name": {
+   "ru": "Nika Sport Integro",
+   "uz": "Nika Sport Integro"
+  },
+  "district": "chilonzor",
+  "types": [
+   "group",
+   "gym",
+   "pilates",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, Чиланзарский р-н, пр. Бунёдкор, 52, ТЦ Integro, 2 этаж",
+   "uz": "Ташкент, Чиланзарский р-н, пр. Бунёдкор, 52, ТЦ Integro, 2 этаж"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
+  "phone": "+998 71 276 60 72",
+  "bookingUrl": "https://nikasport.uz",
+  "instagram": "https://www.instagram.com/club_nikasport",
+  "prices": [],
+  "source": {
+   "url": "https://nikasport.uz",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "chekhov-fidokor",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Fidokor",
+   "uz": "Chekhov Fidokor"
+  },
+  "district": "mirobod",
+  "types": [
+   "group",
+   "gym",
+   "pool"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирабадский район, ул. Фидокор, 40/1",
+   "uz": "Ташкент, Мирабадский район, ул. Фидокор, 40/1"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 90 929 20 00",
+  "bookingUrl": "https://chekhov.uz/clubs/chekhov",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/chekhov",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "chekhov-light",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Light",
+   "uz": "Chekhov Light"
+  },
+  "district": "mirobod",
+  "types": [
+   "group",
+   "gym",
+   "pilates",
+   "pool"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирабадский район, ул. Тараса Шевченко, 28",
+   "uz": "Ташкент, Мирабадский район, ул. Тараса Шевченко, 28"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 90 929 20 22",
+  "bookingUrl": "https://chekhov.uz/clubs/light",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/light",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "ozone-nukus",
+  "brand": "Ozone Fitness Club",
+  "name": {
+   "ru": "Ozone Нукус",
+   "uz": "Ozone Нукус"
+  },
+  "district": "mirobod",
+  "types": [
+   "boxing",
+   "group",
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, улица Нукус, 83А, 2 этаж",
+   "uz": "Ташкент, улица Нукус, 83А, 2 этаж"
+  },
+  "hours": [],
+  "phone": "+998 91 164 04 40",
+  "bookingUrl": "https://quick.ozone.uz/",
+  "instagram": "https://www.instagram.com/ozonefc.uz",
+  "prices": [],
+  "source": {
+   "url": "https://quick.ozone.uz/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "befit-box",
+  "brand": "BeFit",
+  "name": {
+   "ru": "BeFit BOX",
+   "uz": "BeFit BOX"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "boxing",
+   "crossfit",
+   "group"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирзо-Улугбекский р-н, ул. Осиё 1Б, ориентир: ЖК Новомосковская",
+   "uz": "Ташкент, Мирзо-Улугбекский р-н, ул. Осиё 1Б, ориентир: ЖК Новомосковская"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 93 501 44 00",
+  "bookingUrl": "https://befit.uz",
+  "instagram": "https://www.instagram.com/befitbox.uz/",
+  "prices": [],
+  "source": {
+   "url": "https://befit.uz/contacts/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "befit-eco",
+  "brand": "BeFit",
+  "name": {
+   "ru": "BeFit ECO",
+   "uz": "BeFit ECO"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "group",
+   "pilates"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирзо-Улугбекский р-н, Ц-1, Центральный Экопарк",
+   "uz": "Ташкент, Мирзо-Улугбекский р-н, Ц-1, Центральный Экопарк"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 99 205 00 33",
+  "bookingUrl": "https://befit.uz",
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://befit.uz/contacts/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "befit-one",
+  "brand": "BeFit",
+  "name": {
+   "ru": "BeFit ONE",
+   "uz": "BeFit ONE"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "boxing",
+   "group",
+   "gym",
+   "pilates",
+   "pool",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирзо-Улугбекский р-н, ул. Осиё 1Б, ориентир: ЖК Новомосковская",
+   "uz": "Ташкент, Мирзо-Улугбекский р-н, ул. Осиё 1Б, ориентир: ЖК Новомосковская"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 94 660 22 00",
+  "bookingUrl": "https://befit.uz/befit-one/",
+  "instagram": "https://www.instagram.com/befit.uz/",
+  "prices": [],
+  "source": {
+   "url": "https://befit.uz/contacts/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "chekhov-salom",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Salom",
+   "uz": "Chekhov Salom"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "group",
+   "gym",
+   "pilates"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирзо-Улугбекский район, ул. Буюк Ипак Йули, 158А",
+   "uz": "Ташкент, Мирзо-Улугбекский район, ул. Буюк Ипак Йули, 158А"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 90 054 77 88",
+  "bookingUrl": "https://chekhov.uz/clubs/salom",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/salom",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "chekhov-underground",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Underground",
+   "uz": "Chekhov Underground"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "group",
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирзо-Улугбекский район, ул. Сайрам, 1А",
+   "uz": "Ташкент, Мирзо-Улугбекский район, ул. Сайрам, 1А"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 91 009 77 88",
+  "bookingUrl": "https://chekhov.uz/clubs/underground",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/underground",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "nika-sport-chimgan",
+  "brand": "Nika Sport",
+  "name": {
+   "ru": "Nika Sport Chimgan",
+   "uz": "Nika Sport Chimgan"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "group",
+   "gym",
+   "pilates",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирзо-Улугбекский р-н, ул. Феруза, 6а, 2 этаж",
+   "uz": "Ташкент, Мирзо-Улугбекский р-н, ул. Феруза, 6а, 2 этаж"
+  },
+  "hours": [
+   {
+    "code": "Mo,We,Fr",
+    "days": {
+     "ru": "Пн, Ср, Пт",
+     "uz": "Du, Ch, Ju"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Tu,Th,Sa",
+    "days": {
+     "ru": "Вт, Чт, Сб",
+     "uz": "Se, Pa, Sha"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "phone": "+998 77 263 52 03",
+  "bookingUrl": "https://nikasport.uz",
+  "instagram": "https://www.instagram.com/club_nikasport",
+  "prices": [],
+  "source": {
+   "url": "https://nikasport.uz",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "ozone-darhan",
+  "brand": "Ozone Fitness Club",
+  "name": {
+   "ru": "Ozone Дархан",
+   "uz": "Ozone Дархан"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "boxing",
+   "group",
+   "gym",
+   "pilates",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, проспект Мустакиллик, 88А, БЦ Дархан, 2 этаж",
+   "uz": "Ташкент, проспект Мустакиллик, 88А, БЦ Дархан, 2 этаж"
+  },
+  "hours": [],
+  "phone": "+998 91 164 04 48",
+  "bookingUrl": "https://quick.ozone.uz/",
+  "instagram": "https://www.instagram.com/ozonefc.uz",
+  "prices": [],
+  "source": {
+   "url": "https://quick.ozone.uz/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "ozone-parkent",
+  "brand": "Ozone Fitness Club",
+  "name": {
+   "ru": "Ozone Паркент",
+   "uz": "Ozone Паркент"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, пересечение улиц Паркент и Олтинтепа, здание Korzinka, 3 этаж",
+   "uz": "Ташкент, пересечение улиц Паркент и Олтинтепа, здание Korzinka, 3 этаж"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ],
+  "phone": "+998 91 164 04 43",
+  "bookingUrl": "https://quick.ozone.uz/",
+  "instagram": "https://www.instagram.com/ozonefc.uz",
+  "prices": [],
+  "source": {
+   "url": "https://ozonefc-newport.uz/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "top-gym-parkent",
+  "brand": "Top Gym",
+  "name": {
+   "ru": "Top Gym Паркент",
+   "uz": "Top Gym Паркент"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, улица Паркент, 131А",
+   "uz": "Ташкент, улица Паркент, 131А"
+  },
+  "hours": [],
+  "phone": "+998 71 269 30 51",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://1fit.app/en/tashkent/studios/1901-top-gym",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "top-gym-ttz",
+  "brand": "Top Gym",
+  "name": {
+   "ru": "Top Gym ТТЗ",
+   "uz": "Top Gym ТТЗ"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Мирзо-Улугбекский район, ТТЗ-4, дом 4",
+   "uz": "Ташкент, Мирзо-Улугбекский район, ТТЗ-4, дом 4"
+  },
+  "hours": [],
+  "phone": "+998 94 017 88 88",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://1fit.app/en/tashkent/studios/2507-top-gym-ttz",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "chekhov-sagban",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Sagban",
+   "uz": "Chekhov Sagban"
+  },
+  "district": "olmazor",
+  "types": [
+   "group",
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, улица Тариха, 79",
+   "uz": "Ташкент, улица Тариха, 79"
+  },
+  "hours": [],
+  "phone": "+998 71 203 09 09",
+  "bookingUrl": "https://chekhov.uz/clubs/sagban",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/sagban",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "befit-sky",
+  "brand": "BeFit",
+  "name": {
+   "ru": "BeFit SKY",
+   "uz": "BeFit SKY"
+  },
+  "district": "shayxontohur",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Шайхантахурский р-н, ул. Олмазор, 2А, ориентир: Tashkent City Mall",
+   "uz": "Ташкент, Шайхантахурский р-н, ул. Олмазор, 2А, ориентир: Tashkent City Mall"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 95 000 00 00",
+  "bookingUrl": "https://befit.uz",
+  "instagram": "https://www.instagram.com/befit.uz/",
+  "prices": [],
+  "source": {
+   "url": "https://befit.uz/contacts/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "chekhov-anhor",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Anhor",
+   "uz": "Chekhov Anhor"
+  },
+  "district": "shayxontohur",
+  "types": [
+   "group",
+   "gym",
+   "pilates"
+  ],
+  "address": {
+   "ru": "Ташкент, Шайхантахурский район, ул. Лабзак, 12/1",
+   "uz": "Ташкент, Шайхантахурский район, ул. Лабзак, 12/1"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 90 054 99 55",
+  "bookingUrl": "https://chekhov.uz/clubs/anhor",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/anhor",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "ufc-gym-uzbekistan",
+  "brand": "UFC GYM",
+  "name": {
+   "ru": "UFC GYM Uzbekistan",
+   "uz": "UFC GYM Uzbekistan"
+  },
+  "district": "shayxontohur",
+  "types": [
+   "boxing",
+   "group",
+   "gym",
+   "pilates",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, Шайхантахурский район, ул. Укчи, 3",
+   "uz": "Ташкент, Шайхантахурский район, ул. Укчи, 3"
+  },
+  "hours": [],
+  "phone": "+998 55 508 50 50",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://www.goldenpages.uz/company/?Id=115662",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "buka-gym",
+  "brand": "Buka",
+  "name": {
+   "ru": "Buka Gym",
+   "uz": "Buka Gym"
+  },
+  "district": "yakkasaroy",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Яккасарайский район, 9-й проезд А. Каххара, 1А",
+   "uz": "Ташкент, Яккасарайский район, 9-й проезд А. Каххара, 1А"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": "+998 95 513 00 17",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://www.goldenpages.uz/company/?Id=89910",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "nika-sport-sergeli",
+  "brand": "Nika Sport",
+  "name": {
+   "ru": "Nika Sport Sergeli",
+   "uz": "Nika Sport Sergeli"
+  },
+  "district": "yangihayot",
+  "types": [
+   "group",
+   "gym",
+   "pilates",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, Янгихаётский р-н, ул. Шакирарик, 286",
+   "uz": "Ташкент, Янгихаётский р-н, ул. Шакирарик, 286"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "phone": "+998 33 005 01 50",
+  "bookingUrl": "https://nikasport.uz",
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://nikasport.uz",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "fitmax-yashnobod",
+  "brand": "Fitmax",
+  "name": {
+   "ru": "Fitmax, Яшнабад",
+   "uz": "Fitmax, Yashnobod"
+  },
+  "district": "yashnobod",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Яшнабадский район, улица Сокин, 4А",
+   "uz": "Ташкент, Яшнабадский район, улица Сокин, 4А"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": "+998 99 867 01 04",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/fitmaxfc",
+  "prices": [],
+  "source": {
+   "url": "https://maps.yango.com/org/fitmax/199393180880/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "chekhov-family",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Family",
+   "uz": "Chekhov Family"
+  },
+  "district": "yunusobod",
+  "types": [
+   "group",
+   "gym",
+   "pilates"
+  ],
+  "address": {
+   "ru": "Ташкент, квартал Юнусабад-18, МСГ Бегубор",
+   "uz": "Ташкент, квартал Юнусабад-18, МСГ Бегубор"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 90 948 00 30",
+  "bookingUrl": "https://chekhov.uz/clubs/family",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/family",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "chekhov-yulduz",
+  "brand": "Chekhov Sport Clubs",
+  "name": {
+   "ru": "Chekhov Yulduz",
+   "uz": "Chekhov Yulduz"
+  },
+  "district": "yunusobod",
+  "types": [
+   "group",
+   "gym",
+   "pilates"
+  ],
+  "address": {
+   "ru": "Ташкент, Юнусабадский район, пр. Амира Темура, 60",
+   "uz": "Ташкент, Юнусабадский район, пр. Амира Темура, 60"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 99 884 77 88",
+  "bookingUrl": "https://chekhov.uz/clubs/yulduz",
+  "instagram": "https://instagram.com/chekhovsportclubs",
+  "prices": [],
+  "source": {
+   "url": "https://chekhov.uz/clubs/yulduz",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "lemonfit-one",
+  "brand": "Lemonfit",
+  "name": {
+   "ru": "Lemonfit One",
+   "uz": "Lemonfit One"
+  },
+  "district": "yunusobod",
+  "types": [
+   "group",
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Юнусабадский район, кв-л Юнусабад-17, ул. Янги Юнусобод, 7А",
+   "uz": "Ташкент, Юнусабадский район, кв-л Юнусабад-17, ул. Янги Юнусобод, 7А"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
+  "phone": "+998 90 136 88 33",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://www.goldenpages.uz/company/?Id=108063",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "nero-fit",
+  "brand": "NeroFit",
+  "name": {
+   "ru": "Nero Fit",
+   "uz": "Nero Fit"
+  },
+  "district": "yunusobod",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Юнусабадский район, ул. Кичик Халка Йули, 22-24, ориентир БЦ Сахара",
+   "uz": "Ташкент, Юнусабадский район, ул. Кичик Халка Йули, 22-24, ориентир БЦ Сахара"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ],
+  "phone": "+998 55 510 29 29",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [],
+  "source": {
+   "url": "https://www.goldenpages.uz/company/?Id=116447",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "nika-sport-yunusobod",
+  "brand": "Nika Sport",
+  "name": {
+   "ru": "Nika Sport Yunusobod",
+   "uz": "Nika Sport Yunusobod"
+  },
+  "district": "yunusobod",
+  "types": [
+   "group",
+   "gym",
+   "pilates",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, ул. Ахмада Дониша, 4/80, рядом с рестораном «Shohsaroy»",
+   "uz": "Ташкент, ул. Ахмада Дониша, 4/80, рядом с рестораном «Shohsaroy»"
+  },
+  "hours": [],
+  "phone": "+998 95 118 03 52",
+  "bookingUrl": "https://nikasport.uz",
+  "instagram": "https://www.instagram.com/club_nikasport",
+  "prices": [],
+  "source": {
+   "url": "https://nikasport.uz",
+   "checked": "2026-12-03"
+  },
+  "confidence": "high"
+ },
+ {
+  "slug": "power-fitness-extreme-club",
+  "brand": "Power Fitness",
+  "name": {
+   "ru": "Power Fitness Extreme Club",
+   "uz": "Power Fitness Extreme Club"
+  },
+  "district": "yunusobod",
+  "types": [
+   "boxing",
+   "gym",
+   "pilates",
+   "yoga"
+  ],
+  "address": {
+   "ru": "Ташкент, Юнусабадский район, Юнусабад-11, 10, пересечение Амира Темура и Янгишахар, ТЦ Строй Центр",
+   "uz": "Ташкент, Юнусабадский район, Юнусабад-11, 10, пересечение Амира Темура и Янгишахар, ТЦ Строй Центр"
+  },
+  "hours": [],
+  "phone": "+998 99 868 90 09",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/powerfitness__club",
+  "prices": [],
+  "source": {
+   "url": "https://www.1fit.app/en/tashkent/studios/1617-power-fitness-тц-stroy-center",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ },
+ {
+  "slug": "proform-yunusobod",
+  "brand": "Proform",
+  "name": {
+   "ru": "Proform, Юнусабад",
+   "uz": "Proform, Yunusobod"
+  },
+  "district": "yunusobod",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, улица Матбуотчилар, 1",
+   "uz": "Ташкент, улица Матбуотчилар, 1"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ],
+  "phone": "+998 78 113 23 24",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/proform_fitness",
+  "prices": [],
+  "source": {
+   "url": "https://maps.yango.com/org/proform/220210881646/",
+   "checked": "2026-12-03"
+  },
+  "confidence": "medium"
+ }
+]

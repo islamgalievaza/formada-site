@@ -1,0 +1,62 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { gyms, districts, type Gym } from '../../../data';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => gyms.map((gym) => ({ params: { lang, slug: gym.slug }, props: { gym } })));
+}
+const lang = Astro.params.lang as Lang;
+const { gym } = Astro.props as { gym: Gym };
+const s = t[lang];
+const d = districts.find((x) => x.slug === gym.district)!;
+const c = lang === 'ru'
+  ? { addr: 'Адрес', area: 'Район', hours: 'Часы работы', phone: 'Телефон', prices: 'Цены', what: 'Что есть', book: 'Сайт клуба', ig: 'Instagram клуба', priceSrc: 'источник цены', src: 'Источник', checked: 'Проверено', unknown: 'уточняйте у клуба', demo: 'Это пример шаблона. На сайт он не попадает.' }
+  : { addr: 'Manzil', area: 'Tuman', hours: 'Ish vaqti', phone: 'Telefon', prices: 'Narxlar', what: 'Nimalar bor', book: 'Klub sayti', ig: 'Klub Instagrami', priceSrc: 'narx manbasi', src: 'Manba', checked: 'Tekshirilgan', unknown: 'klubdan aniqlang', demo: 'Bu shablon namunasi. Saytga chiqmaydi.' };
+const name = gym.name[lang];
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name: d[lang], url: href(lang, 'zallar', d.slug) }, { name }];
+const here = href(lang, 'zal', gym.slug);
+// Разметка — только из подтверждённых полей, которые видны на странице.
+const ld: Record<string, unknown> = {
+  '@context': 'https://schema.org', '@type': 'ExerciseGym', name, url: new URL(here, Astro.site).href,
+  address: { '@type': 'PostalAddress', streetAddress: gym.address[lang], addressLocality: lang === 'ru' ? 'Ташкент' : 'Toshkent', addressCountry: 'UZ' },
+};
+if (gym.phone) ld.telephone = gym.phone;
+if (gym.bookingUrl || gym.instagram) ld.sameAs = [gym.bookingUrl, gym.instagram].filter(Boolean);
+if (gym.brand) ld.brand = { '@type': 'Brand', name: gym.brand };
+if (gym.hours.length && gym.hours.every((h) => h.code)) ld.openingHours = gym.hours.map((h) => `${h.code} ${h.open}-${h.close}`);
+const title = lang === 'ru' ? `${name}: цены, часы работы, адрес — Formada` : `${name}: narxlar, ish vaqti, manzil — Formada`;
+const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов, часы работы, адрес и как записаться.` : `${name} (${d.uz}): abonement narxlari, ish vaqti, manzil va qanday yozilish.`;
+---
+<Base lang={lang} title={title} description={desc} route={`zal/${gym.slug}`} noindex={!!gym.demo} jsonld={gym.demo ? [] : [crumbsLd(Astro.site!, items, here), ld]}>
+  {gym.demo && <p class="demo">{c.demo}</p>}
+  <section>
+    <Crumbs items={items} />
+    <h1>{name}</h1>
+    <ul class="chips">{gym.types.map((x) => <li>{s.gymTypes[x] ?? x}</li>)}</ul>
+  </section>
+
+  <dl class="facts">
+    <dt>{c.addr}</dt><dd>{gym.address[lang]}</dd>
+    <dt>{c.area}</dt><dd><a href={href(lang, 'zallar', d.slug)}>{d[lang]}</a></dd>
+    <dt>{c.hours}</dt><dd>{gym.hours.length ? gym.hours.map((h) => <div>{h.days[lang]}: {h.open}–{h.close}</div>) : c.unknown}</dd>
+    <dt>{c.phone}</dt><dd>{gym.phone ?? c.unknown}</dd>
+  </dl>
+
+  <section>
+    <h2>{c.prices}</h2>
+    {gym.prices.length ? (
+      <div class="tbl"><table><tbody>
+        {gym.prices.map((p) => <tr><td>{s.priceKinds[p.kind] ?? p.kind}{p.source && <> · <a class="note" href={p.source} rel="nofollow noopener">{c.priceSrc}</a></>}</td><td class="n"><b>{som(lang, p.amount)}</b></td></tr>)}
+      </tbody></table></div>
+    ) : <p>{c.unknown}</p>}
+    {(gym.bookingUrl || gym.instagram) && <p class="chips">{gym.bookingUrl && <a class="btn" href={gym.bookingUrl} rel="noopener nofollow">{c.book}</a>}{gym.instagram && <a class="btn" href={gym.instagram} rel="noopener nofollow">{c.ig}</a>}</p>}
+  </section>
+
+  <BotCta lang={lang} tag={`gym_${gym.slug}`} text={s.cta.gym} />
+
+  <p class="note">{c.src}: {gym.source.url ? <a href={gym.source.url} rel="nofollow noopener">{new URL(gym.source.url).hostname}</a> : '—'} · {c.checked} {date(lang, gym.source.checked)}</p>
+</Base>
