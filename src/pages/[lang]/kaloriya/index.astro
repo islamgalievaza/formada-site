@@ -5,6 +5,7 @@ import BotCta from '../../../components/BotCta.astro';
 import { t, href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { dishes, kcalFor } from '../../../data';
+import { cafes, allCafeDishes } from '../../../data/cafes';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -39,5 +40,6 @@ const rows = dishes.flatMap((d) => d.variants.map((v) => ({ d, v, p: v.portions[
     </table>
   </div>
   <p class="note">{s.source} 03.12.2026.</p>
+  {lang === 'ru' && <a class="tool" href="/ru/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Калории в кафе Ташкента</strong><span class="s">Лаваши, бургеры, пицца и шаурма из {cafes.chains.length} сетей: Evos, Les Ailes, Max Way, Oqtepa, KFC и других</span></a>}
   <BotCta lang={lang} tag="kcal_list" text={s.cta.dish} />
 </Base>

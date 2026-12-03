@@ -1,0 +1,1029 @@
+{
+ "source": "Кафе Ташкента v1.0.json",
+ "checked": "2026-12-01",
+ "chains": [
+  {
+   "chain": "Evos",
+   "slug": "evos",
+   "site": "https://evos.uz",
+   "dishes": [
+    {
+     "name": "Наггетсы, 8 шт",
+     "grams": 140,
+     "kcal": 380,
+     "protein": 20,
+     "fat": 22,
+     "carbs": 25,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "≈17 г за штуку — оценка"
+    },
+    {
+     "name": "Лаваш с говядиной - S",
+     "grams": 195,
+     "kcal": 420,
+     "protein": 16,
+     "fat": 22,
+     "carbs": 40,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес из меню сайта evos.uz (portionWeightGrams); КБЖУ сайт не публикует — оценка по составу (донар-мясо, лаваш, чипсы, майонез, соус)"
+    },
+    {
+     "name": "Шаурма с говядиной L",
+     "grams": 300,
+     "kcal": 620,
+     "protein": 27,
+     "fat": 27,
+     "carbs": 66,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес не опубликован — оценка; пита-булка, донар, овощи, томатный соус"
+    },
+    {
+     "name": "Лаваш с говядиной - M",
+     "grams": 300,
+     "kcal": 650,
+     "protein": 25,
+     "fat": 34,
+     "carbs": 60,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес M на сайте не указан — оценка между S (195 г) и L (367 г); КБЖУ — оценка"
+    },
+    {
+     "name": "Лаваш с курицей - L",
+     "grams": 367,
+     "kcal": 740,
+     "protein": 31,
+     "fat": 36,
+     "carbs": 73,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес из меню сайта evos.uz (portionWeightGrams); КБЖУ сайт не публикует — оценка по составу (донар-мясо, лаваш, чипсы, майонез, соус)"
+    },
+    {
+     "name": "Лаваш с говядиной - L",
+     "grams": 367,
+     "kcal": 790,
+     "protein": 30,
+     "fat": 42,
+     "carbs": 72,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес из меню сайта evos.uz (portionWeightGrams); КБЖУ сайт не публикует — оценка по составу (донар-мясо, лаваш, чипсы, майонез, соус)"
+    },
+    {
+     "name": "Лаваш с говядиной и сыром - L",
+     "grams": 384,
+     "kcal": 850,
+     "protein": 34,
+     "fat": 47,
+     "carbs": 72,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес = лаваш L 367 г + сыр 16,7 г (данные сайта); КБЖУ — оценка"
+    },
+    {
+     "name": "Chizzi Лаваш с говядиной L",
+     "grams": 367,
+     "kcal": 900,
+     "protein": 36,
+     "fat": 52,
+     "carbs": 70,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес из меню сайта evos.uz (portionWeightGrams); КБЖУ сайт не публикует — оценка по составу (донар-мясо, лаваш, чипсы, майонез, соус); три ломтика чеддера и сырный соус"
+    },
+    {
+     "name": "Донар с говядиной",
+     "grams": 500,
+     "kcal": 950,
+     "protein": 42,
+     "fat": 45,
+     "carbs": 93,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "тарелка: мясо гриль, фри, рис, салат, соус; вес не опубликован — оценка"
+    },
+    {
+     "name": "Мачо Лаваш",
+     "grams": 480,
+     "kcal": 1100,
+     "protein": 52,
+     "fat": 60,
+     "carbs": 88,
+     "src": "оценка",
+     "source_url": "https://evos.uz/ru",
+     "note": "вес не опубликован — оценка: лаваш L + двойная порция донар-мяса"
+    }
+   ]
+  },
+  {
+   "chain": "Les Ailes",
+   "slug": "les-ailes",
+   "site": "https://lesailes.uz",
+   "dishes": [
+    {
+     "name": "Картошка фри",
+     "grams": 90,
+     "kcal": 280,
+     "protein": 3.5,
+     "fat": 14,
+     "carbs": 35,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Стрипсы, 3 шт",
+     "grams": 120,
+     "kcal": 310,
+     "protein": 24,
+     "fat": 16,
+     "carbs": 18,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Цезарь салат",
+     "grams": 220,
+     "kcal": 330,
+     "protein": 20,
+     "fat": 22,
+     "carbs": 13,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Классик бургер",
+     "grams": 240,
+     "kcal": 560,
+     "protein": 26,
+     "fat": 26,
+     "carbs": 54,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Хотлегс (без косточки), 2 шт",
+     "grams": 250,
+     "kcal": 560,
+     "protein": 42,
+     "fat": 32,
+     "carbs": 26,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Лонгер",
+     "grams": 258,
+     "kcal": 600,
+     "protein": 26,
+     "fat": 29,
+     "carbs": 58,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Лестер тостер",
+     "grams": 260,
+     "kcal": 620,
+     "protein": 27,
+     "fat": 30,
+     "carbs": 60,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Лестер чиз",
+     "grams": 250,
+     "kcal": 640,
+     "protein": 30,
+     "fat": 32,
+     "carbs": 58,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу"
+    },
+    {
+     "name": "Крылышки, 7 шт",
+     "grams": 330,
+     "kcal": 700,
+     "protein": 46,
+     "fat": 46,
+     "carbs": 26,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу; вес с костями"
+    },
+    {
+     "name": "Биг бокс",
+     "grams": 300,
+     "kcal": 720,
+     "protein": 30,
+     "fat": 36,
+     "carbs": 70,
+     "src": "оценка",
+     "source_url": "https://lesailes.uz",
+     "note": "вес с сайта lesailes.uz; КБЖУ не публикуется — оценка по составу; лаваш, филе в панировке, пюре, чеддер"
+    }
+   ]
+  },
+  {
+   "chain": "Oqtepa Lavash",
+   "slug": "oqtepa-lavash",
+   "site": "https://oqtepalavash.uz",
+   "dishes": [
+    {
+     "name": "Фри средний",
+     "grams": 100,
+     "kcal": 374,
+     "protein": 4.0,
+     "fat": 25.1,
+     "carbs": 35.2,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    },
+    {
+     "name": "Мини лаваш",
+     "grams": 250,
+     "kcal": 514,
+     "protein": 9.7,
+     "fat": 31.3,
+     "carbs": 47.0,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    },
+    {
+     "name": "Шаурма",
+     "grams": 250,
+     "kcal": 544,
+     "protein": 22.0,
+     "fat": 15.6,
+     "carbs": 79.3,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    },
+    {
+     "name": "Большой лаваш",
+     "grams": 366,
+     "kcal": 664,
+     "protein": 23.6,
+     "fat": 34.6,
+     "carbs": 63.9,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz; хит продаж"
+    },
+    {
+     "name": "Хот-дог",
+     "grams": 180,
+     "kcal": 694,
+     "protein": 14.6,
+     "fat": 41.1,
+     "carbs": 68.1,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    },
+    {
+     "name": "Хагги",
+     "grams": 325,
+     "kcal": 752,
+     "protein": 30.5,
+     "fat": 36.9,
+     "carbs": 77.4,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    },
+    {
+     "name": "Сырный большой лаваш",
+     "grams": 378,
+     "kcal": 783,
+     "protein": 15.6,
+     "fat": 50.0,
+     "carbs": 71.0,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz; белок по данным сайта выглядит заниженным"
+    },
+    {
+     "name": "Биг Донер",
+     "grams": 360,
+     "kcal": 860,
+     "protein": 34.7,
+     "fat": 44.6,
+     "carbs": 81.1,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    },
+    {
+     "name": "Клаб сэндвич без фри",
+     "grams": 378,
+     "kcal": 907,
+     "protein": 48.7,
+     "fat": 48.5,
+     "carbs": 66.5,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    },
+    {
+     "name": "Говяжий тандыр лаваш",
+     "grams": 390,
+     "kcal": 1001,
+     "protein": 34.8,
+     "fat": 58.1,
+     "carbs": 67.1,
+     "src": "официально",
+     "source_url": "https://oqtepalavash.uz",
+     "note": "КБЖУ и вес (measure) из меню сайта oqtepalavash.uz"
+    }
+   ]
+  },
+  {
+   "chain": "KFC",
+   "slug": "kfc",
+   "site": "https://wolt.com",
+   "dishes": [
+    {
+     "name": "1 ножка",
+     "grams": 100,
+     "kcal": 240,
+     "protein": 20,
+     "fat": 15,
+     "carbs": 7,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ); вес с костью"
+    },
+    {
+     "name": "3 стрипса оригинальных",
+     "grams": 105,
+     "kcal": 290,
+     "protein": 23,
+     "fat": 15,
+     "carbs": 15,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ)"
+    },
+    {
+     "name": "Картофель фри стандартный",
+     "grams": 110,
+     "kcal": 330,
+     "protein": 4,
+     "fat": 16,
+     "carbs": 42,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ)"
+    },
+    {
+     "name": "5 крыльев острых",
+     "grams": 135,
+     "kcal": 450,
+     "protein": 33,
+     "fat": 30,
+     "carbs": 14,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ); ≈90 ккал за крыло"
+    },
+    {
+     "name": "Шефбургер",
+     "grams": 180,
+     "kcal": 470,
+     "protein": 22,
+     "fat": 21,
+     "carbs": 48,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ)"
+    },
+    {
+     "name": "Твистер оригинальный",
+     "grams": 200,
+     "kcal": 500,
+     "protein": 22,
+     "fat": 24,
+     "carbs": 49,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ)"
+    },
+    {
+     "name": "Сандерс бургер",
+     "grams": 240,
+     "kcal": 620,
+     "protein": 29,
+     "fat": 30,
+     "carbs": 58,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ)"
+    },
+    {
+     "name": "Боксмастер оригинальный",
+     "grams": 260,
+     "kcal": 700,
+     "protein": 30,
+     "fat": 36,
+     "carbs": 64,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ)"
+    },
+    {
+     "name": "Баскет S (12 крыльев острых)",
+     "grams": 330,
+     "kcal": 1080,
+     "protein": 78,
+     "fat": 72,
+     "carbs": 33,
+     "src": "оценка",
+     "source_url": "https://wolt.com/en/uzb/tashkent/restaurant/kfc-shevchenko",
+     "note": "KFC Uzbekistan КБЖУ и вес не публикует — оценка по аналогичным позициям KFC (РФ/КЗ)"
+    }
+   ]
+  },
+  {
+   "chain": "Max Way",
+   "slug": "max-way",
+   "site": "https://maxway.uz",
+   "dishes": [
+    {
+     "name": "Картофель Фри стандарт",
+     "grams": 110,
+     "kcal": 340,
+     "protein": 4,
+     "fat": 17,
+     "carbs": 42,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos)"
+    },
+    {
+     "name": "Чизбургер",
+     "grams": 215,
+     "kcal": 540,
+     "protein": 28,
+     "fat": 27,
+     "carbs": 46,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos)"
+    },
+    {
+     "name": "Шаурма",
+     "grams": 280,
+     "kcal": 590,
+     "protein": 26,
+     "fat": 24,
+     "carbs": 66,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos)"
+    },
+    {
+     "name": "Лаваш M говяжий классик",
+     "grams": 280,
+     "kcal": 600,
+     "protein": 24,
+     "fat": 30,
+     "carbs": 58,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos)"
+    },
+    {
+     "name": "Клаб сэндвич",
+     "grams": 280,
+     "kcal": 620,
+     "protein": 30,
+     "fat": 30,
+     "carbs": 56,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos)"
+    },
+    {
+     "name": "Лаваш L куриный классик",
+     "grams": 350,
+     "kcal": 720,
+     "protein": 30,
+     "fat": 35,
+     "carbs": 72,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos)"
+    },
+    {
+     "name": "Лаваш L классик",
+     "grams": 350,
+     "kcal": 760,
+     "protein": 30,
+     "fat": 39,
+     "carbs": 72,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos)"
+    },
+    {
+     "name": "Донар кебаб",
+     "grams": 450,
+     "kcal": 900,
+     "protein": 38,
+     "fat": 45,
+     "carbs": 85,
+     "src": "оценка",
+     "source_url": "https://maxway.uz",
+     "note": "на сайте maxway.uz поля веса/КБЖУ пустые (0) — вес и КБЖУ оценка по составу и аналогам (Oqtepa/Evos); донар, рис с кукурузой, фри, капуста"
+    }
+   ]
+  },
+  {
+   "chain": "Chopar Pizza",
+   "slug": "chopar-pizza",
+   "site": "https://choparpizza.uz",
+   "dishes": [
+    {
+     "name": "Куриный стейк лаваш",
+     "grams": 230,
+     "kcal": 520,
+     "protein": 30,
+     "fat": 22,
+     "carbs": 50,
+     "src": "оценка",
+     "source_url": "https://choparpizza.uz",
+     "note": "вес с сайта choparpizza.uz; КБЖУ не публикуется — оценка (~230–270 ккал/100 г для пиццы)"
+    },
+    {
+     "name": "Маргарита 25 см",
+     "grams": 378,
+     "kcal": 870,
+     "protein": 36,
+     "fat": 34,
+     "carbs": 104,
+     "src": "оценка",
+     "source_url": "https://choparpizza.uz",
+     "note": "вес с сайта choparpizza.uz; КБЖУ не публикуется — оценка (~230–270 ккал/100 г для пиццы); целая пицца"
+    },
+    {
+     "name": "Пепперони 25 см",
+     "grams": 355,
+     "kcal": 960,
+     "protein": 40,
+     "fat": 44,
+     "carbs": 100,
+     "src": "оценка",
+     "source_url": "https://choparpizza.uz",
+     "note": "вес с сайта choparpizza.uz; КБЖУ не публикуется — оценка (~230–270 ккал/100 г для пиццы); целая пицца"
+    },
+    {
+     "name": "Донар пицца 25 см",
+     "grams": 400,
+     "kcal": 1000,
+     "protein": 46,
+     "fat": 44,
+     "carbs": 104,
+     "src": "оценка",
+     "source_url": "https://choparpizza.uz",
+     "note": "вес с сайта choparpizza.uz; КБЖУ не публикуется — оценка (~230–270 ккал/100 г для пиццы); целая пицца"
+    },
+    {
+     "name": "Куриная 25 см",
+     "grams": 489,
+     "kcal": 1030,
+     "protein": 54,
+     "fat": 38,
+     "carbs": 116,
+     "src": "оценка",
+     "source_url": "https://choparpizza.uz",
+     "note": "вес с сайта choparpizza.uz; КБЖУ не публикуется — оценка (~230–270 ккал/100 г для пиццы); целая пицца"
+    },
+    {
+     "name": "Комбо 25 см",
+     "grams": 440,
+     "kcal": 1050,
+     "protein": 46,
+     "fat": 46,
+     "carbs": 112,
+     "src": "оценка",
+     "source_url": "https://choparpizza.uz",
+     "note": "вес с сайта choparpizza.uz; КБЖУ не публикуется — оценка (~230–270 ккал/100 г для пиццы); целая пицца"
+    },
+    {
+     "name": "Пепперони 30 см",
+     "grams": 495,
+     "kcal": 1340,
+     "protein": 56,
+     "fat": 62,
+     "carbs": 140,
+     "src": "оценка",
+     "source_url": "https://choparpizza.uz",
+     "note": "вес с сайта choparpizza.uz; КБЖУ не публикуется — оценка (~230–270 ккал/100 г для пиццы); целая пицца"
+    }
+   ]
+  },
+  {
+   "chain": "Feed Up",
+   "slug": "feed-up",
+   "site": "https://feedup.uz",
+   "dishes": [
+    {
+     "name": "FRI",
+     "grams": 103,
+     "kcal": 320,
+     "protein": 4,
+     "fat": 16,
+     "carbs": 40,
+     "src": "оценка",
+     "source_url": "https://feedup.uz",
+     "note": "вес с сайта (103 г); КБЖУ сайта противоречивы — оценка"
+    },
+    {
+     "name": "MINI MANGAL LAVASH",
+     "grams": 145,
+     "kcal": 331,
+     "protein": 18.0,
+     "fat": 12.8,
+     "carbs": 37.4,
+     "src": "официально",
+     "source_url": "https://feedup.uz",
+     "note": "сайт feedup.uz даёт КБЖУ на 100 г и вес (measure) — пересчитано на порцию; данные сайта неаккуратные, белок местами занижен"
+    },
+    {
+     "name": "PISHLOQLI LAVASH (tovuqli)",
+     "grams": 240,
+     "kcal": 623,
+     "protein": 33.6,
+     "fat": 25.7,
+     "carbs": 68.3,
+     "src": "официально",
+     "source_url": "https://feedup.uz",
+     "note": "сайт feedup.uz даёт КБЖУ на 100 г и вес (measure) — пересчитано на порцию; данные сайта неаккуратные, белок местами занижен"
+    },
+    {
+     "name": "XL BBQ BURGER",
+     "grams": 248,
+     "kcal": 749,
+     "protein": 16.4,
+     "fat": 45.4,
+     "carbs": 68.0,
+     "src": "официально",
+     "source_url": "https://feedup.uz",
+     "note": "сайт feedup.uz даёт КБЖУ на 100 г и вес (measure) — пересчитано на порцию; данные сайта неаккуратные, белок местами занижен"
+    },
+    {
+     "name": "LAVASH (go'shtli)",
+     "grams": 351,
+     "kcal": 760,
+     "protein": 30,
+     "fat": 39,
+     "carbs": 72,
+     "src": "оценка",
+     "source_url": "https://feedup.uz",
+     "note": "вес с сайта (351 г), КБЖУ на сайте пустые — оценка по аналогам"
+    },
+    {
+     "name": "CHICKENZINGER",
+     "grams": 300,
+     "kcal": 795,
+     "protein": 19.5,
+     "fat": 41.1,
+     "carbs": 84.3,
+     "src": "официально",
+     "source_url": "https://feedup.uz",
+     "note": "сайт feedup.uz даёт КБЖУ на 100 г и вес (measure) — пересчитано на порцию; данные сайта неаккуратные, белок местами занижен"
+    },
+    {
+     "name": "MANGAL LAVASH",
+     "grams": 393,
+     "kcal": 896,
+     "protein": 48.7,
+     "fat": 34.6,
+     "carbs": 101.3,
+     "src": "официально",
+     "source_url": "https://feedup.uz",
+     "note": "сайт feedup.uz даёт КБЖУ на 100 г и вес (measure) — пересчитано на порцию; данные сайта неаккуратные, белок местами занижен"
+    }
+   ]
+  },
+  {
+   "chain": "Safia",
+   "slug": "safia",
+   "site": "https://yandex.uz",
+   "dishes": [
+    {
+     "name": "Круассан классический",
+     "grams": 70,
+     "kcal": 290,
+     "protein": 5,
+     "fat": 17,
+     "carbs": 30,
+     "src": "оценка",
+     "source_url": "https://safiabakery.uz",
+     "note": "Safia вес и КБЖУ в открытом доступе не даёт (сайт/приложение за авторизацией) — оценка по типичной порции"
+    },
+    {
+     "name": "Булочка с сосиской",
+     "grams": 110,
+     "kcal": 330,
+     "protein": 10,
+     "fat": 17,
+     "carbs": 34,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/safia/74162995744/menu/",
+     "note": "Safia вес и КБЖУ в открытом доступе не даёт (сайт/приложение за авторизацией) — оценка по типичной порции"
+    },
+    {
+     "name": "Сомса с мясом",
+     "grams": 120,
+     "kcal": 400,
+     "protein": 13,
+     "fat": 24,
+     "carbs": 33,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/safia/74162995744/menu/",
+     "note": "Safia вес и КБЖУ в открытом доступе не даёт (сайт/приложение за авторизацией) — оценка по типичной порции"
+    },
+    {
+     "name": "Сан-Себастьян чизкейк",
+     "grams": 130,
+     "kcal": 420,
+     "protein": 9,
+     "fat": 30,
+     "carbs": 29,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/safia/74162995744/menu/",
+     "note": "Safia вес и КБЖУ в открытом доступе не даёт (сайт/приложение за авторизацией) — оценка по типичной порции"
+    },
+    {
+     "name": "Чизкейк Нью Йорк",
+     "grams": 130,
+     "kcal": 430,
+     "protein": 8,
+     "fat": 30,
+     "carbs": 32,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/safia/74162995744/menu/",
+     "note": "Safia вес и КБЖУ в открытом доступе не даёт (сайт/приложение за авторизацией) — оценка по типичной порции; один кусок"
+    },
+    {
+     "name": "Хачапури с колбасой и сыром",
+     "grams": 150,
+     "kcal": 450,
+     "protein": 16,
+     "fat": 20,
+     "carbs": 52,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/safia/74162995744/menu/",
+     "note": "Safia вес и КБЖУ в открытом доступе не даёт (сайт/приложение за авторизацией) — оценка по типичной порции"
+    },
+    {
+     "name": "Медовик (кусок)",
+     "grams": 130,
+     "kcal": 470,
+     "protein": 6,
+     "fat": 24,
+     "carbs": 58,
+     "src": "оценка",
+     "source_url": "https://safiabakery.uz",
+     "note": "Safia вес и КБЖУ в открытом доступе не даёт (сайт/приложение за авторизацией) — оценка по типичной порции"
+    }
+   ]
+  },
+  {
+   "chain": "Bon!",
+   "slug": "bon",
+   "site": "https://yandex.uz",
+   "dishes": [
+    {
+     "name": "Круассан французский",
+     "grams": 80,
+     "kcal": 330,
+     "protein": 6,
+     "fat": 19,
+     "carbs": 34,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/bon_/100022363956/menu/",
+     "note": "вес из меню доставки Bon! (Яндекс Карты); КБЖУ — оценка по составу"
+    },
+    {
+     "name": "Салат Цезарь",
+     "grams": 270,
+     "kcal": 420,
+     "protein": 24,
+     "fat": 28,
+     "carbs": 18,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/bon_/100022363956/menu/",
+     "note": "вес из меню доставки Bon! (Яндекс Карты); КБЖУ — оценка по составу"
+    },
+    {
+     "name": "Круассан с индейкой",
+     "grams": 240,
+     "kcal": 560,
+     "protein": 26,
+     "fat": 32,
+     "carbs": 42,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/bon_/100022363956/menu/",
+     "note": "вес из меню доставки Bon! (Яндекс Карты); КБЖУ — оценка по составу"
+    },
+    {
+     "name": "Креп с курицей",
+     "grams": 290,
+     "kcal": 560,
+     "protein": 32,
+     "fat": 26,
+     "carbs": 48,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/bon_/100022363956/menu/",
+     "note": "вес из меню доставки Bon! (Яндекс Карты); КБЖУ — оценка по составу"
+    },
+    {
+     "name": "Галет Комплет",
+     "grams": 300,
+     "kcal": 560,
+     "protein": 28,
+     "fat": 30,
+     "carbs": 44,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/bon_/100022363956/menu/",
+     "note": "вес из меню доставки Bon! (Яндекс Карты); КБЖУ — оценка по составу"
+    },
+    {
+     "name": "Завтрак классический Bon!",
+     "grams": 310,
+     "kcal": 620,
+     "protein": 30,
+     "fat": 42,
+     "carbs": 30,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/bon_/100022363956/menu/",
+     "note": "вес из меню доставки Bon! (Яндекс Карты); КБЖУ — оценка по составу"
+    },
+    {
+     "name": "Креп с бананом и пастой Nutella",
+     "grams": 310,
+     "kcal": 720,
+     "protein": 13,
+     "fat": 28,
+     "carbs": 104,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/bon_/100022363956/menu/",
+     "note": "вес из меню доставки Bon! (Яндекс Карты); КБЖУ — оценка по составу"
+    }
+   ]
+  },
+  {
+   "chain": "Rayhon",
+   "slug": "rayhon",
+   "site": "https://yandex.uz",
+   "dishes": [
+    {
+     "name": "Шашлык из баранины (1 шампур)",
+     "grams": 100,
+     "kcal": 300,
+     "protein": 18,
+     "fat": 25,
+     "carbs": 0,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/rayhon/167822819813/",
+     "note": "вес и КБЖУ не опубликованы — оценка по типичной ташкентской порции"
+    },
+    {
+     "name": "Шурпа",
+     "grams": 450,
+     "kcal": 400,
+     "protein": 26,
+     "fat": 22,
+     "carbs": 24,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/rayhon/167822819813/",
+     "note": "вес и КБЖУ не опубликованы — оценка по типичной ташкентской порции"
+    },
+    {
+     "name": "Нарын",
+     "grams": 300,
+     "kcal": 540,
+     "protein": 26,
+     "fat": 24,
+     "carbs": 54,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/rayhon/167822819813/",
+     "note": "вес и КБЖУ не опубликованы — оценка по типичной ташкентской порции"
+    },
+    {
+     "name": "Лагман",
+     "grams": 450,
+     "kcal": 560,
+     "protein": 26,
+     "fat": 20,
+     "carbs": 68,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/rayhon/167822819813/",
+     "note": "вес и КБЖУ не опубликованы — оценка по типичной ташкентской порции"
+    },
+    {
+     "name": "Манты (5 шт)",
+     "grams": 300,
+     "kcal": 680,
+     "protein": 30,
+     "fat": 36,
+     "carbs": 60,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/rayhon/167822819813/",
+     "note": "вес и КБЖУ не опубликованы — оценка по типичной ташкентской порции"
+    },
+    {
+     "name": "Плов (Ош)",
+     "grams": 350,
+     "kcal": 700,
+     "protein": 22,
+     "fat": 38,
+     "carbs": 68,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/rayhon/167822819813/",
+     "note": "вес и КБЖУ не опубликованы — оценка по типичной ташкентской порции"
+    },
+    {
+     "name": "Казан-кабоб",
+     "grams": 400,
+     "kcal": 900,
+     "protein": 38,
+     "fat": 60,
+     "carbs": 55,
+     "src": "оценка",
+     "source_url": "https://yandex.uz/maps/org/rayhon/167822819813/",
+     "note": "вес и КБЖУ не опубликованы — оценка по типичной ташкентской порции"
+    }
+   ]
+  },
+  {
+   "chain": "Caravan",
+   "slug": "caravan",
+   "site": "https://caravan.uz",
+   "dishes": [
+    {
+     "name": "Шашлык из баранины",
+     "grams": 120,
+     "kcal": 360,
+     "protein": 22,
+     "fat": 30,
+     "carbs": 0,
+     "src": "оценка",
+     "source_url": "https://caravan.uz",
+     "note": "меню с весами в открытом доступе не найдено — оценка по типичной ресторанной порции"
+    },
+    {
+     "name": "Шурпа",
+     "grams": 500,
+     "kcal": 440,
+     "protein": 28,
+     "fat": 24,
+     "carbs": 28,
+     "src": "оценка",
+     "source_url": "https://caravan.uz",
+     "note": "меню с весами в открытом доступе не найдено — оценка по типичной ресторанной порции"
+    },
+    {
+     "name": "Лагман ручной",
+     "grams": 450,
+     "kcal": 560,
+     "protein": 26,
+     "fat": 20,
+     "carbs": 68,
+     "src": "оценка",
+     "source_url": "https://caravan.uz",
+     "note": "меню с весами в открытом доступе не найдено — оценка по типичной ресторанной порции"
+    },
+    {
+     "name": "Плов",
+     "grams": 400,
+     "kcal": 800,
+     "protein": 25,
+     "fat": 44,
+     "carbs": 77,
+     "src": "оценка",
+     "source_url": "https://caravan.uz",
+     "note": "меню с весами в открытом доступе не найдено — оценка по типичной ресторанной порции"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+---
+import type { CafeDish } from '../data/cafes';
+interface Props { rows: (CafeDish & { chain?: string; chainSlug?: string })[]; showChain?: boolean }
+const { rows, showChain = false } = Astro.props;
+---
+<div class="tbl">
+  <table>
+    <thead><tr><th>Блюдо</th>{showChain && <th>Сеть</th>}<th class="n">Вес, г</th><th class="n">Ккал</th><th class="n">Б</th><th class="n">Ж</th><th class="n">У</th><th>Данные</th></tr></thead>
+    <tbody>
+      {rows.map((d) => (
+        <tr>
+          <td>{d.name}</td>
+          {showChain && <td><a href={`/ru/kaloriya/kafe/${d.chainSlug}/`}>{d.chain}</a></td>}
+          <td class="n">{d.grams}</td>
+          <td class="n"><b>{d.kcal}</b></td>
+          <td class="n">{d.protein}</td><td class="n">{d.fat}</td><td class="n">{d.carbs}</td>
+          <td>{d.src === 'официально'
+            ? <span class="tag ok">от сети</span>
+            : <span class="tag est" title={d.note ?? ''}>оценка</span>}{d.source_url && <> · <a href={d.source_url} rel="nofollow noopener">меню</a></>}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

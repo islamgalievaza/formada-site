@@ -1,0 +1,33 @@
+---
+// Строка «цифры дня» под шапкой: каждая цифра — ссылка на страницу, где она посчитана.
+import { href, fmt, type Lang } from '../i18n';
+import { dishes, districts, gyms, gymsIn, kcalFor } from '../data';
+import { articles } from '../articles';
+import { allCafeDishes } from '../data/cafes';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const plov = dishes.find((d) => d.slug === 'plov')!;
+const samsa = dishes.find((d) => d.slug === 'samsa')!;
+const real = gyms.filter((g) => !g.demo);
+const areas = districts.filter((d) => gymsIn(d.slug).some((g) => !g.demo)).length;
+const all = await articles('ru');
+const menu = all.find((a) => a.data.rubric === 'menu');
+const air = all.find((a) => a.data.slug.startsWith('vozduh'));
+const items = [
+  { n: `${fmt(lang, kcalFor(plov.variants[0], 350))} ${ru ? 'ккал' : 'kkal'}`, t: ru ? 'тарелка плова' : 'bir likopcha palov', u: href(lang, 'kaloriya', 'plov') },
+  { n: `${kcalFor(samsa.variants[0], 120)} ${ru ? 'ккал' : 'kkal'}`, t: ru ? 'одна самса' : 'bitta somsa', u: href(lang, 'kaloriya', 'samsa') },
+  ...(menu && ru ? [{ n: menu.data.kicker ?? '', t: 'неделя еды на одного', u: href(lang, 'zhurnal', menu.data.slug) }] : []),
+  ...(ru ? (() => { const h = [...allCafeDishes].sort((a, b) => b.kcal - a.kcal)[0]; return [{ n: `${h.kcal} ккал`, t: `${h.name.toLowerCase()}, ${h.chain}`, u: `/ru/kaloriya/kafe/${h.chainSlug}/` }]; })() : []),
+  { n: String(real.length), t: ru ? `залов в ${areas} районах` : `ta zal, ${areas} tumanda`, u: href(lang, 'zallar') },
+  ...(air && ru ? [{ n: air.data.kicker ?? '', t: 'воздух 1 декабря', u: href(lang, 'zhurnal', air.data.slug) }] : []),
+];
+---
+<div class="ticker" aria-label={ru ? 'Цифры дня' : 'Kun raqamlari'}>
+  <div class="in ticker-in">
+    <span class="ticker-label">{ru ? 'Цифры' : 'Raqamlar'}</span>
+    <ul>
+      {items.map((i) => <li><a href={i.u}><b>{i.n}</b> {i.t}</a></li>)}
+    </ul>
+  </div>
+</div>

@@ -6,6 +6,7 @@ import '@fontsource/unbounded/600.css';
 import '@fontsource/unbounded/700.css';
 import '../styles/global.css';
 import { t, href, type Lang } from '../i18n';
+import Ticker from '../components/Ticker.astro';
 
 interface Props {
   lang: Lang;
@@ -61,7 +62,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content={lang === 'uz' ? 'uz_UZ' : 'ru_RU'} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#1f7a54" />
+    <meta name="theme-color" content="#0f3a2b" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {lang === 'ru' && <link rel="alternate" type="application/rss+xml" title="Formada — журнал" href="/ru/rss.xml" />}
     {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
@@ -69,7 +70,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
   <body>
     <header class="top">
       <div class="in">
-        <a class="logo" href={href(lang)} aria-label="Formada"><span class="logo-mark" aria-hidden="true">F</span>Formada</a>
+        <a class="wordmark" href={href(lang)} aria-label="Formada">formada<span>.uz</span></a>
         <nav aria-label={s.tagline}>
           <a href={href(lang, 'zhurnal')} class:list={[{ on: active('zhurnal') }]}>{s.nav.mag}</a>
           <a href={href(lang, 'kaloriya')} class:list={[{ on: active('kaloriya') }]}>{s.nav.kcal}</a>
@@ -79,13 +80,14 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
         <a class="lang" href={alts.includes(other) ? href(other, ...parts) : href(other, 'zhurnal')} hreflang={other === 'uz' ? 'uz-Latn' : 'ru'} lang={other}>{other === 'uz' ? 'UZ' : 'RU'}</a>
       </div>
     </header>
+    <Ticker lang={lang} />
     <main class="in">
       <slot />
     </main>
     <footer>
       <div class="in foot">
         <div class="foot-brand">
-          <a class="logo" href={href(lang)}><span class="logo-mark" aria-hidden="true">F</span>Formada</a>
+          <p class="foot-slogan">{lang === 'ru' ? 'Цифры, а не на глаз.' : 'Taxmin emas, raqamlar.'}</p>
           <p>{s.footer}</p>
         </div>
         <ul class="foot-links">
@@ -101,6 +103,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           {lang === 'ru' && <li><a href="/ru/rss.xml">RSS</a></li>}
         </ul>
       </div>
+      <div class="in foot-mark" aria-hidden="true">formada<span>.uz</span></div>
     </footer>
   </body>
 </html>

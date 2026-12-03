@@ -6,6 +6,7 @@ import ArticleList from '../../components/ArticleList.astro';
 import { t, href, langPaths, type Lang } from '../../i18n';
 import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
 import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles';
+import { cafes, allCafeDishes } from '../../data/cafes';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -21,7 +22,7 @@ const c = {
     title: 'Formada — калории узбекских блюд, залы Ташкента и журнал о здоровье',
     desc: 'Сколько калорий в плове и самсе, калькулятор нормы, фитнес-залы Ташкента по районам, меню недели с ценами Korzinka и новости о здоровье.',
     eyebrow: 'Ташкент · еда · тренировки',
-    h1: 'Худеть и тренироваться в Ташкенте — с цифрами, а не на глаз',
+    h1: 'Худеть и тренироваться в Ташкенте — с <mark>цифрами</mark>, а не на глаз',
     lead: 'Калории нашей еды, цены залов и продуктов, новости и разборы. Без марафонов и чудо-диет.',
     news: 'Новости',
     allNews: 'Все новости',
@@ -35,7 +36,7 @@ const c = {
     title: 'Formada — oʻzbek taomlari kaloriyasi, Toshkent zallari va salomatlik jurnali',
     desc: 'Palov va somsada qancha kaloriya bor, kunlik meʼyor kalkulyatori, Toshkent tumanlaridagi sport zallari.',
     eyebrow: 'Toshkent · ovqat · mashgʻulot',
-    h1: 'Toshkentda ozish va mashq qilish — taxminan emas, raqamlar bilan',
+    h1: 'Toshkentda ozish va mashq qilish — taxminan emas, <mark>raqamlar</mark> bilan',
     lead: 'Taomlarimiz kaloriyasi, zallar va mahsulotlar narxi, yangiliklar va tahlillar.',
     news: 'Yangiliklar',
     allNews: 'Barcha yangiliklar',
@@ -50,7 +51,7 @@ const c = {
 <Base lang={lang} title={c.title} description={c.desc} route="">
   <section class="hero">
     <span class="eyebrow">{c.eyebrow}</span>
-    <h1>{c.h1}</h1>
+    <h1 set:html={c.h1} />
     <p class="lead">{c.lead}</p>
   </section>
 
@@ -77,6 +78,7 @@ const c = {
       <a class="tool" href={href(lang, 'kaloriya')}><span class="tool-n">{dishes.length}</span><strong>{c.kcal}</strong><span class="s">{c.kcalText}</span></a>
       <a class="tool" href={href(lang, 'kalkulyator', 'kalorii')}><span class="tool-n">kcal</span><strong>{c.calc}</strong><span class="s">{c.calcText}</span></a>
       <a class="tool" href={href(lang, 'zallar')}><span class="tool-n">{realGyms.length}</span><strong>{c.gymsT}</strong><span class="s">{c.gymsText}</span></a>
+      {lang === 'ru' && <a class="tool" href="/ru/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Калории в кафе</strong><span class="s">Evos, Les Ailes, Max Way и ещё {cafes.chains.length - 3} сетей Ташкента</span></a>}
     </div>
   </section>
 
@@ -85,7 +87,7 @@ const c = {
   <section>
     <h2>{c.dishes}</h2>
     <div class="grid dishes">
-      {dishes.map((d) => {
+      {dishes.slice(0, 10).map((d) => {
         const v = d.variants[0]; const p = v.portions[0];
         return (
           <a class="card" href={href(lang, 'kaloriya', d.slug)}>

@@ -1,0 +1,51 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import CafeTable from '../../../../components/CafeTable.astro';
+import { t } from '../../../../i18n';
+import { crumbsLd } from '../../../../crumbs';
+import { cafes, allCafeDishes } from '../../../../data/cafes';
+
+const s = t.ru;
+const n = allCafeDishes.length;
+const light = [...allCafeDishes].sort((a, b) => a.kcal - b.kcal).slice(0, 10);
+const heavy = [...allCafeDishes].sort((a, b) => b.kcal - a.kcal).slice(0, 10);
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блюд', url: '/ru/kaloriya/' }, { name: 'Кафе Ташкента' }];
+const title = 'Калорийность блюд в кафе Ташкента: Evos, Les Ailes, Max Way, Oqtepa и другие';
+const desc = `Калории, белки, жиры и углеводы ${n} блюд из ${cafes.chains.length} сетей Ташкента: лаваши, бургеры, пицца, шаурма. Самые лёгкие и самые тяжёлые позиции.`;
+---
+<Base lang="ru" title={`${title} — Formada`} description={desc} route="kaloriya/kafe" alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, '/ru/kaloriya/kafe/')]}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Калории в кафе Ташкента</h1>
+    <p class="lead">{n} блюд из {cafes.chains.length} сетей: сколько калорий в лаваше, бургере или пицце, которые мы реально заказываем.</p>
+  </section>
+
+  <div class="grid chains">
+    {cafes.chains.map((c) => (
+      <a class="card" href={`/ru/kaloriya/kafe/${c.slug}/`}>
+        <strong>{c.chain}</strong>
+        <span class="k">{c.dishes[0].kcal}–{c.dishes[c.dishes.length - 1].kcal}</span>
+        <span class="s">ккал · {c.dishes.length} блюд</span>
+      </a>
+    ))}
+  </div>
+
+  <section>
+    <h2>10 самых лёгких блюд</h2>
+    <CafeTable rows={light} showChain />
+  </section>
+  <section>
+    <h2>10 самых калорийных</h2>
+    <CafeTable rows={heavy} showChain />
+  </section>
+
+  <BotCta lang="ru" tag="cafe_list" text="Заказал в кафе? Сфоткай — Ugly Duck посчитает и впишет в дневной лимит" />
+
+  <section class="faq">
+    <h3>Откуда цифры</h3>
+    <p>Вес порции — из меню на сайте или в приложении сети. Если сеть публикует калорийность, ставим её («от сети»). Если нет — редакция считает по составу блюда («оценка»): лаваш, мясо, соус, сыр. Оценка может отличаться от реальной на 10–20%: в кафе кладут соус по-разному.</p>
+    <p class="note">Данные собраны {new Date(cafes.checked + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })}. Меню меняется — если видите расхождение, напишите в <a href="https://t.me/formada_uzb">Telegram</a>. <a href="/ru/kak-my-rabotaem/">Как мы работаем</a></p>
+  </section>
+</Base>

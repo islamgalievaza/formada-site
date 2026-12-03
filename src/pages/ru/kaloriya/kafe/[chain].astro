@@ -1,0 +1,35 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import CafeTable from '../../../../components/CafeTable.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { cafes, type Chain } from '../../../../data/cafes';
+
+export function getStaticPaths() {
+  return cafes.chains.map((c) => ({ params: { chain: c.slug }, props: { c } }));
+}
+const { c } = Astro.props as { c: Chain };
+const official = c.dishes.filter((d) => d.src === 'официально').length;
+const lightest = c.dishes[0];
+const heaviest = c.dishes[c.dishes.length - 1];
+const here = `/ru/kaloriya/kafe/${c.slug}/`;
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блюд', url: '/ru/kaloriya/' }, { name: 'Кафе Ташкента', url: '/ru/kaloriya/kafe/' }, { name: c.chain }];
+const title = `Калорийность меню ${c.chain} в Ташкенте: ${c.dishes.length} блюд с КБЖУ`;
+const desc = `Сколько калорий в блюдах ${c.chain}: ${c.dishes.length} позиций с весом, белками, жирами и углеводами. Самое лёгкое — ${lightest.name.toLowerCase()} (${lightest.kcal} ккал), самое тяжёлое — ${heaviest.name.toLowerCase()} (${heaviest.kcal} ккал).`.slice(0, 200);
+const others = cafes.chains.filter((x) => x.slug !== c.slug);
+---
+<Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, here)]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>Калорийность меню {c.chain}</h1>
+    <p class="answer">Самое лёгкое — <b>{lightest.name}</b>: {lightest.kcal} ккал. Самое тяжёлое — <b>{heaviest.name}</b>: {heaviest.kcal} ккал, это примерно {Math.round(heaviest.kcal / 18)}% дневной нормы в 1800 ккал.</p>
+  </section>
+  <CafeTable rows={c.dishes} />
+  <p class="note">{official > 0 ? `${official} из ${c.dishes.length} позиций — данные самой сети, остальные — оценка редакции по составу.` : 'Сеть не публикует калорийность: все цифры — оценка редакции по составу и весу из меню.'} {c.site && <>Меню: <a href={c.site} rel="nofollow noopener">{new URL(c.site).hostname}</a>.</>}</p>
+  <BotCta lang="ru" tag={`cafe_${c.slug.replace(/-/g, '_')}`} text={`Заказал в ${c.chain}? Сфоткай — Ugly Duck посчитает и скажет, сколько осталось на день`} />
+  <section>
+    <h2>Другие сети</h2>
+    <ul class="chips">{others.map((x) => <li><a href={`/ru/kaloriya/kafe/${x.slug}/`}>{x.chain}</a></li>)}</ul>
+  </section>
+</Base>

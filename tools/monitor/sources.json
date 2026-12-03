@@ -1,24 +1,161 @@
 {
-  "rss": [
-    {"name": "Kun.uz", "url": "https://kun.uz/ru/news/rss", "lang": "ru"},
-    {"name": "Kun.uz (uz)", "url": "https://kun.uz/news/rss", "lang": "uz"},
-    {"name": "Gazeta.uz", "url": "https://www.gazeta.uz/ru/rss/", "lang": "ru"},
-    {"name": "Gazeta.uz (uz)", "url": "https://www.gazeta.uz/oz/rss/", "lang": "uz"},
-    {"name": "Daryo", "url": "https://daryo.uz/ru/feed", "lang": "ru"},
-    {"name": "Daryo (uz)", "url": "https://daryo.uz/rss/", "lang": "uz"},
-    {"name": "Spot.uz", "url": "https://www.spot.uz/ru/rss/", "lang": "ru"},
-    {"name": "Podrobno.uz", "url": "https://podrobno.uz/rss/", "lang": "ru"},
-    {"name": "UzA", "url": "https://uza.uz/ru/rss", "lang": "ru"},
-    {"name": "Afisha.uz", "url": "https://www.afisha.uz/ru/rss", "lang": "ru"},
-    {"name": "Nuz.uz", "url": "https://nuz.uz/feed", "lang": "ru"},
-    {"name": "UzDaily", "url": "https://www.uzdaily.uz/ru/rss", "lang": "ru"},
-    {"name": "UPL", "url": "https://upl.uz/rss.xml", "lang": "ru"}
-  ],
-  "telegram": [
-    {"name": "Минздрав (ssvuz)", "channel": "ssvuz"},
-    {"name": "Минспорт (minsportuz)", "channel": "minsportuz"},
-    {"name": "Ekologiya.uz", "channel": "ekologiya_uz"},
-    {"name": "Afisha.uz", "channel": "afishauz"},
-    {"name": "Korzinka", "channel": "korzinkauz"}
-  ]
+ "rss": [
+  {
+   "name": "Kun.uz",
+   "url": "https://kun.uz/ru/news/rss",
+   "lang": "ru"
+  },
+  {
+   "name": "Kun.uz (uz)",
+   "url": "https://kun.uz/news/rss",
+   "lang": "uz"
+  },
+  {
+   "name": "Gazeta.uz",
+   "url": "https://www.gazeta.uz/ru/rss/",
+   "lang": "ru"
+  },
+  {
+   "name": "Gazeta.uz (uz)",
+   "url": "https://www.gazeta.uz/oz/rss/",
+   "lang": "uz"
+  },
+  {
+   "name": "Daryo",
+   "url": "https://daryo.uz/ru/feed",
+   "lang": "ru"
+  },
+  {
+   "name": "Daryo (uz)",
+   "url": "https://daryo.uz/rss/",
+   "lang": "uz"
+  },
+  {
+   "name": "Spot.uz",
+   "url": "https://www.spot.uz/ru/rss/",
+   "lang": "ru"
+  },
+  {
+   "name": "Podrobno.uz",
+   "url": "https://podrobno.uz/rss/",
+   "lang": "ru"
+  },
+  {
+   "name": "UzA",
+   "url": "https://uza.uz/ru/rss",
+   "lang": "ru"
+  },
+  {
+   "name": "Afisha.uz",
+   "url": "https://www.afisha.uz/ru/rss",
+   "lang": "ru"
+  },
+  {
+   "name": "Nuz.uz",
+   "url": "https://nuz.uz/feed",
+   "lang": "ru"
+  },
+  {
+   "name": "UzDaily",
+   "url": "https://www.uzdaily.uz/ru/rss",
+   "lang": "ru"
+  },
+  {
+   "name": "UPL",
+   "url": "https://upl.uz/rss.xml",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: здоровье Узбекистан",
+   "url": "https://news.google.com/rss/search?q=%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: Минздрав Узбекистана",
+   "url": "https://news.google.com/rss/search?q=%D0%9C%D0%B8%D0%BD%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: фитнес Ташкент",
+   "url": "https://news.google.com/rss/search?q=%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: спортзал Ташкент",
+   "url": "https://news.google.com/rss/search?q=%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B7%D0%B0%D0%BB%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: питание Узбекистан",
+   "url": "https://news.google.com/rss/search?q=%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: цены на продукты Узбекистан",
+   "url": "https://news.google.com/rss/search?q=%D1%86%D0%B5%D0%BD%D1%8B%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%8B%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: сахар Узбекистан",
+   "url": "https://news.google.com/rss/search?q=%D1%81%D0%B0%D1%85%D0%B0%D1%80%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: качество воздуха Ташкент",
+   "url": "https://news.google.com/rss/search?q=%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: марафон Ташкент",
+   "url": "https://news.google.com/rss/search?q=%D0%BC%D0%B0%D1%80%D0%B0%D1%84%D0%BE%D0%BD%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: ожирение Узбекистан",
+   "url": "https://news.google.com/rss/search?q=%D0%BE%D0%B6%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: диабет Узбекистан",
+   "url": "https://news.google.com/rss/search?q=%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: Toshkent sport zal",
+   "url": "https://news.google.com/rss/search?q=Toshkent%20sport%20zal%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Google News: sog'lom ovqatlanish",
+   "url": "https://news.google.com/rss/search?q=sog%27lom%20ovqatlanish%20when%3A2d&hl=ru&gl=RU&ceid=RU:ru",
+   "lang": "ru"
+  },
+  {
+   "name": "Lex.uz (новые акты)",
+   "url": "https://lex.uz/rss",
+   "lang": "uz"
+  }
+ ],
+ "telegram": [
+  {
+   "name": "Минздрав (ssvuz)",
+   "channel": "ssvuz"
+  },
+  {
+   "name": "Минспорт (minsportuz)",
+   "channel": "minsportuz"
+  },
+  {
+   "name": "Ekologiya.uz",
+   "channel": "ekologiya_uz"
+  },
+  {
+   "name": "Afisha.uz",
+   "channel": "afishauz"
+  },
+  {
+   "name": "Korzinka",
+   "channel": "korzinkauz"
+  }
+ ]
 }

@@ -77,6 +77,14 @@ def main():
     for s in cfg["telegram"]:
         try: items += list(parse_tg(fetch(f"https://t.me/s/{s['channel']}"), s))
         except Exception as e: errors.append(f"{s['name']}: {e}")
+    UZ = re.compile(r"узбекист|ташкент|самарканд|бухар|ферган|toshkent|o.?zbekiston|\.uz\b|\buz\b|минздрав|санэпид", re.I)
+    for it in items:   # Google News: «Заголовок - Издание» → отдельно, и только Узбекистан
+        if it["source"].startswith("Google News"):
+            head, _, outlet = it["title"].rpartition(" - ")
+            if head:
+                it["title"], it["source"] = head, f"{outlet} (через Google News)"
+            if not UZ.search(it["title"] + " " + it["source"] + " " + it["text"]):
+                it["link"] = ""
     picked, titles = [], set()
     for it in items:
         if not it["link"] or it["link"] in seen or (it["when"] and it["when"] < since):
