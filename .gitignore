@@ -3,3 +3,4 @@ dist/
 .astro/
 .DS_Store
 tools/monitor/seen.json
+tools/monitor/events_seen.json

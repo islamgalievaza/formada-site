@@ -1,5 +1,5 @@
 // Вставляет приглашение в бота перед вторым подзаголовком длинной статьи (3+ подзаголовка h2).
-// Ссылка несёт метку статьи: t.me/uglyduck_game?start=f_mid_<slug>.
+// Ссылка несёт метку статьи: t.me/Formada_app?start=f_mid_<slug>.
 const TEXT = {
   ru: { p: 'Считать калории вручную надоедает за неделю. Ugly Duck считает по фото тарелки и напоминает, когда ты пропал.', b: 'Попробовать в Telegram' },
   uz: { p: 'Kaloriyani qoʻlda hisoblash bir haftada joningizga tegadi. Ugly Duck likopcha suratidan hisoblaydi va yoʻqolib qolsangiz eslatadi.', b: 'Telegramda sinab koʻrish' },
@@ -18,7 +18,7 @@ export default function rehypeMidCta() {
       type: 'element', tagName: 'aside', properties: { className: ['cta', 'cta-mid'] },
       children: [
         { type: 'element', tagName: 'p', properties: {}, children: [{ type: 'text', value: t.p }] },
-        { type: 'element', tagName: 'a', properties: { className: ['btn'], href: `https://t.me/uglyduck_game?start=${tag}`, rel: 'noopener' }, children: [{ type: 'text', value: t.b }] },
+        { type: 'element', tagName: 'a', properties: { className: ['btn'], href: `https://t.me/Formada_app?start=${tag}`, rel: 'noopener' }, children: [{ type: 'text', value: t.b }] },
       ],
     };
     tree.children.splice(h2[1], 0, node);

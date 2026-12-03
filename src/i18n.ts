@@ -2,7 +2,7 @@ export const LANGS = ['ru', 'uz'] as const;
 export type Lang = (typeof LANGS)[number];
 export const langPaths = () => LANGS.map((lang) => ({ params: { lang } }));
 
-export const BOT = 'uglyduck_game';
+export const BOT = 'Formada_app';
 /** Ссылка в бота с меткой страницы: видно, какая страница привела человека. */
 export const botLink = (tag: string) =>
   `https://t.me/${BOT}?start=${('f_' + tag).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 64)}`;
