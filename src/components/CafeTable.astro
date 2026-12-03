@@ -1,5 +1,6 @@
 ---
 import type { CafeDish } from '../data/cafes';
+import Light from './Light.astro';
 interface Props { rows: (CafeDish & { chain?: string; chainSlug?: string })[]; showChain?: boolean }
 const { rows, showChain = false } = Astro.props;
 ---
@@ -9,7 +10,7 @@ const { rows, showChain = false } = Astro.props;
     <tbody>
       {rows.map((d) => (
         <tr>
-          <td>{d.name}</td>
+          <td><Light kcal100={(d.kcal / d.grams) * 100} /> {d.name}</td>
           {showChain && <td><a href={`/ru/kaloriya/kafe/${d.chainSlug}/`}>{d.chain}</a></td>}
           <td class="n">{d.grams}</td>
           <td class="n"><b>{d.kcal}</b></td>

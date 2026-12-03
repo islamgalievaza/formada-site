@@ -3,6 +3,7 @@ import Base from '../../../../layouts/Base.astro';
 import Crumbs from '../../../../components/Crumbs.astro';
 import BotCta from '../../../../components/BotCta.astro';
 import CafeTable from '../../../../components/CafeTable.astro';
+import LightLegend from '../../../../components/LightLegend.astro';
 import { t } from '../../../../i18n';
 import { crumbsLd } from '../../../../crumbs';
 import { cafes, allCafeDishes } from '../../../../data/cafes';
@@ -32,6 +33,7 @@ const desc = `Калории, белки, жиры и углеводы ${n} бл
     ))}
   </div>
 
+  <LightLegend />
   <section>
     <h2>10 самых лёгких блюд</h2>
     <CafeTable rows={light} showChain />

@@ -1,0 +1,8 @@
+---
+import { light, lightName, type Light } from '../data';
+import type { Lang } from '../i18n';
+interface Props { kcal100: number; lang?: Lang; label?: boolean }
+const { kcal100, lang = 'ru', label = false } = Astro.props;
+const l: Light = light(kcal100);
+---
+<span class={`light light-${l}`} title={`${Math.round(kcal100)} ккал на 100 г — ${lightName[lang][l]}`}><span class="ldot"></span>{label && lightName[lang][l]}</span>

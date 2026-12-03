@@ -3,6 +3,7 @@ import Base from '../../../../layouts/Base.astro';
 import Crumbs from '../../../../components/Crumbs.astro';
 import BotCta from '../../../../components/BotCta.astro';
 import CafeTable from '../../../../components/CafeTable.astro';
+import LightLegend from '../../../../components/LightLegend.astro';
 import { crumbsLd } from '../../../../crumbs';
 import { cafes, type Chain } from '../../../../data/cafes';
 
@@ -18,6 +19,10 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блю�
 const title = `Калорийность меню ${c.chain} в Ташкенте: ${c.dishes.length} блюд с КБЖУ`;
 const desc = `Сколько калорий в блюдах ${c.chain}: ${c.dishes.length} позиций с весом, белками, жирами и углеводами. Самое лёгкое — ${lightest.name.toLowerCase()} (${lightest.kcal} ккал), самое тяжёлое — ${heaviest.name.toLowerCase()} (${heaviest.kcal} ккал).`.slice(0, 200);
 const others = cafes.chains.filter((x) => x.slug !== c.slug);
+// «Чем заменить»: внутри одного вида блюда (первое слово названия) — самое тяжёлое → самое лёгкое
+const groups = new Map<string, typeof c.dishes>();
+for (const d of c.dishes) { const k = d.name.split(/[\s,]/)[0].toLowerCase(); groups.set(k, [...(groups.get(k) ?? []), d]); }
+const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ from: g[g.length - 1], to: g[0], save: g[g.length - 1].kcal - g[0].kcal })).filter((x) => x.save >= 100).sort((a, b) => b.save - a.save).slice(0, 3);
 ---
 <Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, here)]}>
   <section class="page-head">
@@ -25,7 +30,14 @@ const others = cafes.chains.filter((x) => x.slug !== c.slug);
     <h1>Калорийность меню {c.chain}</h1>
     <p class="answer">Самое лёгкое — <b>{lightest.name}</b>: {lightest.kcal} ккал. Самое тяжёлое — <b>{heaviest.name}</b>: {heaviest.kcal} ккал, это примерно {Math.round(heaviest.kcal / 18)}% дневной нормы в 1800 ккал.</p>
   </section>
+  <LightLegend />
   <CafeTable rows={c.dishes} />
+  {swaps.length > 0 && (
+    <section class="swaps">
+      <h2>Чем заменить</h2>
+      <ul>{swaps.map((x) => <li><span class="was">{x.from.name}</span> → <b>{x.to.name}</b><span class="sticker">−{x.save} ккал</span></li>)}</ul>
+    </section>
+  )}
   <p class="note">{official > 0 ? `${official} из ${c.dishes.length} позиций — данные самой сети, остальные — оценка редакции по составу.` : 'Сеть не публикует калорийность: все цифры — оценка редакции по составу и весу из меню.'} {c.site && <>Меню: <a href={c.site} rel="nofollow noopener">{new URL(c.site).hostname}</a>.</>}</p>
   <BotCta lang="ru" tag={`cafe_${c.slug.replace(/-/g, '_')}`} text={`Заказал в ${c.chain}? Сфоткай — Ugly Duck посчитает и скажет, сколько осталось на день`} />
   <section>

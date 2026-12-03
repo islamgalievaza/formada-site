@@ -4,6 +4,9 @@ import BotCta from '../../components/BotCta.astro';
 import LeadArticle from '../../components/LeadArticle.astro';
 import ArticleList from '../../components/ArticleList.astro';
 import { t, href, langPaths, type Lang } from '../../i18n';
+import Light from '../../components/Light.astro';
+import { botLink } from '../../i18n';
+const botLinkHero = botLink('hero');
 import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
 import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles';
 import { cafes, allCafeDishes } from '../../data/cafes';
@@ -22,7 +25,8 @@ const c = {
     title: 'Formada — калории узбекских блюд, залы Ташкента и журнал о здоровье',
     desc: 'Сколько калорий в плове и самсе, калькулятор нормы, фитнес-залы Ташкента по районам, меню недели с ценами Korzinka и новости о здоровье.',
     eyebrow: 'Ташкент · еда · тренировки',
-    h1: 'Худеть и тренироваться в Ташкенте — с <mark>цифрами</mark>, а не на глаз',
+    h1: 'Худеть в Ташкенте <mark>по цифрам</mark>, а не на глаз',
+    hand: 'и без чудо-диет',
     lead: 'Калории нашей еды, цены залов и продуктов, новости и разборы. Без марафонов и чудо-диет.',
     news: 'Новости',
     allNews: 'Все новости',
@@ -36,7 +40,8 @@ const c = {
     title: 'Formada — oʻzbek taomlari kaloriyasi, Toshkent zallari va salomatlik jurnali',
     desc: 'Palov va somsada qancha kaloriya bor, kunlik meʼyor kalkulyatori, Toshkent tumanlaridagi sport zallari.',
     eyebrow: 'Toshkent · ovqat · mashgʻulot',
-    h1: 'Toshkentda ozish va mashq qilish — taxminan emas, <mark>raqamlar</mark> bilan',
+    h1: 'Toshkentda taxminan emas, <mark>raqamlar bilan</mark> ozish',
+    hand: 'moʻjizaviy parhezlarsiz',
     lead: 'Taomlarimiz kaloriyasi, zallar va mahsulotlar narxi, yangiliklar va tahlillar.',
     news: 'Yangiliklar',
     allNews: 'Barcha yangiliklar',
@@ -52,6 +57,7 @@ const c = {
   <section class="hero">
     <span class="eyebrow">{c.eyebrow}</span>
     <h1 set:html={c.h1} />
+    <span class="hand hero-hand">{c.hand}</span>
     <p class="lead">{c.lead}</p>
   </section>
 
@@ -82,7 +88,24 @@ const c = {
     </div>
   </section>
 
-  {more.length > 0 && <section><h2>{c.read}</h2><ArticleList lang={lang} items={more} layout="grid" /></section>}
+  {lang === 'ru' && (
+    <section class="heroes">
+      <div class="heroes-text">
+        <span class="hand">новая рубрика</span>
+        <h2>Что я ем за неделю</h2>
+        <p>Ищем героев из Ташкента: студентов, мам, таксистов, айтишников. Вы присылаете, что едите неделю, мы считаем калории, белок и сколько это стоит, и публикуем дневник с вашим именем или без — как скажете.</p>
+        <a class="btn" href={botLinkHero} rel="noopener">Стать героем</a>
+      </div>
+      <div class="heroes-card" aria-hidden="true">
+        <span class="sticker">пример</span>
+        <span class="ava">?</span>
+        <q>«Минус 6 кг без отказа от плова: просто ем его в обед, а не на ночь»</q>
+        <small>Имя, возраст, профессия, район</small>
+      </div>
+    </section>
+  )}
+
+  {more.length > 0 && <section><h2>{c.read}</h2><ArticleList lang={lang} items={more} layout={more.length >= 3 ? "grid" : "list"} /></section>}
 
   <section>
     <h2>{c.dishes}</h2>
@@ -91,7 +114,7 @@ const c = {
         const v = d.variants[0]; const p = v.portions[0];
         return (
           <a class="card" href={href(lang, 'kaloriya', d.slug)}>
-            <strong>{d.name[lang]}</strong>
+            <strong><Light kcal100={v.kcal} lang={lang} /> {d.name[lang]}</strong>
             <span class="k">{kcalFor(v, p.g)} {s.kcal}</span>
             <span class="s">{p[lang]}, {p.g} {s.g}</span>
           </a>

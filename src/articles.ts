@@ -11,11 +11,11 @@ export const rubricName = {
 } as Record<Lang, Record<string, string>>;
 /** Цвет рубрики: фон обложки и метка. Тёмные насыщенные тона, белый текст читается на всех. */
 export const rubricColor: Record<string, string> = {
-  news: '#23415e',
-  menu: '#1f6b4a',
-  engineer: '#9a3d12',
-  story: '#5b3a78',
-  compare: '#0f5c63',
+  news: '#2459d6',
+  menu: '#e4572e',
+  engineer: '#0f3a2b',
+  story: '#7b61ff',
+  compare: '#0d8f8a',
 };
 
 /** Черновики видны только при разработке. */

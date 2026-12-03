@@ -1,0 +1,12 @@
+---
+import type { Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'ru' } = Astro.props;
+const ru = lang === 'ru';
+---
+<p class="legend">
+  <span class="hand">{ru ? 'светофор Formada:' : 'Formada svetofori:'}</span>
+  <span class="light light-g"><span class="ldot"></span>{ru ? 'до 120 ккал на 100 г — ешь спокойно' : '100 g da 120 kkal gacha'}</span>
+  <span class="light light-y"><span class="ldot"></span>{ru ? '120–250 — следи за порцией' : '120–250 — porsiyaga eʼtibor'}</span>
+  <span class="light light-r"><span class="ldot"></span>{ru ? 'больше 250 — плотная еда, ешь реже' : '250 dan koʻp — zich ovqat'}</span>
+</p>

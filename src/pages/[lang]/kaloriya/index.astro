@@ -2,6 +2,8 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
+import Light from '../../../components/Light.astro';
+import LightLegend from '../../../components/LightLegend.astro';
 import { t, href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { dishes, kcalFor } from '../../../data';
@@ -24,13 +26,14 @@ const rows = dishes.flatMap((d) => d.variants.map((v) => ({ d, v, p: v.portions[
     <h1>{copy.h1}</h1>
     <p class="lead">{copy.lead}</p>
   </section>
+  <LightLegend lang={lang} />
   <div class="tbl">
     <table>
       <thead><tr><th>{copy.dish}</th><th class="n">{s.kcal} {s.per100}</th><th>{s.portion}</th><th class="n">{s.kcal} {s.inPortion}</th></tr></thead>
       <tbody>
         {rows.map(({ d, v, p }) => (
           <tr>
-            <td><a href={href(lang, 'kaloriya', d.slug)}>{d.name[lang]}</a>{d.variants.length > 1 && <span class="note"> · {v.label[lang]}</span>}</td>
+            <td><Light kcal100={v.kcal} lang={lang} /> <a href={href(lang, 'kaloriya', d.slug)}>{d.name[lang]}</a>{d.variants.length > 1 && <span class="note"> · {v.label[lang]}</span>}</td>
             <td class="n">{v.kcal}</td>
             <td>{p[lang]}, {p.g} {s.g}</td>
             <td class="n"><b>{kcalFor(v, p.g)}</b></td>

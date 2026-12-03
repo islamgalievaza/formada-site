@@ -21,3 +21,11 @@ export const gyms = (gymsRaw as Gym[]).filter((g) => import.meta.env.DEV || !g.d
 export const MIN_GYMS = 3;
 export const gymsIn = (d: string) => gyms.filter((g) => g.district === d);
 export const kcalFor = (v: Variant, g: number) => Math.round((v.kcal * g) / 100);
+
+/** Светофор еды по калориям на 100 г: до 120 — зелёный, 120–250 — жёлтый, больше — красный. */
+export type Light = 'g' | 'y' | 'r';
+export const light = (kcal100: number): Light => (kcal100 < 120 ? 'g' : kcal100 <= 250 ? 'y' : 'r');
+export const lightName = {
+  ru: { g: 'лёгкое', y: 'умеренно', r: 'плотное' },
+  uz: { g: 'yengil', y: 'oʻrtacha', r: 'zich' },
+} as const;

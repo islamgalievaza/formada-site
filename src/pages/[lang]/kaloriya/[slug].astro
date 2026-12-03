@@ -2,6 +2,8 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
+import Light from '../../../components/Light.astro';
+import LightLegend from '../../../components/LightLegend.astro';
 import { t, href, fmt, date, CHECKED, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { dishes, kcalFor, type Dish } from '../../../data';
@@ -68,7 +70,7 @@ const related = dishes.filter((d) => d.slug !== dish.slug).slice(0, 6);
         <thead><tr><th>{s.variant}</th><th class="n">{s.kcal} {s.per100}</th><th class="n">{s.p}</th><th class="n">{s.f}</th><th class="n">{s.c}</th></tr></thead>
         <tbody>
           {dish.variants.map((v) => (
-            <tr><td>{v.label[lang]}</td><td class="n"><b>{v.kcal}</b></td><td class="n">{v.p} {s.g}</td><td class="n">{v.f} {s.g}</td><td class="n">{v.c} {s.g}</td></tr>
+            <tr><td><Light kcal100={v.kcal} lang={lang} label /> {v.label[lang]}</td><td class="n"><b>{v.kcal}</b></td><td class="n">{v.p} {s.g}</td><td class="n">{v.f} {s.g}</td><td class="n">{v.c} {s.g}</td></tr>
           ))}
         </tbody>
       </table>
@@ -89,6 +91,7 @@ const related = dishes.filter((d) => d.slug !== dish.slug).slice(0, 6);
       </table>
     </div>
     {dish.note && <p>{dish.note[lang]}</p>}
+    <LightLegend lang={lang} />
   </section>
 
   <BotCta lang={lang} tag={`dish_${dish.slug}`} text={s.cta.dish} />
