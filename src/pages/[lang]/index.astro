@@ -1,40 +1,90 @@
 ---
 import Base from '../../layouts/Base.astro';
 import BotCta from '../../components/BotCta.astro';
+import LeadArticle from '../../components/LeadArticle.astro';
+import ArticleList from '../../components/ArticleList.astro';
 import { t, href, langPaths, type Lang } from '../../i18n';
-import { dishes, districts, gymsIn, kcalFor } from '../../data';
+import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
+import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const s = t[lang];
-const copy = {
+const all = await articles(lang);
+const lead = all.find((a) => a.data.rubric !== 'news');
+const news = all.filter((a) => a.data.rubric === 'news' && a !== lead).slice(0, 4);
+const more = all.filter((a) => a !== lead && a.data.rubric !== 'news').slice(0, 3);
+const realGyms = gyms.filter((g) => !g.demo);
+const areas = districts.filter((d) => gymsIn(d.slug).some((g) => !g.demo));
+const c = {
   ru: {
-    title: 'Formada — калории узбекских блюд, калькулятор и залы Ташкента',
-    desc: 'Сколько калорий в плове, самсе и лагмане, калькулятор нормы калорий и фитнес-залы Ташкента по районам.',
-    h1: 'Калории узбекских блюд, калькулятор и залы Ташкента',
-    lead: 'Считаем то, что мы едим на самом деле: плов, самсу, манты. Подбираем зал рядом с домом.',
-    dishes: 'Калории блюд', calc: 'Калькулятор калорий', calcText: 'Сколько есть в день, чтобы худеть без голода.',
-    gyms: 'Залы по районам', more: 'Все блюда',
+    title: 'Formada — калории узбекских блюд, залы Ташкента и журнал о здоровье',
+    desc: 'Сколько калорий в плове и самсе, калькулятор нормы, фитнес-залы Ташкента по районам, меню недели с ценами Korzinka и новости о здоровье.',
+    eyebrow: 'Ташкент · еда · тренировки',
+    h1: 'Худеть и тренироваться в Ташкенте — с цифрами, а не на глаз',
+    lead: 'Калории нашей еды, цены залов и продуктов, новости и разборы. Без марафонов и чудо-диет.',
+    news: 'Новости',
+    allNews: 'Все новости',
+    tools: 'Инструменты',
+    kcal: 'Калории блюд', kcalText: `${dishes.length} узбекских блюд: на 100 г и на порцию`,
+    calc: 'Калькулятор калорий', calcText: 'Норма в день, чтобы держать вес или худеть',
+    gymsT: 'Залы Ташкента', gymsText: `${realGyms.length} залов в ${areas.length} районах: адреса, часы, телефоны`,
+    read: 'Читать ещё', dishes: 'Сколько калорий в нашей еде', allDishes: 'Все блюда',
   },
   uz: {
-    title: 'Formada — oʻzbek taomlari kaloriyasi, kalkulyator va Toshkent zallari',
-    desc: 'Palov, somsa va lagʻmonda qancha kaloriya bor, kunlik kaloriya kalkulyatori va Toshkent tumanlaridagi sport zallari.',
-    h1: 'Oʻzbek taomlari kaloriyasi, kalkulyator va Toshkent zallari',
-    lead: 'Biz haqiqatda yeydigan narsalarni hisoblaymiz: palov, somsa, manti. Uyingizga yaqin zalni topamiz.',
-    dishes: 'Taomlar kaloriyasi', calc: 'Kaloriya kalkulyatori', calcText: 'Ochlik qilmasdan ozish uchun kuniga qancha yeyish kerak.',
-    gyms: 'Tumanlar boʻyicha zallar', more: 'Barcha taomlar',
+    title: 'Formada — oʻzbek taomlari kaloriyasi, Toshkent zallari va salomatlik jurnali',
+    desc: 'Palov va somsada qancha kaloriya bor, kunlik meʼyor kalkulyatori, Toshkent tumanlaridagi sport zallari.',
+    eyebrow: 'Toshkent · ovqat · mashgʻulot',
+    h1: 'Toshkentda ozish va mashq qilish — taxminan emas, raqamlar bilan',
+    lead: 'Taomlarimiz kaloriyasi, zallar va mahsulotlar narxi, yangiliklar va tahlillar.',
+    news: 'Yangiliklar',
+    allNews: 'Barcha yangiliklar',
+    tools: 'Vositalar',
+    kcal: 'Taomlar kaloriyasi', kcalText: `${dishes.length} ta oʻzbek taomi: 100 g va porsiya uchun`,
+    calc: 'Kaloriya kalkulyatori', calcText: 'Vaznni saqlash yoki ozish uchun kunlik meʼyor',
+    gymsT: 'Toshkent zallari', gymsText: `${areas.length} tumanda ${realGyms.length} ta zal`,
+    read: 'Yana oʻqing', dishes: 'Taomlarimizda qancha kaloriya bor', allDishes: 'Barcha taomlar',
   },
 }[lang];
 ---
-<Base lang={lang} title={copy.title} description={copy.desc} route="">
-  <section>
-    <h1>{copy.h1}</h1>
-    <p class="lead">{copy.lead}</p>
+<Base lang={lang} title={c.title} description={c.desc} route="">
+  <section class="hero">
+    <span class="eyebrow">{c.eyebrow}</span>
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.lead}</p>
   </section>
 
+  {lead && (
+    <section class="front">
+      <LeadArticle lang={lang} a={lead} />
+      {news.length > 0 && (
+        <aside class="newsbox" style={`--rc:${rubricColor.news}`}>
+          <h2><span class="rdot"></span>{c.news}</h2>
+          <ul>
+            {news.map((n) => (
+              <li><a href={href(lang, 'zhurnal', n.data.slug)}><span class="meta">{fmtDateShort(lang, n.data.date)}</span>{n.data.title}</a></li>
+            ))}
+          </ul>
+          <a class="more" href={href(lang, 'rubrika', 'novosti')}>{c.allNews} →</a>
+        </aside>
+      )}
+    </section>
+  )}
+
   <section>
-    <h2>{copy.dishes}</h2>
-    <div class="grid">
+    <h2>{c.tools}</h2>
+    <div class="tools">
+      <a class="tool" href={href(lang, 'kaloriya')}><span class="tool-n">{dishes.length}</span><strong>{c.kcal}</strong><span class="s">{c.kcalText}</span></a>
+      <a class="tool" href={href(lang, 'kalkulyator', 'kalorii')}><span class="tool-n">kcal</span><strong>{c.calc}</strong><span class="s">{c.calcText}</span></a>
+      <a class="tool" href={href(lang, 'zallar')}><span class="tool-n">{realGyms.length}</span><strong>{c.gymsT}</strong><span class="s">{c.gymsText}</span></a>
+    </div>
+  </section>
+
+  {more.length > 0 && <section><h2>{c.read}</h2><ArticleList lang={lang} items={more} layout="grid" /></section>}
+
+  <section>
+    <h2>{c.dishes}</h2>
+    <div class="grid dishes">
       {dishes.map((d) => {
         const v = d.variants[0]; const p = v.portions[0];
         return (
@@ -46,19 +96,6 @@ const copy = {
         );
       })}
     </div>
-    <p><a href={href(lang, 'kaloriya')}>{copy.more} →</a></p>
-  </section>
-
-  <section>
-    <h2>{copy.calc}</h2>
-    <p>{copy.calcText} <a href={href(lang, 'kalkulyator', 'kalorii')}>{copy.calc} →</a></p>
-  </section>
-
-  <section>
-    <h2>{copy.gyms}</h2>
-    <ul class="chips">
-      {districts.map((d) => <li><a href={href(lang, 'zallar', d.slug)}>{d[lang]}</a>{gymsIn(d.slug).length > 0 && ` · ${gymsIn(d.slug).length}`}</li>)}
-    </ul>
   </section>
 
   <BotCta lang={lang} tag="home" text={s.cta.dish} />

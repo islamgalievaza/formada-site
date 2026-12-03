@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
+import rehypeMidCta from './src/plugins/rehype-mid-cta.mjs';
 
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`./src/data/${f}`, import.meta.url), 'utf8'));
 const gyms = read('gyms.json').filter((g) => !g.demo);
@@ -30,6 +31,7 @@ export default defineConfig({
   site: 'https://formada.uz',
   trailingSlash: 'always',
   build: { inlineStylesheets: 'always' },
+  markdown: { rehypePlugins: [rehypeMidCta] },
   integrations: [
     sitemap({
       i18n: { defaultLocale: 'ru', locales: { ru: 'ru', uz: 'uz-Latn' } },

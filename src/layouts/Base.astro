@@ -1,4 +1,9 @@
 ---
+import '@fontsource/manrope/400.css';
+import '@fontsource/manrope/600.css';
+import '@fontsource/manrope/700.css';
+import '@fontsource/unbounded/600.css';
+import '@fontsource/unbounded/700.css';
 import '../styles/global.css';
 import { t, href, type Lang } from '../i18n';
 
@@ -12,12 +17,20 @@ interface Props {
   jsonld?: object[];
   /** на каких языках есть эта страница (по умолчанию на обоих) */
   alts?: Lang[];
+  /** картинка для превью в Telegram и соцсетях, путь от корня сайта */
+  image?: string;
+  ogType?: 'website' | 'article';
+  /** ширина колонки: обычная или для чтения */
+  wide?: boolean;
 }
-const { lang, title, description, route, noindex = false, jsonld = [], alts = ['ru', 'uz'] } = Astro.props;
+const { lang, title, description, route, noindex = false, jsonld = [], alts = ['ru', 'uz'], image = '/og/default.png', ogType = 'website' } = Astro.props;
 const parts = route.split('/').filter(Boolean);
 const abs = (l: Lang) => new URL(href(l, ...parts), Astro.site).href;
 const other: Lang = lang === 'ru' ? 'uz' : 'ru';
 const s = t[lang];
+const img = new URL(image, Astro.site).href;
+const path = Astro.url.pathname;
+const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zhurnal' && path.startsWith(href(lang, 'rubrika')));
 ---
 <!doctype html>
 <html lang={lang === 'uz' ? 'uz-Latn' : 'ru'}>
@@ -38,38 +51,54 @@ const s = t[lang];
         </>}
       </>
     )}
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Formada" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={abs(lang)} />
+    <meta property="og:image" content={img} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content={lang === 'uz' ? 'uz_UZ' : 'ru_RU'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1f7a54" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Unbounded:wght@600;700&display=swap" />
+    {lang === 'ru' && <link rel="alternate" type="application/rss+xml" title="Formada — журнал" href="/ru/rss.xml" />}
     {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
   </head>
   <body>
     <header class="top">
       <div class="in">
-        <a class="logo" href={href(lang)}>Formada</a>
+        <a class="logo" href={href(lang)} aria-label="Formada"><span class="logo-mark" aria-hidden="true">F</span>Formada</a>
         <nav aria-label={s.tagline}>
-          <a href={href(lang, 'zhurnal')}>{s.nav.mag}</a>
-          <a href={href(lang, 'kaloriya')}>{s.nav.kcal}</a>
-          <a href={href(lang, 'kalkulyator', 'kalorii')}>{s.nav.calc}</a>
-          <a href={href(lang, 'zallar')}>{s.nav.gyms}</a>
+          <a href={href(lang, 'zhurnal')} class:list={[{ on: active('zhurnal') }]}>{s.nav.mag}</a>
+          <a href={href(lang, 'kaloriya')} class:list={[{ on: active('kaloriya') }]}>{s.nav.kcal}</a>
+          <a href={href(lang, 'kalkulyator', 'kalorii')} class:list={[{ on: active('kalkulyator') }]}>{s.nav.calc}</a>
+          <a href={href(lang, 'zallar')} class:list={[{ on: active('zallar') || active('zal') }]}>{s.nav.gyms}</a>
         </nav>
-        <a class="lang" href={alts.includes(other) ? href(other, ...parts) : href(other, 'zhurnal')} hreflang={other === 'uz' ? 'uz-Latn' : 'ru'} lang={other}>{t[other].langName}</a>
+        <a class="lang" href={alts.includes(other) ? href(other, ...parts) : href(other, 'zhurnal')} hreflang={other === 'uz' ? 'uz-Latn' : 'ru'} lang={other}>{other === 'uz' ? 'UZ' : 'RU'}</a>
       </div>
     </header>
     <main class="in">
       <slot />
     </main>
     <footer>
-      <div class="in">
-        <span>{s.footer}</span>
-        <span>{s.coach} · <a href="https://t.me/uglyduck_game">@uglyduck_game</a></span>
+      <div class="in foot">
+        <div class="foot-brand">
+          <a class="logo" href={href(lang)}><span class="logo-mark" aria-hidden="true">F</span>Formada</a>
+          <p>{s.footer}</p>
+        </div>
+        <ul class="foot-links">
+          <li><a href={href(lang, 'zhurnal')}>{s.nav.mag}</a></li>
+          <li><a href={href(lang, 'kaloriya')}>{s.nav.kcal}</a></li>
+          <li><a href={href(lang, 'kalkulyator', 'kalorii')}>{s.nav.calc}</a></li>
+          <li><a href={href(lang, 'zallar')}>{s.nav.gyms}</a></li>
+        </ul>
+        <ul class="foot-links">
+          <li><a href="https://t.me/formada_uzb">Telegram · Formada.uz</a></li>
+          <li><a href="https://t.me/uglyduck_game">{s.coach}</a></li>
+          {lang === 'ru' && <li><a href="/ru/rss.xml">RSS</a></li>}
+        </ul>
       </div>
     </footer>
   </body>

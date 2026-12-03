@@ -1,0 +1,14 @@
+---
+import { href, type Lang } from '../i18n';
+import { rubricName, rubricColor, fmtDateShort, readingMinutes, minLabel, tilePath, type Article } from '../articles';
+interface Props { lang: Lang; a: Article }
+const { lang, a } = Astro.props;
+---
+<a class="lead-a" href={href(lang, 'zhurnal', a.data.slug)} style={`--rc:${rubricColor[a.data.rubric]}`}>
+  <img src={tilePath(a)} width="1200" height="630" alt="" loading="eager" decoding="async" />
+  <span class="lead-text">
+    <span class="meta"><span class="rdot"></span>{rubricName[lang][a.data.rubric]} · {fmtDateShort(lang, a.data.date)} · {minLabel(lang, readingMinutes(a))}</span>
+    <strong>{a.data.title}</strong>
+    <span class="s">{a.data.description}</span>
+  </span>
+</a>

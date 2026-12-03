@@ -6,7 +6,7 @@ import BotCta from '../../../components/BotCta.astro';
 import ArticleList from '../../../components/ArticleList.astro';
 import { t, href, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { articles, rubricName, rubricSlug, fmtDate, type Article } from '../../../articles';
+import { articles, rubricName, rubricSlug, rubricColor, fmtDate, readingMinutes, minLabel, ogPath, type Article } from '../../../articles';
 
 export async function getStaticPaths() {
   const all = await articles();
@@ -14,38 +14,94 @@ export async function getStaticPaths() {
 }
 const lang = Astro.params.lang as Lang;
 const { a, alts } = Astro.props as { a: Article; alts: Lang[] };
-const { Content } = await render(a);
+const { Content, headings } = await render(a);
 const s = t[lang];
 const d = a.data;
 const here = href(lang, 'zhurnal', d.slug);
+const url = new URL(here, Astro.site).href;
+const cover = ogPath(a);
+const mins = readingMinutes(a);
+const toc = headings.filter((x) => x.depth === 2);
 const crumbs = [{ name: s.crumbs.home, url: href(lang) }, { name: s.nav.mag, url: href(lang, 'zhurnal') }, { name: rubricName[lang][d.rubric], url: href(lang, 'rubrika', rubricSlug[d.rubric]) }, { name: d.title }];
 const ld = {
   '@context': 'https://schema.org', '@type': d.rubric === 'news' ? 'NewsArticle' : 'Article',
   headline: d.title, description: d.description, inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru',
+  image: [new URL(cover, Astro.site).href],
   datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
-  author: { '@type': 'Person', name: d.author }, publisher: { '@type': 'Organization', name: 'Formada', url: new URL('/', Astro.site).href },
-  mainEntityOfPage: new URL(here, Astro.site).href,
+  author: { '@type': 'Person', name: d.author, url: 'https://www.instagram.com/az_islamgaliev/' },
+  publisher: { '@type': 'Organization', name: 'Formada', url: new URL('/', Astro.site).href },
+  mainEntityOfPage: url,
 };
-const related = (await articles(lang)).filter((x) => x.data.slug !== d.slug).slice(0, 3);
-const L = lang === 'ru' ? { by: 'Автор', rev: 'Проверил', src: 'Источники', more: 'Ещё в журнале', upd: 'обновлено', draft: 'Черновик. На сайт не попадёт, пока не одобришь.' } : { by: 'Muallif', rev: 'Tekshirdi', src: 'Manbalar', more: 'Jurnalda yana', upd: 'yangilangan', draft: 'Qoralama.' };
+const all = await articles(lang);
+const sameRubric = all.filter((x) => x.data.slug !== d.slug && x.data.rubric === d.rubric);
+const related = [...sameRubric, ...all.filter((x) => x.data.slug !== d.slug && x.data.rubric !== d.rubric)].slice(0, 3);
+const L = lang === 'ru'
+  ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте также', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Инженер и маркетолог. В блоге @az_islamgaliev разбирает, как приложения и сервисы забирают деньги и внимание. Создатель тренера Ugly Duck.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
+  : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Yana oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Muhandis va marketolog. @az_islamgaliev blogida ilovalar pul va eʼtiborni qanday olishini tahlil qiladi. Ugly Duck murabbiyi muallifi.', note: 'Material shifokor maslahatini almashtirmaydi.' };
+const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(d.title)}`;
 ---
-<Base lang={lang} title={`${d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
+<Base lang={lang} title={`${d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} image={cover} ogType="article" jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
   {d.draft && <p class="demo">{L.draft}</p>}
-  <article class="article">
-    <header>
+  <article class="article" style={`--rc:${rubricColor[d.rubric]}`}>
+    <header class="a-head">
       <Crumbs items={crumbs} />
+      <a class="rubric" href={href(lang, 'rubrika', rubricSlug[d.rubric])}>{rubricName[lang][d.rubric]}</a>
       <h1>{d.title}</h1>
       <p class="lead">{d.description}</p>
-      <p class="byline">{L.by}: {d.author} · {fmtDate(lang, d.date)}{d.updated && ` · ${L.upd} ${fmtDate(lang, d.updated)}`}{d.reviewedBy && ` · ${L.rev}: ${d.reviewedBy}`}</p>
+      <div class="byline">
+        <span class="avatar" aria-hidden="true">АИ</span>
+        <span><b>{d.author}</b><br />{fmtDate(lang, d.date)}{d.updated && ` · ${L.upd} ${fmtDate(lang, d.updated)}`} · {minLabel(lang, mins)} {L.read}</span>
+      </div>
     </header>
-    <div class="prose"><Content /></div>
+
+    <div class="a-body">
+      <aside class="a-side">
+        {d.summary && d.summary.length > 0 && (
+          <section class="short">
+            <h2>{L.short}</h2>
+            <ul>{d.summary.map((x) => <li>{x}</li>)}</ul>
+          </section>
+        )}
+        {toc.length >= 3 && (
+          <nav class="toc" aria-label={L.toc}>
+            <h2>{L.toc}</h2>
+            <ol>{toc.map((x) => <li><a href={`#${x.slug}`}>{x.text}</a></li>)}</ol>
+          </nav>
+        )}
+      </aside>
+      <div class="prose"><Content /></div>
+    </div>
   </article>
+
   <BotCta lang={lang} tag={d.botTag ?? `art_${d.slug}`} text={d.cta ?? s.cta.article} />
+
+  <div class="share">
+    <span>{L.share}</span>
+    <a class="chip" href={tgShare} rel="noopener">{L.tg}</a>
+    <button class="chip" type="button" id="copy-link" data-url={url} data-ok={L.copied}>{L.copy}</button>
+  </div>
+
+  <section class="author">
+    <span class="avatar big" aria-hidden="true">АИ</span>
+    <div><b>{d.author}</b>{d.reviewedBy && <span class="note"> · проверил: {d.reviewedBy}</span>}<p>{L.bio}</p></div>
+  </section>
+
   {d.sources.length > 0 && (
     <section class="sources">
       <h2>{L.src}</h2>
       <ol>{d.sources.map((x) => <li><a href={x.url} rel="nofollow noopener">{x.title}</a></li>)}</ol>
+      <p class="note">{L.note}</p>
     </section>
   )}
-  {related.length > 0 && <section><h2>{L.more}</h2><ArticleList lang={lang} items={related} /></section>}
+
+  {related.length > 0 && <section><h2>{L.more}</h2><ArticleList lang={lang} items={related} layout="grid" /></section>}
+
+  <script>
+    const b = document.getElementById('copy-link');
+    b?.addEventListener('click', async () => {
+      const url = b.dataset.url ?? location.href;
+      try { await navigator.clipboard.writeText(url); b.textContent = b.dataset.ok ?? 'OK'; }
+      catch { prompt('', url); }
+    });
+  </script>
 </Base>

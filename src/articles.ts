@@ -3,16 +3,36 @@ import type { Lang } from './i18n';
 
 export type Article = CollectionEntry<'articles'>;
 export const RUBRICS = ['news', 'menu', 'engineer', 'story', 'compare'] as const;
+export type Rubric = (typeof RUBRICS)[number];
 export const rubricSlug: Record<string, string> = { news: 'novosti', menu: 'menyu-nedeli', engineer: 'inzhener-razbiraet', story: 'istorii', compare: 'zamery' };
 export const rubricName = {
   ru: { news: 'Новости', menu: 'Меню недели', engineer: 'Инженер разбирает', story: 'Истории', compare: 'Замеры' },
   uz: { news: 'Yangiliklar', menu: 'Hafta menyusi', engineer: 'Muhandis tahlili', story: 'Hikoyalar', compare: 'Oʻlchovlar' },
 } as Record<Lang, Record<string, string>>;
+/** Цвет рубрики: фон обложки и метка. Тёмные насыщенные тона, белый текст читается на всех. */
+export const rubricColor: Record<string, string> = {
+  news: '#23415e',
+  menu: '#1f6b4a',
+  engineer: '#9a3d12',
+  story: '#5b3a78',
+  compare: '#0f5c63',
+};
 
 /** Черновики видны только при разработке. */
 export async function articles(lang?: Lang) {
   const all = await getCollection('articles', (a) => import.meta.env.DEV || !a.data.draft);
-  return all.filter((a) => !lang || a.data.lang === lang).sort((a, b) => +b.data.date - +a.data.date);
+  return all.filter((a) => !lang || a.data.lang === lang).sort((a, b) => +b.data.date - +a.data.date || a.data.slug.localeCompare(b.data.slug));
 }
 export const fmtDate = (lang: Lang, d: Date) =>
   d.toLocaleDateString(lang === 'uz' ? 'uz-Latn-UZ' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+export const fmtDateShort = (lang: Lang, d: Date) =>
+  d.toLocaleDateString(lang === 'uz' ? 'uz-Latn-UZ' : 'ru-RU', { day: 'numeric', month: 'long' });
+
+/** Минуты чтения: ~180 слов в минуту для русского текста. Таблицы считаем как текст. */
+export function readingMinutes(a: Article) {
+  const words = (a.body ?? '').replace(/[#|*_>\-`\[\]()]/g, ' ').split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 180));
+}
+export const minLabel = (lang: Lang, n: number) => (lang === 'uz' ? `${n} daqiqa` : `${n} мин`);
+export const ogPath = (a: Article) => `/og/${a.data.lang}-${a.data.slug}.png`;
+export const tilePath = (a: Article) => `/og/tile-${a.data.lang}-${a.data.slug}.png`;

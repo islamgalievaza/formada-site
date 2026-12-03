@@ -11,6 +11,10 @@ const articles = defineCollection({
     slug: z.string().regex(/^[a-z0-9-]+$/),
     title: z.string(),
     description: z.string().max(200),
+    /** 2–4 пункта для блока «Коротко» в начале статьи */
+    summary: z.array(z.string()).max(5).optional(),
+    /** короткая подпись на обложке: «349 000 сум», «AQI 225» */
+    kicker: z.string().max(24).optional(),
     rubric: z.enum(['news', 'menu', 'engineer', 'story', 'compare']),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
