@@ -8,6 +8,10 @@ summary:
   - "С 1 января 2027 года импорт сахара ограничен квотой 300 тысяч тонн"
   - "Отрасль ждёт роста цен на 15–28%, ЦБ рисков не видит"
   - "Хороший повод убрать сахар из напитков"
+photo:
+  src: /images/zhurnal/kvota-na-sahar-2027.jpg
+  author: "Suzy Hazelwood"
+  url: https://www.pexels.com/photo/close-up-photo-of-sugar-cubes-in-glass-jar-2523659/
 rubric: news
 date: 2026-12-03
 botTag: news_sugar

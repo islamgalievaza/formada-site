@@ -6,7 +6,7 @@ import BotCta from '../../../components/BotCta.astro';
 import ArticleList from '../../../components/ArticleList.astro';
 import { t, href, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { articles, rubricName, rubricSlug, rubricColor, fmtDate, readingMinutes, minLabel, ogPath, type Article } from '../../../articles';
+import { articles, rubricName, rubricSlug, rubricColor, fmtDate, readingMinutes, minLabel, ogPath, heroSrcset, type Article } from '../../../articles';
 
 export async function getStaticPaths() {
   const all = await articles();
@@ -28,7 +28,7 @@ const ld = {
   headline: d.title, description: d.description, inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru',
   image: [new URL(cover, Astro.site).href],
   datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
-  author: { '@type': 'Person', name: d.author, url: 'https://www.instagram.com/az_islamgaliev/' },
+  author: { '@type': 'Organization', name: d.author, url: new URL('/', Astro.site).href },
   publisher: { '@type': 'Organization', name: 'Formada', url: new URL('/', Astro.site).href },
   mainEntityOfPage: url,
 };
@@ -36,23 +36,30 @@ const all = await articles(lang);
 const sameRubric = all.filter((x) => x.data.slug !== d.slug && x.data.rubric === d.rubric);
 const related = [...sameRubric, ...all.filter((x) => x.data.slug !== d.slug && x.data.rubric !== d.rubric)].slice(0, 3);
 const L = lang === 'ru'
-  ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте также', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Инженер и маркетолог. В блоге @az_islamgaliev разбирает, как приложения и сервисы забирают деньги и внимание. Создатель тренера Ugly Duck.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
-  : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Yana oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Muhandis va marketolog. @az_islamgaliev blogida ilovalar pul va eʼtiborni qanday olishini tahlil qiladi. Ugly Duck murabbiyi muallifi.', note: 'Material shifokor maslahatini almashtirmaydi.' };
+  ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте также', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Formada — медиа о еде, тренировках и залах Ташкента. Считаем по реальным ценам и проверяем цифры по первоисточникам.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
+  : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Yana oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Formada — Toshkentdagi ovqat, mashgʻulot va zallar haqidagi media. Haqiqiy narxlar va birlamchi manbalar asosida hisoblaymiz.', note: 'Material shifokor maslahatini almashtirmaydi.' };
 const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(d.title)}`;
 ---
 <Base lang={lang} title={`${d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} image={cover} ogType="article" jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
   {d.draft && <p class="demo">{L.draft}</p>}
   <article class="article" style={`--rc:${rubricColor[d.rubric]}`}>
     <header class="a-head">
-      <Crumbs items={crumbs} />
+      <Crumbs items={crumbs.slice(0, -1)} />
       <a class="rubric" href={href(lang, 'rubrika', rubricSlug[d.rubric])}>{rubricName[lang][d.rubric]}</a>
       <h1>{d.title}</h1>
       <p class="lead">{d.description}</p>
       <div class="byline">
-        <span class="avatar" aria-hidden="true">АИ</span>
+        <span class="avatar" aria-hidden="true">F</span>
         <span><b>{d.author}</b><br />{fmtDate(lang, d.date)}{d.updated && ` · ${L.upd} ${fmtDate(lang, d.updated)}`} · {minLabel(lang, mins)} {L.read}</span>
       </div>
     </header>
+
+    {d.photo && (
+      <figure class="a-photo">
+        <img src={d.photo.src} srcset={heroSrcset(a)} sizes="(max-width: 1080px) 100vw, 1048px" width="1600" height="840" alt="" loading="eager" decoding="async" />
+        <figcaption>{lang === 'ru' ? 'Фото' : 'Surat'}: <a href={d.photo.url} rel="nofollow noopener">{d.photo.author} / Pexels</a></figcaption>
+      </figure>
+    )}
 
     <div class="a-body">
       <aside class="a-side">
@@ -82,7 +89,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
   </div>
 
   <section class="author">
-    <span class="avatar big" aria-hidden="true">АИ</span>
+    <span class="avatar big" aria-hidden="true">F</span>
     <div><b>{d.author}</b>{d.reviewedBy && <span class="note"> · проверил: {d.reviewedBy}</span>}<p>{L.bio}</p></div>
   </section>
 

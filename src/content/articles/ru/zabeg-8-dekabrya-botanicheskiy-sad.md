@@ -8,6 +8,10 @@ summary:
   - "Старт в 10:00 в Ботаническом саду"
   - "Дистанции 2,5, 8 и 25 км, участие 360 000 сум"
   - "2,5 км можно пройти, чередуя бег и шаг"
+photo:
+  src: /images/zhurnal/zabeg-8-dekabrya-botanicheskiy-sad.jpg
+  author: "RUN 4 FFWPU"
+  url: https://www.pexels.com/photo/man-and-woman-in-blue-shirts-jogging-together-10417368/
 rubric: news
 date: 2026-12-03
 botTag: news_run0812

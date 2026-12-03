@@ -4,10 +4,10 @@ import type { Lang } from './i18n';
 export type Article = CollectionEntry<'articles'>;
 export const RUBRICS = ['news', 'menu', 'engineer', 'story', 'compare'] as const;
 export type Rubric = (typeof RUBRICS)[number];
-export const rubricSlug: Record<string, string> = { news: 'novosti', menu: 'menyu-nedeli', engineer: 'inzhener-razbiraet', story: 'istorii', compare: 'zamery' };
+export const rubricSlug: Record<string, string> = { news: 'novosti', menu: 'menyu-nedeli', engineer: 'kak-eto-ustroeno', story: 'istorii', compare: 'zamery' };
 export const rubricName = {
-  ru: { news: 'Новости', menu: 'Меню недели', engineer: 'Инженер разбирает', story: 'Истории', compare: 'Замеры' },
-  uz: { news: 'Yangiliklar', menu: 'Hafta menyusi', engineer: 'Muhandis tahlili', story: 'Hikoyalar', compare: 'Oʻlchovlar' },
+  ru: { news: 'Новости', menu: 'Меню недели', engineer: 'Как это устроено', story: 'Истории', compare: 'Замеры' },
+  uz: { news: 'Yangiliklar', menu: 'Hafta menyusi', engineer: 'Bu qanday ishlaydi', story: 'Hikoyalar', compare: 'Oʻlchovlar' },
 } as Record<Lang, Record<string, string>>;
 /** Цвет рубрики: фон обложки и метка. Тёмные насыщенные тона, белый текст читается на всех. */
 export const rubricColor: Record<string, string> = {
@@ -36,3 +36,6 @@ export function readingMinutes(a: Article) {
 export const minLabel = (lang: Lang, n: number) => (lang === 'uz' ? `${n} daqiqa` : `${n} мин`);
 export const ogPath = (a: Article) => `/og/${a.data.lang}-${a.data.slug}.png`;
 export const tilePath = (a: Article) => `/og/tile-${a.data.lang}-${a.data.slug}.png`;
+/** Картинка для карточки: фото 800px, если есть, иначе плитка рубрики. */
+export const cardImage = (a: Article) => (a.data.photo ? a.data.photo.src.replace(/\.jpg$/, '-800.jpg') : tilePath(a));
+export const heroSrcset = (a: Article) => (a.data.photo ? `${a.data.photo.src.replace(/\.jpg$/, '-800.jpg')} 800w, ${a.data.photo.src} 1600w` : undefined);

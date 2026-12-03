@@ -23,7 +23,7 @@ const c = {
   </section>
   {lead ? (
     <>
-      <LeadArticle lang={lang} a={lead} />
+      <LeadArticle lang={lang} a={lead} wide />
       {rest.length > 0 && <section><h2>{c.fresh}</h2><ArticleList lang={lang} items={rest} /></section>}
     </>
   ) : <p>{c.empty}</p>}

@@ -8,6 +8,10 @@ summary:
   - "Люди ощущают инфляцию в 10,2%, в Ташкенте — 12,1%"
   - "Сильнее всего дорожают мясо и молочка"
   - "Дешёвый белок: яйца, курица, маш, нут, творог"
+photo:
+  src: /images/zhurnal/belok-podeshevle-myaso-dorozhaet.jpg
+  author: "Doğan Alpaslan Demir"
+  url: https://www.pexels.com/photo/close-up-of-brown-chicken-eggs-in-a-basket-38341850/
 rubric: news
 date: 2026-12-03
 botTag: news_protein

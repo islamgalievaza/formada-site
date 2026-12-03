@@ -8,6 +8,10 @@ summary:
   - "1 декабря Ташкент был третьим в мире по загрязнению воздуха"
   - "Выше AQI 150 тренировку лучше перенести в зал или домой"
   - "Правительство обсуждает отмену уличных занятий в грязные дни"
+photo:
+  src: /images/zhurnal/vozduh-tashkent-trenirovki-na-ulice.jpg
+  author: "Egg thing"
+  url: https://www.pexels.com/photo/panoramic-view-of-skyscrapers-in-smog-16576646/
 rubric: news
 date: 2026-12-03
 botTag: news_air

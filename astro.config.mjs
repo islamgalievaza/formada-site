@@ -13,7 +13,7 @@ const liveDistricts = new Set(
 );
 
 // Опубликованные статьи: язык → рубрика → число. Пустые разделы не идут в sitemap.
-const RUB = { novosti: 'news', 'menyu-nedeli': 'menu', 'inzhener-razbiraet': 'engineer', istorii: 'story', zamery: 'compare' };
+const RUB = { novosti: 'news', 'menyu-nedeli': 'menu', 'kak-eto-ustroeno': 'engineer', istorii: 'story', zamery: 'compare' };
 const pub = { ru: {}, uz: {} };
 for (const l of ['ru', 'uz']) {
   const dir = new URL(`./src/content/articles/${l}/`, import.meta.url);

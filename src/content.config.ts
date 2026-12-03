@@ -18,9 +18,11 @@ const articles = defineCollection({
     rubric: z.enum(['news', 'menu', 'engineer', 'story', 'compare']),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    author: z.string().default('Азамат Исламгалиев'),
+    author: z.string().default('Редакция Formada'),
     reviewedBy: z.string().optional(),
     sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
+    /** фото с правом использования: путь, автор, ссылка на оригинал */
+    photo: z.object({ src: z.string(), author: z.string(), url: z.string().url() }).optional(),
     botTag: z.string().optional(),
     cta: z.string().optional(),
     draft: z.boolean().default(true),

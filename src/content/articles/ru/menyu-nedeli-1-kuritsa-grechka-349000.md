@@ -9,6 +9,10 @@ summary:
   - "Около 1500 ккал и 110 г белка в день"
   - "Курица, яйца и творог дают почти весь белок"
   - "Овощи докупаются на базаре отдельно"
+photo:
+  src: /images/zhurnal/menyu-nedeli-1-kuritsa-grechka-349000.jpg
+  author: "Đặng Thanh Tú"
+  url: https://www.pexels.com/photo/assorted-fresh-vegetables-and-eggs-in-containers-in-bazaar-5659198/
 rubric: menu
 date: 2026-12-07
 botTag: menu_1
