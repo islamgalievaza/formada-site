@@ -1,0 +1,26 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import Icon from '../../../../components/Icon.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { CITIES, CATS, inCity, cityCats, places } from '../../../../data/places';
+export function getStaticPaths() {
+  return Object.keys(CITIES).filter((c) => c !== 'other' && places.some((p) => p.city === c)).map((city) => ({ params: { city } }));
+}
+const { city } = Astro.params as { city: string };
+const C = CITIES[city]; const all = inCity(city); const cats = cityCats(city);
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Спорт', url: '/ru/sport/' }, { name: C.ru }];
+---
+<Base lang="ru" title={`Спорт ${C.in}: залы, бассейны, секции — ${all.length} мест | Formada`} description={`Где заниматься спортом ${C.in}: ${cats.slice(0, 5).map((k) => CATS[k].many.toLowerCase()).join(', ')}. Адреса, часы работы и контакты.`} route={`sport/${city}`} alts={['ru']} noindex={all.length < 3} jsonld={[crumbsLd(Astro.site!, items, `/ru/sport/${city}/`)]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>Спорт {C.in}</h1>
+    <p class="lead">{all.length} мест на карте: выберите, чем хотите заниматься.</p>
+  </section>
+  <div class="cat-grid">
+    {cats.map((k) => {
+      const n = all.filter((p) => p.category === k).length;
+      return <a class="cat" href={`/ru/sport/${city}/${k}/`} style={`--kc:${CATS[k].color}`}><span class="cat-i"><Icon name={CATS[k].icon} size={26} /></span><strong>{CATS[k].many}</strong><span class="cat-n">{n}</span></a>;
+    })}
+  </div>
+</Base>

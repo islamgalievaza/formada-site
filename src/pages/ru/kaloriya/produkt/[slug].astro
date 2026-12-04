@@ -1,0 +1,90 @@
+---
+// Страница продукта: калории и КБЖУ на 100 г и на порцию, светофор, сравнение с похожими, чем заменить. Данные USDA (CC0).
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import Light from '../../../../components/Light.astro';
+import AdSlot from '../../../../components/AdSlot.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { light, lightName } from '../../../../data';
+import { foods, kcalPortion, proteinPer100kcal, usdaUrl, r1, type Food } from '../../../../data/foods';
+
+export function getStaticPaths() {
+  return foods.map((x) => ({ params: { slug: x.slug }, props: { x } }));
+}
+const { x } = Astro.props as { x: Food };
+const same = foods.filter((y) => y.group === x.group && y.slug !== x.slug);
+const lighter = same.filter((y) => y.kcal < x.kcal * 0.85 && y.kcal > x.kcal * 0.35 && y.kcal >= 10).sort((a, b) => b.kcal - a.kcal).slice(0, 4);
+const n = (v: number) => String(v).replace('.', ',');
+const similar = same.sort((a, b) => Math.abs(a.kcal - x.kcal) - Math.abs(b.kcal - x.kcal)).slice(0, 6);
+const p1 = x.portions[0];
+const zone = lightName.ru[light(x.kcal)];
+const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
+const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
+const title = `${x.name_ru}: калорийность и БЖУ на 100 г${p1 ? ` и в ${p1.ru.replace(/^1 /, '1 ')}` : ''} | Formada`;
+const description = `В 100 г — ${Math.round(x.kcal)} ккал, белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г.${p1 ? ` ${p1.ru[0].toUpperCase() + p1.ru.slice(1)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200);
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории', url: '/ru/kaloriya/' }, { name: 'Продукты', url: '/ru/kaloriya/produkty/' }, { name: x.name_ru }];
+const faq = [
+  { q: `Сколько калорий в 100 г — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(x.kcal)} ккал. Белки — ${n(x.p)} г, жиры — ${n(x.f)} г, углеводы — ${n(x.c)} г.` },
+  ...(p1 ? [{ q: `Сколько калорий в ${p1.ru.replace(/^1 /, 'одной ').replace(/^стакан/, 'стакане')}?`, a: `Около ${kcalPortion(x, p1.g)} ккал, если ${p1.ru} весит примерно ${p1.g} г.` }] : []),
+  { q: 'Это много или мало?', a: `По нашему светофору это ${zone.toLowerCase()}: меньше 120 ккал на 100 г — зелёная зона, 120–250 — жёлтая, больше 250 — красная. Светофор показывает плотность калорий, а не «полезно — вредно».` },
+];
+const ld = [
+  crumbsLd(Astro.site!, items, `/ru/kaloriya/produkt/${x.slug}/`),
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base lang="ru" title={title} description={description} route={`kaloriya/produkt/${x.slug}`} alts={['ru']} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <span class="eyebrow">{x.group}{x.state ? ` · ${x.state}` : ''}</span>
+    <h1>{x.name_ru}: калорийность и БЖУ</h1>
+  </section>
+
+  <section class="fd">
+    <div class="fd-main">
+      <div class="fd-k"><b>{n(Math.round(x.kcal))}</b><span>ккал<br />в 100 г</span></div>
+      <Light kcal100={x.kcal} label />
+      <dl class="fd-m">
+        <div><dt>Белки</dt><dd>{n(x.p)} г</dd></div>
+        <div><dt>Жиры</dt><dd>{n(x.f)} г</dd></div>
+        <div><dt>Углеводы</dt><dd>{n(x.c)} г</dd></div>
+        {x.fiber != null && <div><dt>Клетчатка</dt><dd>{n(x.fiber!)} г</dd></div>}
+        {x.sugar != null && <div><dt>Сахара</dt><dd>{n(x.sugar!)} г</dd></div>}
+      </dl>
+      <div class="fd-bar" aria-label="Доля калорий из белков, жиров и углеводов">
+        <i style={`width:${share.p}%;background:#2459d6`}></i><i style={`width:${share.f}%;background:#e4572e`}></i><i style={`width:${share.c}%;background:#c6a700`}></i>
+      </div>
+      <p class="note">Калории из белков {share.p}% · жиров {share.f}% · углеводов {share.c}% · белка на 100 ккал — {n(proteinPer100kcal(x))} г</p>
+    </div>
+    {x.portions.length > 0 && (
+      <div class="fd-por">
+        <h2>В порции</h2>
+        <ul>
+          {x.portions.map((p) => <li><span>{p.ru[0].toUpperCase() + p.ru.slice(1)} · {p.g} г{p.est && '*'}</span><b>{kcalPortion(x, p.g)} ккал</b></li>)}
+        </ul>
+        {x.portions.some((p) => p.est) && <p class="note">* вес порции примерный</p>}
+      </div>
+    )}
+  </section>
+
+  {lighter.length > 0 && (
+    <section>
+      <h2>Чем заменить, если нужно меньше калорий</h2>
+      <div class="fd-list">{lighter.map((y) => <a href={`/ru/kaloriya/produkt/${y.slug}/`}><Light kcal100={y.kcal} /> <span>{y.name_ru}</span><b>{Math.round(y.kcal)} ккал</b></a>)}</div>
+    </section>
+  )}
+
+  <section>
+    <h2>Похожие продукты</h2>
+    <div class="fd-list">{similar.map((y) => <a href={`/ru/kaloriya/produkt/${y.slug}/`}><Light kcal100={y.kcal} /> <span>{y.name_ru}</span><b>{Math.round(y.kcal)} ккал</b></a>)}</div>
+  </section>
+
+  <section>
+    <h2>Частые вопросы</h2>
+    <div class="faq">{faq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+  </section>
+
+  {x.analog && x.note && <p class="note"><b>Важно:</b> {x.note[0].toUpperCase() + x.note.slice(1)}. Это ближайший аналог из базы USDA.</p>}
+  <AdSlot slot="article" />
+  <p class="note">Источник: USDA FoodData Central — «<a href={usdaUrl(x.usda_id)} rel="nofollow noopener">{x.usda_name}</a>». Цифры на 100 г съедобной части; у конкретного продукта и рецепта они могут отличаться. <a href="/ru/kak-my-rabotaem/">Как мы работаем</a></p>
+</Base>

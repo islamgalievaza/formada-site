@@ -28,6 +28,11 @@ for (const l of ['ru', 'uz']) {
 // События: прошедшие не отдаём в sitemap (страница остаётся с noindex)
 const todayTash = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
 const pastEvents = new Set(read('events.json').filter((e) => (e.end_date ?? e.date) < todayTash).map((e) => e.id));
+// Каталог спорта (OSM): в sitemap только страницы с данными
+const placesRaw = read('places.json');
+const richPlace = new Set(placesRaw.filter((p) => [p.address, p.phone, p.website, p.opening_hours, p.instagram, p.telegram].filter(Boolean).length >= 1).map((p) => p.slug));
+const cityCount = {}; const cityCat = {};
+for (const p of placesRaw) { cityCount[p.city] = (cityCount[p.city] || 0) + 1; const k = p.city + '|' + p.category; cityCat[k] = (cityCat[k] || 0) + 1; }
 const pubCount = (l) => Object.values(pub[l]).reduce((a, b) => a + b, 0);
 
 export default defineConfig({
@@ -44,6 +49,12 @@ export default defineConfig({
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
         if (d) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;
+        const pl = p.match(/^\/ru\/mesto\/([^/]+)\/$/);
+        if (pl) return richPlace.has(pl[1]);
+        const sc = p.match(/^\/ru\/sport\/([^/]+)\/([^/]+)\/$/);
+        if (sc) return (cityCat[sc[1] + '|' + sc[2]] || 0) >= 2;
+        const sci = p.match(/^\/ru\/sport\/([^/]+)\/$/);
+        if (sci) return (cityCount[sci[1]] || 0) >= 3;
         const ev = p.match(/^\/ru\/afisha\/([^/]+)\/$/);
         if (ev) return !pastEvents.has(ev[1]);
         const j = p.match(/^\/(ru|uz)\/zhurnal\/$/);

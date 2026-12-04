@@ -1,0 +1,34 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import AdSlot from '../../../../components/AdSlot.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { CITIES, CATS, places, MIN_LIST } from '../../../../data/places';
+export function getStaticPaths() {
+  const keys = new Set(places.filter((p) => p.city !== 'other').map((p) => `${p.city}|${p.category}`));
+  return [...keys].map((k) => { const [city, cat] = k.split('|'); return { params: { city, cat } }; });
+}
+const { city, cat } = Astro.params as { city: string; cat: string };
+const C = CITIES[city]; const K = CATS[cat];
+const list = places.filter((p) => p.city === city && p.category === cat).sort((a, b) => Number(!!b.address) - Number(!!a.address) || a.name.ru.localeCompare(b.name.ru, 'ru'));
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Спорт', url: '/ru/sport/' }, { name: C.ru, url: `/ru/sport/${city}/` }, { name: K.many }];
+const ld = [crumbsLd(Astro.site!, items, `/ru/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/ru/mesto/${p.slug}/`, name: p.name.ru })) }];
+---
+<Base lang="ru" title={`${K.many} ${C.in} — ${list.length} адресов на карте | Formada`} description={`${K.many} ${C.in}: ${list.slice(0, 4).map((p) => p.name.ru).join(', ')} и другие. Адреса, часы работы, телефоны и сайты.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru']} noindex={list.length < MIN_LIST} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{K.many} {C.in}</h1>
+    <p class="lead">{list.length} мест по данным OpenStreetMap. Нажмите, чтобы увидеть адрес, часы и как добраться.</p>
+  </section>
+  <div class="pl-list">
+    {list.map((p) => (
+      <a class="pl" href={`/ru/mesto/${p.slug}/`} style={`--kc:${K.color}`}>
+        <strong>{p.name.ru}</strong>
+        <span>{p.address ?? 'адрес уточняется'}</span>
+        <span class="pl-tags">{p.opening_hours && <em>часы указаны</em>}{p.phone && <em>телефон</em>}{(p.website || p.instagram || p.telegram) && <em>сайт или соцсети</em>}</span>
+      </a>
+    ))}
+  </div>
+  <AdSlot slot="article" />
+  <p class="note">Данные: © участники OpenStreetMap (лицензия ODbL). Нашли ошибку или хотите добавить своё место — <a href="https://t.me/formada_uzb?direct">напишите нам</a>.</p>
+</Base>
