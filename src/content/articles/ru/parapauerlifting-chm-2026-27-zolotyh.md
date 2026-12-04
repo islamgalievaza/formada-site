@@ -28,7 +28,7 @@ sources:
     url: https://www.paralympic.org/news/bahrain-2026-day-5-review-unstoppable-oluwafemiayo-clinches-fifth-world-title
   - title: "Podrobno.uz: сборная Узбекистана — лучшая во всех возрастных категориях"
     url: https://podrobno.uz/cat/sport/sbornaya-uzbekistana-stala-luchshey-vo-vsekh-vozrastnykh-kategoriyakh-chempionata-mira-po-parapauerl
-draft: true
+draft: false
 ---
 
 Пока вся страна следила за шахматами в Женеве, в Манаме (Бахрейн) закончился чемпионат мира по парапауэрлифтингу. Сборная Узбекистана привезла 49 медалей: 27 золотых, 13 серебряных и 9 бронзовых. И заняла первое место в общекомандном зачёте сразу в трёх возрастах — среди взрослых, молодёжи и юниоров.
