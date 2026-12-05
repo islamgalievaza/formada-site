@@ -4,6 +4,7 @@ import Crumbs from '../../../../components/Crumbs.astro';
 import AdSlot from '../../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../../crumbs';
 import { CITIES, CATS, places, MIN_LIST } from '../../../../data/places';
+import { districts } from '../../../../data';
 export function getStaticPaths() {
   const keys = new Set(places.filter((p) => p.city !== 'other').map((p) => `${p.city}|${p.category}`));
   return [...keys].map((k) => { const [city, cat] = k.split('|'); return { params: { city, cat } }; });
@@ -11,6 +12,7 @@ export function getStaticPaths() {
 const { city, cat } = Astro.params as { city: string; cat: string };
 const C = CITIES[city]; const K = CATS[cat];
 const list = places.filter((p) => p.city === city && p.category === cat).sort((a, b) => Number(!!b.address) - Number(!!a.address) || a.name.ru.localeCompare(b.name.ru, 'ru'));
+const byDist = city === 'tashkent' ? districts.map((d) => ({ d, n: list.filter((p) => (p as any).district === d.slug).length })).filter((x) => x.n) : [];
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Спорт', url: '/ru/sport/' }, { name: C.ru, url: `/ru/sport/${city}/` }, { name: K.many }];
 const ld = [crumbsLd(Astro.site!, items, `/ru/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/ru/mesto/${p.slug}/`, name: p.name.ru })) }];
 ---
@@ -29,6 +31,15 @@ const ld = [crumbsLd(Astro.site!, items, `/ru/sport/${city}/${cat}/`), { '@conte
       </a>
     ))}
   </div>
+  {byDist.length > 0 && <section>
+    <h2>{K.many} по районам Ташкента</h2>
+    <p class="chips">{byDist.map(({ d, n }) => <a href={`/ru/zallar/${d.slug}/`}>{d.ru} · {n}</a>)}</p>
+  </section>}
   <AdSlot slot="article" />
   <p class="note">Данные: © участники OpenStreetMap (лицензия ODbL). Нашли ошибку или хотите добавить своё место — <a href="https://t.me/formada_uzb?direct">напишите нам</a>.</p>
 </Base>
+<style>
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;color:var(--fg);background:var(--surface)}
+  .chips a:hover{border-color:var(--accent)}
+</style>

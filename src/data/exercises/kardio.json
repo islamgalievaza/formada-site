@@ -1,0 +1,1374 @@
+[
+  {
+    "slug": "berpi",
+    "group": "kardio",
+    "equipment": "ves-tela",
+    "level": 2,
+    "home": true,
+    "ru": {
+      "name": "Берпи",
+      "title": "Берпи: как делать правильно, техника и ошибки",
+      "desc": "Берпи — как делать правильно: техника по шагам, какие мышцы работают, ошибки новичков, облегчённый вариант и схема интервалов для дома без инвентаря.",
+      "intro": "Берпи — упражнение из приседа, упора лёжа, отжимания и прыжка в одном движении. Быстро разгоняет пульс, нагружает почти всё тело и не требует инвентаря.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Квадрицепсы",
+        "Ягодицы",
+        "Грудные мышцы"
+      ],
+      "extra": [
+        "Трицепс",
+        "Плечи",
+        "Мышцы кора",
+        "Икры"
+      ],
+      "steps": [
+        "Встаньте прямо, ноги на ширине плеч.",
+        "Присядьте и поставьте ладони на пол перед стопами.",
+        "Прыжком или шагом отправьте ноги назад в упор лёжа.",
+        "Сделайте отжимание или просто коснитесь грудью пола.",
+        "Прыжком верните ноги к рукам.",
+        "Выпрыгните вверх с хлопком над головой и мягко приземлитесь."
+      ],
+      "mistakes": [
+        "Провисшая поясница в упоре лёжа — нагрузка на спину. Держите пресс напряжённым.",
+        "Жёсткое приземление на прямые ноги — удар по коленям. Приземляйтесь мягко на носки.",
+        "Погоня за скоростью в ущерб технике — к концу подхода берпи превращается в падение на пол."
+      ],
+      "tips": [
+        "Новичкам — без прыжка и без отжимания, ноги отводить шагом.",
+        "Дышите ритмично: выдох на прыжке.",
+        "Делайте берпи интервалами, а не на количество за раз.",
+        "При проблемах с коленями или лишнем весе начните с облегчённого варианта."
+      ],
+      "sets": "30 сек работы / 30 сек отдыха, 6–10 раундов",
+      "women": "Начните с берпи без прыжка и отжимания: 20 секунд работы, 40 секунд отдыха.",
+      "variants": [
+        {
+          "name": "Берпи без отжимания",
+          "note": "Проще, подходит новичкам."
+        },
+        {
+          "name": "Берпи с шагом назад",
+          "note": "Без прыжков, мягко для коленей."
+        },
+        {
+          "name": "Берпи с прыжком на тумбу",
+          "note": "Сложнее, больше работы для ног."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Сколько калорий сжигают берпи?",
+          "a": "Зависит от веса и темпа. Это одно из самых энергозатратных упражнений с весом тела, но точная цифра у каждого своя."
+        },
+        {
+          "q": "Сколько берпи делать в день новичку?",
+          "a": "Начните с 3–5 подходов по 5–8 повторений или интервалов по 20–30 секунд и увеличивайте постепенно."
+        },
+        {
+          "q": "Можно ли делать берпи каждый день?",
+          "a": "Можно в небольшом объёме, если нет боли в суставах. Но лучше давать телу день отдыха между тяжёлыми тренировками."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Berpi",
+      "title": "Berpi: qanday toʻgʻri bajariladi, texnika va xatolar",
+      "desc": "Berpi — qanday toʻgʻri bajariladi: bosqichma-bosqich texnika, ishlaydigan mushaklar, xatolar, yengil varianti va uyda jihozsiz interval sxemasi.",
+      "intro": "Berpi — choʻkkalash, yotib tayanch, otjimaniya va sakrashdan iborat bitta harakat. Pulsni tez koʻtaradi, deyarli butun tanani yuklaydi va jihoz talab qilmaydi.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Kvadritseps",
+        "Dumba mushaklari",
+        "Koʻkrak mushaklari"
+      ],
+      "extra": [
+        "Triceps",
+        "Yelkalar",
+        "Kor mushaklari",
+        "Boldir"
+      ],
+      "steps": [
+        "Tik turing, oyoqlar yelka kengligida.",
+        "Choʻkkalab, kaftlarni oyoq oldidagi polga qoʻying.",
+        "Sakrab yoki qadam bilan oyoqlarni orqaga, yotib tayanch holatiga yuboring.",
+        "Otjimaniya qiling yoki shunchaki koʻkrak bilan polga teging.",
+        "Sakrab oyoqlarni qoʻllarga qaytaring.",
+        "Bosh ustida chapak chalib yuqoriga sakrang va yumshoq qoʻning."
+      ],
+      "mistakes": [
+        "Yotib tayanchda bel osilib qoladi — orqaga yuk. Qorinni tarang tuting.",
+        "Toʻgʻri oyoqlarga qattiq qoʻnish — tizzaga zarba. Oyoq uchlariga yumshoq qoʻning.",
+        "Texnika hisobiga tezlikka intilish — yondashuv oxirida berpi polga yiqilishga aylanadi."
+      ],
+      "tips": [
+        "Yangi boshlovchilar uchun — sakrashsiz va otjimaniyasiz, oyoqlarni qadam bilan oling.",
+        "Ritmik nafas oling: sakrashda nafas chiqaring.",
+        "Berpini bir martalik son uchun emas, intervallar bilan qiling.",
+        "Tizzada muammo yoki ortiqcha vazn boʻlsa, yengil variantdan boshlang."
+      ],
+      "sets": "30 soniya ish / 30 soniya dam, 6–10 raund",
+      "women": "Sakrashsiz va otjimaniyasiz berpidan boshlang: 20 soniya ish, 40 soniya dam.",
+      "variants": [
+        {
+          "name": "Otjimaniyasiz berpi",
+          "note": "Osonroq, yangi boshlovchilarga mos."
+        },
+        {
+          "name": "Orqaga qadam bilan berpi",
+          "note": "Sakrashsiz, tizzalar uchun yumshoq."
+        },
+        {
+          "name": "Tumbaga sakrash bilan berpi",
+          "note": "Qiyinroq, oyoqlar koʻproq ishlaydi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Berpi qancha kaloriya yoqadi?",
+          "a": "Vazn va tempga bogʻliq. Bu oʻz vazni bilan eng koʻp energiya talab qiladigan mashqlardan biri, lekin aniq raqam har kimda har xil."
+        },
+        {
+          "q": "Yangi boshlovchi kuniga nechta berpi qilishi kerak?",
+          "a": "5–8 takrordan 3–5 yondashuv yoki 20–30 soniyalik intervallardan boshlang va asta-sekin oshiring."
+        },
+        {
+          "q": "Berpini har kuni qilsa boʻladimi?",
+          "a": "Boʻgʻimlarda ogʻriq boʻlmasa, kichik hajmda mumkin. Lekin ogʻir mashgʻulotlar orasida tanaga bir kun dam bergan maʼqul."
+        }
+      ]
+    },
+    "similar": [
+      "dzhamping-dzhek",
+      "krugovaya-trenirovka-tabata-doma",
+      "pryzhki-na-tumbu"
+    ]
+  },
+  {
+    "slug": "pryzhki-na-skakalke",
+    "group": "kardio",
+    "equipment": "kardio",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Прыжки на скакалке",
+      "title": "Прыжки на скакалке: техника, польза и программа",
+      "desc": "Прыжки на скакалке: как прыгать правильно, какую длину скакалки выбрать, какие мышцы работают, ошибки и схема интервалов для похудения и выносливости.",
+      "intro": "Скакалка — простое и дешёвое кардио, которое можно делать дома, во дворе и в зале. Тренирует выносливость, координацию и икроножные мышцы.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Икроножные мышцы"
+      ],
+      "extra": [
+        "Квадрицепсы",
+        "Плечи",
+        "Предплечья",
+        "Мышцы кора"
+      ],
+      "steps": [
+        "Подберите длину: встаньте на середину скакалки, ручки должны доходить до подмышек.",
+        "Встаньте прямо, локти прижаты к бокам, кисти на уровне пояса.",
+        "Вращайте скакалку кистями, а не всей рукой.",
+        "Прыгайте невысоко, на 2–3 см от пола, на носках.",
+        "Колени чуть согнуты, приземление мягкое.",
+        "Держите ровный ритм и дыхание."
+      ],
+      "mistakes": [
+        "Высокие прыжки — быстро устаёте и сильнее бьёте суставы.",
+        "Вращение всей рукой от плеча — руки забиваются, ритм сбивается.",
+        "Приземление на пятки и прямые колени.",
+        "Прыжки на бетоне или асфальте без амортизации."
+      ],
+      "tips": [
+        "Прыгайте в кроссовках на резиновом покрытии, деревянном полу или коврике.",
+        "Начните с коротких интервалов, икры с непривычки сильно болят.",
+        "Если сбились, не останавливайтесь надолго — сразу продолжайте."
+      ],
+      "sets": "30 сек прыжков / 30 сек отдыха, 8–10 раундов; со временем 1–3 мин без остановки",
+      "women": "Начните с 20–30 секунд прыжков и минуты отдыха. При слабом тазовом дне или после родов лучше сначала посоветоваться с врачом.",
+      "variants": [
+        {
+          "name": "С ноги на ногу",
+          "note": "Как лёгкий бег на месте, проще держать ритм долго."
+        },
+        {
+          "name": "Двойные прыжки",
+          "note": "За один прыжок скакалка проходит дважды, высокая интенсивность."
+        },
+        {
+          "name": "Прыжки без скакалки",
+          "note": "Имитация движения, если мало места или низкий потолок."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Помогает ли скакалка похудеть?",
+          "a": "Скакалка тратит много энергии, но вес снижается за счёт общего дефицита калорий. Скакалка — хороший инструмент, а не волшебная таблетка."
+        },
+        {
+          "q": "Сколько прыгать на скакалке в день?",
+          "a": "Новичку хватит 10–15 минут интервалами 3–4 раза в неделю. Объём увеличивайте постепенно."
+        },
+        {
+          "q": "Вредна ли скакалка для коленей?",
+          "a": "При низких мягких прыжках на носках и нормальной поверхности нагрузка умеренная. При болях в коленях лучше выбрать велотренажёр или эллипс."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Arqon sakrash (skakalka)",
+      "title": "Arqon sakrash: texnika, foyda va dastur",
+      "desc": "Arqon sakrash: qanday toʻgʻri sakrash kerak, skakalka uzunligini tanlash, ishlaydigan mushaklar, xatolar va ozish hamda chidamlilik uchun intervallar.",
+      "intro": "Skakalka — uyda, hovlida va zalda bajarish mumkin boʻlgan oddiy va arzon kardio. Chidamlilik, muvofiqlashtirish va boldir mushaklarini mashq qildiradi.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Boldir mushaklari"
+      ],
+      "extra": [
+        "Kvadritseps",
+        "Yelkalar",
+        "Bilak mushaklari",
+        "Kor mushaklari"
+      ],
+      "steps": [
+        "Uzunlikni tanlang: skakalka oʻrtasiga turing, dastaklar qoʻltiqqacha yetishi kerak.",
+        "Tik turing, tirsaklar yonga bosilgan, kaftlar bel darajasida.",
+        "Skakalkani butun qoʻl bilan emas, bilak bilan aylantiring.",
+        "Oyoq uchida, poldan 2–3 sm baland sakrang.",
+        "Tizzalar biroz bukilgan, qoʻnish yumshoq.",
+        "Bir tekis ritm va nafasni saqlang."
+      ],
+      "mistakes": [
+        "Baland sakrash — tez charchaysiz va boʻgʻimlarga kuchliroq zarba tushadi.",
+        "Yelkadan butun qoʻl bilan aylantirish — qoʻllar charchaydi, ritm buziladi.",
+        "Tovonga va toʻgʻri tizzalarga qoʻnish.",
+        "Amortizatsiyasiz beton yoki asfaltda sakrash."
+      ],
+      "tips": [
+        "Krossovkada, rezina qoplama, yogʻoch pol yoki gilamchada sakrang.",
+        "Qisqa intervallardan boshlang, odatlanmagan boldirlar qattiq ogʻriydi.",
+        "Adashib qolsangiz, uzoq toʻxtamang — darhol davom eting."
+      ],
+      "sets": "30 soniya sakrash / 30 soniya dam, 8–10 raund; vaqt oʻtib 1–3 daqiqa toʻxtamasdan",
+      "women": "20–30 soniya sakrash va bir daqiqa damdan boshlang. Tos tubi kuchsiz boʻlsa yoki tugʻruqdan keyin avval shifokor bilan maslahatlashing.",
+      "variants": [
+        {
+          "name": "Oyoqdan oyoqqa",
+          "note": "Joyida yengil yugurishga oʻxshaydi, ritmni uzoq saqlash osonroq."
+        },
+        {
+          "name": "Ikki marta aylantirish",
+          "note": "Bitta sakrashda skakalka ikki marta oʻtadi, yuqori intensivlik."
+        },
+        {
+          "name": "Skakalkasiz sakrash",
+          "note": "Joy kam yoki shift past boʻlsa, harakatni taqlid qilish."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Skakalka ozishga yordam beradimi?",
+          "a": "Skakalka koʻp energiya sarflaydi, lekin vazn umumiy kaloriya taqchilligi hisobiga kamayadi. Skakalka — yaxshi vosita, sehrli dori emas."
+        },
+        {
+          "q": "Kuniga qancha arqon sakrash kerak?",
+          "a": "Yangi boshlovchiga haftasiga 3–4 marta intervallar bilan 10–15 daqiqa yetarli. Hajmni asta-sekin oshiring."
+        },
+        {
+          "q": "Skakalka tizzaga zararlimi?",
+          "a": "Oyoq uchida past va yumshoq sakrash va normal sirtda yuk oʻrtacha. Tizza ogʻrisa, velotrenajyor yoki elliptikni tanlang."
+        }
+      ]
+    },
+    "similar": [
+      "dzhamping-dzhek",
+      "beg-na-meste-s-vysokim-podnimaniem-koleney",
+      "berpi"
+    ]
+  },
+  {
+    "slug": "dzhamping-dzhek",
+    "group": "kardio",
+    "equipment": "ves-tela",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Джампинг джек",
+      "title": "Джампинг джек: техника, польза и как делать дома",
+      "desc": "Джампинг джек (прыжки звёздочкой): как делать правильно, какие мышцы работают, ошибки, вариант без прыжков и схема интервалов для разминки и кардио.",
+      "intro": "Джампинг джек — прыжки с одновременным разведением рук и ног, знакомые со школьной физкультуры. Подходит для разминки и для кардио дома: быстро поднимает пульс без инвентаря.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Икроножные мышцы"
+      ],
+      "extra": [
+        "Ягодичные мышцы",
+        "Приводящие и отводящие мышцы бедра",
+        "Плечи"
+      ],
+      "steps": [
+        "Встаньте прямо, ноги вместе, руки вдоль тела.",
+        "Прыжком расставьте ноги чуть шире плеч и одновременно поднимите руки через стороны над головой.",
+        "Следующим прыжком верните ноги вместе и опустите руки.",
+        "Приземляйтесь мягко на носки, колени чуть согнуты.",
+        "Держите ровный темп и дышите свободно."
+      ],
+      "mistakes": [
+        "Приземление на прямые ноги и пятки — удар по коленям.",
+        "Руки не доходят наверх — меньше нагрузки и пульс ниже.",
+        "Сутулость и опущенная голова."
+      ],
+      "tips": [
+        "При проблемах с коленями делайте без прыжка: шаг в сторону и руки вверх.",
+        "Хорошо подходит как первые 2–3 минуты разминки.",
+        "Для интенсивности ускоряйте темп, а не прыгайте выше."
+      ],
+      "sets": "30–45 сек работы / 15–30 сек отдыха, 6–8 раундов",
+      "women": "Подходит с первой тренировки. Если неудобно прыгать, делайте шагами в стороны.",
+      "variants": [
+        {
+          "name": "Джампинг джек без прыжков",
+          "note": "Поочерёдный шаг в сторону, мягко для суставов."
+        },
+        {
+          "name": "Сит-джек",
+          "note": "С приседанием при разведении ног, больше работы для бёдер."
+        },
+        {
+          "name": "Крест-джек",
+          "note": "Руки и ноги скрещиваются перед собой."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что даёт джампинг джек?",
+          "a": "Разогревает тело, поднимает пульс и тренирует выносливость. Это хорошее начало для тренировки дома."
+        },
+        {
+          "q": "Сколько делать джампинг джек новичку?",
+          "a": "Начните с 3–4 подходов по 30 секунд с отдыхом 30 секунд."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Jumping jack",
+      "title": "Jumping jack: texnika, foyda va uyda bajarish",
+      "desc": "Jumping jack (yulduzcha sakrash): qanday toʻgʻri bajariladi, ishlaydigan mushaklar, xatolar, sakrashsiz variant va razminka hamda kardio uchun intervallar.",
+      "intro": "Jumping jack — qoʻl va oyoqlarni bir vaqtda ochib sakrash, maktabdagi jismoniy tarbiyadan tanish. Razminka va uyda kardio uchun mos: jihozsiz pulsni tez koʻtaradi.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Boldir mushaklari"
+      ],
+      "extra": [
+        "Dumba mushaklari",
+        "Son yaqinlashtiruvchi va uzoqlashtiruvchi mushaklari",
+        "Yelkalar"
+      ],
+      "steps": [
+        "Tik turing, oyoqlar birga, qoʻllar tana boʻylab.",
+        "Sakrab oyoqlarni yelkadan biroz kengroq oching va bir vaqtda qoʻllarni yon tomondan bosh ustiga koʻtaring.",
+        "Keyingi sakrashda oyoqlarni birlashtiring va qoʻllarni tushiring.",
+        "Oyoq uchlariga yumshoq qoʻning, tizzalar biroz bukilgan.",
+        "Bir tekis tempni saqlang va erkin nafas oling."
+      ],
+      "mistakes": [
+        "Toʻgʻri oyoq va tovonga qoʻnish — tizzaga zarba.",
+        "Qoʻllar tepaga yetmaydi — yuk kamroq va puls pastroq.",
+        "Bukchayish va boshni egish."
+      ],
+      "tips": [
+        "Tizzada muammo boʻlsa, sakrashsiz bajaring: yonga qadam va qoʻllar yuqoriga.",
+        "Razminkaning birinchi 2–3 daqiqasi sifatida juda mos.",
+        "Intensivlik uchun balandroq emas, tezroq sakrang."
+      ],
+      "sets": "30–45 soniya ish / 15–30 soniya dam, 6–8 raund",
+      "women": "Birinchi mashgʻulotdan mos. Sakrash noqulay boʻlsa, yonga qadamlar bilan bajaring.",
+      "variants": [
+        {
+          "name": "Sakrashsiz jumping jack",
+          "note": "Navbat bilan yonga qadam, boʻgʻimlar uchun yumshoq."
+        },
+        {
+          "name": "Sit-jek",
+          "note": "Oyoqlarni ochganda choʻkkalash bilan, sonlar koʻproq ishlaydi."
+        },
+        {
+          "name": "Krest-jek",
+          "note": "Qoʻl va oyoqlar oldinda kesishadi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Jumping jack nima beradi?",
+          "a": "Tanani qizdiradi, pulsni koʻtaradi va chidamlilikni mashq qildiradi. Uyda mashgʻulotni boshlash uchun yaxshi."
+        },
+        {
+          "q": "Yangi boshlovchi qancha jumping jack qilishi kerak?",
+          "a": "30 soniyadan 3–4 yondashuv va 30 soniya dam bilan boshlang."
+        }
+      ]
+    },
+    "similar": [
+      "berpi",
+      "pryzhki-na-skakalke",
+      "beg-na-meste-s-vysokim-podnimaniem-koleney"
+    ]
+  },
+  {
+    "slug": "intervalnyy-beg-na-dorozhke",
+    "group": "kardio",
+    "equipment": "kardio",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Интервальный бег на дорожке",
+      "title": "Интервальный бег на беговой дорожке: схема и техника",
+      "desc": "Интервальный бег на беговой дорожке: готовые схемы для новичков и опытных, как выбрать скорость, техника бега, ошибки и сколько минут бегать.",
+      "intro": "Интервальный бег — чередование быстрых отрезков и спокойного шага или трусцы. За короткое время даёт хорошую нагрузку на сердце и выносливость, и это проще психологически, чем монотонный бег.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Квадрицепсы",
+        "Икроножные мышцы"
+      ],
+      "extra": [
+        "Ягодичные мышцы",
+        "Задняя поверхность бедра",
+        "Мышцы кора"
+      ],
+      "steps": [
+        "Разомнитесь 5 минут быстрым шагом или лёгкой трусцой.",
+        "Поднимите скорость до быстрого бега, на котором трудно говорить, — это рабочий отрезок.",
+        "Через 20–60 секунд снизьте скорость до шага или лёгкой трусцы для восстановления.",
+        "Повторите нужное число интервалов.",
+        "Закончите 5 минутами спокойного шага.",
+        "Бегите прямо, не держась за поручни, шаг короткий, стопа приземляется под корпусом."
+      ],
+      "mistakes": [
+        "Держаться за поручни — меняется техника и падает нагрузка.",
+        "Слишком длинный шаг с ударом в пятку — нагрузка на колени.",
+        "Сразу максимальная скорость без разминки.",
+        "Интервалы каждый день — организм не успевает восстановиться."
+      ],
+      "tips": [
+        "Скорость меняйте заранее, за пару секунд до начала отрезка.",
+        "Небольшой наклон дорожки 1–2% ближе к бегу на улице.",
+        "Новичкам вместо бега подойдут интервалы быстрого шага в горку.",
+        "2–3 интервальные тренировки в неделю достаточно."
+      ],
+      "sets": "Новичкам: 30 сек быстро / 90 сек шагом, 6–8 раз. Опытным: 1 мин быстро / 1 мин трусцой, 8–10 раз",
+      "women": "Начните с интервалов быстрого шага в горку: 1 минута на наклоне 6–8%, 1 минута ровно.",
+      "variants": [
+        {
+          "name": "Ходьба в горку",
+          "note": "Без бега, мягко для суставов, подходит при лишнем весе."
+        },
+        {
+          "name": "Спринты 15/45",
+          "note": "15 секунд почти максимально, 45 секунд шагом, для подготовленных."
+        },
+        {
+          "name": "Равномерный бег",
+          "note": "Спокойный темп 20–40 минут без ускорений."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что лучше для похудения — интервалы или обычный бег?",
+          "a": "Оба тратят энергию. Интервалы экономят время, равномерный бег легче переносится. Решает общий дефицит калорий и регулярность."
+        },
+        {
+          "q": "Сколько длится интервальная тренировка?",
+          "a": "Обычно 20–30 минут вместе с разминкой и заминкой."
+        },
+        {
+          "q": "Можно ли бегать интервалы при больных коленях?",
+          "a": "Лучше заменить бег на ходьбу в горку, велотренажёр или эллипс и проконсультироваться с врачом."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yugurish yoʻlakchasida intervalli yugurish",
+      "title": "Yugurish yoʻlakchasida intervalli yugurish: sxema",
+      "desc": "Yoʻlakchada intervalli yugurish: yangi boshlovchi va tajribalilar uchun tayyor sxemalar, tezlik tanlash, yugurish texnikasi, xatolar va natija uchun vaqt.",
+      "intro": "Intervalli yugurish — tez boʻlaklar va xotirjam yurish yoki yengil yugurishni almashtirish. Qisqa vaqtda yurak va chidamlilikka yaxshi yuk beradi, bir xil yugurishdan koʻra ruhan osonroq.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Kvadritseps",
+        "Boldir mushaklari"
+      ],
+      "extra": [
+        "Dumba mushaklari",
+        "Sonning orqa yuzasi",
+        "Kor mushaklari"
+      ],
+      "steps": [
+        "5 daqiqa tez yurish yoki yengil yugurish bilan qiziting.",
+        "Tezlikni gapirish qiyin boʻladigan tez yugurishgacha oshiring — bu ishchi boʻlak.",
+        "20–60 soniyadan keyin tiklanish uchun tezlikni yurish yoki yengil yugurishgacha tushiring.",
+        "Kerakli sondagi intervallarni takrorlang.",
+        "5 daqiqa xotirjam yurish bilan tugating.",
+        "Tutqichlarni ushlamasdan tik yuguring, qadam qisqa, oyoq tana ostiga tushadi."
+      ],
+      "mistakes": [
+        "Tutqichlarni ushlab turish — texnika oʻzgaradi va yuk kamayadi.",
+        "Tovonga zarba bilan juda uzun qadam — tizzaga yuk.",
+        "Razminkasiz darhol maksimal tezlik.",
+        "Har kuni interval — organizm tiklanishga ulgurmaydi."
+      ],
+      "tips": [
+        "Tezlikni oldindan, boʻlak boshlanishidan bir-ikki soniya oldin oʻzgartiring.",
+        "Yoʻlakchaning 1–2% qiyaligi koʻchada yugurishga yaqinroq.",
+        "Yangi boshlovchilarga yugurish oʻrniga qiyalikda tez yurish intervallari mos.",
+        "Haftasiga 2–3 ta intervalli mashgʻulot yetarli."
+      ],
+      "sets": "Yangi boshlovchilarga: 30 soniya tez / 90 soniya yurish, 6–8 marta. Tajribalilarga: 1 daqiqa tez / 1 daqiqa yengil yugurish, 8–10 marta",
+      "women": "Qiyalikda tez yurish intervallaridan boshlang: 1 daqiqa 6–8% qiyalikda, 1 daqiqa tekis.",
+      "variants": [
+        {
+          "name": "Qiyalikda yurish",
+          "note": "Yugurishsiz, boʻgʻimlar uchun yumshoq, ortiqcha vaznda mos."
+        },
+        {
+          "name": "15/45 sprintlar",
+          "note": "15 soniya deyarli maksimal, 45 soniya yurish, tayyorlanganlar uchun."
+        },
+        {
+          "name": "Bir tekis yugurish",
+          "note": "Tezlashuvsiz 20–40 daqiqa xotirjam temp."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ozish uchun nima yaxshi — intervalmi yoki oddiy yugurishmi?",
+          "a": "Ikkalasi ham energiya sarflaydi. Intervallar vaqtni tejaydi, bir tekis yugurish osonroq koʻtariladi. Umumiy kaloriya taqchilligi va muntazamlik hal qiladi."
+        },
+        {
+          "q": "Intervalli mashgʻulot qancha davom etadi?",
+          "a": "Odatda razminka va soʻnggi yurish bilan birga 20–30 daqiqa."
+        },
+        {
+          "q": "Tizza ogʻriganda interval yugurish mumkinmi?",
+          "a": "Yugurishni qiyalikda yurish, velotrenajyor yoki elliptik bilan almashtirib, shifokor bilan maslahatlashgan maʼqul."
+        }
+      ]
+    },
+    "similar": [
+      "velotrenazher",
+      "ellipticheskiy-trenazher",
+      "grebnoy-trenazher"
+    ]
+  },
+  {
+    "slug": "velotrenazher",
+    "group": "kardio",
+    "equipment": "kardio",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Велотренажёр",
+      "title": "Велотренажёр: как заниматься, техника и программа",
+      "desc": "Как правильно заниматься на велотренажёре: настройка седла, техника, какие мышцы работают, ошибки и программы для похудения и выносливости новичкам.",
+      "intro": "Велотренажёр — кардио без ударной нагрузки на суставы. Подходит новичкам, людям с лишним весом и тем, у кого болят колени при беге. Нагружает в основном ноги и сердце.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Квадрицепсы"
+      ],
+      "extra": [
+        "Ягодичные мышцы",
+        "Задняя поверхность бедра",
+        "Икроножные мышцы"
+      ],
+      "steps": [
+        "Настройте седло: в нижней точке педали нога почти прямая, колено слегка согнуто.",
+        "Руль поставьте так, чтобы спина была ровной, без сильного наклона.",
+        "Сядьте, поставьте середину стопы на педаль.",
+        "Начните крутить в спокойном темпе 5 минут для разминки.",
+        "Выйдите на рабочую нагрузку: сопротивление и темп, при которых дыхание учащается.",
+        "Закончите 3–5 минутами лёгкого вращения."
+      ],
+      "mistakes": [
+        "Седло слишком низко — колени перегружаются.",
+        "Нулевое сопротивление и очень высокий темп — ноги просто болтаются.",
+        "Сутулая спина и опора всем весом на руль."
+      ],
+      "tips": [
+        "Держите каденс 70–90 оборотов в минуту на спокойной нагрузке.",
+        "Чередуйте спокойные и быстрые отрезки, чтобы не было скучно.",
+        "Можно заниматься под сериал или подкаст — главное, держать пульс."
+      ],
+      "sets": "Спокойно: 30–45 мин в ровном темпе. Интервалы: 30 сек быстро / 90 сек легко, 8–10 раз",
+      "women": "Подходит с первого дня: начните с 20 минут в спокойном темпе 3 раза в неделю.",
+      "variants": [
+        {
+          "name": "Велотренажёр с горизонтальной посадкой",
+          "note": "Спинка поддерживает поясницу, удобно при проблемах со спиной."
+        },
+        {
+          "name": "Сайкл-тренировка",
+          "note": "Групповое занятие под музыку, выше интенсивность."
+        },
+        {
+          "name": "Аэробайк",
+          "note": "С подвижными ручками, работают и руки."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Сколько заниматься на велотренажёре, чтобы похудеть?",
+          "a": "Ориентир — 150 минут умеренного кардио в неделю, например 30 минут 5 раз. Вес снижается при общем дефиците калорий."
+        },
+        {
+          "q": "Велотренажёр или беговая дорожка — что лучше?",
+          "a": "Велотренажёр мягче для суставов, дорожка нагружает больше мышц. Выбирайте то, что вам комфортно делать регулярно."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Velotrenajyor",
+      "title": "Velotrenajyor: qanday shugʻullanish, texnika va dastur",
+      "desc": "Velotrenajyorda qanday toʻgʻri shugʻullanish: egarni sozlash, texnika, ishlaydigan mushaklar, xatolar va ozish hamda chidamlilik uchun dasturlar.",
+      "intro": "Velotrenajyor — boʻgʻimlarga zarbasiz kardio. Yangi boshlovchilar, ortiqcha vazni borlar va yugurganda tizzasi ogʻriydiganlar uchun mos. Asosan oyoq va yurakni yuklaydi.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Kvadritseps"
+      ],
+      "extra": [
+        "Dumba mushaklari",
+        "Sonning orqa yuzasi",
+        "Boldir mushaklari"
+      ],
+      "steps": [
+        "Egarni sozlang: pedalning pastki nuqtasida oyoq deyarli toʻgʻri, tizza biroz bukilgan.",
+        "Rulni orqa kuchli egilmasdan tekis turadigan qilib qoʻying.",
+        "Oʻtiring, oyoq kaftining oʻrtasini pedalga qoʻying.",
+        "Razminka uchun 5 daqiqa xotirjam tempda aylantiring.",
+        "Ishchi yukka oʻting: nafas tezlashadigan qarshilik va temp.",
+        "3–5 daqiqa yengil aylantirish bilan tugating."
+      ],
+      "mistakes": [
+        "Egar juda past — tizzalar ortiqcha yuklanadi.",
+        "Nol qarshilik va juda yuqori temp — oyoqlar shunchaki osilib aylanadi.",
+        "Bukchaygan orqa va butun vazn bilan rulga tayanish."
+      ],
+      "tips": [
+        "Xotirjam yukda daqiqasiga 70–90 aylanishni saqlang.",
+        "Zerikmaslik uchun xotirjam va tez boʻlaklarni almashtiring.",
+        "Serial yoki podkast ostida shugʻullanish mumkin — asosiysi, pulsni saqlash."
+      ],
+      "sets": "Xotirjam: bir tekis tempda 30–45 daqiqa. Intervallar: 30 soniya tez / 90 soniya yengil, 8–10 marta",
+      "women": "Birinchi kundan mos: haftasiga 3 marta xotirjam tempda 20 daqiqadan boshlang.",
+      "variants": [
+        {
+          "name": "Gorizontal oʻtiriladigan velotrenajyor",
+          "note": "Suyanchiq belni ushlab turadi, orqada muammo boʻlsa qulay."
+        },
+        {
+          "name": "Saykl mashgʻuloti",
+          "note": "Musiqa ostida guruh mashgʻuloti, intensivlik yuqoriroq."
+        },
+        {
+          "name": "Aerobayk",
+          "note": "Harakatlanuvchi dastaklar bilan, qoʻllar ham ishlaydi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ozish uchun velotrenajyorda qancha shugʻullanish kerak?",
+          "a": "Moʻljal — haftasiga 150 daqiqa oʻrtacha kardio, masalan 5 marta 30 daqiqadan. Vazn umumiy kaloriya taqchilligida kamayadi."
+        },
+        {
+          "q": "Velotrenajyor yoki yugurish yoʻlakchasi — qaysi yaxshi?",
+          "a": "Velotrenajyor boʻgʻimlarga yumshoqroq, yoʻlakcha koʻproq mushaklarni yuklaydi. Muntazam bajarish qulay boʻlganini tanlang."
+        }
+      ]
+    },
+    "similar": [
+      "ellipticheskiy-trenazher",
+      "intervalnyy-beg-na-dorozhke",
+      "grebnoy-trenazher"
+    ]
+  },
+  {
+    "slug": "ellipticheskiy-trenazher",
+    "group": "kardio",
+    "equipment": "kardio",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Эллиптический тренажёр",
+      "title": "Эллиптический тренажёр: техника и программа",
+      "desc": "Эллиптический тренажёр: как правильно заниматься, техника, какие мышцы работают, ошибки и программы для похудения. Кардио без ударной нагрузки на колени.",
+      "intro": "Эллипс — тренажёр, на котором ноги двигаются по овальной траектории, а руки работают с подвижными ручками. Нагрузка похожа на бег, но без ударов, поэтому он щадящий для суставов.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Квадрицепсы",
+        "Ягодичные мышцы"
+      ],
+      "extra": [
+        "Задняя поверхность бедра",
+        "Икроножные мышцы",
+        "Мышцы рук и спины"
+      ],
+      "steps": [
+        "Встаньте на педали всей стопой, возьмитесь за подвижные ручки.",
+        "Начните движение вперёд в спокойном темпе 5 минут.",
+        "Держите спину прямой, не наваливайтесь на ручки.",
+        "Толкайте и тяните ручки, чтобы работали и руки.",
+        "Установите сопротивление, при котором дыхание учащённое, но можно сказать пару фраз.",
+        "В конце 3–5 минут снизьте темп и сопротивление."
+      ],
+      "mistakes": [
+        "Отрыв пяток и работа только на носках — забиваются икры.",
+        "Опора всем весом на ручки — нагрузка с ног уходит.",
+        "Минимальное сопротивление и бешеный темп за счёт инерции."
+      ],
+      "tips": [
+        "Иногда крутите педали назад — сильнее включаются ягодицы и задняя поверхность бедра.",
+        "Для разнообразия держитесь за неподвижные ручки и работайте только ногами.",
+        "Удобный вариант кардио при лишнем весе."
+      ],
+      "sets": "Спокойно: 25–40 мин. Интервалы: 1 мин высокого сопротивления / 1 мин лёгкого, 8–10 раз",
+      "women": "Хороший старт для кардио: 20–30 минут в спокойном темпе 3–4 раза в неделю.",
+      "variants": [
+        {
+          "name": "Движение назад",
+          "note": "Больше работы для ягодиц и задней поверхности бедра."
+        },
+        {
+          "name": "Только ноги",
+          "note": "Руки на неподвижных ручках, вся нагрузка на ноги."
+        },
+        {
+          "name": "Интервалы с сопротивлением",
+          "note": "Чередование тяжёлого и лёгкого уровня."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Эллипс или беговая дорожка для похудения?",
+          "a": "Оба подходят. Эллипс мягче для суставов, на дорожке выше ударная нагрузка. Важны регулярность и общий дефицит калорий."
+        },
+        {
+          "q": "Можно ли заниматься на эллипсе при больных коленях?",
+          "a": "Обычно эллипс переносится лучше бега, но при боли лучше посоветоваться с врачом и начинать с малого сопротивления."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Elliptik trenajyor",
+      "title": "Elliptik trenajyor: texnika va dastur",
+      "desc": "Elliptik trenajyor: qanday toʻgʻri shugʻullanish, texnika, ishlaydigan mushaklar, xatolar va ozish uchun dasturlar. Tizzaga zarbasiz kardio mashgʻuloti.",
+      "intro": "Elliptik — oyoqlar oval yoʻl boʻylab harakatlanadigan, qoʻllar esa harakatlanuvchi dastaklar bilan ishlaydigan trenajyor. Yuk yugurishga oʻxshaydi, lekin zarbasiz, shuning uchun boʻgʻimlarni ayaydi.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Kvadritseps",
+        "Dumba mushaklari"
+      ],
+      "extra": [
+        "Sonning orqa yuzasi",
+        "Boldir mushaklari",
+        "Qoʻl va orqa mushaklari"
+      ],
+      "steps": [
+        "Pedallarga butun oyoq kafti bilan turing, harakatlanuvchi dastaklarni ushlang.",
+        "5 daqiqa xotirjam tempda oldinga harakatni boshlang.",
+        "Orqani tik tuting, dastaklarga suyanmang.",
+        "Qoʻllar ham ishlashi uchun dastaklarni itaring va torting.",
+        "Nafas tezlashgan, lekin bir-ikki gap aytish mumkin boʻlgan qarshilikni qoʻying.",
+        "Oxirida 3–5 daqiqa temp va qarshilikni pasaytiring."
+      ],
+      "mistakes": [
+        "Tovonni koʻtarib faqat oyoq uchida ishlash — boldir charchaydi.",
+        "Butun vazn bilan dastaklarga tayanish — oyoqdan yuk ketadi.",
+        "Minimal qarshilik va inersiya hisobiga juda tez temp."
+      ],
+      "tips": [
+        "Baʼzan pedallarni orqaga aylantiring — dumba va sonning orqasi koʻproq ishlaydi.",
+        "Xilma-xillik uchun qoʻzgʻalmas dastaklarni ushlab, faqat oyoq bilan ishlang.",
+        "Ortiqcha vaznda qulay kardio varianti."
+      ],
+      "sets": "Xotirjam: 25–40 daqiqa. Intervallar: 1 daqiqa yuqori qarshilik / 1 daqiqa yengil, 8–10 marta",
+      "women": "Kardio uchun yaxshi boshlanish: haftasiga 3–4 marta xotirjam tempda 20–30 daqiqa.",
+      "variants": [
+        {
+          "name": "Orqaga harakat",
+          "note": "Dumba va sonning orqa yuzasi koʻproq ishlaydi."
+        },
+        {
+          "name": "Faqat oyoqlar",
+          "note": "Qoʻllar qoʻzgʻalmas dastaklarda, butun yuk oyoqlarda."
+        },
+        {
+          "name": "Qarshilikli intervallar",
+          "note": "Ogʻir va yengil darajani almashtirish."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ozish uchun elliptikmi yoki yugurish yoʻlakchasimi?",
+          "a": "Ikkalasi ham mos. Elliptik boʻgʻimlarga yumshoqroq, yoʻlakchada zarba yuki yuqoriroq. Muntazamlik va umumiy kaloriya taqchilligi muhim."
+        },
+        {
+          "q": "Tizza ogʻriganda elliptikda shugʻullansa boʻladimi?",
+          "a": "Odatda elliptik yugurishdan yaxshiroq koʻtariladi, lekin ogʻriq boʻlsa shifokor bilan maslahatlashib, kichik qarshilikdan boshlagan maʼqul."
+        }
+      ]
+    },
+    "similar": [
+      "velotrenazher",
+      "intervalnyy-beg-na-dorozhke",
+      "grebnoy-trenazher"
+    ]
+  },
+  {
+    "slug": "grebnoy-trenazher",
+    "group": "kardio",
+    "equipment": "kardio",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Гребной тренажёр",
+      "title": "Гребной тренажёр: техника гребка, ошибки, программа",
+      "desc": "Гребной тренажёр: правильная техника гребка по фазам, какие мышцы работают, частые ошибки, настройка сопротивления и интервальные схемы для кардио.",
+      "intro": "Гребной тренажёр нагружает ноги, спину и руки одновременно и даёт сильную кардионагрузку без ударов. Главное — правильная последовательность: ноги, корпус, руки.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Квадрицепсы",
+        "Широчайшие мышцы спины"
+      ],
+      "extra": [
+        "Ягодичные мышцы",
+        "Задняя поверхность бедра",
+        "Бицепс",
+        "Задняя дельта",
+        "Мышцы кора"
+      ],
+      "steps": [
+        "Закрепите стопы ремнями, ремень проходит по самой широкой части стопы.",
+        "Исходная позиция: колени согнуты, голени почти вертикально, руки прямые держат рукоять, корпус слегка наклонён вперёд.",
+        "Мощно оттолкнитесь ногами, спина ровная, руки пока прямые.",
+        "Когда ноги почти выпрямлены, отклоните корпус чуть назад.",
+        "В конце притяните рукоять к низу груди, локти идут назад.",
+        "Вернитесь в обратном порядке: руки вперёд, корпус вперёд, затем сгибайте колени."
+      ],
+      "mistakes": [
+        "Гребок руками вместо ног — ноги должны давать основную силу.",
+        "Круглая спина — нагрузка на поясницу.",
+        "Сгибание коленей раньше, чем руки ушли вперёд, — рукоять цепляет колени.",
+        "Максимальное сопротивление — это не сила, а лишняя нагрузка на спину."
+      ],
+      "tips": [
+        "Ставьте сопротивление на средний уровень, обычно 4–6.",
+        "Темп 20–28 гребков в минуту для спокойной работы.",
+        "Отработайте технику на малой скорости, прежде чем делать интервалы.",
+        "При болях в пояснице сначала покажите технику тренеру."
+      ],
+      "sets": "Спокойно: 15–25 мин. Интервалы: 1 мин быстро / 1 мин легко, 6–8 раз, или 250 м с отдыхом 1 мин, 6 раз",
+      "women": "Начните с 10–15 минут в спокойном темпе и низком сопротивлении, сначала техника.",
+      "variants": [
+        {
+          "name": "Спокойная гребля",
+          "note": "Ровный темп для выносливости."
+        },
+        {
+          "name": "Интервалы на дистанцию",
+          "note": "Например, 250 или 500 м быстро с отдыхом."
+        },
+        {
+          "name": "Гребля только ногами",
+          "note": "Упражнение для отработки техники."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какие мышцы работают на гребном тренажёре?",
+          "a": "Ноги, ягодицы, спина, руки и пресс. Большую часть силы дают ноги."
+        },
+        {
+          "q": "Вредна ли гребля для спины?",
+          "a": "При правильной технике и ровной спине — нет. С круглой спиной и большим сопротивлением поясница перегружается."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Eshkak eshish trenajyori",
+      "title": "Eshkak eshish trenajyori: texnika, xatolar, dastur",
+      "desc": "Eshkak eshish trenajyori: bosqichlar boʻyicha toʻgʻri texnika, ishlaydigan mushaklar, xatolar, qarshilikni sozlash va kardio uchun interval sxemalari.",
+      "intro": "Eshkak eshish trenajyori oyoq, orqa va qoʻllarni bir vaqtda yuklaydi va zarbasiz kuchli kardio beradi. Asosiysi — toʻgʻri ketma-ketlik: oyoqlar, tana, qoʻllar.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Kvadritseps",
+        "Orqaning keng mushaklari"
+      ],
+      "extra": [
+        "Dumba mushaklari",
+        "Sonning orqa yuzasi",
+        "Biceps",
+        "Orqa delta",
+        "Kor mushaklari"
+      ],
+      "steps": [
+        "Oyoqlarni kamarlar bilan mahkamlang, kamar oyoq kaftining eng keng joyidan oʻtadi.",
+        "Boshlangʻich holat: tizzalar bukilgan, boldirlar deyarli tik, toʻgʻri qoʻllar dastakni ushlagan, tana biroz oldinga egilgan.",
+        "Oyoqlar bilan kuchli itaring, orqa tekis, qoʻllar hozircha toʻgʻri.",
+        "Oyoqlar deyarli toʻgʻrilanganda, tanani biroz orqaga oling.",
+        "Oxirida dastakni koʻkrak pastiga torting, tirsaklar orqaga ketadi.",
+        "Teskari tartibda qayting: qoʻllar oldinga, tana oldinga, keyin tizzalarni buking."
+      ],
+      "mistakes": [
+        "Oyoq oʻrniga qoʻl bilan eshish — asosiy kuchni oyoqlar berishi kerak.",
+        "Dumaloq orqa — belga yuk.",
+        "Qoʻllar oldinga ketmasdan tizzalarni bukish — dastak tizzaga ilinadi.",
+        "Maksimal qarshilik — bu kuch emas, orqaga ortiqcha yuk."
+      ],
+      "tips": [
+        "Qarshilikni oʻrta darajaga qoʻying, odatda 4–6.",
+        "Xotirjam ish uchun daqiqasiga 20–28 eshish.",
+        "Interval qilishdan oldin texnikani past tezlikda oʻrganing.",
+        "Bel ogʻrisa, avval texnikani murabbiyga koʻrsating."
+      ],
+      "sets": "Xotirjam: 15–25 daqiqa. Intervallar: 1 daqiqa tez / 1 daqiqa yengil, 6–8 marta yoki 250 m va 1 daqiqa dam, 6 marta",
+      "women": "Xotirjam tempda va past qarshilikda 10–15 daqiqadan boshlang, avval texnika.",
+      "variants": [
+        {
+          "name": "Xotirjam eshish",
+          "note": "Chidamlilik uchun bir tekis temp."
+        },
+        {
+          "name": "Masofaga intervallar",
+          "note": "Masalan, 250 yoki 500 m tez va dam bilan."
+        },
+        {
+          "name": "Faqat oyoq bilan eshish",
+          "note": "Texnikani oʻrganish uchun mashq."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Eshkak eshish trenajyorida qaysi mushaklar ishlaydi?",
+          "a": "Oyoqlar, dumba, orqa, qoʻllar va qorin. Kuchning katta qismini oyoqlar beradi."
+        },
+        {
+          "q": "Eshkak eshish orqaga zararlimi?",
+          "a": "Toʻgʻri texnika va tekis orqada — yoʻq. Dumaloq orqa va katta qarshilikda bel ortiqcha yuklanadi."
+        }
+      ]
+    },
+    "similar": [
+      "ellipticheskiy-trenazher",
+      "velotrenazher",
+      "intervalnyy-beg-na-dorozhke"
+    ]
+  },
+  {
+    "slug": "pryzhki-na-tumbu",
+    "group": "kardio",
+    "equipment": "ves-tela",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Прыжки на тумбу",
+      "title": "Прыжки на тумбу: техника, высота и безопасность",
+      "desc": "Прыжки на тумбу (box jump): техника прыжка и приземления, какую высоту выбрать, какие мышцы работают, частые ошибки и схема для взрывной силы и кардио.",
+      "intro": "Прыжки на тумбу развивают взрывную силу ног и дают интенсивную кардионагрузку. Главное здесь — мягкое приземление и правильно подобранная высота.",
+      "main": [
+        "Квадрицепсы",
+        "Ягодичные мышцы",
+        "Сердечно-сосудистая система"
+      ],
+      "extra": [
+        "Икроножные мышцы",
+        "Задняя поверхность бедра",
+        "Мышцы кора"
+      ],
+      "steps": [
+        "Встаньте в 20–30 см от устойчивой тумбы, ноги на ширине таза.",
+        "Сделайте замах руками назад и слегка присядьте.",
+        "Взрывным движением выпрыгните вверх и вперёд, руки идут вперёд.",
+        "Приземлитесь на тумбу всей стопой мягко, колени смотрят в сторону носков.",
+        "Выпрямитесь на тумбе полностью.",
+        "Сойдите вниз шагом, а не спрыгивайте."
+      ],
+      "mistakes": [
+        "Слишком высокая тумба — приземление в глубокий присед и риск зацепиться.",
+        "Колени заваливаются внутрь при приземлении.",
+        "Спрыгивание назад с тумбы — лишний удар по ахиллу и коленям.",
+        "Прыжки на усталости — растёт риск падения."
+      ],
+      "tips": [
+        "Начинайте с низкой тумбы 30–40 см или ступеньки.",
+        "Используйте мягкую тумбу из пенки, если она есть в зале.",
+        "Каждое повторение делайте с паузой, а не в темпе без остановок."
+      ],
+      "sets": "4–5 подходов по 5–8 прыжков с отдыхом 60–90 сек; для кардио 20 сек работы / 40 сек отдыха, 6–8 раундов",
+      "women": "Начните со ступеньки или низкой степ-платформы и шагов вверх вместо прыжков.",
+      "variants": [
+        {
+          "name": "Шаги на тумбу",
+          "note": "Без прыжка, безопасно для новичков."
+        },
+        {
+          "name": "Прыжки в длину с места",
+          "note": "Без тумбы, можно в любом месте."
+        },
+        {
+          "name": "Прыжки на тумбу с одной ноги",
+          "note": "Сложный вариант для подготовленных."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какую высоту тумбы выбрать?",
+          "a": "Такую, на которую вы приземляетесь мягко в неглубокий присед. Новичкам — 30–40 см."
+        },
+        {
+          "q": "Почему нельзя спрыгивать с тумбы назад?",
+          "a": "При спрыгивании повышается ударная нагрузка на ахилловы сухожилия и колени. Безопаснее сходить шагом."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Tumbaga sakrash",
+      "title": "Tumbaga sakrash: texnika, balandlik va xavfsizlik",
+      "desc": "Tumbaga sakrash (box jump): sakrash va qoʻnish texnikasi, balandlikni tanlash, ishlaydigan mushaklar, xatolar va portlovchi kuch hamda kardio sxemasi.",
+      "intro": "Tumbaga sakrash oyoqlarning portlovchi kuchini rivojlantiradi va intensiv kardio beradi. Bu yerda asosiysi — yumshoq qoʻnish va toʻgʻri tanlangan balandlik.",
+      "main": [
+        "Kvadritseps",
+        "Dumba mushaklari",
+        "Yurak-qon tomir tizimi"
+      ],
+      "extra": [
+        "Boldir mushaklari",
+        "Sonning orqa yuzasi",
+        "Kor mushaklari"
+      ],
+      "steps": [
+        "Barqaror tumbadan 20–30 sm narida turing, oyoqlar tos kengligida.",
+        "Qoʻllarni orqaga silkiting va biroz choʻkkalang.",
+        "Portlovchi harakat bilan yuqoriga va oldinga sakrang, qoʻllar oldinga ketadi.",
+        "Tumbaga butun oyoq kafti bilan yumshoq qoʻning, tizzalar oyoq uchlari tomonga qaraydi.",
+        "Tumbada toʻliq tik turing.",
+        "Sakramasdan, qadam bilan pastga tushing."
+      ],
+      "mistakes": [
+        "Juda baland tumba — chuqur choʻkkalashga qoʻnish va ilinib qolish xavfi.",
+        "Qoʻnishda tizzalar ichkariga ogʻadi.",
+        "Tumbadan orqaga sakrab tushish — axill va tizzaga ortiqcha zarba.",
+        "Charchoqda sakrash — yiqilish xavfi oshadi."
+      ],
+      "tips": [
+        "30–40 sm past tumba yoki zinadan boshlang.",
+        "Zalda boʻlsa, yumshoq penoplast tumbadan foydalaning.",
+        "Har bir takrorni toʻxtovsiz tempda emas, pauza bilan bajaring."
+      ],
+      "sets": "5–8 sakrashdan 4–5 yondashuv, 60–90 soniya dam; kardio uchun 20 soniya ish / 40 soniya dam, 6–8 raund",
+      "women": "Zina yoki past step-platformadan va sakrash oʻrniga yuqoriga qadamlardan boshlang.",
+      "variants": [
+        {
+          "name": "Tumbaga qadam",
+          "note": "Sakrashsiz, yangi boshlovchilar uchun xavfsiz."
+        },
+        {
+          "name": "Joydan uzunlikka sakrash",
+          "note": "Tumbasiz, istalgan joyda mumkin."
+        },
+        {
+          "name": "Bir oyoqda tumbaga sakrash",
+          "note": "Tayyorlanganlar uchun qiyin variant."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Tumba balandligini qanday tanlash kerak?",
+          "a": "Sayoz choʻkkalashga yumshoq qoʻnadigan balandlik. Yangi boshlovchilarga — 30–40 sm."
+        },
+        {
+          "q": "Nega tumbadan orqaga sakrab tushmaslik kerak?",
+          "a": "Sakrab tushganda axill paylari va tizzalarga zarba yuki oshadi. Qadam bilan tushish xavfsizroq."
+        }
+      ]
+    },
+    "similar": [
+      "berpi",
+      "krugovaya-trenirovka-tabata-doma",
+      "dzhamping-dzhek"
+    ]
+  },
+  {
+    "slug": "beg-na-meste-s-vysokim-podnimaniem-koleney",
+    "group": "kardio",
+    "equipment": "ves-tela",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Бег на месте с высоким подниманием колен",
+      "title": "Бег на месте с высоким подниманием колен: техника",
+      "desc": "Бег на месте с высоким подниманием колен: как делать правильно, какие мышцы работают, ошибки, вариант без прыжков и схема интервалов для кардио дома.",
+      "intro": "Бег на месте с высоким подниманием колен — простое кардио без инвентаря. Быстро поднимает пульс, нагружает ноги и пресс и подходит для разминки или интервальной тренировки дома.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Сгибатели бедра",
+        "Квадрицепсы"
+      ],
+      "extra": [
+        "Икроножные мышцы",
+        "Мышцы пресса",
+        "Ягодичные мышцы"
+      ],
+      "steps": [
+        "Встаньте прямо, ноги на ширине таза, руки согнуты в локтях.",
+        "Начните бег на месте, поднимая колено до уровня бедра.",
+        "Приземляйтесь мягко на носок.",
+        "Работайте руками, как при беге: противоположная рука к колену.",
+        "Держите корпус прямо, не отклоняйтесь назад."
+      ],
+      "mistakes": [
+        "Отклон корпуса назад, чтобы колени поднимались выше.",
+        "Тяжёлое приземление на пятки.",
+        "Колени поднимаются низко — нагрузка становится слабой."
+      ],
+      "tips": [
+        "Если нельзя прыгать (соседи снизу, колени), делайте быстрые шаги с высоким подъёмом колена.",
+        "Держите ладони на уровне пояса и старайтесь касаться их коленями.",
+        "Качество важнее скорости: сначала высота колена, потом темп."
+      ],
+      "sets": "20–30 сек работы / 30 сек отдыха, 6–8 раундов",
+      "women": "Начните с варианта шагом на месте с высоким коленом, затем переходите на бег.",
+      "variants": [
+        {
+          "name": "Шаг на месте с высоким коленом",
+          "note": "Без прыжков, мягкий вариант для новичков."
+        },
+        {
+          "name": "Захлёст голени",
+          "note": "Пятки к ягодицам вместо колен вверх."
+        },
+        {
+          "name": "Бег на месте с резинкой",
+          "note": "Мини-резинка на стопах усложняет подъём колена."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Помогает ли бег на месте похудеть?",
+          "a": "Это хорошее кардио для дома, оно добавляет расход энергии. Вес снижается при общем дефиците калорий."
+        },
+        {
+          "q": "Сколько бегать на месте?",
+          "a": "Новичку — 5–10 минут интервалами. Постепенно доводите до 15–20 минут."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Joyida tizzalarni baland koʻtarib yugurish",
+      "title": "Joyida tizzalarni baland koʻtarib yugurish: texnika",
+      "desc": "Joyida tizzalarni baland koʻtarib yugurish: qanday toʻgʻri bajariladi, ishlaydigan mushaklar, xatolar, sakrashsiz varianti va uyda kardio intervallari.",
+      "intro": "Joyida tizzalarni baland koʻtarib yugurish — jihozsiz oddiy kardio. Pulsni tez koʻtaradi, oyoq va qorinni yuklaydi, uyda razminka yoki intervalli mashgʻulot uchun mos.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Sonni bukuvchi mushaklar",
+        "Kvadritseps"
+      ],
+      "extra": [
+        "Boldir mushaklari",
+        "Qorin mushaklari",
+        "Dumba mushaklari"
+      ],
+      "steps": [
+        "Tik turing, oyoqlar tos kengligida, qoʻllar tirsakda bukilgan.",
+        "Tizzani son darajasigacha koʻtarib, joyida yugurishni boshlang.",
+        "Oyoq uchiga yumshoq qoʻning.",
+        "Yugurgandek qoʻllarni ishlating: qarama-qarshi qoʻl tizzaga.",
+        "Tanani tik tuting, orqaga ogʻmang."
+      ],
+      "mistakes": [
+        "Tizzalar balandroq koʻtarilishi uchun tanani orqaga ogʻdirish.",
+        "Tovonga ogʻir qoʻnish.",
+        "Tizzalar past koʻtariladi — yuk kuchsiz boʻlib qoladi."
+      ],
+      "tips": [
+        "Sakrash mumkin boʻlmasa (pastdagi qoʻshnilar, tizza), tizzani baland koʻtarib tez qadamlar qiling.",
+        "Kaftlarni bel darajasida tuting va ularga tizza bilan tegishga harakat qiling.",
+        "Sifat tezlikdan muhim: avval tizza balandligi, keyin temp."
+      ],
+      "sets": "20–30 soniya ish / 30 soniya dam, 6–8 raund",
+      "women": "Joyida tizzani baland koʻtarib yurish variantidan boshlang, keyin yugurishga oʻting.",
+      "variants": [
+        {
+          "name": "Joyida tizzani baland koʻtarib yurish",
+          "note": "Sakrashsiz, yangi boshlovchilar uchun yumshoq variant."
+        },
+        {
+          "name": "Boldirni orqaga siltab yugurish",
+          "note": "Tizzani yuqoriga emas, tovonni dumbaga."
+        },
+        {
+          "name": "Rezinka bilan joyida yugurish",
+          "note": "Oyoqdagi mini-rezinka tizzani koʻtarishni qiyinlashtiradi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Joyida yugurish ozishga yordam beradimi?",
+          "a": "Bu uy uchun yaxshi kardio, energiya sarfini oshiradi. Vazn umumiy kaloriya taqchilligida kamayadi."
+        },
+        {
+          "q": "Joyida qancha yugurish kerak?",
+          "a": "Yangi boshlovchiga — intervallar bilan 5–10 daqiqa. Asta-sekin 15–20 daqiqagacha yetkazing."
+        }
+      ]
+    },
+    "similar": [
+      "dzhamping-dzhek",
+      "pryzhki-na-skakalke",
+      "krugovaya-trenirovka-tabata-doma"
+    ]
+  },
+  {
+    "slug": "krugovaya-trenirovka-tabata-doma",
+    "group": "kardio",
+    "equipment": "ves-tela",
+    "level": 2,
+    "home": true,
+    "ru": {
+      "name": "Круговая тренировка табата дома",
+      "title": "Табата дома: круговая тренировка на 4–20 минут",
+      "desc": "Табата дома без инвентаря: что это такое, схема 20/10 на 8 раундов, готовый круг упражнений для новичков, ошибки и сколько раз в неделю заниматься.",
+      "intro": "Табата — формат интервальной тренировки: 20 секунд максимальной работы и 10 секунд отдыха, 8 раундов, всего 4 минуты. Несколько таких блоков подряд дают полноценную кардиотренировку дома.",
+      "main": [
+        "Сердечно-сосудистая система",
+        "Мышцы ног",
+        "Ягодичные мышцы"
+      ],
+      "extra": [
+        "Мышцы кора",
+        "Грудные мышцы",
+        "Плечи",
+        "Трицепс"
+      ],
+      "steps": [
+        "Разомнитесь 5 минут: суставная гимнастика, ходьба на месте, лёгкие приседания.",
+        "Выберите 4 упражнения, например: приседания, отжимания, бег на месте с высоким коленом, планка.",
+        "Поставьте таймер: 20 секунд работы, 10 секунд отдыха.",
+        "Делайте упражнения по кругу: 8 раундов — это один блок табаты, 4 минуты.",
+        "Отдохните 1–2 минуты и при желании сделайте ещё 1–3 блока.",
+        "Закончите растяжкой и спокойным дыханием 3–5 минут."
+      ],
+      "mistakes": [
+        "Без разминки сразу на максимум — риск травмы.",
+        "Слишком сложные упражнения, в которых техника ломается на скорости.",
+        "Табата каждый день — нет времени на восстановление.",
+        "Отдых дольше 10 секунд — это уже не табата, хотя тоже полезно."
+      ],
+      "tips": [
+        "Используйте бесплатное приложение-таймер для табаты.",
+        "Новичкам подойдут упражнения без прыжков: приседания, выпады, отжимания от стены.",
+        "2–3 тренировки в неделю достаточно.",
+        "При проблемах с сердцем и давлением сначала посоветуйтесь с врачом."
+      ],
+      "sets": "20 сек работы / 10 сек отдыха, 8 раундов = 1 блок (4 мин); 2–4 блока с отдыхом 1–2 мин",
+      "women": "Начните с 1–2 блоков без прыжков: приседания, ягодичный мостик, отжимания от колен, шаги на месте.",
+      "variants": [
+        {
+          "name": "Табата без прыжков",
+          "note": "Тихо для соседей и мягко для коленей."
+        },
+        {
+          "name": "Табата с одним упражнением",
+          "note": "Все 8 раундов одно движение, например берпи."
+        },
+        {
+          "name": "Интервалы 30/30",
+          "note": "Проще, чем 20/10, подходит для самого начала."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Помогает ли табата похудеть?",
+          "a": "Табата тратит энергию и тренирует выносливость за короткое время. Для похудения важен общий дефицит калорий и регулярность."
+        },
+        {
+          "q": "Сколько длится тренировка табата?",
+          "a": "Один блок — 4 минуты. Обычная тренировка — 2–4 блока плюс разминка и заминка, всего 20–30 минут."
+        },
+        {
+          "q": "Можно ли новичку делать табату?",
+          "a": "Да, если выбрать простые упражнения и работать в своём темпе, а не на пределе с первого дня."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Uyda tabata aylana mashgʻuloti",
+      "title": "Uyda tabata: 4–20 daqiqalik aylana mashgʻulot",
+      "desc": "Uyda jihozsiz tabata: bu nima, 8 raundlik 20/10 sxema, yangi boshlovchilar uchun tayyor mashqlar aylanasi, xatolar va haftasiga necha marta shugʻullanish.",
+      "intro": "Tabata — intervalli mashgʻulot formati: 20 soniya maksimal ish va 10 soniya dam, 8 raund, jami 4 daqiqa. Ketma-ket bir nechta shunday blok uyda toʻliq kardio mashgʻulot beradi.",
+      "main": [
+        "Yurak-qon tomir tizimi",
+        "Oyoq mushaklari",
+        "Dumba mushaklari"
+      ],
+      "extra": [
+        "Kor mushaklari",
+        "Koʻkrak mushaklari",
+        "Yelkalar",
+        "Triceps"
+      ],
+      "steps": [
+        "5 daqiqa qiziting: boʻgʻim gimnastikasi, joyida yurish, yengil choʻkkalashlar.",
+        "4 ta mashq tanlang, masalan: choʻkkalash, otjimaniya, joyida tizzani baland koʻtarib yugurish, planka.",
+        "Taymerni qoʻying: 20 soniya ish, 10 soniya dam.",
+        "Mashqlarni aylana boʻylab bajaring: 8 raund — bu tabataning bitta bloki, 4 daqiqa.",
+        "1–2 daqiqa dam oling va xohlasangiz yana 1–3 blok bajaring.",
+        "3–5 daqiqa choʻzilish va xotirjam nafas bilan tugating."
+      ],
+      "mistakes": [
+        "Razminkasiz darhol maksimumga — jarohat xavfi.",
+        "Tezlikda texnikasi buziladigan juda murakkab mashqlar.",
+        "Har kuni tabata — tiklanishga vaqt yoʻq.",
+        "10 soniyadan uzoq dam — bu endi tabata emas, garchi u ham foydali."
+      ],
+      "tips": [
+        "Tabata uchun bepul taymer ilovasidan foydalaning.",
+        "Yangi boshlovchilarga sakrashsiz mashqlar mos: choʻkkalash, oldinga qadam (vypad), devorga otjimaniya.",
+        "Haftasiga 2–3 mashgʻulot yetarli.",
+        "Yurak yoki qon bosimida muammo boʻlsa, avval shifokor bilan maslahatlashing."
+      ],
+      "sets": "20 soniya ish / 10 soniya dam, 8 raund = 1 blok (4 daqiqa); 1–2 daqiqa dam bilan 2–4 blok",
+      "women": "Sakrashsiz 1–2 blokdan boshlang: choʻkkalash, dumba koʻprigi, tizzadan otjimaniya, joyida qadamlar.",
+      "variants": [
+        {
+          "name": "Sakrashsiz tabata",
+          "note": "Qoʻshnilar uchun jim va tizzalarga yumshoq."
+        },
+        {
+          "name": "Bitta mashqli tabata",
+          "note": "Barcha 8 raund bitta harakat, masalan berpi."
+        },
+        {
+          "name": "30/30 intervallar",
+          "note": "20/10 dan osonroq, eng boshida mos."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Tabata ozishga yordam beradimi?",
+          "a": "Tabata qisqa vaqtda energiya sarflaydi va chidamlilikni oshiradi. Ozish uchun umumiy kaloriya taqchilligi va muntazamlik muhim."
+        },
+        {
+          "q": "Tabata mashgʻuloti qancha davom etadi?",
+          "a": "Bitta blok — 4 daqiqa. Oddiy mashgʻulot — 2–4 blok va razminka hamda yakuniy qism, jami 20–30 daqiqa."
+        },
+        {
+          "q": "Yangi boshlovchi tabata qilsa boʻladimi?",
+          "a": "Ha, agar oddiy mashqlarni tanlab, birinchi kundan chegarada emas, oʻz tempingizda ishlasangiz."
+        }
+      ]
+    },
+    "similar": [
+      "berpi",
+      "beg-na-meste-s-vysokim-podnimaniem-koleney",
+      "dzhamping-dzhek"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import { t, href, langPaths, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { EXERCISES, GROUPS } from '../../../exercises';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t[lang];
+const c = {
+  ru: { title: 'Упражнения в зале и дома: библиотека с техникой — Formada', desc: 'Библиотека упражнений на все группы мышц: грудь, спина, плечи, ноги, ягодицы, руки, пресс и кардио. Техника, ошибки, подходы.', h1: 'Упражнения: техника на все группы мышц', lead: (n: number) => `${n} упражнений для зала и дома. Как делать правильно, какие ошибки совершают чаще всего и сколько подходов нужно.`, crumb: 'Упражнения', count: 'упр.', home: 'Можно дома' },
+  uz: { title: 'Zalda va uyda mashqlar: texnikasi bilan kutubxona — Formada', desc: 'Barcha mushak guruhlari uchun mashqlar kutubxonasi: koʻkrak, orqa, yelka, oyoq, dumba, qoʻllar, press va kardio. Texnika, xatolar, yondashuvlar.', h1: 'Mashqlar: barcha mushak guruhlari uchun texnika', lead: (n: number) => `Zal va uy uchun ${n} ta mashq. Qanday toʻgʻri bajarish, eng koʻp uchraydigan xatolar va nechta yondashuv kerakligi.`, crumb: 'Mashqlar', count: 'ta', home: 'Uyda boʻladi' },
+}[lang];
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: c.crumb }];
+const groups = GROUPS.map((g) => ({ g, n: EXERCISES.filter((e) => e.group === g.id).length, home: EXERCISES.filter((e) => e.group === g.id && e.home).length })).filter((x) => x.n);
+---
+<Base lang={lang} title={c.title} description={c.desc} route="uprazhneniya" jsonld={[crumbsLd(Astro.site!, items, href(lang, 'uprazhneniya'))]}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.lead(EXERCISES.length)}</p>
+  </section>
+  <div class="grid ex-hub">
+    {groups.map(({ g, n, home }) => (
+      <a class="card" href={href(lang, 'uprazhneniya', g.id)}>
+        <Icon name={g.icon} size={28} />
+        <strong>{g[lang].h1}</strong>
+        <span class="s">{n} {c.count}{home ? ` · ${c.home}: ${home}` : ''}</span>
+      </a>
+    ))}
+  </div>
+</Base>
+<style>
+  .ex-hub{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .ex-hub .ico{color:var(--accent)}
+  .ex-hub strong{font-size:17px}
+</style>

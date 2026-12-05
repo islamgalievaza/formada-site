@@ -1,0 +1,87 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import { t, href, LANGS, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { EXERCISES, exBySlug, groupById, EQUIP, LEVEL, type Exercise } from '../../../exercises';
+
+export const getStaticPaths = () =>
+  LANGS.flatMap((lang) => EXERCISES.map((e) => ({ params: { lang, slug: e.slug }, props: { e } })));
+const lang = Astro.params.lang as Lang;
+const { e } = Astro.props as { e: Exercise };
+const s = t[lang];
+const x = e[lang];
+const g = groupById[e.group];
+const sim = e.similar.map((sl) => exBySlug[sl]).filter(Boolean);
+const L = lang === 'ru'
+  ? { hub: 'Упражнения', main: 'Основные мышцы', extra: 'Помогают', equip: 'Инвентарь', level: 'Уровень', where: 'Где', homeY: 'Дома и в зале', homeN: 'В зале', how: 'Техника выполнения', mistakes: 'Частые ошибки', tips: 'Советы', sets: 'Сколько делать', women: 'Девушкам и новичкам', variants: 'Варианты', faq: 'Частые вопросы', similar: 'Похожие упражнения', all: 'Все упражнения на', cta: 'Тренер Formada запомнит ваши веса в этом упражнении и подскажет, когда прибавлять', note: 'Если есть боль в суставах или спине, травмы или болезни — сначала покажитесь врачу.' }
+  : { hub: 'Mashqlar', main: 'Asosiy mushaklar', extra: 'Yordam beradi', equip: 'Jihoz', level: 'Daraja', where: 'Qayerda', homeY: 'Uyda va zalda', homeN: 'Zalda', how: 'Bajarish texnikasi', mistakes: 'Koʻp uchraydigan xatolar', tips: 'Maslahatlar', sets: 'Qancha bajarish kerak', women: 'Qizlar va yangi boshlovchilarga', variants: 'Variantlar', faq: 'Koʻp soʻraladigan savollar', similar: 'Oʻxshash mashqlar', all: 'Barcha mashqlar:', cta: 'Formada murabbiyi shu mashqdagi vaznlaringizni eslab qoladi va qachon qoʻshishni aytadi', note: 'Boʻgʻim yoki belda ogʻriq, jarohat yoki kasallik boʻlsa — avval shifokorga uchrang.' };
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: L.hub, url: href(lang, 'uprazhneniya') }, { name: g?.[lang].name ?? e.group, url: href(lang, 'uprazhneniya', e.group) }, { name: x.name }];
+const here = href(lang, 'uprazhnenie', e.slug);
+const ld = [
+  crumbsLd(Astro.site!, items, here),
+  { '@context': 'https://schema.org', '@type': 'HowTo', name: x.name, description: x.desc, inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru', step: x.steps.map((st, i) => ({ '@type': 'HowToStep', position: i + 1, text: st })) },
+  ...(x.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: x.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+];
+---
+<Base lang={lang} title={`${x.title} — Formada`} description={x.desc} route={`uprazhnenie/${e.slug}`} jsonld={ld}>
+  <article class="ex">
+    <Crumbs items={items} />
+    <h1>{x.name}</h1>
+    <p class="lead">{x.intro}</p>
+
+    <dl class="facts">
+      <div><dt>{L.main}</dt><dd>{x.main.join(', ')}</dd></div>
+      {x.extra.length > 0 && <div><dt>{L.extra}</dt><dd>{x.extra.join(', ')}</dd></div>}
+      <div><dt>{L.equip}</dt><dd>{EQUIP[e.equipment]?.[lang] ?? e.equipment}</dd></div>
+      <div><dt>{L.level}</dt><dd>{LEVEL[lang][e.level]}</dd></div>
+      <div><dt>{L.where}</dt><dd>{e.home ? L.homeY : L.homeN}</dd></div>
+      <div><dt>{L.sets}</dt><dd>{x.sets}</dd></div>
+    </dl>
+
+    <h2>{L.how}</h2>
+    <ol class="steps">{x.steps.map((st) => <li>{st}</li>)}</ol>
+
+    <h2>{L.mistakes}</h2>
+    <ul class="warn">{x.mistakes.map((m) => <li>{m}</li>)}</ul>
+
+    <BotCta lang={lang} tag={`ex_${e.slug}`} text={L.cta} />
+
+    <h2>{L.tips}</h2>
+    <ul>{x.tips.map((m) => <li>{m}</li>)}</ul>
+
+    {x.women && <><h2>{L.women}</h2><p>{x.women}</p></>}
+
+    {x.variants.length > 0 && <>
+      <h2>{L.variants}</h2>
+      <ul class="vars">{x.variants.map((v) => <li><strong>{v.name}</strong> — {v.note}</li>)}</ul>
+    </>}
+
+    {x.faq.length > 0 && <section class="faq">
+      <h2>{L.faq}</h2>
+      {x.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    </section>}
+
+    <p class="note">{L.note}</p>
+
+    {sim.length > 0 && <section>
+      <h2>{L.similar}</h2>
+      <div class="grid sim">{sim.map((o) => <a class="card" href={href(lang, 'uprazhnenie', o.slug)}><strong>{o[lang].name}</strong><span class="s">{o[lang].main.join(', ')}</span></a>)}</div>
+      <p><a href={href(lang, 'uprazhneniya', e.group)}>{lang === 'ru' ? `Все ${g?.ru.h1.toLowerCase()}` : `${L.all} ${g?.uz.name.toLowerCase()}`} →</a></p>
+    </section>}
+  </article>
+</Base>
+<style>
+  .ex{max-width:760px}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:8px 0 6px}
+  .facts div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:0}
+  .facts dt{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .facts dd{margin:2px 0 0;font-weight:600}
+  .steps{padding-left:22px;display:grid;gap:8px}
+  .warn li,.vars li{margin-bottom:6px}
+  .faq details{border-bottom:1px solid var(--line);padding:12px 0}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq p{margin:8px 0 0}
+  .sim{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+</style>

@@ -1,0 +1,61 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import { t, href, LANGS, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { EXERCISES, GROUPS, EQUIP, LEVEL } from '../../../exercises';
+
+export const getStaticPaths = () =>
+  LANGS.flatMap((lang) => GROUPS.filter((g) => EXERCISES.some((e) => e.group === g.id)).map((g) => ({ params: { lang, group: g.id }, props: { g } })));
+const lang = Astro.params.lang as Lang;
+const { g } = Astro.props as { g: (typeof GROUPS)[number] };
+const s = t[lang];
+const x = g[lang];
+const list = EXERCISES.filter((e) => e.group === g.id).sort((a, b) => a.level - b.level);
+const gym = list.filter((e) => !e.home), home = list.filter((e) => e.home);
+const L = lang === 'ru'
+  ? { hub: 'Упражнения', gym: 'В зале', home: 'Дома, без зала', other: 'Другие группы мышц', cta: 'Тренер Formada соберёт из этих упражнений программу под вас и будет вести каждую тренировку' }
+  : { hub: 'Mashqlar', gym: 'Zalda', home: 'Uyda, zalsiz', other: 'Boshqa mushak guruhlari', cta: 'Formada murabbiyi shu mashqlardan sizga dastur tuzadi va har bir mashgʻulotni olib boradi' };
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: L.hub, url: href(lang, 'uprazhneniya') }, { name: x.name }];
+const here = href(lang, 'uprazhneniya', g.id);
+const ld = [crumbsLd(Astro.site!, items, here), {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: x.h1,
+  itemListElement: list.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e[lang].name, url: new URL(href(lang, 'uprazhnenie', e.slug), Astro.site).href })),
+}];
+---
+<Base lang={lang} title={`${x.title} — Formada`} description={x.desc} route={`uprazhneniya/${g.id}`} jsonld={ld}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{x.h1}</h1>
+    <p class="lead">{x.lead}</p>
+  </section>
+  {[[L.gym, gym], [L.home, home]].map(([title, arr]) => (arr as typeof list).length > 0 && (
+    <section>
+      <h2>{title as string}</h2>
+      <div class="grid ex-list">
+        {(arr as typeof list).map((e) => (
+          <a class="card" href={href(lang, 'uprazhnenie', e.slug)}>
+            <strong>{e[lang].name}</strong>
+            <span class="s">{e[lang].main.join(', ')}</span>
+            <span class="tags"><span>{EQUIP[e.equipment]?.[lang] ?? e.equipment}</span><span>{LEVEL[lang][e.level]}</span></span>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+  <BotCta lang={lang} tag={`ex_${g.id}`} text={L.cta} />
+  <section>
+    <h2>{L.other}</h2>
+    <p class="chips">{GROUPS.filter((o) => o.id !== g.id && EXERCISES.some((e) => e.group === o.id)).map((o) => <a href={href(lang, 'uprazhneniya', o.id)}>{o[lang].h1}</a>)}</p>
+  </section>
+</Base>
+<style>
+  .ex-list{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+  .ex-list strong{font-size:16.5px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+  .tags span{font-size:12.5px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;color:var(--fg);background:var(--surface)}
+  .chips a:hover{border-color:var(--accent)}
+</style>

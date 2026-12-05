@@ -1,0 +1,1196 @@
+[
+  {
+    "slug": "frantsuzskiy-zhim-lezha",
+    "group": "triceps",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Французский жим лёжа",
+      "title": "Французский жим лёжа: техника, ошибки, какие мышцы работают",
+      "desc": "Французский жим лёжа с EZ-штангой: техника по шагам, как беречь локти, частые ошибки и схема подходов. Одно из основных упражнений на трицепс.",
+      "intro": "Разгибание рук со штангой лёжа на скамье: гриф опускается ко лбу или за голову. Одно из основных упражнений для массы трицепса, особенно его длинной головки.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Локтевая мышца"
+      ],
+      "steps": [
+        "Лягте на горизонтальную скамью, стопы на полу.",
+        "Возьмите EZ-штангу хватом сверху чуть уже плеч и выпрямите руки над грудью.",
+        "Слегка отведите руки к голове, чтобы они стояли под небольшим углом.",
+        "На вдохе согните руки в локтях и опустите гриф ко лбу или чуть за голову.",
+        "Плечи остаются на месте, двигаются только предплечья.",
+        "На выдохе разогните руки в исходное положение."
+      ],
+      "mistakes": [
+        "Локти разъезжаются в стороны: нагрузка уходит с трицепса, страдают локти.",
+        "Двигаются плечи: упражнение превращается в пуловер или жим.",
+        "Слишком большой вес: высокий риск травмы локтей.",
+        "Гриф резко падает к голове."
+      ],
+      "tips": [
+        "Используйте EZ-гриф — он бережёт запястья.",
+        "С тяжёлым весом работайте со страховкой.",
+        "Опускайте гриф за голову, чтобы сильнее растянуть длинную головку."
+      ],
+      "sets": "3–4 подхода по 8–12 повторений",
+      "women": "Начните с пустого EZ-грифа или гантелей по 2–4 кг. Опускайте вес медленно и под контролем.",
+      "variants": [
+        {
+          "name": "Французский жим с гантелями",
+          "note": "Каждая рука отдельно, локтям обычно комфортнее."
+        },
+        {
+          "name": "Французский жим сидя",
+          "note": "Руки над головой, сильнее растягивается длинная головка трицепса."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Куда опускать штангу во французском жиме: ко лбу или за голову?",
+          "a": "Оба варианта рабочие. За голову — больше растяжение трицепса, ко лбу — проще контролировать вес."
+        },
+        {
+          "q": "Почему болят локти после французского жима?",
+          "a": "Обычно из-за большого веса, разведённых локтей или резкого опускания. Снизьте вес, а если боль не проходит, покажитесь врачу."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yotib fransuzcha jim",
+      "title": "Yotib fransuzcha jim: texnika, xatolar, qaysi mushaklar ishlaydi",
+      "desc": "EZ-shtanga bilan yotib fransuzcha jim: bosqichma-bosqich texnika, tirsaklarni qanday asrash, xatolar va yondashuvlar. Tritseps uchun asosiy mashq.",
+      "intro": "Skameykada yotib shtanga bilan qoʻllarni yozish: grif peshonaga yoki bosh ortiga tushiriladi. Tritseps massasi, ayniqsa uning uzun boshi uchun asosiy mashqlardan biri.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Tirsak mushagi"
+      ],
+      "steps": [
+        "Gorizontal skameykaga yoting, oyoqlar polda.",
+        "EZ-shtangani yelkadan biroz torroq yuqoridan ushlang va qoʻllarni koʻkrak ustida toʻgʻrilang.",
+        "Qoʻllarni biroz bosh tomonga ogʻdiring, ular kichik burchak ostida tursin.",
+        "Nafas olib, tirsaklarni buking va grifni peshonaga yoki biroz bosh ortiga tushiring.",
+        "Yelkalar joyida qoladi, faqat bilaklar harakatlanadi.",
+        "Nafas chiqarib, qoʻllarni dastlabki holatga yozing."
+      ],
+      "mistakes": [
+        "Tirsaklar yonga ochiladi: yuk tritsepsdan ketadi, tirsaklar zarar koʻradi.",
+        "Yelkalar harakatlanadi: mashq pulover yoki jimga aylanadi.",
+        "Juda ogʻir vazn: tirsak jarohati xavfi yuqori.",
+        "Grif boshga keskin tushadi."
+      ],
+      "tips": [
+        "EZ-grifdan foydalaning — u bilak boʻgʻimini asraydi.",
+        "Ogʻir vazn bilan sherik qoʻllab-quvvatlashi ostida ishlang.",
+        "Uzun boshni koʻproq choʻzish uchun grifni bosh ortiga tushiring."
+      ],
+      "sets": "3–4 yondashuv, har birida 8–12 takror",
+      "women": "Boʻsh EZ-grif yoki 2–4 kg gantellardan boshlang. Vaznni sekin va nazorat bilan tushiring.",
+      "variants": [
+        {
+          "name": "Gantellar bilan fransuzcha jim",
+          "note": "Har bir qoʻl alohida, tirsaklarga odatda qulayroq."
+        },
+        {
+          "name": "Oʻtirib fransuzcha jim",
+          "note": "Qoʻllar bosh ustida, tritsepsning uzun boshi koʻproq choʻziladi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Fransuzcha jimda shtangani qayerga tushirish kerak: peshonagami yoki bosh ortigami?",
+          "a": "Ikkalasi ham ishlaydi. Bosh ortiga — tritseps koʻproq choʻziladi, peshonaga — vaznni nazorat qilish osonroq."
+        },
+        {
+          "q": "Fransuzcha jimdan keyin nega tirsaklar ogʻriydi?",
+          "a": "Odatda ogʻir vazn, ochilgan tirsaklar yoki keskin tushirish sababli. Vaznni kamaytiring, ogʻriq oʻtmasa, shifokorga koʻrining."
+        }
+      ]
+    },
+    "similar": [
+      "zhim-shtangi-lezha-uzkim-hvatom",
+      "razgibanie-ganteli-iz-za-golovy",
+      "razgibanie-ruk-na-bloke-s-kanatom"
+    ]
+  },
+  {
+    "slug": "razgibanie-ruk-na-bloke-s-kanatom",
+    "group": "triceps",
+    "equipment": "blok",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Разгибание рук на блоке с канатом",
+      "title": "Разгибание рук на блоке с канатом: техника и ошибки",
+      "desc": "Разгибание рук на верхнем блоке с канатом на трицепс: техника по шагам, как держать локти, частые ошибки и советы. Подходит новичкам.",
+      "intro": "Разгибание рук на трицепс в кроссовере с канатной рукоятью. Внизу канат можно развести в стороны и сильнее сократить трицепс. Простое и безопасное упражнение для новичков.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Локтевая мышца",
+        "Мышцы предплечья"
+      ],
+      "steps": [
+        "Закрепите канат на верхнем блоке и возьмите его ладонями друг к другу.",
+        "Встаньте прямо, слегка наклонитесь вперёд, колени чуть согнуты.",
+        "Прижмите локти к бокам, предплечья примерно параллельны полу.",
+        "На выдохе разогните руки вниз, в конце разведите концы каната в стороны.",
+        "Задержитесь внизу на секунду.",
+        "На вдохе медленно верните руки до уровня груди, локти на месте."
+      ],
+      "mistakes": [
+        "Локти ходят вперёд-назад: подключаются плечи и спина.",
+        "Сильный наклон и давление весом тела на канат.",
+        "Канат резко уходит вверх.",
+        "Плечи поднимаются к ушам."
+      ],
+      "tips": [
+        "Разводите канат внизу, чтобы сильнее сжать трицепс.",
+        "Подбирайте вес, при котором локти не двигаются.",
+        "Ставьте упражнение в конец тренировки груди или рук."
+      ],
+      "sets": "3–4 подхода по 10–15 повторений",
+      "women": "Хорошее стартовое упражнение на трицепс: начните с минимального веса и 15 повторений.",
+      "variants": [
+        {
+          "name": "Разгибание с прямой рукоятью",
+          "note": "Можно взять больше вес, но нет разведения внизу."
+        },
+        {
+          "name": "Разгибание одной рукой на блоке",
+          "note": "Каждая рука работает отдельно."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Чем канат лучше прямой рукояти?",
+          "a": "Канат даёт кистям больше свободы и сильнее сокращение внизу. Прямая рукоять позволяет взять больше веса."
+        },
+        {
+          "q": "Какую часть трицепса качает разгибание на блоке?",
+          "a": "Работают все три головки, но больше всего латеральная — внешняя часть руки."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Blokda arqon bilan qoʻllarni yozish",
+      "title": "Blokda arqon bilan qoʻllarni yozish: texnika va xatolar",
+      "desc": "Tritseps uchun yuqori blokda arqon bilan qoʻllarni yozish: bosqichma-bosqich texnika, tirsaklarni qanday tutish, xatolar. Yangi boshlovchilar uchun mos.",
+      "intro": "Krossoverda arqon dastasi bilan tritseps uchun qoʻllarni yozish. Pastda arqonni yonlarga ochib, tritsepsni kuchliroq qisish mumkin. Yangi boshlovchilar uchun oddiy va xavfsiz mashq.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Tirsak mushagi",
+        "Bilak mushaklari"
+      ],
+      "steps": [
+        "Arqonni yuqori blokka mahkamlang va kaftlarni bir-biriga qaratib ushlang.",
+        "Tik turing, biroz oldinga egiling, tizzalar biroz bukilgan.",
+        "Tirsaklarni yonboshga yopishtiring, bilaklar taxminan polga parallel.",
+        "Nafas chiqarib, qoʻllarni pastga yozing, oxirida arqon uchlarini yonlarga oching.",
+        "Pastda 1 soniya toʻxtang.",
+        "Nafas olib, qoʻllarni koʻkrak darajasiga sekin qaytaring, tirsaklar joyida."
+      ],
+      "mistakes": [
+        "Tirsaklar oldinga-orqaga yuradi: yelka va orqa ishga qoʻshiladi.",
+        "Kuchli egilish va arqonga tana ogʻirligi bilan bosish.",
+        "Arqon keskin yuqoriga ketadi.",
+        "Yelkalar quloqqa koʻtariladi."
+      ],
+      "tips": [
+        "Tritsepsni kuchliroq qisish uchun pastda arqonni oching.",
+        "Tirsaklar qimirlamaydigan vaznni tanlang.",
+        "Mashqni koʻkrak yoki qoʻl mashgʻulotining oxiriga qoʻying."
+      ],
+      "sets": "3–4 yondashuv, har birida 10–15 takror",
+      "women": "Tritseps uchun yaxshi boshlangʻich mashq: eng kichik vazn va 15 takrordan boshlang.",
+      "variants": [
+        {
+          "name": "Toʻgʻri dasta bilan yozish",
+          "note": "Ogʻirroq vazn olish mumkin, lekin pastda ochish yoʻq."
+        },
+        {
+          "name": "Blokda bir qoʻl bilan yozish",
+          "note": "Har bir qoʻl alohida ishlaydi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Arqon toʻgʻri dastadan nimasi bilan yaxshi?",
+          "a": "Arqon kaftlarga koʻproq erkinlik va pastda kuchliroq qisqarish beradi. Toʻgʻri dasta bilan esa koʻproq vazn olish mumkin."
+        },
+        {
+          "q": "Blokda yozish tritsepsning qaysi qismini rivojlantiradi?",
+          "a": "Uchala boshi ham ishlaydi, lekin eng koʻp lateral bosh — qoʻlning tashqi qismi."
+        }
+      ]
+    },
+    "similar": [
+      "razgibanie-ruk-na-bloke-s-pryamoy-rukoyatyu",
+      "razgibanie-odnoy-rukoy-na-verhnem-bloke",
+      "frantsuzskiy-zhim-lezha"
+    ]
+  },
+  {
+    "slug": "razgibanie-ruk-na-bloke-s-pryamoy-rukoyatyu",
+    "group": "triceps",
+    "equipment": "blok",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Разгибание рук на блоке с прямой рукоятью",
+      "title": "Разгибание рук на блоке с прямой рукоятью: техника и ошибки",
+      "desc": "Разгибание рук на трицепс на верхнем блоке с прямой или V-рукоятью: техника, положение локтей, ошибки и советы. Простое упражнение на трицепс.",
+      "intro": "Разгибание рук на верхнем блоке с прямой или V-образной рукоятью хватом сверху. Позволяет взять больше веса, чем с канатом, и хорошо нагружает трицепс.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Локтевая мышца",
+        "Мышцы предплечья"
+      ],
+      "steps": [
+        "Закрепите прямую рукоять на верхнем блоке и возьмите её хватом сверху на ширине плеч.",
+        "Встаньте близко к блоку, корпус слегка наклоните вперёд.",
+        "Прижмите локти к бокам.",
+        "На выдохе разогните руки до полного выпрямления.",
+        "Задержитесь внизу на секунду.",
+        "На вдохе медленно поднимите рукоять до уровня груди."
+      ],
+      "mistakes": [
+        "Локти двигаются и разъезжаются в стороны.",
+        "Вы наваливаетесь корпусом на рукоять.",
+        "Кисти загибаются назад.",
+        "Слишком широкий хват."
+      ],
+      "tips": [
+        "Держите кисти ровно, на одной линии с предплечьями.",
+        "Если неудобно запястьям, возьмите V-рукоять.",
+        "Хватом снизу получится обратное разгибание с другим акцентом."
+      ],
+      "sets": "3–4 подхода по 10–12 повторений",
+      "women": "Начните с минимального веса и 15 повторений. Следите, чтобы локти оставались прижатыми.",
+      "variants": [
+        {
+          "name": "Разгибание с канатом",
+          "note": "Больше амплитуда внизу, кистям свободнее."
+        },
+        {
+          "name": "Разгибание обратным хватом",
+          "note": "Хват снизу, по ощущениям сильнее работает внутренняя часть трицепса."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Как правильно стоять при разгибании на блоке?",
+          "a": "Близко к блоку, ноги на ширине плеч, корпус чуть наклонён вперёд. Локти прижаты и не двигаются."
+        },
+        {
+          "q": "Можно ли делать разгибания на блоке каждый день?",
+          "a": "Не нужно. Трицепсу нужен отдых, обычно хватает 2–3 тренировок в неделю."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Blokda toʻgʻri dasta bilan qoʻllarni yozish",
+      "title": "Blokda toʻgʻri dasta bilan qoʻllarni yozish: texnika, xatolar",
+      "desc": "Tritseps uchun yuqori blokda toʻgʻri yoki V-dasta bilan qoʻllarni yozish: texnika, tirsaklar holati, xatolar va maslahatlar. Oddiy tritseps mashqi.",
+      "intro": "Yuqori blokda toʻgʻri yoki V-shaklidagi dastani yuqoridan ushlab qoʻllarni yozish. Arqonga qaraganda koʻproq vazn olish mumkin va tritsepsni yaxshi yuklaydi.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Tirsak mushagi",
+        "Bilak mushaklari"
+      ],
+      "steps": [
+        "Toʻgʻri dastani yuqori blokka mahkamlang va uni yelka kengligida yuqoridan ushlang.",
+        "Blokka yaqin turing, tanani biroz oldinga egang.",
+        "Tirsaklarni yonboshga yopishtiring.",
+        "Nafas chiqarib, qoʻllarni toʻliq toʻgʻrilanguncha yozing.",
+        "Pastda 1 soniya toʻxtang.",
+        "Nafas olib, dastani koʻkrak darajasigacha sekin koʻtaring."
+      ],
+      "mistakes": [
+        "Tirsaklar harakatlanadi va yonga ochiladi.",
+        "Dastaga tana bilan bosasiz.",
+        "Kaftlar orqaga qayriladi.",
+        "Juda keng ushlash."
+      ],
+      "tips": [
+        "Kaftlarni tekis, bilaklar bilan bir chiziqda tuting.",
+        "Bilak boʻgʻimiga noqulay boʻlsa, V-dastani oling.",
+        "Pastdan ushlasangiz, boshqa urgʻuli teskari yozish chiqadi."
+      ],
+      "sets": "3–4 yondashuv, har birida 10–12 takror",
+      "women": "Eng kichik vazn va 15 takrordan boshlang. Tirsaklar yopishgan holda qolishini kuzating.",
+      "variants": [
+        {
+          "name": "Arqon bilan yozish",
+          "note": "Pastda amplituda kattaroq, kaftlar erkinroq."
+        },
+        {
+          "name": "Teskari ushlab yozish",
+          "note": "Pastdan ushlash, tritsepsning ichki qismi koʻproq seziladi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Blokda yozishda qanday turish kerak?",
+          "a": "Blokka yaqin, oyoqlar yelka kengligida, tana biroz oldinga egilgan. Tirsaklar yopishgan va qimirlamaydi."
+        },
+        {
+          "q": "Blokda qoʻllarni har kuni yozsa boʻladimi?",
+          "a": "Kerak emas. Tritsepsga dam kerak, odatda haftada 2–3 mashgʻulot yetarli."
+        }
+      ]
+    },
+    "similar": [
+      "razgibanie-ruk-na-bloke-s-kanatom",
+      "razgibanie-odnoy-rukoy-na-verhnem-bloke",
+      "zhim-shtangi-lezha-uzkim-hvatom"
+    ]
+  },
+  {
+    "slug": "zhim-shtangi-lezha-uzkim-hvatom",
+    "group": "triceps",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Жим штанги лёжа узким хватом",
+      "title": "Жим штанги лёжа узким хватом: техника, ошибки, мышцы",
+      "desc": "Жим штанги лёжа узким хватом на трицепс: ширина хвата, техника по шагам, ошибки, которые грузят запястья и плечи, советы и схема подходов.",
+      "intro": "Жим штанги лёжа с хватом примерно на ширине плеч. Базовое упражнение для трицепса: можно брать большой вес, а помогают грудь и передние дельты.",
+      "main": [
+        "Трицепс",
+        "Большая грудная мышца"
+      ],
+      "extra": [
+        "Передняя дельта"
+      ],
+      "steps": [
+        "Лягте на скамью так, чтобы глаза были под грифом, стопы твёрдо на полу.",
+        "Возьмите штангу хватом сверху на ширине плеч или чуть уже.",
+        "Снимите штангу и удерживайте её над грудью на прямых руках.",
+        "На вдохе опустите штангу к нижней части груди, локти идут вдоль корпуса.",
+        "Коснитесь груди без отбива.",
+        "На выдохе выжмите штангу вверх до прямых рук."
+      ],
+      "mistakes": [
+        "Кисти почти вплотную друг к другу: перегружаются запястья.",
+        "Локти разводятся в стороны, как в обычном жиме.",
+        "Штанга отбивается от груди.",
+        "Таз отрывается от скамьи."
+      ],
+      "tips": [
+        "Ширины плеч достаточно, чтобы нагрузить трицепс.",
+        "Работайте со страховкой или в силовой раме.",
+        "Держите лопатки сведёнными."
+      ],
+      "sets": "3–4 подхода по 6–10 повторений",
+      "women": "Начните с пустого грифа и обязательно со страховкой. Если запястьям неудобно, сделайте хват чуть шире.",
+      "variants": [
+        {
+          "name": "Жим гантелей нейтральным хватом",
+          "note": "Ладони смотрят друг на друга, легче для плеч."
+        },
+        {
+          "name": "Жим узким хватом в Смите",
+          "note": "Траектория зафиксирована, новичку проще."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Насколько узко брать штангу?",
+          "a": "Примерно на ширине плеч. Более узкий хват не добавляет пользы, но сильнее грузит запястья."
+        },
+        {
+          "q": "Что больше качает жим узким хватом: грудь или трицепс?",
+          "a": "Трицепс работает сильнее, чем в обычном жиме, но грудь тоже нагружается."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Tor ushlab yotib shtanga jimi",
+      "title": "Tor ushlab yotib shtanga jimi: texnika, xatolar, mushaklar",
+      "desc": "Tritseps uchun tor ushlab yotib shtanga jimi: ushlash kengligi, bosqichma-bosqich texnika, bilak va yelkaga zarar xatolar, maslahatlar va yondashuvlar.",
+      "intro": "Taxminan yelka kengligida ushlab yotib shtanga jimi. Tritseps uchun asosiy mashq: katta vazn olish mumkin, koʻkrak va oldingi delta esa yordam beradi.",
+      "main": [
+        "Tritseps",
+        "Katta koʻkrak mushagi"
+      ],
+      "extra": [
+        "Oldingi delta"
+      ],
+      "steps": [
+        "Skameykaga koʻzlar grif ostida boʻladigan qilib yoting, oyoqlar polga mahkam tiralgan.",
+        "Shtangani yelka kengligida yoki biroz torroq yuqoridan ushlang.",
+        "Shtangani olib, toʻgʻri qoʻllarda koʻkrak ustida ushlab turing.",
+        "Nafas olib, shtangani koʻkrakning pastki qismiga tushiring, tirsaklar tana boʻylab yuradi.",
+        "Koʻkrakka sakratmasdan teging.",
+        "Nafas chiqarib, shtangani qoʻllar toʻgʻri boʻlguncha yuqoriga itaring."
+      ],
+      "mistakes": [
+        "Kaftlar deyarli bir-biriga tegib turadi: bilak boʻgʻimi ortiqcha yuklanadi.",
+        "Tirsaklar oddiy jimdagidek yonga ochiladi.",
+        "Shtanga koʻkrakdan sakratiladi.",
+        "Chanoq skameykadan koʻtariladi."
+      ],
+      "tips": [
+        "Tritsepsni yuklash uchun yelka kengligi yetarli.",
+        "Sherik yordamida yoki kuch ramasida ishlang.",
+        "Kuraklarni birlashtirib tuting."
+      ],
+      "sets": "3–4 yondashuv, har birida 6–10 takror",
+      "women": "Boʻsh grifdan va albatta sherik yordamida boshlang. Bilak boʻgʻimiga noqulay boʻlsa, biroz kengroq ushlang.",
+      "variants": [
+        {
+          "name": "Neytral ushlab gantel jimi",
+          "note": "Kaftlar bir-biriga qaragan, yelkalar uchun yengilroq."
+        },
+        {
+          "name": "Smit trenajyorida tor ushlab jim",
+          "note": "Yoʻnalish qotirilgan, yangi boshlovchiga osonroq."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Shtangani qanchalik tor ushlash kerak?",
+          "a": "Taxminan yelka kengligida. Undan tor ushlash foyda qoʻshmaydi, lekin bilak boʻgʻimini koʻproq yuklaydi."
+        },
+        {
+          "q": "Tor ushlab jim koʻproq nimani rivojlantiradi: koʻkraknimi yoki tritsepsnimi?",
+          "a": "Tritseps oddiy jimdagidan koʻproq ishlaydi, lekin koʻkrak ham yuklanadi."
+        }
+      ]
+    },
+    "similar": [
+      "frantsuzskiy-zhim-lezha",
+      "otzhimaniya-na-brusyah-na-triceps",
+      "almaznye-otzhimaniya"
+    ]
+  },
+  {
+    "slug": "otzhimaniya-na-brusyah-na-triceps",
+    "group": "triceps",
+    "equipment": "ves-tela",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Отжимания на брусьях на трицепс",
+      "title": "Отжимания на брусьях на трицепс: техника и ошибки",
+      "desc": "Как отжиматься на брусьях на трицепс, а не на грудь: положение корпуса, глубина, техника по шагам, ошибки и что делать, если не получается.",
+      "intro": "Отжимания на параллельных брусьях с вертикальным корпусом. Упражнение с собственным весом, которое сильно нагружает трицепс. Если держать корпус прямо, грудь работает меньше.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Большая грудная мышца",
+        "Передняя дельта"
+      ],
+      "steps": [
+        "Возьмитесь за брусья и выйдите в упор на прямых руках.",
+        "Держите корпус вертикально, ноги можно скрестить.",
+        "На вдохе согните руки и опуститесь, локти идут назад, а не в стороны.",
+        "Опуститесь до угла в локтях примерно 90 градусов.",
+        "На выдохе выжмите себя вверх до прямых рук.",
+        "Не проваливайтесь в плечах в верхней точке."
+      ],
+      "mistakes": [
+        "Слишком глубокое опускание: перегружается передняя часть плеча.",
+        "Наклон вперёд: нагрузка уходит в грудь.",
+        "Локти разводятся в стороны.",
+        "Плечи поднимаются к ушам."
+      ],
+      "tips": [
+        "Если не получается, используйте гравитрон или резинку для помощи.",
+        "Опускайтесь медленно, 2–3 секунды.",
+        "Когда 15 повторений даются легко, добавьте вес на пояс."
+      ],
+      "sets": "3–4 подхода по 8–12 повторений",
+      "women": "Начните с гравитрона или обратных отжиманий от скамьи. Если болят плечи, не опускайтесь глубоко.",
+      "variants": [
+        {
+          "name": "Обратные отжимания от скамьи",
+          "note": "Проще, можно делать дома."
+        },
+        {
+          "name": "Отжимания в гравитроне",
+          "note": "Тренажёр помогает и забирает часть веса тела."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Как отжиматься на брусьях на трицепс, а не на грудь?",
+          "a": "Держите корпус вертикально, ведите локти назад вдоль тела и не опускайтесь слишком глубоко."
+        },
+        {
+          "q": "Что делать, если не получается отжаться на брусьях?",
+          "a": "Начните с гравитрона, резинки или негативных повторений: выйдите в упор и медленно опускайтесь 3–5 секунд."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Tritseps uchun brusyada otjimaniya",
+      "title": "Tritseps uchun brusyada otjimaniya: texnika va xatolar",
+      "desc": "Brusyada koʻkrak emas, tritseps uchun qanday otjimaniya qilish: tana holati, chuqurlik, bosqichma-bosqich texnika, xatolar va chiqmasa nima qilish.",
+      "intro": "Parallel brusyada tanani tik tutib otjimaniya. Tritsepsni kuchli yuklaydigan oʻz vazni bilan mashq. Tana tik tursa, koʻkrak kamroq ishlaydi.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Katta koʻkrak mushagi",
+        "Oldingi delta"
+      ],
+      "steps": [
+        "Brusyani ushlang va toʻgʻri qoʻllarda tayanchga chiqing.",
+        "Tanani tik tuting, oyoqlarni chalishtirsa boʻladi.",
+        "Nafas olib, qoʻllarni buking va pastga tushing, tirsaklar yonga emas, orqaga yuradi.",
+        "Tirsaklarda taxminan 90 daraja burchak hosil boʻlguncha tushing.",
+        "Nafas chiqarib, qoʻllar toʻgʻri boʻlguncha oʻzingizni yuqoriga itaring.",
+        "Yuqori nuqtada yelkalarni boʻshashtirib yubormang."
+      ],
+      "mistakes": [
+        "Juda chuqur tushish: yelkaning old qismi ortiqcha yuklanadi.",
+        "Oldinga egilish: yuk koʻkrakka oʻtadi.",
+        "Tirsaklar yonga ochiladi.",
+        "Yelkalar quloqqa koʻtariladi."
+      ],
+      "tips": [
+        "Chiqmasa, yordam uchun gravitron yoki rezinadan foydalaning.",
+        "Sekin tushing, 2–3 soniya.",
+        "15 takror oson boʻlsa, belga vazn qoʻshing."
+      ],
+      "sets": "3–4 yondashuv, har birida 8–12 takror",
+      "women": "Gravitron yoki skameykadan teskari otjimaniyadan boshlang. Yelka ogʻrisa, chuqur tushmang.",
+      "variants": [
+        {
+          "name": "Skameykadan teskari otjimaniya",
+          "note": "Osonroq, uyda qilsa boʻladi."
+        },
+        {
+          "name": "Gravitronda otjimaniya",
+          "note": "Trenajyor tana vaznining bir qismini oladi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Brusyada koʻkrak emas, tritseps uchun qanday otjimaniya qilish kerak?",
+          "a": "Tanani tik tuting, tirsaklarni tana boʻylab orqaga yoʻnaltiring va juda chuqur tushmang."
+        },
+        {
+          "q": "Brusyada otjimaniya chiqmasa nima qilish kerak?",
+          "a": "Gravitron, rezina yoki manfiy takrorlardan boshlang: tayanchga chiqib, 3–5 soniyada sekin tushing."
+        }
+      ]
+    },
+    "similar": [
+      "obratnye-otzhimaniya-ot-skami",
+      "zhim-shtangi-lezha-uzkim-hvatom",
+      "almaznye-otzhimaniya"
+    ]
+  },
+  {
+    "slug": "obratnye-otzhimaniya-ot-skami",
+    "group": "triceps",
+    "equipment": "ves-tela",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Обратные отжимания от скамьи",
+      "title": "Обратные отжимания от скамьи: техника, ошибки, мышцы",
+      "desc": "Обратные отжимания от скамьи или стула на трицепс: техника по шагам, как беречь плечи, частые ошибки и как усложнить упражнение дома.",
+      "intro": "Отжимания спиной к скамье или стулу, руки сзади. Простое упражнение на трицепс с собственным весом, которое можно делать дома. Подходит новичкам.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Передняя дельта",
+        "Большая грудная мышца"
+      ],
+      "steps": [
+        "Сядьте на край скамьи или устойчивого стула, ладони по бокам, пальцы вперёд.",
+        "Сдвиньте таз вперёд с края, ноги согнуты, стопы на полу.",
+        "На вдохе согните руки и опустите таз вниз, локти идут назад.",
+        "Опуститесь до угла в локтях примерно 90 градусов.",
+        "На выдохе выпрямите руки и поднимите тело.",
+        "Держите спину близко к скамье."
+      ],
+      "mistakes": [
+        "Слишком глубокое опускание: сильная нагрузка на плечевой сустав.",
+        "Локти разъезжаются в стороны.",
+        "Спина далеко от скамьи.",
+        "Неустойчивый стул, который может уехать."
+      ],
+      "tips": [
+        "Чтобы усложнить, выпрямите ноги или поставьте их на вторую скамью.",
+        "Чтобы упростить, поставьте стопы ближе к себе.",
+        "Если болят плечи, уменьшите глубину."
+      ],
+      "sets": "3 подхода по 10–15 повторений",
+      "women": "Начните с согнутых ног и небольшой глубины. Упражнение помогает подтянуть заднюю поверхность рук.",
+      "variants": [
+        {
+          "name": "Отжимания на брусьях",
+          "note": "Сложнее: весь вес тела на руках."
+        },
+        {
+          "name": "Алмазные отжимания",
+          "note": "Тоже дома, но сильнее работает грудь."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Вредны ли обратные отжимания для плеч?",
+          "a": "При глубоком опускании они перегружают переднюю часть плеча. Опускайтесь до 90 градусов, а при боли замените упражнение."
+        },
+        {
+          "q": "Можно ли делать обратные отжимания от стула?",
+          "a": "Да, если стул устойчивый и без колёсиков. Лучше упереть его в стену."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Skameykadan teskari otjimaniya",
+      "title": "Skameykadan teskari otjimaniya: texnika, xatolar, mushaklar",
+      "desc": "Tritseps uchun skameyka yoki stuldan teskari otjimaniya: bosqichma-bosqich texnika, yelkalarni qanday asrash, xatolar va uyda qanday qiyinlashtirish.",
+      "intro": "Skameyka yoki stulga orqa bilan turib, qoʻllar orqada boʻlgan otjimaniya. Uyda qilsa boʻladigan, oʻz vazni bilan oddiy tritseps mashqi. Yangi boshlovchilar uchun mos.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Oldingi delta",
+        "Katta koʻkrak mushagi"
+      ],
+      "steps": [
+        "Skameyka yoki mustahkam stul chetiga oʻtiring, kaftlar yonda, barmoqlar oldinga.",
+        "Chanoqni chetdan oldinga suring, oyoqlar bukilgan, tovonlar polda.",
+        "Nafas olib, qoʻllarni buking va chanoqni pastga tushiring, tirsaklar orqaga yuradi.",
+        "Tirsaklarda taxminan 90 daraja burchak hosil boʻlguncha tushing.",
+        "Nafas chiqarib, qoʻllarni toʻgʻrilang va tanani koʻtaring.",
+        "Orqani skameykaga yaqin tuting."
+      ],
+      "mistakes": [
+        "Juda chuqur tushish: yelka boʻgʻimiga kuchli yuk.",
+        "Tirsaklar yonga ochiladi.",
+        "Orqa skameykadan uzoqda.",
+        "Sirpanib ketishi mumkin boʻlgan beqaror stul."
+      ],
+      "tips": [
+        "Qiyinlashtirish uchun oyoqlarni toʻgʻrilang yoki ikkinchi skameykaga qoʻying.",
+        "Osonlashtirish uchun tovonlarni oʻzingizga yaqinroq qoʻying.",
+        "Yelka ogʻrisa, chuqurlikni kamaytiring."
+      ],
+      "sets": "3 yondashuv, har birida 10–15 takror",
+      "women": "Bukilgan oyoqlar va kichik chuqurlikdan boshlang. Mashq qoʻlning orqa qismini tarang qilishga yordam beradi.",
+      "variants": [
+        {
+          "name": "Brusyada otjimaniya",
+          "note": "Qiyinroq: butun tana vazni qoʻllarda."
+        },
+        {
+          "name": "Olmossimon otjimaniya",
+          "note": "Bu ham uyda, lekin koʻkrak koʻproq ishlaydi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Teskari otjimaniya yelkalar uchun zararlimi?",
+          "a": "Chuqur tushilsa, yelkaning old qismini ortiqcha yuklaydi. 90 darajagacha tushing, ogʻriq boʻlsa, mashqni almashtiring."
+        },
+        {
+          "q": "Stuldan teskari otjimaniya qilsa boʻladimi?",
+          "a": "Ha, agar stul mustahkam va gʻildiraksiz boʻlsa. Uni devorga tirab qoʻygan yaxshi."
+        }
+      ]
+    },
+    "similar": [
+      "otzhimaniya-na-brusyah-na-triceps",
+      "almaznye-otzhimaniya",
+      "razgibanie-ganteli-iz-za-golovy"
+    ]
+  },
+  {
+    "slug": "razgibanie-ganteli-iz-za-golovy",
+    "group": "triceps",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Разгибание гантели из-за головы",
+      "title": "Разгибание гантели из-за головы: техника и ошибки",
+      "desc": "Разгибание гантели из-за головы сидя или стоя на трицепс: техника по шагам, положение локтей, ошибки и советы. Упражнение для длинной головки.",
+      "intro": "Французский жим с гантелью сидя или стоя: гантель держат двумя руками и опускают за голову. Сильно растягивает длинную головку трицепса. Можно делать дома.",
+      "main": [
+        "Трицепс (длинная головка)"
+      ],
+      "extra": [
+        "Локтевая мышца"
+      ],
+      "steps": [
+        "Сядьте на скамью со спинкой или встаньте прямо.",
+        "Возьмите гантель двумя руками за верхний диск и поднимите над головой.",
+        "Локти смотрят вверх и вперёд, держите их близко к голове.",
+        "На вдохе согните руки и опустите гантель за голову.",
+        "Опускайте до ощущения растяжения в трицепсе.",
+        "На выдохе разогните руки вверх."
+      ],
+      "mistakes": [
+        "Локти разводятся в стороны.",
+        "Прогиб в пояснице, когда упражнение делают стоя.",
+        "Слишком тяжёлая гантель: страдают локти и плечи.",
+        "Гантель опускается рывком."
+      ],
+      "tips": [
+        "Сидя со спинкой проще держать ровную спину.",
+        "Крепко держите гантель, чтобы она не выскользнула.",
+        "С лёгкой гантелью можно работать одной рукой."
+      ],
+      "sets": "3 подхода по 10–12 повторений",
+      "women": "Начните с гантели 3–5 кг сидя. Упражнение помогает подтянуть заднюю поверхность рук.",
+      "variants": [
+        {
+          "name": "Разгибание одной рукой из-за головы",
+          "note": "Каждая рука работает отдельно."
+        },
+        {
+          "name": "Разгибание с канатом из-за головы на блоке",
+          "note": "Натяжение сохраняется по всей амплитуде."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какую часть трицепса качает разгибание из-за головы?",
+          "a": "В основном длинную головку — она занимает большую часть задней поверхности руки."
+        },
+        {
+          "q": "Можно ли делать упражнение, если болят плечи?",
+          "a": "Если в положении руки над головой больно, лучше выбрать разгибание на блоке или в наклоне."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Gantelni bosh ortidan yozish",
+      "title": "Gantelni bosh ortidan yozish: texnika va xatolar",
+      "desc": "Tritseps uchun gantelni oʻtirib yoki tik turib bosh ortidan yozish: bosqichma-bosqich texnika, tirsaklar holati, xatolar. Uzun bosh uchun mashq.",
+      "intro": "Gantel bilan oʻtirib yoki tik turib fransuzcha jim: gantel ikki qoʻlda ushlanadi va bosh ortiga tushiriladi. Tritsepsning uzun boshini kuchli choʻzadi. Uyda qilsa boʻladi.",
+      "main": [
+        "Tritseps (uzun boshi)"
+      ],
+      "extra": [
+        "Tirsak mushagi"
+      ],
+      "steps": [
+        "Suyanchiqli skameykaga oʻtiring yoki tik turing.",
+        "Gantelni ikki qoʻl bilan yuqori diskidan ushlang va bosh ustiga koʻtaring.",
+        "Tirsaklar yuqoriga va oldinga qaragan, ularni boshga yaqin tuting.",
+        "Nafas olib, qoʻllarni buking va gantelni bosh ortiga tushiring.",
+        "Tritsepsda choʻzilish sezilguncha tushiring.",
+        "Nafas chiqarib, qoʻllarni yuqoriga yozing."
+      ],
+      "mistakes": [
+        "Tirsaklar yonga ochiladi.",
+        "Tik turib qilganda belda egilish.",
+        "Juda ogʻir gantel: tirsak va yelkalar zarar koʻradi.",
+        "Gantel siltab tushiriladi."
+      ],
+      "tips": [
+        "Suyanchiq bilan oʻtirganda orqani tekis tutish osonroq.",
+        "Gantel sirgʻalib ketmasligi uchun uni mahkam ushlang.",
+        "Yengil gantel bilan bir qoʻlda ishlasa ham boʻladi."
+      ],
+      "sets": "3 yondashuv, har birida 10–12 takror",
+      "women": "Oʻtirib, 3–5 kg gantel bilan boshlang. Mashq qoʻlning orqa qismini tarang qilishga yordam beradi.",
+      "variants": [
+        {
+          "name": "Bir qoʻl bilan bosh ortidan yozish",
+          "note": "Har bir qoʻl alohida ishlaydi."
+        },
+        {
+          "name": "Blokda arqon bilan bosh ortidan yozish",
+          "note": "Butun amplituda boʻyicha taranglik saqlanadi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bosh ortidan yozish tritsepsning qaysi qismini rivojlantiradi?",
+          "a": "Asosan uzun boshini — u qoʻl orqa qismining katta qismini egallaydi."
+        },
+        {
+          "q": "Yelka ogʻrisa, bu mashqni qilsa boʻladimi?",
+          "a": "Qoʻl bosh ustida turganda ogʻrisa, blokda yoki egilib yozishni tanlang."
+        }
+      ]
+    },
+    "similar": [
+      "frantsuzskiy-zhim-lezha",
+      "razgibanie-ruki-s-gantelyu-v-naklone",
+      "razgibanie-odnoy-rukoy-na-verhnem-bloke"
+    ]
+  },
+  {
+    "slug": "razgibanie-ruki-s-gantelyu-v-naklone",
+    "group": "triceps",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Разгибание руки с гантелью в наклоне",
+      "title": "Разгибание руки с гантелью в наклоне: техника и ошибки",
+      "desc": "Разгибание руки с гантелью в наклоне на трицепс: техника по шагам, положение плеча, ошибки и советы. Можно делать дома с одной гантелью.",
+      "intro": "Разгибание руки назад с гантелью в наклоне, его ещё называют кикбэк. Плечо зафиксировано вдоль корпуса, а трицепс сильно сокращается в верхней точке.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Задняя дельта",
+        "Локтевая мышца"
+      ],
+      "steps": [
+        "Упритесь коленом и рукой в скамью, спина ровная, почти параллельна полу.",
+        "Возьмите гантель свободной рукой и поднимите плечо вдоль корпуса.",
+        "Предплечье висит вертикально вниз.",
+        "На выдохе разогните руку назад до прямой линии.",
+        "Задержитесь на 1–2 секунды.",
+        "На вдохе медленно согните руку, плечо остаётся неподвижным."
+      ],
+      "mistakes": [
+        "Плечо опускается и двигается: трицепс работает меньше.",
+        "Махи гантелью по инерции.",
+        "Округлённая спина.",
+        "Слишком тяжёлая гантель."
+      ],
+      "tips": [
+        "Берите лёгкую гантель: здесь важнее контроль, чем вес.",
+        "Можно делать стоя в наклоне сразу двумя руками.",
+        "Задерживайтесь в верхней точке."
+      ],
+      "sets": "3 подхода по 12–15 повторений на каждую руку",
+      "women": "Начните с гантели 1–3 кг. Упражнение помогает подтянуть заднюю поверхность рук.",
+      "variants": [
+        {
+          "name": "Разгибание в наклоне на нижнем блоке",
+          "note": "Натяжение сохраняется и в нижней точке."
+        },
+        {
+          "name": "Разгибание гантели из-за головы",
+          "note": "Сильнее растягивается длинная головка трицепса."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Как понять, что кикбэк делается правильно?",
+          "a": "Плечо неподвижно и параллельно полу, двигается только предплечье, а в конце трицепс заметно напряжён."
+        },
+        {
+          "q": "Подходит ли это упражнение для дома?",
+          "a": "Да, нужна одна гантель и опора: скамья, стул или диван."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Egilib gantel bilan qoʻlni yozish",
+      "title": "Egilib gantel bilan qoʻlni yozish: texnika va xatolar",
+      "desc": "Tritseps uchun egilib gantel bilan qoʻlni yozish: bosqichma-bosqich texnika, yelka holati, xatolar va maslahatlar. Uyda bitta gantel bilan qilsa boʻladi.",
+      "intro": "Egilgan holda gantel bilan qoʻlni orqaga yozish, uni kikbek ham deyishadi. Yelka tana boʻylab qotirilgan, tritseps esa yuqori nuqtada kuchli qisqaradi.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Orqa delta",
+        "Tirsak mushagi"
+      ],
+      "steps": [
+        "Tizza va qoʻl bilan skameykaga tiraning, orqa tekis, polga deyarli parallel.",
+        "Boʻsh qoʻl bilan gantelni oling va yelkani tana boʻylab koʻtaring.",
+        "Bilak tik pastga osilib turadi.",
+        "Nafas chiqarib, qoʻlni orqaga toʻgʻri chiziq boʻlguncha yozing.",
+        "1–2 soniya toʻxtang.",
+        "Nafas olib, qoʻlni sekin buking, yelka qimirlamaydi."
+      ],
+      "mistakes": [
+        "Yelka tushadi va harakatlanadi: tritseps kamroq ishlaydi.",
+        "Gantelni inersiya bilan siltash.",
+        "Bukilgan orqa.",
+        "Juda ogʻir gantel."
+      ],
+      "tips": [
+        "Yengil gantel oling: bu yerda vazndan koʻra nazorat muhimroq.",
+        "Tik turib egilgan holda ikki qoʻl bilan birdaniga ham qilsa boʻladi.",
+        "Yuqori nuqtada toʻxtab turing."
+      ],
+      "sets": "3 yondashuv, har bir qoʻlga 12–15 takror",
+      "women": "1–3 kg gantel bilan boshlang. Mashq qoʻlning orqa qismini tarang qilishga yordam beradi.",
+      "variants": [
+        {
+          "name": "Pastki blokda egilib yozish",
+          "note": "Pastki nuqtada ham taranglik saqlanadi."
+        },
+        {
+          "name": "Gantelni bosh ortidan yozish",
+          "note": "Tritsepsning uzun boshi koʻproq choʻziladi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kikbek toʻgʻri bajarilayotganini qanday bilish mumkin?",
+          "a": "Yelka qimirlamaydi va polga parallel, faqat bilak harakatlanadi, oxirida tritseps sezilarli tarang boʻladi."
+        },
+        {
+          "q": "Bu mashq uy uchun mosmi?",
+          "a": "Ha, bitta gantel va tayanch kerak: skameyka, stul yoki divan."
+        }
+      ]
+    },
+    "similar": [
+      "razgibanie-ganteli-iz-za-golovy",
+      "razgibanie-odnoy-rukoy-na-verhnem-bloke",
+      "razgibanie-ruk-na-bloke-s-kanatom"
+    ]
+  },
+  {
+    "slug": "almaznye-otzhimaniya",
+    "group": "triceps",
+    "equipment": "ves-tela",
+    "level": 2,
+    "home": true,
+    "ru": {
+      "name": "Алмазные отжимания",
+      "title": "Алмазные отжимания: техника, ошибки, какие мышцы работают",
+      "desc": "Алмазные отжимания на трицепс: как ставить руки, техника по шагам, частые ошибки и как упростить упражнение новичкам. Трицепс дома без снарядов.",
+      "intro": "Отжимания с узкой постановкой рук, когда большие и указательные пальцы образуют ромб. Сильно нагружают трицепс и не требуют никакого оборудования.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Большая грудная мышца",
+        "Передняя дельта",
+        "Мышцы пресса"
+      ],
+      "steps": [
+        "Встаньте в упор лёжа, кисти под грудью, пальцы образуют ромб.",
+        "Тело ровное от головы до пяток, пресс напряжён.",
+        "На вдохе согните руки и опуститесь грудью к кистям, локти идут вдоль корпуса.",
+        "Опуститесь так низко, как получается без боли в запястьях.",
+        "На выдохе выжмите себя вверх.",
+        "Следите, чтобы поясница не прогибалась."
+      ],
+      "mistakes": [
+        "Таз провисает, поясница прогибается.",
+        "Локти широко разводятся в стороны.",
+        "Неполная амплитуда.",
+        "Голова тянется вниз раньше груди."
+      ],
+      "tips": [
+        "Новичкам — с колен или с упором руками в скамью.",
+        "Если болят запястья, поставьте кисти чуть шире.",
+        "Чтобы усложнить, опускайтесь медленно, по 3 секунды."
+      ],
+      "sets": "3 подхода по 8–15 повторений",
+      "women": "Начните с колен или от стены. Это сложное упражнение, даже 5 чистых повторений — хороший результат.",
+      "variants": [
+        {
+          "name": "Отжимания узким хватом",
+          "note": "Кисти на ширине плеч, проще для запястий."
+        },
+        {
+          "name": "Отжимания от скамьи с узкой постановкой рук",
+          "note": "Упрощённый вариант для новичков."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что качают алмазные отжимания?",
+          "a": "В основном трицепс, а также грудь и передние дельты."
+        },
+        {
+          "q": "Почему при алмазных отжиманиях болят запястья?",
+          "a": "Кисти стоят под углом и нагружаются сильнее. Поставьте руки чуть шире или отжимайтесь от скамьи."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Olmossimon otjimaniya",
+      "title": "Olmossimon otjimaniya: texnika, xatolar, qaysi mushaklar ishlaydi",
+      "desc": "Tritseps uchun olmossimon otjimaniya: qoʻllarni qanday qoʻyish, bosqichma-bosqich texnika, xatolar va yangi boshlovchilar uchun osonlashtirish.",
+      "intro": "Qoʻllar tor qoʻyilgan otjimaniya: bosh va koʻrsatkich barmoqlar romb shaklini hosil qiladi. Tritsepsni kuchli yuklaydi va hech qanday jihoz talab qilmaydi.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Katta koʻkrak mushagi",
+        "Oldingi delta",
+        "Press mushaklari"
+      ],
+      "steps": [
+        "Yotib tayanch holatiga oʻting, kaftlar koʻkrak ostida, barmoqlar romb hosil qiladi.",
+        "Tana boshdan tovongacha tekis, press tarang.",
+        "Nafas olib, qoʻllarni buking va koʻkrak bilan kaftlarga tushing, tirsaklar tana boʻylab yuradi.",
+        "Bilak boʻgʻimida ogʻriq boʻlmagan darajada iloji boricha past tushing.",
+        "Nafas chiqarib, oʻzingizni yuqoriga itaring.",
+        "Bel egilib ketmasligini kuzating."
+      ],
+      "mistakes": [
+        "Chanoq osilib, bel egiladi.",
+        "Tirsaklar yonga keng ochiladi.",
+        "Toʻliq boʻlmagan amplituda.",
+        "Bosh koʻkrakdan oldin pastga tushadi."
+      ],
+      "tips": [
+        "Yangi boshlovchilar uchun — tizzadan yoki qoʻllarni skameykaga tirab.",
+        "Bilak boʻgʻimi ogʻrisa, kaftlarni biroz kengroq qoʻying.",
+        "Qiyinlashtirish uchun 3 soniyada sekin tushing."
+      ],
+      "sets": "3 yondashuv, har birida 8–15 takror",
+      "women": "Tizzadan yoki devordan boshlang. Bu qiyin mashq, hatto 5 ta toza takror ham yaxshi natija.",
+      "variants": [
+        {
+          "name": "Tor qoʻllar bilan otjimaniya",
+          "note": "Kaftlar yelka kengligida, bilak boʻgʻimi uchun osonroq."
+        },
+        {
+          "name": "Skameykadan tor qoʻllar bilan otjimaniya",
+          "note": "Yangi boshlovchilar uchun yengillashtirilgan variant."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Olmossimon otjimaniya qaysi mushaklarni rivojlantiradi?",
+          "a": "Asosan tritsepsni, shuningdek koʻkrak va oldingi deltani."
+        },
+        {
+          "q": "Olmossimon otjimaniyada nega bilak boʻgʻimi ogʻriydi?",
+          "a": "Kaftlar burchak ostida turadi va koʻproq yuklanadi. Qoʻllarni biroz kengroq qoʻying yoki skameykadan otjimaniya qiling."
+        }
+      ]
+    },
+    "similar": [
+      "obratnye-otzhimaniya-ot-skami",
+      "zhim-shtangi-lezha-uzkim-hvatom",
+      "otzhimaniya-na-brusyah-na-triceps"
+    ]
+  },
+  {
+    "slug": "razgibanie-odnoy-rukoy-na-verhnem-bloke",
+    "group": "triceps",
+    "equipment": "blok",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Разгибание одной рукой на верхнем блоке",
+      "title": "Разгибание одной рукой на верхнем блоке: техника и ошибки",
+      "desc": "Разгибание одной руки на трицепс на верхнем блоке: техника хватом сверху и снизу, ошибки, советы. Помогает выровнять силу правой и левой руки.",
+      "intro": "Разгибание руки на трицепс на верхнем блоке с одиночной рукоятью. Каждая рука работает отдельно, поэтому легче сосредоточиться на мышце и выровнять разницу между руками.",
+      "main": [
+        "Трицепс"
+      ],
+      "extra": [
+        "Локтевая мышца"
+      ],
+      "steps": [
+        "Закрепите одиночную рукоять на верхнем блоке.",
+        "Возьмите её хватом сверху или снизу, встаньте лицом или боком к блоку.",
+        "Прижмите локоть к боку, свободной рукой держитесь за стойку.",
+        "На выдохе разогните руку до полного выпрямления.",
+        "Задержитесь внизу на секунду.",
+        "На вдохе медленно согните руку, локоть остаётся на месте."
+      ],
+      "mistakes": [
+        "Локоть уходит вперёд или в сторону.",
+        "Корпус разворачивается вслед за рукой.",
+        "Слишком тяжёлый вес и рывки."
+      ],
+      "tips": [
+        "Начинайте подход со слабой руки.",
+        "Пробуйте оба хвата: снизу трицепс ощущается иначе.",
+        "Можно работать без рукояти, держась прямо за трос."
+      ],
+      "sets": "3 подхода по 12–15 повторений на каждую руку",
+      "women": "Начните с минимального веса и 15 повторений на каждую руку.",
+      "variants": [
+        {
+          "name": "Разгибание с канатом",
+          "note": "Обе руки сразу, можно взять больше вес."
+        },
+        {
+          "name": "Разгибание одной рукой из-за головы на блоке",
+          "note": "Акцент на длинную головку трицепса."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Каким хватом лучше делать разгибание одной рукой?",
+          "a": "Попробуйте оба: хватом сверху привычнее и можно взять больше, хватом снизу трицепс ощущается по-другому."
+        },
+        {
+          "q": "Зачем делать одной рукой, если можно двумя?",
+          "a": "Так видно, если одна рука слабее, и её можно подтянуть. Ещё проще сосредоточиться на мышце."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yuqori blokda bir qoʻl bilan yozish",
+      "title": "Yuqori blokda bir qoʻl bilan yozish: texnika va xatolar",
+      "desc": "Tritseps uchun yuqori blokda bir qoʻlni yozish: yuqoridan va pastdan ushlash texnikasi, xatolar, maslahatlar. Oʻng va chap qoʻl kuchini tenglashtiradi.",
+      "intro": "Yuqori blokda bitta dasta bilan tritseps uchun qoʻlni yozish. Har bir qoʻl alohida ishlaydi, shuning uchun mushakka eʼtibor qaratish va qoʻllar orasidagi farqni tenglashtirish osonroq.",
+      "main": [
+        "Tritseps"
+      ],
+      "extra": [
+        "Tirsak mushagi"
+      ],
+      "steps": [
+        "Yuqori blokka bitta dastani mahkamlang.",
+        "Uni yuqoridan yoki pastdan ushlang, blokka yuzingiz yoki yoningiz bilan turing.",
+        "Tirsakni yonboshga yopishtiring, boʻsh qoʻl bilan ustunni ushlang.",
+        "Nafas chiqarib, qoʻlni toʻliq toʻgʻrilanguncha yozing.",
+        "Pastda 1 soniya toʻxtang.",
+        "Nafas olib, qoʻlni sekin buking, tirsak joyida qoladi."
+      ],
+      "mistakes": [
+        "Tirsak oldinga yoki yonga ketadi.",
+        "Tana qoʻl ortidan buriladi.",
+        "Juda ogʻir vazn va siltashlar."
+      ],
+      "tips": [
+        "Yondashuvni kuchsizroq qoʻldan boshlang.",
+        "Ikkala ushlashni ham sinang: pastdan ushlaganda tritseps boshqacha seziladi.",
+        "Dastasiz, trosni toʻgʻridan-toʻgʻri ushlab ham ishlasa boʻladi."
+      ],
+      "sets": "3 yondashuv, har bir qoʻlga 12–15 takror",
+      "women": "Eng kichik vazn va har bir qoʻlga 15 takrordan boshlang.",
+      "variants": [
+        {
+          "name": "Arqon bilan yozish",
+          "note": "Ikki qoʻl birga, koʻproq vazn olish mumkin."
+        },
+        {
+          "name": "Blokda bir qoʻl bilan bosh ortidan yozish",
+          "note": "Tritsepsning uzun boshiga urgʻu."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bir qoʻl bilan yozishni qanday ushlab qilgan yaxshi?",
+          "a": "Ikkalasini sinang: yuqoridan ushlash odatiyroq va koʻproq vazn olish mumkin, pastdan ushlaganda tritseps boshqacha seziladi."
+        },
+        {
+          "q": "Ikki qoʻl bilan qilsa boʻlsa, nega bir qoʻl bilan qilish kerak?",
+          "a": "Shunda bir qoʻl kuchsizroq ekani koʻrinadi va uni tortib olish mumkin. Mushakka eʼtibor qaratish ham osonroq."
+        }
+      ]
+    },
+    "similar": [
+      "razgibanie-ruk-na-bloke-s-kanatom",
+      "razgibanie-ruk-na-bloke-s-pryamoy-rukoyatyu",
+      "razgibanie-ruki-s-gantelyu-v-naklone"
+    ]
+  }
+]

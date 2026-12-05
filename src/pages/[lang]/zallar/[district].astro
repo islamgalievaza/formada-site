@@ -5,6 +5,7 @@ import BotCta from '../../../components/BotCta.astro';
 import { t, href, som, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { districts, gymsIn, MIN_GYMS, type District } from '../../../data';
+import { places, CATS } from '../../../data/places';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => districts.map((d) => ({ params: { lang, district: d.slug }, props: { d } })));
@@ -14,11 +15,15 @@ const { d } = Astro.props as { d: District };
 const s = t[lang];
 const list = gymsIn(d.slug);
 const real = list.filter((g) => !g.demo);
-const noindex = real.length < MIN_GYMS;
+const SHOW = ['gym', 'pool', 'martial', 'yoga', 'dance', 'tennis', 'football', 'kids', 'other_sport'];
+const osm = places.filter((p) => p.city === 'tashkent' && (p as any).district === d.slug && SHOW.includes(p.category));
+const byCat = SHOW.map((k) => ({ k, list: osm.filter((p) => p.category === k) })).filter((x) => x.list.length);
+const CAT_UZ: Record<string, string> = { gym: 'Sport zallari va fitnes', pool: 'Basseynlar', martial: 'Yakkakurash seksiyalari', yoga: 'Yoga studiyalari', dance: 'Raqs studiyalari', tennis: 'Tennis kortlari', football: 'Futbol maydonlari', kids: 'Bolalar sport maktablari', other_sport: 'Boshqa sport joylari' };
+const noindex = real.length + osm.length < MIN_GYMS;
 const name = d[lang];
 const c = lang === 'ru'
-  ? { title: `Фитнес-залы в районе ${name}, Ташкент: цены и адреса — Formada`, desc: `Тренажёрные залы и фитнес-клубы района ${name}: цены абонементов, часы работы, адреса и контакты.`, h1: `Фитнес-залы в районе ${name}`, empty: 'В этом районе мы ещё проверяем залы. Скоро здесь появятся цены и адреса.', from: 'от', month: 'в месяц' }
-  : { title: `${name} tumanidagi sport zallari, Toshkent: narxlar va manzillar — Formada`, desc: `${name} tumanidagi trenajyor zallari va fitnes klublar: abonement narxlari, ish vaqti, manzil va aloqa.`, h1: `${name} tumanidagi sport zallari`, empty: 'Bu tumandagi zallarni hali tekshiryapmiz. Tez orada narx va manzillar paydo boʻladi.', from: 'dan', month: 'oyiga' };
+  ? { title: `Спортзалы ${name}, Ташкент: фитнес, бассейны, секции — Formada`, desc: `Спортзалы, фитнес-клубы, бассейны и секции в районе ${name} Ташкента: адреса, часы работы, контакты и цены, где они известны.`, h1: `Спортзалы и секции в районе ${name}`, empty: 'В этом районе мы ещё проверяем залы. Скоро здесь появятся цены и адреса.', from: 'от', month: 'в месяц' }
+  : { title: `${name} tumani sport zallari, Toshkent: fitnes, basseyn — Formada`, desc: `${name} tumanidagi sport zallari, fitnes klublar, basseynlar va seksiyalar: manzil, ish vaqti, aloqa va maʼlum boʻlgan narxlar.`, h1: `${name} tumanidagi sport zallari`, empty: 'Bu tumandagi zallarni hali tekshiryapmiz. Tez orada narx va manzillar paydo boʻladi.', from: 'dan', month: 'oyiga' };
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name }];
 const here = href(lang, 'zallar', d.slug);
 const monthPrice = (g: (typeof list)[number]) => g.prices.find((p) => p.kind === 'month')?.amount;
@@ -28,7 +33,7 @@ const monthPrice = (g: (typeof list)[number]) => g.prices.find((p) => p.kind ===
     <Crumbs items={items} />
     <h1>{c.h1}</h1>
   </section>
-  {list.length === 0 ? <p class="lead">{c.empty}</p> : (
+  {list.length === 0 && osm.length === 0 ? <p class="lead">{c.empty}</p> : list.length === 0 ? null : (
     <div class="grid">
       {list.map((g) => (
         <a class="card" href={href(lang, 'zal', g.slug)}>
@@ -41,5 +46,20 @@ const monthPrice = (g: (typeof list)[number]) => g.prices.find((p) => p.kind ===
       ))}
     </div>
   )}
+  {byCat.map(({ k, list: arr }) => (
+    <section>
+      <h2>{lang === 'ru' ? CATS[k].many : CAT_UZ[k]}</h2>
+      <div class="grid">
+        {arr.map((p) => (
+          <a class="card" href={`/ru/mesto/${p.slug}/`}>
+            <strong>{p.name[lang]}</strong>
+            {p.address && <span class="s">{p.address}</span>}
+            {p.opening_hours && <span class="s">{p.opening_hours === '24/7' ? (lang === 'ru' ? 'Круглосуточно' : 'Kecha-kunduz') : p.opening_hours}</span>}
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+  {osm.length > 0 && <p class="note">{lang === 'ru' ? 'Адреса и часы — по данным OpenStreetMap (© участники OpenStreetMap, ODbL). Цены уточняйте в зале.' : 'Manzil va ish vaqti — OpenStreetMap maʼlumotlari (© OpenStreetMap ishtirokchilari, ODbL). Narxlarni zaldan aniqlang.'}</p>}
   <BotCta lang={lang} tag={`area_${d.slug}`} text={s.cta.gym} />
 </Base>

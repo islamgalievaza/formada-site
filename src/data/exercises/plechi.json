@@ -1,0 +1,1662 @@
+[
+  {
+    "slug": "armeyskiy-zhim-shtangi-stoya",
+    "group": "plechi",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Армейский жим штанги стоя",
+      "title": "Армейский жим штанги стоя: техника, ошибки, мышцы",
+      "desc": "Как делать армейский жим штанги стоя: техника по шагам, какие мышцы работают, частые ошибки, схема подходов и советы для новичков и девушек.",
+      "intro": "Армейский жим — базовое упражнение на плечи: штангу выжимают от груди над головой стоя. Оно развивает силу и массу дельт и учит держать корпус под нагрузкой.",
+      "main": [
+        "Передняя дельта",
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Трицепс",
+        "Верх грудных",
+        "Трапеция",
+        "Мышцы кора"
+      ],
+      "steps": [
+        "Поставьте штангу на стойки чуть ниже уровня плеч. Возьмите гриф хватом чуть шире плеч.",
+        "Снимите штангу, отойдите на шаг. Ноги на ширине таза, гриф лежит на верху груди, локти чуть впереди грифа.",
+        "Напрягите ягодицы и пресс, сделайте вдох.",
+        "Выжмите штангу вверх по прямой, слегка отводя голову назад, чтобы гриф прошёл мимо лица.",
+        "Наверху гриф над макушкой, руки почти выпрямлены, голова возвращается вперёд.",
+        "Подконтрольно опустите штангу на верх груди и повторите."
+      ],
+      "mistakes": [
+        "Сильный прогиб в пояснице — нагрузка уходит на спину. Держите пресс и ягодицы напряжёнными.",
+        "Толчок ногами — это уже швунг, а не жим. Колени остаются прямыми.",
+        "Гриф уходит вперёд от лица — плечи перегружаются. Ведите штангу вертикально.",
+        "Слишком большой вес в первый же месяц — техника разваливается, страдают плечи и поясница."
+      ],
+      "tips": [
+        "Начните с пустого грифа и отработайте траекторию.",
+        "Сжимайте гриф крепко — так корпус стабильнее.",
+        "Если поясница болит или есть грыжа, делайте жим сидя с опорой на спинку.",
+        "Ставьте жим в начало тренировки плеч, пока есть силы."
+      ],
+      "sets": "3–4 подхода по 6–10 повторений",
+      "women": "Девушкам и новичкам подойдёт лёгкий гриф или бодибар: сначала техника, вес добавлять понемногу.",
+      "variants": [
+        {
+          "name": "Жим гантелей стоя",
+          "note": "Каждая рука работает отдельно, больше свободы для плечевого сустава."
+        },
+        {
+          "name": "Жим штанги сидя",
+          "note": "Спинка снимает нагрузку с поясницы, но меньше работы для кора."
+        },
+        {
+          "name": "Жим в Смите",
+          "note": "Траектория задана тренажёром, проще для новичка."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Чем армейский жим отличается от жима сидя?",
+          "a": "Стоя сильнее работают мышцы кора и ноги для стабилизации. Сидя проще изолировать плечи и меньше нагрузка на поясницу."
+        },
+        {
+          "q": "Можно ли делать армейский жим с больной спиной?",
+          "a": "Если болит поясница, лучше выбрать жим сидя со спинкой или жим в тренажёре и проконсультироваться с врачом."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Armiya jimi (shtanga bilan tik turib)",
+      "title": "Armiya jimi tik turib: texnika, xatolar, mushaklar",
+      "desc": "Shtanga bilan tik turib armiya jimini qanday bajarish kerak: bosqichma-bosqich texnika, ishlaydigan mushaklar, keng tarqalgan xatolar va yondashuvlar.",
+      "intro": "Armiya jimi — yelka uchun asosiy mashq: shtanga tik turgan holda koʻkrakdan bosh ustiga koʻtariladi. U deltalar kuchi va hajmini oshiradi, tanani yuk ostida tutishni oʻrgatadi.",
+      "main": [
+        "Old delta",
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Triceps",
+        "Koʻkrakning yuqori qismi",
+        "Trapetsiya",
+        "Kor mushaklari"
+      ],
+      "steps": [
+        "Shtangani stoykaga yelkadan biroz pastroq qoʻying. Grifni yelkadan biroz kengroq ushlang.",
+        "Shtangani olib, bir qadam orqaga chiqing. Oyoqlar tos kengligida, grif koʻkrakning yuqorisida, tirsaklar grifdan biroz oldinda.",
+        "Dumba va qorin mushaklarini tarang qiling, nafas oling.",
+        "Shtangani toʻgʻri chiziq boʻyicha yuqoriga itaring, grif yuzdan oʻtishi uchun boshni biroz orqaga oling.",
+        "Tepada grif boshning ustida, qoʻllar deyarli toʻgʻri, bosh oldinga qaytadi.",
+        "Shtangani nazorat bilan koʻkrakning yuqorisiga tushiring va takrorlang."
+      ],
+      "mistakes": [
+        "Belni kuchli bukish — yuk umurtqaga oʻtadi. Qorin va dumbani tarang tuting.",
+        "Oyoq bilan itarish — bu endi shvung, jim emas. Tizzalar toʻgʻri qoladi.",
+        "Grif yuzdan oldinga ketadi — yelkalar ortiqcha yuklanadi. Shtangani tik yoʻnaltiring.",
+        "Birinchi oyning oʻzida juda ogʻir vazn — texnika buziladi, yelka va bel zarar koʻradi."
+      ],
+      "tips": [
+        "Boʻsh grifdan boshlang va harakat yoʻlini oʻrganing.",
+        "Grifni mahkam siqing — tana barqarorroq boʻladi.",
+        "Bel ogʻrisa yoki churra boʻlsa, suyanchiqli oʻrindiqda oʻtirib bajaring.",
+        "Jimni yelka mashgʻulotining boshiga qoʻying, kuch borligida."
+      ],
+      "sets": "3–4 yondashuv, 6–10 takrordan",
+      "women": "Qizlar va yangi boshlovchilar uchun yengil grif yoki bodibar mos: avval texnika, vaznni asta-sekin qoʻshing.",
+      "variants": [
+        {
+          "name": "Tik turib gantel jimi",
+          "note": "Har bir qoʻl alohida ishlaydi, yelka boʻgʻimi uchun erkinroq."
+        },
+        {
+          "name": "Oʻtirib shtanga jimi",
+          "note": "Suyanchiq beldan yukni oladi, lekin kor kamroq ishlaydi."
+        },
+        {
+          "name": "Smit trenajyorida jim",
+          "note": "Harakat yoʻli trenajyor bilan belgilangan, yangi boshlovchiga osonroq."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Armiya jimi oʻtirib jimdan nimasi bilan farq qiladi?",
+          "a": "Tik turganda tanani ushlab turish uchun kor va oyoqlar koʻproq ishlaydi. Oʻtirganda yelkani alohida ishlatish osonroq, belga yuk kamroq."
+        },
+        {
+          "q": "Beli ogʻriydigan odam armiya jimini qilsa boʻladimi?",
+          "a": "Bel ogʻrisa, suyanchiqli oʻtirib jim yoki trenajyorda jimni tanlang va shifokor bilan maslahatlashing."
+        }
+      ]
+    },
+    "similar": [
+      "zhim-ganteley-stoya",
+      "zhim-ganteley-sidya",
+      "zhim-v-trenazhere-na-plechi"
+    ]
+  },
+  {
+    "slug": "zhim-ganteley-sidya",
+    "group": "plechi",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Жим гантелей сидя",
+      "title": "Жим гантелей сидя на плечи: техника и ошибки",
+      "desc": "Жим гантелей сидя на плечи: как правильно делать, какие мышцы работают, ошибки новичков, сколько подходов и повторений делать для роста дельт.",
+      "intro": "Жим гантелей сидя — одно из главных упражнений для плеч. Спинка скамьи разгружает поясницу, а гантели дают каждой руке работать отдельно и выравнивают слабую сторону.",
+      "main": [
+        "Передняя дельта",
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Трицепс",
+        "Верх грудных",
+        "Трапеция"
+      ],
+      "steps": [
+        "Поставьте спинку скамьи почти вертикально. Сядьте, прижмите спину и таз к спинке.",
+        "Поднимите гантели к плечам: ладони смотрят вперёд, локти чуть впереди корпуса.",
+        "Сделайте вдох, напрягите пресс.",
+        "Выжмите гантели вверх по дуге, чтобы наверху они почти соприкоснулись.",
+        "Не выпрямляйте локти до щелчка, задержитесь на долю секунды.",
+        "Медленно опустите гантели до уровня ушей или чуть ниже и повторите."
+      ],
+      "mistakes": [
+        "Спина отрывается от спинки и сильно прогибается — нагрузка уходит в поясницу.",
+        "Гантели опускаются слишком низко с разведёнными локтями — плечевой сустав перегружается.",
+        "Бросать гантели вниз в конце подхода — легко травмировать плечо. Опускайте их на бёдра.",
+        "Рывки и раскачка — работают не плечи, а инерция."
+      ],
+      "tips": [
+        "Чтобы поднять тяжёлые гантели в старт, положите их на бёдра и подкиньте коленом по одной.",
+        "Держите локти чуть впереди, а не строго в стороны — плечу так комфортнее.",
+        "Дома можно делать на стуле со спинкой.",
+        "Добавляйте вес, только когда все повторения выходят чисто."
+      ],
+      "sets": "3–4 подхода по 8–12 повторений",
+      "women": "Начните с гантелей 2–4 кг и делайте 12–15 повторений: это безопасно и хорошо тонизирует плечи.",
+      "variants": [
+        {
+          "name": "Жим гантелей стоя",
+          "note": "Больше работы для кора, но выше нагрузка на поясницу."
+        },
+        {
+          "name": "Жим Арнольда",
+          "note": "С разворотом кистей: сильнее включается передняя дельта."
+        },
+        {
+          "name": "Жим в тренажёре на плечи",
+          "note": "Траектория задана, проще новичку и при травмах."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Сидя или стоя — как лучше жать гантели?",
+          "a": "Сидя проще контролировать технику и легче для поясницы. Стоя больше работы для кора. Для роста плеч оба варианта рабочие."
+        },
+        {
+          "q": "Какой вес гантелей брать новичку?",
+          "a": "Такой, с которым вы делаете 12 повторений чисто, без раскачки. Обычно это 4–8 кг для мужчин и 2–4 кг для девушек на старте."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Oʻtirib gantel jimi",
+      "title": "Oʻtirib gantel jimi yelkaga: texnika va xatolar",
+      "desc": "Oʻtirib gantel jimi yelka uchun: qanday toʻgʻri bajariladi, qaysi mushaklar ishlaydi, yangi boshlovchilar xatolari, nechta yondashuv va takror kerak.",
+      "intro": "Oʻtirib gantel jimi — yelka uchun asosiy mashqlardan biri. Oʻrindiq suyanchigʻi belni yengillashtiradi, gantellar esa har bir qoʻlni alohida ishlatib, kuchsiz tomonni tenglashtiradi.",
+      "main": [
+        "Old delta",
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Triceps",
+        "Koʻkrakning yuqori qismi",
+        "Trapetsiya"
+      ],
+      "steps": [
+        "Skameyka suyanchigʻini deyarli tik qoʻying. Oʻtiring, orqa va tosni suyanchiqqa bosing.",
+        "Gantellarni yelka darajasiga koʻtaring: kaftlar oldinga qaragan, tirsaklar tanadan biroz oldinda.",
+        "Nafas oling, qorin mushaklarini tarang qiling.",
+        "Gantellarni yoy boʻylab yuqoriga itaring, tepada ular deyarli tegib turadi.",
+        "Tirsaklarni oxirigacha qulflamang, bir lahza toʻxtang.",
+        "Gantellarni sekin quloq darajasigacha yoki biroz pastroq tushiring va takrorlang."
+      ],
+      "mistakes": [
+        "Orqa suyanchiqdan ajralib, kuchli bukiladi — yuk belga oʻtadi.",
+        "Gantellar tirsaklar keng ochilgan holda juda past tushadi — yelka boʻgʻimi ortiqcha yuklanadi.",
+        "Yondashuv oxirida gantellarni pastga tashlash — yelkani shikastlash oson. Ularni sonlarga tushiring.",
+        "Siltash va tebranish — yelka emas, inersiya ishlaydi."
+      ],
+      "tips": [
+        "Ogʻir gantellarni boshlangʻich holatga koʻtarish uchun ularni songa qoʻyib, tizza bilan bittadan koʻtaring.",
+        "Tirsaklarni toʻliq yonga emas, biroz oldinga tuting — yelkaga qulayroq.",
+        "Uyda suyanchiqli stulda bajarish mumkin.",
+        "Vaznni barcha takrorlar toza chiqqandagina oshiring."
+      ],
+      "sets": "3–4 yondashuv, 8–12 takrordan",
+      "women": "2–4 kg gantellardan boshlab, 12–15 takror qiling: bu xavfsiz va yelkalarni yaxshi tonusga keltiradi.",
+      "variants": [
+        {
+          "name": "Tik turib gantel jimi",
+          "note": "Kor koʻproq ishlaydi, lekin belga yuk yuqoriroq."
+        },
+        {
+          "name": "Arnold jimi",
+          "note": "Kaftlarni burish bilan: old delta kuchliroq ishlaydi."
+        },
+        {
+          "name": "Trenajyorda yelka jimi",
+          "note": "Harakat yoʻli belgilangan, yangi boshlovchi va jarohatda osonroq."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gantel jimi oʻtirib yaxshimi yoki tik turib?",
+          "a": "Oʻtirib texnikani nazorat qilish osonroq va belga yengilroq. Tik turib kor koʻproq ishlaydi. Yelka oʻsishi uchun ikkalasi ham ishlaydi."
+        },
+        {
+          "q": "Yangi boshlovchi qanday vazndagi gantel olishi kerak?",
+          "a": "12 takrorni siltamasdan toza bajara oladigan vazn. Boshida odatda erkaklar uchun 4–8 kg, qizlar uchun 2–4 kg."
+        }
+      ]
+    },
+    "similar": [
+      "zhim-ganteley-stoya",
+      "zhim-arnolda",
+      "armeyskiy-zhim-shtangi-stoya"
+    ]
+  },
+  {
+    "slug": "zhim-arnolda",
+    "group": "plechi",
+    "equipment": "ganteli",
+    "level": 2,
+    "home": true,
+    "ru": {
+      "name": "Жим Арнольда",
+      "title": "Жим Арнольда: техника выполнения и ошибки",
+      "desc": "Жим Арнольда с гантелями: как делать с разворотом кистей, какие мышцы плеч работают, частые ошибки, схема подходов и чем он лучше обычного жима.",
+      "intro": "Жим Арнольда — жим гантелей сидя с разворотом кистей: внизу ладони смотрят на вас, наверху — вперёд. За счёт поворота дельта работает в большей амплитуде, особенно передний пучок.",
+      "main": [
+        "Передняя дельта",
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Трицепс",
+        "Верх грудных",
+        "Трапеция"
+      ],
+      "steps": [
+        "Сядьте на скамью со спинкой, прижмите спину.",
+        "Держите гантели перед собой на уровне подбородка, ладони смотрят на вас, локти внизу перед корпусом.",
+        "Начните выжимать гантели вверх и одновременно разводить локти в стороны.",
+        "По ходу движения разворачивайте кисти, чтобы наверху ладони смотрели вперёд.",
+        "Наверху почти выпрямите руки, не стукая гантели.",
+        "Опускайте в обратном порядке: разворот кистей и сведение локтей перед собой."
+      ],
+      "mistakes": [
+        "Сначала поворот, потом жим — движение должно быть одним плавным.",
+        "Слишком тяжёлые гантели — разворот превращается в рывок.",
+        "Прогиб в пояснице и отрыв спины от спинки.",
+        "Неполная амплитуда внизу — теряется смысл упражнения."
+      ],
+      "tips": [
+        "Берите вес на 20–30% легче, чем для обычного жима гантелей.",
+        "Работайте медленно, особенно в опускании.",
+        "Если плечо щёлкает или болит при развороте, замените на обычный жим.",
+        "Хорошо ставить вторым упражнением после базового жима."
+      ],
+      "sets": "3 подхода по 10–12 повторений",
+      "women": "Подойдут гантели 2–4 кг. Сначала отработайте разворот без веса или с бутылками воды.",
+      "variants": [
+        {
+          "name": "Жим гантелей сидя",
+          "note": "Без разворота, можно взять больший вес."
+        },
+        {
+          "name": "Жим Арнольда стоя",
+          "note": "Больше работы для кора, сложнее держать корпус ровно."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Чем жим Арнольда лучше обычного жима?",
+          "a": "Он не лучше, а другой: из-за разворота кистей больше амплитуда и сильнее работает передняя дельта. Хорошо дополняет обычный жим."
+        },
+        {
+          "q": "Можно ли делать жим Арнольда стоя?",
+          "a": "Можно, но сидя со спинкой проще сохранить ровную спину и сосредоточиться на плечах."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Arnold jimi",
+      "title": "Arnold jimi: bajarish texnikasi va xatolar",
+      "desc": "Gantel bilan Arnold jimi: kaftlarni burib qanday bajariladi, yelkaning qaysi mushaklari ishlaydi, xatolar, yondashuvlar va oddiy jimdan farqi.",
+      "intro": "Arnold jimi — kaftlarni burib oʻtirib bajariladigan gantel jimi: pastda kaftlar sizga, tepada oldinga qaraydi. Burilish tufayli delta kattaroq amplitudada ishlaydi, ayniqsa old qismi.",
+      "main": [
+        "Old delta",
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Triceps",
+        "Koʻkrakning yuqori qismi",
+        "Trapetsiya"
+      ],
+      "steps": [
+        "Suyanchiqli skameykaga oʻtiring, orqani bosing.",
+        "Gantellarni iyak darajasida oldingizda tuting, kaftlar sizga qaragan, tirsaklar pastda tana oldida.",
+        "Gantellarni yuqoriga itarishni boshlang va bir vaqtda tirsaklarni yonga oching.",
+        "Harakat davomida kaftlarni buring, tepada ular oldinga qarasin.",
+        "Tepada qoʻllarni deyarli toʻgʻrilang, gantellarni urishtirmang.",
+        "Teskari tartibda tushiring: kaftlarni burish va tirsaklarni oldinda yigʻish."
+      ],
+      "mistakes": [
+        "Avval burish, keyin itarish — harakat bitta silliq boʻlishi kerak.",
+        "Juda ogʻir gantellar — burilish siltashga aylanadi.",
+        "Belni bukish va orqani suyanchiqdan ajratish.",
+        "Pastda toʻliq boʻlmagan amplituda — mashqning maʼnosi yoʻqoladi."
+      ],
+      "tips": [
+        "Oddiy gantel jimiga qaraganda 20–30% yengilroq vazn oling.",
+        "Sekin ishlang, ayniqsa tushirishda.",
+        "Burishda yelka shiqillasa yoki ogʻrisa, oddiy jimga almashtiring.",
+        "Asosiy jimdan keyin ikkinchi mashq sifatida qoʻyish yaxshi."
+      ],
+      "sets": "3 yondashuv, 10–12 takrordan",
+      "women": "2–4 kg gantellar mos. Avval burilishni vaznsiz yoki suv shishalari bilan oʻrganing.",
+      "variants": [
+        {
+          "name": "Oʻtirib gantel jimi",
+          "note": "Burilishsiz, kattaroq vazn olish mumkin."
+        },
+        {
+          "name": "Tik turib Arnold jimi",
+          "note": "Kor koʻproq ishlaydi, tanani tekis tutish qiyinroq."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Arnold jimi oddiy jimdan nimasi bilan yaxshi?",
+          "a": "U yaxshiroq emas, boshqacha: kaftlarni burish tufayli amplituda katta va old delta kuchliroq ishlaydi. Oddiy jimni yaxshi toʻldiradi."
+        },
+        {
+          "q": "Arnold jimini tik turib qilsa boʻladimi?",
+          "a": "Boʻladi, lekin suyanchiqli oʻtirib orqani tekis saqlash va yelkaga eʼtibor qaratish osonroq."
+        }
+      ]
+    },
+    "similar": [
+      "zhim-ganteley-sidya",
+      "zhim-ganteley-stoya",
+      "podyom-ganteley-pered-soboy"
+    ]
+  },
+  {
+    "slug": "makhi-gantelyami-v-storony",
+    "group": "plechi",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Махи гантелями в стороны",
+      "title": "Махи гантелями в стороны: техника на средние дельты",
+      "desc": "Махи гантелями в стороны стоя: как делать, чтобы росли средние дельты и плечи стали шире. Техника, ошибки, какой вес брать и сколько повторений.",
+      "intro": "Махи в стороны — главное упражнение на среднюю дельту, которая делает плечи визуально шире. Вес здесь небольшой, важнее чистая техника и контроль.",
+      "main": [
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Передняя дельта",
+        "Трапеция",
+        "Надостная мышца"
+      ],
+      "steps": [
+        "Встаньте прямо, ноги на ширине плеч, гантели в опущенных руках по бокам.",
+        "Слегка наклонитесь вперёд и чуть согните локти — так их и держите весь подход.",
+        "На выдохе поднимите руки через стороны до уровня плеч.",
+        "Ведите движение локтями: локоть чуть выше кисти.",
+        "Задержитесь наверху на секунду.",
+        "Медленно опустите гантели, не бросая их вниз."
+      ],
+      "mistakes": [
+        "Раскачка корпусом и рывки — работает инерция, а не дельта.",
+        "Подъём гантелей выше плеч — включается трапеция, плечо может защемляться.",
+        "Слишком большой вес — техника ломается сразу.",
+        "Плечи поднимаются к ушам — нагрузку забирает трапеция."
+      ],
+      "tips": [
+        "Берите лёгкие гантели: для большинства это 3–8 кг.",
+        "Представьте, что выливаете воду из кувшинов — мизинец чуть выше большого пальца, но без фанатизма.",
+        "Делайте больше повторений, дельта любит объём.",
+        "Можно выполнять сидя, чтобы исключить раскачку."
+      ],
+      "sets": "3–4 подхода по 12–15 повторений",
+      "women": "Отличное упражнение для красивых плеч: гантели 1–3 кг и 15 повторений, без рывков.",
+      "variants": [
+        {
+          "name": "Махи в кроссовере одной рукой",
+          "note": "Постоянное натяжение троса по всей амплитуде."
+        },
+        {
+          "name": "Махи сидя",
+          "note": "Исключает раскачку корпусом."
+        },
+        {
+          "name": "Махи с резинкой",
+          "note": "Можно делать дома и в поездке."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Почему от махов не растут плечи?",
+          "a": "Чаще всего вес слишком большой и работает раскачка. Снизьте вес, делайте 12–20 чистых повторений и следите, чтобы плечи не поднимались к ушам."
+        },
+        {
+          "q": "До какой высоты поднимать гантели?",
+          "a": "До уровня плеч или чуть ниже. Выше начинает работать трапеция, а плечевой сустав может защемляться."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Gantellarni yonga koʻtarish",
+      "title": "Gantellarni yonga koʻtarish: oʻrta delta texnikasi",
+      "desc": "Tik turib gantellarni yonga koʻtarish: oʻrta deltalar oʻsishi va yelkalar kengayishi uchun qanday bajariladi. Texnika, xatolar, vazn va takrorlar.",
+      "intro": "Yonga koʻtarish — oʻrta delta uchun asosiy mashq, u yelkalarni kengroq koʻrsatadi. Bu yerda vazn kichik, toza texnika va nazorat muhimroq.",
+      "main": [
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Old delta",
+        "Trapetsiya",
+        "Supraspinatus mushagi"
+      ],
+      "steps": [
+        "Tik turing, oyoqlar yelka kengligida, gantellar yonda tushirilgan qoʻllarda.",
+        "Biroz oldinga egiling va tirsaklarni ozgina buking — butun yondashuv davomida shunday tuting.",
+        "Nafas chiqarib, qoʻllarni yon tomondan yelka darajasigacha koʻtaring.",
+        "Harakatni tirsak bilan boshqaring: tirsak kaftdan biroz yuqoriroq.",
+        "Tepada bir soniya toʻxtang.",
+        "Gantellarni pastga tashlamasdan, sekin tushiring."
+      ],
+      "mistakes": [
+        "Tanani tebratish va siltash — delta emas, inersiya ishlaydi.",
+        "Gantellarni yelkadan baland koʻtarish — trapetsiya qoʻshiladi, yelka qisilishi mumkin.",
+        "Juda ogʻir vazn — texnika darhol buziladi.",
+        "Yelkalar quloqqa koʻtariladi — yukni trapetsiya oladi."
+      ],
+      "tips": [
+        "Yengil gantellar oling: koʻpchilik uchun 3–8 kg.",
+        "Koʻzadan suv quyayotgandek tasavvur qiling — jimjiloq bosh barmoqdan biroz yuqori, lekin haddan oshmang.",
+        "Koʻproq takror qiling, delta hajmni yaxshi koʻradi.",
+        "Tebranishni yoʻqotish uchun oʻtirib bajarish mumkin."
+      ],
+      "sets": "3–4 yondashuv, 12–15 takrordan",
+      "women": "Chiroyli yelkalar uchun ajoyib mashq: 1–3 kg gantellar va 15 takror, siltamasdan.",
+      "variants": [
+        {
+          "name": "Krossoverda bir qoʻl bilan yonga koʻtarish",
+          "note": "Butun amplituda boʻyicha trosning doimiy tarangligi."
+        },
+        {
+          "name": "Oʻtirib yonga koʻtarish",
+          "note": "Tana tebranishini yoʻqotadi."
+        },
+        {
+          "name": "Rezinka bilan yonga koʻtarish",
+          "note": "Uyda va safarda bajarish mumkin."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Nega yonga koʻtarishdan yelkalar oʻsmayapti?",
+          "a": "Koʻpincha vazn juda ogʻir va tebranish ishlaydi. Vaznni kamaytiring, 12–20 toza takror qiling va yelkalar quloqqa koʻtarilmasligini kuzating."
+        },
+        {
+          "q": "Gantellarni qaysi balandlikkacha koʻtarish kerak?",
+          "a": "Yelka darajasigacha yoki biroz pastroq. Undan yuqorida trapetsiya ishlay boshlaydi, yelka boʻgʻimi qisilishi mumkin."
+        }
+      ]
+    },
+    "similar": [
+      "makhi-v-krossovere-odnoy-rukoy",
+      "podyom-ganteley-pered-soboy",
+      "tyaga-shtangi-k-podborodku"
+    ]
+  },
+  {
+    "slug": "makhi-gantelyami-v-naklone",
+    "group": "plechi",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Махи гантелями в наклоне",
+      "title": "Махи гантелями в наклоне на заднюю дельту: техника",
+      "desc": "Махи гантелями в наклоне на заднюю дельту: как делать правильно, какие мышцы работают, ошибки, вес и подходы. Упражнение для осанки и объёма плеч.",
+      "intro": "Махи в наклоне прорабатывают заднюю дельту — пучок, который часто отстаёт. Сильная задняя дельта делает плечи объёмными сбоку и помогает держать осанку.",
+      "main": [
+        "Задняя дельта"
+      ],
+      "extra": [
+        "Ромбовидные мышцы",
+        "Средняя часть трапеции",
+        "Средняя дельта"
+      ],
+      "steps": [
+        "Встаньте, ноги на ширине плеч, колени чуть согнуты.",
+        "Наклонитесь вперёд с прямой спиной почти до параллели с полом. Гантели висят под грудью, ладони смотрят друг на друга.",
+        "Слегка согните локти и зафиксируйте их.",
+        "На выдохе разведите руки в стороны до линии корпуса.",
+        "Наверху на секунду задержитесь, не сводя сильно лопатки.",
+        "Медленно опустите гантели вниз."
+      ],
+      "mistakes": [
+        "Круглая спина в наклоне — риск для поясницы.",
+        "Сильное сведение лопаток — работает спина, а не задняя дельта.",
+        "Рывки корпусом вверх — нагрузка уходит с плеч.",
+        "Тяжёлые гантели — амплитуда становится короткой."
+      ],
+      "tips": [
+        "Если трудно держать наклон, ложитесь грудью на наклонную скамью.",
+        "Думайте о том, чтобы разводить руки широко, а не тянуть их назад.",
+        "Вес — 2–6 кг, задняя дельта маленькая мышца.",
+        "Делайте задние дельты хотя бы так же часто, как передние."
+      ],
+      "sets": "3–4 подхода по 12–20 повторений",
+      "women": "Хорошо помогает при сутулости: лёгкие гантели 1–2 кг или бутылки воды, 15 повторений.",
+      "variants": [
+        {
+          "name": "Махи лёжа на наклонной скамье",
+          "note": "Грудь на скамье — спина разгружена, нет раскачки."
+        },
+        {
+          "name": "Обратная бабочка в тренажёре",
+          "note": "Траектория задана, проще почувствовать заднюю дельту."
+        },
+        {
+          "name": "Тяга каната к лицу",
+          "note": "Задняя дельта плюс мышцы вращательной манжеты."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Зачем качать заднюю дельту?",
+          "a": "Она даёт плечам объём сбоку и сзади и уравновешивает сильные передние дельты. Это полезно для осанки."
+        },
+        {
+          "q": "Можно ли делать махи в наклоне при болях в пояснице?",
+          "a": "Лучше делать их лёжа грудью на наклонной скамье: так поясница не нагружается."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Engashib gantellarni yonga koʻtarish (orqa delta)",
+      "title": "Engashib gantellarni yonga koʻtarish: orqa delta",
+      "desc": "Orqa delta uchun engashib gantellarni yonga koʻtarish: toʻgʻri bajarish, ishlaydigan mushaklar, xatolar, vazn va yondashuvlar. Qomat va yelka hajmi uchun.",
+      "intro": "Engashib yonga koʻtarish orqa deltani ishlatadi — bu koʻpincha orqada qoladigan qism. Kuchli orqa delta yelkani yondan hajmli qiladi va qomatni ushlab turishga yordam beradi.",
+      "main": [
+        "Orqa delta"
+      ],
+      "extra": [
+        "Romboid mushaklar",
+        "Trapetsiyaning oʻrta qismi",
+        "Oʻrta delta"
+      ],
+      "steps": [
+        "Tik turing, oyoqlar yelka kengligida, tizzalar biroz bukilgan.",
+        "Toʻgʻri orqa bilan polga deyarli parallel holatgacha egiling. Gantellar koʻkrak ostida osilgan, kaftlar bir-biriga qaragan.",
+        "Tirsaklarni biroz bukib, qotiring.",
+        "Nafas chiqarib, qoʻllarni tana chizigʻigacha yonga oching.",
+        "Tepada bir soniya toʻxtang, kuraklarni kuchli yigʻmang.",
+        "Gantellarni sekin pastga tushiring."
+      ],
+      "mistakes": [
+        "Egilganda orqa dumaloq — bel uchun xavf.",
+        "Kuraklarni kuchli yigʻish — orqa delta emas, orqa ishlaydi.",
+        "Tanani yuqoriga siltash — yuk yelkadan ketadi.",
+        "Ogʻir gantellar — amplituda qisqa boʻlib qoladi."
+      ],
+      "tips": [
+        "Egilib turish qiyin boʻlsa, koʻkrak bilan qiya skameykaga yoting.",
+        "Qoʻllarni orqaga tortish emas, keng ochish haqida oʻylang.",
+        "Vazn — 2–6 kg, orqa delta kichik mushak.",
+        "Orqa deltani kamida old delta kabi tez-tez ishlating."
+      ],
+      "sets": "3–4 yondashuv, 12–20 takrordan",
+      "women": "Bukchayishda yaxshi yordam beradi: 1–2 kg yengil gantellar yoki suv shishalari, 15 takror.",
+      "variants": [
+        {
+          "name": "Qiya skameykada yotib koʻtarish",
+          "note": "Koʻkrak skameykada — bel yengillashadi, tebranish yoʻq."
+        },
+        {
+          "name": "Trenajyorda teskari kapalak",
+          "note": "Harakat yoʻli belgilangan, orqa deltani his qilish osonroq."
+        },
+        {
+          "name": "Arqonni yuzga tortish",
+          "note": "Orqa delta va rotator manjeta mushaklari."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Orqa deltani nega ishlatish kerak?",
+          "a": "U yelkaga yon va orqadan hajm beradi, kuchli old deltalarni muvozanatlaydi. Bu qomat uchun foydali."
+        },
+        {
+          "q": "Bel ogʻriganda engashib koʻtarishni qilsa boʻladimi?",
+          "a": "Koʻkrak bilan qiya skameykaga yotib bajargan maʼqul: shunda belga yuk tushmaydi."
+        }
+      ]
+    },
+    "similar": [
+      "obratnaya-babochka-v-trenazhere",
+      "tyaga-kanata-k-litsu",
+      "makhi-gantelyami-v-storony"
+    ]
+  },
+  {
+    "slug": "podyom-ganteley-pered-soboy",
+    "group": "plechi",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Подъём гантелей перед собой",
+      "title": "Подъём гантелей перед собой: техника и ошибки",
+      "desc": "Подъём гантелей перед собой на переднюю дельту: как делать, какие мышцы работают, частые ошибки, вес и схема подходов. Нужно ли это упражнение вообще.",
+      "intro": "Подъём гантелей перед собой изолированно нагружает переднюю дельту. Она и так много работает в жимах, поэтому упражнение нужно скорее как добивка, а не основа.",
+      "main": [
+        "Передняя дельта"
+      ],
+      "extra": [
+        "Средняя дельта",
+        "Верх грудных",
+        "Трапеция"
+      ],
+      "steps": [
+        "Встаньте прямо, гантели перед бёдрами, ладони смотрят на бёдра.",
+        "Слегка согните локти, напрягите пресс.",
+        "На выдохе поднимите одну или обе руки вперёд до уровня плеч.",
+        "Наверху на секунду задержитесь.",
+        "Медленно опустите гантели к бёдрам."
+      ],
+      "mistakes": [
+        "Раскачка корпусом назад — работает поясница и инерция.",
+        "Подъём выше головы — лишняя нагрузка на плечевой сустав.",
+        "Слишком тяжёлый вес — движение превращается в рывок."
+      ],
+      "tips": [
+        "Делайте поочерёдно руками, если трудно сохранять корпус неподвижным.",
+        "Если много жимов в программе, этого упражнения может быть достаточно 2 подходов.",
+        "Можно делать с одним блином, держа его двумя руками."
+      ],
+      "sets": "2–3 подхода по 10–15 повторений",
+      "women": "Достаточно гантелей 1–3 кг. Следите, чтобы корпус не отклонялся назад.",
+      "variants": [
+        {
+          "name": "Подъём штанги перед собой",
+          "note": "Обе руки работают вместе, можно взять больше вес."
+        },
+        {
+          "name": "Подъём блина перед собой",
+          "note": "Удобно, когда нет пары лёгких гантелей."
+        },
+        {
+          "name": "Подъём на нижнем блоке",
+          "note": "Натяжение троса сохраняется внизу амплитуды."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Нужно ли делать подъём гантелей перед собой?",
+          "a": "Если в программе есть жимы стоя и лёжа, передняя дельта уже нагружена. Упражнение можно добавлять в конце тренировки по желанию."
+        },
+        {
+          "q": "Поднимать руки по очереди или вместе?",
+          "a": "По очереди проще держать корпус ровным. Вместе — быстрее и больше нагрузка на кор."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Gantellarni oldinga koʻtarish",
+      "title": "Gantellarni oldinga koʻtarish: texnika va xatolar",
+      "desc": "Old delta uchun gantellarni oldinga koʻtarish: qanday bajariladi, qaysi mushaklar ishlaydi, xatolar, vazn va yondashuvlar. Bu mashq umuman kerakmi.",
+      "intro": "Gantellarni oldinga koʻtarish old deltani alohida yuklaydi. U jimlarda ham koʻp ishlaydi, shuning uchun mashq asos emas, qoʻshimcha sifatida kerak.",
+      "main": [
+        "Old delta"
+      ],
+      "extra": [
+        "Oʻrta delta",
+        "Koʻkrakning yuqori qismi",
+        "Trapetsiya"
+      ],
+      "steps": [
+        "Tik turing, gantellar son oldida, kaftlar songa qaragan.",
+        "Tirsaklarni biroz buking, qorin mushaklarini tarang qiling.",
+        "Nafas chiqarib, bitta yoki ikkala qoʻlni oldinga yelka darajasigacha koʻtaring.",
+        "Tepada bir soniya toʻxtang.",
+        "Gantellarni sekin sonlarga tushiring."
+      ],
+      "mistakes": [
+        "Tanani orqaga tebratish — bel va inersiya ishlaydi.",
+        "Bosh ustidan baland koʻtarish — yelka boʻgʻimiga ortiqcha yuk.",
+        "Juda ogʻir vazn — harakat siltashga aylanadi."
+      ],
+      "tips": [
+        "Tanani qimirlatmay turish qiyin boʻlsa, qoʻllarni navbat bilan koʻtaring.",
+        "Dasturda jimlar koʻp boʻlsa, bu mashqdan 2 yondashuv yetarli.",
+        "Bitta disk bilan, uni ikki qoʻllab ushlab bajarish mumkin."
+      ],
+      "sets": "2–3 yondashuv, 10–15 takrordan",
+      "women": "1–3 kg gantellar yetarli. Tana orqaga ogʻmasligini kuzating.",
+      "variants": [
+        {
+          "name": "Shtangani oldinga koʻtarish",
+          "note": "Ikki qoʻl birga ishlaydi, kattaroq vazn olish mumkin."
+        },
+        {
+          "name": "Diskni oldinga koʻtarish",
+          "note": "Bir juft yengil gantel boʻlmaganda qulay."
+        },
+        {
+          "name": "Pastki blokda koʻtarish",
+          "note": "Amplitudaning pastida ham tros tarangligi saqlanadi."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gantellarni oldinga koʻtarish kerakmi?",
+          "a": "Dasturda tik turib va yotib jimlar boʻlsa, old delta allaqachon yuklangan. Mashqni xohishga koʻra mashgʻulot oxirida qoʻshish mumkin."
+        },
+        {
+          "q": "Qoʻllarni navbat bilan koʻtarish kerakmi yoki birga?",
+          "a": "Navbat bilan tanani tekis tutish osonroq. Birga — tezroq va korga yuk koʻproq."
+        }
+      ]
+    },
+    "similar": [
+      "makhi-gantelyami-v-storony",
+      "zhim-arnolda",
+      "zhim-ganteley-stoya"
+    ]
+  },
+  {
+    "slug": "tyaga-shtangi-k-podborodku",
+    "group": "plechi",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Тяга штанги к подбородку",
+      "title": "Тяга штанги к подбородку: техника, риски, ошибки",
+      "desc": "Тяга штанги к подбородку: как делать безопасно для плеч, какой хват выбрать, какие мышцы работают, частые ошибки и схема подходов для дельт и трапеций.",
+      "intro": "Тяга к подбородку нагружает средние дельты и трапецию. Упражнение рабочее, но при узком хвате и высоком подъёме может перегружать плечевой сустав, поэтому техника здесь особенно важна.",
+      "main": [
+        "Средняя дельта",
+        "Трапеция"
+      ],
+      "extra": [
+        "Передняя дельта",
+        "Бицепс",
+        "Предплечья"
+      ],
+      "steps": [
+        "Встаньте прямо, возьмите штангу хватом сверху чуть шире плеч.",
+        "Штанга висит перед бёдрами, руки прямые, пресс напряжён.",
+        "На выдохе тяните штангу вверх вдоль тела, ведя локтями.",
+        "Поднимайте до уровня низа груди, локти выше кистей.",
+        "Медленно опустите штангу в исходное положение."
+      ],
+      "mistakes": [
+        "Узкий хват и подъём к самому подбородку — риск защемления в плече.",
+        "Рывки корпусом и подключение ног.",
+        "Штанга далеко от тела — нагрузка уходит в поясницу.",
+        "Сутулая спина и плечи вперёд."
+      ],
+      "tips": [
+        "Хват шире плеч и подъём до низа груди — безопаснее для сустава.",
+        "Если плечо болит или щёлкает, замените на махи в стороны.",
+        "Удобно делать с EZ-грифом — меньше нагрузка на запястья."
+      ],
+      "sets": "3 подхода по 10–12 повторений",
+      "women": "Подойдёт лёгкий гриф или бодибар. Широкий хват, без рывков, до уровня груди.",
+      "variants": [
+        {
+          "name": "Тяга гантелей к подбородку",
+          "note": "Кистям свободнее, меньше нагрузка на запястья и плечи."
+        },
+        {
+          "name": "Тяга на нижнем блоке",
+          "note": "Плавная нагрузка, проще контролировать."
+        },
+        {
+          "name": "Махи гантелями в стороны",
+          "note": "Безопасная альтернатива для средней дельты."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Опасна ли тяга к подбородку для плеч?",
+          "a": "При узком хвате и высоком подъёме она может перегружать плечо. С широким хватом, умеренным весом и подъёмом до груди риск заметно ниже."
+        },
+        {
+          "q": "Какой хват лучше для тяги к подбородку?",
+          "a": "Чуть шире плеч: так сильнее работают средние дельты и меньше нагрузка на плечевой сустав."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Shtangani iyakkacha tortish",
+      "title": "Shtangani iyakkacha tortish: texnika, xavf, xatolar",
+      "desc": "Shtangani iyakkacha tortish: yelkaga xavfsiz qanday bajariladi, qanday ushlash kerak, mushaklar, xatolar va delta hamda trapetsiya uchun yondashuvlar.",
+      "intro": "Iyakkacha tortish oʻrta delta va trapetsiyani yuklaydi. Mashq foydali, lekin tor ushlash va baland koʻtarishda yelka boʻgʻimini ortiqcha yuklashi mumkin, shuning uchun texnika ayniqsa muhim.",
+      "main": [
+        "Oʻrta delta",
+        "Trapetsiya"
+      ],
+      "extra": [
+        "Old delta",
+        "Biceps",
+        "Bilak mushaklari"
+      ],
+      "steps": [
+        "Tik turing, shtangani ustdan yelkadan biroz kengroq ushlang.",
+        "Shtanga son oldida osilgan, qoʻllar toʻgʻri, qorin tarang.",
+        "Nafas chiqarib, shtangani tana boʻylab yuqoriga torting, harakatni tirsak bilan boshqaring.",
+        "Koʻkrakning pastki qismigacha koʻtaring, tirsaklar kaftlardan yuqorida.",
+        "Shtangani sekin boshlangʻich holatga tushiring."
+      ],
+      "mistakes": [
+        "Tor ushlash va aynan iyakkacha koʻtarish — yelkada qisilish xavfi.",
+        "Tana bilan siltash va oyoqlarni qoʻshish.",
+        "Shtanga tanadan uzoqda — yuk belga oʻtadi.",
+        "Bukchaygan orqa va oldinga chiqqan yelkalar."
+      ],
+      "tips": [
+        "Yelkadan keng ushlash va koʻkrak pastigacha koʻtarish — boʻgʻim uchun xavfsizroq.",
+        "Yelka ogʻrisa yoki shiqillasa, yonga koʻtarishga almashtiring.",
+        "EZ-grif bilan qulay — bilaklarga yuk kamroq."
+      ],
+      "sets": "3 yondashuv, 10–12 takrordan",
+      "women": "Yengil grif yoki bodibar mos. Keng ushlash, siltamasdan, koʻkrak darajasigacha.",
+      "variants": [
+        {
+          "name": "Gantellarni iyakkacha tortish",
+          "note": "Qoʻllar erkinroq, bilak va yelkaga yuk kamroq."
+        },
+        {
+          "name": "Pastki blokda tortish",
+          "note": "Silliq yuk, nazorat qilish osonroq."
+        },
+        {
+          "name": "Gantellarni yonga koʻtarish",
+          "note": "Oʻrta delta uchun xavfsiz muqobil."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Iyakkacha tortish yelka uchun xavflimi?",
+          "a": "Tor ushlash va baland koʻtarishda yelkani ortiqcha yuklashi mumkin. Keng ushlash, oʻrtacha vazn va koʻkrakkacha koʻtarishda xavf ancha past."
+        },
+        {
+          "q": "Iyakkacha tortishda qanday ushlash yaxshi?",
+          "a": "Yelkadan biroz kengroq: shunda oʻrta delta kuchliroq ishlaydi, yelka boʻgʻimiga yuk kamroq."
+        }
+      ]
+    },
+    "similar": [
+      "makhi-gantelyami-v-storony",
+      "makhi-v-krossovere-odnoy-rukoy",
+      "armeyskiy-zhim-shtangi-stoya"
+    ]
+  },
+  {
+    "slug": "obratnaya-babochka-v-trenazhere",
+    "group": "plechi",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Обратная бабочка в тренажёре",
+      "title": "Обратная бабочка в тренажёре на заднюю дельту",
+      "desc": "Обратная бабочка (reverse pec deck) на заднюю дельту: как настроить тренажёр, техника, ошибки, вес и подходы. Простое упражнение для объёма плеч и осанки.",
+      "intro": "Обратная бабочка — разведение рук в тренажёре сидя лицом к спинке. Траектория задана, поэтому новичку проще всего именно здесь почувствовать заднюю дельту.",
+      "main": [
+        "Задняя дельта"
+      ],
+      "extra": [
+        "Ромбовидные мышцы",
+        "Средняя часть трапеции"
+      ],
+      "steps": [
+        "Сядьте лицом к спинке, прижмите к ней грудь. Ручки на уровне плеч.",
+        "Возьмитесь за ручки хватом сверху или нейтральным, руки почти прямые.",
+        "На выдохе разведите руки в стороны и назад до линии корпуса.",
+        "На секунду задержитесь, не поднимая плечи к ушам.",
+        "Медленно верните руки вперёд, не давая грузу удариться."
+      ],
+      "mistakes": [
+        "Грудь отрывается от спинки — включается поясница и инерция.",
+        "Сильное сведение лопаток — работает спина больше, чем дельта.",
+        "Сгибание локтей по ходу — движение превращается в тягу.",
+        "Тяжёлый вес и короткая амплитуда."
+      ],
+      "tips": [
+        "Настройте сиденье так, чтобы ручки были ровно на уровне плеч.",
+        "Думайте, что разводите руки широко, а не тянете назад.",
+        "Отлично работает в конце тренировки плеч или спины."
+      ],
+      "sets": "3–4 подхода по 12–15 повторений",
+      "women": "Подходит с минимального веса. Хорошее упражнение против сутулости.",
+      "variants": [
+        {
+          "name": "Махи гантелями в наклоне",
+          "note": "Тот же эффект без тренажёра, нужно держать наклон."
+        },
+        {
+          "name": "Разведение в кроссовере",
+          "note": "Тросы крест-накрест, плавная нагрузка."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что лучше для задней дельты: бабочка или махи в наклоне?",
+          "a": "Обе работают. В тренажёре проще держать технику и не нагружать поясницу, махи в наклоне можно сделать дома."
+        },
+        {
+          "q": "Какой хват выбрать?",
+          "a": "Хват сверху сильнее нагружает заднюю дельту, нейтральный удобнее для плеч. Попробуйте оба."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Trenajyorda teskari kapalak",
+      "title": "Trenajyorda teskari kapalak: orqa delta uchun",
+      "desc": "Orqa delta uchun teskari kapalak (reverse pec deck): trenajyorni sozlash, texnika, xatolar, vazn va yondashuvlar. Yelka hajmi va qomat uchun oddiy mashq.",
+      "intro": "Teskari kapalak — suyanchiqqa yuzlanib oʻtirgan holda trenajyorda qoʻllarni ochish. Harakat yoʻli belgilangan, shuning uchun yangi boshlovchiga orqa deltani aynan shu yerda his qilish osonroq.",
+      "main": [
+        "Orqa delta"
+      ],
+      "extra": [
+        "Romboid mushaklar",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "steps": [
+        "Suyanchiqqa yuzlanib oʻtiring, koʻkrakni unga bosing. Dastaklar yelka darajasida.",
+        "Dastaklarni ustdan yoki neytral ushlang, qoʻllar deyarli toʻgʻri.",
+        "Nafas chiqarib, qoʻllarni yonga va orqaga tana chizigʻigacha oching.",
+        "Yelkalarni quloqqa koʻtarmay, bir soniya toʻxtang.",
+        "Yukni urishtirmasdan, qoʻllarni sekin oldinga qaytaring."
+      ],
+      "mistakes": [
+        "Koʻkrak suyanchiqdan ajraladi — bel va inersiya qoʻshiladi.",
+        "Kuraklarni kuchli yigʻish — deltadan koʻra orqa koʻproq ishlaydi.",
+        "Harakat davomida tirsaklarni bukish — mashq tortishga aylanadi.",
+        "Ogʻir vazn va qisqa amplituda."
+      ],
+      "tips": [
+        "Oʻrindiqni dastaklar aynan yelka darajasida boʻladigan qilib sozlang.",
+        "Qoʻllarni orqaga tortish emas, keng ochish haqida oʻylang.",
+        "Yelka yoki orqa mashgʻulotining oxirida juda yaxshi ishlaydi."
+      ],
+      "sets": "3–4 yondashuv, 12–15 takrordan",
+      "women": "Eng kichik vazndan boshlash mumkin. Bukchayishga qarshi yaxshi mashq.",
+      "variants": [
+        {
+          "name": "Engashib gantellarni yonga koʻtarish",
+          "note": "Trenajyorsiz shu taʼsir, egilib turish kerak."
+        },
+        {
+          "name": "Krossoverda ochish",
+          "note": "Troslar xoch shaklida, silliq yuk."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Orqa delta uchun nima yaxshi: kapalakmi yoki engashib koʻtarish?",
+          "a": "Ikkalasi ham ishlaydi. Trenajyorda texnikani saqlash va belni yuklamaslik osonroq, engashib koʻtarishni uyda qilish mumkin."
+        },
+        {
+          "q": "Qanday ushlash kerak?",
+          "a": "Ustdan ushlash orqa deltani kuchliroq yuklaydi, neytral ushlash yelkaga qulayroq. Ikkalasini ham sinab koʻring."
+        }
+      ]
+    },
+    "similar": [
+      "makhi-gantelyami-v-naklone",
+      "tyaga-kanata-k-litsu",
+      "zhim-v-trenazhere-na-plechi"
+    ]
+  },
+  {
+    "slug": "tyaga-kanata-k-litsu",
+    "group": "plechi",
+    "equipment": "blok",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Тяга каната к лицу (face pull)",
+      "title": "Тяга каната к лицу (face pull): техника и польза",
+      "desc": "Face pull — тяга каната к лицу на верхнем блоке: техника, какие мышцы работают, ошибки, вес и подходы. Упражнение для задней дельты и здоровья плеч.",
+      "intro": "Face pull — тяга каната на блоке к лицу с разведением рук. Нагружает заднюю дельту, верх спины и мышцы, которые вращают плечо наружу. Тренеры любят его за пользу для осанки и плечевых суставов.",
+      "main": [
+        "Задняя дельта",
+        "Средняя часть трапеции"
+      ],
+      "extra": [
+        "Ромбовидные мышцы",
+        "Наружные ротаторы плеча",
+        "Средняя дельта"
+      ],
+      "steps": [
+        "Установите блок на уровне лица или чуть выше, повесьте канат.",
+        "Возьмитесь за концы каната хватом сверху, отойдите на шаг, руки прямые.",
+        "Встаньте устойчиво, корпус чуть отклонён назад, пресс напряжён.",
+        "Тяните канат к лицу, разводя концы в стороны, локти высоко.",
+        "В конечной точке кисти у ушей, руки как в позе «покажи бицепс».",
+        "Медленно вернитесь в исходное положение."
+      ],
+      "mistakes": [
+        "Тяга к груди с опущенными локтями — работает спина, а не дельты.",
+        "Сильный отклон корпуса назад для большого веса.",
+        "Рывки и бросание веса в обратной фазе."
+      ],
+      "tips": [
+        "Берите лёгкий вес: упражнение про контроль, а не про рекорд.",
+        "Можно делать в каждой тренировке верха как разминку.",
+        "Дома заменяется тягой резинки к лицу."
+      ],
+      "sets": "3 подхода по 12–20 повторений",
+      "women": "Хорошо подходит девушкам и новичкам: малый вес, 15–20 повторений, акцент на осанку.",
+      "variants": [
+        {
+          "name": "Face pull с резинкой",
+          "note": "Можно делать дома, закрепив резинку на уровне лица."
+        },
+        {
+          "name": "Тяга каната к лицу сидя",
+          "note": "Корпус неподвижен, меньше читинга."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Чем полезен face pull?",
+          "a": "Он укрепляет заднюю дельту и наружные ротаторы плеча, которые часто слабые. Это помогает осанке и балансу мышц плеч."
+        },
+        {
+          "q": "Куда тянуть канат — к лицу или к груди?",
+          "a": "К лицу, на уровень глаз или лба, с высоко поднятыми локтями. Тяга к груди — уже другое упражнение для спины."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Arqonni yuzga tortish (face pull)",
+      "title": "Arqonni yuzga tortish (face pull): texnika va foyda",
+      "desc": "Face pull — yuqori blokda arqonni yuzga tortish: texnika, ishlaydigan mushaklar, xatolar, vazn va yondashuvlar. Orqa delta va yelka sogʻligʻi uchun mashq.",
+      "intro": "Face pull — blokdagi arqonni qoʻllarni ochib yuzga tortish. Orqa delta, orqaning yuqori qismi va yelkani tashqariga aylantiruvchi mushaklarni yuklaydi. Murabbiylar uni qomat va yelka boʻgʻimlari uchun foydasi tufayli yaxshi koʻradi.",
+      "main": [
+        "Orqa delta",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "extra": [
+        "Romboid mushaklar",
+        "Yelkaning tashqi rotatorlari",
+        "Oʻrta delta"
+      ],
+      "steps": [
+        "Blokni yuz darajasida yoki biroz yuqoriroq oʻrnating, arqonni ilib qoʻying.",
+        "Arqon uchlarini ustdan ushlang, bir qadam orqaga chiqing, qoʻllar toʻgʻri.",
+        "Barqaror turing, tana biroz orqaga ogʻgan, qorin tarang.",
+        "Arqonni yuzga torting, uchlarini yonga oching, tirsaklar baland.",
+        "Oxirgi nuqtada kaftlar quloq yonida, qoʻllar «bicepsni koʻrsat» holatida.",
+        "Boshlangʻich holatga sekin qayting."
+      ],
+      "mistakes": [
+        "Tirsaklarni tushirib koʻkrakka tortish — deltalar emas, orqa ishlaydi.",
+        "Katta vazn uchun tanani kuchli orqaga ogʻdirish.",
+        "Siltash va qaytishda vaznni tashlab yuborish."
+      ],
+      "tips": [
+        "Yengil vazn oling: bu mashq rekord haqida emas, nazorat haqida.",
+        "Har bir yuqori tana mashgʻulotida razminka sifatida qilish mumkin.",
+        "Uyda rezinkani yuzga tortish bilan almashtiriladi."
+      ],
+      "sets": "3 yondashuv, 12–20 takrordan",
+      "women": "Qizlar va yangi boshlovchilarga juda mos: kichik vazn, 15–20 takror, qomatga eʼtibor.",
+      "variants": [
+        {
+          "name": "Rezinka bilan face pull",
+          "note": "Rezinkani yuz darajasida mahkamlab, uyda bajarish mumkin."
+        },
+        {
+          "name": "Oʻtirib arqonni yuzga tortish",
+          "note": "Tana qimirlamaydi, aldash kamroq."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Face pull nima uchun foydali?",
+          "a": "U koʻpincha kuchsiz boʻlgan orqa delta va yelkaning tashqi rotatorlarini mustahkamlaydi. Bu qomat va yelka mushaklari muvozanatiga yordam beradi."
+        },
+        {
+          "q": "Arqonni qayerga tortish kerak — yuzgami yoki koʻkrakkami?",
+          "a": "Yuzga, koʻz yoki peshona darajasiga, tirsaklar baland. Koʻkrakka tortish — orqa uchun boshqa mashq."
+        }
+      ]
+    },
+    "similar": [
+      "obratnaya-babochka-v-trenazhere",
+      "makhi-gantelyami-v-naklone",
+      "makhi-v-krossovere-odnoy-rukoy"
+    ]
+  },
+  {
+    "slug": "makhi-v-krossovere-odnoy-rukoy",
+    "group": "plechi",
+    "equipment": "blok",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Махи в кроссовере одной рукой",
+      "title": "Махи в кроссовере одной рукой: техника на дельты",
+      "desc": "Махи в стороны на нижнем блоке кроссовера одной рукой: техника, плюсы перед гантелями, ошибки, вес и подходы для средней дельты и широких плеч.",
+      "intro": "Махи на нижнем блоке одной рукой — вариант махов в стороны, где трос держит мышцу в напряжении по всей амплитуде, даже внизу. Работа одной рукой помогает лучше почувствовать среднюю дельту.",
+      "main": [
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Передняя дельта",
+        "Трапеция",
+        "Надостная мышца"
+      ],
+      "steps": [
+        "Поставьте блок в самое нижнее положение, прицепите одиночную рукоять.",
+        "Встаньте боком к блоку и возьмите рукоять дальней рукой. Трос проходит перед телом.",
+        "Свободной рукой держитесь за стойку, корпус ровный.",
+        "На выдохе отведите руку в сторону до уровня плеча, локоть слегка согнут.",
+        "На секунду задержитесь наверху.",
+        "Медленно верните руку, не давая грузу опуститься до упора."
+      ],
+      "mistakes": [
+        "Наклон корпуса в сторону от блока, чтобы поднять больший вес.",
+        "Поднятие плеча к уху — включается трапеция.",
+        "Рывок в начале движения."
+      ],
+      "tips": [
+        "Начинайте со слабой руки и делайте на сильную столько же повторений.",
+        "Вес меньше, чем кажется: 2,5–7,5 кг на блоке — нормально.",
+        "Хорошо ставить после жимов, когда плечи уже разогреты."
+      ],
+      "sets": "3 подхода по 12–15 повторений на каждую руку",
+      "women": "Подходит с минимального веса блока. Медленно, без рывков, 15 повторений.",
+      "variants": [
+        {
+          "name": "Махи гантелями в стороны",
+          "note": "Проще и доступнее, но внизу нагрузка почти пропадает."
+        },
+        {
+          "name": "Махи на блоке за спиной",
+          "note": "Трос проходит за спиной, немного другой угол нагрузки."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что лучше — махи на блоке или с гантелями?",
+          "a": "На блоке нагрузка ровнее по всей амплитуде, с гантелями проще и можно дома. Хорошо чередовать."
+        },
+        {
+          "q": "Зачем делать махи одной рукой?",
+          "a": "Так легче сосредоточиться на мышце и выровнять разницу между сторонами."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Krossoverda bir qoʻl bilan yonga koʻtarish",
+      "title": "Krossoverda bir qoʻl bilan yonga koʻtarish: texnika",
+      "desc": "Krossoverning pastki blokida bir qoʻl bilan yonga koʻtarish: texnika, gantellarga nisbatan afzalliklari, xatolar, vazn va oʻrta delta uchun yondashuvlar.",
+      "intro": "Pastki blokda bir qoʻl bilan yonga koʻtarish — yonga koʻtarishning bir turi, bunda tros mushakni butun amplituda boʻyicha, hatto pastda ham tarang tutadi. Bir qoʻl bilan ishlash oʻrta deltani yaxshiroq his qilishga yordam beradi.",
+      "main": [
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Old delta",
+        "Trapetsiya",
+        "Supraspinatus mushagi"
+      ],
+      "steps": [
+        "Blokni eng pastki holatga qoʻying, bitta dastakni ulang.",
+        "Blokka yon bilan turing va dastakni uzoqdagi qoʻl bilan oling. Tros tana oldidan oʻtadi.",
+        "Boʻsh qoʻl bilan stoykani ushlang, tana tekis.",
+        "Nafas chiqarib, qoʻlni yonga yelka darajasigacha oling, tirsak biroz bukilgan.",
+        "Tepada bir soniya toʻxtang.",
+        "Yukni oxirigacha tushirmasdan, qoʻlni sekin qaytaring."
+      ],
+      "mistakes": [
+        "Kattaroq vazn koʻtarish uchun tanani blokdan teskari tomonga egish.",
+        "Yelkani quloqqa koʻtarish — trapetsiya qoʻshiladi.",
+        "Harakat boshida siltash."
+      ],
+      "tips": [
+        "Kuchsiz qoʻldan boshlang va kuchli qoʻlda ham shuncha takror qiling.",
+        "Vazn oʻylagandan kamroq: blokda 2,5–7,5 kg — normal.",
+        "Jimlardan keyin, yelkalar qizigan paytda qoʻyish yaxshi."
+      ],
+      "sets": "Har bir qoʻlga 3 yondashuv, 12–15 takrordan",
+      "women": "Blokning eng kichik vaznidan boshlash mumkin. Sekin, siltamasdan, 15 takror.",
+      "variants": [
+        {
+          "name": "Gantellarni yonga koʻtarish",
+          "note": "Oddiyroq va qulayroq, lekin pastda yuk deyarli yoʻqoladi."
+        },
+        {
+          "name": "Orqa tomondan blokda koʻtarish",
+          "note": "Tros orqa tomondan oʻtadi, yuk burchagi biroz boshqacha."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Nima yaxshi — blokdami yoki gantel bilanmi?",
+          "a": "Blokda yuk butun amplituda boʻyicha tekisroq, gantel bilan oddiyroq va uyda ham boʻladi. Almashtirib turish yaxshi."
+        },
+        {
+          "q": "Nega bir qoʻl bilan bajarish kerak?",
+          "a": "Shunda mushakka eʼtibor qaratish va tomonlar orasidagi farqni tenglashtirish osonroq."
+        }
+      ]
+    },
+    "similar": [
+      "makhi-gantelyami-v-storony",
+      "tyaga-shtangi-k-podborodku",
+      "tyaga-kanata-k-litsu"
+    ]
+  },
+  {
+    "slug": "zhim-v-trenazhere-na-plechi",
+    "group": "plechi",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Жим в тренажёре на плечи",
+      "title": "Жим в тренажёре на плечи: техника для новичков",
+      "desc": "Жим сидя в тренажёре на плечи: как настроить сиденье, техника, ошибки, вес и подходы. Безопасный вариант жима для новичков и тех, у кого болит спина.",
+      "intro": "Жим в тренажёре — жим над головой по заданной траектории. Не нужно балансировать весом, поэтому новичку проще освоить движение, а спина надёжно опирается на спинку.",
+      "main": [
+        "Передняя дельта",
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Трицепс",
+        "Верх грудных"
+      ],
+      "steps": [
+        "Настройте сиденье так, чтобы ручки были на уровне плеч или чуть выше.",
+        "Сядьте, прижмите спину к спинке, стопы упираются в пол.",
+        "Возьмитесь за ручки, локти чуть впереди корпуса.",
+        "На выдохе выжмите ручки вверх, не выпрямляя локти до щелчка.",
+        "Медленно опустите до уровня плеч и повторите."
+      ],
+      "mistakes": [
+        "Сиденье слишком низко — внизу плечо перегружается.",
+        "Поясница отрывается от спинки.",
+        "Груз ударяется о стопку в каждом повторении — теряется напряжение."
+      ],
+      "tips": [
+        "Хороший первый жим для тех, кто только начинает ходить в зал.",
+        "Можно ставить после свободных жимов, чтобы добить плечи.",
+        "Пробуйте нейтральные ручки, если они есть, — плечам так комфортнее."
+      ],
+      "sets": "3–4 подхода по 10–12 повторений",
+      "women": "Начните с минимального веса и 12–15 повторений. Безопасная замена жиму штанги.",
+      "variants": [
+        {
+          "name": "Жим гантелей сидя",
+          "note": "Свободный вес, больше работы мышц-стабилизаторов."
+        },
+        {
+          "name": "Жим в Смите сидя",
+          "note": "Тоже заданная траектория, но со штангой."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Тренажёр хуже свободных весов?",
+          "a": "Нет, для роста плеч он тоже работает. Свободные веса больше нагружают стабилизаторы, тренажёр проще и безопаснее для новичка."
+        },
+        {
+          "q": "Подходит ли жим в тренажёре при больной спине?",
+          "a": "Чаще да: спина опирается на спинку. Но при болях лучше сначала показаться врачу."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Trenajyorda yelka jimi",
+      "title": "Trenajyorda yelka jimi: yangi boshlovchilar uchun",
+      "desc": "Trenajyorda oʻtirib yelka jimi: oʻrindiqni sozlash, texnika, xatolar, vazn va yondashuvlar. Yangi boshlovchilar va beli ogʻriydiganlar uchun xavfsiz jim.",
+      "intro": "Trenajyorda jim — belgilangan yoʻl boʻyicha bosh ustiga itarish. Vaznni muvozanatlash kerak emas, shuning uchun yangi boshlovchiga harakatni oʻrganish osonroq, orqa esa suyanchiqqa ishonchli tayanadi.",
+      "main": [
+        "Old delta",
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Triceps",
+        "Koʻkrakning yuqori qismi"
+      ],
+      "steps": [
+        "Oʻrindiqni dastaklar yelka darajasida yoki biroz yuqoriroq boʻladigan qilib sozlang.",
+        "Oʻtiring, orqani suyanchiqqa bosing, oyoqlar polga tiralgan.",
+        "Dastaklarni ushlang, tirsaklar tanadan biroz oldinda.",
+        "Nafas chiqarib, dastaklarni yuqoriga itaring, tirsaklarni qulflamang.",
+        "Yelka darajasigacha sekin tushiring va takrorlang."
+      ],
+      "mistakes": [
+        "Oʻrindiq juda past — pastda yelka ortiqcha yuklanadi.",
+        "Bel suyanchiqdan ajraladi.",
+        "Har takrorda yuk taxtachalarga uriladi — taranglik yoʻqoladi."
+      ],
+      "tips": [
+        "Zalga endi qatnay boshlaganlar uchun yaxshi birinchi jim.",
+        "Yelkalarni yakunlash uchun erkin jimlardan keyin qoʻyish mumkin.",
+        "Agar boʻlsa, neytral dastaklarni sinang — yelkaga qulayroq."
+      ],
+      "sets": "3–4 yondashuv, 10–12 takrordan",
+      "women": "Eng kichik vazndan va 12–15 takrordan boshlang. Shtanga jimining xavfsiz oʻrnini bosadi.",
+      "variants": [
+        {
+          "name": "Oʻtirib gantel jimi",
+          "note": "Erkin vazn, stabilizator mushaklar koʻproq ishlaydi."
+        },
+        {
+          "name": "Smitda oʻtirib jim",
+          "note": "Harakat yoʻli belgilangan, lekin shtanga bilan."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Trenajyor erkin vazndan yomonmi?",
+          "a": "Yoʻq, yelka oʻsishi uchun u ham ishlaydi. Erkin vazn stabilizatorlarni koʻproq yuklaydi, trenajyor yangi boshlovchi uchun oddiyroq va xavfsizroq."
+        },
+        {
+          "q": "Bel ogʻriganda trenajyorda jim qilsa boʻladimi?",
+          "a": "Koʻpincha ha: orqa suyanchiqqa tayanadi. Lekin ogʻriq boʻlsa, avval shifokorga koʻrining."
+        }
+      ]
+    },
+    "similar": [
+      "zhim-ganteley-sidya",
+      "armeyskiy-zhim-shtangi-stoya",
+      "obratnaya-babochka-v-trenazhere"
+    ]
+  },
+  {
+    "slug": "otzhimaniya-payk",
+    "group": "plechi",
+    "equipment": "ves-tela",
+    "level": 2,
+    "home": true,
+    "ru": {
+      "name": "Отжимания пайк",
+      "title": "Отжимания пайк (pike push-up): плечи дома без гантелей",
+      "desc": "Отжимания пайк — упражнение на плечи дома без гантелей: техника по шагам, какие мышцы работают, ошибки, как упростить и усложнить, сколько повторений.",
+      "intro": "Отжимания пайк делают из положения «перевёрнутой V»: таз высоко, голова опускается к полу между руками. Так нагрузка смещается с груди на плечи — это жим над головой с весом своего тела.",
+      "main": [
+        "Передняя дельта",
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Трицепс",
+        "Верх грудных",
+        "Трапеция",
+        "Мышцы кора"
+      ],
+      "steps": [
+        "Встаньте в упор лёжа, затем поднимите таз вверх, чтобы тело стало буквой «Λ».",
+        "Руки чуть шире плеч, ноги ближе к рукам, спина прямая.",
+        "Согните локти и опустите голову к полу перед ладонями.",
+        "Локти уходят назад под углом, а не строго в стороны.",
+        "Выжмите себя вверх в исходную позицию."
+      ],
+      "mistakes": [
+        "Таз опускается — получаются обычные отжимания на грудь.",
+        "Локти разведены в стороны под 90° — нагрузка на плечевой сустав.",
+        "Голова опускается прямо между рук — теряется траектория жима.",
+        "Круглая спина."
+      ],
+      "tips": [
+        "Чтобы упростить, делайте с рук на возвышении: на диване или скамье.",
+        "Чтобы усложнить, поставьте ноги на стул или скамью.",
+        "Подложите под голову сложенное полотенце для контроля глубины."
+      ],
+      "sets": "3–4 подхода по 6–12 повторений",
+      "women": "Начните с варианта с руками на диване или стуле и 5–8 повторений. Глубину увеличивайте постепенно.",
+      "variants": [
+        {
+          "name": "Пайк с ногами на возвышении",
+          "note": "Больше веса на плечи, ближе к отжиманиям в стойке на руках."
+        },
+        {
+          "name": "Пайк с руками на возвышении",
+          "note": "Проще, подходит для начала."
+        },
+        {
+          "name": "Отжимания в стойке у стены",
+          "note": "Продвинутый уровень, максимум нагрузки на плечи."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Можно ли накачать плечи дома без гантелей?",
+          "a": "Да. Отжимания пайк и их усложнения хорошо нагружают дельты. Главное — постепенно усложнять вариант."
+        },
+        {
+          "q": "Чем пайк отличается от обычных отжиманий?",
+          "a": "Из-за высоко поднятого таза жим идёт над головой, поэтому работают плечи, а не грудь."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Payk otjimaniya (pike push-up)",
+      "title": "Payk otjimaniya: gantelsiz uyda yelka mashqi",
+      "desc": "Payk otjimaniya — uyda gantelsiz yelka mashqi: bosqichma-bosqich texnika, ishlaydigan mushaklar, xatolar, yengillashtirish, qiyinlashtirish va takrorlar.",
+      "intro": "Payk otjimaniya «teskari V» holatidan bajariladi: tos baland, bosh qoʻllar orasida polga tushadi. Shunda yuk koʻkrakdan yelkaga oʻtadi — bu oʻz vazning bilan bosh ustiga jim.",
+      "main": [
+        "Old delta",
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Triceps",
+        "Koʻkrakning yuqori qismi",
+        "Trapetsiya",
+        "Kor mushaklari"
+      ],
+      "steps": [
+        "Yotib tayanch holatiga oʻting, keyin tosni yuqoriga koʻtaring, tana «Λ» harfi shakliga kelsin.",
+        "Qoʻllar yelkadan biroz kengroq, oyoqlar qoʻllarga yaqinroq, orqa toʻgʻri.",
+        "Tirsaklarni bukib, boshni kaftlar oldidagi polga tushiring.",
+        "Tirsaklar toʻliq yonga emas, burchak ostida orqaga ketadi.",
+        "Oʻzingizni yuqoriga, boshlangʻich holatga itaring."
+      ],
+      "mistakes": [
+        "Tos tushib ketadi — oddiy koʻkrak otjimaniyasi chiqadi.",
+        "Tirsaklar yonga 90° ochilgan — yelka boʻgʻimiga yuk.",
+        "Bosh aynan qoʻllar orasiga tushadi — jim yoʻli yoʻqoladi.",
+        "Dumaloq orqa."
+      ],
+      "tips": [
+        "Yengillashtirish uchun qoʻllarni divan yoki skameyka ustiga qoʻyib bajaring.",
+        "Qiyinlashtirish uchun oyoqlarni stul yoki skameykaga qoʻying.",
+        "Chuqurlikni nazorat qilish uchun bosh ostiga buklangan sochiq qoʻying."
+      ],
+      "sets": "3–4 yondashuv, 6–12 takrordan",
+      "women": "Qoʻllar divan yoki stulda boʻlgan variantdan va 5–8 takrordan boshlang. Chuqurlikni asta-sekin oshiring.",
+      "variants": [
+        {
+          "name": "Oyoqlar balandda payk",
+          "note": "Yelkaga koʻproq vazn tushadi, qoʻlda turib otjimaniyaga yaqin."
+        },
+        {
+          "name": "Qoʻllar balandda payk",
+          "note": "Osonroq, boshlash uchun mos."
+        },
+        {
+          "name": "Devorga tayanib qoʻlda turib otjimaniya",
+          "note": "Ilgʻor daraja, yelkaga maksimal yuk."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Uyda gantelsiz yelkani rivojlantirsa boʻladimi?",
+          "a": "Ha. Payk otjimaniya va uning qiyin variantlari deltalarni yaxshi yuklaydi. Asosiysi — variantni asta-sekin qiyinlashtirish."
+        },
+        {
+          "q": "Payk oddiy otjimaniyadan nimasi bilan farq qiladi?",
+          "a": "Tos baland koʻtarilgani uchun jim bosh ustiga yoʻnaladi, shuning uchun koʻkrak emas, yelka ishlaydi."
+        }
+      ]
+    },
+    "similar": [
+      "zhim-ganteley-stoya",
+      "zhim-ganteley-sidya",
+      "armeyskiy-zhim-shtangi-stoya"
+    ]
+  },
+  {
+    "slug": "zhim-ganteley-stoya",
+    "group": "plechi",
+    "equipment": "ganteli",
+    "level": 2,
+    "home": true,
+    "ru": {
+      "name": "Жим гантелей стоя",
+      "title": "Жим гантелей стоя на плечи: техника и ошибки",
+      "desc": "Жим гантелей стоя над головой: техника по шагам, какие мышцы работают, частые ошибки, вес и подходы. Можно делать в зале и дома с парой гантелей.",
+      "intro": "Жим гантелей стоя — базовое упражнение на плечи со свободным весом. Кроме дельт, работают мышцы кора, которые держат корпус ровным. Подходит и для зала, и для дома.",
+      "main": [
+        "Передняя дельта",
+        "Средняя дельта"
+      ],
+      "extra": [
+        "Трицепс",
+        "Трапеция",
+        "Мышцы кора",
+        "Верх грудных"
+      ],
+      "steps": [
+        "Встаньте прямо, ноги на ширине таза, колени слегка расслаблены.",
+        "Поднимите гантели к плечам, ладони смотрят вперёд или друг на друга.",
+        "Напрягите ягодицы и пресс, сделайте вдох.",
+        "Выжмите гантели вверх над головой, не прогибаясь в пояснице.",
+        "Наверху руки почти прямые, гантели над плечами.",
+        "Подконтрольно опустите гантели к плечам."
+      ],
+      "mistakes": [
+        "Прогиб в пояснице и отклон корпуса назад.",
+        "Подталкивание ногами — нагрузка уходит с плеч.",
+        "Гантели уходят вперёд, а не вверх.",
+        "Слишком тяжёлые гантели, которые трудно даже поднять к плечам."
+      ],
+      "tips": [
+        "Нейтральный хват (ладони друг к другу) часто удобнее для плеч.",
+        "Можно жать поочерёдно — так проще держать баланс.",
+        "При проблемах с поясницей лучше выбрать жим сидя со спинкой."
+      ],
+      "sets": "3–4 подхода по 8–12 повторений",
+      "women": "Гантели 2–4 кг, 10–15 повторений. Следите, чтобы поясница не прогибалась.",
+      "variants": [
+        {
+          "name": "Жим гантелей сидя",
+          "note": "Спинка поддерживает поясницу, проще изолировать плечи."
+        },
+        {
+          "name": "Жим одной гантели стоя",
+          "note": "Сильнее работает кор, который удерживает корпус от наклона."
+        },
+        {
+          "name": "Армейский жим штанги стоя",
+          "note": "Можно поднять больший вес, но траектория жёстче."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Жим гантелей стоя или штанги — что лучше?",
+          "a": "Штанга позволяет взять больший вес, гантели дают плечам больше свободы и выравнивают силу рук. Хорошо использовать оба."
+        },
+        {
+          "q": "Можно ли делать жим гантелей стоя дома?",
+          "a": "Да, нужна только пара гантелей подходящего веса и немного места над головой."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Tik turib gantel jimi",
+      "title": "Tik turib gantel jimi yelkaga: texnika va xatolar",
+      "desc": "Tik turib gantellarni bosh ustiga itarish: bosqichma-bosqich texnika, ishlaydigan mushaklar, xatolar, vazn va yondashuvlar. Zalda ham, uyda ham bajariladi.",
+      "intro": "Tik turib gantel jimi — erkin vazn bilan yelka uchun asosiy mashq. Deltalardan tashqari tanani tekis tutadigan kor mushaklari ham ishlaydi. Zal uchun ham, uy uchun ham mos.",
+      "main": [
+        "Old delta",
+        "Oʻrta delta"
+      ],
+      "extra": [
+        "Triceps",
+        "Trapetsiya",
+        "Kor mushaklari",
+        "Koʻkrakning yuqori qismi"
+      ],
+      "steps": [
+        "Tik turing, oyoqlar tos kengligida, tizzalar biroz boʻsh.",
+        "Gantellarni yelkaga koʻtaring, kaftlar oldinga yoki bir-biriga qaragan.",
+        "Dumba va qorin mushaklarini tarang qiling, nafas oling.",
+        "Belni bukmasdan, gantellarni bosh ustiga itaring.",
+        "Tepada qoʻllar deyarli toʻgʻri, gantellar yelkalar ustida.",
+        "Gantellarni nazorat bilan yelkaga tushiring."
+      ],
+      "mistakes": [
+        "Belni bukish va tanani orqaga ogʻdirish.",
+        "Oyoq bilan itarish — yuk yelkadan ketadi.",
+        "Gantellar yuqoriga emas, oldinga ketadi.",
+        "Hatto yelkaga koʻtarish ham qiyin boʻlgan juda ogʻir gantellar."
+      ],
+      "tips": [
+        "Neytral ushlash (kaftlar bir-biriga) koʻpincha yelkaga qulayroq.",
+        "Navbat bilan itarish mumkin — muvozanatni saqlash osonroq.",
+        "Belda muammo boʻlsa, suyanchiqli oʻtirib jimni tanlang."
+      ],
+      "sets": "3–4 yondashuv, 8–12 takrordan",
+      "women": "2–4 kg gantellar, 10–15 takror. Bel bukilmasligini kuzating.",
+      "variants": [
+        {
+          "name": "Oʻtirib gantel jimi",
+          "note": "Suyanchiq belni ushlab turadi, yelkani alohida ishlatish osonroq."
+        },
+        {
+          "name": "Tik turib bitta gantel jimi",
+          "note": "Tanani ogʻib ketishdan ushlab turuvchi kor kuchliroq ishlaydi."
+        },
+        {
+          "name": "Tik turib armiya jimi",
+          "note": "Kattaroq vazn koʻtarish mumkin, lekin harakat yoʻli qatʼiyroq."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Tik turib gantel jimi yoki shtanga — qaysi yaxshi?",
+          "a": "Shtanga kattaroq vazn olishga imkon beradi, gantellar yelkaga koʻproq erkinlik beradi va qoʻllar kuchini tenglashtiradi. Ikkalasidan ham foydalanish yaxshi."
+        },
+        {
+          "q": "Tik turib gantel jimini uyda qilsa boʻladimi?",
+          "a": "Ha, faqat mos vazndagi bir juft gantel va bosh ustida biroz joy kerak."
+        }
+      ]
+    },
+    "similar": [
+      "zhim-ganteley-sidya",
+      "armeyskiy-zhim-shtangi-stoya",
+      "zhim-arnolda"
+    ]
+  }
+]

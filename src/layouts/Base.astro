@@ -80,7 +80,8 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           <a href="/ru/afisha/" class:list={[{ on: path.startsWith('/ru/afisha') }]}>{s.nav.afisha}</a>
           <a href={href(lang, 'zhurnal')} class:list={[{ on: active('zhurnal') }]}>{s.nav.mag}</a>
           <a href={href(lang, 'kaloriya')} class:list={[{ on: active('kaloriya') }]}>{s.nav.kcal}</a>
-          {lang !== 'ru' && <a href={href(lang, 'kalkulyator', 'kalorii')} class:list={[{ on: active('kalkulyator') }]}>{s.nav.calc}</a>}
+          <a href={href(lang, 'uprazhneniya')} class:list={[{ on: active('uprazhneniya') || active('uprazhnenie') }]}>{lang === 'ru' ? 'Упражнения' : 'Mashqlar'}</a>
+          {lang !== 'ru' && <a href={href(lang, 'kalkulyator')} class:list={[{ on: active('kalkulyator') }]}>{s.nav.calc}</a>}
           {lang === 'ru' ? <a href="/ru/sport/" class:list={[{ on: path.startsWith('/ru/sport') || path.startsWith('/ru/mesto') || active('zallar') || active('zal') }]}>Спорт</a> : <a href={href(lang, 'zallar')} class:list={[{ on: active('zallar') || active('zal') }]}>{s.nav.gyms}</a>}
           {lang === 'ru' && <a href="/ru/lyudi/" class:list={[{ on: path.startsWith('/ru/lyudi') }]}>Люди</a>}
         </nav>
@@ -100,7 +101,8 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
         <ul class="foot-links">
           <li><a href={href(lang, 'zhurnal')}>{s.nav.mag}</a></li>
           <li><a href={href(lang, 'kaloriya')}>{s.nav.kcal}</a></li>
-          <li><a href={href(lang, 'kalkulyator', 'kalorii')}>{s.nav.calc}</a></li>
+          <li><a href={href(lang, 'kalkulyator')}>{lang === 'ru' ? 'Калькуляторы' : 'Kalkulyatorlar'}</a></li>
+          <li><a href={href(lang, 'uprazhneniya')}>{lang === 'ru' ? 'Упражнения' : 'Mashqlar'}</a></li>
           <li><a href={href(lang, 'zallar')}>{s.nav.gyms}</a></li>
         </ul>
         <ul class="foot-links">

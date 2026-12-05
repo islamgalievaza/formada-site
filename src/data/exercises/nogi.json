@@ -1,0 +1,1320 @@
+[
+  {
+    "slug": "prisedaniya-so-shtangoy-na-spine",
+    "group": "nogi",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Приседания со штангой на спине",
+      "title": "Приседания со штангой: техника, ошибки, какие мышцы работают",
+      "desc": "Как правильно приседать со штангой на спине: постановка ног, глубина, положение спины, частые ошибки и схема подходов для новичков и опытных.",
+      "intro": "Приседания со штангой на спине — базовое упражнение для ног и ягодиц. Работает сразу много мышц, поэтому оно хорошо развивает силу и объём ног. Технику лучше освоить с пустым грифом или под присмотром тренера.",
+      "main": ["Квадрицепс", "Ягодичные мышцы"],
+      "extra": ["Приводящие мышцы бедра", "Бицепс бедра", "Разгибатели спины", "Мышцы кора"],
+      "steps": [
+        "Выставьте штангу в стойке чуть ниже уровня плеч. Поднырните под гриф и положите его на верх трапеций, не на шею.",
+        "Возьмитесь за гриф чуть шире плеч, сведите лопатки. Снимите штангу и сделайте 1–2 шага назад.",
+        "Поставьте стопы на ширине плеч или чуть шире, носки немного разверните наружу.",
+        "Вдохните, напрягите живот и начните движение одновременно тазом назад и коленями в стороны носков.",
+        "Опускайтесь, пока бёдра не станут параллельны полу или чуть ниже, если спина остаётся ровной.",
+        "Выпрямитесь, давя всей стопой в пол. Выдох — в верхней точке или на подъёме.",
+        "После подхода шагните вперёд и поставьте штангу на крюки обеими сторонами одновременно."
+      ],
+      "mistakes": [
+        "Колени заваливаются внутрь. Это нагружает связки колена — держите колени в направлении носков.",
+        "Пятки отрываются от пола. Вес уходит на носки, теряется баланс и нагрузка на колени растёт.",
+        "Спина округляется внизу. Это главный риск для поясницы — уменьшите глубину или вес.",
+        "Гриф лежит на шее. Больно и опасно для шейного отдела — кладите его на трапеции.",
+        "Слишком большой вес без страховки. Ставьте ограничители в стойке или работайте с напарником."
+      ],
+      "tips": [
+        "Начните с пустого грифа и добавляйте вес, только когда техника одинаковая во всех повторениях.",
+        "Смотрите прямо или чуть вниз, не задирайте голову.",
+        "Если не хватает подвижности голеностопа, подложите под пятки тонкие блины или используйте штангетки.",
+        "Разминайтесь: 1–2 лёгких подхода перед рабочим весом."
+      ],
+      "sets": "3–4 подхода по 6–10 повторений",
+      "women": "Девушкам упражнение подходит так же, как мужчинам. Для акцента на ягодицы ставьте стопы чуть шире и садитесь глубже, сохраняя ровную спину.",
+      "variants": [
+        {"name": "Фронтальные приседания", "note": "Штанга на передних дельтах, корпус вертикальнее, больше нагрузки на квадрицепс."},
+        {"name": "Гоблет-приседания", "note": "Гантель у груди — проще освоить технику, подходит новичкам."},
+        {"name": "Приседания в тренажёре Смита", "note": "Гриф идёт по направляющим, меньше работы на баланс."}
+      ],
+      "faq": [
+        {"q": "Насколько глубоко нужно приседать со штангой?", "a": "Обычно до параллели бёдер с полом или чуть ниже. Главное условие — спина остаётся ровной, а пятки на полу."},
+        {"q": "Вредны ли приседания для коленей?", "a": "При правильной технике и разумном весе — нет. Риск появляется, когда колени заваливаются внутрь или вес слишком большой. Если колени уже болят, сначала покажитесь врачу."},
+        {"q": "Можно ли приседать со штангой каждый день?", "a": "Не нужно. Ногам нужно время на восстановление, обычно хватает 1–2 тренировок ног в неделю."}
+      ]
+    },
+    "uz": {
+      "name": "Yelkada shtanga bilan oʻtirib-turish",
+      "title": "Shtanga bilan oʻtirib-turish: texnika, xatolar, mushaklar",
+      "desc": "Yelkada shtanga bilan oʻtirib-turishni qanday toʻgʻri bajarish: oyoq holati, chuqurlik, belni tutish, koʻp uchraydigan xatolar va yondashuvlar sxemasi.",
+      "intro": "Yelkada shtanga bilan oʻtirib-turish — oyoq va dumba uchun asosiy mashq. Bir vaqtda koʻp mushak ishlaydi, shuning uchun oyoq kuchi va hajmini yaxshi oshiradi. Texnikani boʻsh grif bilan yoki trener nazoratida oʻrgangan maʼqul.",
+      "main": ["Kvadritseps (sonning old mushagi)", "Dumba mushaklari"],
+      "extra": ["Sonning ichki mushaklari", "Sonning orqa mushagi", "Bel mushaklari", "Kor mushaklari"],
+      "steps": [
+        "Shtangani stoykaga yelka balandligidan biroz pastroq qoʻying. Grif ostiga kirib, uni trapetsiyaning yuqorisiga qoʻying, boʻyinga emas.",
+        "Grifni yelkadan biroz kengroq ushlang, kuraklarni birlashtiring. Shtangani olib, 1–2 qadam orqaga chiqing.",
+        "Oyoqlarni yelka kengligida yoki biroz kengroq qoʻying, oyoq uchlarini sal tashqariga buring.",
+        "Nafas oling, qorinni taranglang va bir vaqtda tosni orqaga, tizzalarni oyoq uchlari tomonga yoʻnaltirib tusha boshlang.",
+        "Son pol bilan parallel boʻlguncha yoki bel tekis qolsa, biroz pastroq tushing.",
+        "Butun oyoq kafti bilan polni itarib, tik turing. Nafas chiqarish — yuqorida yoki koʻtarilayotganda.",
+        "Yondashuvdan soʻng oldinga qadam tashlang va shtangani ikki tomonidan bir vaqtda ilgaklarga qoʻying."
+      ],
+      "mistakes": [
+        "Tizzalar ichkariga qayriladi. Bu tizza boylamlariga zoʻr beradi — tizzalarni oyoq uchlari yoʻnalishida tuting.",
+        "Tovonlar poldan uziladi. Ogʻirlik oyoq uchiga oʻtadi, muvozanat yoʻqoladi, tizzaga yuk ortadi.",
+        "Pastda bel bukiladi. Bu bel uchun asosiy xavf — chuqurlikni yoki vaznni kamaytiring.",
+        "Grif boʻyinda turadi. Ogʻriqli va boʻyin uchun xavfli — uni trapetsiyaga qoʻying.",
+        "Sugʻurtasiz juda katta vazn. Stoykadagi cheklagichlarni qoʻying yoki sherik bilan ishlang."
+      ],
+      "tips": [
+        "Boʻsh grifdan boshlang va texnika barcha takrorlarda bir xil boʻlgandagina vazn qoʻshing.",
+        "Toʻgʻriga yoki biroz pastga qarang, boshni orqaga tashlamang.",
+        "Toʻpiq harakatchanligi yetmasa, tovon ostiga yupqa disklar qoʻying yoki shtangetkalardan foydalaning.",
+        "Ishchi vazndan oldin 1–2 ta yengil yondashuv bilan qizib oling."
+      ],
+      "sets": "3–4 yondashuv, har birida 6–10 takror",
+      "women": "Qizlar uchun ham xuddi shunday mos. Dumbaga koʻproq yuk berish uchun oyoqlarni biroz kengroq qoʻying va belni tekis tutgan holda chuqurroq tushing.",
+      "variants": [
+        {"name": "Frontal oʻtirib-turish", "note": "Shtanga oldingi deltalarda, gavda tikroq, kvadritsepsga yuk koʻproq."},
+        {"name": "Goblet oʻtirib-turish", "note": "Gantel koʻkrak oldida — texnikani oʻrganish oson, yangi boshlovchilarga mos."},
+        {"name": "Smit trenajyorida oʻtirib-turish", "note": "Grif yoʻnaltiruvchilar boʻylab yuradi, muvozanatga kamroq kuch ketadi."}
+      ],
+      "faq": [
+        {"q": "Shtanga bilan qanchalik chuqur oʻtirish kerak?", "a": "Odatda son pol bilan parallel boʻlguncha yoki biroz pastroq. Asosiy shart — bel tekis, tovonlar polda qolishi."},
+        {"q": "Oʻtirib-turish tizzaga zararlimi?", "a": "Toʻgʻri texnika va meʼyoriy vazn bilan — yoʻq. Xavf tizzalar ichkariga qayrilganda yoki vazn juda katta boʻlganda paydo boʻladi. Tizza allaqachon ogʻrisa, avval shifokorga uchrashing."},
+        {"q": "Har kuni shtanga bilan oʻtirib-turish mumkinmi?", "a": "Shart emas. Oyoqlarga tiklanish uchun vaqt kerak, odatda haftasiga 1–2 ta oyoq mashgʻuloti yetarli."}
+      ]
+    },
+    "similar": ["frontalnye-prisedaniya", "goblet-prisedaniya-s-gantelyu", "zhim-nogami-v-trenazhere"]
+  },
+  {
+    "slug": "frontalnye-prisedaniya",
+    "group": "nogi",
+    "equipment": "shtanga",
+    "level": 3,
+    "home": false,
+    "ru": {
+      "name": "Фронтальные приседания",
+      "title": "Фронтальные приседания со штангой: техника и ошибки",
+      "desc": "Как делать фронтальные приседания со штангой на груди: хват, положение локтей, глубина, частые ошибки и чем они отличаются от обычных приседаний.",
+      "intro": "Во фронтальных приседаниях штанга лежит спереди на плечах. Корпус остаётся более вертикальным, поэтому сильнее работает передняя поверхность бедра, а поясница нагружается меньше. Упражнение требует хорошей подвижности запястий и плеч.",
+      "main": ["Квадрицепс"],
+      "extra": ["Ягодичные мышцы", "Приводящие мышцы бедра", "Мышцы кора", "Верх спины"],
+      "steps": [
+        "Выставьте штангу в стойке на уровне чуть ниже плеч. Подойдите к грифу вплотную.",
+        "Положите гриф на передние дельты, ближе к шее. Пальцы держат гриф снизу, локти подняты вперёд и вверх.",
+        "Снимите штангу, отойдите на шаг назад. Стопы на ширине плеч, носки слегка наружу.",
+        "Вдохните, напрягите живот и опускайтесь вниз, держа локти высоко и корпус вертикально.",
+        "Опуститесь до параллели бёдер с полом или ниже, если спина ровная.",
+        "Поднимитесь, давя всей стопой в пол и продолжая тянуть локти вверх."
+      ],
+      "mistakes": [
+        "Локти падают вниз. Штанга начинает скатываться с плеч, спина округляется.",
+        "Гриф держат в кулаках с силой. Штанга должна лежать на плечах, пальцы только фиксируют её.",
+        "Корпус сильно наклоняется вперёд. Это уже не фронтальный присед, растёт нагрузка на поясницу.",
+        "Колени уходят внутрь. Держите их по направлению носков."
+      ],
+      "tips": [
+        "Если не хватает гибкости запястий, держите гриф двумя-тремя пальцами или используйте скрёстный хват.",
+        "Начинайте с меньшего веса, чем в обычных приседаниях.",
+        "Штангетки или блины под пятками помогают держать корпус ровнее."
+      ],
+      "sets": "3–4 подхода по 5–8 повторений",
+      "women": "Подходит девушкам, но начинать стоит с пустого грифа или гоблет-приседаний, чтобы привыкнуть к вертикальному корпусу.",
+      "variants": [
+        {"name": "Гоблет-приседания", "note": "Похожее положение корпуса, но с гантелью — проще и безопаснее для новичков."},
+        {"name": "Фронтальные приседания в Смите", "note": "Гриф на направляющих, меньше нужно держать баланс."}
+      ],
+      "faq": [
+        {"q": "Чем фронтальные приседания лучше обычных?", "a": "Не лучше, а по-другому: больше нагрузка на квадрицепс и меньше на поясницу. Вес при этом обычно меньше."},
+        {"q": "Почему болят запястья во фронтальном приседе?", "a": "Обычно не хватает гибкости запястий и плеч. Попробуйте держать гриф меньшим числом пальцев или скрёстным хватом."}
+      ]
+    },
+    "uz": {
+      "name": "Frontal oʻtirib-turish",
+      "title": "Frontal oʻtirib-turish shtanga bilan: texnika va xatolar",
+      "desc": "Koʻkrakda shtanga bilan frontal oʻtirib-turishni qanday bajarish: ushlash, tirsaklar holati, chuqurlik, xatolar va oddiy oʻtirib-turishdan farqi.",
+      "intro": "Frontal oʻtirib-turishda shtanga old tomondan yelkalarda yotadi. Gavda tikroq turadi, shuning uchun sonning old qismi kuchliroq ishlaydi, belga yuk kamroq tushadi. Mashq bilak va yelkalarning yaxshi harakatchanligini talab qiladi.",
+      "main": ["Kvadritseps (sonning old mushagi)"],
+      "extra": ["Dumba mushaklari", "Sonning ichki mushaklari", "Kor mushaklari", "Yuqori orqa"],
+      "steps": [
+        "Shtangani stoykaga yelkadan biroz pastroq qoʻying. Grifga yaqin keling.",
+        "Grifni oldingi deltalarga, boʻyinga yaqinroq qoʻying. Barmoqlar grifni pastdan tutadi, tirsaklar oldinga va yuqoriga koʻtarilgan.",
+        "Shtangani olib, bir qadam orqaga chiqing. Oyoqlar yelka kengligida, uchlari sal tashqariga.",
+        "Nafas oling, qorinni taranglang va tirsaklarni baland, gavdani tik tutib pastga tushing.",
+        "Son pol bilan parallel boʻlguncha yoki bel tekis boʻlsa, pastroq tushing.",
+        "Butun oyoq kafti bilan polni itarib, tirsaklarni yuqoriga tortishda davom etib koʻtariling."
+      ],
+      "mistakes": [
+        "Tirsaklar pastga tushadi. Shtanga yelkadan sirpana boshlaydi, bel bukiladi.",
+        "Grif mushtda kuch bilan ushlanadi. Shtanga yelkada yotishi kerak, barmoqlar faqat ushlab turadi.",
+        "Gavda oldinga kuchli egiladi. Bu endi frontal emas, belga yuk ortadi.",
+        "Tizzalar ichkariga ketadi. Ularni oyoq uchlari yoʻnalishida tuting."
+      ],
+      "tips": [
+        "Bilak egiluvchanligi yetmasa, grifni ikki-uch barmoq bilan ushlang yoki chalishtirilgan ushlashdan foydalaning.",
+        "Oddiy oʻtirib-turishdagidan kamroq vazndan boshlang.",
+        "Shtangetkalar yoki tovon ostidagi disklar gavdani tikroq tutishga yordam beradi."
+      ],
+      "sets": "3–4 yondashuv, har birida 5–8 takror",
+      "women": "Qizlarga mos, lekin tik gavdaga oʻrganish uchun boʻsh grif yoki goblet oʻtirib-turishdan boshlagan maʼqul.",
+      "variants": [
+        {"name": "Goblet oʻtirib-turish", "note": "Gavda holati oʻxshash, lekin gantel bilan — yangi boshlovchilar uchun oson va xavfsizroq."},
+        {"name": "Smitda frontal oʻtirib-turish", "note": "Grif yoʻnaltiruvchilarda, muvozanatni kamroq ushlash kerak."}
+      ],
+      "faq": [
+        {"q": "Frontal oʻtirib-turish oddiysidan yaxshiroqmi?", "a": "Yaxshiroq emas, boshqacha: kvadritsepsga koʻproq, belga kamroq yuk. Vazn odatda kamroq boʻladi."},
+        {"q": "Frontal oʻtirib-turishda nega bilak ogʻriydi?", "a": "Odatda bilak va yelka egiluvchanligi yetmaydi. Grifni kamroq barmoq bilan yoki chalishtirilgan ushlash bilan tutib koʻring."}
+      ]
+    },
+    "similar": ["prisedaniya-so-shtangoy-na-spine", "goblet-prisedaniya-s-gantelyu", "gakk-prisedaniya"]
+  },
+  {
+    "slug": "zhim-nogami-v-trenazhere",
+    "group": "nogi",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Жим ногами в тренажёре",
+      "title": "Жим ногами в тренажёре: техника, постановка ног, ошибки",
+      "desc": "Как правильно делать жим ногами в тренажёре: постановка стоп на платформе, амплитуда, положение поясницы, частые ошибки и схема подходов.",
+      "intro": "Жим ногами — упражнение в тренажёре, где вы выталкиваете платформу ногами. Спина опирается на спинку, поэтому нагрузить ноги проще, чем в приседаниях со штангой. Хороший вариант для новичков и для тех, кому нельзя большой осевой нагрузки.",
+      "main": ["Квадрицепс", "Ягодичные мышцы"],
+      "extra": ["Приводящие мышцы бедра", "Бицепс бедра"],
+      "steps": [
+        "Сядьте в тренажёр, плотно прижмите спину и таз к спинке.",
+        "Поставьте стопы на платформу на ширине плеч, по центру.",
+        "Выжмите платформу и снимите её со стопоров. Колени не выпрямляйте до конца.",
+        "На вдохе медленно опускайте платформу, сгибая колени примерно до прямого угла.",
+        "На выдохе выжмите платформу вверх, давя пятками и всей стопой.",
+        "После подхода верните стопоры на место и только потом опускайте платформу."
+      ],
+      "mistakes": [
+        "Таз отрывается от сиденья внизу. Поясница округляется и получает лишнюю нагрузку — уменьшите амплитуду.",
+        "Колени выпрямляются до щелчка. Нагрузка уходит в сустав — оставляйте их слегка согнутыми.",
+        "Колени сводятся внутрь при выжиме. Держите их в направлении носков.",
+        "Слишком большой вес с короткой амплитудой. Мышцы работают меньше, чем кажется."
+      ],
+      "tips": [
+        "Стопы выше на платформе — больше работают ягодицы и задняя поверхность бедра, ниже — квадрицепс.",
+        "Широкая постановка с носками наружу сильнее нагружает внутреннюю поверхность бедра.",
+        "Опускайте платформу медленно, 2–3 секунды."
+      ],
+      "sets": "3–4 подхода по 10–15 повторений",
+      "women": "Отличное упражнение для девушек и новичков. Для акцента на ягодицы ставьте стопы выше и шире.",
+      "variants": [
+        {"name": "Жим одной ногой", "note": "Помогает выровнять силу правой и левой ноги."},
+        {"name": "Гакк-приседания", "note": "Тоже тренажёр, но движение ближе к приседу."}
+      ],
+      "faq": [
+        {"q": "Что лучше: жим ногами или приседания?", "a": "Приседания сильнее нагружают корпус и баланс, жим ногами проще и безопаснее для спины. Хорошо сочетать оба."},
+        {"q": "Как ставить ноги в жиме ногами для ягодиц?", "a": "Выше и шире на платформе, носки слегка наружу, и опускаться достаточно глубоко, пока таз не отрывается."}
+      ]
+    },
+    "uz": {
+      "name": "Trenajyorda oyoq bilan itarish",
+      "title": "Trenajyorda oyoq bilan itarish: texnika, oyoq holati, xatolar",
+      "desc": "Trenajyorda oyoq bilan itarishni qanday toʻgʻri bajarish: platformada oyoq holati, amplituda, belni tutish, koʻp uchraydigan xatolar va yondashuvlar.",
+      "intro": "Oyoq bilan itarish — trenajyorda platformani oyoq bilan itaradigan mashq. Orqa suyanchiqqa tiraladi, shuning uchun oyoqqa yuk berish shtanga bilan oʻtirib-turishdan osonroq. Yangi boshlovchilar va umurtqaga katta yuk mumkin boʻlmaganlar uchun yaxshi variant.",
+      "main": ["Kvadritseps (sonning old mushagi)", "Dumba mushaklari"],
+      "extra": ["Sonning ichki mushaklari", "Sonning orqa mushagi"],
+      "steps": [
+        "Trenajyorga oʻtiring, orqa va tosni suyanchiqqa mahkam tiring.",
+        "Oyoqlarni platformaga yelka kengligida, oʻrtaga qoʻying.",
+        "Platformani itarib, toʻxtatgichlardan chiqaring. Tizzalarni oxirigacha toʻgʻrilamang.",
+        "Nafas olib, tizzalarni taxminan toʻgʻri burchakkacha bukib, platformani sekin tushiring.",
+        "Nafas chiqarib, tovon va butun oyoq kafti bilan platformani yuqoriga itaring.",
+        "Yondashuvdan soʻng toʻxtatgichlarni joyiga qaytaring, keyingina platformani tushiring."
+      ],
+      "mistakes": [
+        "Pastda tos oʻrindiqdan uziladi. Bel bukiladi va ortiqcha yuk oladi — amplitudani kamaytiring.",
+        "Tizzalar oxirigacha qulflanadi. Yuk boʻgʻimga oʻtadi — ularni sal bukik qoldiring.",
+        "Itarishda tizzalar ichkariga yaqinlashadi. Ularni oyoq uchlari yoʻnalishida tuting.",
+        "Qisqa amplituda bilan juda katta vazn. Mushaklar tuyulganidan kamroq ishlaydi."
+      ],
+      "tips": [
+        "Oyoqlar platformada yuqoriroq — dumba va son orqasi koʻproq ishlaydi, pastroq — kvadritseps.",
+        "Keng qoʻyish va uchlarni tashqariga burish sonning ichki qismiga koʻproq yuk beradi.",
+        "Platformani sekin, 2–3 soniyada tushiring."
+      ],
+      "sets": "3–4 yondashuv, har birida 10–15 takror",
+      "women": "Qizlar va yangi boshlovchilar uchun ajoyib mashq. Dumbaga urgʻu berish uchun oyoqlarni yuqoriroq va kengroq qoʻying.",
+      "variants": [
+        {"name": "Bitta oyoq bilan itarish", "note": "Oʻng va chap oyoq kuchini tenglashtirishga yordam beradi."},
+        {"name": "Gakk oʻtirib-turish", "note": "Bu ham trenajyor, lekin harakat oʻtirib-turishga yaqinroq."}
+      ],
+      "faq": [
+        {"q": "Qaysi yaxshi: oyoq bilan itarishmi yoki oʻtirib-turishmi?", "a": "Oʻtirib-turish gavda va muvozanatga koʻproq yuk beradi, oyoq bilan itarish oddiyroq va bel uchun xavfsizroq. Ikkalasini birga qilgan yaxshi."},
+        {"q": "Dumba uchun oyoqni qanday qoʻyish kerak?", "a": "Platformada yuqoriroq va kengroq, uchlar sal tashqariga, tos uzilmaguncha yetarlicha chuqur tushish."}
+      ]
+    },
+    "similar": ["gakk-prisedaniya", "razgibanie-nog-v-trenazhere", "prisedaniya-so-shtangoy-na-spine"]
+  },
+  {
+    "slug": "gakk-prisedaniya",
+    "group": "nogi",
+    "equipment": "trenazher",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Гакк-приседания",
+      "title": "Гакк-приседания в тренажёре: техника и частые ошибки",
+      "desc": "Как правильно делать гакк-приседания в тренажёре: постановка стоп, глубина, положение спины и коленей, частые ошибки и подходящая схема подходов.",
+      "intro": "Гакк-приседания выполняются в специальном тренажёре: вы стоите на наклонной платформе, спина опирается на подвижную каретку. Движение похоже на присед, но тренажёр держит траекторию. Упражнение хорошо нагружает квадрицепс.",
+      "main": ["Квадрицепс"],
+      "extra": ["Ягодичные мышцы", "Приводящие мышцы бедра"],
+      "steps": [
+        "Встаньте в тренажёр, прижмите спину к спинке, плечи упираются в валики.",
+        "Поставьте стопы на платформу на ширине плеч, чуть впереди корпуса.",
+        "Выпрямите ноги и снимите каретку со стопоров.",
+        "На вдохе опускайтесь, сгибая колени, пока бёдра не станут параллельны платформе или чуть ниже.",
+        "На выдохе поднимитесь, давя всей стопой, не выпрямляя колени до упора.",
+        "После подхода закройте стопоры."
+      ],
+      "mistakes": [
+        "Таз отрывается от спинки внизу. Поясница округляется — не опускайтесь так глубоко.",
+        "Пятки отрываются от платформы. Поставьте стопы чуть выше.",
+        "Колени сводятся внутрь. Держите их над носками.",
+        "Резкий отскок внизу. Нагружает колени — опускайтесь подконтрольно."
+      ],
+      "tips": [
+        "Стопы ниже и ближе — больше нагрузка на квадрицепс, выше — на ягодицы.",
+        "Опускайтесь медленно, 2–3 секунды.",
+        "Начните с пустого тренажёра, чтобы почувствовать траекторию."
+      ],
+      "sets": "3–4 подхода по 8–12 повторений",
+      "women": "Подходит девушкам. Для ягодиц ставьте стопы выше на платформе и опускайтесь глубже, не отрывая таз.",
+      "variants": [
+        {"name": "Обратные гакк-приседания", "note": "Лицом к тренажёру, больше нагрузки на ягодицы."},
+        {"name": "Жим ногами", "note": "Похожая нагрузка, но сидя."}
+      ],
+      "faq": [
+        {"q": "Гакк-приседания вредны для коленей?", "a": "При подконтрольном темпе и правильной постановке стоп — нет. Если колени болят, уменьшите глубину и вес."},
+        {"q": "Можно ли заменить гакк-приседания приседаниями со штангой?", "a": "Да, но в приседаниях со штангой больше работы на баланс и корпус. Гакк проще и стабильнее."}
+      ]
+    },
+    "uz": {
+      "name": "Gakk oʻtirib-turish",
+      "title": "Trenajyorda gakk oʻtirib-turish: texnika va xatolar",
+      "desc": "Trenajyorda gakk oʻtirib-turishni qanday toʻgʻri bajarish: oyoq holati, chuqurlik, bel va tizzalar holati, koʻp uchraydigan xatolar va yondashuvlar.",
+      "intro": "Gakk oʻtirib-turish maxsus trenajyorda bajariladi: qiya platformada turasiz, orqa harakatlanuvchi karetkaga tiraladi. Harakat oʻtirib-turishga oʻxshaydi, lekin trayektoriyani trenajyor ushlab turadi. Mashq kvadritsepsga yaxshi yuk beradi.",
+      "main": ["Kvadritseps (sonning old mushagi)"],
+      "extra": ["Dumba mushaklari", "Sonning ichki mushaklari"],
+      "steps": [
+        "Trenajyorga kiring, orqani suyanchiqqa tiring, yelkalar yostiqchalarga tiraladi.",
+        "Oyoqlarni platformaga yelka kengligida, gavdadan biroz oldinroq qoʻying.",
+        "Oyoqlarni toʻgʻrilab, karetkani toʻxtatgichlardan chiqaring.",
+        "Nafas olib, son platformaga parallel boʻlguncha yoki biroz pastroq tushing.",
+        "Nafas chiqarib, butun oyoq kafti bilan itarib koʻtariling, tizzalarni oxirigacha toʻgʻrilamang.",
+        "Yondashuvdan soʻng toʻxtatgichlarni yoping."
+      ],
+      "mistakes": [
+        "Pastda tos suyanchiqdan uziladi. Bel bukiladi — bunchalik chuqur tushmang.",
+        "Tovonlar platformadan uziladi. Oyoqlarni biroz yuqoriroq qoʻying.",
+        "Tizzalar ichkariga yaqinlashadi. Ularni oyoq uchlari ustida tuting.",
+        "Pastda keskin sakrash. Tizzaga yuk beradi — nazorat bilan tushing."
+      ],
+      "tips": [
+        "Oyoqlar pastroq va yaqinroq — kvadritsepsga koʻproq yuk, yuqoriroq — dumbaga.",
+        "Sekin, 2–3 soniyada tushing.",
+        "Trayektoriyani his qilish uchun boʻsh trenajyordan boshlang."
+      ],
+      "sets": "3–4 yondashuv, har birida 8–12 takror",
+      "women": "Qizlarga mos. Dumba uchun oyoqlarni platformada yuqoriroq qoʻying va tosni uzmagan holda chuqurroq tushing.",
+      "variants": [
+        {"name": "Teskari gakk oʻtirib-turish", "note": "Trenajyorga yuzlanib, dumbaga koʻproq yuk."},
+        {"name": "Oyoq bilan itarish", "note": "Yuk oʻxshash, lekin oʻtirgan holda."}
+      ],
+      "faq": [
+        {"q": "Gakk oʻtirib-turish tizzaga zararlimi?", "a": "Nazoratli surʼat va toʻgʻri oyoq holati bilan — yoʻq. Tizza ogʻrisa, chuqurlik va vaznni kamaytiring."},
+        {"q": "Gakkni shtanga bilan oʻtirib-turishga almashtirsa boʻladimi?", "a": "Ha, lekin shtanga bilan muvozanat va gavdaga koʻproq ish tushadi. Gakk oddiyroq va barqarorroq."}
+      ]
+    },
+    "similar": ["zhim-nogami-v-trenazhere", "prisedaniya-so-shtangoy-na-spine", "frontalnye-prisedaniya"]
+  },
+  {
+    "slug": "vypady-s-gantelyami",
+    "group": "nogi",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Выпады с гантелями",
+      "title": "Выпады с гантелями: техника, ошибки, какие мышцы работают",
+      "desc": "Как правильно делать выпады с гантелями: длина шага, положение колена и корпуса, частые ошибки, схема подходов и как сделать выпады дома.",
+      "intro": "Выпады с гантелями — упражнение, где вы делаете широкий шаг вперёд и опускаетесь на одно колено. Каждая нога работает отдельно, поэтому выпады тренируют силу, баланс и хорошо нагружают ягодицы. Можно делать и в зале, и дома.",
+      "main": ["Квадрицепс", "Ягодичные мышцы"],
+      "extra": ["Приводящие мышцы бедра", "Бицепс бедра", "Мышцы кора"],
+      "steps": [
+        "Возьмите гантели в опущенные руки, встаньте прямо, стопы на ширине таза.",
+        "Сделайте широкий шаг вперёд одной ногой.",
+        "Опускайтесь вертикально вниз, пока заднее колено почти не коснётся пола.",
+        "Переднее колено смотрит в сторону носка, голень близка к вертикали.",
+        "Оттолкнитесь передней ногой и вернитесь в исходное положение.",
+        "Повторите на другую ногу."
+      ],
+      "mistakes": [
+        "Слишком короткий шаг. Колено сильно уходит вперёд за носок и нагружается.",
+        "Переднее колено заваливается внутрь. Держите его над стопой.",
+        "Корпус падает вперёд. Держите грудь раскрытой, спину ровной.",
+        "Стопы на одной линии, как на канате. Теряется равновесие — ставьте их на ширине таза."
+      ],
+      "tips": [
+        "Начните без гантелей, пока не держите баланс уверенно.",
+        "Небольшой наклон корпуса вперёд сильнее нагружает ягодицы.",
+        "Дома вместо гантелей подойдут бутылки с водой или рюкзак."
+      ],
+      "sets": "3 подхода по 10–12 повторений на каждую ногу",
+      "women": "Одно из лучших упражнений для ягодиц и ног у девушек. Начните с собственного веса, потом добавляйте лёгкие гантели.",
+      "variants": [
+        {"name": "Выпады назад", "note": "Шаг назад — меньше нагрузки на колено, проще держать баланс."},
+        {"name": "Болгарские сплит-приседания", "note": "Задняя нога на скамье, нагрузка на переднюю ногу больше."},
+        {"name": "Выпады в ходьбе", "note": "Шагаете вперёд выпадами без возврата, больше работы на выносливость."}
+      ],
+      "faq": [
+        {"q": "Какие мышцы работают в выпадах?", "a": "Главным образом квадрицепс и ягодичные мышцы, помогают задняя и внутренняя поверхность бедра и мышцы корпуса."},
+        {"q": "Почему болит колено при выпадах?", "a": "Чаще всего шаг слишком короткий или колено уходит внутрь. Попробуйте выпады назад. Если боль не проходит, обратитесь к врачу."}
+      ]
+    },
+    "uz": {
+      "name": "Gantellar bilan hamla (vypad)",
+      "title": "Gantellar bilan hamla (vypad): texnika, xatolar, mushaklar",
+      "desc": "Gantellar bilan hamlani qanday toʻgʻri bajarish: qadam uzunligi, tizza va gavda holati, koʻp uchraydigan xatolar, yondashuvlar va uyda qilish usuli.",
+      "intro": "Gantellar bilan hamla — keng qadam tashlab, bir tizzaga tushadigan mashq. Har bir oyoq alohida ishlaydi, shuning uchun hamla kuch va muvozanatni rivojlantiradi, dumbaga yaxshi yuk beradi. Zalda ham, uyda ham qilish mumkin.",
+      "main": ["Kvadritseps (sonning old mushagi)", "Dumba mushaklari"],
+      "extra": ["Sonning ichki mushaklari", "Sonning orqa mushagi", "Kor mushaklari"],
+      "steps": [
+        "Gantellarni tushirilgan qoʻllarda ushlang, tik turing, oyoqlar tos kengligida.",
+        "Bir oyoq bilan oldinga keng qadam tashlang.",
+        "Orqadagi tizza polga deyarli tekkuncha tik pastga tushing.",
+        "Oldingi tizza oyoq uchi tomonga qaraydi, boldir deyarli tik.",
+        "Oldingi oyoq bilan itarilib, boshlangʻich holatga qayting.",
+        "Boshqa oyoq bilan takrorlang."
+      ],
+      "mistakes": [
+        "Qadam juda qisqa. Tizza oyoq uchidan ancha oldinga chiqadi va zoʻriqadi.",
+        "Oldingi tizza ichkariga qayriladi. Uni oyoq kafti ustida tuting.",
+        "Gavda oldinga yiqiladi. Koʻkrakni ochiq, belni tekis tuting.",
+        "Oyoqlar arqondagidek bir chiziqda. Muvozanat yoʻqoladi — ularni tos kengligida qoʻying."
+      ],
+      "tips": [
+        "Muvozanatni ishonchli ushlamaguncha gantelsiz boshlang.",
+        "Gavdani sal oldinga egish dumbaga koʻproq yuk beradi.",
+        "Uyda gantel oʻrniga suvli butilkalar yoki ryukzak ishlatsa boʻladi."
+      ],
+      "sets": "3 yondashuv, har bir oyoqqa 10–12 takror",
+      "women": "Qizlar uchun dumba va oyoqqa eng yaxshi mashqlardan biri. Oʻz vazningiz bilan boshlang, keyin yengil gantel qoʻshing.",
+      "variants": [
+        {"name": "Orqaga hamla", "note": "Orqaga qadam — tizzaga yuk kamroq, muvozanatni ushlash osonroq."},
+        {"name": "Bolgarcha split oʻtirib-turish", "note": "Orqa oyoq skameykada, oldingi oyoqqa yuk koʻproq."},
+        {"name": "Yurib hamla qilish", "note": "Qaytmasdan hamla bilan oldinga yurasiz, chidamlilikka koʻproq ish."}
+      ],
+      "faq": [
+        {"q": "Hamlada qaysi mushaklar ishlaydi?", "a": "Asosan kvadritseps va dumba mushaklari, sonning orqa va ichki qismi hamda gavda mushaklari yordam beradi."},
+        {"q": "Hamlada nega tizza ogʻriydi?", "a": "Koʻpincha qadam juda qisqa yoki tizza ichkariga ketadi. Orqaga hamlani sinab koʻring. Ogʻriq oʻtmasa, shifokorga murojaat qiling."}
+      ]
+    },
+    "similar": ["vypady-nazad", "bolgarskie-split-prisedaniya", "zashagivaniya-na-platformu"]
+  },
+  {
+    "slug": "bolgarskie-split-prisedaniya",
+    "group": "nogi",
+    "equipment": "ganteli",
+    "level": 2,
+    "home": true,
+    "ru": {
+      "name": "Болгарские сплит-приседания",
+      "title": "Болгарские сплит-приседания: техника, ошибки, советы",
+      "desc": "Как делать болгарские сплит-приседания с гантелями: расстояние до скамьи, положение корпуса, глубина, частые ошибки и как сместить нагрузку на ягодицы.",
+      "intro": "Болгарские сплит-приседания — присед на одной ноге, когда задняя нога лежит на скамье. Почти весь вес приходится на переднюю ногу, поэтому даже с лёгкими гантелями нагрузка ощутимая. Упражнение хорошо работает на ягодицы и квадрицепс.",
+      "main": ["Квадрицепс", "Ягодичные мышцы"],
+      "extra": ["Приводящие мышцы бедра", "Бицепс бедра", "Мышцы кора"],
+      "steps": [
+        "Встаньте спиной к скамье на расстоянии примерно большого шага.",
+        "Положите подъём стопы задней ноги на скамью. Передняя стопа стоит уверенно.",
+        "Возьмите гантели в опущенные руки, держите корпус ровно.",
+        "Опускайтесь вниз, сгибая переднее колено, пока бедро не станет почти параллельно полу.",
+        "Оттолкнитесь передней ногой и поднимитесь вверх.",
+        "Сделайте все повторения на одну ногу, затем поменяйте ногу."
+      ],
+      "mistakes": [
+        "Передняя нога стоит слишком близко к скамье. Колено сильно уходит вперёд, пятка отрывается.",
+        "Переднее колено заваливается внутрь. Держите его над стопой.",
+        "Отталкивание задней ногой. Работать должна передняя нога, задняя только для опоры.",
+        "Сразу большой вес. Сначала освойте баланс без гантелей."
+      ],
+      "tips": [
+        "Наклон корпуса вперёд и шаг подлиннее — больше работают ягодицы. Корпус вертикально — больше квадрицепс.",
+        "Скамья должна быть примерно на уровне колена.",
+        "Дома вместо скамьи подойдёт диван или стул."
+      ],
+      "sets": "3 подхода по 8–12 повторений на каждую ногу",
+      "women": "Отлично подходит девушкам для ягодиц. Начните без веса, держась одной рукой за опору, если трудно держать баланс.",
+      "variants": [
+        {"name": "Выпады с гантелями", "note": "Обе стопы на полу — проще для новичков."},
+        {"name": "Сплит-приседания в Смите", "note": "Гриф на направляющих помогает с балансом."}
+      ],
+      "faq": [
+        {"q": "Почему болгарские приседания такие тяжёлые?", "a": "Почти весь вес держит одна нога, а ещё нужно сохранять баланс. Поэтому веса тут намного меньше, чем в обычных приседаниях."},
+        {"q": "Как сделать болгарские приседания на ягодицы?", "a": "Отставьте переднюю ногу чуть дальше от скамьи и немного наклоните корпус вперёд с ровной спиной."}
+      ]
+    },
+    "uz": {
+      "name": "Bolgarcha split oʻtirib-turish",
+      "title": "Bolgarcha split oʻtirib-turish: texnika, xatolar, maslahatlar",
+      "desc": "Gantellar bilan bolgarcha split oʻtirib-turishni qanday bajarish: skameykagacha masofa, gavda holati, chuqurlik, xatolar va dumbaga yukni qanday oʻtkazish.",
+      "intro": "Bolgarcha split oʻtirib-turish — orqa oyoq skameykada turgan holda bir oyoqda oʻtirib-turish. Deyarli butun vazn oldingi oyoqqa tushadi, shuning uchun yengil gantellar bilan ham yuk sezilarli. Mashq dumba va kvadritsepsga yaxshi ishlaydi.",
+      "main": ["Kvadritseps (sonning old mushagi)", "Dumba mushaklari"],
+      "extra": ["Sonning ichki mushaklari", "Sonning orqa mushagi", "Kor mushaklari"],
+      "steps": [
+        "Skameykaga orqa bilan, taxminan bir katta qadam masofada turing.",
+        "Orqa oyoq kaftining ustki qismini skameykaga qoʻying. Oldingi oyoq mustahkam turadi.",
+        "Gantellarni tushirilgan qoʻllarda ushlang, gavdani tekis tuting.",
+        "Oldingi tizzani bukib, son polga deyarli parallel boʻlguncha pastga tushing.",
+        "Oldingi oyoq bilan itarilib, yuqoriga koʻtariling.",
+        "Bir oyoqda barcha takrorlarni bajaring, keyin oyoqni almashtiring."
+      ],
+      "mistakes": [
+        "Oldingi oyoq skameykaga juda yaqin. Tizza ancha oldinga chiqadi, tovon uziladi.",
+        "Oldingi tizza ichkariga qayriladi. Uni oyoq kafti ustida tuting.",
+        "Orqa oyoq bilan itarilish. Oldingi oyoq ishlashi kerak, orqasi faqat tayanch.",
+        "Darrov katta vazn. Avval gantelsiz muvozanatni oʻrganing."
+      ],
+      "tips": [
+        "Gavdani oldinga egish va uzunroq qadam — dumba koʻproq ishlaydi. Gavda tik — kvadritseps koʻproq.",
+        "Skameyka taxminan tizza balandligida boʻlsin.",
+        "Uyda skameyka oʻrniga divan yoki stul mos keladi."
+      ],
+      "sets": "3 yondashuv, har bir oyoqqa 8–12 takror",
+      "women": "Qizlar uchun dumbaga juda mos. Muvozanat qiyin boʻlsa, vaznsiz va bir qoʻl bilan tayanchni ushlab boshlang.",
+      "variants": [
+        {"name": "Gantellar bilan hamla", "note": "Ikkala oyoq polda — yangi boshlovchilar uchun oson."},
+        {"name": "Smitda split oʻtirib-turish", "note": "Yoʻnaltiruvchilardagi grif muvozanatga yordam beradi."}
+      ],
+      "faq": [
+        {"q": "Bolgarcha oʻtirib-turish nega bunchalik ogʻir?", "a": "Deyarli butun vaznni bitta oyoq koʻtaradi, yana muvozanatni ham ushlash kerak. Shuning uchun bu yerda vazn oddiy oʻtirib-turishdagidan ancha kam."},
+        {"q": "Bolgarcha oʻtirib-turishni dumbaga qanday qilish kerak?", "a": "Oldingi oyoqni skameykadan biroz uzoqroq qoʻying va belni tekis tutib, gavdani sal oldinga egin."}
+      ]
+    },
+    "similar": ["vypady-s-gantelyami", "vypady-nazad", "zashagivaniya-na-platformu"]
+  },
+  {
+    "slug": "razgibanie-nog-v-trenazhere",
+    "group": "nogi",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Разгибание ног в тренажёре",
+      "title": "Разгибание ног в тренажёре: техника и ошибки",
+      "desc": "Как правильно делать разгибание ног в тренажёре сидя: настройка сиденья и валика, темп, частые ошибки, схема подходов и кому стоит быть осторожнее.",
+      "intro": "Разгибание ног — изолирующее упражнение на переднюю поверхность бедра. Вы сидите в тренажёре и выпрямляете ноги, поднимая валик. Его обычно делают после базовых упражнений, чтобы добить квадрицепс.",
+      "main": ["Квадрицепс"],
+      "extra": [],
+      "steps": [
+        "Настройте спинку так, чтобы колени были на краю сиденья, а ось тренажёра — напротив коленей.",
+        "Валик должен лежать на нижней части голени, над стопой.",
+        "Сядьте ровно, возьмитесь за ручки по бокам сиденья.",
+        "На выдохе выпрямите ноги, поднимая валик вверх.",
+        "Задержитесь на секунду, напрягая переднюю поверхность бедра.",
+        "На вдохе медленно опустите вес, не бросая его."
+      ],
+      "mistakes": [
+        "Рывки и раскачка. Нагрузка уходит с мышцы в колено — работайте плавно.",
+        "Валик стоит слишком высоко на голени. Неудобно и меньше нагрузка на мышцу.",
+        "Таз отрывается от сиденья. Значит, вес слишком большой.",
+        "Слишком большой вес при проблемных коленях. Упражнение нагружает коленный сустав."
+      ],
+      "tips": [
+        "Используйте лёгкий или средний вес и много повторений.",
+        "Опускайте вес 2–3 секунды.",
+        "Если колени болят, уменьшите амплитуду или замените упражнение и посоветуйтесь с врачом."
+      ],
+      "sets": "3 подхода по 12–15 повторений",
+      "women": "Подходит девушкам и новичкам как дополнение к приседаниям или жиму ногами. Достаточно лёгкого веса.",
+      "variants": [
+        {"name": "Разгибание одной ногой", "note": "Помогает выровнять силу правой и левой ноги."},
+        {"name": "Разгибание с резинкой", "note": "Можно делать дома сидя на стуле."}
+      ],
+      "faq": [
+        {"q": "Вредно ли разгибание ног для коленей?", "a": "Для здоровых коленей при умеренном весе и плавном темпе — нет. При болях в колене лучше выбрать другое упражнение и проконсультироваться с врачом."},
+        {"q": "Можно ли накачать ноги одним разгибанием?", "a": "Нет, это вспомогательное упражнение. Основу дают приседания, жим ногами и выпады."}
+      ]
+    },
+    "uz": {
+      "name": "Trenajyorda oyoqni yozish",
+      "title": "Trenajyorda oyoqni yozish: texnika va xatolar",
+      "desc": "Trenajyorda oʻtirib oyoqni yozishni qanday toʻgʻri bajarish: oʻrindiq va valikni sozlash, surʼat, xatolar va kimlar ehtiyot boʻlishi kerak.",
+      "intro": "Oyoqni yozish — sonning old qismi uchun izolyatsiya mashqi. Trenajyorda oʻtirib, valikni koʻtargan holda oyoqlarni toʻgʻrilaysiz. Odatda asosiy mashqlardan keyin kvadritsepsni yakunlash uchun qilinadi.",
+      "main": ["Kvadritseps (sonning old mushagi)"],
+      "extra": [],
+      "steps": [
+        "Suyanchiqni tizzalar oʻrindiq chetida, trenajyor oʻqi tizzalar roʻparasida boʻladigan qilib sozlang.",
+        "Valik boldirning pastki qismida, oyoq kafti ustida yotsin.",
+        "Tekis oʻtiring, oʻrindiq yonidagi tutqichlarni ushlang.",
+        "Nafas chiqarib, valikni koʻtarib oyoqlarni toʻgʻrilang.",
+        "Bir soniya ushlab, sonning old qismini taranglang.",
+        "Nafas olib, vaznni tashlamasdan sekin tushiring."
+      ],
+      "mistakes": [
+        "Silkinish va tebranish. Yuk mushakdan tizzaga oʻtadi — ravon ishlang.",
+        "Valik boldirda juda baland turibdi. Noqulay va mushakka yuk kamroq.",
+        "Tos oʻrindiqdan uziladi. Demak, vazn juda katta.",
+        "Tizza muammolari bor boʻlsa, katta vazn. Mashq tizza boʻgʻimiga yuk beradi."
+      ],
+      "tips": [
+        "Yengil yoki oʻrtacha vazn va koʻp takror ishlating.",
+        "Vaznni 2–3 soniyada tushiring.",
+        "Tizza ogʻrisa, amplitudani kamaytiring yoki mashqni almashtiring va shifokor bilan maslahatlashing."
+      ],
+      "sets": "3 yondashuv, har birida 12–15 takror",
+      "women": "Qizlar va yangi boshlovchilar uchun oʻtirib-turish yoki oyoq bilan itarishga qoʻshimcha sifatida mos. Yengil vazn yetarli.",
+      "variants": [
+        {"name": "Bitta oyoqni yozish", "note": "Oʻng va chap oyoq kuchini tenglashtirishga yordam beradi."},
+        {"name": "Rezinka bilan oyoqni yozish", "note": "Uyda stulda oʻtirib qilish mumkin."}
+      ],
+      "faq": [
+        {"q": "Oyoqni yozish tizzaga zararlimi?", "a": "Sogʻlom tizza uchun meʼyoriy vazn va ravon surʼat bilan — yoʻq. Tizza ogʻrisa, boshqa mashq tanlang va shifokor bilan maslahatlashing."},
+        {"q": "Faqat oyoqni yozish bilan oyoqni katta qilsa boʻladimi?", "a": "Yoʻq, bu yordamchi mashq. Asosni oʻtirib-turish, oyoq bilan itarish va hamlalar beradi."}
+      ]
+    },
+    "similar": ["sgibanie-nog-lezha-v-trenazhere", "zhim-nogami-v-trenazhere", "gakk-prisedaniya"]
+  },
+  {
+    "slug": "sgibanie-nog-lezha-v-trenazhere",
+    "group": "nogi",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Сгибание ног лёжа в тренажёре",
+      "title": "Сгибание ног лёжа в тренажёре: техника и ошибки",
+      "desc": "Как правильно делать сгибание ног лёжа в тренажёре: настройка валика, положение таза, темп, частые ошибки и схема подходов для задней поверхности бедра.",
+      "intro": "Сгибание ног лёжа — изолирующее упражнение на заднюю поверхность бедра. Вы лежите на животе и сгибаете ноги, подтягивая валик к ягодицам. Хорошо дополняет приседания, где задняя поверхность бедра работает мало.",
+      "main": ["Бицепс бедра"],
+      "extra": ["Икроножная мышца"],
+      "steps": [
+        "Лягте на тренажёр лицом вниз, колени чуть ниже края скамьи.",
+        "Валик должен лежать на нижней части голени, над пятками.",
+        "Возьмитесь за ручки, прижмите таз к скамье.",
+        "На выдохе согните ноги, подтягивая валик как можно ближе к ягодицам.",
+        "Задержитесь на секунду в верхней точке.",
+        "На вдохе медленно опустите вес, не выпрямляя колени рывком."
+      ],
+      "mistakes": [
+        "Таз поднимается со скамьи. Поясница прогибается и подключается вместо бедра — уменьшите вес.",
+        "Рывки и бросание веса вниз. Мышца работает меньше, колени нагружаются.",
+        "Неполная амплитуда. Подтягивайте валик максимально высоко, насколько позволяет вес."
+      ],
+      "tips": [
+        "Опускайте вес медленнее, чем поднимаете.",
+        "Носки на себя — сильнее помогает икроножная мышца; носки вытянуты — больше изоляции бедра.",
+        "Делайте после базовых упражнений на ноги."
+      ],
+      "sets": "3 подхода по 10–15 повторений",
+      "women": "Подходит девушкам для подтянутой задней поверхности бедра. Начните с небольшого веса и следите, чтобы таз не поднимался.",
+      "variants": [
+        {"name": "Сгибание ног сидя", "note": "Похожая нагрузка, удобнее для поясницы."},
+        {"name": "Румынская тяга", "note": "Базовое упражнение на заднюю поверхность бедра и ягодицы."}
+      ],
+      "faq": [
+        {"q": "Какие мышцы работают в сгибании ног лёжа?", "a": "Задняя поверхность бедра, помогает икроножная мышца."},
+        {"q": "Почему болит поясница в сгибании ног?", "a": "Обычно таз отрывается от скамьи и прогибается поясница. Снизьте вес и прижимайте таз."}
+      ]
+    },
+    "uz": {
+      "name": "Trenajyorda yotib oyoqni bukish",
+      "title": "Trenajyorda yotib oyoqni bukish: texnika va xatolar",
+      "desc": "Trenajyorda yotib oyoqni bukishni qanday toʻgʻri bajarish: valikni sozlash, tos holati, surʼat, koʻp uchraydigan xatolar va sonning orqasi uchun sxema.",
+      "intro": "Yotib oyoqni bukish — sonning orqa qismi uchun izolyatsiya mashqi. Qorin bilan yotib, valikni dumbaga tortib oyoqlarni bukasiz. Sonning orqasi kam ishlaydigan oʻtirib-turishni yaxshi toʻldiradi.",
+      "main": ["Sonning orqa mushagi"],
+      "extra": ["Boldir mushagi"],
+      "steps": [
+        "Trenajyorga yuz bilan pastga yoting, tizzalar skameyka chetidan sal pastda.",
+        "Valik boldirning pastki qismida, tovonlar ustida yotsin.",
+        "Tutqichlarni ushlang, tosni skameykaga bosing.",
+        "Nafas chiqarib, valikni dumbaga iloji boricha yaqin tortib oyoqlarni buking.",
+        "Yuqori nuqtada bir soniya ushlab turing.",
+        "Nafas olib, tizzalarni keskin toʻgʻrilamasdan vaznni sekin tushiring."
+      ],
+      "mistakes": [
+        "Tos skameykadan koʻtariladi. Bel egilib, son oʻrniga ishlaydi — vaznni kamaytiring.",
+        "Silkinish va vaznni pastga tashlash. Mushak kamroq ishlaydi, tizzalarga yuk tushadi.",
+        "Toʻliq boʻlmagan amplituda. Vazn imkon bergancha valikni baland torting."
+      ],
+      "tips": [
+        "Vaznni koʻtarishdan koʻra sekinroq tushiring.",
+        "Oyoq uchlari oʻzingizga — boldir koʻproq yordam beradi; uchlar choʻzilgan — son koʻproq izolyatsiya qilinadi.",
+        "Oyoq uchun asosiy mashqlardan keyin bajaring."
+      ],
+      "sets": "3 yondashuv, har birida 10–15 takror",
+      "women": "Qizlar uchun sonning orqasini taranglashga mos. Kichik vazndan boshlang va tos koʻtarilmasligini kuzating.",
+      "variants": [
+        {"name": "Oʻtirib oyoqni bukish", "note": "Yuk oʻxshash, bel uchun qulayroq."},
+        {"name": "Rumincha tortish", "note": "Sonning orqasi va dumba uchun asosiy mashq."}
+      ],
+      "faq": [
+        {"q": "Yotib oyoqni bukishda qaysi mushaklar ishlaydi?", "a": "Sonning orqa qismi, boldir mushagi yordam beradi."},
+        {"q": "Oyoqni bukishda nega bel ogʻriydi?", "a": "Odatda tos skameykadan uziladi va bel egiladi. Vaznni kamaytiring va tosni bosib turing."}
+      ]
+    },
+    "similar": ["rumynskaya-tyaga-so-shtangoy", "razgibanie-nog-v-trenazhere", "zhim-nogami-v-trenazhere"]
+  },
+  {
+    "slug": "rumynskaya-tyaga-so-shtangoy",
+    "group": "nogi",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Румынская тяга со штангой",
+      "title": "Румынская тяга со штангой: техника, ошибки, мышцы",
+      "desc": "Как правильно делать румынскую тягу со штангой: положение спины и коленей, глубина наклона, частые ошибки и почему она так нагружает ягодицы и бедро.",
+      "intro": "Румынская тяга — наклон со штангой на почти прямых ногах, когда движение идёт за счёт отведения таза назад. Это одно из главных упражнений на заднюю поверхность бедра и ягодицы. Требует ровной спины, иначе страдает поясница.",
+      "main": ["Бицепс бедра", "Ягодичные мышцы"],
+      "extra": ["Разгибатели спины", "Мышцы предплечья"],
+      "steps": [
+        "Возьмите штангу хватом сверху чуть шире бёдер, встаньте прямо. Стопы на ширине таза.",
+        "Слегка согните колени и зафиксируйте этот угол на весь подход.",
+        "Сведите лопатки, напрягите живот.",
+        "Отводите таз назад и наклоняйтесь, скользя штангой вдоль бёдер вниз.",
+        "Опускайтесь, пока не почувствуете сильное растяжение задней поверхности бедра, обычно до середины голени. Спина ровная.",
+        "Вернитесь вверх, подавая таз вперёд и напрягая ягодицы."
+      ],
+      "mistakes": [
+        "Круглая спина. Главная опасность для поясницы — опускайтесь только до тех пор, пока спина ровная.",
+        "Штанга отходит от ног. Растёт нагрузка на поясницу — держите гриф близко.",
+        "Приседание вместо наклона. Колени сильно сгибаются, и нагрузка уходит в квадрицепс.",
+        "Переразгибание в пояснице наверху. В верхней точке просто встаньте прямо."
+      ],
+      "tips": [
+        "Думайте не «наклониться», а «отвести таз назад к стене».",
+        "Начинайте с лёгкого веса, чтобы почувствовать растяжение задней поверхности бедра.",
+        "При проблемах со спиной сначала посоветуйтесь с врачом."
+      ],
+      "sets": "3–4 подхода по 8–12 повторений",
+      "women": "Отличное упражнение для ягодиц и задней поверхности бедра у девушек. Удобно начинать с гантелей или лёгкого грифа.",
+      "variants": [
+        {"name": "Румынская тяга с гантелями", "note": "Проще освоить, удобно дома."},
+        {"name": "Румынская тяга на одной ноге", "note": "Больше работы на баланс и каждую ногу отдельно."}
+      ],
+      "faq": [
+        {"q": "Чем румынская тяга отличается от становой?", "a": "В румынской тяге колени почти не сгибаются и штанга не ставится на пол. Основная нагрузка — на заднюю поверхность бедра и ягодицы."},
+        {"q": "Почему в румынской тяге болит поясница?", "a": "Чаще всего спина округляется или штанга уходит от ног. Уменьшите вес и глубину наклона."}
+      ]
+    },
+    "uz": {
+      "name": "Shtanga bilan rumincha tortish",
+      "title": "Shtanga bilan rumincha tortish: texnika, xatolar, mushaklar",
+      "desc": "Shtanga bilan rumincha tortishni qanday toʻgʻri bajarish: bel va tizza holati, egilish chuqurligi, xatolar va nega u dumba hamda sonni yaxshi ishlatadi.",
+      "intro": "Rumincha tortish — deyarli toʻgʻri oyoqlarda shtanga bilan egilish, harakat tosni orqaga olish hisobiga boʻladi. Bu sonning orqasi va dumba uchun asosiy mashqlardan biri. Bel tekis boʻlishi shart, aks holda bel zarar koʻradi.",
+      "main": ["Sonning orqa mushagi", "Dumba mushaklari"],
+      "extra": ["Bel mushaklari", "Bilak mushaklari"],
+      "steps": [
+        "Shtangani yuqoridan, sondan biroz kengroq ushlang, tik turing. Oyoqlar tos kengligida.",
+        "Tizzalarni sal buking va bu burchakni butun yondashuv davomida saqlang.",
+        "Kuraklarni birlashtiring, qorinni taranglang.",
+        "Tosni orqaga olib egiling, shtangani son boʻylab pastga sirpantiring.",
+        "Sonning orqasida kuchli choʻzilish sezguncha, odatda boldir oʻrtasigacha tushing. Bel tekis.",
+        "Tosni oldinga surib, dumbani taranglab yuqoriga qayting."
+      ],
+      "mistakes": [
+        "Bukik bel. Bel uchun asosiy xavf — faqat bel tekis boʻlguncha tushing.",
+        "Shtanga oyoqdan uzoqlashadi. Belga yuk ortadi — grifni yaqin tuting.",
+        "Egilish oʻrniga oʻtirish. Tizzalar koʻp bukiladi va yuk kvadritsepsga oʻtadi.",
+        "Yuqorida belni ortiqcha egish. Yuqori nuqtada shunchaki tik turing."
+      ],
+      "tips": [
+        "«Egilish» emas, «tosni orqadagi devorga olib borish» deb oʻylang.",
+        "Sonning orqasidagi choʻzilishni his qilish uchun yengil vazndan boshlang.",
+        "Belda muammo boʻlsa, avval shifokor bilan maslahatlashing."
+      ],
+      "sets": "3–4 yondashuv, har birida 8–12 takror",
+      "women": "Qizlar uchun dumba va sonning orqasiga ajoyib mashq. Gantellar yoki yengil grif bilan boshlash qulay.",
+      "variants": [
+        {"name": "Gantellar bilan rumincha tortish", "note": "Oʻrganish osonroq, uyda qulay."},
+        {"name": "Bir oyoqda rumincha tortish", "note": "Muvozanat va har bir oyoqqa alohida koʻproq ish."}
+      ],
+      "faq": [
+        {"q": "Rumincha tortish oddiy tortishdan (stanovoy) nimasi bilan farq qiladi?", "a": "Rumincha tortishda tizzalar deyarli bukilmaydi va shtanga polga qoʻyilmaydi. Asosiy yuk sonning orqasi va dumbaga tushadi."},
+        {"q": "Rumincha tortishda nega bel ogʻriydi?", "a": "Koʻpincha bel bukiladi yoki shtanga oyoqdan uzoqlashadi. Vazn va egilish chuqurligini kamaytiring."}
+      ]
+    },
+    "similar": ["sgibanie-nog-lezha-v-trenazhere", "prisedaniya-sumo-s-girey", "prisedaniya-so-shtangoy-na-spine"]
+  },
+  {
+    "slug": "podem-na-noski-stoya",
+    "group": "nogi",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Подъём на носки стоя",
+      "title": "Подъём на носки стоя: техника для икроножных мышц",
+      "desc": "Как правильно делать подъём на носки стоя в тренажёре, с гантелями или дома на ступеньке: амплитуда, темп, ошибки и схема подходов для икр.",
+      "intro": "Подъём на носки стоя — основное упражнение для икроножных мышц. Вы поднимаетесь на носки, а затем опускаете пятки ниже опоры. Его можно делать в тренажёре, с гантелями или дома на ступеньке.",
+      "main": ["Икроножная мышца"],
+      "extra": ["Камбаловидная мышца"],
+      "steps": [
+        "Встаньте носками на край платформы или ступеньки, пятки свисают.",
+        "Ноги прямые, колени не заблокированы. В тренажёре плечи упираются в валики.",
+        "Опустите пятки как можно ниже, почувствуйте растяжение икр.",
+        "На выдохе поднимитесь на носки максимально высоко.",
+        "Задержитесь на 1–2 секунды наверху.",
+        "Медленно опуститесь вниз."
+      ],
+      "mistakes": [
+        "Короткая амплитуда. Икры работают слабо — опускайте пятки ниже и поднимайтесь выше.",
+        "Пружинящие быстрые повторения. Работает сухожилие, а не мышца — держите паузы.",
+        "Сгибание коленей. Помогают бёдра, нагрузка с икр уходит."
+      ],
+      "tips": [
+        "Икры привыкли к нагрузке от ходьбы, поэтому делайте много повторений.",
+        "Дома держитесь рукой за стену для баланса.",
+        "Для усложнения делайте на одной ноге."
+      ],
+      "sets": "3–4 подхода по 15–20 повторений",
+      "women": "Подходит девушкам. Дома можно делать на ступеньке без веса, держась за перила.",
+      "variants": [
+        {"name": "Подъём на носки сидя", "note": "Больше нагрузки на камбаловидную мышцу."},
+        {"name": "Подъём на носки на одной ноге", "note": "Без тренажёра, но нагрузка выше."}
+      ],
+      "faq": [
+        {"q": "Почему икры плохо растут?", "a": "Часто из-за короткой амплитуды и быстрых пружинящих повторений. Работайте в полной амплитуде с паузами вверху и внизу."},
+        {"q": "Можно ли качать икры дома?", "a": "Да, на ступеньке с собственным весом или с рюкзаком. Для нагрузки делайте на одной ноге."}
+      ]
+    },
+    "uz": {
+      "name": "Tik turib oyoq uchiga koʻtarilish",
+      "title": "Tik turib oyoq uchiga koʻtarilish: boldir uchun texnika",
+      "desc": "Trenajyorda, gantel bilan yoki uyda zinada tik turib oyoq uchiga koʻtarilishni qanday bajarish: amplituda, surʼat, xatolar va boldir uchun yondashuvlar.",
+      "intro": "Tik turib oyoq uchiga koʻtarilish — boldir mushaklari uchun asosiy mashq. Oyoq uchiga koʻtarilasiz, keyin tovonni tayanchdan pastroq tushirasiz. Trenajyorda, gantellar bilan yoki uyda zinada qilish mumkin.",
+      "main": ["Boldir mushagi"],
+      "extra": ["Kambalasimon mushak"],
+      "steps": [
+        "Oyoq uchlari bilan platforma yoki zina chetiga turing, tovonlar osilib turadi.",
+        "Oyoqlar toʻgʻri, tizzalar qulflanmagan. Trenajyorda yelkalar yostiqchalarga tiraladi.",
+        "Tovonlarni iloji boricha pastga tushiring, boldirdagi choʻzilishni sezing.",
+        "Nafas chiqarib, oyoq uchiga imkon qadar baland koʻtariling.",
+        "Yuqorida 1–2 soniya ushlab turing.",
+        "Sekin pastga tushing."
+      ],
+      "mistakes": [
+        "Qisqa amplituda. Boldir kuchsiz ishlaydi — tovonni pastroq tushiring, balandroq koʻtariling.",
+        "Prujinali tez takrorlar. Mushak emas, pay ishlaydi — pauza qiling.",
+        "Tizzalarni bukish. Son yordam beradi, boldirdan yuk ketadi."
+      ],
+      "tips": [
+        "Boldir yurishdan yukka oʻrgangan, shuning uchun koʻp takror qiling.",
+        "Uyda muvozanat uchun qoʻl bilan devorni ushlang.",
+        "Qiyinlashtirish uchun bitta oyoqda bajaring."
+      ],
+      "sets": "3–4 yondashuv, har birida 15–20 takror",
+      "women": "Qizlarga mos. Uyda zinada vaznsiz, panjarani ushlab qilish mumkin.",
+      "variants": [
+        {"name": "Oʻtirib oyoq uchiga koʻtarilish", "note": "Kambalasimon mushakka koʻproq yuk."},
+        {"name": "Bitta oyoqda oyoq uchiga koʻtarilish", "note": "Trenajyorsiz, lekin yuk kattaroq."}
+      ],
+      "faq": [
+        {"q": "Boldir nega yomon oʻsadi?", "a": "Koʻpincha qisqa amplituda va tez prujinali takrorlar sabab. Yuqorida va pastda pauza bilan toʻliq amplitudada ishlang."},
+        {"q": "Boldirni uyda mashq qilsa boʻladimi?", "a": "Ha, zinada oʻz vazningiz yoki ryukzak bilan. Yuk uchun bitta oyoqda bajaring."}
+      ]
+    },
+    "similar": ["podem-na-noski-sidya", "prisedaniya-bez-vesa-doma", "zashagivaniya-na-platformu"]
+  },
+  {
+    "slug": "podem-na-noski-sidya",
+    "group": "nogi",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Подъём на носки сидя",
+      "title": "Подъём на носки сидя в тренажёре: техника и ошибки",
+      "desc": "Как правильно делать подъём на носки сидя в тренажёре или с гантелями на коленях: амплитуда, темп, ошибки и чем он отличается от подъёма стоя.",
+      "intro": "Подъём на носки сидя выполняется с согнутыми коленями. В таком положении икроножная мышца расслаблена, и сильнее работает камбаловидная мышца под ней. Хорошо дополняет подъём на носки стоя.",
+      "main": ["Камбаловидная мышца"],
+      "extra": ["Икроножная мышца"],
+      "steps": [
+        "Сядьте в тренажёр, поставьте носки на край платформы, пятки свисают.",
+        "Валик тренажёра прижмите к нижней части бёдер над коленями.",
+        "Снимите стопор и опустите пятки как можно ниже.",
+        "На выдохе поднимитесь на носки максимально высоко.",
+        "Задержитесь на 1–2 секунды и медленно опуститесь."
+      ],
+      "mistakes": [
+        "Короткая амплитуда. Пятки должны опускаться ниже платформы.",
+        "Помощь руками или корпусом. Вес должен поднимать только голеностоп.",
+        "Слишком быстрый темп. Мышца не успевает работать."
+      ],
+      "tips": [
+        "Делайте паузу в нижней точке на 1–2 секунды.",
+        "Без тренажёра положите гантели или блин на колени, носки — на брусок.",
+        "Ставьте сразу после подъёма на носки стоя."
+      ],
+      "sets": "3–4 подхода по 15–20 повторений",
+      "women": "Подходит девушкам и новичкам. Вес обычно нужен небольшой.",
+      "variants": [
+        {"name": "Подъём на носки стоя", "note": "Больше нагрузки на икроножную мышцу."},
+        {"name": "Подъём на носки сидя с гантелью", "note": "Гантель на колене, удобно, если нет тренажёра."}
+      ],
+      "faq": [
+        {"q": "Зачем делать подъём на носки сидя, если есть стоя?", "a": "Сидя сильнее работает камбаловидная мышца, которая тоже даёт объём голени. Вместе упражнения нагружают икры полнее."},
+        {"q": "Сколько повторений делать на икры?", "a": "Обычно 15–20 повторений в подходе, в медленном темпе и с полной амплитудой."}
+      ]
+    },
+    "uz": {
+      "name": "Oʻtirib oyoq uchiga koʻtarilish",
+      "title": "Trenajyorda oʻtirib oyoq uchiga koʻtarilish: texnika",
+      "desc": "Trenajyorda yoki tizzada gantel bilan oʻtirib oyoq uchiga koʻtarilishni qanday bajarish: amplituda, surʼat, xatolar va tik turib bajarishdan farqi.",
+      "intro": "Oʻtirib oyoq uchiga koʻtarilish tizzalar bukik holatda bajariladi. Bu holatda boldir mushagi boʻshashgan boʻladi va uning ostidagi kambalasimon mushak kuchliroq ishlaydi. Tik turib koʻtarilishni yaxshi toʻldiradi.",
+      "main": ["Kambalasimon mushak"],
+      "extra": ["Boldir mushagi"],
+      "steps": [
+        "Trenajyorga oʻtiring, oyoq uchlarini platforma chetiga qoʻying, tovonlar osilib turadi.",
+        "Trenajyor valigini tizzadan yuqorida, sonning pastki qismiga bosing.",
+        "Toʻxtatgichni oling va tovonlarni iloji boricha pastga tushiring.",
+        "Nafas chiqarib, oyoq uchiga imkon qadar baland koʻtariling.",
+        "1–2 soniya ushlab turing va sekin tushing."
+      ],
+      "mistakes": [
+        "Qisqa amplituda. Tovonlar platformadan pastga tushishi kerak.",
+        "Qoʻllar yoki gavda bilan yordam berish. Vaznni faqat toʻpiq koʻtarishi kerak.",
+        "Juda tez surʼat. Mushak ishlashga ulgurmaydi."
+      ],
+      "tips": [
+        "Pastki nuqtada 1–2 soniya pauza qiling.",
+        "Trenajyor boʻlmasa, gantel yoki diskni tizzaga qoʻying, oyoq uchlari — brusokka.",
+        "Tik turib koʻtarilishdan keyin darhol bajaring."
+      ],
+      "sets": "3–4 yondashuv, har birida 15–20 takror",
+      "women": "Qizlar va yangi boshlovchilarga mos. Odatda kichik vazn yetarli.",
+      "variants": [
+        {"name": "Tik turib oyoq uchiga koʻtarilish", "note": "Boldir mushagiga koʻproq yuk."},
+        {"name": "Gantel bilan oʻtirib koʻtarilish", "note": "Gantel tizzada, trenajyor boʻlmasa qulay."}
+      ],
+      "faq": [
+        {"q": "Tik turib bajarish bor boʻlsa, oʻtirib nega kerak?", "a": "Oʻtirganda kambalasimon mushak kuchliroq ishlaydi, u ham boldir hajmini beradi. Birgalikda boldirga toʻliqroq yuk tushadi."},
+        {"q": "Boldir uchun nechta takror qilish kerak?", "a": "Odatda yondashuvda 15–20 takror, sekin surʼatda va toʻliq amplitudada."}
+      ]
+    },
+    "similar": ["podem-na-noski-stoya", "razgibanie-nog-v-trenazhere", "sgibanie-nog-lezha-v-trenazhere"]
+  },
+  {
+    "slug": "goblet-prisedaniya-s-gantelyu",
+    "group": "nogi",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Гоблет-приседания с гантелью",
+      "title": "Гоблет-приседания с гантелью: техника для новичков",
+      "desc": "Как правильно делать гоблет-приседания с гантелью или гирей у груди: постановка стоп, глубина, положение спины, ошибки и схема подходов для дома и зала.",
+      "intro": "Гоблет-приседания — приседания с гантелью или гирей, которую держат у груди. Вес спереди помогает держать спину ровной и садиться глубже. Хорошее первое упражнение, чтобы освоить технику приседа.",
+      "main": ["Квадрицепс", "Ягодичные мышцы"],
+      "extra": ["Приводящие мышцы бедра", "Мышцы кора", "Верх спины"],
+      "steps": [
+        "Возьмите гантель вертикально за верхний диск двумя руками и прижмите к груди.",
+        "Поставьте стопы чуть шире плеч, носки немного наружу.",
+        "Вдохните, напрягите живот и опускайтесь, отводя таз назад и вниз.",
+        "Локти идут между коленями, спина ровная, грудь раскрыта.",
+        "Опуститесь как можно ниже, сохраняя пятки на полу и ровную спину.",
+        "Поднимитесь, давя всей стопой в пол."
+      ],
+      "mistakes": [
+        "Гантель отходит от груди. Корпус тянет вперёд, нагружается поясница.",
+        "Пятки отрываются. Поставьте стопы шире или подложите что-то под пятки.",
+        "Колени заваливаются внутрь. Разводите их в сторону носков.",
+        "Спина округляется в нижней точке. Садитесь чуть менее глубоко."
+      ],
+      "tips": [
+        "Гоблет — хорошая разминка перед приседаниями со штангой.",
+        "Дома можно взять бутылку с водой, гирю или рюкзак.",
+        "Задержка внизу на 1–2 секунды помогает почувствовать мышцы и улучшает подвижность."
+      ],
+      "sets": "3 подхода по 10–15 повторений",
+      "women": "Отличный старт для девушек: безопасно, просто и хорошо работает на ягодицы.",
+      "variants": [
+        {"name": "Приседания со штангой на спине", "note": "Следующий шаг, когда техника освоена и нужно больше веса."},
+        {"name": "Приседания сумо с гирей", "note": "Широкая постановка, больше нагрузки на внутреннюю поверхность бедра."}
+      ],
+      "faq": [
+        {"q": "Какой вес гантели брать для гоблет-приседаний?", "a": "Такой, с которым вы делаете 10–15 повторений с ровной спиной и пятками на полу. Новичкам часто хватает 6–12 кг."},
+        {"q": "Можно ли делать гоблет-приседания каждый день?", "a": "С лёгким весом как разминку — можно. Тяжёлые подходы лучше делать 2–3 раза в неделю."}
+      ]
+    },
+    "uz": {
+      "name": "Gantel bilan goblet oʻtirib-turish",
+      "title": "Gantel bilan goblet oʻtirib-turish: yangi boshlovchilarga",
+      "desc": "Koʻkrak oldida gantel yoki girya bilan goblet oʻtirib-turishni qanday bajarish: oyoq holati, chuqurlik, bel holati, xatolar va uy hamda zal uchun sxema.",
+      "intro": "Goblet oʻtirib-turish — koʻkrak oldida ushlangan gantel yoki girya bilan oʻtirib-turish. Oldindagi vazn belni tekis tutishga va chuqurroq oʻtirishga yordam beradi. Oʻtirib-turish texnikasini oʻrganish uchun yaxshi birinchi mashq.",
+      "main": ["Kvadritseps (sonning old mushagi)", "Dumba mushaklari"],
+      "extra": ["Sonning ichki mushaklari", "Kor mushaklari", "Yuqori orqa"],
+      "steps": [
+        "Gantelni ikki qoʻl bilan yuqori diskidan tik ushlang va koʻkrakka bosing.",
+        "Oyoqlarni yelkadan sal kengroq qoʻying, uchlarni biroz tashqariga buring.",
+        "Nafas oling, qorinni taranglang va tosni orqaga hamda pastga olib tushing.",
+        "Tirsaklar tizzalar orasidan oʻtadi, bel tekis, koʻkrak ochiq.",
+        "Tovonlar polda va bel tekis qolgan holda iloji boricha pastga tushing.",
+        "Butun oyoq kafti bilan polni itarib koʻtariling."
+      ],
+      "mistakes": [
+        "Gantel koʻkrakdan uzoqlashadi. Gavda oldinga tortiladi, belga yuk tushadi.",
+        "Tovonlar uziladi. Oyoqlarni kengroq qoʻying yoki tovon ostiga biror narsa qoʻying.",
+        "Tizzalar ichkariga qayriladi. Ularni oyoq uchlari tomonga oching.",
+        "Pastki nuqtada bel bukiladi. Biroz kamroq chuqur oʻtiring."
+      ],
+      "tips": [
+        "Goblet — shtanga bilan oʻtirib-turishdan oldin yaxshi qizish.",
+        "Uyda suvli butilka, girya yoki ryukzak olsa boʻladi.",
+        "Pastda 1–2 soniya ushlab turish mushaklarni his qilishga va harakatchanlikka yordam beradi."
+      ],
+      "sets": "3 yondashuv, har birida 10–15 takror",
+      "women": "Qizlar uchun ajoyib boshlanish: xavfsiz, oddiy va dumbaga yaxshi ishlaydi.",
+      "variants": [
+        {"name": "Yelkada shtanga bilan oʻtirib-turish", "note": "Texnika oʻrganilgach va koʻproq vazn kerak boʻlganda keyingi qadam."},
+        {"name": "Girya bilan sumo oʻtirib-turish", "note": "Keng turish, sonning ichki qismiga koʻproq yuk."}
+      ],
+      "faq": [
+        {"q": "Goblet uchun qancha ogʻir gantel olish kerak?", "a": "Bel tekis va tovonlar polda boʻlgan holda 10–15 takror qila oladigan vazn. Yangi boshlovchilarga koʻpincha 6–12 kg yetadi."},
+        {"q": "Goblet oʻtirib-turishni har kuni qilsa boʻladimi?", "a": "Yengil vazn bilan qizish sifatida — mumkin. Ogʻir yondashuvlarni haftasiga 2–3 marta qilgan maʼqul."}
+      ]
+    },
+    "similar": ["prisedaniya-sumo-s-girey", "prisedaniya-bez-vesa-doma", "frontalnye-prisedaniya"]
+  },
+  {
+    "slug": "prisedaniya-bez-vesa-doma",
+    "group": "nogi",
+    "equipment": "ves-tela",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Приседания без веса дома",
+      "title": "Приседания без веса дома: правильная техника для новичков",
+      "desc": "Как правильно приседать дома без веса: постановка стоп, глубина, положение коленей и спины, частые ошибки и сколько приседаний делать новичку.",
+      "intro": "Приседания с собственным весом — простое упражнение для ног и ягодиц, которое можно делать где угодно. Оно учит правильному движению, на котором строятся все остальные приседания. Подходит новичкам и для разминки.",
+      "main": ["Квадрицепс", "Ягодичные мышцы"],
+      "extra": ["Приводящие мышцы бедра", "Мышцы кора"],
+      "steps": [
+        "Встаньте прямо, стопы на ширине плеч, носки немного наружу.",
+        "Вытяните руки вперёд или сложите перед грудью для баланса.",
+        "Отведите таз назад и вниз, как будто садитесь на стул.",
+        "Колени идут в сторону носков, пятки прижаты к полу, спина ровная.",
+        "Опуститесь до параллели бёдер с полом или ниже, если получается без округления спины.",
+        "Встаньте, давя всей стопой в пол."
+      ],
+      "mistakes": [
+        "Колени сводятся внутрь. Разводите их по направлению носков.",
+        "Вес на носках, пятки отрываются. Переносите вес на середину стопы и пятки.",
+        "Спина сутулится. Держите грудь раскрытой и смотрите вперёд.",
+        "Слишком быстрые полуприседы. Лучше меньше повторений, но в полной амплитуде."
+      ],
+      "tips": [
+        "Если трудно держать баланс, приседайте на стул и вставайте с него.",
+        "Чтобы усложнить, добавьте паузу внизу или делайте медленный спуск 3 секунды.",
+        "Когда 20 повторений даются легко, переходите на гоблет-приседания или выпады."
+      ],
+      "sets": "3 подхода по 15–20 повторений",
+      "women": "Отличное упражнение для начала. Для акцента на ягодицы ставьте стопы чуть шире и садитесь глубже.",
+      "variants": [
+        {"name": "Приседания на стул", "note": "Стул сзади подстраховывает и задаёт глубину — проще для новичков."},
+        {"name": "Гоблет-приседания", "note": "Добавляется вес у груди, нагрузка выше."},
+        {"name": "Приседания с выпрыгиванием", "note": "Взрывной вариант, больше нагрузки на сердце и выносливость."}
+      ],
+      "faq": [
+        {"q": "Сколько приседаний делать в день новичку?", "a": "Хорошее начало — 3 подхода по 15–20 повторений 2–3 раза в неделю. Каждый день ногам не обязательно."},
+        {"q": "Помогут ли приседания похудеть?", "a": "Сами по себе — немного. Вес уходит в первую очередь за счёт питания, а приседания помогают сохранить и укрепить мышцы."}
+      ]
+    },
+    "uz": {
+      "name": "Uyda vaznsiz oʻtirib-turish",
+      "title": "Uyda vaznsiz oʻtirib-turish: yangi boshlovchilar uchun texnika",
+      "desc": "Uyda vaznsiz qanday toʻgʻri oʻtirib-turish: oyoq holati, chuqurlik, tizza va bel holati, koʻp uchraydigan xatolar va yangi boshlovchi nechta qilishi kerak.",
+      "intro": "Oʻz vazni bilan oʻtirib-turish — oyoq va dumba uchun istalgan joyda qilinadigan oddiy mashq. U boshqa barcha oʻtirib-turishlar asosidagi toʻgʻri harakatni oʻrgatadi. Yangi boshlovchilar va qizish uchun mos.",
+      "main": ["Kvadritseps (sonning old mushagi)", "Dumba mushaklari"],
+      "extra": ["Sonning ichki mushaklari", "Kor mushaklari"],
+      "steps": [
+        "Tik turing, oyoqlar yelka kengligida, uchlari biroz tashqariga.",
+        "Muvozanat uchun qoʻllarni oldinga choʻzing yoki koʻkrak oldida birlashtiring.",
+        "Stulga oʻtirayotgandek tosni orqaga va pastga olib boring.",
+        "Tizzalar oyoq uchlari tomonga, tovonlar polga bosilgan, bel tekis.",
+        "Son pol bilan parallel boʻlguncha yoki bel bukilmasa, pastroq tushing.",
+        "Butun oyoq kafti bilan polni itarib turing."
+      ],
+      "mistakes": [
+        "Tizzalar ichkariga yaqinlashadi. Ularni oyoq uchlari yoʻnalishida oching.",
+        "Vazn oyoq uchida, tovonlar uziladi. Vaznni oyoq kaftining oʻrtasi va tovonga oʻtkazing.",
+        "Bel bukchayadi. Koʻkrakni ochiq tuting va oldinga qarang.",
+        "Juda tez yarim oʻtirishlar. Kamroq takror, lekin toʻliq amplitudada yaxshiroq."
+      ],
+      "tips": [
+        "Muvozanat qiyin boʻlsa, stulga oʻtirib-turing.",
+        "Qiyinlashtirish uchun pastda pauza qiling yoki 3 soniyada sekin tushing.",
+        "20 takror oson boʻlib qolsa, goblet oʻtirib-turish yoki hamlaga oʻting."
+      ],
+      "sets": "3 yondashuv, har birida 15–20 takror",
+      "women": "Boshlash uchun ajoyib mashq. Dumbaga urgʻu berish uchun oyoqlarni biroz kengroq qoʻying va chuqurroq oʻtiring.",
+      "variants": [
+        {"name": "Stulga oʻtirib-turish", "note": "Orqadagi stul sugʻurta qiladi va chuqurlikni belgilaydi — yangi boshlovchilarga oson."},
+        {"name": "Goblet oʻtirib-turish", "note": "Koʻkrak oldida vazn qoʻshiladi, yuk ortadi."},
+        {"name": "Sakrab oʻtirib-turish", "note": "Portlovchi variant, yurak va chidamlilikka koʻproq yuk."}
+      ],
+      "faq": [
+        {"q": "Yangi boshlovchi kuniga nechta oʻtirib-turish qilishi kerak?", "a": "Yaxshi boshlanish — haftasiga 2–3 marta, 3 yondashuvda 15–20 takror. Oyoqlar uchun har kuni shart emas."},
+        {"q": "Oʻtirib-turish ozishga yordam beradimi?", "a": "Oʻzi — biroz. Vazn birinchi navbatda ovqatlanish hisobiga ketadi, oʻtirib-turish esa mushaklarni saqlash va mustahkamlashga yordam beradi."}
+      ]
+    },
+    "similar": ["goblet-prisedaniya-s-gantelyu", "vypady-nazad", "zashagivaniya-na-platformu"]
+  },
+  {
+    "slug": "vypady-nazad",
+    "group": "nogi",
+    "equipment": "ves-tela",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Выпады назад",
+      "title": "Выпады назад: техника, ошибки, чем лучше обычных",
+      "desc": "Как правильно делать выпады назад с собственным весом или гантелями: длина шага, положение колена и корпуса, ошибки и чем они удобнее выпадов вперёд.",
+      "intro": "Выпады назад — вариант выпадов, где вы делаете шаг не вперёд, а назад. Переднее колено при этом меньше уходит вперёд, поэтому упражнение мягче для коленей и проще в балансе. Хорошо нагружает ягодицы и бедро.",
+      "main": ["Ягодичные мышцы", "Квадрицепс"],
+      "extra": ["Бицепс бедра", "Приводящие мышцы бедра", "Мышцы кора"],
+      "steps": [
+        "Встаньте прямо, стопы на ширине таза, руки на поясе или с гантелями вдоль тела.",
+        "Сделайте широкий шаг назад одной ногой, ставя её на носок.",
+        "Опускайтесь вниз, пока заднее колено почти не коснётся пола.",
+        "Вес остаётся на передней ноге, колено над стопой.",
+        "Оттолкнитесь передней ногой и верните заднюю ногу в исходное положение.",
+        "Чередуйте ноги или сделайте все повторения на одну, потом на другую."
+      ],
+      "mistakes": [
+        "Слишком короткий шаг назад. Переднее колено уходит вперёд, нагрузка растёт.",
+        "Корпус заваливается назад или в сторону. Держите его прямо, живот напряжён.",
+        "Переднее колено уходит внутрь. Держите его над стопой.",
+        "Опора на заднюю ногу. Работать должна передняя."
+      ],
+      "tips": [
+        "Небольшой наклон корпуса вперёд сильнее нагружает ягодицы.",
+        "Для баланса держитесь рукой за стену или спинку стула.",
+        "Когда станет легко, возьмите гантели или бутылки с водой."
+      ],
+      "sets": "3 подхода по 10–12 повторений на каждую ногу",
+      "women": "Одно из самых удобных упражнений на ягодицы для девушек дома. Подходит даже при чувствительных коленях, если не опускаться слишком резко.",
+      "variants": [
+        {"name": "Выпады с гантелями вперёд", "note": "Больше нагрузки на переднюю часть бедра и колено."},
+        {"name": "Болгарские сплит-приседания", "note": "Задняя нога на опоре, нагрузка на переднюю ногу выше."}
+      ],
+      "faq": [
+        {"q": "Что лучше: выпады вперёд или назад?", "a": "Выпады назад обычно мягче для коленей и проще в балансе, поэтому их часто советуют новичкам. Выпады вперёд сильнее нагружают квадрицепс."},
+        {"q": "Какие мышцы работают в выпадах назад?", "a": "Ягодичные мышцы и квадрицепс, помогают задняя и внутренняя поверхность бедра."}
+      ]
+    },
+    "uz": {
+      "name": "Orqaga hamla",
+      "title": "Orqaga hamla (vypad): texnika, xatolar, afzalliklari",
+      "desc": "Oʻz vazni yoki gantellar bilan orqaga hamlani qanday bajarish: qadam uzunligi, tizza va gavda holati, xatolar va nega u oldinga hamladan qulayroq.",
+      "intro": "Orqaga hamla — oldinga emas, orqaga qadam tashlanadigan hamla turi. Bunda oldingi tizza kamroq oldinga chiqadi, shuning uchun mashq tizza uchun yumshoqroq va muvozanat osonroq. Dumba va sonni yaxshi ishlatadi.",
+      "main": ["Dumba mushaklari", "Kvadritseps (sonning old mushagi)"],
+      "extra": ["Sonning orqa mushagi", "Sonning ichki mushaklari", "Kor mushaklari"],
+      "steps": [
+        "Tik turing, oyoqlar tos kengligida, qoʻllar belda yoki gantellar bilan yonda.",
+        "Bir oyoq bilan orqaga keng qadam tashlab, uni oyoq uchiga qoʻying.",
+        "Orqadagi tizza polga deyarli tekkuncha pastga tushing.",
+        "Vazn oldingi oyoqda qoladi, tizza oyoq kafti ustida.",
+        "Oldingi oyoq bilan itarilib, orqa oyoqni boshlangʻich holatga qaytaring.",
+        "Oyoqlarni almashtirib boring yoki bir oyoqda barcha takrorni, keyin boshqasida bajaring."
+      ],
+      "mistakes": [
+        "Orqaga juda qisqa qadam. Oldingi tizza oldinga chiqadi, yuk ortadi.",
+        "Gavda orqaga yoki yonga ogʻadi. Uni tik tuting, qorin taranglangan.",
+        "Oldingi tizza ichkariga ketadi. Uni oyoq kafti ustida tuting.",
+        "Orqa oyoqqa tayanish. Oldingi oyoq ishlashi kerak."
+      ],
+      "tips": [
+        "Gavdani sal oldinga egish dumbaga koʻproq yuk beradi.",
+        "Muvozanat uchun qoʻl bilan devor yoki stul suyanchigʻini ushlang.",
+        "Oson boʻlib qolsa, gantellar yoki suvli butilkalar oling."
+      ],
+      "sets": "3 yondashuv, har bir oyoqqa 10–12 takror",
+      "women": "Qizlar uchun uyda dumbaga eng qulay mashqlardan biri. Juda keskin tushmasa, sezgir tizzalar bilan ham mos.",
+      "variants": [
+        {"name": "Gantellar bilan oldinga hamla", "note": "Sonning old qismi va tizzaga koʻproq yuk."},
+        {"name": "Bolgarcha split oʻtirib-turish", "note": "Orqa oyoq tayanchda, oldingi oyoqqa yuk kattaroq."}
+      ],
+      "faq": [
+        {"q": "Qaysi yaxshi: oldinga hamlami yoki orqaga?", "a": "Orqaga hamla odatda tizza uchun yumshoqroq va muvozanati osonroq, shuning uchun yangi boshlovchilarga koʻp tavsiya qilinadi. Oldinga hamla kvadritsepsga koʻproq yuk beradi."},
+        {"q": "Orqaga hamlada qaysi mushaklar ishlaydi?", "a": "Dumba mushaklari va kvadritseps, sonning orqa va ichki qismi yordam beradi."}
+      ]
+    },
+    "similar": ["vypady-s-gantelyami", "bolgarskie-split-prisedaniya", "prisedaniya-bez-vesa-doma"]
+  },
+  {
+    "slug": "zashagivaniya-na-platformu",
+    "group": "nogi",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Зашагивания на платформу",
+      "title": "Зашагивания на платформу: техника, ошибки, высота",
+      "desc": "Как правильно делать зашагивания на платформу или скамью с гантелями: высота опоры, постановка стопы, ошибки и как нагрузить ягодицы, а не толчок.",
+      "intro": "Зашагивания — подъём на платформу, скамью или ступеньку одной ногой. Движение похоже на подъём по лестнице, только с нагрузкой. Хорошо работают ягодицы и бедро, а заодно тренируется баланс.",
+      "main": ["Ягодичные мышцы", "Квадрицепс"],
+      "extra": ["Бицепс бедра", "Икроножная мышца", "Мышцы кора"],
+      "steps": [
+        "Встаньте перед устойчивой платформой или скамьёй высотой примерно до колена. Гантели в опущенных руках.",
+        "Поставьте всю стопу одной ноги на платформу.",
+        "Перенесите вес на эту ногу и поднимитесь, выпрямляя её.",
+        "Наверху встаньте прямо, вторую ногу можно приставить или держать на весу.",
+        "Медленно опуститесь той же ногой, которая работала.",
+        "Сделайте все повторения на одну ногу, затем на другую."
+      ],
+      "mistakes": [
+        "Толчок нижней ногой. Работать должна нога на платформе, нижняя — только опора.",
+        "Стопа стоит на платформе не полностью. Нагрузка уходит на колено, легко соскользнуть.",
+        "Неустойчивая опора. Используйте только надёжную скамью или ступеньку.",
+        "Слишком высокая платформа для новичка. Начните с невысокой."
+      ],
+      "tips": [
+        "Чем выше платформа, тем сильнее работают ягодицы.",
+        "Опускайтесь медленно, 2–3 секунды.",
+        "Дома подойдёт устойчивая ступенька лестницы или крепкий стул у стены."
+      ],
+      "sets": "3 подхода по 10–12 повторений на каждую ногу",
+      "women": "Отлично подходит девушкам для ягодиц. Начните без веса на невысокой ступеньке.",
+      "variants": [
+        {"name": "Зашагивания вбок", "note": "Боковой подъём сильнее нагружает внешнюю часть ягодиц."},
+        {"name": "Зашагивания со штангой", "note": "Для опытных — больше веса, но выше требования к балансу."}
+      ],
+      "faq": [
+        {"q": "Какой высоты должна быть платформа?", "a": "Новичкам — ниже колена. Когда техника уверенная, можно поднять до уровня колена."},
+        {"q": "Можно ли делать зашагивания дома?", "a": "Да, на устойчивой ступеньке или крепкой скамье. Вместо гантелей подойдут бутылки с водой или рюкзак."}
+      ]
+    },
+    "uz": {
+      "name": "Platformaga chiqish",
+      "title": "Platformaga chiqish: texnika, xatolar, balandlik",
+      "desc": "Gantellar bilan platforma yoki skameykaga chiqishni qanday toʻgʻri bajarish: tayanch balandligi, oyoq holati, xatolar va yukni dumbaga qanday berish.",
+      "intro": "Platformaga chiqish — bir oyoq bilan platforma, skameyka yoki zinaga koʻtarilish. Harakat zinadan chiqishga oʻxshaydi, faqat yuk bilan. Dumba va son yaxshi ishlaydi, muvozanat ham mashq qilinadi.",
+      "main": ["Dumba mushaklari", "Kvadritseps (sonning old mushagi)"],
+      "extra": ["Sonning orqa mushagi", "Boldir mushagi", "Kor mushaklari"],
+      "steps": [
+        "Taxminan tizza balandligidagi mustahkam platforma yoki skameyka oldida turing. Gantellar tushirilgan qoʻllarda.",
+        "Bir oyoqni butun kafti bilan platformaga qoʻying.",
+        "Vaznni shu oyoqqa oʻtkazing va uni toʻgʻrilab koʻtariling.",
+        "Yuqorida tik turing, ikkinchi oyoqni yoniga qoʻyish yoki havoda ushlash mumkin.",
+        "Ishlagan oyoq bilan sekin pastga tushing.",
+        "Bir oyoqda barcha takrorlarni bajaring, keyin boshqasida."
+      ],
+      "mistakes": [
+        "Pastki oyoq bilan itarilish. Platformadagi oyoq ishlashi kerak, pastdagisi faqat tayanch.",
+        "Oyoq platformada toʻliq turmaydi. Yuk tizzaga oʻtadi, sirpanib ketish oson.",
+        "Beqaror tayanch. Faqat ishonchli skameyka yoki zinadan foydalaning.",
+        "Yangi boshlovchi uchun juda baland platforma. Pastroqdan boshlang."
+      ],
+      "tips": [
+        "Platforma qanchalik baland boʻlsa, dumba shunchalik kuchli ishlaydi.",
+        "Sekin, 2–3 soniyada tushing.",
+        "Uyda mustahkam zina pogʻonasi yoki devor yonidagi baquvvat stul mos keladi."
+      ],
+      "sets": "3 yondashuv, har bir oyoqqa 10–12 takror",
+      "women": "Qizlar uchun dumbaga juda mos. Past zinada vaznsiz boshlang.",
+      "variants": [
+        {"name": "Yon tomondan chiqish", "note": "Yon tomondan koʻtarilish dumbaning tashqi qismiga koʻproq yuk beradi."},
+        {"name": "Shtanga bilan chiqish", "note": "Tajribalilar uchun — vazn koʻproq, lekin muvozanatga talab yuqori."}
+      ],
+      "faq": [
+        {"q": "Platforma qanday balandlikda boʻlishi kerak?", "a": "Yangi boshlovchilarga — tizzadan past. Texnika ishonchli boʻlgach, tizza balandligigacha koʻtarish mumkin."},
+        {"q": "Platformaga chiqishni uyda qilsa boʻladimi?", "a": "Ha, mustahkam zina yoki baquvvat skameykada. Gantel oʻrniga suvli butilkalar yoki ryukzak mos keladi."}
+      ]
+    },
+    "similar": ["vypady-nazad", "bolgarskie-split-prisedaniya", "vypady-s-gantelyami"]
+  },
+  {
+    "slug": "prisedaniya-sumo-s-girey",
+    "group": "nogi",
+    "equipment": "giri",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Приседания сумо с гирей",
+      "title": "Приседания сумо с гирей: техника, ошибки, мышцы",
+      "desc": "Как правильно делать приседания сумо с гирей или гантелью: ширина стойки, разворот носков, глубина, ошибки и почему они нагружают внутреннюю часть бедра.",
+      "intro": "Приседания сумо — приседания в широкой стойке с развёрнутыми наружу носками. Гиря висит в руках между ног. Такая постановка сильнее нагружает внутреннюю поверхность бедра и ягодицы.",
+      "main": ["Ягодичные мышцы", "Приводящие мышцы бедра"],
+      "extra": ["Квадрицепс", "Бицепс бедра", "Мышцы кора"],
+      "steps": [
+        "Поставьте стопы заметно шире плеч, носки разверните наружу примерно на 30–45 градусов.",
+        "Возьмите гирю за ручку двумя руками, руки опущены прямо вниз.",
+        "Вдохните, напрягите живот, держите спину ровной.",
+        "Опускайтесь вниз, разводя колени в стороны носков.",
+        "Опуститесь, пока бёдра не станут параллельны полу или гиря почти не коснётся пола.",
+        "Поднимитесь, давя пятками в пол и сжимая ягодицы наверху."
+      ],
+      "mistakes": [
+        "Колени сводятся внутрь. В широкой стойке это особенно нагружает колени — держите их над носками.",
+        "Наклон корпуса вперёд и круглая спина. Держите грудь раскрытой.",
+        "Слишком широкая стойка. Если неудобно или тянет в паху, поставьте стопы уже.",
+        "Гиря раскачивается. Руки просто держат вес, не тянут его."
+      ],
+      "tips": [
+        "Ширина и разворот носков должны быть комфортными, а колени смотреть туда же, куда носки.",
+        "Чтобы сесть глубже, можно встать на две невысокие платформы.",
+        "Вместо гири подойдёт гантель, которую держат вертикально."
+      ],
+      "sets": "3 подхода по 12–15 повторений",
+      "women": "Популярное упражнение у девушек для ягодиц и внутренней поверхности бедра. Начните с лёгкой гири 8–12 кг.",
+      "variants": [
+        {"name": "Гоблет-приседания", "note": "Стойка уже, гиря у груди, больше нагрузки на квадрицепс."},
+        {"name": "Сумо-приседания с платформ", "note": "Стоя на двух опорах, можно опуститься глубже."}
+      ],
+      "faq": [
+        {"q": "Какие мышцы работают в приседаниях сумо?", "a": "Ягодичные мышцы и внутренняя поверхность бедра, помогают квадрицепс и задняя поверхность бедра."},
+        {"q": "Какой вес гири взять девушке?", "a": "Для начала обычно 8–12 кг. Вес подходит, если вы делаете 12–15 повторений с ровной спиной."}
+      ]
+    },
+    "uz": {
+      "name": "Girya bilan sumo oʻtirib-turish",
+      "title": "Girya bilan sumo oʻtirib-turish: texnika, xatolar, mushaklar",
+      "desc": "Girya yoki gantel bilan sumo oʻtirib-turishni qanday bajarish: turish kengligi, oyoq uchlari burilishi, chuqurlik, xatolar va sonning ichki qismiga taʼsir.",
+      "intro": "Sumo oʻtirib-turish — oyoq uchlari tashqariga burilgan keng turishda oʻtirib-turish. Girya qoʻllarda oyoqlar orasida osilib turadi. Bunday holat sonning ichki qismi va dumbaga koʻproq yuk beradi.",
+      "main": ["Dumba mushaklari", "Sonning ichki mushaklari"],
+      "extra": ["Kvadritseps (sonning old mushagi)", "Sonning orqa mushagi", "Kor mushaklari"],
+      "steps": [
+        "Oyoqlarni yelkadan ancha kengroq qoʻying, uchlarini taxminan 30–45 gradusga tashqariga buring.",
+        "Giryani dastasidan ikki qoʻl bilan ushlang, qoʻllar toʻgʻri pastga tushirilgan.",
+        "Nafas oling, qorinni taranglang, belni tekis tuting.",
+        "Tizzalarni oyoq uchlari tomonga ochib, pastga tushing.",
+        "Son pol bilan parallel boʻlguncha yoki girya polga deyarli tekkuncha tushing.",
+        "Tovonlar bilan polni itarib koʻtariling va yuqorida dumbani siqing."
+      ],
+      "mistakes": [
+        "Tizzalar ichkariga yaqinlashadi. Keng turishda bu tizzaga ayniqsa yuk beradi — ularni oyoq uchlari ustida tuting.",
+        "Gavdani oldinga egish va bukik bel. Koʻkrakni ochiq tuting.",
+        "Juda keng turish. Noqulay boʻlsa yoki chov tortsa, oyoqlarni torroq qoʻying.",
+        "Girya tebranadi. Qoʻllar vaznni shunchaki ushlab turadi, tortmaydi."
+      ],
+      "tips": [
+        "Kenglik va oyoq uchlari burilishi qulay boʻlsin, tizzalar esa oyoq uchlari bilan bir tomonga qarasin.",
+        "Chuqurroq oʻtirish uchun ikkita past platformaga turish mumkin.",
+        "Girya oʻrniga tik ushlangan gantel ham boʻladi."
+      ],
+      "sets": "3 yondashuv, har birida 12–15 takror",
+      "women": "Qizlar orasida dumba va sonning ichki qismi uchun mashhur mashq. 8–12 kg yengil giryadan boshlang.",
+      "variants": [
+        {"name": "Goblet oʻtirib-turish", "note": "Torroq turish, girya koʻkrak oldida, kvadritsepsga koʻproq yuk."},
+        {"name": "Platformalarda sumo oʻtirib-turish", "note": "Ikki tayanchda turib, chuqurroq tushish mumkin."}
+      ],
+      "faq": [
+        {"q": "Sumo oʻtirib-turishda qaysi mushaklar ishlaydi?", "a": "Dumba mushaklari va sonning ichki qismi, kvadritseps va sonning orqasi yordam beradi."},
+        {"q": "Qizlar qancha ogʻir girya olishi kerak?", "a": "Boshlash uchun odatda 8–12 kg. Bel tekis holda 12–15 takror qila olsangiz, vazn mos."}
+      ]
+    },
+    "similar": ["goblet-prisedaniya-s-gantelyu", "rumynskaya-tyaga-so-shtangoy", "prisedaniya-bez-vesa-doma"]
+  }
+]

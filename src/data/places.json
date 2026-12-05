@@ -8931,7 +8931,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "shifokor-sport-majmuasi-tashkent",
@@ -8954,7 +8955,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "adidas-tashkent",
@@ -8975,7 +8977,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "adidas-tashkent-n23049",
@@ -8996,7 +8999,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 10:00-22:00; Su 10:00-20:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "aero-gym-tashkent",
@@ -9017,7 +9021,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 09:00-00:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "aikido-tashkent",
@@ -9038,7 +9043,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "air-gym-tashkent",
@@ -9059,7 +9065,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "almaz-tashkent",
@@ -9080,7 +9087,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "aquasar-tashkent",
@@ -9103,7 +9111,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "athletica-tashkent",
@@ -9124,7 +9133,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "bestarena-tashkent",
@@ -9147,7 +9157,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "bowling-tashkent",
@@ -9170,7 +9181,8 @@
   "sports": [
    "10pin"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "centris-tashkent",
@@ -9191,7 +9203,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "challenge-tashkent",
@@ -9212,7 +9225,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "chekhov-club-tashkent",
@@ -9233,7 +9247,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "chekhov-group-tashkent",
@@ -9254,7 +9269,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "chekhov-light-sport-club-tashkent",
@@ -9275,7 +9291,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "city-chess-tashkent",
@@ -9296,7 +9313,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "city-fitness-tashkent",
@@ -9317,7 +9335,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "uchtepa"
  },
  {
   "slug": "d-lux-studio-tashkent",
@@ -9338,7 +9357,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "darvoza-tashkent",
@@ -9359,7 +9379,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "di-sport-tashkent",
@@ -9380,7 +9401,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "di-sport-tashkent-n98423",
@@ -9401,7 +9423,8 @@
   "telegram": null,
   "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 11:00-18:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "dinamo-tashkent",
@@ -9422,7 +9445,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "disport-tashkent",
@@ -9443,7 +9467,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 10:00-21:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "everlast-tashkent",
@@ -9464,7 +9489,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 10:30-22:30",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "extreme-fitness-tashkent",
@@ -9485,7 +9511,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "extreme-zone-tashkent",
@@ -9508,7 +9535,8 @@
   "sports": [
    "climbing"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "fit-pro-gym-tashkent",
@@ -9529,7 +9557,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "fitness-pro-tashkent",
@@ -9550,7 +9579,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "forward-gym-tashkent",
@@ -9571,7 +9601,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "fs-women-tashkent",
@@ -9592,7 +9623,8 @@
   "telegram": "https://t.me/freshstartfit",
   "opening_hours": "Mo-Sa 07:30-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "galaxy-bowling-tashkent",
@@ -9615,7 +9647,8 @@
   "sports": [
    "10pin"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "gladiator-tashkent",
@@ -9636,7 +9669,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "gosport-tashkent",
@@ -9657,7 +9691,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "grampus-tashkent",
@@ -9678,7 +9713,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "hockey-planet-tashkent",
@@ -9701,7 +9737,8 @@
   "sports": [
    "ice_hockey"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "hummer-tashkent",
@@ -9722,7 +9759,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "ideal-fitness-tashkent",
@@ -9743,7 +9781,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "impulse-tashkent",
@@ -9764,7 +9803,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "impulse-fitness-tashkent",
@@ -9787,7 +9827,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "inside-fit-tashkent",
@@ -9810,7 +9851,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "inter-nation-school-tashkent",
@@ -9833,7 +9875,8 @@
   "sports": [
    "10pin"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "intersport-tashkent",
@@ -9854,7 +9897,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "jokey-tashkent",
@@ -9877,7 +9921,8 @@
   "sports": [
    "equestrian"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "sergeli"
  },
  {
   "slug": "joy-bowling-club-tashkent",
@@ -9900,7 +9945,8 @@
   "sports": [
    "10pin"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "kangoo-jumps-tashkent",
@@ -9921,7 +9967,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 10:00-21:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "lemonfit-tashkent",
@@ -9942,7 +9989,8 @@
   "telegram": "https://t.me/lemonfit",
   "opening_hours": "24/7",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "life-fitness-tashkent",
@@ -9963,7 +10011,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "magic-galaxy-wellness-sport-centr-tashkent",
@@ -9984,7 +10033,8 @@
   "telegram": null,
   "opening_hours": "Mo-Fr 10:00-23:00; Sa-Su 10:00-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "uchtepa"
  },
  {
   "slug": "master-sport-tashkent",
@@ -10005,7 +10055,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "max-sport-tashkent",
@@ -10026,7 +10077,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "megafitness-tashkent",
@@ -10047,7 +10099,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "mens-fit-tashkent",
@@ -10068,7 +10121,8 @@
   "telegram": null,
   "opening_hours": "24/7",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "mini-futbol-zali-tashkent",
@@ -10091,7 +10145,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "my-sport-tashkent",
@@ -10112,7 +10167,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "nika-tashkent",
@@ -10133,7 +10189,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "ozbekiston-milliy-universitet-suv-sport-saroyi-tashkent",
@@ -10156,7 +10213,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "ozbekiston-sport-turlarini-rivojlantirish-va-sportni-targib-tashkent",
@@ -10177,7 +10235,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "old-school-tashkent",
@@ -10200,7 +10259,8 @@
   "sports": [
    "боевые_искусства_mma"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "olimpion-fitness-center-tashkent",
@@ -10221,7 +10281,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 09:00-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "olympic-tashkent",
@@ -10244,7 +10305,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "ozone-tashkent",
@@ -10267,7 +10329,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "paxtakor-futbolnaya-forma-tashkent",
@@ -10288,7 +10351,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "powergym-tashkent",
@@ -10316,7 +10380,8 @@
    "skateboard",
    "water_sports"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "profitness-tashkent",
@@ -10339,7 +10404,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "proform-gym-tashkent",
@@ -10360,7 +10426,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "rider-sport-market-tashkent",
@@ -10381,7 +10448,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "saodat-tashkent",
@@ -10402,7 +10470,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "sport-line-tashkent",
@@ -10423,7 +10492,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 07:00-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "sport-zali-tashkent",
@@ -10444,7 +10514,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "sportsgood-tashkent",
@@ -10465,7 +10536,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "sportzal-tashkent",
@@ -10486,7 +10558,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "status-fitness-tashkent",
@@ -10509,7 +10582,8 @@
   "sports": [
    "athletics"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "status-fitness2-tashkent",
@@ -10532,7 +10606,8 @@
   "sports": [
    "gym"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "strong-gym-trenazhyornyy-zal-tashkent",
@@ -10553,7 +10628,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "suzish-tashkent",
@@ -10576,7 +10652,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "table-tennis-tashkent",
@@ -10597,7 +10674,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "tatu-sport-zali-tashkent",
@@ -10620,7 +10698,8 @@
   "sports": [
    "baseball"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "technogym-tashkent",
@@ -10643,7 +10722,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "texas-tashkent",
@@ -10666,7 +10746,8 @@
   "sports": [
    "shooting"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "top-gym-tashkent",
@@ -10687,7 +10768,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "tower-gym-tashkent",
@@ -10710,7 +10792,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "traktor-tashkent",
@@ -10731,7 +10814,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "uchkun-tashkent",
@@ -10754,7 +10838,8 @@
   "sports": [
    "tennis"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "ufc-gym-uzbekistan-tashkent",
@@ -10777,7 +10862,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "villa-grand-tashkent",
@@ -10798,7 +10884,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "volna-uz-tashkent",
@@ -10821,7 +10908,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "wellness-fitness-tashkent",
@@ -10842,7 +10930,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "world-gym-tashkent",
@@ -10863,7 +10952,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "world-gym-trenajor-zali-tashkent",
@@ -10888,7 +10978,8 @@
    "fitness",
    "crossfit"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "wut-sports-hall-food-court-tashkent",
@@ -10909,7 +11000,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "xfit-tashkent",
@@ -10930,7 +11022,8 @@
   "telegram": "https://t.me/+998910083333",
   "opening_hours": "24/7",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "yunusobod-tumani-2-bosm-tashkent",
@@ -10951,7 +11044,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "aviel-tashkent",
@@ -10972,7 +11066,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "rahat-avtodromi-tashkent",
@@ -10995,7 +11090,8 @@
   "sports": [
    "karting"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "avtodrom-uchebnaya-ploschadka-tashkent",
@@ -11018,7 +11114,8 @@
   "sports": [
    "motor"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "aykido-aykikay-tashkent",
@@ -11039,7 +11136,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 07:00-21:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "alpomish-yubileyniy-tashkent",
@@ -11062,7 +11160,8 @@
   "sports": [
    "ice_hockey"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "alfar-tashkent",
@@ -11083,7 +11182,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 09:00-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "argamak-sher-tashkent",
@@ -11106,7 +11206,8 @@
   "sports": [
    "equestrian"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "atlant-tashkent",
@@ -11127,7 +11228,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "basseyn-tashkent",
@@ -11150,7 +11252,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "basseyn-delfin-tashkent",
@@ -11173,7 +11276,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "basseyn-i-trenazhernyy-zal-tashkent",
@@ -11194,7 +11298,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "sergeli"
  },
  {
   "slug": "basseyn-mves-tashkent",
@@ -11217,7 +11322,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "basseyn-mo-ruz-tashkent",
@@ -11240,7 +11346,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "basseyn-s-volnami-tashkent",
@@ -11261,7 +11368,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "batutnyy-tsentr-galaktika-tashkent",
@@ -11282,7 +11390,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "batutnyy-tsentr-ifly-tashkent",
@@ -11303,7 +11412,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 10:00-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "bektemir-1-son-sport-maktabi-tashkent",
@@ -11326,7 +11436,8 @@
   "sports": [
    "tennis"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "buka-tashkent",
@@ -11347,7 +11458,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 10:00-20:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "bo-r-jar-sport-tashkent",
@@ -11368,7 +11480,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "burevestnik-tashkent",
@@ -11391,7 +11504,8 @@
   "sports": [
    "tennis"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "vavilon-trenazhernyy-zal-tashkent",
@@ -11412,7 +11526,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "olimpiya-velosport-treki-tashkent",
@@ -11435,7 +11550,8 @@
   "sports": [
    "cycling"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "globus-tashkent",
@@ -11456,7 +11572,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "golf-klub-tashkent",
@@ -11477,7 +11594,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "suv-sport-saroyi-tashkent",
@@ -11500,7 +11618,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "dvorets-vodnogo-sporta-federatsii-profsoyuzov-uzbekistana-tashkent",
@@ -11523,7 +11642,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "suv-sport-saroyi-tashkent-w69787",
@@ -11546,7 +11666,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "delfin-tashkent",
@@ -11569,7 +11690,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "uchtepa"
  },
  {
   "slug": "delfin-tashkent-w21286",
@@ -11592,7 +11714,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "detskiy-basseyn-tashkent",
@@ -11613,7 +11736,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "detskiy-basseyn-na-izmalova-tashkent",
@@ -11634,7 +11758,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "detskiy-sportivny-klub-i-ploschadka-tashkent",
@@ -11655,7 +11780,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "detskiy-sportivnyy-klub-tashkent",
@@ -11676,7 +11802,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "detsko-yunosheskaya-sportivnaya-shkola-chilanzarskogo-rayona-tashkent",
@@ -11697,7 +11824,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "yashnabod-tumani-1-sonli-bolalar-osmirlar-sport-maktabi-tashkent",
@@ -11720,7 +11848,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "detsko-yunosheskaya-sportivnaya-shkola-38-tashkent",
@@ -11741,7 +11870,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "1-sonli-bolalar-va-osmirlar-sport-maktabi-tashkent",
@@ -11762,7 +11892,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "detsko-yunosheskaya-sportivnaya-shkola-1-mirzo-ulugbekskogo-tashkent",
@@ -11785,7 +11916,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "dinamo-tashkent-n58971",
@@ -11806,7 +11938,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "dita-sport-dizayn-tashkent",
@@ -11827,7 +11960,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 10:00-13:00, 14:00-17:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "dostlik-tashkent",
@@ -11850,7 +11984,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "dustlik-lokomotiv-tashkent",
@@ -11871,7 +12006,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "zhenskiy-fitnes-klub-nika-sport-tashkent",
@@ -11892,7 +12028,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "zal-boksa-tashkent",
@@ -11913,7 +12050,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "sergeli"
  },
  {
   "slug": "zal-dzyudo-tashkent",
@@ -11936,7 +12074,8 @@
   "sports": [
    "judo"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "zal-sambo-tashkent",
@@ -11959,7 +12098,8 @@
   "sports": [
    "sambo"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "zevs-tashkent",
@@ -11980,7 +12120,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "sergeli"
  },
  {
   "slug": "zenit-tashkent",
@@ -12001,7 +12142,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "instrumentalschik-tashkent",
@@ -12022,7 +12164,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "stone-force-tashkent",
@@ -12043,7 +12186,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "kachalka-tashkent",
@@ -12064,7 +12208,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "konno-sportivnaya-shkola-tashkent",
@@ -12087,7 +12232,8 @@
   "sports": [
    "equestrian"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "krossfit-mix-fight-tashkent",
@@ -12108,7 +12254,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "wwinter-tennis-court-tashkent",
@@ -12131,7 +12278,8 @@
   "sports": [
    "tennis"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "lokomotiv-tashkent",
@@ -12152,7 +12300,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "loft-tashkent",
@@ -12173,7 +12322,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "magazin-sportivnogo-pitaniya-tashkent",
@@ -12194,7 +12344,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "magazin-sportivnoy-odezhdy-tashkent",
@@ -12215,7 +12366,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "mark-avreliy-tashkent",
@@ -12236,7 +12388,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "uchtepa"
  },
  {
   "slug": "mayak-tashkent",
@@ -12257,7 +12410,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "mezhvuzovskiy-sportivnyy-kompleks-tashkent",
@@ -12278,7 +12432,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "mezhdunarodnaya-futbolnaya-shkola-junior-tashkent",
@@ -12301,7 +12456,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "xalqaro-shaxmat-akademiyasi-tashkent",
@@ -12324,7 +12480,8 @@
   "sports": [
    "chess"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "metrostroy-tashkent",
@@ -12345,7 +12502,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "mehnat-tashkent",
@@ -12366,7 +12524,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "mubina-tashkent",
@@ -12387,7 +12546,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "na-5m-ryadu-otlichnyy-magazin-sport-tovarov-tashkent",
@@ -12408,7 +12568,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "nastolnyy-tennis-tashkent",
@@ -12431,7 +12592,8 @@
   "sports": [
    "table_tennis"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "nastolnyy-tennis-tashkent-n61688",
@@ -12452,7 +12614,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "milliy-stadion-bunyodkor-tashkent",
@@ -12475,7 +12638,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "ozdorovitelnyy-krytyy-basseyn-tashkent",
@@ -12498,7 +12662,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "ozdorovitelnyy-tsentr-tashkent",
@@ -12519,7 +12684,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "ozon-tashkent",
@@ -12540,7 +12706,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 07:00-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "okibat-tashkent",
@@ -12563,7 +12730,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "olimpiya-shaharchasi-tashkent",
@@ -12584,7 +12752,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "olimpiya-stadioni-tashkent",
@@ -12605,7 +12774,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "planeta-sporta-tashkent",
@@ -12626,7 +12796,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "ploschadka-dlya-kataniya-na-rolikakh-tashkent",
@@ -12649,7 +12820,8 @@
   "sports": [
    "roller_skating"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "sergeli"
  },
  {
   "slug": "ploschadka-dlya-stritbola-besplatnaya-tashkent",
@@ -12672,7 +12844,8 @@
   "sports": [
    "basketball"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "pfk-oq-tepa-tashkent",
@@ -12695,7 +12868,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "respublikanskaya-detskaya-shkola-olimpiyskogo-rezerva-po-vod-tashkent",
@@ -12718,7 +12892,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "respublikanskaya-sportivnaya-detsko-yunosheskaya-shkola-olim-tashkent",
@@ -12741,7 +12916,8 @@
   "sports": [
    "gymnastics"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "gimnastika-sport-turlari-bo-yicha-respublika-olimpiya-zaxira-tashkent",
@@ -12762,7 +12938,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "respublika-olimpiya-zaxiralari-tennis-maktabi-tashkent",
@@ -12785,7 +12962,8 @@
   "sports": [
    "tennis"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "respublikanskoe-uchilische-olimpiyskogo-rezerva-tashkent",
@@ -12806,7 +12984,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "sakhar-tashkent",
@@ -12827,7 +13006,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "sk-olimpiya-tashkent",
@@ -12848,7 +13028,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "sk-lokomotiv-tashkent",
@@ -12869,7 +13050,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "skalodrom-tashkent",
@@ -12892,7 +13074,8 @@
   "sports": [
    "climbing"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "sobachiy-park-tashkent",
@@ -12915,7 +13098,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "spartak-sogdiana-tashkent",
@@ -12936,7 +13120,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "spetsializirovannaya-detsko-yunosheskaya-sportivnaya-shkola-tashkent",
@@ -12957,7 +13142,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "spetsialnaya-detskaya-sportivnaya-shkola-podgotovki-yunoshes-tashkent",
@@ -12980,7 +13166,8 @@
   "sports": [
    "volleyball"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "sport-kompleks-mves-tashkent",
@@ -13001,7 +13188,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "sport-kompleks-ttz-tashkent",
@@ -13022,7 +13210,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "sport-tovary-tashkent",
@@ -13043,7 +13232,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "kamol-murodov-nomidagi-sport-maktabi-tashkent",
@@ -13066,7 +13256,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "uchtepa"
  },
  {
   "slug": "sportivnaya-shkola-2-tashkent",
@@ -13087,7 +13278,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "sportivnyy-klub-mo-ruz-tashkent",
@@ -13110,7 +13302,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "yoshlik-sport-majmuasi-tashkent",
@@ -13131,7 +13324,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "umid-sport-majmuasi-tashkent",
@@ -13154,7 +13348,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "sportkompleks-tashkent",
@@ -13175,7 +13370,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "sporttovary-shukhrat-tashkent",
@@ -13196,7 +13392,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "uchtepa"
  },
  {
   "slug": "stadion-start-nbu-tashkent",
@@ -13217,7 +13414,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "dinamo-stadioni-tashkent",
@@ -13238,7 +13436,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "milliy-stadioni-tashkent",
@@ -13261,7 +13460,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "jora-xonazarov-nomidagi-stadion-tashkent",
@@ -13286,7 +13486,8 @@
    "football",
    "gymnastics"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "start-tashkent",
@@ -13307,7 +13508,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "studiya-tantsa-tashkent",
@@ -13328,7 +13530,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "lakeside-tashkent-golf-club-tashkent",
@@ -13349,7 +13552,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "tekstilschik-tashkent",
@@ -13372,7 +13576,8 @@
   "sports": [
    "soccer"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "tigr-tashkent",
@@ -13393,7 +13598,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "tonus-klub-tashkent-na-oybeke-tashkent",
@@ -13416,7 +13622,8 @@
   "sports": [
    "фитнес"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "tonus-klub-tashkent-na-okkurganskoy-tashkent",
@@ -13439,7 +13646,8 @@
   "sports": [
    "фитнес"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "trenazhernaya-tashkent",
@@ -13460,7 +13668,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "uchtepa"
  },
  {
   "slug": "trenazhernyy-zal-tashkent",
@@ -13481,7 +13690,8 @@
   "telegram": null,
   "opening_hours": "Mo-Su 09:00-22:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "trenazhernyy-zal-profit-tashkent",
@@ -13502,7 +13712,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "trenazhernyy-zal-power-up-tashkent",
@@ -13523,7 +13734,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 09:00-21:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "trenazhyornyy-zal-tashkent",
@@ -13544,7 +13756,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "trenazhyornyy-zal-tashkent-n66985",
@@ -13565,7 +13778,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "trenazhyornyy-zal-sportway-tashkent",
@@ -13586,7 +13800,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "turniki-tashkent",
@@ -13609,7 +13824,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "universal-sport-majmuasi-tashkent",
@@ -13630,7 +13846,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "federatsiya-gimnastiki-uzbekistana-tashkent",
@@ -13651,7 +13868,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "ozbkeiston-yengil-atletika-federatsiyasi-tashkent",
@@ -13681,7 +13899,8 @@
    "long_jump",
    "throwing_sports"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "fitnes-tashkent",
@@ -13702,7 +13921,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "sergeli"
  },
  {
   "slug": "fitnes-zal-olimpik-tashkent",
@@ -13723,7 +13943,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 09:00-23:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "fitnes-klub-befit-tashkent",
@@ -13744,7 +13965,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "fitnes-klub-arena-tashkent",
@@ -13765,7 +13987,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "fitnes-klub-dlya-semi-tashkent",
@@ -13786,7 +14009,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 10:00-21:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "fitnes-studiya-ganbaro-tashkent",
@@ -13807,7 +14031,8 @@
   "telegram": null,
   "opening_hours": "Mo-Sa 08:00-10:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "fitness-centre-tashkent",
@@ -13830,7 +14055,8 @@
   "sports": [
    "fitness"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "fitnes-tsentr-tashkent",
@@ -13851,7 +14077,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "fitnes-tsentr-tashkent-n95631",
@@ -13874,7 +14101,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "olmazor"
  },
  {
   "slug": "fitnes-tsentr-tashkent-n28168",
@@ -13897,7 +14125,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "futbolnyy-stadion-tashkent",
@@ -13918,7 +14147,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "khamzinskiy-vatanparvar-tashkent",
@@ -13939,7 +14169,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "khamzinskiy-stk-po-kartingu-tashkent",
@@ -13962,7 +14193,8 @@
   "sports": [
    "karting"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yashnobod"
  },
  {
   "slug": "humo-arena-tashkent",
@@ -13985,7 +14217,8 @@
   "sports": [
    "ice_skating"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "paxtakor-markaziy-stadioni-tashkent",
@@ -14006,7 +14239,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "cheburashka-tashkent",
@@ -14029,7 +14263,8 @@
   "sports": [
    "swimming"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "chekhov-yulduz-tashkent",
@@ -14050,7 +14285,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "chekhov-klub-tashkent",
@@ -14071,7 +14307,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yakkasaroy"
  },
  {
   "slug": "chekhov-layt-tashkent",
@@ -14092,7 +14329,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "shkola-boksa-tashkent",
@@ -14115,7 +14353,8 @@
   "sports": [
    "box"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "chilonzor"
  },
  {
   "slug": "jalolov-boks-mahorati-maktabi-tashkent",
@@ -14136,7 +14375,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "shkola-borby-im-a-taymazova-tashkent",
@@ -14157,7 +14397,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "shkola-gimnastiki-tashkent",
@@ -14178,7 +14419,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "shkola-fudokan-karate-tashkent",
@@ -14199,7 +14441,8 @@
   "telegram": null,
   "opening_hours": "Mo, We, Fr 18:00-20:00",
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": null
  },
  {
   "slug": "exam-field-tashkent",
@@ -14222,7 +14465,8 @@
   "sports": [
    "motor"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirobod"
  },
  {
   "slug": "yugnaki-tashkent",
@@ -14245,7 +14489,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "mirzo-ulugbek"
  },
  {
   "slug": "yunusobod-tashkent",
@@ -14268,7 +14513,8 @@
   "sports": [
    "tennis"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "district": "yunusobod"
  },
  {
   "slug": "alpomish-termez",

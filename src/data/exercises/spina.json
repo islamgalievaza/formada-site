@@ -1,0 +1,2216 @@
+[
+  {
+    "slug": "podtyagivaniya-shirokim-hvatom",
+    "group": "spina",
+    "equipment": "turnik",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Подтягивания широким хватом",
+      "title": "Подтягивания широким хватом: техника, ошибки, мышцы",
+      "desc": "Как правильно подтягиваться широким хватом: техника по шагам, какие мышцы спины работают, частые ошибки и как научиться подтягиваться с нуля.",
+      "intro": "Подтягивания широким хватом — базовое упражнение для ширины спины. Тянете свой вес, поэтому нагружаются широчайшие, середина спины и руки. Нужен только турник.",
+      "main": [
+        "Широчайшие мышцы спины"
+      ],
+      "extra": [
+        "Бицепс",
+        "Ромбовидные мышцы",
+        "Средняя и нижняя трапеция",
+        "Задняя дельта",
+        "Предплечья"
+      ],
+      "steps": [
+        "Возьмитесь за перекладину хватом сверху, руки чуть шире плеч.",
+        "Повисните на прямых руках, сведите лопатки вниз, ноги можно скрестить.",
+        "Тяните локти вниз и к бокам, поднимая грудь к перекладине.",
+        "Поднимайтесь, пока подбородок не окажется выше перекладины.",
+        "Задержитесь на секунду наверху, не теряя напряжения в спине.",
+        "Медленно опуститесь до почти прямых рук, не расслабляя плечи полностью."
+      ],
+      "mistakes": [
+        "Раскачка и рывки ногами — нагрузка уходит со спины, растёт риск травмы плеча.",
+        "Неполная амплитуда: подтягивание «на полшишечки» без опускания вниз.",
+        "Слишком широкий хват — плечам неудобно, амплитуда короче, спина работает хуже.",
+        "Плечи поднимаются к ушам — тянет шея и трапеция вместо широчайших.",
+        "Резкий сброс вниз — нагрузка на связки локтя и плеча."
+      ],
+      "tips": [
+        "Думайте, что тянете локти в задние карманы, а не подтягиваете себя руками.",
+        "Если не получается ни раза — начните с негативов: запрыгните наверх и опускайтесь 3–5 секунд.",
+        "Используйте резиновую петлю или гравитрон, пока не выйдет 5 чистых повторов.",
+        "Не делайте до отказа каждый подход — техника важнее числа."
+      ],
+      "sets": "3–4 подхода по 5–10 повторений",
+      "women": "Девушкам удобно начинать с гравитрона, резиновой петли или австралийских подтягиваний, постепенно уменьшая помощь.",
+      "variants": [
+        {
+          "name": "Подтягивания обратным хватом",
+          "note": "ладони к себе, больше работает бицепс, обычно легче"
+        },
+        {
+          "name": "Тяга верхнего блока к груди",
+          "note": "то же движение в тренажёре, вес можно подобрать"
+        },
+        {
+          "name": "Подтягивания в гравитроне",
+          "note": "тренажёр с противовесом облегчает подъём"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какие мышцы работают при подтягиваниях широким хватом?",
+          "a": "В основном широчайшие мышцы спины. Помогают бицепс, середина спины, задняя дельта и предплечья."
+        },
+        {
+          "q": "Как научиться подтягиваться с нуля?",
+          "a": "Делайте медленные негативы, вис на турнике, австралийские подтягивания и подтягивания с резинкой 2–3 раза в неделю."
+        },
+        {
+          "q": "Подтягиваться до груди или до подбородка?",
+          "a": "Достаточно, чтобы подбородок был выше перекладины. Тянуться грудью можно, если это не ломает технику."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Turnikda keng ushlab tortilish",
+      "title": "Turnikda keng ushlab tortilish: texnika, xatolar, mushaklar",
+      "desc": "Turnikda keng ushlab qanday toʻgʻri tortilish kerak: bosqichma-bosqich texnika, orqaning qaysi mushaklari ishlaydi, xatolar va noldan oʻrganish.",
+      "intro": "Keng ushlab tortilish — orqani kengaytirish uchun asosiy mashq. Oʻz vazningizni koʻtarasiz, shuning uchun orqaning keng mushagi, orqa oʻrtasi va qoʻllar ishlaydi. Faqat turnik kerak.",
+      "main": [
+        "Orqaning keng mushaklari"
+      ],
+      "extra": [
+        "Biseps",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta va pastki qismi",
+        "Orqa delta",
+        "Bilak mushaklari"
+      ],
+      "steps": [
+        "Turnikni ustidan ushlang, qoʻllar yelkadan biroz kengroq.",
+        "Toʻgʻri qoʻllarda osiling, kuraklarni pastga tushiring, oyoqlarni chalishtirsangiz boʻladi.",
+        "Tirsaklarni pastga va yonga torting, koʻkrakni turnikka koʻtaring.",
+        "Iyagingiz turnikdan yuqoriga chiqquncha koʻtariling.",
+        "Tepada bir soniya toʻxtang, orqadagi zoʻriqishni yoʻqotmang.",
+        "Sekin, qoʻllar deyarli toʻgʻrilanguncha tushing, yelkalarni butunlay boʻshashtirmang."
+      ],
+      "mistakes": [
+        "Oyoq bilan silkinish va siltash — yuk orqadan ketadi, yelka jarohati xavfi oshadi.",
+        "Toʻliq boʻlmagan amplituda: pastga tushmasdan yarim tortilish.",
+        "Juda keng ushlash — yelkaga noqulay, amplituda qisqaradi, orqa yomonroq ishlaydi.",
+        "Yelkalar quloqqa koʻtariladi — keng mushak oʻrniga boʻyin va trapetsiya tortadi.",
+        "Pastga keskin tushish — tirsak va yelka paylariga yuk."
+      ],
+      "tips": [
+        "Oʻzingizni qoʻl bilan tortyapman deb emas, tirsaklarni orqa choʻntakka tortyapman deb oʻylang.",
+        "Bir marta ham chiqmasa — negativlardan boshlang: tepaga sakrab chiqib, 3–5 soniyada tushing.",
+        "5 ta toza takrorlash chiqmaguncha rezina halqa yoki gravitrondan foydalaning.",
+        "Har yondashuvni holdan toyguncha qilmang — sondan koʻra texnika muhim."
+      ],
+      "sets": "3–4 yondashuv, 5–10 takrorlashdan",
+      "women": "Qizlarga gravitron, rezina halqa yoki avstraliyacha tortilishdan boshlab, yordamni asta-sekin kamaytirish qulay.",
+      "variants": [
+        {
+          "name": "Teskari ushlab tortilish",
+          "note": "kaftlar oʻzingizga qaragan, biseps koʻproq ishlaydi, odatda osonroq"
+        },
+        {
+          "name": "Yuqori blokni koʻkrakka tortish",
+          "note": "xuddi shu harakat trenajyorda, vaznni tanlash mumkin"
+        },
+        {
+          "name": "Gravitronda tortilish",
+          "note": "qarshi ogʻirlikli trenajyor koʻtarilishni yengillashtiradi"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Keng ushlab tortilishda qaysi mushaklar ishlaydi?",
+          "a": "Asosan orqaning keng mushaklari. Biseps, orqa oʻrtasi, orqa delta va bilaklar yordam beradi."
+        },
+        {
+          "q": "Turnikda tortilishni noldan qanday oʻrganish mumkin?",
+          "a": "Haftasiga 2–3 marta sekin negativlar, turnikda osilish, avstraliyacha tortilish va rezina bilan tortilish qiling."
+        },
+        {
+          "q": "Koʻkrakkacha tortilish kerakmi yoki iyakkachami?",
+          "a": "Iyak turnikdan yuqoriga chiqsa yetarli. Texnika buzilmasa, koʻkrak bilan tortilsangiz ham boʻladi."
+        }
+      ]
+    },
+    "similar": [
+      "podtyagivaniya-obratnym-hvatom",
+      "tyaga-verhnego-bloka-k-grudi",
+      "avstraliyskie-podtyagivaniya"
+    ]
+  },
+  {
+    "slug": "podtyagivaniya-obratnym-hvatom",
+    "group": "spina",
+    "equipment": "turnik",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Подтягивания обратным хватом",
+      "title": "Подтягивания обратным хватом: техника и ошибки",
+      "desc": "Подтягивания обратным хватом: как делать правильно, какие мышцы работают — спина и бицепс, частые ошибки и чем отличаются от прямого хвата.",
+      "intro": "Подтягивания обратным хватом делают ладонями к себе. Бицепс включается сильнее, поэтому многим они даются легче, чем широкий хват. Хорошо нагружают широчайшие и руки.",
+      "main": [
+        "Широчайшие мышцы спины",
+        "Бицепс"
+      ],
+      "extra": [
+        "Плечевая мышца",
+        "Ромбовидные мышцы",
+        "Нижняя трапеция",
+        "Предплечья"
+      ],
+      "steps": [
+        "Возьмитесь за перекладину снизу, ладони к себе, руки на ширине плеч.",
+        "Повисните на прямых руках и опустите плечи вниз, от ушей.",
+        "Напрягите пресс, чтобы корпус не раскачивался.",
+        "Тяните локти вниз вдоль корпуса, поднимая грудь к перекладине.",
+        "Поднимитесь, пока подбородок не будет выше перекладины.",
+        "Опускайтесь медленно, 2–3 секунды, до почти прямых рук."
+      ],
+      "mistakes": [
+        "Рывки и раскачка — работает инерция, а не мышцы.",
+        "Резкое опускание с полным расслаблением — нагрузка на локти и связки бицепса.",
+        "Тянуться подбородком вверх, запрокидывая голову, — страдает шея.",
+        "Слишком узкий хват — давит на запястья и локти."
+      ],
+      "tips": [
+        "Хват на ширине плеч — самый удобный для запястий.",
+        "Держите грудь раскрытой, не сутультесь наверху.",
+        "Если болят локти — попробуйте нейтральный хват (ладони друг к другу).",
+        "Хорошее упражнение, чтобы набрать первые повторения, а потом перейти к широкому хвату."
+      ],
+      "sets": "3–4 подхода по 6–10 повторений",
+      "women": "Начните с гравитрона или резиновой петли. Обратный хват обычно осваивается быстрее прямого.",
+      "variants": [
+        {
+          "name": "Подтягивания широким хватом",
+          "note": "хват сверху, больше акцент на ширину спины"
+        },
+        {
+          "name": "Подтягивания нейтральным хватом",
+          "note": "ладони друг к другу, мягче для локтей и запястий"
+        },
+        {
+          "name": "Тяга верхнего блока обратным хватом",
+          "note": "то же движение в тренажёре с подбором веса"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что лучше: подтягивания прямым или обратным хватом?",
+          "a": "Оба варианта качают спину. Обратный сильнее включает бицепс и обычно легче, прямой больше нагружает широчайшие. Хорошо чередовать."
+        },
+        {
+          "q": "Подтягивания обратным хватом качают бицепс?",
+          "a": "Да, бицепс здесь работает заметно сильнее, чем при прямом хвате, но основная нагрузка всё равно на спину."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Turnikda teskari ushlab tortilish",
+      "title": "Teskari ushlab tortilish: texnika va xatolar",
+      "desc": "Turnikda teskari ushlab tortilish: qanday toʻgʻri bajarish, qaysi mushaklar ishlaydi — orqa va biseps, xatolar va toʻgʻri ushlashdan farqi.",
+      "intro": "Teskari ushlab tortilishda kaftlar oʻzingizga qaraydi. Biseps kuchliroq ishlaydi, shuning uchun koʻpchilikka keng ushlashdan osonroq. Orqaning keng mushaklari va qoʻllarni yaxshi yuklaydi.",
+      "main": [
+        "Orqaning keng mushaklari",
+        "Biseps"
+      ],
+      "extra": [
+        "Yelka mushagi (brachialis)",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning pastki qismi",
+        "Bilak mushaklari"
+      ],
+      "steps": [
+        "Turnikni pastdan ushlang, kaftlar oʻzingizga, qoʻllar yelka kengligida.",
+        "Toʻgʻri qoʻllarda osiling va yelkalarni quloqdan pastga tushiring.",
+        "Tana silkinmasligi uchun qorin mushaklarini taranglang.",
+        "Tirsaklarni tana boʻylab pastga torting, koʻkrakni turnikka koʻtaring.",
+        "Iyagingiz turnikdan yuqoriga chiqquncha koʻtariling.",
+        "2–3 soniyada sekin, qoʻllar deyarli toʻgʻrilanguncha tushing."
+      ],
+      "mistakes": [
+        "Siltash va silkinish — mushak emas, inersiya ishlaydi.",
+        "Butunlay boʻshashib keskin tushish — tirsak va biseps paylariga yuk.",
+        "Boshni orqaga tashlab iyak bilan choʻzilish — boʻyin zarar koʻradi.",
+        "Juda tor ushlash — bilak boʻgʻimi va tirsakka bosim."
+      ],
+      "tips": [
+        "Yelka kengligida ushlash bilak uchun eng qulay.",
+        "Koʻkrakni ochiq tuting, tepada bukchaymang.",
+        "Tirsak ogʻrisa — neytral ushlashni sinab koʻring (kaftlar bir-biriga qaragan).",
+        "Dastlabki takrorlashlarni yigʻish uchun yaxshi mashq, keyin keng ushlashga oʻtish mumkin."
+      ],
+      "sets": "3–4 yondashuv, 6–10 takrorlashdan",
+      "women": "Gravitron yoki rezina halqadan boshlang. Teskari ushlash odatda toʻgʻri ushlashdan tezroq oʻzlashtiriladi.",
+      "variants": [
+        {
+          "name": "Keng ushlab tortilish",
+          "note": "ustidan ushlash, orqa kengligiga koʻproq urgʻu"
+        },
+        {
+          "name": "Neytral ushlab tortilish",
+          "note": "kaftlar bir-biriga qaragan, tirsak va bilakka yumshoqroq"
+        },
+        {
+          "name": "Yuqori blokni teskari ushlab tortish",
+          "note": "xuddi shu harakat trenajyorda, vaznni tanlash mumkin"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qaysi biri yaxshi: toʻgʻri yoki teskari ushlab tortilish?",
+          "a": "Ikkalasi ham orqani ishlatadi. Teskari ushlash bisepsni koʻproq qoʻshadi va odatda osonroq, toʻgʻri ushlash keng mushakni koʻproq yuklaydi. Almashtirib turish yaxshi."
+        },
+        {
+          "q": "Teskari ushlab tortilish bisepsni rivojlantiradimi?",
+          "a": "Ha, bu yerda biseps toʻgʻri ushlashdagidan sezilarli kuchliroq ishlaydi, lekin asosiy yuk baribir orqada."
+        }
+      ]
+    },
+    "similar": [
+      "podtyagivaniya-shirokim-hvatom",
+      "tyaga-verhnego-bloka-uzkim-hvatom",
+      "avstraliyskie-podtyagivaniya"
+    ]
+  },
+  {
+    "slug": "tyaga-verhnego-bloka-k-grudi",
+    "group": "spina",
+    "equipment": "blok",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Тяга верхнего блока к груди",
+      "title": "Тяга верхнего блока к груди: техника, ошибки, мышцы",
+      "desc": "Тяга верхнего блока к груди широким хватом: правильная техника по шагам, какие мышцы спины работают, частые ошибки новичков и схема подходов.",
+      "intro": "Тяга верхнего блока к груди — тренажёрная замена подтягиваниям. Вес можно подобрать под себя, поэтому упражнение подходит новичкам. Основная работа — широчайшие мышцы спины.",
+      "main": [
+        "Широчайшие мышцы спины"
+      ],
+      "extra": [
+        "Бицепс",
+        "Ромбовидные мышцы",
+        "Средняя и нижняя трапеция",
+        "Задняя дельта"
+      ],
+      "steps": [
+        "Сядьте в тренажёр, зафиксируйте бёдра под валиками.",
+        "Возьмите рукоять хватом сверху, чуть шире плеч.",
+        "Слегка отклонитесь назад, грудь вперёд, поясница в естественном прогибе.",
+        "Сведите лопатки вниз и тяните рукоять к верху груди, локти идут вниз и к бокам.",
+        "Коснитесь грудью или почти коснитесь рукояти, задержитесь на секунду.",
+        "Плавно верните рукоять вверх до прямых рук, не отпуская вес рывком."
+      ],
+      "mistakes": [
+        "Сильно отклоняться назад и тянуть корпусом — это уже раскачка, а не работа спины.",
+        "Тяга за голову — неудобно для плеч и шеи, пользы больше нет.",
+        "Слишком большой вес: короткая амплитуда и рывки.",
+        "Тянуть руками, не опуская лопатки, — нагрузка уходит в бицепс.",
+        "Бросать вес вверх — теряется половина работы."
+      ],
+      "tips": [
+        "Представьте, что руки — это крюки, а тянете вы локтями.",
+        "Наверху дайте спине растянуться, но плечи не поднимайте к ушам.",
+        "Выдох на тяге вниз, вдох на возврате.",
+        "Начинайте с веса, с которым делаете 12 чистых повторений."
+      ],
+      "sets": "3–4 подхода по 10–12 повторений",
+      "women": "Отличное упражнение для девушек вместо подтягиваний: начните с лёгкого веса и следите за опущенными плечами.",
+      "variants": [
+        {
+          "name": "Тяга верхнего блока узким хватом",
+          "note": "V-рукоять или узкий хват, длиннее амплитуда, больше нижней части широчайших"
+        },
+        {
+          "name": "Тяга верхнего блока обратным хватом",
+          "note": "ладони к себе, сильнее работает бицепс"
+        },
+        {
+          "name": "Подтягивания широким хватом",
+          "note": "то же движение со своим весом"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Можно ли заменить подтягивания тягой верхнего блока?",
+          "a": "Да, это близкое по движению упражнение. Плюс в том, что вес можно уменьшить и научиться правильной технике."
+        },
+        {
+          "q": "Тянуть к груди или за голову?",
+          "a": "К груди. Тяга за голову неудобна для плечевых суставов и не даёт дополнительной пользы."
+        },
+        {
+          "q": "Насколько отклоняться назад?",
+          "a": "Небольшой наклон, примерно 10–20 градусов. Корпус во время повторения не должен качаться."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yuqori blokni koʻkrakka tortish",
+      "title": "Yuqori blokni koʻkrakka tortish: texnika, xatolar, mushaklar",
+      "desc": "Yuqori blokni keng ushlab koʻkrakka tortish: bosqichma-bosqich toʻgʻri texnika, orqaning qaysi mushaklari ishlaydi, yangilarning xatolari va sxema.",
+      "intro": "Yuqori blokni koʻkrakka tortish — turnikda tortilishning trenajyordagi oʻrinbosari. Vaznni oʻzingizga moslab tanlash mumkin, shuning uchun yangi boshlaganlarga mos. Asosan orqaning keng mushaklari ishlaydi.",
+      "main": [
+        "Orqaning keng mushaklari"
+      ],
+      "extra": [
+        "Biseps",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta va pastki qismi",
+        "Orqa delta"
+      ],
+      "steps": [
+        "Trenajyorga oʻtiring, sonlarni valiklar ostiga mahkamlang.",
+        "Dastani ustidan, yelkadan biroz kengroq ushlang.",
+        "Biroz orqaga engashing, koʻkrak oldinga, belda tabiiy egilish.",
+        "Kuraklarni pastga tushirib, dastani koʻkrakning yuqori qismiga torting, tirsaklar pastga va yonga.",
+        "Dasta koʻkrakka tegsin yoki deyarli tegsin, bir soniya ushlab turing.",
+        "Dastani silliq, qoʻllar toʻgʻrilanguncha yuqoriga qaytaring, vaznni siltab qoʻyib yubormang."
+      ],
+      "mistakes": [
+        "Orqaga kuchli engashib, tana bilan tortish — bu orqa ishi emas, silkinish.",
+        "Bosh orqasiga tortish — yelka va boʻyinga noqulay, foydasi ortiq emas.",
+        "Juda ogʻir vazn: qisqa amplituda va siltashlar.",
+        "Kuraklarni tushirmay qoʻl bilan tortish — yuk bisepsga ketadi.",
+        "Vaznni yuqoriga tashlab yuborish — ishning yarmi yoʻqoladi."
+      ],
+      "tips": [
+        "Qoʻllaringizni ilgak deb tasavvur qiling, tirsaklar bilan torting.",
+        "Tepada orqa choʻzilsin, lekin yelkalarni quloqqa koʻtarmang.",
+        "Pastga tortishda nafas chiqaring, qaytishda nafas oling.",
+        "12 ta toza takrorlash qila oladigan vazndan boshlang."
+      ],
+      "sets": "3–4 yondashuv, 10–12 takrorlashdan",
+      "women": "Turnikda tortilish oʻrniga qizlar uchun ajoyib mashq: yengil vazndan boshlang va yelkalar pastda boʻlishini kuzating.",
+      "variants": [
+        {
+          "name": "Yuqori blokni tor ushlab tortish",
+          "note": "V-dasta yoki tor ushlash, amplituda uzunroq, keng mushakning pastki qismi koʻproq"
+        },
+        {
+          "name": "Yuqori blokni teskari ushlab tortish",
+          "note": "kaftlar oʻzingizga, biseps kuchliroq ishlaydi"
+        },
+        {
+          "name": "Keng ushlab tortilish",
+          "note": "xuddi shu harakat oʻz vazningiz bilan"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Turnikda tortilishni yuqori blok bilan almashtirsa boʻladimi?",
+          "a": "Ha, harakat juda oʻxshash. Afzalligi — vaznni kamaytirib, toʻgʻri texnikani oʻrganish mumkin."
+        },
+        {
+          "q": "Koʻkrakka tortish kerakmi yoki bosh orqasigami?",
+          "a": "Koʻkrakka. Bosh orqasiga tortish yelka boʻgʻimlariga noqulay va qoʻshimcha foyda bermaydi."
+        },
+        {
+          "q": "Orqaga qancha engashish kerak?",
+          "a": "Ozgina, taxminan 10–20 daraja. Takrorlash davomida tana chayqalmasligi kerak."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-verhnego-bloka-uzkim-hvatom",
+      "podtyagivaniya-shirokim-hvatom",
+      "pulover-na-verhnem-bloke-pryamymi-rukami"
+    ]
+  },
+  {
+    "slug": "tyaga-verhnego-bloka-uzkim-hvatom",
+    "group": "spina",
+    "equipment": "blok",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Тяга верхнего блока узким хватом",
+      "title": "Тяга верхнего блока узким хватом: техника и ошибки",
+      "desc": "Тяга верхнего блока узким хватом (V-рукоять): как делать правильно, какие мышцы работают, частые ошибки и отличие от тяги широким хватом.",
+      "intro": "Тяга верхнего блока узким хватом выполняется с V-образной рукоятью или узким прямым хватом. Амплитуда длиннее, локти идут вдоль корпуса, хорошо нагружается нижняя часть широчайших.",
+      "main": [
+        "Широчайшие мышцы спины"
+      ],
+      "extra": [
+        "Бицепс",
+        "Плечевая мышца",
+        "Ромбовидные мышцы",
+        "Нижняя трапеция"
+      ],
+      "steps": [
+        "Повесьте на трос V-рукоять, сядьте и зафиксируйте бёдра под валиками.",
+        "Возьмитесь за рукоять, ладони смотрят друг на друга.",
+        "Слегка отклонитесь назад, грудь раскрыта, спина ровная.",
+        "Опустите лопатки и тяните рукоять к низу груди, локти идут вниз вдоль тела.",
+        "Внизу сожмите спину на секунду.",
+        "Плавно отпустите рукоять вверх, давая широчайшим растянуться."
+      ],
+      "mistakes": [
+        "Раскачиваться корпусом взад-вперёд, помогая весу.",
+        "Тянуть к животу с сильным отклонением — превращается в горизонтальную тягу.",
+        "Округлять спину и сводить плечи вперёд в нижней точке.",
+        "Брать вес, с которым не получается дотянуть рукоять до груди."
+      ],
+      "tips": [
+        "Держите локти близко к корпусу — так лучше чувствуется спина.",
+        "Наверху позвольте рукам выпрямиться полностью для растяжения.",
+        "Не сжимайте рукоять изо всех сил — тяните локтями.",
+        "Хорошо ставить после тяги широким хватом в одной тренировке."
+      ],
+      "sets": "3–4 подхода по 10–12 повторений",
+      "women": "Подходит новичкам и девушкам: техника проще, чем при широком хвате. Начните с лёгкого веса.",
+      "variants": [
+        {
+          "name": "Тяга верхнего блока к груди",
+          "note": "широкий хват, больше акцент на ширину спины"
+        },
+        {
+          "name": "Подтягивания обратным хватом",
+          "note": "похожее движение со своим весом"
+        },
+        {
+          "name": "Тяга узким прямым хватом",
+          "note": "прямая рукоять, ладони от себя или к себе на ширине плеч"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Чем отличается тяга узким хватом от широкого?",
+          "a": "Узкий хват даёт длиннее амплитуду и сильнее включает бицепс и нижнюю часть широчайших. Широкий больше работает на ширину верха спины."
+        },
+        {
+          "q": "К какой части груди тянуть V-рукоять?",
+          "a": "К нижней части груди, примерно к солнечному сплетению."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yuqori blokni tor ushlab tortish",
+      "title": "Yuqori blokni tor ushlab tortish: texnika va xatolar",
+      "desc": "Yuqori blokni tor ushlab tortish (V-dasta): qanday toʻgʻri bajarish, qaysi mushaklar ishlaydi, koʻp xatolar va keng ushlab tortishdan farqi.",
+      "intro": "Yuqori blokni tor ushlab tortish V-shaklidagi dasta yoki tor toʻgʻri ushlash bilan bajariladi. Amplituda uzunroq, tirsaklar tana boʻylab yuradi, keng mushakning pastki qismi yaxshi yuklanadi.",
+      "main": [
+        "Orqaning keng mushaklari"
+      ],
+      "extra": [
+        "Biseps",
+        "Yelka mushagi (brachialis)",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning pastki qismi"
+      ],
+      "steps": [
+        "Trosga V-dastani ilib, oʻtiring va sonlarni valiklar ostiga mahkamlang.",
+        "Dastani ushlang, kaftlar bir-biriga qaragan.",
+        "Biroz orqaga engashing, koʻkrak ochiq, orqa tekis.",
+        "Kuraklarni tushirib, dastani koʻkrakning pastki qismiga torting, tirsaklar tana boʻylab pastga.",
+        "Pastda orqani bir soniya qising.",
+        "Dastani silliq yuqoriga qoʻyib yuboring, keng mushaklar choʻzilsin."
+      ],
+      "mistakes": [
+        "Vaznga yordam berib, tanani oldinga-orqaga chayqatish.",
+        "Kuchli engashib qoringa tortish — gorizontal tortishga aylanib qoladi.",
+        "Pastki nuqtada orqani bukib, yelkalarni oldinga chiqarish.",
+        "Dastani koʻkrakkacha torta olmaydigan vazn olish."
+      ],
+      "tips": [
+        "Tirsaklarni tanaga yaqin tuting — orqa yaxshiroq seziladi.",
+        "Tepada choʻzilish uchun qoʻllar toʻliq toʻgʻrilansin.",
+        "Dastani bor kuch bilan siqmang — tirsaklar bilan torting.",
+        "Bir mashgʻulotda keng ushlab tortishdan keyin qoʻyish yaxshi."
+      ],
+      "sets": "3–4 yondashuv, 10–12 takrorlashdan",
+      "women": "Yangi boshlaganlar va qizlarga mos: texnikasi keng ushlashdan osonroq. Yengil vazndan boshlang.",
+      "variants": [
+        {
+          "name": "Yuqori blokni koʻkrakka tortish",
+          "note": "keng ushlash, orqa kengligiga koʻproq urgʻu"
+        },
+        {
+          "name": "Teskari ushlab tortilish",
+          "note": "oʻz vazningiz bilan oʻxshash harakat"
+        },
+        {
+          "name": "Toʻgʻri dasta bilan tor ushlab tortish",
+          "note": "toʻgʻri dasta, yelka kengligida ushlash"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Tor ushlab tortish keng ushlashdan nimasi bilan farq qiladi?",
+          "a": "Tor ushlash amplitudani uzaytiradi, biseps va keng mushakning pastki qismini koʻproq qoʻshadi. Keng ushlash orqaning yuqori kengligiga koʻproq ishlaydi."
+        },
+        {
+          "q": "V-dastani koʻkrakning qayeriga tortish kerak?",
+          "a": "Koʻkrakning pastki qismiga, taxminan quyosh chigali sohasiga."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-verhnego-bloka-k-grudi",
+      "podtyagivaniya-obratnym-hvatom",
+      "tyaga-gorizontalnogo-bloka"
+    ]
+  },
+  {
+    "slug": "tyaga-shtangi-v-naklone",
+    "group": "spina",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Тяга штанги в наклоне",
+      "title": "Тяга штанги в наклоне: техника, ошибки, мышцы спины",
+      "desc": "Как правильно делать тягу штанги в наклоне: положение спины, хват, куда тянуть гриф, какие мышцы работают и ошибки, опасные для поясницы.",
+      "intro": "Тяга штанги в наклоне — одно из главных упражнений на толщину спины. Работают широчайшие, середина спины и задняя дельта, а мышцы поясницы держат корпус. Требует ровной спины и умеренного веса.",
+      "main": [
+        "Широчайшие мышцы спины",
+        "Ромбовидные мышцы",
+        "Средняя трапеция"
+      ],
+      "extra": [
+        "Задняя дельта",
+        "Бицепс",
+        "Разгибатели спины",
+        "Ягодицы и задняя поверхность бедра (держат наклон)"
+      ],
+      "steps": [
+        "Встаньте ровно, ноги на ширине таза, возьмите штангу хватом сверху чуть шире плеч.",
+        "Слегка согните колени и наклонитесь, отводя таз назад, до угла корпуса около 30–45 градусов к полу.",
+        "Спина прямая, поясница в естественном прогибе, взгляд чуть вперёд вниз.",
+        "Тяните гриф к низу живота, локти идут назад вдоль корпуса.",
+        "Вверху сведите лопатки на секунду.",
+        "Опустите штангу под контролем до прямых рук, не меняя наклон."
+      ],
+      "mistakes": [
+        "Круглая спина — главный риск для поясницы. Если спина округляется, вес слишком большой.",
+        "Корпус поднимается с каждым повторением и тяга превращается в рывок.",
+        "Тяга к груди с разведёнными локтями — нагрузка смещается на плечи.",
+        "Резко бросать штангу вниз и тянуть поясницу.",
+        "Задирать голову вверх, перегружая шею."
+      ],
+      "tips": [
+        "Перед подходом напрягите пресс и сделайте вдох — корпус станет жёстче.",
+        "Освойте технику с пустым грифом или с гантелями.",
+        "Если есть проблемы с поясницей, выберите тягу с упором в скамью или тягу Т-грифа с упором.",
+        "Обратный хват сильнее включает нижнюю часть широчайших и бицепс."
+      ],
+      "sets": "3–4 подхода по 8–10 повторений",
+      "women": "Начните с пустого грифа или бодибара и держите спину ровной. Если поясница устаёт раньше спины, замените на тягу гантели с упором.",
+      "variants": [
+        {
+          "name": "Тяга штанги обратным хватом",
+          "note": "ладони к себе, локти ближе к корпусу, больше нижних широчайших"
+        },
+        {
+          "name": "Тяга гантели одной рукой в наклоне",
+          "note": "упор в скамью, меньше нагрузка на поясницу"
+        },
+        {
+          "name": "Тяга Т-грифа",
+          "note": "нейтральный хват, удобнее держать траекторию"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Куда тянуть штангу в наклоне — к груди или к поясу?",
+          "a": "К низу живота или к поясу. Так лучше работают широчайшие и меньше нагружаются плечи."
+        },
+        {
+          "q": "Под каким углом наклоняться?",
+          "a": "Обычно 30–45 градусов к полу. Ниже — тяжелее держать спину, выше — упражнение превращается в шраги."
+        },
+        {
+          "q": "Опасна ли тяга в наклоне для спины?",
+          "a": "С ровной спиной и посильным весом — нет. Риск появляется при круглой спине и рывках. При болях в пояснице посоветуйтесь с врачом."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Egilib shtanga tortish",
+      "title": "Egilib shtanga tortish: texnika, xatolar, orqa mushaklari",
+      "desc": "Egilib shtanga tortishni qanday toʻgʻri bajarish: orqa holati, ushlash, grifni qayerga tortish, qaysi mushaklar ishlaydi va belga xavfli xatolar.",
+      "intro": "Egilib shtanga tortish — orqa qalinligi uchun asosiy mashqlardan biri. Keng mushaklar, orqa oʻrtasi va orqa delta ishlaydi, bel mushaklari esa tanani ushlab turadi. Tekis orqa va oʻrtacha vazn talab qiladi.",
+      "main": [
+        "Orqaning keng mushaklari",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "extra": [
+        "Orqa delta",
+        "Biseps",
+        "Bel mushaklari",
+        "Dumba va son orqa mushaklari (egilishni ushlaydi)"
+      ],
+      "steps": [
+        "Tik turing, oyoqlar chanoq kengligida, shtangani ustidan yelkadan biroz kengroq ushlang.",
+        "Tizzalarni biroz buking va chanoqni orqaga surib, tanani polga nisbatan taxminan 30–45 darajagacha egilting.",
+        "Orqa tekis, belda tabiiy egilish, nigoh biroz oldinga-pastga.",
+        "Grifni qorinning pastki qismiga torting, tirsaklar tana boʻylab orqaga.",
+        "Tepada kuraklarni bir soniya jipslashtiring.",
+        "Egilishni oʻzgartirmay, shtangani nazorat bilan qoʻllar toʻgʻrilanguncha tushiring."
+      ],
+      "mistakes": [
+        "Dumaloq orqa — bel uchun asosiy xavf. Orqa bukilsa, vazn juda ogʻir.",
+        "Har takrorlashda tana koʻtarilib, tortish siltashga aylanadi.",
+        "Tirsaklarni yoyib koʻkrakka tortish — yuk yelkaga oʻtadi.",
+        "Shtangani keskin pastga tashlash va belni tortib yuborish.",
+        "Boshni yuqoriga koʻtarib, boʻyinni ortiqcha yuklash."
+      ],
+      "tips": [
+        "Yondashuvdan oldin qorinni taranglab nafas oling — tana qattiqroq boʻladi.",
+        "Texnikani boʻsh grif yoki gantellar bilan oʻrganing.",
+        "Belda muammo boʻlsa, skameykaga tayanib tortish yoki T-grifni tayanch bilan tortishni tanlang.",
+        "Teskari ushlash keng mushakning pastki qismi va bisepsni koʻproq qoʻshadi."
+      ],
+      "sets": "3–4 yondashuv, 8–10 takrorlashdan",
+      "women": "Boʻsh grif yoki bodibardan boshlang va orqani tekis tuting. Bel orqadan oldin charchasa, gantelni tayanib tortishga almashtiring.",
+      "variants": [
+        {
+          "name": "Shtangani teskari ushlab tortish",
+          "note": "kaftlar oʻzingizga, tirsaklar tanaga yaqin, keng mushak pasti koʻproq"
+        },
+        {
+          "name": "Egilib bir qoʻl bilan gantel tortish",
+          "note": "skameykaga tayanib, belga yuk kamroq"
+        },
+        {
+          "name": "T-grif tortish",
+          "note": "neytral ushlash, traektoriyani ushlab turish osonroq"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Egilib shtangani qayerga tortish kerak — koʻkrakkami yoki belgami?",
+          "a": "Qorinning pastki qismiga yoki belga. Shunda keng mushaklar yaxshiroq ishlaydi, yelkaga yuk kamroq."
+        },
+        {
+          "q": "Qancha burchakda egilish kerak?",
+          "a": "Odatda polga nisbatan 30–45 daraja. Pastroq — orqani ushlash qiyin, balandroq — mashq shragga aylanadi."
+        },
+        {
+          "q": "Egilib tortish orqa uchun xavflimi?",
+          "a": "Tekis orqa va mos vazn bilan — yoʻq. Xavf dumaloq orqa va siltashda paydo boʻladi. Belda ogʻriq boʻlsa, shifokor bilan maslahatlashing."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-ganteli-odnoy-rukoy-v-naklone",
+      "tyaga-t-grifa",
+      "tyaga-gorizontalnogo-bloka"
+    ]
+  },
+  {
+    "slug": "tyaga-ganteli-odnoy-rukoy-v-naklone",
+    "group": "spina",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Тяга гантели одной рукой в наклоне",
+      "title": "Тяга гантели одной рукой в наклоне: техника и ошибки",
+      "desc": "Тяга гантели одной рукой с упором в скамью: правильная техника, какие мышцы спины работают, частые ошибки и как делать упражнение дома.",
+      "intro": "Тяга гантели одной рукой — простое и безопасное для поясницы упражнение на спину. Упор рукой и коленом разгружает позвоночник, а каждая сторона работает отдельно. Можно делать дома с одной гантелью.",
+      "main": [
+        "Широчайшие мышцы спины"
+      ],
+      "extra": [
+        "Ромбовидные мышцы",
+        "Средняя трапеция",
+        "Задняя дельта",
+        "Бицепс"
+      ],
+      "steps": [
+        "Поставьте колено и ладонь одной стороны на скамью, вторая нога стоит на полу.",
+        "Возьмите гантель свободной рукой, рука висит прямо под плечом.",
+        "Спина ровная и почти параллельна полу, плечи на одной линии.",
+        "Тяните гантель к поясу, локоть идёт вдоль корпуса назад и вверх.",
+        "Наверху задержитесь на секунду, не разворачивая корпус.",
+        "Медленно опустите гантель до прямой руки, давая спине растянуться."
+      ],
+      "mistakes": [
+        "Скручивать корпус и поднимать плечо, чтобы закинуть тяжёлую гантель.",
+        "Тянуть гантель к груди — работает больше плечо и бицепс.",
+        "Округлять спину или проваливать поясницу.",
+        "Слишком короткая амплитуда без растяжения внизу."
+      ],
+      "tips": [
+        "Представьте, что тянете локоть к потолку, а кисть просто держит гантель.",
+        "Начинайте подход слабой стороной, затем делайте столько же сильной.",
+        "Дома вместо скамьи подойдёт стул или диван.",
+        "Нет гантели — подойдёт бутылка с водой или сумка с книгами для лёгкого старта."
+      ],
+      "sets": "3–4 подхода по 10–12 повторений на каждую руку",
+      "women": "Хороший вариант для начала тренировок спины: начните с гантели 3–5 кг и следите, чтобы корпус не скручивался.",
+      "variants": [
+        {
+          "name": "Тяга гантели без упора",
+          "note": "обе ноги на полу, наклон с ровной спиной, больше работы мышц-стабилизаторов"
+        },
+        {
+          "name": "Тяга двух гантелей в наклоне",
+          "note": "обе руки одновременно, ближе к тяге штанги"
+        },
+        {
+          "name": "Тяга гантели лёжа на наклонной скамье",
+          "note": "грудью на скамье, поясница полностью разгружена"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какие мышцы работают при тяге гантели в наклоне?",
+          "a": "Широчайшие мышцы спины, середина спины и задняя дельта. Бицепс помогает."
+        },
+        {
+          "q": "Можно ли делать тягу гантели дома?",
+          "a": "Да. Упритесь рукой и коленом в стул или диван, вместо гантели можно взять бутылку с водой."
+        },
+        {
+          "q": "Какой вес гантели брать новичку?",
+          "a": "Такой, с которым получается 12 медленных повторений без скручивания корпуса. Обычно девушкам 3–6 кг, мужчинам 8–14 кг."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Egilib bir qoʻl bilan gantel tortish",
+      "title": "Egilib bir qoʻl bilan gantel tortish: texnika va xatolar",
+      "desc": "Skameykaga tayanib bir qoʻl bilan gantel tortish: toʻgʻri texnika, orqaning qaysi mushaklari ishlaydi, koʻp xatolar va mashqni uyda qanday qilish.",
+      "intro": "Bir qoʻl bilan gantel tortish — orqa uchun oddiy va belga xavfsiz mashq. Qoʻl va tizza bilan tayanish umurtqani yengillashtiradi, har tomon alohida ishlaydi. Bitta gantel bilan uyda ham qilsa boʻladi.",
+      "main": [
+        "Orqaning keng mushaklari"
+      ],
+      "extra": [
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta qismi",
+        "Orqa delta",
+        "Biseps"
+      ],
+      "steps": [
+        "Bir tomondagi tizza va kaftni skameykaga qoʻying, ikkinchi oyoq polda.",
+        "Boʻsh qoʻlingiz bilan gantelni oling, qoʻl yelka ostida toʻgʻri osilib tursin.",
+        "Orqa tekis va polga deyarli parallel, yelkalar bir chiziqda.",
+        "Gantelni belga torting, tirsak tana boʻylab orqaga va yuqoriga yuradi.",
+        "Tepada tanani burmasdan bir soniya ushlab turing.",
+        "Gantelni sekin, qoʻl toʻgʻrilanguncha tushiring, orqa choʻzilsin."
+      ],
+      "mistakes": [
+        "Ogʻir gantelni koʻtarish uchun tanani burish va yelkani koʻtarish.",
+        "Gantelni koʻkrakka tortish — koʻproq yelka va biseps ishlaydi.",
+        "Orqani bukish yoki belni pastga tushirib yuborish.",
+        "Pastda choʻzilmasdan juda qisqa amplituda."
+      ],
+      "tips": [
+        "Tirsakni shiftga tortyapman deb tasavvur qiling, kaft esa faqat gantelni ushlaydi.",
+        "Yondashuvni kuchsiz tomondan boshlang, keyin kuchli tomon bilan shuncha qiling.",
+        "Uyda skameyka oʻrniga stul yoki divan yarab beradi.",
+        "Gantel boʻlmasa, yengil boshlash uchun suvli shisha yoki kitobli sumka olish mumkin."
+      ],
+      "sets": "Har qoʻlga 3–4 yondashuv, 10–12 takrorlashdan",
+      "women": "Orqa mashgʻulotini boshlash uchun yaxshi variant: 3–5 kg gantel bilan boshlang va tana burilmasligini kuzating.",
+      "variants": [
+        {
+          "name": "Tayanchsiz gantel tortish",
+          "note": "ikki oyoq polda, tekis orqa bilan egilish, stabilizator mushaklar koʻproq ishlaydi"
+        },
+        {
+          "name": "Egilib ikki gantel tortish",
+          "note": "ikki qoʻl bir vaqtda, shtanga tortishga yaqin"
+        },
+        {
+          "name": "Qiya skameykada yotib gantel tortish",
+          "note": "koʻkrak skameykada, bel toʻliq yengillashadi"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Egilib gantel tortishda qaysi mushaklar ishlaydi?",
+          "a": "Orqaning keng mushaklari, orqa oʻrtasi va orqa delta. Biseps yordam beradi."
+        },
+        {
+          "q": "Gantel tortishni uyda qilsa boʻladimi?",
+          "a": "Ha. Qoʻl va tizza bilan stul yoki divanga tayaning, gantel oʻrniga suvli shisha olish mumkin."
+        },
+        {
+          "q": "Yangi boshlovchi qancha vaznli gantel olishi kerak?",
+          "a": "Tanani burmasdan 12 ta sekin takrorlash chiqadigan vazn. Odatda qizlarga 3–6 kg, erkaklarga 8–14 kg."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-shtangi-v-naklone",
+      "tyaga-rezinki-k-poyasu-doma",
+      "tyaga-v-rychazhnom-trenazhere-hammer"
+    ]
+  },
+  {
+    "slug": "tyaga-gorizontalnogo-bloka",
+    "group": "spina",
+    "equipment": "blok",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Тяга горизонтального блока",
+      "title": "Тяга горизонтального блока: техника, ошибки, мышцы",
+      "desc": "Тяга горизонтального блока к поясу сидя: как делать правильно, какие мышцы спины работают, частые ошибки и почему нельзя раскачиваться корпусом.",
+      "intro": "Тяга горизонтального блока — тяга троса к поясу сидя. Нагружает середину спины и широчайшие, при этом поясница почти не перегружается, если держать корпус неподвижно. Подходит новичкам.",
+      "main": [
+        "Широчайшие мышцы спины",
+        "Ромбовидные мышцы",
+        "Средняя трапеция"
+      ],
+      "extra": [
+        "Задняя дельта",
+        "Бицепс",
+        "Разгибатели спины"
+      ],
+      "steps": [
+        "Сядьте в тренажёр, упритесь стопами в платформу, колени слегка согнуты.",
+        "Возьмите V-рукоять, спина ровная, корпус вертикально.",
+        "Опустите плечи вниз, раскройте грудь.",
+        "Тяните рукоять к поясу, локти идут назад близко к корпусу.",
+        "В конце сведите лопатки и задержитесь на секунду.",
+        "Плавно верните рукоять вперёд до прямых рук, корпус остаётся на месте."
+      ],
+      "mistakes": [
+        "Раскачиваться: наклоняться далеко вперёд и откидываться назад на каждом повторе.",
+        "Округлять спину в момент, когда рукоять уходит вперёд.",
+        "Поднимать плечи к ушам при тяге.",
+        "Тянуть только руками, без сведения лопаток."
+      ],
+      "tips": [
+        "Небольшой наклон вперёд в начале допустим, но спина остаётся ровной.",
+        "Тяните локтями назад, как будто хотите коснуться ими стены за спиной.",
+        "Широкая рукоять с разведёнными локтями сильнее нагрузит заднюю дельту и верх спины.",
+        "Выдох на тяге, вдох на возврате."
+      ],
+      "sets": "3–4 подхода по 10–12 повторений",
+      "women": "Хорошее базовое упражнение для девушек и новичков: подбирайте вес так, чтобы корпус не качался.",
+      "variants": [
+        {
+          "name": "Тяга горизонтального блока широким хватом",
+          "note": "широкая рукоять, больше задняя дельта и верх спины"
+        },
+        {
+          "name": "Тяга в рычажном тренажёре (Хаммер)",
+          "note": "упор грудью, корпус полностью зафиксирован"
+        },
+        {
+          "name": "Тяга резинки к поясу дома",
+          "note": "то же движение с эспандером, без зала"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какие мышцы качает тяга горизонтального блока?",
+          "a": "Середину спины (ромбовидные и трапецию) и широчайшие. Помогают задняя дельта и бицепс."
+        },
+        {
+          "q": "Можно ли наклоняться вперёд при тяге блока?",
+          "a": "Немного — да, чтобы растянуть спину. Но спина должна оставаться ровной, а корпус — не раскачиваться."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Gorizontal blokni tortish",
+      "title": "Gorizontal blokni tortish: texnika, xatolar, mushaklar",
+      "desc": "Oʻtirgan holda gorizontal blokni belga tortish: qanday toʻgʻri bajarish, orqaning qaysi mushaklari ishlaydi, xatolar va nega tanani chayqatmaslik kerak.",
+      "intro": "Gorizontal blokni tortish — oʻtirgan holda trosni belga tortish. Orqa oʻrtasi va keng mushaklarni yuklaydi, tana harakatsiz tursa, belga ortiqcha yuk tushmaydi. Yangi boshlaganlarga mos.",
+      "main": [
+        "Orqaning keng mushaklari",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "extra": [
+        "Orqa delta",
+        "Biseps",
+        "Bel mushaklari"
+      ],
+      "steps": [
+        "Trenajyorga oʻtiring, oyoqlarni platformaga tirang, tizzalar biroz bukilgan.",
+        "V-dastani oling, orqa tekis, tana tik.",
+        "Yelkalarni pastga tushiring, koʻkrakni oching.",
+        "Dastani belga torting, tirsaklar tanaga yaqin holda orqaga yuradi.",
+        "Oxirida kuraklarni jipslashtirib, bir soniya ushlab turing.",
+        "Dastani silliq, qoʻllar toʻgʻrilanguncha oldinga qaytaring, tana joyida qoladi."
+      ],
+      "mistakes": [
+        "Chayqalish: har takrorlashda oldinga uzoq egilib, orqaga yotib olish.",
+        "Dasta oldinga ketganda orqani bukish.",
+        "Tortishda yelkalarni quloqqa koʻtarish.",
+        "Kuraklarni jipslashtirmay faqat qoʻl bilan tortish."
+      ],
+      "tips": [
+        "Boshida ozgina oldinga egilish mumkin, lekin orqa tekis qoladi.",
+        "Tirsaklarni orqaga, goʻyo orqadagi devorga tekkizmoqchidek torting.",
+        "Keng dasta va yoyilgan tirsaklar orqa delta va orqaning yuqori qismini koʻproq yuklaydi.",
+        "Tortishda nafas chiqaring, qaytishda nafas oling."
+      ],
+      "sets": "3–4 yondashuv, 10–12 takrorlashdan",
+      "women": "Qizlar va yangi boshlaganlar uchun yaxshi asosiy mashq: vaznni tana chayqalmaydigan qilib tanlang.",
+      "variants": [
+        {
+          "name": "Gorizontal blokni keng ushlab tortish",
+          "note": "keng dasta, orqa delta va orqaning yuqori qismi koʻproq"
+        },
+        {
+          "name": "Richagli trenajyorda tortish (Hammer)",
+          "note": "koʻkrak bilan tayanch, tana toʻliq mahkamlangan"
+        },
+        {
+          "name": "Uyda rezinani belga tortish",
+          "note": "xuddi shu harakat espander bilan, zalsiz"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gorizontal blok tortish qaysi mushaklarni rivojlantiradi?",
+          "a": "Orqa oʻrtasini (rombsimon mushaklar va trapetsiya) va keng mushaklarni. Orqa delta va biseps yordam beradi."
+        },
+        {
+          "q": "Blok tortishda oldinga egilsa boʻladimi?",
+          "a": "Ozgina — ha, orqani choʻzish uchun. Lekin orqa tekis qolishi, tana esa chayqalmasligi kerak."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-v-rychazhnom-trenazhere-hammer",
+      "tyaga-rezinki-k-poyasu-doma",
+      "tyaga-shtangi-v-naklone"
+    ]
+  },
+  {
+    "slug": "tyaga-t-grifa",
+    "group": "spina",
+    "equipment": "shtanga",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Тяга Т-грифа",
+      "title": "Тяга Т-грифа: техника, ошибки, какие мышцы работают",
+      "desc": "Тяга Т-грифа в наклоне и с упором грудью: правильная техника, положение спины, какие мышцы работают, частые ошибки и как беречь поясницу.",
+      "intro": "Тяга Т-грифа — тяга в наклоне, где один конец грифа закреплён. Траектория стабильнее, чем со штангой, а нейтральный хват удобен для плеч. Хорошо нагружает середину и толщину спины.",
+      "main": [
+        "Широчайшие мышцы спины",
+        "Ромбовидные мышцы",
+        "Средняя трапеция"
+      ],
+      "extra": [
+        "Задняя дельта",
+        "Бицепс",
+        "Разгибатели спины"
+      ],
+      "steps": [
+        "Встаньте над грифом, ноги на ширине плеч, рукоять между ног.",
+        "Согните колени и наклонитесь с ровной спиной, корпус примерно под 45 градусов.",
+        "Возьмитесь за рукоять, руки прямые, плечи опущены.",
+        "Тяните гриф к животу, локти идут назад вдоль корпуса.",
+        "Вверху сведите лопатки на секунду.",
+        "Опустите вес под контролем до прямых рук, наклон не меняется."
+      ],
+      "mistakes": [
+        "Круглая спина и сильный наклон с тяжёлым весом — риск для поясницы.",
+        "Выпрямляться корпусом и «закидывать» вес.",
+        "Ставить слишком большие блины — они упираются в грудь и сокращают амплитуду.",
+        "Опускать вес рывком, теряя положение спины."
+      ],
+      "tips": [
+        "Используйте блины меньшего диаметра (10–15 кг), чтобы увеличить амплитуду.",
+        "Если болит поясница, выберите вариант Т-тяги с упором грудью.",
+        "Держите взгляд чуть вперёд, шея продолжает линию спины.",
+        "Напрягите пресс перед каждым подходом."
+      ],
+      "sets": "3–4 подхода по 8–12 повторений",
+      "women": "Начинайте с пустого грифа или вариант с упором грудью — так легче держать спину ровной.",
+      "variants": [
+        {
+          "name": "Т-тяга с упором грудью",
+          "note": "тренажёр с упором, поясница разгружена"
+        },
+        {
+          "name": "Тяга штанги в наклоне",
+          "note": "свободный гриф, сложнее держать траекторию"
+        },
+        {
+          "name": "Т-тяга широким хватом",
+          "note": "широкая рукоять, больше задняя дельта и верх спины"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что лучше: тяга Т-грифа или штанги в наклоне?",
+          "a": "Обе качают одни и те же мышцы. Т-гриф проще в технике и стабильнее, штанга требует больше контроля. Выбирайте то, что удобнее спине."
+        },
+        {
+          "q": "Как сделать тягу Т-грифа без специального тренажёра?",
+          "a": "Уприте один конец обычного грифа в угол или в станок, наденьте блины на другой конец и тяните его V-рукоятью."
+        }
+      ]
+    },
+    "uz": {
+      "name": "T-grif tortish",
+      "title": "T-grif tortish: texnika, xatolar, qaysi mushaklar ishlaydi",
+      "desc": "Egilib va koʻkrak bilan tayanib T-grif tortish: toʻgʻri texnika, orqa holati, qaysi mushaklar ishlaydi, koʻp xatolar va belni qanday asrash.",
+      "intro": "T-grif tortish — grifning bir uchi mahkamlangan holda egilib tortish. Traektoriya shtangadan barqarorroq, neytral ushlash yelkaga qulay. Orqa oʻrtasi va qalinligini yaxshi yuklaydi.",
+      "main": [
+        "Orqaning keng mushaklari",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "extra": [
+        "Orqa delta",
+        "Biseps",
+        "Bel mushaklari"
+      ],
+      "steps": [
+        "Grif ustida turing, oyoqlar yelka kengligida, dasta oyoqlar orasida.",
+        "Tizzalarni bukib, tekis orqa bilan egiling, tana taxminan 45 daraja.",
+        "Dastani ushlang, qoʻllar toʻgʻri, yelkalar pastda.",
+        "Grifni qoringa torting, tirsaklar tana boʻylab orqaga.",
+        "Tepada kuraklarni bir soniya jipslashtiring.",
+        "Vaznni nazorat bilan qoʻllar toʻgʻrilanguncha tushiring, egilish oʻzgarmaydi."
+      ],
+      "mistakes": [
+        "Ogʻir vazn bilan dumaloq orqa va kuchli egilish — bel uchun xavf.",
+        "Tana bilan rostlanib, vaznni «otib» koʻtarish.",
+        "Juda katta disklar qoʻyish — ular koʻkrakka tiralib, amplitudani qisqartiradi.",
+        "Vaznni siltab tushirib, orqa holatini yoʻqotish."
+      ],
+      "tips": [
+        "Amplitudani oshirish uchun kichikroq diametrli disklar (10–15 kg) ishlating.",
+        "Bel ogʻrisa, koʻkrak bilan tayanadigan T-tortish variantini tanlang.",
+        "Nigoh biroz oldinga, boʻyin orqa chizigʻini davom ettiradi.",
+        "Har yondashuvdan oldin qorinni taranglang."
+      ],
+      "sets": "3–4 yondashuv, 8–12 takrorlashdan",
+      "women": "Boʻsh grifdan yoki koʻkrak bilan tayanadigan variantdan boshlang — orqani tekis tutish osonroq.",
+      "variants": [
+        {
+          "name": "Koʻkrak bilan tayanib T-tortish",
+          "note": "tayanchli trenajyor, bel yengillashadi"
+        },
+        {
+          "name": "Egilib shtanga tortish",
+          "note": "erkin grif, traektoriyani ushlash qiyinroq"
+        },
+        {
+          "name": "Keng ushlab T-tortish",
+          "note": "keng dasta, orqa delta va orqaning yuqori qismi koʻproq"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qaysi biri yaxshi: T-grif yoki egilib shtanga tortish?",
+          "a": "Ikkalasi bir xil mushaklarni ishlatadi. T-grif texnikada oddiyroq va barqarorroq, shtanga koʻproq nazorat talab qiladi. Orqaga qulayini tanlang."
+        },
+        {
+          "q": "Maxsus trenajyorsiz T-grif tortishni qanday qilish mumkin?",
+          "a": "Oddiy grifning bir uchini burchakka yoki stanokka tirang, ikkinchi uchiga disk taqing va V-dasta bilan torting."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-shtangi-v-naklone",
+      "tyaga-v-rychazhnom-trenazhere-hammer",
+      "tyaga-gorizontalnogo-bloka"
+    ]
+  },
+  {
+    "slug": "stanovaya-tyaga-klassicheskaya",
+    "group": "spina",
+    "equipment": "shtanga",
+    "level": 3,
+    "home": false,
+    "ru": {
+      "name": "Становая тяга классическая",
+      "title": "Становая тяга классическая: техника, ошибки, мышцы",
+      "desc": "Классическая становая тяга со штангой: техника по шагам, положение спины, какие мышцы работают, опасные ошибки и как новичку освоить движение.",
+      "intro": "Классическая становая тяга — подъём штанги с пола до полного выпрямления. Работает почти вся задняя поверхность тела: разгибатели спины, ягодицы, бёдра и трапеция. Упражнение сильное, но требует отработанной техники.",
+      "main": [
+        "Разгибатели спины",
+        "Ягодичные мышцы",
+        "Задняя поверхность бедра"
+      ],
+      "extra": [
+        "Квадрицепсы",
+        "Трапеция",
+        "Широчайшие мышцы спины",
+        "Предплечья",
+        "Мышцы пресса"
+      ],
+      "steps": [
+        "Встаньте так, чтобы гриф был над серединой стопы, ноги на ширине таза.",
+        "Наклонитесь и возьмите гриф хватом сверху чуть шире ног.",
+        "Согните колени до касания голенями грифа, грудь вперёд, спина ровная.",
+        "Сделайте вдох, напрягите пресс и широчайшие, как будто прижимаете гриф к ногам.",
+        "Поднимайте штангу, толкая пол ногами, гриф скользит вдоль голеней и бёдер.",
+        "Вверху выпрямитесь полностью, сжав ягодицы, без отклонения назад.",
+        "Опускайте штангу тем же путём: сначала таз назад, после колен — сгибайте ноги."
+      ],
+      "mistakes": [
+        "Круглая спина — главная причина травм поясницы. Если спина округляется, вес слишком большой.",
+        "Гриф далеко от ног — растёт нагрузка на поясницу.",
+        "Таз поднимается раньше плеч и тяга превращается в наклон на прямых ногах.",
+        "Отклонение назад в верхней точке — лишнее сжатие поясницы.",
+        "Рывок с пола без натяжения — удар по спине и рукам."
+      ],
+      "tips": [
+        "Учите технику с пустым грифом или лёгкой гирей, лучше под присмотром тренера.",
+        "Снимите видео сбоку — так видно, ровная ли спина.",
+        "Обувь с плоской твёрдой подошвой даёт устойчивость, мягкие кроссовки мешают.",
+        "При грыже или болях в спине сначала посоветуйтесь с врачом."
+      ],
+      "sets": "3–4 подхода по 5–8 повторений",
+      "women": "Начните с пустого грифа или гири и следите за ровной спиной. Становая хорошо работает на ягодицы и заднюю поверхность бедра.",
+      "variants": [
+        {
+          "name": "Румынская тяга",
+          "note": "почти прямые ноги, больше нагрузка на ягодицы и заднюю поверхность бедра"
+        },
+        {
+          "name": "Становая тяга сумо",
+          "note": "широкая постановка ног, короче путь, больше работают ноги"
+        },
+        {
+          "name": "Тяга с трэп-грифа",
+          "note": "шестиугольный гриф, проще держать спину ровной"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какие мышцы качает становая тяга?",
+          "a": "Разгибатели спины, ягодицы и заднюю поверхность бедра. Также работают квадрицепсы, трапеция, широчайшие и предплечья."
+        },
+        {
+          "q": "Опасна ли становая тяга для спины?",
+          "a": "С ровной спиной и посильным весом — нет, она укрепляет спину. Опасны круглая спина, рывки и вес не по силам. При проблемах со спиной нужен совет врача."
+        },
+        {
+          "q": "Можно ли делать становую тягу девушкам?",
+          "a": "Да. Это одно из лучших упражнений на ягодицы и заднюю поверхность бедра. Начинайте с лёгкого веса."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Klassik stanovaya tyaga (oʻlik tortish)",
+      "title": "Klassik stanovaya tyaga: texnika, xatolar, mushaklar",
+      "desc": "Shtanga bilan klassik stanovaya tyaga: bosqichma-bosqich texnika, orqa holati, qaysi mushaklar ishlaydi, xavfli xatolar va yangilar uchun maslahat.",
+      "intro": "Klassik stanovaya tyaga — shtangani poldan toʻliq rostlanguncha koʻtarish. Tananing deyarli butun orqa yuzasi ishlaydi: bel mushaklari, dumba, son orqasi va trapetsiya. Kuchli mashq, lekin puxta texnika talab qiladi.",
+      "main": [
+        "Bel mushaklari (umurtqa rostlovchilari)",
+        "Dumba mushaklari",
+        "Son orqa mushaklari"
+      ],
+      "extra": [
+        "Son old mushaklari (kvadritseps)",
+        "Trapetsiya",
+        "Orqaning keng mushaklari",
+        "Bilak mushaklari",
+        "Qorin mushaklari"
+      ],
+      "steps": [
+        "Grif oyoq kaftining oʻrtasi ustida boʻlsin, oyoqlar chanoq kengligida.",
+        "Egilib, grifni ustidan oyoqlardan biroz kengroq ushlang.",
+        "Boldirlar grifga tekkuncha tizzalarni buking, koʻkrak oldinga, orqa tekis.",
+        "Nafas oling, qorin va keng mushaklarni taranglang, grifni oyoqqa bosayotgandek boʻling.",
+        "Oyoqlar bilan polni itarib shtangani koʻtaring, grif boldir va son boʻylab sirpanadi.",
+        "Tepada dumbani qisib toʻliq rostlaning, orqaga egilmang.",
+        "Shtangani xuddi shu yoʻl bilan tushiring: avval chanoq orqaga, tizzadan oʻtgach oyoqlarni buking."
+      ],
+      "mistakes": [
+        "Dumaloq orqa — bel jarohatining asosiy sababi. Orqa bukilsa, vazn juda ogʻir.",
+        "Grif oyoqdan uzoqda — belga yuk oshadi.",
+        "Chanoq yelkadan oldin koʻtarilib, tortish toʻgʻri oyoqda egilishga aylanadi.",
+        "Tepada orqaga egilish — belni ortiqcha siqish.",
+        "Taranglanmasdan poldan siltab koʻtarish — orqa va qoʻllarga zarba."
+      ],
+      "tips": [
+        "Texnikani boʻsh grif yoki yengil girya bilan, iloji boʻlsa murabbiy nazoratida oʻrganing.",
+        "Yon tomondan videoga oling — orqa tekismi yoʻqmi koʻrinadi.",
+        "Tekis qattiq tagli poyabzal barqarorlik beradi, yumshoq krossovkalar xalaqit qiladi.",
+        "Churra yoki orqada ogʻriq boʻlsa, avval shifokor bilan maslahatlashing."
+      ],
+      "sets": "3–4 yondashuv, 5–8 takrorlashdan",
+      "women": "Boʻsh grif yoki girdan boshlang va orqa tekisligini kuzating. Stanovaya tyaga dumba va son orqasi uchun yaxshi ishlaydi.",
+      "variants": [
+        {
+          "name": "Rumincha tortish",
+          "note": "deyarli toʻgʻri oyoqlar, dumba va son orqasiga koʻproq yuk"
+        },
+        {
+          "name": "Sumo stanovaya tyaga",
+          "note": "oyoqlar keng, yoʻl qisqaroq, oyoqlar koʻproq ishlaydi"
+        },
+        {
+          "name": "Trep-grif bilan tortish",
+          "note": "olti burchakli grif, orqani tekis tutish osonroq"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Stanovaya tyaga qaysi mushaklarni rivojlantiradi?",
+          "a": "Bel mushaklari, dumba va son orqa mushaklarini. Kvadritseps, trapetsiya, keng mushaklar va bilaklar ham ishlaydi."
+        },
+        {
+          "q": "Stanovaya tyaga orqa uchun xavflimi?",
+          "a": "Tekis orqa va mos vazn bilan — yoʻq, u orqani mustahkamlaydi. Dumaloq orqa, siltash va kuchdan ortiq vazn xavfli. Orqada muammo boʻlsa, shifokor maslahati kerak."
+        },
+        {
+          "q": "Qizlar stanovaya tyaga qilsa boʻladimi?",
+          "a": "Ha. Bu dumba va son orqasi uchun eng yaxshi mashqlardan biri. Yengil vazndan boshlang."
+        }
+      ]
+    },
+    "similar": [
+      "giperekstenziya",
+      "tyaga-shtangi-v-naklone",
+      "shragi-so-shtangoy"
+    ]
+  },
+  {
+    "slug": "giperekstenziya",
+    "group": "spina",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Гиперэкстензия",
+      "title": "Гиперэкстензия: техника, ошибки, какие мышцы работают",
+      "desc": "Как правильно делать гиперэкстензию на тренажёре: техника по шагам, какие мышцы работают — поясница и ягодицы, частые ошибки и вариант для дома.",
+      "intro": "Гиперэкстензия — разгибание корпуса на римском стуле. Укрепляет мышцы поясницы, ягодицы и заднюю поверхность бедра. Часто используют как лёгкое упражнение для укрепления спины.",
+      "main": [
+        "Разгибатели спины"
+      ],
+      "extra": [
+        "Ягодичные мышцы",
+        "Задняя поверхность бедра"
+      ],
+      "steps": [
+        "Настройте тренажёр: валик под тазом, чуть ниже тазовых костей, чтобы можно было свободно наклониться.",
+        "Зафиксируйте ноги, корпус прямой, руки скрестите на груди или за головой.",
+        "Медленно наклонитесь вниз с ровной спиной, примерно до 90 градусов.",
+        "Поднимите корпус за счёт поясницы и ягодиц до прямой линии с ногами.",
+        "Задержитесь наверху на секунду, сжав ягодицы.",
+        "Плавно опуститесь вниз без рывков."
+      ],
+      "mistakes": [
+        "Переразгибание наверху — подъём выше линии тела сжимает поясницу.",
+        "Рывки и раскачка вместо плавного движения.",
+        "Валик слишком высоко — нельзя нормально наклониться.",
+        "Сразу брать блин в руки, не освоив движение без веса."
+      ],
+      "tips": [
+        "Поднимайтесь только до прямой линии тела, не выше.",
+        "Чтобы сильнее нагрузить ягодицы, слегка округлите верх спины и разведите носки.",
+        "Когда 15–20 повторений даются легко, возьмите блин у груди.",
+        "Дома можно делать «лодочку» или разгибания лёжа на животе на полу."
+      ],
+      "sets": "3 подхода по 12–15 повторений",
+      "women": "Хорошее упражнение для ягодиц и спины. Начните без веса, держите движение медленным.",
+      "variants": [
+        {
+          "name": "Гиперэкстензия на ягодицы",
+          "note": "округлённый верх спины и развёрнутые носки, акцент на ягодицы"
+        },
+        {
+          "name": "Обратная гиперэкстензия",
+          "note": "корпус лежит, поднимаются ноги, мягче для поясницы"
+        },
+        {
+          "name": "«Лодочка» на полу",
+          "note": "домашний вариант без тренажёра"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что качает гиперэкстензия?",
+          "a": "Мышцы поясницы, ягодицы и заднюю поверхность бедра."
+        },
+        {
+          "q": "Можно ли делать гиперэкстензию при болях в спине?",
+          "a": "При острой боли — нет. При хронических проблемах или грыже упражнение подбирает врач или специалист по ЛФК."
+        },
+        {
+          "q": "Как сделать гиперэкстензию дома?",
+          "a": "Лягте на живот на пол и поднимайте корпус и ноги («лодочка»), либо лягте бёдрами на край кровати, попросив придержать ноги."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Giperekstenziya",
+      "title": "Giperekstenziya: texnika, xatolar, qaysi mushaklar ishlaydi",
+      "desc": "Trenajyorda giperekstenziyani qanday toʻgʻri qilish: bosqichma-bosqich texnika, qaysi mushaklar ishlaydi — bel va dumba, xatolar va uy varianti.",
+      "intro": "Giperekstenziya — rim stulida tanani rostlash. Bel mushaklari, dumba va son orqasini mustahkamlaydi. Koʻpincha orqani mustahkamlash uchun yengil mashq sifatida qilinadi.",
+      "main": [
+        "Bel mushaklari (umurtqa rostlovchilari)"
+      ],
+      "extra": [
+        "Dumba mushaklari",
+        "Son orqa mushaklari"
+      ],
+      "steps": [
+        "Trenajyorni sozlang: valik chanoq ostida, chanoq suyaklaridan biroz pastda, erkin egilish uchun.",
+        "Oyoqlarni mahkamlang, tana toʻgʻri, qoʻllar koʻkrakda chalishtirilgan yoki bosh orqasida.",
+        "Tekis orqa bilan sekin, taxminan 90 darajagacha pastga egiling.",
+        "Bel va dumba kuchi bilan tanani oyoqlar bilan bir chiziqqacha koʻtaring.",
+        "Tepada dumbani qisib, bir soniya ushlab turing.",
+        "Siltamasdan, silliq pastga tushing."
+      ],
+      "mistakes": [
+        "Tepada ortiqcha egilish — tana chizigʻidan yuqori koʻtarilish belni siqadi.",
+        "Silliq harakat oʻrniga siltash va chayqalish.",
+        "Valik juda baland — normal egilib boʻlmaydi.",
+        "Harakatni vaznsiz oʻrganmay turib, darhol disk olish."
+      ],
+      "tips": [
+        "Faqat tananing toʻgʻri chizigʻigacha koʻtariling, undan yuqori emas.",
+        "Dumbani koʻproq yuklash uchun orqaning yuqori qismini biroz dumaloqlang va oyoq uchlarini yoying.",
+        "15–20 takrorlash oson boʻlsa, koʻkrakda disk ushlang.",
+        "Uyda «qayiqcha» yoki qorinda yotib polda rostlanish mumkin."
+      ],
+      "sets": "3 yondashuv, 12–15 takrorlashdan",
+      "women": "Dumba va orqa uchun yaxshi mashq. Vaznsiz boshlang, harakatni sekin qiling.",
+      "variants": [
+        {
+          "name": "Dumba uchun giperekstenziya",
+          "note": "orqaning yuqorisi dumaloq, oyoq uchlari yoyilgan, urgʻu dumbaga"
+        },
+        {
+          "name": "Teskari giperekstenziya",
+          "note": "tana yotadi, oyoqlar koʻtariladi, belga yumshoqroq"
+        },
+        {
+          "name": "Polda «qayiqcha»",
+          "note": "trenajyorsiz uy varianti"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Giperekstenziya nimani rivojlantiradi?",
+          "a": "Bel mushaklari, dumba va son orqa mushaklarini."
+        },
+        {
+          "q": "Orqa ogʻriganda giperekstenziya qilsa boʻladimi?",
+          "a": "Oʻtkir ogʻriqda — yoʻq. Surunkali muammo yoki churrada mashqni shifokor yoki DJT (LFK) mutaxassisi tanlaydi."
+        },
+        {
+          "q": "Giperekstenziyani uyda qanday qilish mumkin?",
+          "a": "Polda qorinda yotib, tana va oyoqlarni koʻtaring («qayiqcha») yoki oyoqlaringizni ushlab turishlarini soʻrab, son bilan karavot chetiga yoting."
+        }
+      ]
+    },
+    "similar": [
+      "stanovaya-tyaga-klassicheskaya",
+      "tyaga-shtangi-v-naklone",
+      "tyaga-gorizontalnogo-bloka"
+    ]
+  },
+  {
+    "slug": "tyaga-v-rychazhnom-trenazhere-hammer",
+    "group": "spina",
+    "equipment": "trenazher",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Тяга в рычажном тренажёре (Хаммер)",
+      "title": "Тяга в рычажном тренажёре Хаммер: техника и ошибки",
+      "desc": "Тяга в рычажном тренажёре Хаммер на спину: как настроить и делать правильно, какие мышцы работают, частые ошибки и чем удобна для новичков.",
+      "intro": "Тяга в рычажном тренажёре (Хаммер) — тяга рычагов к себе с упором грудью в подушку. Корпус зафиксирован, поэтому поясница разгружена, а спина работает изолированно. Можно тянуть двумя руками или по одной.",
+      "main": [
+        "Широчайшие мышцы спины",
+        "Ромбовидные мышцы",
+        "Средняя трапеция"
+      ],
+      "extra": [
+        "Задняя дельта",
+        "Бицепс"
+      ],
+      "steps": [
+        "Настройте сиденье так, чтобы рукояти были на уровне низа груди.",
+        "Сядьте, плотно прижмите грудь к подушке, стопы упираются в пол.",
+        "Возьмитесь за рукояти, руки прямые, плечи опущены.",
+        "Тяните рукояти к себе, локти идут назад вдоль корпуса.",
+        "В конечной точке сведите лопатки на секунду.",
+        "Плавно верните рукояти вперёд до прямых рук, не отрывая грудь от подушки."
+      ],
+      "mistakes": [
+        "Отрывать грудь от подушки и помогать себе корпусом.",
+        "Поднимать плечи к ушам при тяге.",
+        "Неправильная высота сиденья — рукояти тянутся к шее или к животу.",
+        "Бросать вес назад без контроля."
+      ],
+      "tips": [
+        "Попробуйте тянуть одной рукой — так легче почувствовать каждую сторону спины.",
+        "Нижние рукояти и локти у корпуса — больше широчайших, верхние и разведённые локти — больше верх спины.",
+        "Хороший выбор, если поясница устаёт от тяги штанги в наклоне.",
+        "Держите голову ровно, не задирайте подбородок."
+      ],
+      "sets": "3–4 подхода по 10–12 повторений",
+      "women": "Удобный тренажёр для девушек и новичков: техника простая, спина защищена упором.",
+      "variants": [
+        {
+          "name": "Тяга Хаммер одной рукой",
+          "note": "работа по очереди, лучше контроль каждой стороны"
+        },
+        {
+          "name": "Тяга горизонтального блока",
+          "note": "тяга троса сидя, корпус держите сами"
+        },
+        {
+          "name": "Т-тяга с упором грудью",
+          "note": "похожий упор, свободный вес"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Что качает тяга в тренажёре Хаммер?",
+          "a": "Середину спины и широчайшие. Помогают задняя дельта и бицепс."
+        },
+        {
+          "q": "Хаммер или тяга штанги — что выбрать?",
+          "a": "Хаммер проще и безопаснее для поясницы, штанга нагружает больше мышц-стабилизаторов. Новичку удобнее начинать с тренажёра."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Richagli trenajyorda tortish (Hammer)",
+      "title": "Hammer richagli trenajyorda tortish: texnika va xatolar",
+      "desc": "Orqa uchun Hammer richagli trenajyorda tortish: qanday sozlash va toʻgʻri bajarish, qaysi mushaklar ishlaydi, xatolar va nega yangilarga qulay.",
+      "intro": "Richagli trenajyorda (Hammer) tortish — koʻkrak bilan yostiqqa tayanib, richaglarni oʻzingizga tortish. Tana mahkamlangan, shuning uchun bel yengillashadi, orqa esa alohida ishlaydi. Ikki qoʻl yoki bittadan tortish mumkin.",
+      "main": [
+        "Orqaning keng mushaklari",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "extra": [
+        "Orqa delta",
+        "Biseps"
+      ],
+      "steps": [
+        "Oʻrindiqni dastalar koʻkrakning pastki qismi balandligida boʻladigan qilib sozlang.",
+        "Oʻtiring, koʻkrakni yostiqqa mahkam bosing, oyoqlar polga tiralgan.",
+        "Dastalarni ushlang, qoʻllar toʻgʻri, yelkalar pastda.",
+        "Dastalarni oʻzingizga torting, tirsaklar tana boʻylab orqaga.",
+        "Oxirgi nuqtada kuraklarni bir soniya jipslashtiring.",
+        "Koʻkrakni yostiqdan uzmasdan, dastalarni silliq, qoʻllar toʻgʻrilanguncha qaytaring."
+      ],
+      "mistakes": [
+        "Koʻkrakni yostiqdan uzib, tana bilan yordam berish.",
+        "Tortishda yelkalarni quloqqa koʻtarish.",
+        "Oʻrindiq balandligi notoʻgʻri — dastalar boʻyinga yoki qoringa tortiladi.",
+        "Vaznni nazoratsiz orqaga tashlash."
+      ],
+      "tips": [
+        "Bir qoʻl bilan tortib koʻring — orqaning har tomonini sezish osonroq.",
+        "Pastki dastalar va tanaga yaqin tirsaklar — keng mushak koʻproq, yuqori dastalar va yoyilgan tirsaklar — orqaning yuqori qismi koʻproq.",
+        "Egilib shtanga tortishdan bel charchasa, yaxshi tanlov.",
+        "Boshni tekis tuting, iyakni koʻtarmang."
+      ],
+      "sets": "3–4 yondashuv, 10–12 takrorlashdan",
+      "women": "Qizlar va yangi boshlaganlar uchun qulay trenajyor: texnika oddiy, orqa tayanch bilan himoyalangan.",
+      "variants": [
+        {
+          "name": "Hammerda bir qoʻl bilan tortish",
+          "note": "navbat bilan ishlash, har tomonni yaxshiroq nazorat qilish"
+        },
+        {
+          "name": "Gorizontal blokni tortish",
+          "note": "oʻtirib tros tortish, tanani oʻzingiz ushlaysiz"
+        },
+        {
+          "name": "Koʻkrak bilan tayanib T-tortish",
+          "note": "oʻxshash tayanch, erkin vazn"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Hammer trenajyorida tortish nimani rivojlantiradi?",
+          "a": "Orqa oʻrtasi va keng mushaklarni. Orqa delta va biseps yordam beradi."
+        },
+        {
+          "q": "Hammer yoki shtanga tortish — qaysini tanlash kerak?",
+          "a": "Hammer oddiyroq va belga xavfsizroq, shtanga koʻproq stabilizator mushaklarni yuklaydi. Yangi boshlovchiga trenajyordan boshlash qulayroq."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-gorizontalnogo-bloka",
+      "tyaga-t-grifa",
+      "tyaga-ganteli-odnoy-rukoy-v-naklone"
+    ]
+  },
+  {
+    "slug": "shragi-so-shtangoy",
+    "group": "spina",
+    "equipment": "shtanga",
+    "level": 1,
+    "home": false,
+    "ru": {
+      "name": "Шраги со штангой",
+      "title": "Шраги со штангой: техника, ошибки, какие мышцы работают",
+      "desc": "Как правильно делать шраги со штангой на трапецию: техника по шагам, хват, частые ошибки вроде вращения плечами и схема подходов для роста мышц.",
+      "intro": "Шраги со штангой — подъём плеч вверх с весом в руках. Это главное упражнение на верхнюю часть трапеции. Движение короткое и простое, важно не раскачивать вес и не крутить плечами.",
+      "main": [
+        "Верхняя часть трапеции"
+      ],
+      "extra": [
+        "Мышца, поднимающая лопатку",
+        "Предплечья"
+      ],
+      "steps": [
+        "Возьмите штангу хватом сверху на ширине плеч, встаньте ровно.",
+        "Руки прямые, штанга у бёдер, плечи опущены.",
+        "Поднимите плечи строго вверх к ушам, руки остаются прямыми.",
+        "Наверху задержитесь на 1–2 секунды.",
+        "Медленно опустите плечи вниз, почувствовав растяжение трапеции."
+      ],
+      "mistakes": [
+        "Вращать плечами по кругу — пользы нет, а нагрузка на плечевой сустав растёт.",
+        "Сгибать руки и помогать бицепсом.",
+        "Брать огромный вес и делать движение в пару сантиметров.",
+        "Тянуть голову вперёд или опускать подбородок к груди."
+      ],
+      "tips": [
+        "Пауза наверху важнее большого веса.",
+        "При слабом хвате используйте лямки.",
+        "Держите корпус ровно, не отклоняйтесь назад.",
+        "Можно делать в конце тренировки спины или плеч."
+      ],
+      "sets": "3–4 подхода по 12–15 повторений",
+      "women": "Девушкам шраги нужны редко: трапеция и так работает в тягах. Если делаете — берите лёгкий вес.",
+      "variants": [
+        {
+          "name": "Шраги с гантелями",
+          "note": "руки по бокам, свободнее траектория"
+        },
+        {
+          "name": "Шраги со штангой за спиной",
+          "note": "гриф сзади, плечи чуть сильнее уходят назад"
+        },
+        {
+          "name": "Шраги в Смите",
+          "note": "гриф на направляющих, проще держать баланс"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Нужно ли вращать плечами при шрагах?",
+          "a": "Нет. Трапеция поднимает плечи вверх, вращение не добавляет пользы и нагружает плечевой сустав."
+        },
+        {
+          "q": "Что лучше — шраги со штангой или с гантелями?",
+          "a": "Обе версии рабочие. Со штангой проще взять больший вес, с гантелями удобнее для плеч."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Shtanga bilan shrag",
+      "title": "Shtanga bilan shrag: texnika, xatolar, qaysi mushaklar ishlaydi",
+      "desc": "Trapetsiya uchun shtanga bilan shragni qanday toʻgʻri qilish: bosqichma-bosqich texnika, ushlash, yelkani aylantirish kabi xatolar va yondashuvlar.",
+      "intro": "Shtanga bilan shrag — qoʻlda vazn bilan yelkalarni yuqoriga koʻtarish. Bu trapetsiyaning yuqori qismi uchun asosiy mashq. Harakat qisqa va oddiy, vaznni chayqatmaslik va yelkani aylantirmaslik muhim.",
+      "main": [
+        "Trapetsiyaning yuqori qismi"
+      ],
+      "extra": [
+        "Kurakni koʻtaruvchi mushak",
+        "Bilak mushaklari"
+      ],
+      "steps": [
+        "Shtangani ustidan yelka kengligida ushlang, tik turing.",
+        "Qoʻllar toʻgʻri, shtanga son oldida, yelkalar pastda.",
+        "Yelkalarni toʻgʻri yuqoriga, quloqqa tomon koʻtaring, qoʻllar toʻgʻri qoladi.",
+        "Tepada 1–2 soniya ushlab turing.",
+        "Trapetsiya choʻzilishini his qilib, yelkalarni sekin pastga tushiring."
+      ],
+      "mistakes": [
+        "Yelkalarni aylantirish — foydasi yoʻq, yelka boʻgʻimiga yuk esa oshadi.",
+        "Qoʻllarni bukib, biseps bilan yordam berish.",
+        "Juda ogʻir vazn olib, bir-ikki santimetrlik harakat qilish.",
+        "Boshni oldinga choʻzish yoki iyakni koʻkrakka tushirish."
+      ],
+      "tips": [
+        "Tepadagi toʻxtash katta vazndan muhimroq.",
+        "Ushlash kuchsiz boʻlsa, lyamkalardan foydalaning.",
+        "Tanani tekis tuting, orqaga egilmang.",
+        "Orqa yoki yelka mashgʻuloti oxirida qilish mumkin."
+      ],
+      "sets": "3–4 yondashuv, 12–15 takrorlashdan",
+      "women": "Qizlarga shrag kamdan-kam kerak: trapetsiya tortish mashqlarida baribir ishlaydi. Qilsangiz — yengil vazn oling.",
+      "variants": [
+        {
+          "name": "Gantel bilan shrag",
+          "note": "qoʻllar yonda, traektoriya erkinroq"
+        },
+        {
+          "name": "Orqada shtanga bilan shrag",
+          "note": "grif orqada, yelkalar biroz koʻproq orqaga ketadi"
+        },
+        {
+          "name": "Smit trenajyorida shrag",
+          "note": "grif yoʻnaltiruvchida, muvozanat ushlash osonroq"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Shragda yelkalarni aylantirish kerakmi?",
+          "a": "Yoʻq. Trapetsiya yelkalarni yuqoriga koʻtaradi, aylantirish foyda qoʻshmaydi va yelka boʻgʻimini yuklaydi."
+        },
+        {
+          "q": "Qaysi biri yaxshi — shtanga yoki gantel bilan shrag?",
+          "a": "Ikkalasi ham ishlaydi. Shtanga bilan katta vazn olish osonroq, gantel bilan yelkaga qulayroq."
+        }
+      ]
+    },
+    "similar": [
+      "shragi-s-gantelyami",
+      "stanovaya-tyaga-klassicheskaya",
+      "tyaga-shtangi-v-naklone"
+    ]
+  },
+  {
+    "slug": "shragi-s-gantelyami",
+    "group": "spina",
+    "equipment": "ganteli",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Шраги с гантелями",
+      "title": "Шраги с гантелями: техника, ошибки, какие мышцы работают",
+      "desc": "Шраги с гантелями на трапецию: как делать правильно в зале и дома, техника по шагам, частые ошибки и сколько подходов и повторений делать.",
+      "intro": "Шраги с гантелями — подъём плеч вверх с гантелями в опущенных руках. Нагружают верхнюю часть трапеции. Гантели не мешают бёдрам, поэтому траектория свободнее и удобнее для плеч, чем со штангой.",
+      "main": [
+        "Верхняя часть трапеции"
+      ],
+      "extra": [
+        "Мышца, поднимающая лопатку",
+        "Предплечья"
+      ],
+      "steps": [
+        "Встаньте ровно, гантели в опущенных руках по бокам, ладони смотрят на корпус.",
+        "Опустите плечи вниз, шея длинная, взгляд вперёд.",
+        "Поднимите плечи строго вверх к ушам, руки остаются прямыми.",
+        "Задержитесь наверху на 1–2 секунды.",
+        "Медленно опустите плечи до растяжения трапеции."
+      ],
+      "mistakes": [
+        "Вращать плечами вперёд-назад — это не добавляет нагрузку на трапецию.",
+        "Сгибать локти и подтягивать гантели руками.",
+        "Короткая амплитуда с чрезмерно тяжёлыми гантелями.",
+        "Выдвигать голову вперёд."
+      ],
+      "tips": [
+        "Думайте, что хотите дотянуться плечами до ушей.",
+        "Гантели держите строго по бокам, а не перед собой.",
+        "Дома вместо гантелей подойдут две сумки или бутылки с водой.",
+        "Если хват устаёт раньше трапеции, используйте лямки."
+      ],
+      "sets": "3–4 подхода по 12–15 повторений",
+      "women": "Если цель — тонус, шраги можно пропустить. Если делаете, берите лёгкие гантели и не делайте до отказа.",
+      "variants": [
+        {
+          "name": "Шраги со штангой",
+          "note": "проще взять большой вес"
+        },
+        {
+          "name": "Шраги сидя с гантелями",
+          "note": "сидя на скамье, корпус не помогает"
+        },
+        {
+          "name": "Шраги на наклонной скамье",
+          "note": "лёжа грудью на скамье, больше средней трапеции"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какие мышцы работают в шрагах с гантелями?",
+          "a": "Верхняя часть трапеции. Помогают мышца, поднимающая лопатку, и предплечья."
+        },
+        {
+          "q": "Можно ли делать шраги дома?",
+          "a": "Да. Возьмите гантели или любые тяжёлые предметы с удобными ручками, например сумки с водой."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Gantel bilan shrag",
+      "title": "Gantel bilan shrag: texnika, xatolar, qaysi mushaklar ishlaydi",
+      "desc": "Trapetsiya uchun gantel bilan shrag: zalda va uyda qanday toʻgʻri bajarish, bosqichma-bosqich texnika, xatolar va nechta yondashuv qilish kerak.",
+      "intro": "Gantel bilan shrag — tushirilgan qoʻllarda gantellar bilan yelkalarni yuqoriga koʻtarish. Trapetsiyaning yuqori qismini yuklaydi. Gantellar songa xalaqit bermaydi, shuning uchun traektoriya shtangadan erkinroq va yelkaga qulayroq.",
+      "main": [
+        "Trapetsiyaning yuqori qismi"
+      ],
+      "extra": [
+        "Kurakni koʻtaruvchi mushak",
+        "Bilak mushaklari"
+      ],
+      "steps": [
+        "Tik turing, gantellar yonda tushirilgan qoʻllarda, kaftlar tanaga qaragan.",
+        "Yelkalarni pastga tushiring, boʻyin uzun, nigoh oldinga.",
+        "Yelkalarni toʻgʻri yuqoriga, quloqqa tomon koʻtaring, qoʻllar toʻgʻri qoladi.",
+        "Tepada 1–2 soniya ushlab turing.",
+        "Trapetsiya choʻzilguncha yelkalarni sekin tushiring."
+      ],
+      "mistakes": [
+        "Yelkalarni oldinga-orqaga aylantirish — bu trapetsiyaga yuk qoʻshmaydi.",
+        "Tirsaklarni bukib, gantellarni qoʻl bilan tortish.",
+        "Haddan tashqari ogʻir gantellar bilan qisqa amplituda.",
+        "Boshni oldinga chiqarish."
+      ],
+      "tips": [
+        "Yelkalar bilan quloqlarga yetmoqchi boʻlayotgandek oʻylang.",
+        "Gantellarni oldingizda emas, aynan yonda ushlang.",
+        "Uyda gantel oʻrniga ikkita sumka yoki suvli shisha yarab beradi.",
+        "Ushlash trapetsiyadan oldin charchasa, lyamkalardan foydalaning."
+      ],
+      "sets": "3–4 yondashuv, 12–15 takrorlashdan",
+      "women": "Maqsad tonus boʻlsa, shragni tashlab ketsa ham boʻladi. Qilsangiz, yengil gantel oling va holdan toyguncha qilmang.",
+      "variants": [
+        {
+          "name": "Shtanga bilan shrag",
+          "note": "katta vazn olish osonroq"
+        },
+        {
+          "name": "Oʻtirib gantel bilan shrag",
+          "note": "skameykada oʻtirib, tana yordam bermaydi"
+        },
+        {
+          "name": "Qiya skameykada shrag",
+          "note": "koʻkrak bilan skameykada yotib, trapetsiya oʻrtasi koʻproq"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gantel bilan shragda qaysi mushaklar ishlaydi?",
+          "a": "Trapetsiyaning yuqori qismi. Kurakni koʻtaruvchi mushak va bilaklar yordam beradi."
+        },
+        {
+          "q": "Shragni uyda qilsa boʻladimi?",
+          "a": "Ha. Gantel yoki qulay dastali har qanday ogʻir narsa, masalan suvli sumkalar oling."
+        }
+      ]
+    },
+    "similar": [
+      "shragi-so-shtangoy",
+      "tyaga-ganteli-odnoy-rukoy-v-naklone",
+      "stanovaya-tyaga-klassicheskaya"
+    ]
+  },
+  {
+    "slug": "pulover-na-verhnem-bloke-pryamymi-rukami",
+    "group": "spina",
+    "equipment": "blok",
+    "level": 2,
+    "home": false,
+    "ru": {
+      "name": "Пуловер на верхнем блоке прямыми руками",
+      "title": "Пуловер на верхнем блоке прямыми руками: техника",
+      "desc": "Пуловер на верхнем блоке стоя прямыми руками: как делать правильно, какие мышцы спины работают, частые ошибки и зачем это упражнение нужно.",
+      "intro": "Пуловер на верхнем блоке — опускание рукояти прямыми руками от уровня головы к бёдрам. Бицепс почти не участвует, поэтому широчайшие работают изолированно. Хорошо помогает научиться чувствовать спину.",
+      "main": [
+        "Широчайшие мышцы спины"
+      ],
+      "extra": [
+        "Большая круглая мышца",
+        "Длинная головка трицепса",
+        "Задняя дельта",
+        "Мышцы пресса"
+      ],
+      "steps": [
+        "Повесьте на верхний блок прямую рукоять или канат, встаньте в шаге от тренажёра.",
+        "Возьмите рукоять хватом сверху на ширине плеч, слегка наклонитесь вперёд с ровной спиной.",
+        "Руки почти прямые, локти чуть согнуты и зафиксированы.",
+        "Опустите рукоять дугой вниз к бёдрам за счёт спины.",
+        "Внизу на секунду сожмите широчайшие.",
+        "Плавно верните рукоять вверх до уровня головы, почувствовав растяжение."
+      ],
+      "mistakes": [
+        "Сгибать локти и превращать упражнение в жим вниз на трицепс.",
+        "Раскачивать корпус и помогать себе весом тела.",
+        "Поднимать плечи вверх, особенно в нижней точке.",
+        "Брать слишком большой вес — пропадает растяжение и контроль."
+      ],
+      "tips": [
+        "Вес нужен умеренный: здесь важнее ощущение спины, чем килограммы.",
+        "Канат позволяет довести руки чуть дальше назад.",
+        "Можно ставить в начало тренировки спины как разминку или в конец как добивающее.",
+        "Держите пресс напряжённым, чтобы не прогибаться в пояснице."
+      ],
+      "sets": "3 подхода по 12–15 повторений",
+      "women": "Подходит девушкам: лёгкий вес, простое движение, хорошо помогает почувствовать мышцы спины.",
+      "variants": [
+        {
+          "name": "Пуловер с канатом",
+          "note": "чуть длиннее амплитуда в нижней точке"
+        },
+        {
+          "name": "Пуловер с гантелью лёжа",
+          "note": "лёжа на скамье, нагрузка на спину и грудь"
+        },
+        {
+          "name": "Пуловер с резинкой",
+          "note": "домашний вариант, резинка закреплена сверху"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Какие мышцы работают в пуловере на верхнем блоке?",
+          "a": "В основном широчайшие и большая круглая мышца. Помогают длинная головка трицепса и мышцы пресса."
+        },
+        {
+          "q": "Зачем нужен пуловер на блоке, если есть тяги?",
+          "a": "В тягах сильно помогает бицепс. В пуловере он почти выключен, поэтому легче почувствовать работу широчайших."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Yuqori blokda toʻgʻri qoʻllar bilan pullover",
+      "title": "Yuqori blokda toʻgʻri qoʻllar bilan pullover: texnika",
+      "desc": "Tik turib yuqori blokda toʻgʻri qoʻllar bilan pullover: qanday toʻgʻri bajarish, orqaning qaysi mushaklari ishlaydi, xatolar va mashq nimaga kerak.",
+      "intro": "Yuqori blokda pullover — dastani toʻgʻri qoʻllar bilan bosh balandligidan songa tushirish. Biseps deyarli ishlamaydi, shuning uchun keng mushaklar alohida ishlaydi. Orqani his qilishni oʻrganishga yaxshi yordam beradi.",
+      "main": [
+        "Orqaning keng mushaklari"
+      ],
+      "extra": [
+        "Katta yumaloq mushak",
+        "Tritsepsning uzun boshi",
+        "Orqa delta",
+        "Qorin mushaklari"
+      ],
+      "steps": [
+        "Yuqori blokka toʻgʻri dasta yoki arqon iling, trenajyordan bir qadam narida turing.",
+        "Dastani ustidan yelka kengligida ushlang, tekis orqa bilan biroz oldinga egiling.",
+        "Qoʻllar deyarli toʻgʻri, tirsaklar biroz bukilgan va qotirilgan.",
+        "Orqa kuchi bilan dastani yoy boʻylab songa tushiring.",
+        "Pastda keng mushaklarni bir soniya qising.",
+        "Choʻzilishni his qilib, dastani silliq bosh balandligigacha qaytaring."
+      ],
+      "mistakes": [
+        "Tirsaklarni bukib, mashqni tritseps uchun pastga bosishga aylantirish.",
+        "Tanani chayqatib, tana vazni bilan yordam berish.",
+        "Ayniqsa pastki nuqtada yelkalarni yuqoriga koʻtarish.",
+        "Juda ogʻir vazn — choʻzilish va nazorat yoʻqoladi."
+      ],
+      "tips": [
+        "Vazn oʻrtacha boʻlsin: bu yerda kilogrammdan koʻra orqani his qilish muhim.",
+        "Arqon qoʻllarni biroz koʻproq orqaga olib borish imkonini beradi.",
+        "Orqa mashgʻulotining boshida razminka yoki oxirida yakunlovchi sifatida qoʻyish mumkin.",
+        "Belda egilib ketmaslik uchun qorinni taranglab turing."
+      ],
+      "sets": "3 yondashuv, 12–15 takrorlashdan",
+      "women": "Qizlarga mos: yengil vazn, oddiy harakat, orqa mushaklarini his qilishga yaxshi yordam beradi.",
+      "variants": [
+        {
+          "name": "Arqon bilan pullover",
+          "note": "pastki nuqtada amplituda biroz uzunroq"
+        },
+        {
+          "name": "Yotib gantel bilan pullover",
+          "note": "skameykada yotib, orqa va koʻkrakka yuk"
+        },
+        {
+          "name": "Rezina bilan pullover",
+          "note": "uy varianti, rezina yuqoriga mahkamlangan"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Yuqori blokda pulloverda qaysi mushaklar ishlaydi?",
+          "a": "Asosan keng mushaklar va katta yumaloq mushak. Tritsepsning uzun boshi va qorin mushaklari yordam beradi."
+        },
+        {
+          "q": "Tortish mashqlari boʻlsa, blokda pullover nimaga kerak?",
+          "a": "Tortishda biseps koʻp yordam beradi. Pulloverda u deyarli oʻchgan, shuning uchun keng mushaklar ishini his qilish osonroq."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-verhnego-bloka-k-grudi",
+      "tyaga-verhnego-bloka-uzkim-hvatom",
+      "podtyagivaniya-shirokim-hvatom"
+    ]
+  },
+  {
+    "slug": "avstraliyskie-podtyagivaniya",
+    "group": "spina",
+    "equipment": "ves-tela",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Австралийские подтягивания (горизонтальные)",
+      "title": "Австралийские подтягивания: техника, ошибки, мышцы",
+      "desc": "Австралийские (горизонтальные) подтягивания: как делать на низкой перекладине или дома под столом, какие мышцы работают и частые ошибки.",
+      "intro": "Австралийские подтягивания — подтягивания в положении лёжа под низкой перекладиной, ноги на полу. Это лёгкая версия обычных подтягиваний и хороший первый шаг к ним. Нагружают середину спины, широчайшие и бицепс.",
+      "main": [
+        "Широчайшие мышцы спины",
+        "Ромбовидные мышцы",
+        "Средняя трапеция"
+      ],
+      "extra": [
+        "Задняя дельта",
+        "Бицепс",
+        "Мышцы пресса и ягодицы (держат корпус ровным)"
+      ],
+      "steps": [
+        "Установите перекладину примерно на уровне пояса — в Смите, на низком турнике или на брусьях.",
+        "Лягте под неё, возьмитесь хватом сверху чуть шире плеч, руки прямые.",
+        "Упритесь пятками в пол, тело прямое от плеч до пяток.",
+        "Тяните грудь к перекладине, сводя лопатки, локти идут назад под углом к корпусу.",
+        "Коснитесь перекладины грудью или почти коснитесь, задержитесь на секунду.",
+        "Медленно опуститесь до прямых рук, не прогибаясь в пояснице."
+      ],
+      "mistakes": [
+        "Провисание таза — нагрузка уходит со спины, поясница прогибается.",
+        "Тянуться к перекладине подбородком, а не грудью.",
+        "Неполная амплитуда без выпрямления рук внизу.",
+        "Рывки и раскачка корпусом."
+      ],
+      "tips": [
+        "Чем выше перекладина и чем ближе стопы, тем легче. Сгибайте колени, если трудно.",
+        "Чтобы усложнить, опустите перекладину или поставьте ноги на возвышение.",
+        "Дома можно лечь под крепкий стол и взяться за его край — проверьте, что стол не опрокинется.",
+        "Хорошо подходят как разминка перед подтягиваниями."
+      ],
+      "sets": "3–4 подхода по 8–15 повторений",
+      "women": "Одно из лучших упражнений на спину для девушек без опыта: сложность легко регулировать высотой перекладины.",
+      "variants": [
+        {
+          "name": "Австралийские подтягивания с согнутыми ногами",
+          "note": "стопы ближе, легче, подходит для старта"
+        },
+        {
+          "name": "Австралийские подтягивания обратным хватом",
+          "note": "ладони к себе, больше работает бицепс"
+        },
+        {
+          "name": "Подтягивания на кольцах или петлях TRX",
+          "note": "нестабильная опора, больше работы мышц-стабилизаторов"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Помогают ли австралийские подтягивания научиться подтягиваться?",
+          "a": "Да. Они укрепляют спину и руки, и это хороший шаг перед обычными подтягиваниями вместе с негативами."
+        },
+        {
+          "q": "Как сделать австралийские подтягивания дома?",
+          "a": "Лягте под крепкий стол и подтягивайтесь, держась за край столешницы. Убедитесь, что стол устойчив и не перевернётся."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Avstraliyacha tortilish (gorizontal)",
+      "title": "Avstraliyacha tortilish: texnika, xatolar, mushaklar",
+      "desc": "Avstraliyacha (gorizontal) tortilish: past turnikda yoki uyda stol ostida qanday qilish, qaysi mushaklar ishlaydi va yangilarning koʻp xatolari.",
+      "intro": "Avstraliyacha tortilish — past turnik ostida yotgan holda, oyoqlar polda tortilish. Bu oddiy tortilishning yengil turi va unga yaxshi birinchi qadam. Orqa oʻrtasi, keng mushaklar va bisepsni yuklaydi.",
+      "main": [
+        "Orqaning keng mushaklari",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "extra": [
+        "Orqa delta",
+        "Biseps",
+        "Qorin va dumba mushaklari (tanani tekis ushlaydi)"
+      ],
+      "steps": [
+        "Turnikni taxminan bel balandligiga qoʻying — Smitda, past turnikda yoki brusda.",
+        "Uning ostiga yoting, yelkadan biroz kengroq ustidan ushlang, qoʻllar toʻgʻri.",
+        "Tovonlarni polga tirang, tana yelkadan tovongacha toʻgʻri.",
+        "Kuraklarni jipslashtirib, koʻkrakni turnikka torting, tirsaklar tanaga burchak ostida orqaga.",
+        "Koʻkrak turnikka tegsin yoki deyarli tegsin, bir soniya ushlab turing.",
+        "Belni egmasdan, sekin qoʻllar toʻgʻrilanguncha tushing."
+      ],
+      "mistakes": [
+        "Chanoqning osilib qolishi — yuk orqadan ketadi, bel egiladi.",
+        "Turnikka koʻkrak emas, iyak bilan choʻzilish.",
+        "Pastda qoʻllarni toʻgʻrilamasdan qisqa amplituda.",
+        "Tana bilan siltash va chayqalish."
+      ],
+      "tips": [
+        "Turnik qancha baland va oyoqlar qancha yaqin boʻlsa, shuncha oson. Qiyin boʻlsa, tizzalarni buking.",
+        "Qiyinlashtirish uchun turnikni pasaytiring yoki oyoqlarni balandlikka qoʻying.",
+        "Uyda mustahkam stol ostiga yotib, chetidan ushlash mumkin — stol agʻdarilmasligini tekshiring.",
+        "Turnikda tortilishdan oldin razminka sifatida yaxshi."
+      ],
+      "sets": "3–4 yondashuv, 8–15 takrorlashdan",
+      "women": "Tajribasiz qizlar uchun orqaga eng yaxshi mashqlardan biri: qiyinlikni turnik balandligi bilan oson sozlash mumkin.",
+      "variants": [
+        {
+          "name": "Bukilgan oyoqlar bilan avstraliyacha tortilish",
+          "note": "oyoqlar yaqinroq, osonroq, boshlash uchun mos"
+        },
+        {
+          "name": "Teskari ushlab avstraliyacha tortilish",
+          "note": "kaftlar oʻzingizga, biseps koʻproq ishlaydi"
+        },
+        {
+          "name": "Halqalarda yoki TRX ilmoqlarida tortilish",
+          "note": "beqaror tayanch, stabilizator mushaklar koʻproq ishlaydi"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Avstraliyacha tortilish turnikda tortilishni oʻrganishga yordam beradimi?",
+          "a": "Ha. U orqa va qoʻllarni mustahkamlaydi, negativlar bilan birga oddiy tortilishdan oldin yaxshi qadam."
+        },
+        {
+          "q": "Avstraliyacha tortilishni uyda qanday qilish mumkin?",
+          "a": "Mustahkam stol ostiga yotib, stol chetidan ushlab torting. Stol barqaror ekanini va agʻdarilmasligini tekshiring."
+        }
+      ]
+    },
+    "similar": [
+      "podtyagivaniya-shirokim-hvatom",
+      "podtyagivaniya-obratnym-hvatom",
+      "tyaga-rezinki-k-poyasu-doma"
+    ]
+  },
+  {
+    "slug": "tyaga-rezinki-k-poyasu-doma",
+    "group": "spina",
+    "equipment": "rezinka",
+    "level": 1,
+    "home": true,
+    "ru": {
+      "name": "Тяга резинки к поясу дома",
+      "title": "Тяга резинки к поясу дома: упражнение на спину",
+      "desc": "Тяга резинки к поясу — упражнение на спину дома без тренажёров: как закрепить эспандер, техника по шагам, какие мышцы работают и частые ошибки.",
+      "intro": "Тяга резинки к поясу — домашняя замена тяге горизонтального блока. Нужна только ленточная резинка или эспандер. Нагружает середину спины и широчайшие, безопасна для поясницы.",
+      "main": [
+        "Широчайшие мышцы спины",
+        "Ромбовидные мышцы",
+        "Средняя трапеция"
+      ],
+      "extra": [
+        "Задняя дельта",
+        "Бицепс"
+      ],
+      "steps": [
+        "Сядьте на пол с прямыми ногами и накиньте резинку на стопы, либо закрепите её за ручку двери на уровне пояса.",
+        "Возьмите концы резинки, руки прямые, спина ровная, плечи опущены.",
+        "Натяжение должно быть уже в начальной точке — при необходимости перехватите резинку короче.",
+        "Тяните концы к поясу, локти идут назад вдоль корпуса.",
+        "Сведите лопатки и задержитесь на 1–2 секунды.",
+        "Медленно выпрямите руки, не давая резинке дёрнуть вас вперёд."
+      ],
+      "mistakes": [
+        "Сутулиться и тянуть плечи вперёд — работает не спина, а руки.",
+        "Откидываться назад корпусом, помогая себе.",
+        "Резко отпускать резинку — теряется половина нагрузки.",
+        "Слабое крепление за дверь — резинка может соскочить и ударить."
+      ],
+      "tips": [
+        "Для крепления за дверь используйте специальный анкер или закрывайте дверь в сторону от себя.",
+        "Нагрузку регулируйте толщиной резинки или расстоянием до точки крепления.",
+        "Проверяйте резинку на трещины перед тренировкой.",
+        "Делайте больше повторений и паузу в сведении лопаток — у резинки нагрузка мягче, чем у железа."
+      ],
+      "sets": "3–4 подхода по 15–20 повторений",
+      "women": "Подходит девушкам и новичкам для тренировок дома: начните с лёгкой резинки и следите за ровной спиной.",
+      "variants": [
+        {
+          "name": "Тяга резинки стоя в наклоне",
+          "note": "резинка под стопами, наклон с ровной спиной, как тяга штанги"
+        },
+        {
+          "name": "Тяга резинки одной рукой",
+          "note": "работа по очереди, лучше контроль каждой стороны"
+        },
+        {
+          "name": "Тяга резинки к лицу",
+          "note": "тяга на уровне лица с разведёнными локтями, больше задней дельты"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Можно ли накачать спину резинкой дома?",
+          "a": "Резинка хорошо подходит для тонуса и начального укрепления спины. Для заметного роста мышц со временем понадобится больше нагрузки."
+        },
+        {
+          "q": "Какую резинку выбрать для тяги?",
+          "a": "Ленточную петлю или эспандер с ручками средней жёсткости. Слишком тугая не даст сделать полную амплитуду."
+        },
+        {
+          "q": "Куда закрепить резинку дома?",
+          "a": "За стопы сидя на полу, за ножку тяжёлой мебели или за дверь через специальный анкер."
+        }
+      ]
+    },
+    "uz": {
+      "name": "Uyda rezinani belga tortish",
+      "title": "Uyda rezinani belga tortish: orqa uchun mashq",
+      "desc": "Rezinani belga tortish — trenajyorsiz uyda orqa uchun mashq: espanderni qanday mahkamlash, bosqichma-bosqich texnika, qaysi mushaklar ishlaydi va xatolar.",
+      "intro": "Rezinani belga tortish — gorizontal blok tortishning uydagi oʻrinbosari. Faqat lentali rezina yoki espander kerak. Orqa oʻrtasi va keng mushaklarni yuklaydi, belga xavfsiz.",
+      "main": [
+        "Orqaning keng mushaklari",
+        "Rombsimon mushaklar",
+        "Trapetsiyaning oʻrta qismi"
+      ],
+      "extra": [
+        "Orqa delta",
+        "Biseps"
+      ],
+      "steps": [
+        "Polga oyoqlarni toʻgʻri qilib oʻtiring va rezinani oyoq kaftlariga iling yoki bel balandligida eshik dastasiga mahkamlang.",
+        "Rezina uchlarini ushlang, qoʻllar toʻgʻri, orqa tekis, yelkalar pastda.",
+        "Boshlangʻich nuqtada ham taranglik boʻlsin — kerak boʻlsa, rezinani qisqaroq ushlang.",
+        "Uchlarini belga torting, tirsaklar tana boʻylab orqaga.",
+        "Kuraklarni jipslashtiring va 1–2 soniya ushlab turing.",
+        "Rezina sizni oldinga tortib ketmasligi uchun qoʻllarni sekin toʻgʻrilang."
+      ],
+      "mistakes": [
+        "Bukchayib, yelkalarni oldinga chiqarish — orqa emas, qoʻllar ishlaydi.",
+        "Tana bilan orqaga yotib, yordam berish.",
+        "Rezinani keskin qoʻyib yuborish — yukning yarmi yoʻqoladi.",
+        "Eshikka boʻsh mahkamlash — rezina chiqib ketib, urishi mumkin."
+      ],
+      "tips": [
+        "Eshikka mahkamlash uchun maxsus ankerdan foydalaning yoki eshikni oʻzingizdan teskari tomonga yoping.",
+        "Yukni rezina qalinligi yoki mahkamlash nuqtasigacha masofa bilan sozlang.",
+        "Mashgʻulotdan oldin rezinada yoriq yoʻqligini tekshiring.",
+        "Koʻproq takrorlang va kuraklarni jipslashtirishda toʻxtang — rezina yuki temirnikidan yumshoqroq."
+      ],
+      "sets": "3–4 yondashuv, 15–20 takrorlashdan",
+      "women": "Uyda shugʻullanadigan qizlar va yangi boshlaganlarga mos: yengil rezinadan boshlang va orqani tekis tuting.",
+      "variants": [
+        {
+          "name": "Egilib turgan holda rezina tortish",
+          "note": "rezina oyoq ostida, tekis orqa bilan egilish, shtanga tortishga oʻxshash"
+        },
+        {
+          "name": "Bir qoʻl bilan rezina tortish",
+          "note": "navbat bilan ishlash, har tomonni yaxshiroq nazorat qilish"
+        },
+        {
+          "name": "Rezinani yuzga tortish",
+          "note": "yuz balandligida yoyilgan tirsaklar bilan, orqa delta koʻproq"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Uyda rezina bilan orqani rivojlantirsa boʻladimi?",
+          "a": "Rezina tonus va orqani dastlabki mustahkamlash uchun yaxshi. Mushaklarning sezilarli oʻsishi uchun vaqt oʻtib koʻproq yuk kerak boʻladi."
+        },
+        {
+          "q": "Tortish uchun qanday rezina tanlash kerak?",
+          "a": "Lentali halqa yoki oʻrtacha qattiqlikdagi dastali espander. Juda qattiqi toʻliq amplituda qilishga imkon bermaydi."
+        },
+        {
+          "q": "Uyda rezinani qayerga mahkamlash mumkin?",
+          "a": "Polda oʻtirib oyoq kaftlariga, ogʻir mebel oyogʻiga yoki maxsus anker orqali eshikka."
+        }
+      ]
+    },
+    "similar": [
+      "tyaga-gorizontalnogo-bloka",
+      "tyaga-ganteli-odnoy-rukoy-v-naklone",
+      "avstraliyskie-podtyagivaniya"
+    ]
+  }
+]

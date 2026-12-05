@@ -1,0 +1,145 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import BotCta from '../../../components/BotCta.astro';
+import Icon from '../../../components/Icon.astro';
+import { t, href, LANGS, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { CALCS, type Calc } from '../../../calcs';
+
+export const getStaticPaths = () =>
+  LANGS.flatMap((lang) => CALCS.map((c) => ({ params: { lang, calc: c.slug }, props: { c } })));
+
+const lang = Astro.params.lang as Lang;
+const { c } = Astro.props as { c: Calc };
+const s = t[lang];
+const x = c[lang];
+const hub = lang === 'ru' ? 'Калькуляторы' : 'Kalkulyatorlar';
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: hub, url: href(lang, 'kalkulyator') }, { name: x.name }];
+const here = href(lang, 'kalkulyator', c.slug);
+const ld = [
+  crumbsLd(Astro.site!, items, here),
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: x.name, applicationCategory: 'HealthApplication', operatingSystem: 'Any', inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru', offers: { '@type': 'Offer', price: '0', priceCurrency: 'UZS' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: x.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const others = CALCS.filter((o) => o.slug !== c.slug);
+const ui = {
+  kind: c.slug, lang,
+  w: { ru: { under: 'Недостаток веса', norm: 'Норма', over: 'Лишний вес', obese: 'Ожирение', kg: 'кг', g: 'г', l: 'л', lean: 'Подтянутая форма', ok: 'Норма', high: 'Выше нормы', eggs: 'или яиц, шт.:', chick: 'г куриной грудки', glass: 'стаканов', kcal: 'ккал' },
+       uz: { under: 'Vazn yetishmaydi', norm: 'Meʼyor', over: 'Ortiqcha vazn', obese: 'Semizlik', kg: 'kg', g: 'g', l: 'l', lean: 'Tarang shakl', ok: 'Meʼyor', high: 'Meʼyordan yuqori', eggs: 'yoki tuxum, dona:', chick: 'g tovuq koʻkragi', glass: 'stakan', kcal: 'kkal' } }[lang],
+};
+---
+<Base lang={lang} title={`${x.title} — Formada`} description={x.desc} route={`kalkulyator/${c.slug}`} jsonld={ld}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{x.h1}</h1>
+    <p class="lead">{x.lead}</p>
+  </section>
+
+  <form class="calc" id="calc">
+    {c.fields.map((f) => (
+      <label for={f.id} data-f={f.id}>{f.label[lang]}
+        {f.kind === 'num'
+          ? <input id={f.id} type="number" inputmode="decimal" min={f.min} max={f.max} step={f.step ?? 1} value={f.value} />
+          : <select id={f.id}>{f.options.map((o) => <option value={o.v} selected={o.v === f.value}>{o.t[lang]}</option>)}</select>}
+      </label>
+    ))}
+  </form>
+
+  <div class="res" id="res" aria-live="polite">
+    {c.out[lang].map((label, i) => (
+      <div class="card"><span class="s">{label}</span><span class="k" id={`r${i}`}>—</span><span class="s" id={`n${i}`}></span></div>
+    ))}
+  </div>
+
+  <BotCta lang={lang} tag={`calc_${c.slug}`} text={c.cta[lang]} />
+
+  <section>
+    <h2>{x.how}</h2>
+    <p>{x.howText}</p>
+    <p class="note">{lang === 'ru' ? 'Это ориентир для здоровых взрослых. При болезнях, беременности и в подростковом возрасте норму подбирает врач.' : 'Bu sogʻlom kattalar uchun taxminiy hisob. Kasallik, homiladorlik va oʻsmirlik davrida meʼyorni shifokor belgilaydi.'}</p>
+  </section>
+
+  <section class="faq">
+    <h2>{lang === 'ru' ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>
+    {x.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <section>
+    <h2>{lang === 'ru' ? 'Другие калькуляторы' : 'Boshqa kalkulyatorlar'}</h2>
+    <div class="grid calc-grid">
+      <a class="card" href={href(lang, 'kalkulyator', 'kalorii')}><Icon name="flame" size={24} /><strong>{lang === 'ru' ? 'Калькулятор калорий' : 'Kaloriya kalkulyatori'}</strong></a>
+      {others.map((o) => <a class="card" href={href(lang, 'kalkulyator', o.slug)}><Icon name={o.icon} size={24} /><strong>{o[lang].name}</strong></a>)}
+    </div>
+  </section>
+
+  <script define:vars={{ ui }}>
+    const $ = (id) => document.getElementById(id);
+    const v = (id) => ($(id) ? +String($(id).value).replace(',', '.') : 0);
+    const nf = (n, d = 0) => new Intl.NumberFormat('ru-RU', { maximumFractionDigits: d, minimumFractionDigits: d }).format(n);
+    const W = ui.w;
+    const set = (i, k, n = '') => { $('r' + i).textContent = k; $('n' + i).textContent = n; };
+    const runs = {
+      imt() {
+        const h = v('height') / 100, w = v('weight'); if (!h || !w) return;
+        const b = w / (h * h);
+        const cat = b < 18.5 ? W.under : b < 25 ? W.norm : b < 30 ? W.over : W.obese;
+        set(0, nf(b, 1)); set(1, cat);
+        set(2, `${nf(18.5 * h * h)}–${nf(24.9 * h * h)} ${W.kg}`);
+      },
+      bzhu() {
+        const w = v('weight'), kcal = v('kcal'), goal = $('goal').value; if (!w || !kcal) return;
+        const p = Math.round(w * (goal === 'keep' ? 1.6 : 1.8));
+        const f = Math.round(Math.max(w * 0.8, (kcal * 0.25) / 9));
+        const c = Math.max(0, Math.round((kcal - p * 4 - f * 9) / 4));
+        set(0, `${nf(p)} ${W.g}`, `${nf(p * 4)} ${W.kcal}`);
+        set(1, `${nf(f)} ${W.g}`, `${nf(f * 9)} ${W.kcal}`);
+        set(2, `${nf(c)} ${W.g}`, `${nf(c * 4)} ${W.kcal}`);
+      },
+      'protsent-zhira'() {
+        const m = $('sex').value === 'm', h = v('height'), n = v('neck'), wa = v('waist'), hi = v('hip');
+        const hip = document.querySelector('[data-f="hip"]'); if (hip) hip.hidden = m;
+        let bf;
+        if (m) { if (wa - n <= 0) return; bf = 495 / (1.0324 - 0.19077 * Math.log10(wa - n) + 0.15456 * Math.log10(h)) - 450; }
+        else { if (wa + hi - n <= 0) return; bf = 495 / (1.29579 - 0.35004 * Math.log10(wa + hi - n) + 0.221 * Math.log10(h)) - 450; }
+        bf = Math.max(3, Math.min(60, bf));
+        const lean = m ? 20 : 28, high = m ? 25 : 32;
+        set(0, `${nf(bf, 1)}%`); set(1, bf <= lean ? (bf < (m ? 10 : 18) ? W.lean : W.ok) : bf <= high ? W.over : W.high);
+        set(2, m ? '10–20%' : '18–28%');
+      },
+      zhim() {
+        const w = v('lift'), r = Math.min(12, Math.max(1, v('reps'))); if (!w) return;
+        const max = r === 1 ? w : w * (1 + r / 30);
+        const rnd = (x) => Math.round(x / 2.5) * 2.5;
+        set(0, `${nf(rnd(max), 1)} ${W.kg}`); set(1, `${nf(rnd(max * 0.87), 1)} ${W.kg}`); set(2, `${nf(rnd(max * 0.75), 1)} ${W.kg}`);
+      },
+      voda() {
+        const w = v('weight'), tr = v('train'), heat = $('heat').value === '1'; if (!w) return;
+        const train = tr * 0.5, total = (w * 30) / 1000 + train + (heat ? 0.5 : 0);
+        set(0, `${nf(total, 1)} ${W.l}`); set(1, `${nf(Math.round((total * 1000) / 250))}`, W.glass); set(2, `${nf(train, 1)} ${W.l}`);
+      },
+      belok() {
+        const w = v('weight'), goal = $('goal').value, act = +$('act').value; if (!w) return;
+        const k = [1.2, 1.6, 1.8][act] + (goal === 'lose' ? 0.2 : 0);
+        const p = Math.round(w * k);
+        set(0, `${nf(p)} ${W.g}`, `${nf(k, 1)} ${W.g}/${W.kg}`);
+        set(1, `${nf(Math.round(p / 23 * 100))} ${W.chick}`, `${W.eggs} ${nf(Math.round(p / 6))}`);
+        set(2, `${nf(Math.round(p / 4))} ${W.g}`, '× 4');
+      },
+    };
+    const run = () => runs[ui.kind] && runs[ui.kind]();
+    $('calc').addEventListener('input', run);
+    $('calc').addEventListener('submit', (e) => e.preventDefault());
+    run();
+  </script>
+</Base>
+
+<style>
+  .calc-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+  .calc-grid .card{flex-direction:row;align-items:center;gap:10px}
+  .calc-grid .card .ico{color:var(--accent);flex:none}
+  .faq details{border-bottom:1px solid var(--line);padding:12px 0}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq p{margin:8px 0 0}
+  [hidden]{display:none!important}
+</style>

@@ -1,0 +1,40 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import { t, href, langPaths, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { CALCS } from '../../../calcs';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t[lang];
+const c = {
+  ru: { title: 'Фитнес-калькуляторы онлайн: калории, ИМТ, БЖУ, белок — Formada', desc: 'Бесплатные калькуляторы для тех, кто тренируется и следит за питанием: норма калорий, ИМТ, БЖУ, процент жира, максимум в жиме, вода и белок.', h1: 'Калькуляторы для зала и питания', lead: 'Посчитайте норму калорий, белка и воды, индекс массы тела, процент жира и свой максимум в жиме. Бесплатно, без регистрации.', crumb: 'Калькуляторы', kcal: 'Калькулятор калорий', kcalD: 'Сколько калорий в день, чтобы худеть или держать вес' },
+  uz: { title: 'Onlayn fitnes kalkulyatorlari: kaloriya, TVI, OYU, oqsil — Formada', desc: 'Mashq qiladigan va ovqatlanishini kuzatadiganlar uchun bepul kalkulyatorlar: kaloriya meʼyori, TVI, OYU, yogʻ foizi, jim maksimumi, suv va oqsil.', h1: 'Zal va ovqatlanish uchun kalkulyatorlar', lead: 'Kaloriya, oqsil va suv meʼyorini, tana vazni indeksini, yogʻ foizini va jimdagi maksimumingizni hisoblang. Bepul, roʻyxatdan oʻtmasdan.', crumb: 'Kalkulyatorlar', kcal: 'Kaloriya kalkulyatori', kcalD: 'Ozish yoki vaznni saqlash uchun kuniga qancha kaloriya' },
+}[lang];
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: c.crumb }];
+const here = href(lang, 'kalkulyator');
+const list = [{ slug: 'kalorii', icon: 'flame', name: c.kcal, d: c.kcalD }, ...CALCS.map((x) => ({ slug: x.slug, icon: x.icon, name: x[lang].name, d: x[lang].desc.split('.')[0] }))];
+---
+<Base lang={lang} title={c.title} description={c.desc} route="kalkulyator" jsonld={[crumbsLd(Astro.site!, items, here)]}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.lead}</p>
+  </section>
+  <div class="grid hub">
+    {list.map((x) => (
+      <a class="card" href={href(lang, 'kalkulyator', x.slug)}>
+        <Icon name={x.icon} size={28} />
+        <strong>{x.name}</strong>
+        <span class="s">{x.d}</span>
+      </a>
+    ))}
+  </div>
+</Base>
+<style>
+  .hub{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+  .hub .ico{color:var(--accent)}
+  .hub strong{font-size:17px}
+</style>

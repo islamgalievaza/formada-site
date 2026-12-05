@@ -1,0 +1,1984 @@
+[
+ {
+  "slug": "zhim-shtangi-lezha",
+  "group": "grud",
+  "equipment": "shtanga",
+  "level": 2,
+  "home": false,
+  "ru": {
+   "name": "Жим штанги лёжа",
+   "title": "Жим штанги лёжа: техника, ошибки, какие мышцы работают",
+   "desc": "Как правильно делать жим штанги лёжа: положение на скамье, хват, траектория грифа, частые ошибки и схема подходов для роста груди и силы.",
+   "intro": "Жим штанги лёжа — главное базовое упражнение на грудь. Оно нагружает грудные мышцы, трицепс и переднюю дельту и позволяет работать с большими весами. С него обычно строят тренировку груди.",
+   "main": [
+    "Большая грудная мышца"
+   ],
+   "extra": [
+    "Трицепс",
+    "Передняя дельта"
+   ],
+   "steps": [
+    "Лягте на скамью так, чтобы глаза были примерно под грифом. Стопы твёрдо поставьте на пол.",
+    "Сведите лопатки и опустите их вниз. В пояснице остаётся небольшой естественный прогиб, таз лежит на скамье.",
+    "Возьмитесь за гриф хватом чуть шире плеч, большие пальцы обхватывают гриф.",
+    "Снимите штангу со стоек и выведите её над плечами на прямые руки.",
+    "На вдохе медленно опустите гриф к нижней части груди. Локти идут под углом примерно 45–70° к корпусу, а не в стороны.",
+    "Коснитесь груди без отбива и на выдохе выжмите штангу вверх и немного назад, к положению над плечами.",
+    "После последнего повтора верните штангу на стойки, не отпуская гриф раньше времени."
+   ],
+   "mistakes": [
+    "Локти разведены строго в стороны — это перегружает плечевые суставы.",
+    "Отбив штанги от груди — теряется контроль, растёт риск травмы грудины и рёбер.",
+    "Таз отрывается от скамьи — нагрузка уходит в поясницу.",
+    "Лопатки не сведены — плечи выкатываются вперёд и забирают работу у груди.",
+    "Жим тяжёлого веса без страхующего — при отказе штанга может придавить."
+   ],
+   "tips": [
+    "С рабочими весами жмите со страхующим или в силовой раме с ограничителями.",
+    "Начинайте с пустого грифа и 1–2 разминочных подходов.",
+    "Держите запястья прямыми: гриф лежит на основании ладони, а не на пальцах.",
+    "Добавляйте вес, только когда все повторы в подходе выполнены чисто."
+   ],
+   "sets": "3–4 подхода по 6–10 повторений",
+   "women": "Девушкам и новичкам удобно начать с пустого грифа или с жима гантелей лёжа, чтобы освоить траекторию. Упражнение не делает грудь «мужской», оно укрепляет мышцы под ней.",
+   "variants": [
+    {
+     "name": "Жим гантелей лёжа",
+     "note": "Больше амплитуда, каждая рука работает отдельно, меньше риск придавить себя."
+    },
+    {
+     "name": "Жим штанги на наклонной скамье",
+     "note": "Смещает акцент на верх груди и переднюю дельту."
+    },
+    {
+     "name": "Жим узким хватом",
+     "note": "Хват на ширине плеч, больше нагрузки на трицепс."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Куда опускать штангу при жиме лёжа?",
+     "a": "К нижней части груди, примерно на линию сосков. Опускание к шее перегружает плечи."
+    },
+    {
+     "q": "Нужно ли прогибаться в спине при жиме лёжа?",
+     "a": "Небольшой естественный прогиб нормален, таз и лопатки при этом прижаты к скамье. Сильный «мост» без опыта делать не стоит."
+    },
+    {
+     "q": "Какой хват лучше для груди?",
+     "a": "Чуть шире плеч. Слишком широкий хват нагружает плечи, слишком узкий — переносит работу на трицепс."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Shtanga bilan yotib jim",
+   "title": "Shtanga bilan yotib jim: texnika, xatolar, ishlovchi mushaklar",
+   "desc": "Shtanga bilan yotib jimni qanday toʻgʻri bajarish: skameykada holat, ushlash, grif yoʻli, koʻp uchraydigan xatolar va koʻkrak uchun setlar sxemasi.",
+   "intro": "Shtanga bilan yotib jim — koʻkrak uchun asosiy bazaviy mashq. U koʻkrak mushaklari, triseps va oldingi deltani ishlatadi va katta vazn bilan ishlashga imkon beradi. Koʻkrak mashgʻuloti odatda shu mashqdan boshlanadi.",
+   "main": [
+    "Katta koʻkrak mushagi"
+   ],
+   "extra": [
+    "Triseps",
+    "Oldingi delta"
+   ],
+   "steps": [
+    "Skameykaga koʻzlaringiz taxminan grif ostida boʻladigan qilib yoting. Oyoqlarni polga mustahkam qoʻying.",
+    "Kuraklarni birlashtirib, pastga tushiring. Belda kichik tabiiy egilish qoladi, chanoq skameykada yotadi.",
+    "Grifni yelkadan biroz kengroq ushlang, bosh barmoq grifni oʻrab turadi.",
+    "Shtangani tayanchdan olib, toʻgʻri qoʻllarda yelkalar ustiga chiqaring.",
+    "Nafas olib, grifni sekin koʻkrakning pastki qismiga tushiring. Tirsaklar tanaga nisbatan taxminan 45–70° burchakda, yon tomonga emas.",
+    "Koʻkrakka urib qaytarmasdan tegizing va nafas chiqarib, shtangani yuqoriga va biroz orqaga, yelkalar ustiga itaring.",
+    "Oxirgi takrordan keyin shtangani tayanchga qoʻying, grifni oldinroq qoʻyib yubormang."
+   ],
+   "mistakes": [
+    "Tirsaklar butunlay yon tomonga ochilgan — yelka boʻgʻimlariga ortiqcha yuk tushadi.",
+    "Shtangani koʻkrakdan urib qaytarish — nazorat yoʻqoladi, toʻsh va qovurgʻalar jarohati xavfi oshadi.",
+    "Chanoq skameykadan koʻtariladi — yuk belga oʻtadi.",
+    "Kuraklar birlashtirilmagan — yelkalar oldinga chiqadi va koʻkrak ishini oʻziga oladi.",
+    "Ogʻir vaznni sugʻurtachisiz koʻtarish — kuch tugasa, shtanga bosib qolishi mumkin."
+   ],
+   "tips": [
+    "Ishchi vazn bilan sugʻurtachi yonida yoki cheklagichli kuch ramasida bajaring.",
+    "Boʻsh grif va 1–2 ta razminka seti bilan boshlang.",
+    "Bilaklarni toʻgʻri tuting: grif barmoqlarda emas, kaft asosida yotadi.",
+    "Setdagi barcha takrorlar toza chiqqandagina vaznni oshiring."
+   ],
+   "sets": "3–4 set, har birida 6–10 takror",
+   "women": "Qizlar va yangi boshlovchilar uchun yoʻlni oʻrganish maqsadida boʻsh grif yoki gantel bilan yotib jimdan boshlash qulay. Mashq koʻkrakni «erkakcha» qilmaydi, uning ostidagi mushaklarni mustahkamlaydi.",
+   "variants": [
+    {
+     "name": "Gantel bilan yotib jim",
+     "note": "Amplituda kattaroq, har qoʻl alohida ishlaydi, shtanga bosib qolish xavfi yoʻq."
+    },
+    {
+     "name": "Qiya skameykada shtanga bilan jim",
+     "note": "Yukni koʻkrakning yuqori qismi va oldingi deltaga oʻtkazadi."
+    },
+    {
+     "name": "Tor ushlash bilan jim",
+     "note": "Yelka kengligida ushlash, trisepsga koʻproq yuk."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Yotib jimda shtangani qayerga tushirish kerak?",
+     "a": "Koʻkrakning pastki qismiga, taxminan koʻkrak uchlari chizigʻiga. Boʻyinga tushirish yelkalarni ortiqcha yuklaydi."
+    },
+    {
+     "q": "Yotib jimda belni egish kerakmi?",
+     "a": "Kichik tabiiy egilish normal, chanoq va kuraklar skameykaga bosilgan boʻladi. Tajribasiz kuchli «koʻprik» qilmang."
+    },
+    {
+     "q": "Koʻkrak uchun qaysi ushlash yaxshiroq?",
+     "a": "Yelkadan biroz kengroq. Juda keng ushlash yelkalarni yuklaydi, juda tor ushlash ishni trisepsga oʻtkazadi."
+    }
+   ]
+  },
+  "similar": [
+   "zhim-ganteley-lezha",
+   "zhim-shtangi-na-naklonnoy-skame",
+   "otzhimaniya-ot-pola"
+  ]
+ },
+ {
+  "slug": "zhim-ganteley-lezha",
+  "group": "grud",
+  "equipment": "ganteli",
+  "level": 1,
+  "home": false,
+  "ru": {
+   "name": "Жим гантелей лёжа",
+   "title": "Жим гантелей лёжа: техника выполнения и частые ошибки",
+   "desc": "Жим гантелей лёжа на горизонтальной скамье: как взять гантели, опускать и выжимать, какие ошибки мешают росту груди и сколько делать подходов.",
+   "intro": "Жим гантелей лёжа — базовое упражнение на грудь, похожее на жим штанги, но с большей амплитудой. Каждая рука работает отдельно, поэтому выравнивается сила правой и левой стороны. Хороший выбор для новичков и для тех, у кого дискомфорт в плечах от штанги.",
+   "main": [
+    "Большая грудная мышца"
+   ],
+   "extra": [
+    "Трицепс",
+    "Передняя дельта"
+   ],
+   "steps": [
+    "Сядьте на край скамьи, поставьте гантели на бёдра.",
+    "Ложась на спину, подтолкните гантели коленями и выведите их над грудью на прямые руки.",
+    "Сведите лопатки, стопы поставьте на пол, ладони смотрят в сторону ног.",
+    "На вдохе медленно опустите гантели по бокам груди до лёгкого растяжения. Локти под углом примерно 45–60° к корпусу.",
+    "На выдохе выжмите гантели вверх, слегка сводя их над грудью, но не стукая друг о друга.",
+    "После подхода опустите гантели на бёдра и сядьте, а не бросайте их в стороны."
+   ],
+   "mistakes": [
+    "Слишком глубокое опускание с тяжёлым весом — плечевой сустав перегружается.",
+    "Локти разведены в стороны под 90° — нагрузка уходит в плечи.",
+    "Гантели «гуляют» и бьются друг о друга — теряется контроль и напряжение в груди.",
+    "Бросание гантелей на пол после подхода — риск травмы плеча и окружающих."
+   ],
+   "tips": [
+    "Опускайте гантели 2–3 секунды, поднимайте быстрее, но подконтрольно.",
+    "Держите запястья ровными над локтями.",
+    "Если тяжело вывести гантели в старт, попросите партнёра подать их.",
+    "Начинайте с веса, с которым делаете все повторы без рывков."
+   ],
+   "sets": "3–4 подхода по 8–12 повторений",
+   "women": "Хорошее первое жимовое упражнение для девушек: начните с лёгких гантелей 2–5 кг и следите, чтобы плечи не поднимались к ушам.",
+   "variants": [
+    {
+     "name": "Жим гантелей на наклонной скамье",
+     "note": "Акцент на верх груди."
+    },
+    {
+     "name": "Жим гантелей нейтральным хватом",
+     "note": "Ладони смотрят друг на друга, мягче для плеч, больше трицепса."
+    },
+    {
+     "name": "Жим гантелей на полу",
+     "note": "Амплитуда короче, можно делать дома без скамьи."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Что лучше: жим штанги или гантелей лёжа?",
+     "a": "Оба упражнения рабочие. Штанга позволяет взять больше вес, гантели дают большую амплитуду и равномерную работу рук. Их можно чередовать."
+    },
+    {
+     "q": "Нужно ли сводить гантели вверху?",
+     "a": "Немного сводить можно, но стучать ими не нужно. Главное — не терять напряжение в груди."
+    },
+    {
+     "q": "Можно ли делать жим гантелей дома?",
+     "a": "Да, на полу или на прочной скамье. На полу амплитуда короче, но для начала этого достаточно."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Gantel bilan yotib jim",
+   "title": "Gantel bilan yotib jim: bajarish texnikasi va xatolar",
+   "desc": "Gorizontal skameykada gantel bilan yotib jim: gantellarni qanday olish, tushirish va itarish, koʻkrak oʻsishiga xalaqit beruvchi xatolar va setlar soni.",
+   "intro": "Gantel bilan yotib jim — koʻkrak uchun bazaviy mashq, shtanga jimiga oʻxshaydi, lekin amplitudasi kattaroq. Har qoʻl alohida ishlaydi, shuning uchun oʻng va chap tomon kuchi tenglashadi. Yangi boshlovchilar va shtangadan yelkasi noqulay boʻladiganlar uchun yaxshi tanlov.",
+   "main": [
+    "Katta koʻkrak mushagi"
+   ],
+   "extra": [
+    "Triseps",
+    "Oldingi delta"
+   ],
+   "steps": [
+    "Skameyka chetiga oʻtiring, gantellarni sonlarga qoʻying.",
+    "Orqaga yotayotib, gantellarni tizzalar bilan itarib, toʻgʻri qoʻllarda koʻkrak ustiga chiqaring.",
+    "Kuraklarni birlashtiring, oyoqlarni polga qoʻying, kaftlar oyoq tomonga qaraydi.",
+    "Nafas olib, gantellarni koʻkrak yonlariga yengil choʻzilish sezilguncha sekin tushiring. Tirsaklar tanaga nisbatan taxminan 45–60° burchakda.",
+    "Nafas chiqarib, gantellarni yuqoriga itaring, koʻkrak ustida biroz yaqinlashtiring, lekin bir-biriga urmang.",
+    "Setdan keyin gantellarni sonlarga tushirib, oʻtiring, ularni yonga tashlamang."
+   ],
+   "mistakes": [
+    "Ogʻir vazn bilan juda chuqur tushirish — yelka boʻgʻimi ortiqcha yuklanadi.",
+    "Tirsaklar 90° ga yonga ochilgan — yuk yelkalarga oʻtadi.",
+    "Gantellar chayqaladi va bir-biriga uriladi — nazorat va koʻkrakdagi taranglik yoʻqoladi.",
+    "Setdan keyin gantellarni polga tashlash — yelka va atrofdagilar uchun jarohat xavfi."
+   ],
+   "tips": [
+    "Gantellarni 2–3 soniyada tushiring, tezroq, lekin nazorat bilan koʻtaring.",
+    "Bilaklarni tirsaklar ustida tekis tuting.",
+    "Gantellarni boshlangʻich holatga chiqarish qiyin boʻlsa, sherigingizdan uzatib berishni soʻrang.",
+    "Barcha takrorlarni siltamasdan bajara oladigan vazndan boshlang."
+   ],
+   "sets": "3–4 set, har birida 8–12 takror",
+   "women": "Qizlar uchun yaxshi birinchi jim mashqi: 2–5 kg yengil gantellardan boshlang va yelkalar quloqqa koʻtarilmasligini kuzating.",
+   "variants": [
+    {
+     "name": "Qiya skameykada gantel bilan jim",
+     "note": "Koʻkrakning yuqori qismiga urgʻu."
+    },
+    {
+     "name": "Neytral ushlash bilan gantel jimi",
+     "note": "Kaftlar bir-biriga qaraydi, yelkalar uchun yumshoqroq, trisepsga koʻproq yuk."
+    },
+    {
+     "name": "Polda gantel bilan jim",
+     "note": "Amplituda qisqaroq, uyda skameykasiz qilish mumkin."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qaysi biri yaxshi: shtanga yoki gantel bilan yotib jim?",
+     "a": "Ikkalasi ham samarali. Shtanga bilan kattaroq vazn olish mumkin, gantellar kattaroq amplituda va qoʻllarning teng ishlashini beradi. Ularni almashtirib turish mumkin."
+    },
+    {
+     "q": "Yuqorida gantellarni birlashtirish kerakmi?",
+     "a": "Biroz yaqinlashtirish mumkin, lekin urishtirish shart emas. Asosiysi — koʻkrakdagi taranglikni yoʻqotmaslik."
+    },
+    {
+     "q": "Gantel jimini uyda qilsa boʻladimi?",
+     "a": "Ha, polda yoki mustahkam skameykada. Polda amplituda qisqaroq, lekin boshlash uchun yetarli."
+    }
+   ]
+  },
+  "similar": [
+   "zhim-shtangi-lezha",
+   "zhim-ganteley-na-naklonnoy-skame",
+   "razvedenie-ganteley-lezha"
+  ]
+ },
+ {
+  "slug": "zhim-shtangi-na-naklonnoy-skame",
+  "group": "grud",
+  "equipment": "shtanga",
+  "level": 2,
+  "home": false,
+  "ru": {
+   "name": "Жим штанги на наклонной скамье",
+   "title": "Жим штанги на наклонной скамье: техника на верх груди",
+   "desc": "Жим штанги на наклонной скамье: какой угол ставить, куда опускать гриф, как не перегрузить плечи и сколько подходов делать для верха груди.",
+   "intro": "Жим штанги на наклонной скамье — базовое упражнение, которое смещает нагрузку на верхнюю часть груди. Именно верх груди часто отстаёт, если делать только горизонтальный жим. Плечи и трицепс здесь тоже работают заметно.",
+   "main": [
+    "Верхняя часть большой грудной мышцы"
+   ],
+   "extra": [
+    "Передняя дельта",
+    "Трицепс"
+   ],
+   "steps": [
+    "Установите спинку скамьи под углом 30–45°. Чем круче угол, тем больше работают плечи.",
+    "Лягте, прижмите таз и лопатки к скамье, стопы поставьте на пол.",
+    "Возьмите гриф хватом чуть шире плеч и снимите штангу со стоек над грудью.",
+    "На вдохе опустите гриф к верхней части груди, под ключицы. Локти не разводите строго в стороны.",
+    "Коснитесь груди без отбива и на выдохе выжмите штангу вверх по прямой.",
+    "Закончив подход, верните штангу на стойки."
+   ],
+   "mistakes": [
+    "Слишком крутой угол скамьи (больше 45°) — упражнение превращается в жим на плечи.",
+    "Опускание грифа к низу груди — траектория ломается, страдают плечи.",
+    "Таз отрывается от скамьи — угол фактически становится горизонтальным, нагружается поясница.",
+    "Слишком большой вес без страхующего."
+   ],
+   "tips": [
+    "Чаще всего удобен угол около 30°: верх груди работает, плечи не перехватывают нагрузку.",
+    "Берите вес примерно на 20–30% меньше, чем в горизонтальном жиме, и подбирайте по ощущениям.",
+    "Держите лопатки сведёнными весь подход.",
+    "С рабочими весами используйте страхующего или раму."
+   ],
+   "sets": "3–4 подхода по 8–10 повторений",
+   "women": "Девушкам этот жим помогает подтянуть верх груди и зону декольте. Начните с пустого грифа или лёгкой штанги.",
+   "variants": [
+    {
+     "name": "Жим гантелей на наклонной скамье",
+     "note": "Больше амплитуда и свобода для плеч."
+    },
+    {
+     "name": "Жим в Смите на наклонной скамье",
+     "note": "Гриф идёт по направляющим, проще удерживать баланс."
+    },
+    {
+     "name": "Жим штанги лёжа",
+     "note": "Горизонтальная версия, акцент на среднюю часть груди."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Какой угол наклона скамьи лучше для верха груди?",
+     "a": "Обычно 30–45°. Ниже 30° работает в основном середина груди, выше 45° — уже плечи."
+    },
+    {
+     "q": "Можно ли заменить наклонный жим горизонтальным?",
+     "a": "Частично. Горизонтальный жим тоже нагружает верх груди, но наклонный делает это сильнее, поэтому их лучше сочетать."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Qiya skameykada shtanga bilan jim",
+   "title": "Qiya skameykada shtanga jimi: koʻkrak tepasi uchun texnika",
+   "desc": "Qiya skameykada shtanga bilan jim: qanday burchak qoʻyish, grifni qayerga tushirish, yelkalarni ortiqcha yuklamaslik va koʻkrak tepasi uchun setlar soni.",
+   "intro": "Qiya skameykada shtanga bilan jim — yukni koʻkrakning yuqori qismiga oʻtkazadigan bazaviy mashq. Faqat gorizontal jim qilinsa, aynan koʻkrak tepasi koʻpincha orqada qoladi. Bu yerda yelka va triseps ham sezilarli ishlaydi.",
+   "main": [
+    "Katta koʻkrak mushagining yuqori qismi"
+   ],
+   "extra": [
+    "Oldingi delta",
+    "Triseps"
+   ],
+   "steps": [
+    "Skameyka suyanchigʻini 30–45° burchakka qoʻying. Burchak qancha tik boʻlsa, yelkalar shuncha koʻp ishlaydi.",
+    "Yoting, chanoq va kuraklarni skameykaga bosing, oyoqlarni polga qoʻying.",
+    "Grifni yelkadan biroz kengroq ushlang va shtangani tayanchdan koʻkrak ustiga oling.",
+    "Nafas olib, grifni koʻkrakning yuqori qismiga, oʻmrov suyaklari ostiga tushiring. Tirsaklarni butunlay yonga ochmang.",
+    "Koʻkrakka urib qaytarmasdan tegizing va nafas chiqarib, shtangani toʻgʻri chiziq boʻylab yuqoriga itaring.",
+    "Setni tugatib, shtangani tayanchga qaytaring."
+   ],
+   "mistakes": [
+    "Skameyka burchagi juda tik (45° dan ortiq) — mashq yelka jimiga aylanadi.",
+    "Grifni koʻkrakning pastiga tushirish — yoʻl buziladi, yelkalar zarar koʻradi.",
+    "Chanoq skameykadan koʻtariladi — burchak amalda gorizontal boʻlib qoladi, bel yuklanadi.",
+    "Sugʻurtachisiz juda katta vazn."
+   ],
+   "tips": [
+    "Koʻpincha 30° atrofidagi burchak qulay: koʻkrak tepasi ishlaydi, yelkalar yukni olib qoʻymaydi.",
+    "Gorizontal jimdagidan taxminan 20–30% kamroq vazn oling va his-tuygʻuga qarab tanlang.",
+    "Butun set davomida kuraklarni birlashtirilgan holda tuting.",
+    "Ishchi vazn bilan sugʻurtachi yoki ramadan foydalaning."
+   ],
+   "sets": "3–4 set, har birida 8–10 takror",
+   "women": "Qizlarga bu jim koʻkrak tepasi va dekolte zonasini tortib turishga yordam beradi. Boʻsh grif yoki yengil shtangadan boshlang.",
+   "variants": [
+    {
+     "name": "Qiya skameykada gantel bilan jim",
+     "note": "Amplituda kattaroq, yelkalar erkinroq."
+    },
+    {
+     "name": "Smit trenajyorida qiya jim",
+     "note": "Grif yoʻnaltiruvchilar boʻylab yuradi, muvozanatni ushlash osonroq."
+    },
+    {
+     "name": "Shtanga bilan yotib jim",
+     "note": "Gorizontal variant, koʻkrakning oʻrta qismiga urgʻu."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Koʻkrak tepasi uchun skameykaning qaysi burchagi yaxshi?",
+     "a": "Odatda 30–45°. 30° dan past boʻlsa asosan koʻkrak oʻrtasi, 45° dan baland boʻlsa yelkalar ishlaydi."
+    },
+    {
+     "q": "Qiya jimni gorizontal jim bilan almashtirsa boʻladimi?",
+     "a": "Qisman. Gorizontal jim ham koʻkrak tepasini yuklaydi, lekin qiya jim buni kuchliroq qiladi, shuning uchun ularni birga qilgan maʼqul."
+    }
+   ]
+  },
+  "similar": [
+   "zhim-ganteley-na-naklonnoy-skame",
+   "zhim-shtangi-lezha",
+   "zhim-svenda"
+  ]
+ },
+ {
+  "slug": "zhim-ganteley-na-naklonnoy-skame",
+  "group": "grud",
+  "equipment": "ganteli",
+  "level": 1,
+  "home": false,
+  "ru": {
+   "name": "Жим гантелей на наклонной скамье",
+   "title": "Жим гантелей на наклонной скамье: техника и ошибки",
+   "desc": "Жим гантелей на наклонной скамье для верха груди: угол спинки, положение локтей, амплитуда, типичные ошибки новичков и схема подходов и повторений.",
+   "intro": "Жим гантелей на наклонной скамье прорабатывает верхнюю часть груди с большой амплитудой. Гантели позволяют найти удобную для плеч траекторию. Упражнение подходит и новичкам, и опытным.",
+   "main": [
+    "Верхняя часть большой грудной мышцы"
+   ],
+   "extra": [
+    "Передняя дельта",
+    "Трицепс"
+   ],
+   "steps": [
+    "Поставьте спинку скамьи под углом 30–45°.",
+    "Сядьте, поставьте гантели на бёдра и, откидываясь на спинку, выведите их коленями к плечам.",
+    "Выжмите гантели вверх над верхом груди. Лопатки сведены, стопы на полу.",
+    "На вдохе опустите гантели по бокам верхней части груди до лёгкого растяжения.",
+    "На выдохе выжмите гантели вверх, слегка сводя их над грудью.",
+    "После подхода опустите гантели на бёдра и сядьте ровно."
+   ],
+   "mistakes": [
+    "Слишком крутой угол спинки — работают в основном плечи.",
+    "Гантели опускаются к животу или к шее — сбивается траектория.",
+    "Поясница сильно выгибается, таз отрывается от скамьи.",
+    "Рывки и раскачка в конце подхода — нагрузка уходит с груди."
+   ],
+   "tips": [
+    "Опускайте медленно, без провала в нижней точке.",
+    "Держите предплечья вертикально в нижней точке.",
+    "Если плечам некомфортно, разверните ладони немного друг к другу.",
+    "Делайте его после основного жима или вместо него в лёгкий день."
+   ],
+   "sets": "3–4 подхода по 8–12 повторений",
+   "women": "Удобное упражнение для девушек на верх груди. Достаточно гантелей 3–6 кг для начала, вес добавляйте постепенно.",
+   "variants": [
+    {
+     "name": "Жим штанги на наклонной скамье",
+     "note": "Можно взять больший вес, но амплитуда меньше."
+    },
+    {
+     "name": "Жим гантелей нейтральным хватом на наклонной",
+     "note": "Ладони друг к другу, мягче для плеч."
+    },
+    {
+     "name": "Разведение гантелей на наклонной скамье",
+     "note": "Изолирующий вариант без работы трицепса."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Что лучше для верха груди: штанга или гантели на наклонной?",
+     "a": "Оба варианта работают. Гантели дают большую амплитуду и свободу плечам, штанга — больший рабочий вес."
+    },
+    {
+     "q": "Почему при наклонном жиме устают плечи, а не грудь?",
+     "a": "Чаще всего из-за слишком крутого угла скамьи или разведённых в стороны локтей. Попробуйте угол около 30°."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Qiya skameykada gantel bilan jim",
+   "title": "Qiya skameykada gantel bilan jim: texnika va xatolar",
+   "desc": "Koʻkrak tepasi uchun qiya skameykada gantel bilan jim: suyanchiq burchagi, tirsaklar holati, amplituda, yangi boshlovchilar xatolari va setlar sxemasi.",
+   "intro": "Qiya skameykada gantel bilan jim koʻkrakning yuqori qismini katta amplitudada ishlaydi. Gantellar yelka uchun qulay yoʻlni topishga imkon beradi. Mashq yangi boshlovchilar uchun ham, tajribalilar uchun ham mos.",
+   "main": [
+    "Katta koʻkrak mushagining yuqori qismi"
+   ],
+   "extra": [
+    "Oldingi delta",
+    "Triseps"
+   ],
+   "steps": [
+    "Skameyka suyanchigʻini 30–45° burchakka qoʻying.",
+    "Oʻtiring, gantellarni sonlarga qoʻying va suyanchiqqa yotayotib, tizzalar yordamida yelkalarga chiqaring.",
+    "Gantellarni koʻkrak tepasi ustiga itaring. Kuraklar birlashtirilgan, oyoqlar polda.",
+    "Nafas olib, gantellarni koʻkrak tepasining yonlariga yengil choʻzilish sezilguncha tushiring.",
+    "Nafas chiqarib, gantellarni yuqoriga itaring, koʻkrak ustida biroz yaqinlashtiring.",
+    "Setdan keyin gantellarni sonlarga tushirib, tekis oʻtiring."
+   ],
+   "mistakes": [
+    "Suyanchiq burchagi juda tik — asosan yelkalar ishlaydi.",
+    "Gantellar qoringa yoki boʻyinga tushiriladi — yoʻl buziladi.",
+    "Bel kuchli egiladi, chanoq skameykadan koʻtariladi.",
+    "Set oxirida siltash va chayqalish — yuk koʻkrakdan ketadi."
+   ],
+   "tips": [
+    "Sekin tushiring, pastki nuqtada tashlab yubormang.",
+    "Pastki nuqtada bilaklarni vertikal tuting.",
+    "Yelkalar noqulay boʻlsa, kaftlarni biroz bir-biriga buring.",
+    "Uni asosiy jimdan keyin yoki yengil kunda uning oʻrniga qiling."
+   ],
+   "sets": "3–4 set, har birida 8–12 takror",
+   "women": "Qizlar uchun koʻkrak tepasiga qulay mashq. Boshlash uchun 3–6 kg gantel yetarli, vaznni asta-sekin oshiring.",
+   "variants": [
+    {
+     "name": "Qiya skameykada shtanga bilan jim",
+     "note": "Kattaroq vazn olish mumkin, lekin amplituda kichikroq."
+    },
+    {
+     "name": "Qiya skameykada neytral ushlash bilan jim",
+     "note": "Kaftlar bir-biriga qaraydi, yelkalar uchun yumshoqroq."
+    },
+    {
+     "name": "Qiya skameykada gantellarni yoyish",
+     "note": "Trisepssiz izolyatsiya varianti."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Koʻkrak tepasi uchun nima yaxshi: qiya skameykada shtanga yoki gantel?",
+     "a": "Ikkalasi ham ishlaydi. Gantellar kattaroq amplituda va yelkalarga erkinlik beradi, shtanga — kattaroq ishchi vazn."
+    },
+    {
+     "q": "Nega qiya jimda koʻkrak emas, yelkalar charchaydi?",
+     "a": "Koʻpincha skameyka burchagi juda tik yoki tirsaklar yonga ochilgani uchun. 30° atrofidagi burchakni sinab koʻring."
+    }
+   ]
+  },
+  "similar": [
+   "zhim-shtangi-na-naklonnoy-skame",
+   "zhim-ganteley-lezha",
+   "svedenie-v-krossovere-snizu-vverh"
+  ]
+ },
+ {
+  "slug": "zhim-lezha-golovoy-vniz",
+  "group": "grud",
+  "equipment": "shtanga",
+  "level": 3,
+  "home": false,
+  "ru": {
+   "name": "Жим лёжа головой вниз (отрицательный наклон)",
+   "title": "Жим лёжа головой вниз: техника жима на низ груди",
+   "desc": "Жим штанги лёжа головой вниз на скамье с отрицательным наклоном: как лечь, куда опускать гриф, кому не подходит и сколько делать подходов на низ груди.",
+   "intro": "Жим лёжа головой вниз выполняется на скамье с отрицательным наклоном и смещает акцент на нижнюю часть груди. Амплитуда здесь короче, а плечи нагружаются меньше, чем в обычном жиме. Упражнение для тех, кто уже уверенно жмёт на горизонтальной скамье.",
+   "main": [
+    "Нижняя часть большой грудной мышцы"
+   ],
+   "extra": [
+    "Трицепс",
+    "Передняя дельта"
+   ],
+   "steps": [
+    "Установите скамью с отрицательным наклоном 15–30° и надёжно зафиксируйте ноги под валиками.",
+    "Лягте, сведите лопатки. Попросите страхующего подать штангу.",
+    "Возьмите гриф хватом чуть шире плеч и держите его на прямых руках над нижней частью груди.",
+    "На вдохе медленно опустите гриф к низу груди.",
+    "На выдохе выжмите штангу вверх, не отрывая плечи от скамьи.",
+    "После подхода отдайте штангу страхующему или верните на стойки, затем медленно сядьте."
+   ],
+   "mistakes": [
+    "Выполнение без страхующего — в положении вниз головой сложно выбраться из-под штанги.",
+    "Слишком крутой наклон — к голове приливает кровь, трудно контролировать вес.",
+    "Опускание грифа к шее — опасно и перегружает плечи.",
+    "Резкий подъём со скамьи после подхода — может закружиться голова."
+   ],
+   "tips": [
+    "Работайте только со страхующим или в Смите.",
+    "Не задерживайтесь вниз головой между подходами.",
+    "Если у вас повышенное давление, проблемы с глазами или головой — посоветуйтесь с врачом и замените упражнение на отжимания на брусьях или кроссовер снизу вверх.",
+    "Хватит наклона 15–20°: больше не даёт пользы."
+   ],
+   "sets": "3 подхода по 8–10 повторений",
+   "women": "Новичкам и девушкам лучше начать с отжиманий на брусьях в гравитроне или с кроссовера сверху вниз, а к жиму головой вниз переходить после освоения обычного жима.",
+   "variants": [
+    {
+     "name": "Жим гантелей головой вниз",
+     "note": "Больше амплитуда, проще подобрать удобный угол для плеч."
+    },
+    {
+     "name": "Жим головой вниз в Смите",
+     "note": "Безопаснее без страхующего, гриф идёт по направляющим."
+    },
+    {
+     "name": "Отжимания на брусьях с наклоном на грудь",
+     "note": "Тоже нагружают низ груди, но собственным весом."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Нужен ли жим головой вниз для низа груди?",
+     "a": "Не обязателен. Низ груди хорошо работает и в обычном жиме лёжа, и в отжиманиях на брусьях. Жим головой вниз — один из вариантов."
+    },
+    {
+     "q": "Какой наклон скамьи выбрать?",
+     "a": "15–30° вниз. Больший угол не добавляет нагрузки на грудь, но усложняет выполнение."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Boshni pastga qilib yotib jim (manfiy qiyalik)",
+   "title": "Boshni pastga qilib yotib jim: koʻkrak pasti uchun texnika",
+   "desc": "Manfiy qiyalikdagi skameykada boshni pastga qilib shtanga jimi: qanday yotish, grifni qayerga tushirish, kimga mos emas va koʻkrak pasti uchun setlar.",
+   "intro": "Boshni pastga qilib yotib jim manfiy qiyalikdagi skameykada bajariladi va urgʻuni koʻkrakning pastki qismiga oʻtkazadi. Bu yerda amplituda qisqaroq, yelkalar oddiy jimdagidan kamroq yuklanadi. Mashq gorizontal skameykada ishonchli jim qiladiganlar uchun.",
+   "main": [
+    "Katta koʻkrak mushagining pastki qismi"
+   ],
+   "extra": [
+    "Triseps",
+    "Oldingi delta"
+   ],
+   "steps": [
+    "Skameykani 15–30° manfiy qiyalikka qoʻying va oyoqlarni valiklar ostiga mahkam joylang.",
+    "Yoting, kuraklarni birlashtiring. Sugʻurtachidan shtangani uzatib berishni soʻrang.",
+    "Grifni yelkadan biroz kengroq ushlang va toʻgʻri qoʻllarda koʻkrakning pastki qismi ustida tuting.",
+    "Nafas olib, grifni sekin koʻkrakning pastiga tushiring.",
+    "Nafas chiqarib, yelkalarni skameykadan koʻtarmasdan shtangani yuqoriga itaring.",
+    "Setdan keyin shtangani sugʻurtachiga bering yoki tayanchga qaytaring, soʻng sekin oʻtiring."
+   ],
+   "mistakes": [
+    "Sugʻurtachisiz bajarish — boshni pastga qilgan holatda shtanga ostidan chiqish qiyin.",
+    "Juda tik qiyalik — boshga qon quyiladi, vaznni nazorat qilish qiyin.",
+    "Grifni boʻyinga tushirish — xavfli va yelkalarni ortiqcha yuklaydi.",
+    "Setdan keyin skameykadan keskin turish — bosh aylanishi mumkin."
+   ],
+   "tips": [
+    "Faqat sugʻurtachi bilan yoki Smit trenajyorida ishlang.",
+    "Setlar orasida boshni pastga qilib yotib qolmang.",
+    "Qon bosimi yuqori boʻlsa, koʻz yoki bosh bilan muammo boʻlsa — shifokor bilan maslahatlashing va mashqni brusda otjimaniya yoki pastdan yuqoriga krossover bilan almashtiring.",
+    "15–20° qiyalik yetarli: undan koʻpi foyda bermaydi."
+   ],
+   "sets": "3 set, har birida 8–10 takror",
+   "women": "Yangi boshlovchilar va qizlar uchun gravitronda brusda otjimaniya yoki yuqoridan pastga krossoverdan boshlash yaxshiroq, boshni pastga qilib jimga oddiy jimni oʻzlashtirgandan keyin oʻting.",
+   "variants": [
+    {
+     "name": "Boshni pastga qilib gantel jimi",
+     "note": "Amplituda kattaroq, yelka uchun qulay burchakni tanlash osonroq."
+    },
+    {
+     "name": "Smit trenajyorida boshni pastga qilib jim",
+     "note": "Sugʻurtachisiz xavfsizroq, grif yoʻnaltiruvchilar boʻylab yuradi."
+    },
+    {
+     "name": "Koʻkrakka urgʻu bilan brusda otjimaniya",
+     "note": "Ular ham koʻkrak pastini yuklaydi, lekin oʻz vazningiz bilan."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Koʻkrak pasti uchun boshni pastga qilib jim kerakmi?",
+     "a": "Majburiy emas. Koʻkrak pasti oddiy yotib jimda ham, brusda otjimaniyada ham yaxshi ishlaydi. Boshni pastga qilib jim — variantlardan biri."
+    },
+    {
+     "q": "Skameykaning qaysi qiyaligini tanlash kerak?",
+     "a": "Pastga 15–30°. Kattaroq burchak koʻkrakka yuk qoʻshmaydi, lekin bajarishni qiyinlashtiradi."
+    }
+   ]
+  },
+  "similar": [
+   "zhim-shtangi-lezha",
+   "otzhimaniya-na-brusyah-na-grud",
+   "svedenie-ruk-v-krossovere"
+  ]
+ },
+ {
+  "slug": "razvedenie-ganteley-lezha",
+  "group": "grud",
+  "equipment": "ganteli",
+  "level": 1,
+  "home": false,
+  "ru": {
+   "name": "Разведение гантелей лёжа",
+   "title": "Разведение гантелей лёжа: техника и ошибки на грудь",
+   "desc": "Разведение гантелей лёжа на скамье: как держать локти, насколько глубоко опускать руки, частые ошибки, вес и схема подходов для растяжения груди.",
+   "intro": "Разведение гантелей лёжа — изолирующее упражнение на грудь. Трицепс почти не работает, поэтому грудь получает нагрузку с хорошим растяжением. Обычно его делают после базовых жимов.",
+   "main": [
+    "Большая грудная мышца"
+   ],
+   "extra": [
+    "Передняя дельта",
+    "Бицепс (стабилизирует локоть)"
+   ],
+   "steps": [
+    "Лягте на горизонтальную скамью, выведите гантели над грудью, ладони смотрят друг на друга.",
+    "Слегка согните руки в локтях и зафиксируйте этот угол на весь подход.",
+    "Сведите лопатки, стопы поставьте на пол.",
+    "На вдохе плавно разведите руки в стороны по дуге, пока не почувствуете растяжение в груди. Локти чуть ниже уровня плеч, не глубже.",
+    "На выдохе той же дугой сведите гантели над грудью, будто обнимаете большое дерево.",
+    "Вверху не стучите гантелями, сразу начинайте следующее повторение."
+   ],
+   "mistakes": [
+    "Слишком глубокое опускание — сильно растягивается плечевой сустав, высокий риск травмы.",
+    "Руки сгибаются и разгибаются в локтях — упражнение превращается в жим.",
+    "Слишком тяжёлые гантели — техника ломается, нагрузка уходит в плечи.",
+    "Прямые руки в локтях — перегружается локтевой сустав и бицепс."
+   ],
+   "tips": [
+    "Берите вес заметно меньше, чем в жиме гантелей.",
+    "Думайте не о руках, а о сведении груди.",
+    "Опускайте медленно, 2–3 секунды.",
+    "Если чувствуете боль в плече — уменьшите амплитуду или замените упражнение на кроссовер."
+   ],
+   "sets": "3 подхода по 10–15 повторений",
+   "women": "Девушкам подходят гантели 2–4 кг. Важнее чувствовать растяжение и работу груди, чем вес.",
+   "variants": [
+    {
+     "name": "Разведение гантелей на наклонной скамье",
+     "note": "Акцент на верх груди."
+    },
+    {
+     "name": "Сведение рук в кроссовере",
+     "note": "Нагрузка равномерная по всей амплитуде."
+    },
+    {
+     "name": "Сведение в тренажёре «бабочка»",
+     "note": "Траектория задана, проще новичку."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Разведение гантелей или жим — что лучше для груди?",
+     "a": "Жим — основное упражнение для силы и массы, разведение — дополнительное. Лучше делать оба: сначала жим, потом разведение."
+    },
+    {
+     "q": "Почему болят плечи после разведений?",
+     "a": "Обычно из-за слишком глубокого опускания или большого веса. Уменьшите амплитуду и вес."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Yotib gantellarni yoyish",
+   "title": "Yotib gantellarni yoyish: koʻkrak uchun texnika va xatolar",
+   "desc": "Skameykada yotib gantellarni yoyish: tirsaklarni qanday tutish, qoʻllarni qanchalik chuqur tushirish, koʻp uchraydigan xatolar, vazn va setlar sxemasi.",
+   "intro": "Yotib gantellarni yoyish — koʻkrak uchun izolyatsiya mashqi. Triseps deyarli ishlamaydi, shuning uchun koʻkrak yaxshi choʻzilish bilan yuk oladi. Odatda bazaviy jimlardan keyin qilinadi.",
+   "main": [
+    "Katta koʻkrak mushagi"
+   ],
+   "extra": [
+    "Oldingi delta",
+    "Biseps (tirsakni ushlab turadi)"
+   ],
+   "steps": [
+    "Gorizontal skameykaga yoting, gantellarni koʻkrak ustiga chiqaring, kaftlar bir-biriga qaraydi.",
+    "Qoʻllarni tirsakda biroz buking va bu burchakni butun set davomida saqlang.",
+    "Kuraklarni birlashtiring, oyoqlarni polga qoʻying.",
+    "Nafas olib, koʻkrakda choʻzilish sezilguncha qoʻllarni yoy boʻylab yonga ravon yoying. Tirsaklar yelka darajasidan biroz pastda, undan chuqur emas.",
+    "Nafas chiqarib, xuddi katta daraxtni quchoqlagandek, gantellarni shu yoy boʻylab koʻkrak ustida birlashtiring.",
+    "Yuqorida gantellarni urishtirmang, darhol keyingi takrorni boshlang."
+   ],
+   "mistakes": [
+    "Juda chuqur tushirish — yelka boʻgʻimi kuchli choʻziladi, jarohat xavfi yuqori.",
+    "Qoʻllar tirsakda bukilib-yoziladi — mashq jimga aylanadi.",
+    "Juda ogʻir gantellar — texnika buziladi, yuk yelkalarga oʻtadi.",
+    "Tirsaklar butunlay toʻgʻri — tirsak boʻgʻimi va biseps ortiqcha yuklanadi."
+   ],
+   "tips": [
+    "Gantel jimidagidan ancha yengil vazn oling.",
+    "Qoʻllar haqida emas, koʻkrakni qisish haqida oʻylang.",
+    "Sekin, 2–3 soniyada tushiring.",
+    "Yelkada ogʻriq sezsangiz — amplitudani kamaytiring yoki mashqni krossover bilan almashtiring."
+   ],
+   "sets": "3 set, har birida 10–15 takror",
+   "women": "Qizlarga 2–4 kg gantellar mos. Vazndan koʻra choʻzilish va koʻkrak ishini his qilish muhimroq.",
+   "variants": [
+    {
+     "name": "Qiya skameykada gantellarni yoyish",
+     "note": "Koʻkrak tepasiga urgʻu."
+    },
+    {
+     "name": "Krossoverda qoʻllarni birlashtirish",
+     "note": "Butun amplituda boʻylab yuk bir xil."
+    },
+    {
+     "name": "«Kapalak» trenajyorida birlashtirish",
+     "note": "Yoʻl belgilangan, yangi boshlovchiga osonroq."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Gantellarni yoyish yoki jim — koʻkrak uchun qaysi yaxshi?",
+     "a": "Jim — kuch va massa uchun asosiy mashq, yoyish — qoʻshimcha. Ikkalasini qilgan maʼqul: avval jim, keyin yoyish."
+    },
+    {
+     "q": "Nega yoyishdan keyin yelkalar ogʻriydi?",
+     "a": "Odatda juda chuqur tushirish yoki katta vazn sabab. Amplituda va vaznni kamaytiring."
+    }
+   ]
+  },
+  "similar": [
+   "svedenie-ruk-v-krossovere",
+   "svedenie-v-trenazhere-babochka",
+   "zhim-ganteley-lezha"
+  ]
+ },
+ {
+  "slug": "svedenie-ruk-v-krossovere",
+  "group": "grud",
+  "equipment": "blok",
+  "level": 1,
+  "home": false,
+  "ru": {
+   "name": "Сведение рук в кроссовере",
+   "title": "Сведение рук в кроссовере: техника на грудь и ошибки",
+   "desc": "Сведение рук в кроссовере стоя: как встать, на какой высоте ставить блоки, как сводить руки без рывков и какие ошибки отнимают нагрузку у груди.",
+   "intro": "Сведение рук в кроссовере — изолирующее упражнение на грудь с тросовыми блоками. Тросы держат мышцы в напряжении по всей амплитуде, в том числе в точке сведения. Высота блоков меняет акцент: сверху вниз больше работает низ и середина груди.",
+   "main": [
+    "Большая грудная мышца"
+   ],
+   "extra": [
+    "Передняя дельта"
+   ],
+   "steps": [
+    "Установите блоки выше уровня плеч, возьмите рукояти и встаньте в центр кроссовера.",
+    "Сделайте шаг вперёд, одна нога впереди другой. Корпус слегка наклоните вперёд, спина ровная.",
+    "Руки разведены в стороны и слегка согнуты в локтях, грудь раскрыта.",
+    "На выдохе по дуге сведите руки вперёд и вниз перед собой до уровня нижней части груди или пояса.",
+    "Задержитесь на секунду, сожмите грудь.",
+    "На вдохе медленно верните руки назад до лёгкого растяжения в груди."
+   ],
+   "mistakes": [
+    "Работа корпусом — человек кланяется вниз, чтобы протолкнуть вес.",
+    "Сгибание и разгибание рук в локтях — упражнение превращается в жим.",
+    "Слишком большой вес — плечи поднимаются, нагрузка уходит в дельты и трапеции.",
+    "Руки уходят слишком далеко назад — плечевой сустав перерастягивается."
+   ],
+   "tips": [
+    "Держите локти чуть согнутыми и «замороженными».",
+    "Плечи опущены вниз, подальше от ушей.",
+    "Работайте в среднем темпе без рывков.",
+    "Хорошо ставить в конец тренировки груди."
+   ],
+   "sets": "3 подхода по 12–15 повторений",
+   "women": "Подходит девушкам и новичкам: вес легко подобрать, траектория понятная. Начните с минимального веса на блоке.",
+   "variants": [
+    {
+     "name": "Сведение в кроссовере снизу вверх",
+     "note": "Блоки внизу, акцент на верх груди."
+    },
+    {
+     "name": "Сведение в кроссовере на уровне груди",
+     "note": "Блоки на уровне плеч, акцент на середину груди."
+    },
+    {
+     "name": "Сведение одной рукой",
+     "note": "Каждая сторона работает отдельно, проще почувствовать грудь."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Кроссовер или разведение гантелей — что лучше?",
+     "a": "В кроссовере напряжение сохраняется по всей амплитуде, в разведении — сильнее растяжение внизу. Оба упражнения можно чередовать."
+    },
+    {
+     "q": "На какую часть груди работает кроссовер сверху вниз?",
+     "a": "В основном на нижнюю и среднюю часть груди."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Krossoverda qoʻllarni birlashtirish",
+   "title": "Krossoverda qoʻllarni birlashtirish: koʻkrak texnikasi",
+   "desc": "Tik turib krossoverda qoʻllarni birlashtirish: qanday turish, bloklar balandligi, siltamasdan birlashtirish va koʻkrak yukini kamaytiruvchi xatolar.",
+   "intro": "Krossoverda qoʻllarni birlashtirish — trosli bloklarda koʻkrak uchun izolyatsiya mashqi. Troslar mushaklarni butun amplituda, jumladan birlashish nuqtasida ham taranglikda ushlab turadi. Bloklar balandligi urgʻuni oʻzgartiradi: yuqoridan pastga koʻkrakning pasti va oʻrtasi koʻproq ishlaydi.",
+   "main": [
+    "Katta koʻkrak mushagi"
+   ],
+   "extra": [
+    "Oldingi delta"
+   ],
+   "steps": [
+    "Bloklarni yelka darajasidan yuqoriga qoʻying, dastaklarni oling va krossover markaziga turing.",
+    "Bir qadam oldinga tashlang, bir oyoq ikkinchisidan oldinda. Gavdani biroz oldinga egang, orqa tekis.",
+    "Qoʻllar yonga yoyilgan va tirsakda biroz bukilgan, koʻkrak ochiq.",
+    "Nafas chiqarib, qoʻllarni yoy boʻylab oldinga va pastga, koʻkrak pasti yoki bel darajasigacha birlashtiring.",
+    "Bir soniya toʻxtab, koʻkrakni qising.",
+    "Nafas olib, koʻkrakda yengil choʻzilish sezilguncha qoʻllarni sekin orqaga qaytaring."
+   ],
+   "mistakes": [
+    "Gavda bilan ishlash — odam vaznni itarish uchun pastga egiladi.",
+    "Qoʻllarni tirsakda bukib-yozish — mashq jimga aylanadi.",
+    "Juda katta vazn — yelkalar koʻtariladi, yuk delta va trapetsiyaga oʻtadi.",
+    "Qoʻllar juda orqaga ketadi — yelka boʻgʻimi ortiqcha choʻziladi."
+   ],
+   "tips": [
+    "Tirsaklarni biroz bukilgan va «qotirilgan» holda tuting.",
+    "Yelkalar pastda, quloqlardan uzoqda.",
+    "Siltamasdan oʻrtacha tempda ishlang.",
+    "Koʻkrak mashgʻulotining oxiriga qoʻyish yaxshi."
+   ],
+   "sets": "3 set, har birida 12–15 takror",
+   "women": "Qizlar va yangi boshlovchilarga mos: vaznni tanlash oson, yoʻl tushunarli. Blokdagi eng kichik vazndan boshlang.",
+   "variants": [
+    {
+     "name": "Krossoverda pastdan yuqoriga birlashtirish",
+     "note": "Bloklar pastda, koʻkrak tepasiga urgʻu."
+    },
+    {
+     "name": "Koʻkrak darajasida krossover",
+     "note": "Bloklar yelka darajasida, koʻkrak oʻrtasiga urgʻu."
+    },
+    {
+     "name": "Bir qoʻl bilan birlashtirish",
+     "note": "Har tomon alohida ishlaydi, koʻkrakni his qilish osonroq."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Krossover yoki gantellarni yoyish — qaysi yaxshi?",
+     "a": "Krossoverda taranglik butun amplituda saqlanadi, yoyishda pastda choʻzilish kuchliroq. Ikkala mashqni almashtirib qilish mumkin."
+    },
+    {
+     "q": "Yuqoridan pastga krossover koʻkrakning qaysi qismini ishlaydi?",
+     "a": "Asosan koʻkrakning pastki va oʻrta qismini."
+    }
+   ]
+  },
+  "similar": [
+   "svedenie-v-krossovere-snizu-vverh",
+   "svedenie-v-trenazhere-babochka",
+   "razvedenie-ganteley-lezha"
+  ]
+ },
+ {
+  "slug": "svedenie-v-trenazhere-babochka",
+  "group": "grud",
+  "equipment": "trenazher",
+  "level": 1,
+  "home": false,
+  "ru": {
+   "name": "Сведение в тренажёре «бабочка»",
+   "title": "Сведение в тренажёре «бабочка» (пек-дек): техника",
+   "desc": "Сведение рук в тренажёре «бабочка» (пек-дек): как настроить сиденье, держать локти и спину, какие ошибки перегружают плечи и сколько делать подходов.",
+   "intro": "«Бабочка», или пек-дек, — тренажёр для изолированной работы груди. Траектория задана, поэтому упражнение легко освоить и безопасно делать до утомления. Его ставят после жимов или как первое упражнение для новичков.",
+   "main": [
+    "Большая грудная мышца"
+   ],
+   "extra": [
+    "Передняя дельта"
+   ],
+   "steps": [
+    "Настройте сиденье так, чтобы рукояти были на уровне середины груди.",
+    "Сядьте, прижмите спину к спинке, стопы на полу.",
+    "Возьмитесь за рукояти или упритесь предплечьями в подушки, локти слегка согнуты.",
+    "На выдохе сведите руки перед грудью, не отрывая спину от спинки.",
+    "Задержитесь на секунду и сожмите грудь.",
+    "На вдохе медленно разведите руки до лёгкого растяжения, не давая весу упасть на стопку."
+   ],
+   "mistakes": [
+    "Сиденье слишком низко или высоко — нагрузка уходит в плечи.",
+    "Спина отрывается от спинки, корпус подаётся вперёд.",
+    "Руки уходят слишком далеко назад — перерастяжение плеча.",
+    "Рывки и броски веса в конце амплитуды."
+   ],
+   "tips": [
+    "Плечи опущены и прижаты к спинке весь подход.",
+    "Удобно делать «дроп-сеты»: снизить вес и сразу продолжить.",
+    "Не гонитесь за весом, ориентируйтесь на ощущение работы груди.",
+    "Этот же тренажёр часто используют для задней дельты — сидя лицом к спинке."
+   ],
+   "sets": "3 подхода по 12–15 повторений",
+   "women": "Отличный вариант для девушек и новичков: безопасно, понятно, легко подобрать вес.",
+   "variants": [
+    {
+     "name": "Сведение рук в кроссовере",
+     "note": "Больше свободы движения и работы стабилизаторов."
+    },
+    {
+     "name": "Разведение гантелей лёжа",
+     "note": "Сильнее растяжение внизу, нужен контроль."
+    },
+    {
+     "name": "Сведение одной рукой в «бабочке»",
+     "note": "Помогает выровнять стороны."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Можно ли накачать грудь только в «бабочке»?",
+     "a": "Для начала тонуса — да, но для роста массы и силы нужны ещё жимы: штанги, гантелей или отжимания."
+    },
+    {
+     "q": "Пек-дек и «бабочка» — это одно и то же?",
+     "a": "Да, это разные названия одного тренажёра для сведения рук."
+    }
+   ]
+  },
+  "uz": {
+   "name": "«Kapalak» trenajyorida birlashtirish",
+   "title": "«Kapalak» (pek-dek) trenajyorida birlashtirish: texnika",
+   "desc": "«Kapalak» (pek-dek) trenajyorida qoʻllarni birlashtirish: oʻrindiqni sozlash, tirsak va orqa holati, yelkani yuklovchi xatolar va nechta set qilish kerak.",
+   "intro": "«Kapalak» yoki pek-dek — koʻkrakni izolyatsiyada ishlatish uchun trenajyor. Yoʻl belgilangan, shuning uchun mashqni oʻrganish oson va charchagunga qadar xavfsiz bajarish mumkin. U jimlardan keyin yoki yangi boshlovchilar uchun birinchi mashq sifatida qoʻyiladi.",
+   "main": [
+    "Katta koʻkrak mushagi"
+   ],
+   "extra": [
+    "Oldingi delta"
+   ],
+   "steps": [
+    "Oʻrindiqni dastaklar koʻkrak oʻrtasi darajasida boʻladigan qilib sozlang.",
+    "Oʻtiring, orqani suyanchiqqa bosing, oyoqlar polda.",
+    "Dastaklarni ushlang yoki bilaklarni yostiqlarga tirang, tirsaklar biroz bukilgan.",
+    "Nafas chiqarib, orqani suyanchiqdan uzmasdan qoʻllarni koʻkrak oldida birlashtiring.",
+    "Bir soniya toʻxtab, koʻkrakni qising.",
+    "Nafas olib, vaznni plitalarga tushirib yubormasdan, yengil choʻzilishgacha qoʻllarni sekin yoying."
+   ],
+   "mistakes": [
+    "Oʻrindiq juda past yoki baland — yuk yelkalarga oʻtadi.",
+    "Orqa suyanchiqdan uziladi, gavda oldinga chiqadi.",
+    "Qoʻllar juda orqaga ketadi — yelka ortiqcha choʻziladi.",
+    "Amplituda oxirida siltash va vaznni tashlash."
+   ],
+   "tips": [
+    "Butun set davomida yelkalar pastda va suyanchiqqa bosilgan.",
+    "«Drop-set» qilish qulay: vaznni kamaytirib, darhol davom eting.",
+    "Vazn ortidan quvmang, koʻkrak ishini his qilishga eʼtibor bering.",
+    "Shu trenajyor koʻpincha orqa delta uchun ham ishlatiladi — suyanchiqqa yuzlanib oʻtirib."
+   ],
+   "sets": "3 set, har birida 12–15 takror",
+   "women": "Qizlar va yangi boshlovchilar uchun ajoyib variant: xavfsiz, tushunarli, vaznni tanlash oson.",
+   "variants": [
+    {
+     "name": "Krossoverda qoʻllarni birlashtirish",
+     "note": "Harakat erkinroq, stabilizatorlar koʻproq ishlaydi."
+    },
+    {
+     "name": "Yotib gantellarni yoyish",
+     "note": "Pastda choʻzilish kuchliroq, nazorat kerak."
+    },
+    {
+     "name": "«Kapalak»da bir qoʻl bilan birlashtirish",
+     "note": "Tomonlarni tenglashtirishga yordam beradi."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Koʻkrakni faqat «kapalak»da oʻstirsa boʻladimi?",
+     "a": "Tonus uchun boshida — ha, lekin massa va kuch uchun jimlar ham kerak: shtanga, gantel yoki otjimaniya."
+    },
+    {
+     "q": "Pek-dek va «kapalak» — bir narsami?",
+     "a": "Ha, bu qoʻllarni birlashtirish uchun bitta trenajyorning turli nomlari."
+    }
+   ]
+  },
+  "similar": [
+   "svedenie-ruk-v-krossovere",
+   "razvedenie-ganteley-lezha",
+   "zhim-v-trenazhere-hammer"
+  ]
+ },
+ {
+  "slug": "otzhimaniya-ot-pola",
+  "group": "grud",
+  "equipment": "ves-tela",
+  "level": 1,
+  "home": true,
+  "ru": {
+   "name": "Отжимания от пола",
+   "title": "Отжимания от пола: правильная техника и частые ошибки",
+   "desc": "Как правильно отжиматься от пола: постановка рук, положение корпуса и локтей, частые ошибки, облегчённые варианты для новичков и сколько делать подходов.",
+   "intro": "Отжимания от пола — базовое упражнение на грудь с собственным весом, которое можно делать где угодно. Они нагружают грудь, трицепс и плечи, а также заставляют работать мышцы кора. Хорошая основа для тех, кто тренируется дома.",
+   "main": [
+    "Большая грудная мышца"
+   ],
+   "extra": [
+    "Трицепс",
+    "Передняя дельта",
+    "Мышцы пресса"
+   ],
+   "steps": [
+    "Встаньте в упор лёжа: ладони чуть шире плеч, пальцы смотрят вперёд.",
+    "Тело — одна прямая линия от головы до пяток. Напрягите пресс и ягодицы.",
+    "На вдохе опускайтесь, сгибая руки. Локти идут назад под углом примерно 45° к корпусу.",
+    "Опуститесь, пока грудь почти не коснётся пола.",
+    "На выдохе выжмите себя вверх, сохраняя прямую линию тела.",
+    "Вверху полностью выпрямите руки, но не проваливайтесь в плечах."
+   ],
+   "mistakes": [
+    "Провисает поясница — нагрузка уходит в спину.",
+    "Таз поднят вверх — амплитуда сокращается, грудь работает меньше.",
+    "Локти разведены строго в стороны — нагружаются плечи.",
+    "Неполная амплитуда: отжимания «на пару сантиметров».",
+    "Голова опущена вниз или задрана вверх — шея напрягается."
+   ],
+   "tips": [
+    "Лучше 8 чистых отжиманий, чем 20 с провисшей спиной.",
+    "Если тяжело — отжимайтесь от скамьи, стола или стены.",
+    "Чтобы усложнить, поставьте ноги на возвышение или замедлите опускание до 3–4 секунд.",
+    "Смотрите в пол чуть перед собой, шея продолжает линию спины."
+   ],
+   "sets": "3–4 подхода по 8–15 повторений",
+   "women": "Девушкам и новичкам удобно начать с отжиманий от скамьи или стены и постепенно опускать опору ниже. Отжимания с колен тоже подходят, если корпус держится прямой линией от головы до колен.",
+   "variants": [
+    {
+     "name": "Отжимания с колен",
+     "note": "Облегчённый вариант для старта."
+    },
+    {
+     "name": "Отжимания с ногами на возвышении",
+     "note": "Сложнее, больше работы верха груди и плеч."
+    },
+    {
+     "name": "Отжимания узким хватом",
+     "note": "Ладони близко, больше нагрузки на трицепс."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Можно ли накачать грудь отжиманиями?",
+     "a": "Да, особенно на старте. Когда 20–25 отжиманий даются легко, нужно усложнять вариант или добавлять отягощение."
+    },
+    {
+     "q": "Как часто можно отжиматься?",
+     "a": "2–4 раза в неделю с отдыхом между тренировками груди. Каждый день без отдыха прогресс обычно хуже."
+    },
+    {
+     "q": "Как научиться отжиматься с нуля?",
+     "a": "Начните с отжиманий от стены или стола, затем переходите на более низкую опору и колени, затем к полу."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Poldan otjimaniya",
+   "title": "Poldan otjimaniya: toʻgʻri texnika va koʻp uchraydigan xatolar",
+   "desc": "Poldan qanday toʻgʻri otjimaniya qilish: qoʻllarni qoʻyish, gavda va tirsaklar holati, xatolar, yangi boshlovchilar uchun yengil variantlar va setlar soni.",
+   "intro": "Poldan otjimaniya — oʻz vazningiz bilan koʻkrak uchun bazaviy mashq, uni istalgan joyda qilish mumkin. U koʻkrak, triseps va yelkalarni yuklaydi, kor mushaklarini ham ishlatadi. Uyda mashq qiladiganlar uchun yaxshi asos.",
+   "main": [
+    "Katta koʻkrak mushagi"
+   ],
+   "extra": [
+    "Triseps",
+    "Oldingi delta",
+    "Qorin mushaklari"
+   ],
+   "steps": [
+    "Yotib tayanch holatiga turing: kaftlar yelkadan biroz kengroq, barmoqlar oldinga qaragan.",
+    "Tana boshdan tovongacha bitta toʻgʻri chiziq. Qorin va dumbani tarang qiling.",
+    "Nafas olib, qoʻllarni bukib pastga tushing. Tirsaklar tanaga nisbatan taxminan 45° burchakda orqaga ketadi.",
+    "Koʻkrak polga deyarli tekkuncha tushing.",
+    "Nafas chiqarib, tana chizigʻini saqlagan holda oʻzingizni yuqoriga itaring.",
+    "Yuqorida qoʻllarni toʻliq toʻgʻrilang, lekin yelkalarda choʻkib qolmang."
+   ],
+   "mistakes": [
+    "Bel osilib qoladi — yuk orqaga oʻtadi.",
+    "Chanoq yuqoriga koʻtarilgan — amplituda qisqaradi, koʻkrak kamroq ishlaydi.",
+    "Tirsaklar butunlay yonga ochilgan — yelkalar yuklanadi.",
+    "Toʻliq boʻlmagan amplituda: «bir-ikki santimetr» otjimaniya.",
+    "Bosh pastga tushirilgan yoki yuqoriga koʻtarilgan — boʻyin taranglashadi."
+   ],
+   "tips": [
+    "Osilgan bel bilan 20 tadan koʻra 8 ta toza otjimaniya yaxshiroq.",
+    "Qiyin boʻlsa — skameyka, stol yoki devordan otjimaniya qiling.",
+    "Qiyinlashtirish uchun oyoqlarni balandlikka qoʻying yoki tushishni 3–4 soniyagacha sekinlashtiring.",
+    "Oldingizdagi polga qarang, boʻyin orqa chizigʻini davom ettiradi."
+   ],
+   "sets": "3–4 set, har birida 8–15 takror",
+   "women": "Qizlar va yangi boshlovchilar uchun skameyka yoki devordan otjimaniyadan boshlab, tayanchni asta-sekin pasaytirish qulay. Tizzadan otjimaniya ham mos, agar gavda boshdan tizzagacha toʻgʻri chiziqda tursa.",
+   "variants": [
+    {
+     "name": "Tizzadan otjimaniya",
+     "note": "Boshlash uchun yengil variant."
+    },
+    {
+     "name": "Oyoqlarni balandlikka qoʻyib otjimaniya",
+     "note": "Qiyinroq, koʻkrak tepasi va yelkalar koʻproq ishlaydi."
+    },
+    {
+     "name": "Tor qoʻl bilan otjimaniya",
+     "note": "Kaftlar yaqin, trisepsga koʻproq yuk."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Otjimaniya bilan koʻkrakni oʻstirsa boʻladimi?",
+     "a": "Ha, ayniqsa boshida. 20–25 ta otjimaniya oson boʻlib qolganda variantni qiyinlashtirish yoki vazn qoʻshish kerak."
+    },
+    {
+     "q": "Qanchalik tez-tez otjimaniya qilish mumkin?",
+     "a": "Haftasiga 2–4 marta, koʻkrak mashgʻulotlari orasida dam olib. Har kuni dam olmasdan qilinsa, natija odatda yomonroq."
+    },
+    {
+     "q": "Noldan otjimaniya qilishni qanday oʻrganish mumkin?",
+     "a": "Devor yoki stoldan otjimaniyadan boshlang, keyin pastroq tayanch va tizzaga, soʻng polga oʻting."
+    }
+   ]
+  },
+  "similar": [
+   "otzhimaniya-s-nogami-na-vozvyshenii",
+   "zhim-ganteley-lezha",
+   "otzhimaniya-na-brusyah-na-grud"
+  ]
+ },
+ {
+  "slug": "otzhimaniya-na-brusyah-na-grud",
+  "group": "grud",
+  "equipment": "ves-tela",
+  "level": 2,
+  "home": false,
+  "ru": {
+   "name": "Отжимания на брусьях с наклоном на грудь",
+   "title": "Отжимания на брусьях на грудь: техника и ошибки",
+   "desc": "Как отжиматься на брусьях с акцентом на грудь: наклон корпуса, ширина хвата, глубина опускания, опасные для плеч ошибки и облегчённые варианты.",
+   "intro": "Отжимания на брусьях — сильное базовое упражнение с собственным весом. Если наклонить корпус вперёд и развести локти чуть в стороны, основную нагрузку получает нижняя часть груди. Требуют достаточно сильных плеч и трицепса.",
+   "main": [
+    "Нижняя часть большой грудной мышцы"
+   ],
+   "extra": [
+    "Трицепс",
+    "Передняя дельта"
+   ],
+   "steps": [
+    "Возьмитесь за брусья, выпрыгните в упор на прямые руки.",
+    "Наклоните корпус вперёд примерно на 30°, ноги можно согнуть и скрестить.",
+    "На вдохе медленно опускайтесь, сгибая руки. Локти слегка разводите в стороны.",
+    "Опуститесь до уровня, когда плечи примерно параллельны полу, или чуть выше, если чувствуете дискомфорт.",
+    "На выдохе выжмите себя вверх, сохраняя наклон корпуса.",
+    "Вверху не выпрямляйте корпус вертикально, иначе нагрузка уйдёт в трицепс."
+   ],
+   "mistakes": [
+    "Слишком глубокое опускание — сильная нагрузка на плечевые суставы.",
+    "Корпус вертикальный — работает в основном трицепс.",
+    "Рывки и раскачка в нижней точке.",
+    "Плечи поднимаются к ушам — нагружаются трапеции и шея."
+   ],
+   "tips": [
+    "Если не получается отжаться ни разу — используйте гравитрон или резинку.",
+    "Опускайтесь подконтрольно, 2–3 секунды.",
+    "При боли в плечах уменьшите глубину или замените упражнение.",
+    "Когда 12–15 повторений даются легко, добавьте вес на поясе."
+   ],
+   "sets": "3–4 подхода по 8–12 повторений",
+   "women": "Девушкам и новичкам лучше начинать в гравитроне или с резиновой петлёй: противовес снимает часть нагрузки, и можно освоить технику.",
+   "variants": [
+    {
+     "name": "Отжимания в гравитроне",
+     "note": "Тренажёр помогает подниматься, облегчённый вариант."
+    },
+    {
+     "name": "Отжимания на брусьях на трицепс",
+     "note": "Корпус вертикальный, локти прижаты."
+    },
+    {
+     "name": "Жим лёжа головой вниз",
+     "note": "Тоже акцент на низ груди, но со штангой."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Как на брусьях качать грудь, а не трицепс?",
+     "a": "Наклоните корпус вперёд, слегка разведите локти и используйте брусья пошире. Вертикальный корпус переносит нагрузку на трицепс."
+    },
+    {
+     "q": "Вредны ли брусья для плеч?",
+     "a": "При слишком глубоком опускании и слабых плечах — могут быть. Опускайтесь до параллели и не делайте рывков."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Koʻkrakka urgʻu bilan brusda otjimaniya",
+   "title": "Koʻkrak uchun brusda otjimaniya: texnika va xatolar",
+   "desc": "Koʻkrakka urgʻu bilan brusda qanday otjimaniya qilish: gavda qiyaligi, ushlash kengligi, tushish chuqurligi, yelkaga xavfli xatolar va yengil variantlar.",
+   "intro": "Brusda otjimaniya — oʻz vazningiz bilan kuchli bazaviy mashq. Gavdani oldinga egib, tirsaklarni biroz yonga ochsangiz, asosiy yukni koʻkrakning pastki qismi oladi. Buning uchun yelka va triseps yetarlicha kuchli boʻlishi kerak.",
+   "main": [
+    "Katta koʻkrak mushagining pastki qismi"
+   ],
+   "extra": [
+    "Triseps",
+    "Oldingi delta"
+   ],
+   "steps": [
+    "Bruslarni ushlang, sakrab toʻgʻri qoʻllarda tayanch holatiga chiqing.",
+    "Gavdani taxminan 30° oldinga egang, oyoqlarni bukib, chalishtirish mumkin.",
+    "Nafas olib, qoʻllarni bukib sekin pastga tushing. Tirsaklarni biroz yonga oching.",
+    "Yelkalar polga taxminan parallel boʻlguncha yoki noqulaylik sezsangiz biroz yuqoriroq tushing.",
+    "Nafas chiqarib, gavda qiyaligini saqlab, oʻzingizni yuqoriga itaring.",
+    "Yuqorida gavdani vertikal toʻgʻrilamang, aks holda yuk trisepsga oʻtadi."
+   ],
+   "mistakes": [
+    "Juda chuqur tushish — yelka boʻgʻimlariga katta yuk.",
+    "Gavda vertikal — asosan triseps ishlaydi.",
+    "Pastki nuqtada siltash va chayqalish.",
+    "Yelkalar quloqqa koʻtariladi — trapetsiya va boʻyin yuklanadi."
+   ],
+   "tips": [
+    "Bir marta ham otjimaniya qila olmasangiz — gravitron yoki rezinkadan foydalaning.",
+    "2–3 soniyada nazorat bilan tushing.",
+    "Yelkada ogʻriq boʻlsa, chuqurlikni kamaytiring yoki mashqni almashtiring.",
+    "12–15 takror oson boʻlib qolganda belga vazn qoʻshing."
+   ],
+   "sets": "3–4 set, har birida 8–12 takror",
+   "women": "Qizlar va yangi boshlovchilar uchun gravitron yoki rezina halqa bilan boshlash yaxshiroq: qarshi vazn yukning bir qismini oladi va texnikani oʻrganish mumkin.",
+   "variants": [
+    {
+     "name": "Gravitronda otjimaniya",
+     "note": "Trenajyor koʻtarilishga yordam beradi, yengil variant."
+    },
+    {
+     "name": "Triseps uchun brusda otjimaniya",
+     "note": "Gavda vertikal, tirsaklar tanaga yaqin."
+    },
+    {
+     "name": "Boshni pastga qilib yotib jim",
+     "note": "Bu ham koʻkrak pastiga urgʻu, lekin shtanga bilan."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Brusda trisepsni emas, koʻkrakni qanday ishlatish mumkin?",
+     "a": "Gavdani oldinga egang, tirsaklarni biroz oching va kengroq bruslardan foydalaning. Vertikal gavda yukni trisepsga oʻtkazadi."
+    },
+    {
+     "q": "Brus yelkalar uchun zararlimi?",
+     "a": "Juda chuqur tushilsa va yelkalar kuchsiz boʻlsa — zararli boʻlishi mumkin. Parallelgacha tushing va siltamang."
+    }
+   ]
+  },
+  "similar": [
+   "zhim-lezha-golovoy-vniz",
+   "otzhimaniya-ot-pola",
+   "svedenie-ruk-v-krossovere"
+  ]
+ },
+ {
+  "slug": "zhim-v-trenazhere-hammer",
+  "group": "grud",
+  "equipment": "trenazher",
+  "level": 1,
+  "home": false,
+  "ru": {
+   "name": "Жим в тренажёре сидя (Хаммер)",
+   "title": "Жим в тренажёре Хаммер сидя: техника на грудь",
+   "desc": "Жим от груди сидя в тренажёре Хаммер: как настроить сиденье, положение рук и спины, ошибки, из-за которых работают плечи, и схема подходов для груди.",
+   "intro": "Жим в тренажёре Хаммер сидя — рычажный аналог жима лёжа. Траектория задана, не нужно держать баланс и страхующего, поэтому можно безопасно работать до отказа. Подходит новичкам и как дополнение к жиму штанги.",
+   "main": [
+    "Большая грудная мышца"
+   ],
+   "extra": [
+    "Трицепс",
+    "Передняя дельта"
+   ],
+   "steps": [
+    "Отрегулируйте сиденье так, чтобы рукояти были на уровне середины или низа груди.",
+    "Сядьте, прижмите спину и лопатки к спинке, стопы на полу.",
+    "Возьмитесь за рукояти, локти направлены вниз и немного в стороны, не строго в стороны.",
+    "На выдохе выжмите рукояти вперёд почти до полного выпрямления рук.",
+    "На вдохе медленно верните рукояти назад до лёгкого растяжения в груди.",
+    "Не давайте блинам стукнуться в нижней точке, сразу начинайте новое повторение."
+   ],
+   "mistakes": [
+    "Сиденье выставлено неправильно — рукояти у шеи или у живота.",
+    "Спина и лопатки отрываются от спинки, плечи выкатываются вперёд.",
+    "Резкое полное выпрямление локтей с большим весом.",
+    "Слишком короткая амплитуда ради большого веса."
+   ],
+   "tips": [
+    "Многие Хаммеры позволяют жать каждой рукой отдельно — так легче выровнять стороны.",
+    "Хорошо ставить после жима штанги, чтобы добить грудь безопасно.",
+    "Опускайте медленно, это важнее веса.",
+    "Держите плечи опущенными весь подход."
+   ],
+   "sets": "3–4 подхода по 10–12 повторений",
+   "women": "Удобный вариант для девушек и новичков: не нужен страхующий, вес легко подобрать.",
+   "variants": [
+    {
+     "name": "Жим на наклонном Хаммере",
+     "note": "Рукояти выше, акцент на верх груди."
+    },
+    {
+     "name": "Жим штанги лёжа",
+     "note": "Свободный вес, больше работы стабилизаторов."
+    },
+    {
+     "name": "Жим одной рукой в Хаммере",
+     "note": "Работа по очереди, помогает выровнять стороны."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Хаммер может заменить жим штанги лёжа?",
+     "a": "Частично. Для роста груди тренажёр работает, но жим штанги развивает ещё и координацию и силу стабилизаторов. Новичкам Хаммер подходит как старт."
+    },
+    {
+     "q": "Почему в Хаммере работают плечи, а не грудь?",
+     "a": "Часто сиденье стоит слишком низко и рукояти оказываются у шеи. Поднимите сиденье так, чтобы рукояти были на уровне середины груди."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Oʻtirib Hammer trenajyorida jim",
+   "title": "Hammer trenajyorida oʻtirib jim: koʻkrak uchun texnika",
+   "desc": "Hammer trenajyorida oʻtirib koʻkrakdan jim: oʻrindiqni sozlash, qoʻl va orqa holati, yelkalar ishlab ketadigan xatolar va koʻkrak uchun setlar sxemasi.",
+   "intro": "Hammer trenajyorida oʻtirib jim — yotib jimning richagli analogi. Yoʻl belgilangan, muvozanat va sugʻurtachi kerak emas, shuning uchun kuch tugaguncha xavfsiz ishlash mumkin. Yangi boshlovchilarga va shtanga jimiga qoʻshimcha sifatida mos.",
+   "main": [
+    "Katta koʻkrak mushagi"
+   ],
+   "extra": [
+    "Triseps",
+    "Oldingi delta"
+   ],
+   "steps": [
+    "Oʻrindiqni dastaklar koʻkrakning oʻrta yoki pastki qismi darajasida boʻladigan qilib sozlang.",
+    "Oʻtiring, orqa va kuraklarni suyanchiqqa bosing, oyoqlar polda.",
+    "Dastaklarni ushlang, tirsaklar pastga va biroz yonga qaragan, butunlay yonga emas.",
+    "Nafas chiqarib, dastaklarni qoʻllar deyarli toʻliq toʻgʻrilanguncha oldinga itaring.",
+    "Nafas olib, koʻkrakda yengil choʻzilish sezilguncha dastaklarni sekin orqaga qaytaring.",
+    "Pastki nuqtada disklarni urishtirmang, darhol yangi takrorni boshlang."
+   ],
+   "mistakes": [
+    "Oʻrindiq notoʻgʻri sozlangan — dastaklar boʻyin yoki qorin oldida.",
+    "Orqa va kuraklar suyanchiqdan uziladi, yelkalar oldinga chiqadi.",
+    "Katta vazn bilan tirsaklarni keskin toʻliq toʻgʻrilash.",
+    "Katta vazn uchun juda qisqa amplituda."
+   ],
+   "tips": [
+    "Koʻp Hammerlarda har qoʻl bilan alohida itarish mumkin — tomonlarni tenglashtirish osonroq.",
+    "Koʻkrakni xavfsiz tugatish uchun shtanga jimidan keyin qoʻyish yaxshi.",
+    "Sekin tushiring, bu vazndan muhimroq.",
+    "Butun set davomida yelkalarni pastda tuting."
+   ],
+   "sets": "3–4 set, har birida 10–12 takror",
+   "women": "Qizlar va yangi boshlovchilar uchun qulay variant: sugʻurtachi kerak emas, vaznni tanlash oson.",
+   "variants": [
+    {
+     "name": "Qiya Hammerda jim",
+     "note": "Dastaklar balandroq, koʻkrak tepasiga urgʻu."
+    },
+    {
+     "name": "Shtanga bilan yotib jim",
+     "note": "Erkin vazn, stabilizatorlar koʻproq ishlaydi."
+    },
+    {
+     "name": "Hammerda bir qoʻl bilan jim",
+     "note": "Navbatma-navbat ishlash, tomonlarni tenglashtiradi."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Hammer shtanga bilan yotib jimni almashtira oladimi?",
+     "a": "Qisman. Koʻkrak oʻsishi uchun trenajyor ishlaydi, lekin shtanga jimi koordinatsiya va stabilizatorlar kuchini ham rivojlantiradi. Yangi boshlovchilarga Hammer boshlanish sifatida mos."
+    },
+    {
+     "q": "Nega Hammerda koʻkrak emas, yelkalar ishlaydi?",
+     "a": "Koʻpincha oʻrindiq juda past turadi va dastaklar boʻyin oldida boʻlib qoladi. Oʻrindiqni dastaklar koʻkrak oʻrtasida boʻladigan qilib koʻtaring."
+    }
+   ]
+  },
+  "similar": [
+   "zhim-shtangi-lezha",
+   "svedenie-v-trenazhere-babochka",
+   "zhim-ganteley-lezha"
+  ]
+ },
+ {
+  "slug": "pulover-s-gantelyu",
+  "group": "grud",
+  "equipment": "ganteli",
+  "level": 2,
+  "home": false,
+  "ru": {
+   "name": "Пуловер с гантелью",
+   "title": "Пуловер с гантелью лёжа: техника, мышцы и ошибки",
+   "desc": "Пуловер с гантелью лёжа на скамье: как держать гантель, насколько опускать руки за голову, какие мышцы работают и какие ошибки опасны для плеч и спины.",
+   "intro": "Пуловер с гантелью — упражнение, в котором руки описывают дугу из-за головы к груди. Оно нагружает грудь и широчайшие мышцы спины, растягивает грудную клетку. Его часто ставят в конце тренировки груди или спины.",
+   "main": [
+    "Большая грудная мышца",
+    "Широчайшие мышцы спины"
+   ],
+   "extra": [
+    "Трицепс (длинная головка)",
+    "Зубчатые мышцы"
+   ],
+   "steps": [
+    "Лягте на скамью вдоль или поперёк, упираясь в неё лопатками. Стопы на полу.",
+    "Возьмите одну гантель двумя руками за верхний диск, ладони образуют «ромб».",
+    "Выведите гантель над грудью, руки слегка согнуты в локтях.",
+    "На вдохе медленно опускайте гантель по дуге за голову, пока не почувствуете растяжение в груди и боках.",
+    "На выдохе той же дугой верните гантель над грудью, не сгибая руки сильнее.",
+    "Держите таз и поясницу стабильными, без сильного прогиба."
+   ],
+   "mistakes": [
+    "Слишком глубокое опускание за голову — перегрузка плечевых суставов.",
+    "Сгибание и разгибание рук в локтях — работает трицепс вместо груди.",
+    "Сильный прогиб в пояснице — нагрузка на спину.",
+    "Ненадёжный хват — гантель может выскользнуть над лицом."
+   ],
+   "tips": [
+    "Начинайте с лёгкой гантели и проверьте хват перед каждым подходом.",
+    "Опускайте только до той глубины, где плечи не болят.",
+    "Если есть проблемы с плечами, лучше заменить пуловер на кроссовер.",
+    "Работайте медленно, это упражнение не про большой вес."
+   ],
+   "sets": "3 подхода по 10–12 повторений",
+   "women": "Девушкам достаточно гантели 3–6 кг. Главное — контроль и комфортная для плеч амплитуда.",
+   "variants": [
+    {
+     "name": "Пуловер со штангой",
+     "note": "Хват на гриф, больше нагрузки на широчайшие."
+    },
+    {
+     "name": "Пуловер в блоке стоя",
+     "note": "Тросовый вариант, больше акцент на спину."
+    },
+    {
+     "name": "Пуловер поперёк скамьи",
+     "note": "Больше растяжения грудной клетки, нужен хороший контроль таза."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Пуловер — это упражнение на грудь или на спину?",
+     "a": "На оба отдела. Прямые руки и акцент на сведение больше включают грудь, а мысленное «прижимание» плеч к корпусу — широчайшие."
+    },
+    {
+     "q": "Расширяет ли пуловер грудную клетку?",
+     "a": "У взрослых нет надёжных доказательств, что кости грудной клетки становятся шире. Упражнение развивает мышцы и подвижность."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Gantel bilan pulover",
+   "title": "Yotib gantel bilan pulover: texnika, mushaklar va xatolar",
+   "desc": "Skameykada yotib gantel bilan pulover: gantelni qanday ushlash, qoʻllarni bosh ortiga qancha tushirish, ishlovchi mushaklar va yelkaga xavfli xatolar.",
+   "intro": "Gantel bilan pulover — qoʻllar bosh ortidan koʻkrakka yoy chizadigan mashq. U koʻkrak va orqaning keng mushaklarini yuklaydi, koʻkrak qafasini choʻzadi. Koʻpincha koʻkrak yoki orqa mashgʻuloti oxiriga qoʻyiladi.",
+   "main": [
+    "Katta koʻkrak mushagi",
+    "Orqaning keng mushaklari"
+   ],
+   "extra": [
+    "Triseps (uzun boshi)",
+    "Tishli mushaklar"
+   ],
+   "steps": [
+    "Skameykaga boʻylama yoki koʻndalang, kuraklar bilan tayanib yoting. Oyoqlar polda.",
+    "Bitta gantelni ikki qoʻl bilan yuqori diskidan ushlang, kaftlar «romb» hosil qiladi.",
+    "Gantelni koʻkrak ustiga chiqaring, qoʻllar tirsakda biroz bukilgan.",
+    "Nafas olib, koʻkrak va yonlarda choʻzilish sezilguncha gantelni yoy boʻylab bosh ortiga sekin tushiring.",
+    "Nafas chiqarib, qoʻllarni koʻproq bukmasdan, gantelni shu yoy boʻylab koʻkrak ustiga qaytaring.",
+    "Chanoq va belni kuchli egmasdan barqaror tuting."
+   ],
+   "mistakes": [
+    "Bosh ortiga juda chuqur tushirish — yelka boʻgʻimlari ortiqcha yuklanadi.",
+    "Qoʻllarni tirsakda bukib-yozish — koʻkrak oʻrniga triseps ishlaydi.",
+    "Belda kuchli egilish — orqaga yuk.",
+    "Ishonchsiz ushlash — gantel yuz ustida sirpanib ketishi mumkin."
+   ],
+   "tips": [
+    "Yengil ganteldan boshlang va har setdan oldin ushlashni tekshiring.",
+    "Faqat yelkalar ogʻrimaydigan chuqurlikkacha tushiring.",
+    "Yelkada muammo boʻlsa, puloverni krossover bilan almashtirgan maʼqul.",
+    "Sekin ishlang, bu mashq katta vazn haqida emas."
+   ],
+   "sets": "3 set, har birida 10–12 takror",
+   "women": "Qizlarga 3–6 kg gantel yetarli. Asosiysi — nazorat va yelka uchun qulay amplituda.",
+   "variants": [
+    {
+     "name": "Shtanga bilan pulover",
+     "note": "Grifdan ushlash, orqaning keng mushaklariga koʻproq yuk."
+    },
+    {
+     "name": "Tik turib blokda pulover",
+     "note": "Trosli variant, orqaga koʻproq urgʻu."
+    },
+    {
+     "name": "Skameykaga koʻndalang pulover",
+     "note": "Koʻkrak qafasi koʻproq choʻziladi, chanoqni yaxshi nazorat qilish kerak."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Pulover koʻkrak yoki orqa uchun mashqmi?",
+     "a": "Ikkalasi uchun ham. Toʻgʻri qoʻllar va birlashtirishga urgʻu koʻproq koʻkrakni, yelkalarni tanaga «bosish» hissi esa keng mushaklarni ishlatadi."
+    },
+    {
+     "q": "Pulover koʻkrak qafasini kengaytiradimi?",
+     "a": "Kattalarda koʻkrak qafasi suyaklari kengayishi haqida ishonchli dalil yoʻq. Mashq mushaklar va harakatchanlikni rivojlantiradi."
+    }
+   ]
+  },
+  "similar": [
+   "razvedenie-ganteley-lezha",
+   "zhim-ganteley-lezha",
+   "svedenie-ruk-v-krossovere"
+  ]
+ },
+ {
+  "slug": "otzhimaniya-s-nogami-na-vozvyshenii",
+  "group": "grud",
+  "equipment": "ves-tela",
+  "level": 2,
+  "home": true,
+  "ru": {
+   "name": "Отжимания с ногами на возвышении",
+   "title": "Отжимания с ногами на возвышении: техника на верх груди",
+   "desc": "Отжимания с ногами на скамье или диване: на какую высоту ставить ноги, как держать корпус, какие ошибки нагружают поясницу и как прогрессировать дома.",
+   "intro": "Отжимания с ногами на возвышении — усложнённая версия обычных отжиманий. Чем выше ноги, тем больше веса приходится на руки и тем сильнее работают верх груди и плечи. Удобный способ прогрессировать дома без железа.",
+   "main": [
+    "Верхняя часть большой грудной мышцы"
+   ],
+   "extra": [
+    "Передняя дельта",
+    "Трицепс",
+    "Мышцы пресса"
+   ],
+   "steps": [
+    "Поставьте стопы на скамью, диван или ступеньку высотой 30–60 см.",
+    "Ладони на полу чуть шире плеч, тело — прямая линия от пяток до головы.",
+    "Напрягите пресс и ягодицы, чтобы поясница не провисала.",
+    "На вдохе опускайтесь, пока грудь почти не коснётся пола. Локти идут назад под углом около 45°.",
+    "На выдохе выжмите себя вверх, сохраняя прямую линию тела.",
+    "После подхода сначала опустите колени на пол, потом снимите ноги с опоры."
+   ],
+   "mistakes": [
+    "Провисание поясницы — нагрузка уходит в спину.",
+    "Таз поднят «домиком» — грудь работает меньше.",
+    "Слишком высокая опора сразу — упражнение превращается в жим на плечи и техника ломается.",
+    "Неустойчивая опора — ноги могут соскользнуть."
+   ],
+   "tips": [
+    "Начинайте с низкой опоры и поднимайте её постепенно.",
+    "Опора должна быть устойчивой и не скользить.",
+    "Делайте после обычных отжиманий, когда 15–20 повторений даются легко.",
+    "Чтобы усложнить дальше, замедлите опускание до 3–4 секунд."
+   ],
+   "sets": "3–4 подхода по 8–15 повторений",
+   "women": "Переходите к этому варианту, когда уверенно делаете 12–15 обычных отжиманий от пола. Начните с невысокой ступеньки.",
+   "variants": [
+    {
+     "name": "Отжимания от пола",
+     "note": "Базовый вариант, проще."
+    },
+    {
+     "name": "Отжимания с ногами на фитболе",
+     "note": "Нестабильная опора, больше работы пресса."
+    },
+    {
+     "name": "Жим гантелей на наклонной скамье",
+     "note": "Похожий акцент на верх груди, но с отягощением."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Какая часть груди работает при отжиманиях с ногами на возвышении?",
+     "a": "В основном верхняя часть груди и передние дельты. Чем выше ноги, тем больше работают плечи."
+    },
+    {
+     "q": "На какую высоту ставить ноги?",
+     "a": "Для начала 30–40 см — скамья или ступенька. Выше уровня плеч поднимать обычно не нужно."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Oyoqlarni balandlikka qoʻyib otjimaniya",
+   "title": "Oyoqlar balandlikda otjimaniya: koʻkrak tepasi uchun texnika",
+   "desc": "Oyoqlarni skameyka yoki divanga qoʻyib otjimaniya: oyoqlarni qanday balandlikka qoʻyish, gavdani tutish, belni yuklovchi xatolar va uyda rivojlanish.",
+   "intro": "Oyoqlarni balandlikka qoʻyib otjimaniya — oddiy otjimaniyaning qiyinlashtirilgan varianti. Oyoqlar qancha baland boʻlsa, qoʻllarga shuncha koʻp vazn tushadi va koʻkrak tepasi hamda yelkalar kuchliroq ishlaydi. Uyda temirsiz rivojlanishning qulay usuli.",
+   "main": [
+    "Katta koʻkrak mushagining yuqori qismi"
+   ],
+   "extra": [
+    "Oldingi delta",
+    "Triseps",
+    "Qorin mushaklari"
+   ],
+   "steps": [
+    "Oyoqlarni 30–60 sm balandlikdagi skameyka, divan yoki zinaga qoʻying.",
+    "Kaftlar polda yelkadan biroz kengroq, tana tovondan boshgacha toʻgʻri chiziq.",
+    "Bel osilmasligi uchun qorin va dumbani tarang qiling.",
+    "Nafas olib, koʻkrak polga deyarli tekkuncha tushing. Tirsaklar taxminan 45° burchakda orqaga ketadi.",
+    "Nafas chiqarib, tana chizigʻini saqlab, oʻzingizni yuqoriga itaring.",
+    "Setdan keyin avval tizzalarni polga tushiring, keyin oyoqlarni tayanchdan oling."
+   ],
+   "mistakes": [
+    "Belning osilishi — yuk orqaga oʻtadi.",
+    "Chanoq «uycha» qilib koʻtarilgan — koʻkrak kamroq ishlaydi.",
+    "Darhol juda baland tayanch — mashq yelka jimiga aylanadi va texnika buziladi.",
+    "Beqaror tayanch — oyoqlar sirpanib ketishi mumkin."
+   ],
+   "tips": [
+    "Past tayanchdan boshlang va uni asta-sekin koʻtaring.",
+    "Tayanch barqaror boʻlishi va sirpanmasligi kerak.",
+    "Oddiy otjimaniyada 15–20 takror oson boʻlganda qiling.",
+    "Yanada qiyinlashtirish uchun tushishni 3–4 soniyagacha sekinlashtiring."
+   ],
+   "sets": "3–4 set, har birida 8–15 takror",
+   "women": "Poldan 12–15 ta oddiy otjimaniyani ishonch bilan qila boshlaganingizda bu variantga oʻting. Past zinadan boshlang.",
+   "variants": [
+    {
+     "name": "Poldan otjimaniya",
+     "note": "Bazaviy variant, osonroq."
+    },
+    {
+     "name": "Oyoqlarni fitbolga qoʻyib otjimaniya",
+     "note": "Beqaror tayanch, qorin koʻproq ishlaydi."
+    },
+    {
+     "name": "Qiya skameykada gantel bilan jim",
+     "note": "Koʻkrak tepasiga oʻxshash urgʻu, lekin vazn bilan."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Oyoqlar balandlikda boʻlganda koʻkrakning qaysi qismi ishlaydi?",
+     "a": "Asosan koʻkrak tepasi va oldingi deltalar. Oyoqlar qancha baland boʻlsa, yelkalar shuncha koʻp ishlaydi."
+    },
+    {
+     "q": "Oyoqlarni qanday balandlikka qoʻyish kerak?",
+     "a": "Boshlash uchun 30–40 sm — skameyka yoki zina. Odatda yelka darajasidan yuqori koʻtarish shart emas."
+    }
+   ]
+  },
+  "similar": [
+   "otzhimaniya-ot-pola",
+   "zhim-ganteley-na-naklonnoy-skame",
+   "otzhimaniya-na-brusyah-na-grud"
+  ]
+ },
+ {
+  "slug": "zhim-svenda",
+  "group": "grud",
+  "equipment": "shtanga",
+  "level": 1,
+  "home": true,
+  "ru": {
+   "name": "Жим блина перед собой (жим Свенда)",
+   "title": "Жим Свенда (жим блина перед собой): техника и польза",
+   "desc": "Жим Свенда — жим блина от груди перед собой со сжатием ладоней: как выполнять, какие мышцы работают, частые ошибки и когда ставить его в тренировку груди.",
+   "intro": "Жим Свенда — изолирующее упражнение, в котором вы сжимаете блин ладонями и выжимаете его перед собой. Постоянное сжатие заставляет внутреннюю часть груди работать весь подход. Нужен только блин, поэтому упражнение легко сделать дома.",
+   "main": [
+    "Большая грудная мышца (внутренняя часть)"
+   ],
+   "extra": [
+    "Передняя дельта",
+    "Трицепс"
+   ],
+   "steps": [
+    "Встаньте прямо, стопы на ширине плеч, колени слегка мягкие.",
+    "Возьмите один или два небольших блина и сожмите их ладонями у середины груди, пальцы смотрят вперёд.",
+    "Сильно сдавите блины ладонями, будто хотите их сплющить.",
+    "На выдохе выжмите блины вперёд на уровне груди, не ослабляя сжатия.",
+    "Задержитесь на секунду в точке выпрямленных рук.",
+    "На вдохе медленно верните блины к груди, продолжая сжимать."
+   ],
+   "mistakes": [
+    "Ладони перестают давить на блин — грудь выключается из работы.",
+    "Блин уходит вверх, к уровню лица — нагрузка переходит на плечи.",
+    "Слишком тяжёлый блин — сложно удержать сжатие, плечи поднимаются.",
+    "Прогиб в пояснице и отклонение корпуса назад."
+   ],
+   "tips": [
+    "Начинайте с блина 5–10 кг, сжатие важнее веса.",
+    "Держите плечи опущенными.",
+    "Хорошо ставить в конце тренировки как «добивку» груди.",
+    "Можно делать сидя на скамье или лёжа, если стоя устаёт спина."
+   ],
+   "sets": "3 подхода по 12–15 повторений",
+   "women": "Подходит девушкам и новичкам: вес небольшой, техника простая. Можно делать дома с гантелью, сжимая её ладонями.",
+   "variants": [
+    {
+     "name": "Жим Свенда лёжа",
+     "note": "Выполняется на скамье, корпус не участвует."
+    },
+    {
+     "name": "Сжатие гантели перед собой",
+     "note": "Дома вместо блина — гантель, ладони давят на её диски."
+    },
+    {
+     "name": "Жим Свенда под углом вверх",
+     "note": "Выжимать по диагонали вверх — больше верха груди."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Работает ли жим Свенда на грудь?",
+     "a": "Да, это лёгкое изолирующее упражнение. Оно не заменит жимы, но хорошо дополняет их в конце тренировки."
+    },
+    {
+     "q": "Чем заменить блин дома?",
+     "a": "Гантелью, бутылкой с водой или мячом: главное — постоянно сдавливать предмет ладонями."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Diskni oldinga itarish (Svend jimi)",
+   "title": "Svend jimi (diskni oldinga itarish): texnika va foydasi",
+   "desc": "Svend jimi — kaftlar bilan siqilgan diskni koʻkrakdan oldinga itarish: bajarish texnikasi, ishlovchi mushaklar, xatolar va uni qachon qilish.",
+   "intro": "Svend jimi — izolyatsiya mashqi boʻlib, unda diskni kaftlar bilan siqib, oldingizga itarasiz. Doimiy siqish koʻkrakning ichki qismini butun set davomida ishlatadi. Faqat disk kerak, shuning uchun mashqni uyda qilish oson.",
+   "main": [
+    "Katta koʻkrak mushagi (ichki qismi)"
+   ],
+   "extra": [
+    "Oldingi delta",
+    "Triseps"
+   ],
+   "steps": [
+    "Toʻgʻri turing, oyoqlar yelka kengligida, tizzalar biroz yumshoq.",
+    "Bir yoki ikkita kichik diskni olib, kaftlar bilan koʻkrak oʻrtasida siqing, barmoqlar oldinga qaragan.",
+    "Disklarni xuddi yassilamoqchi boʻlgandek kaftlar bilan kuchli siqing.",
+    "Nafas chiqarib, siqishni boʻshashtirmasdan disklarni koʻkrak darajasida oldinga itaring.",
+    "Qoʻllar toʻgʻrilangan nuqtada bir soniya toʻxtang.",
+    "Nafas olib, siqishda davom etib, disklarni sekin koʻkrakka qaytaring."
+   ],
+   "mistakes": [
+    "Kaftlar diskni bosishni toʻxtatadi — koʻkrak ishdan chiqadi.",
+    "Disk yuqoriga, yuz darajasiga ketadi — yuk yelkalarga oʻtadi.",
+    "Juda ogʻir disk — siqishni ushlab turish qiyin, yelkalar koʻtariladi.",
+    "Belda egilish va gavdani orqaga tashlash."
+   ],
+   "tips": [
+    "5–10 kg diskdan boshlang, siqish vazndan muhimroq.",
+    "Yelkalarni pastda tuting.",
+    "Mashgʻulot oxirida koʻkrakni «tugatish» uchun qoʻyish yaxshi.",
+    "Tik turganda bel charchasa, skameykada oʻtirib yoki yotib qilish mumkin."
+   ],
+   "sets": "3 set, har birida 12–15 takror",
+   "women": "Qizlar va yangi boshlovchilarga mos: vazn kichik, texnika oddiy. Uyda gantelni kaftlar bilan siqib qilish mumkin.",
+   "variants": [
+    {
+     "name": "Yotib Svend jimi",
+     "note": "Skameykada bajariladi, gavda ishtirok etmaydi."
+    },
+    {
+     "name": "Gantelni oldinda siqib itarish",
+     "note": "Uyda disk oʻrniga gantel, kaftlar uning disklarini bosadi."
+    },
+    {
+     "name": "Yuqoriga burchak ostida Svend jimi",
+     "note": "Diagonal boʻylab yuqoriga itarish — koʻkrak tepasi koʻproq ishlaydi."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Svend jimi koʻkrakka ishlaydimi?",
+     "a": "Ha, bu yengil izolyatsiya mashqi. U jimlarni almashtirmaydi, lekin mashgʻulot oxirida ularni yaxshi toʻldiradi."
+    },
+    {
+     "q": "Uyda diskni nima bilan almashtirish mumkin?",
+     "a": "Gantel, suvli shisha yoki toʻp bilan: asosiysi — narsani doim kaftlar bilan siqib turish."
+    }
+   ]
+  },
+  "similar": [
+   "svedenie-v-krossovere-snizu-vverh",
+   "otzhimaniya-ot-pola",
+   "zhim-ganteley-na-naklonnoy-skame"
+  ]
+ },
+ {
+  "slug": "svedenie-v-krossovere-snizu-vverh",
+  "group": "grud",
+  "equipment": "blok",
+  "level": 1,
+  "home": false,
+  "ru": {
+   "name": "Сведение в кроссовере снизу вверх",
+   "title": "Сведение в кроссовере снизу вверх: техника на верх груди",
+   "desc": "Сведение рук в кроссовере снизу вверх для верха груди: как поставить блоки, траектория рук, ошибки, из-за которых работают плечи, и схема подходов.",
+   "intro": "Сведение в кроссовере снизу вверх — изолирующее упражнение на верхнюю часть груди. Руки движутся по дуге от нижних блоков вверх к уровню груди или подбородка. Хорошее дополнение к наклонному жиму.",
+   "main": [
+    "Верхняя часть большой грудной мышцы"
+   ],
+   "extra": [
+    "Передняя дельта",
+    "Бицепс (стабилизирует локоть)"
+   ],
+   "steps": [
+    "Установите блоки в нижнее положение, возьмите рукояти и встаньте в центр.",
+    "Сделайте небольшой шаг вперёд, корпус прямой, грудь раскрыта.",
+    "Руки опущены и слегка разведены, ладони смотрят вперёд, локти чуть согнуты.",
+    "На выдохе по дуге поднимите и сведите руки перед собой до уровня верха груди.",
+    "Задержитесь на секунду и сожмите грудь.",
+    "На вдохе медленно опустите руки по той же дуге."
+   ],
+   "mistakes": [
+    "Руки поднимаются выше подбородка — работают в основном передние дельты.",
+    "Сгибание локтей — движение превращается в подъём на бицепс.",
+    "Отклонение корпуса назад ради большого веса.",
+    "Плечи поднимаются к ушам."
+   ],
+   "tips": [
+    "Берите лёгкий вес, верх груди лучше отвечает на контроль.",
+    "Представьте, что сводите не руки, а грудь.",
+    "Держите локти «замороженными» в слегка согнутом положении.",
+    "Можно делать по одной руке, чтобы лучше почувствовать мышцу."
+   ],
+   "sets": "3 подхода по 12–15 повторений",
+   "women": "Девушкам подходит для подтянутого верха груди и зоны декольте. Начните с минимального веса.",
+   "variants": [
+    {
+     "name": "Сведение рук в кроссовере сверху вниз",
+     "note": "Акцент на низ и середину груди."
+    },
+    {
+     "name": "Разведение гантелей на наклонной скамье",
+     "note": "Похожий акцент на верх груди, со свободным весом."
+    },
+    {
+     "name": "Сведение снизу вверх одной рукой",
+     "note": "Проще контролировать траекторию."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Какое упражнение в кроссовере лучше для верха груди?",
+     "a": "Сведение снизу вверх: руки идут по дуге от нижних блоков вверх, как раз по ходу волокон верха груди."
+    },
+    {
+     "q": "До какой высоты поднимать руки?",
+     "a": "Примерно до уровня верха груди или подбородка. Выше начинают перехватывать работу плечи."
+    }
+   ]
+  },
+  "uz": {
+   "name": "Krossoverda pastdan yuqoriga birlashtirish",
+   "title": "Krossoverda pastdan yuqoriga: koʻkrak tepasi uchun texnika",
+   "desc": "Koʻkrak tepasi uchun krossoverda qoʻllarni pastdan yuqoriga birlashtirish: bloklarni qoʻyish, qoʻllar yoʻli, yelkalar ishlab ketadigan xatolar va setlar.",
+   "intro": "Krossoverda pastdan yuqoriga birlashtirish — koʻkrakning yuqori qismi uchun izolyatsiya mashqi. Qoʻllar pastki bloklardan koʻkrak yoki iyak darajasigacha yoy boʻylab harakatlanadi. Qiya jimga yaxshi qoʻshimcha.",
+   "main": [
+    "Katta koʻkrak mushagining yuqori qismi"
+   ],
+   "extra": [
+    "Oldingi delta",
+    "Biseps (tirsakni ushlab turadi)"
+   ],
+   "steps": [
+    "Bloklarni pastki holatga qoʻying, dastaklarni oling va markazga turing.",
+    "Biroz oldinga qadam tashlang, gavda toʻgʻri, koʻkrak ochiq.",
+    "Qoʻllar pastda va biroz yoyilgan, kaftlar oldinga qaragan, tirsaklar biroz bukilgan.",
+    "Nafas chiqarib, qoʻllarni yoy boʻylab koʻtarib, oldingizda koʻkrak tepasi darajasida birlashtiring.",
+    "Bir soniya toʻxtab, koʻkrakni qising.",
+    "Nafas olib, qoʻllarni shu yoy boʻylab sekin tushiring."
+   ],
+   "mistakes": [
+    "Qoʻllar iyakdan yuqori koʻtariladi — asosan oldingi deltalar ishlaydi.",
+    "Tirsaklarni bukish — harakat bisepsga koʻtarishga aylanadi.",
+    "Katta vazn uchun gavdani orqaga tashlash.",
+    "Yelkalar quloqqa koʻtariladi."
+   ],
+   "tips": [
+    "Yengil vazn oling, koʻkrak tepasi nazoratga yaxshiroq javob beradi.",
+    "Qoʻllarni emas, koʻkrakni birlashtirayotganingizni tasavvur qiling.",
+    "Tirsaklarni biroz bukilgan holatda «qotirib» tuting.",
+    "Mushakni yaxshiroq his qilish uchun bitta qoʻl bilan qilish mumkin."
+   ],
+   "sets": "3 set, har birida 12–15 takror",
+   "women": "Qizlarga koʻkrak tepasi va dekolte zonasini tortib turish uchun mos. Eng kichik vazndan boshlang.",
+   "variants": [
+    {
+     "name": "Krossoverda yuqoridan pastga birlashtirish",
+     "note": "Koʻkrakning pasti va oʻrtasiga urgʻu."
+    },
+    {
+     "name": "Qiya skameykada gantellarni yoyish",
+     "note": "Koʻkrak tepasiga oʻxshash urgʻu, erkin vazn bilan."
+    },
+    {
+     "name": "Bir qoʻl bilan pastdan yuqoriga birlashtirish",
+     "note": "Yoʻlni nazorat qilish osonroq."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Koʻkrak tepasi uchun krossoverda qaysi mashq yaxshi?",
+     "a": "Pastdan yuqoriga birlashtirish: qoʻllar pastki bloklardan yuqoriga, aynan koʻkrak tepasi tolalari yoʻnalishida yoy chizadi."
+    },
+    {
+     "q": "Qoʻllarni qaysi balandlikkacha koʻtarish kerak?",
+     "a": "Taxminan koʻkrak tepasi yoki iyak darajasigacha. Undan yuqorida ishni yelkalar oʻziga oladi."
+    }
+   ]
+  },
+  "similar": [
+   "svedenie-ruk-v-krossovere",
+   "zhim-ganteley-na-naklonnoy-skame",
+   "zhim-svenda"
+  ]
+ }
+]

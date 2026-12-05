@@ -1,0 +1,248 @@
+/** Калькуляторы Formada: описание полей и тексты на двух языках. Формулы — в [calc].astro (общий скрипт по kind). */
+import type { Lang } from './i18n';
+
+type Field =
+  | { id: string; kind: 'num'; min: number; max: number; value: number; step?: number; label: Record<Lang, string> }
+  | { id: string; kind: 'sel'; value: string; label: Record<Lang, string>; options: { v: string; t: Record<Lang, string> }[] };
+
+export interface Calc {
+  slug: string;
+  icon: string;
+  fields: Field[];
+  /** подписи трёх карточек результата */
+  out: Record<Lang, [string, string, string]>;
+  ru: { name: string; title: string; desc: string; h1: string; lead: string; how: string; howText: string; faq: { q: string; a: string }[] };
+  uz: { name: string; title: string; desc: string; h1: string; lead: string; how: string; howText: string; faq: { q: string; a: string }[] };
+  cta: Record<Lang, string>;
+}
+
+const sex: Field = { id: 'sex', kind: 'sel', value: 'w', label: { ru: 'Пол', uz: 'Jinsi' }, options: [{ v: 'w', t: { ru: 'Женщина', uz: 'Ayol' } }, { v: 'm', t: { ru: 'Мужчина', uz: 'Erkak' } }] };
+const height: Field = { id: 'height', kind: 'num', min: 120, max: 230, value: 165, label: { ru: 'Рост, см', uz: 'Boʻy, sm' } };
+const weight: Field = { id: 'weight', kind: 'num', min: 35, max: 250, value: 70, step: 0.1, label: { ru: 'Вес, кг', uz: 'Vazn, kg' } };
+const goal: Field = {
+  id: 'goal', kind: 'sel', value: 'lose', label: { ru: 'Цель', uz: 'Maqsad' },
+  options: [
+    { v: 'lose', t: { ru: 'Похудеть', uz: 'Ozish' } },
+    { v: 'keep', t: { ru: 'Держать вес', uz: 'Vaznni saqlash' } },
+    { v: 'gain', t: { ru: 'Набрать мышцы', uz: 'Mushak yigʻish' } },
+  ],
+};
+
+export const CALCS: Calc[] = [
+  {
+    slug: 'imt', icon: 'scale',
+    fields: [sex, height, weight],
+    out: { ru: ['Ваш ИМТ', 'Что это значит', 'Нормальный вес'], uz: ['Sizning TVI', 'Bu nimani anglatadi', 'Meʼyoriy vazn'] },
+    ru: {
+      name: 'Калькулятор ИМТ',
+      title: 'Калькулятор ИМТ онлайн: индекс массы тела и норма веса',
+      desc: 'Посчитайте индекс массы тела по росту и весу. Покажем, в норме ли ваш вес, и какой вес считается нормальным для вашего роста.',
+      h1: 'Калькулятор ИМТ: индекс массы тела',
+      lead: 'Введите рост и вес. Калькулятор покажет индекс массы тела, что он значит и в каком диапазоне вес считается нормальным для вашего роста.',
+      how: 'Как считается ИМТ',
+      howText: 'ИМТ — это вес в килограммах, делённый на рост в метрах в квадрате. Например, 70 кг при росте 165 см: 70 ÷ (1,65 × 1,65) = 25,7. По шкале ВОЗ: меньше 18,5 — недостаток веса, 18,5–24,9 — норма, 25–29,9 — лишний вес, 30 и больше — ожирение. ИМТ не видит мышцы: у спортсмена с большой мышечной массой он бывает завышен. Для точной картины посмотрите ещё процент жира.',
+      faq: [
+        { q: 'Какой ИМТ считается нормальным?', a: 'По шкале ВОЗ норма — от 18,5 до 24,9 для взрослых мужчин и женщин.' },
+        { q: 'Подходит ли ИМТ спортсменам?', a: 'Не всегда. ИМТ не отличает мышцы от жира, поэтому у людей с большой мышечной массой он показывает лишний вес, которого нет. Таким людям лучше смотреть процент жира.' },
+        { q: 'Можно ли считать ИМТ детям?', a: 'Нет, для детей и подростков используют отдельные таблицы по возрасту. Этот калькулятор — для взрослых.' },
+      ],
+    },
+    uz: {
+      name: 'TVI kalkulyatori',
+      title: 'TVI kalkulyatori onlayn: tana vazni indeksi va meʼyoriy vazn',
+      desc: 'Boʻy va vazn boʻyicha tana vazni indeksini hisoblang. Vazningiz meʼyordami va boʻyingiz uchun qanday vazn meʼyoriy ekanini koʻrsatamiz.',
+      h1: 'TVI kalkulyatori: tana vazni indeksi',
+      lead: 'Boʻy va vazningizni kiriting. Kalkulyator tana vazni indeksini, uning maʼnosini va boʻyingiz uchun meʼyoriy vazn oraligʻini koʻrsatadi.',
+      how: 'TVI qanday hisoblanadi',
+      howText: 'TVI — kilogrammdagi vaznni metrdagi boʻyning kvadratiga boʻlish. Masalan, 165 sm boʻyda 70 kg: 70 ÷ (1,65 × 1,65) = 25,7. JSST shkalasi boʻyicha: 18,5 dan kam — vazn yetishmasligi, 18,5–24,9 — meʼyor, 25–29,9 — ortiqcha vazn, 30 va undan yuqori — semizlik. TVI mushaklarni koʻrmaydi: mushagi koʻp sportchida u yuqori chiqishi mumkin. Aniqroq bilish uchun yogʻ foizini ham koʻring.',
+      faq: [
+        { q: 'Qanday TVI meʼyoriy hisoblanadi?', a: 'JSST shkalasi boʻyicha kattalar uchun meʼyor 18,5 dan 24,9 gacha.' },
+        { q: 'TVI sportchilarga toʻgʻri keladimi?', a: 'Har doim emas. TVI mushakni yogʻdan ajratmaydi, shuning uchun mushagi koʻp odamlarda yoʻq ortiqcha vaznni koʻrsatadi. Ularga yogʻ foizini koʻrish yaxshiroq.' },
+        { q: 'Bolalar uchun TVI hisoblasa boʻladimi?', a: 'Yoʻq, bolalar va oʻsmirlar uchun yoshga qarab alohida jadvallar ishlatiladi. Bu kalkulyator kattalar uchun.' },
+      ],
+    },
+    cta: { ru: 'Хотите прийти к норме? Тренер Formada посчитает калории и будет вести вас каждый день', uz: 'Meʼyorga kelmoqchimisiz? Formada murabbiyi kaloriyani hisoblaydi va har kuni yoʻl koʻrsatadi' },
+  },
+  {
+    slug: 'bzhu', icon: 'chart-pie',
+    fields: [weight, { id: 'kcal', kind: 'num', min: 1000, max: 5000, value: 1800, step: 10, label: { ru: 'Калорий в день', uz: 'Kuniga kaloriya' } }, goal],
+    out: { ru: ['Белки', 'Жиры', 'Углеводы'], uz: ['Oqsil', 'Yogʻ', 'Uglevod'] },
+    ru: {
+      name: 'Калькулятор БЖУ',
+      title: 'Калькулятор БЖУ онлайн: белки, жиры и углеводы в день',
+      desc: 'Посчитайте, сколько белков, жиров и углеводов есть в день для похудения, поддержания веса или набора мышц. Граммы и калории.',
+      h1: 'Калькулятор БЖУ: сколько белков, жиров и углеводов в день',
+      lead: 'Введите вес, свою норму калорий и цель. Калькулятор разложит калории на белки, жиры и углеводы в граммах. Норму калорий можно узнать в соседнем калькуляторе.',
+      how: 'Как считаем',
+      howText: 'Белок — от веса тела: 1,8 г на кг при похудении и наборе мышц, 1,6 г при поддержании. Жиры — 25% калорий, но не меньше 0,8 г на кг: ниже опускаться вредно для гормонов. Углеводы — всё, что осталось. В 1 г белка и углеводов 4 ккал, в 1 г жира — 9 ккал.',
+      faq: [
+        { q: 'Какое БЖУ нужно для похудения?', a: 'Главное при похудении — дефицит калорий и достаточно белка: около 1,6–2 г на килограмм веса. Жиров — не меньше 0,8 г на кг, остальное углеводы.' },
+        { q: 'Сколько белка в день нужно девушке?', a: 'При тренировках — примерно 1,6–1,8 г на килограмм веса. Девушке весом 60 кг это около 100 г белка в день.' },
+        { q: 'Можно ли убрать углеводы совсем?', a: 'Не нужно. Углеводы дают энергию для тренировок. Худеют от общего дефицита калорий, а не от отказа от углеводов.' },
+      ],
+    },
+    uz: {
+      name: 'OYU kalkulyatori',
+      title: 'OYU kalkulyatori onlayn: kunlik oqsil, yogʻ va uglevod',
+      desc: 'Ozish, vaznni saqlash yoki mushak yigʻish uchun kuniga qancha oqsil, yogʻ va uglevod yeyish kerakligini hisoblang. Gramm va kaloriya.',
+      h1: 'OYU kalkulyatori: kuniga qancha oqsil, yogʻ va uglevod',
+      lead: 'Vazningiz, kaloriya meʼyoringiz va maqsadingizni kiriting. Kalkulyator kaloriyalarni grammdagi oqsil, yogʻ va uglevodga taqsimlaydi. Kaloriya meʼyorini yonidagi kalkulyatorda bilib olasiz.',
+      how: 'Qanday hisoblaymiz',
+      howText: 'Oqsil — tana vaznidan: ozish va mushak yigʻishda har kg ga 1,8 g, saqlashda 1,6 g. Yogʻ — kaloriyaning 25%, lekin har kg ga 0,8 g dan kam emas: undan pastga tushish gormonlar uchun zararli. Uglevod — qolgan hammasi. 1 g oqsil va uglevodda 4 kkal, 1 g yogʻda 9 kkal.',
+      faq: [
+        { q: 'Ozish uchun qanday OYU kerak?', a: 'Ozishda asosiysi — kaloriya kamomadi va yetarli oqsil: har kilogramm vaznga taxminan 1,6–2 g. Yogʻ — har kg ga kamida 0,8 g, qolgani uglevod.' },
+        { q: 'Qizga kuniga qancha oqsil kerak?', a: 'Mashgʻulot qilsa — har kilogramm vaznga taxminan 1,6–1,8 g. 60 kg vazndagi qizga bu kuniga 100 g ga yaqin oqsil.' },
+        { q: 'Uglevodni butunlay olib tashlasa boʻladimi?', a: 'Kerak emas. Uglevod mashgʻulot uchun energiya beradi. Umumiy kaloriya kamomadidan ozishadi, uglevoddan voz kechishdan emas.' },
+      ],
+    },
+    cta: { ru: 'Тренер Formada соберёт меню под ваши граммы из еды, которая есть в Korzinka', uz: 'Formada murabbiyi grammlaringizga mos menyuni Korzinkadagi mahsulotlardan tuzadi' },
+  },
+  {
+    slug: 'protsent-zhira', icon: 'ruler',
+    fields: [sex, height,
+      { id: 'neck', kind: 'num', min: 25, max: 60, value: 33, step: 0.5, label: { ru: 'Шея, см', uz: 'Boʻyin, sm' } },
+      { id: 'waist', kind: 'num', min: 50, max: 180, value: 78, step: 0.5, label: { ru: 'Талия, см', uz: 'Bel, sm' } },
+      { id: 'hip', kind: 'num', min: 60, max: 180, value: 100, step: 0.5, label: { ru: 'Бёдра, см (для женщин)', uz: 'Son, sm (ayollar uchun)' } }],
+    out: { ru: ['Процент жира', 'Что это значит', 'Норма для вас'], uz: ['Yogʻ foizi', 'Bu nimani anglatadi', 'Siz uchun meʼyor'] },
+    ru: {
+      name: 'Калькулятор процента жира',
+      title: 'Калькулятор процента жира в организме по замерам тела',
+      desc: 'Узнайте процент жира в теле по обхвату шеи, талии и бёдер. Формула ВМС США, нормы для мужчин и женщин.',
+      h1: 'Калькулятор процента жира в организме',
+      lead: 'Нужна сантиметровая лента. Замерьте шею под кадыком, талию на уровне пупка, а женщинам ещё бёдра по самой широкой части. Калькулятор оценит процент жира в теле.',
+      how: 'Как считаем',
+      howText: 'Используем формулу ВМС США: она оценивает жир по росту и обхватам. Точность — плюс-минус 3–4%, этого хватает, чтобы следить за изменениями. Замеряйте утром, натощак, лента ровно, без натяжения. Ориентиры: у мужчин 10–20% — подтянутая форма, больше 25% — лишний жир; у женщин 18–28% — норма, больше 32% — лишний жир.',
+      faq: [
+        { q: 'Какой процент жира нормальный для женщины?', a: 'Для взрослой женщины примерно 18–28%. Опускаться ниже 15% надолго не стоит: это сказывается на здоровье.' },
+        { q: 'Какой процент жира нужен, чтобы был виден пресс?', a: 'Обычно около 10–12% у мужчин и 17–20% у женщин. У всех по-разному, это зависит и от генетики.' },
+        { q: 'Насколько точен этот способ?', a: 'Ошибка — около 3–4%. Для точной цифры нужна DEXA или биоимпеданс в клинике, но следить за прогрессом по замерам вполне можно.' },
+      ],
+    },
+    uz: {
+      name: 'Yogʻ foizi kalkulyatori',
+      title: 'Tanadagi yogʻ foizi kalkulyatori — oʻlchamlar boʻyicha',
+      desc: 'Boʻyin, bel va son aylanasi boʻyicha tanadagi yogʻ foizini bilib oling. AQSH Harbiy-dengiz kuchlari formulasi, erkak va ayollar uchun meʼyorlar.',
+      h1: 'Tanadagi yogʻ foizi kalkulyatori',
+      lead: 'Santimetr lenta kerak. Boʻyinni kekirdak ostidan, belni kindik balandligida, ayollar esa sonni eng keng joyidan oʻlchang. Kalkulyator tanadagi yogʻ foizini baholaydi.',
+      how: 'Qanday hisoblaymiz',
+      howText: 'AQSH Harbiy-dengiz kuchlari formulasidan foydalanamiz: u yogʻni boʻy va aylanalar boʻyicha baholaydi. Aniqligi — plyus-minus 3–4%, oʻzgarishlarni kuzatish uchun yetarli. Ertalab, nahorga oʻlchang, lenta tekis, tortmasdan. Moʻljallar: erkaklarda 10–20% — tarang shakl, 25% dan yuqori — ortiqcha yogʻ; ayollarda 18–28% — meʼyor, 32% dan yuqori — ortiqcha yogʻ.',
+      faq: [
+        { q: 'Ayol uchun qanday yogʻ foizi meʼyoriy?', a: 'Katta yoshli ayol uchun taxminan 18–28%. Uzoq vaqt 15% dan pastga tushish kerak emas: bu sogʻliqqa taʼsir qiladi.' },
+        { q: 'Press koʻrinishi uchun qancha yogʻ foizi kerak?', a: 'Odatda erkaklarda 10–12% va ayollarda 17–20% atrofida. Hammada har xil, bu genetikaga ham bogʻliq.' },
+        { q: 'Bu usul qanchalik aniq?', a: 'Xato — taxminan 3–4%. Aniq raqam uchun klinikada DEXA yoki bioimpedans kerak, lekin oʻlchamlar boʻyicha natijani kuzatish mumkin.' },
+      ],
+    },
+    cta: { ru: 'Тренер Formada запомнит ваши замеры и покажет, как уходит жир неделя за неделей', uz: 'Formada murabbiyi oʻlchamlaringizni eslab qoladi va yogʻ hafta sayin qanday ketayotganini koʻrsatadi' },
+  },
+  {
+    slug: 'zhim', icon: 'barbell',
+    fields: [
+      { id: 'lift', kind: 'num', min: 5, max: 400, value: 60, step: 2.5, label: { ru: 'Вес на штанге, кг', uz: 'Shtangadagi vazn, kg' } },
+      { id: 'reps', kind: 'num', min: 1, max: 12, value: 8, label: { ru: 'Сколько раз подняли', uz: 'Necha marta koʻtardingiz' } },
+    ],
+    out: { ru: ['Ваш максимум', 'На 5 повторений', 'На 10 повторений'], uz: ['Sizning maksimumingiz', '5 takror uchun', '10 takror uchun'] },
+    ru: {
+      name: 'Калькулятор максимума в жиме',
+      title: 'Калькулятор жима лёжа: разовый максимум по повторениям',
+      desc: 'Посчитайте свой максимум в жиме лёжа, приседе или становой по весу и числу повторений. Без риска пробовать предельный вес.',
+      h1: 'Калькулятор максимума в жиме лёжа, приседе и становой',
+      lead: 'Не нужно рисковать и пробовать предельный вес. Введите вес, с которым сделали подход, и сколько раз подняли. Калькулятор оценит ваш разовый максимум и подскажет рабочие веса.',
+      how: 'Как считаем',
+      howText: 'Используем формулу Эпли: максимум = вес × (1 + повторения ÷ 30). Точнее всего она работает на 3–8 повторениях. Если сделали больше 10, оценка становится грубой. Рабочие веса: на 5 повторений — около 87% максимума, на 10 — около 75%.',
+      faq: [
+        { q: 'Как узнать свой максимум в жиме без риска?', a: 'Сделайте подход на 5–8 повторений до отказа с хорошей техникой и введите вес и повторения в калькулятор. Это безопаснее, чем пробовать предельный вес.' },
+        { q: 'Подходит ли калькулятор для приседа и становой?', a: 'Да, формула одна для базовых упражнений со штангой. Для упражнений на тренажёрах и с гантелями оценка будет грубее.' },
+        { q: 'Какой вес брать для набора мышц?', a: 'Обычно 65–80% от максимума на 8–12 повторений. Последние 1–2 повторения должны даваться тяжело.' },
+      ],
+    },
+    uz: {
+      name: 'Jim maksimumi kalkulyatori',
+      title: 'Yotib jim kalkulyatori: takrorlar boʻyicha bir martalik maksimum',
+      desc: 'Takrorlar soni va vazn boʻyicha yotib jim, oʻtirib-turish yoki stanovoy tortishdagi maksimumingizni hisoblang. Eng ogʻir vaznni sinab koʻrmasdan.',
+      h1: 'Yotib jim, oʻtirib-turish va stanovoy uchun maksimum kalkulyatori',
+      lead: 'Eng ogʻir vaznni sinab, xavf qilish shart emas. Yondashuv qilgan vazningizni va necha marta koʻtarganingizni kiriting. Kalkulyator bir martalik maksimumingizni baholaydi va ishchi vaznlarni aytadi.',
+      how: 'Qanday hisoblaymiz',
+      howText: 'Epli formulasidan foydalanamiz: maksimum = vazn × (1 + takrorlar ÷ 30). U 3–8 takrorda eng aniq ishlaydi. 10 dan koʻp qilgan boʻlsangiz, baho taxminiy boʻladi. Ishchi vaznlar: 5 takror uchun — maksimumning taxminan 87%, 10 takror uchun — taxminan 75%.',
+      faq: [
+        { q: 'Jimdagi maksimumni xavfsiz qanday bilish mumkin?', a: 'Toʻgʻri texnika bilan 5–8 takrorli yondashuvni oxirigacha bajaring va vazn bilan takrorlarni kalkulyatorga kiriting. Bu eng ogʻir vaznni sinashdan xavfsizroq.' },
+        { q: 'Kalkulyator oʻtirib-turish va stanovoy uchun ham mosmi?', a: 'Ha, shtangali asosiy mashqlar uchun formula bitta. Trenajyor va gantelli mashqlar uchun baho taxminiyroq boʻladi.' },
+        { q: 'Mushak yigʻish uchun qanday vazn olish kerak?', a: 'Odatda maksimumning 65–80% i, 8–12 takror. Oxirgi 1–2 takror qiyin boʻlishi kerak.' },
+      ],
+    },
+    cta: { ru: 'Тренер Formada запомнит ваши веса и подскажет, когда добавлять на штангу', uz: 'Formada murabbiyi vaznlaringizni eslab qoladi va shtangaga qachon qoʻshishni aytadi' },
+  },
+  {
+    slug: 'voda', icon: 'droplet',
+    fields: [weight, { id: 'train', kind: 'num', min: 0, max: 4, value: 1, step: 0.5, label: { ru: 'Тренировка в день, часов', uz: 'Kunlik mashgʻulot, soat' } },
+      { id: 'heat', kind: 'sel', value: '0', label: { ru: 'Погода', uz: 'Ob-havo' }, options: [{ v: '0', t: { ru: 'Обычная', uz: 'Oddiy' } }, { v: '1', t: { ru: 'Жара (лето в Ташкенте)', uz: 'Issiq (Toshkent yozi)' } }] }],
+    out: { ru: ['Воды в день', 'Стаканов по 250 мл', 'Из них на тренировку'], uz: ['Kuniga suv', '250 ml li stakan', 'Shundan mashgʻulotga'] },
+    ru: {
+      name: 'Калькулятор нормы воды',
+      title: 'Сколько воды пить в день: калькулятор нормы по весу',
+      desc: 'Посчитайте свою норму воды в день по весу, тренировкам и жаре. Литры и стаканы — в одном калькуляторе.',
+      h1: 'Сколько воды пить в день: калькулятор',
+      lead: 'Введите вес и сколько времени тренируетесь. Калькулятор покажет, сколько воды пить в обычный день и в жару.',
+      how: 'Как считаем',
+      howText: 'База — 30 мл на килограмм веса. За каждый час тренировки добавляем 0,5 л, в жару — ещё 0,5 л. Чай, суп и фрукты тоже дают воду, так что пить строго литрами не обязательно. Простой ориентир: светлая моча и нет жажды.',
+      faq: [
+        { q: 'Сколько воды пить, чтобы похудеть?', a: 'Вода сама жир не сжигает, но помогает меньше путать жажду с голодом. Пейте свою норму и стакан воды перед едой.' },
+        { q: 'Чай и кофе считаются за воду?', a: 'Частично да. Чай и кофе тоже дают жидкость, но основную норму лучше пить обычной водой.' },
+        { q: 'Можно ли выпить слишком много воды?', a: 'Да, если за короткое время выпить очень много. Пейте равномерно в течение дня, а не литрами сразу.' },
+      ],
+    },
+    uz: {
+      name: 'Suv meʼyori kalkulyatori',
+      title: 'Kuniga qancha suv ichish kerak: vazn boʻyicha kalkulyator',
+      desc: 'Vazn, mashgʻulot va issiqqa qarab kunlik suv meʼyoringizni hisoblang. Litr va stakanlar — bitta kalkulyatorda.',
+      h1: 'Kuniga qancha suv ichish kerak: kalkulyator',
+      lead: 'Vazningizni va qancha vaqt mashq qilishingizni kiriting. Kalkulyator oddiy kunda va issiqda qancha suv ichish kerakligini koʻrsatadi.',
+      how: 'Qanday hisoblaymiz',
+      howText: 'Asos — har kilogramm vaznga 30 ml. Har bir soat mashgʻulot uchun 0,5 l, issiqda yana 0,5 l qoʻshamiz. Choy, shoʻrva va mevalar ham suv beradi, shuning uchun qatʼiy litrlab ichish shart emas. Oddiy moʻljal: siydik och rangda va chanqoq yoʻq.',
+      faq: [
+        { q: 'Ozish uchun qancha suv ichish kerak?', a: 'Suv oʻzi yogʻni yoqmaydi, lekin chanqoqni ochlik bilan adashtirmaslikka yordam beradi. Meʼyoringizni iching va ovqatdan oldin bir stakan suv iching.' },
+        { q: 'Choy va qahva suv hisoblanadimi?', a: 'Qisman ha. Choy va qahva ham suyuqlik beradi, lekin asosiy meʼyorni oddiy suv bilan ichgan maʼqul.' },
+        { q: 'Juda koʻp suv ichib qoʻyish mumkinmi?', a: 'Ha, qisqa vaqtda juda koʻp ichilsa. Kun davomida bir tekis iching, birdaniga litrlab emas.' },
+      ],
+    },
+    cta: { ru: 'Тренер Formada напомнит выпить воды и проследит за питанием', uz: 'Formada murabbiyi suv ichishni eslatadi va ovqatlanishni kuzatadi' },
+  },
+  {
+    slug: 'belok', icon: 'egg',
+    fields: [weight, goal, { id: 'act', kind: 'sel', value: '1', label: { ru: 'Тренировки', uz: 'Mashgʻulotlar' }, options: [
+      { v: '0', t: { ru: 'Не тренируюсь', uz: 'Mashq qilmayman' } },
+      { v: '1', t: { ru: '2–3 раза в неделю', uz: 'Haftasiga 2–3 marta' } },
+      { v: '2', t: { ru: '4 и больше раз в неделю', uz: 'Haftasiga 4 va undan koʻp' } }] }],
+    out: { ru: ['Белка в день', 'Это примерно', 'На один приём пищи'], uz: ['Kuniga oqsil', 'Bu taxminan', 'Bir ovqatlanishga'] },
+    ru: {
+      name: 'Калькулятор белка',
+      title: 'Сколько белка нужно в день: калькулятор по весу и цели',
+      desc: 'Посчитайте норму белка в день для похудения или набора мышц. Граммы, примеры из обычной еды и белок на один приём пищи.',
+      h1: 'Сколько белка нужно в день: калькулятор',
+      lead: 'Введите вес, цель и как часто тренируетесь. Калькулятор покажет норму белка в граммах и переведёт её в понятную еду.',
+      how: 'Как считаем',
+      howText: 'Без тренировок хватает 1,2 г белка на кг веса. При 2–3 тренировках в неделю — 1,6 г, при 4 и больше — 1,8 г. При похудении добавляем 0,2 г: белок помогает сохранить мышцы на дефиците. Для сравнения: в 100 г куриной грудки около 23 г белка, в одном яйце — около 6 г, в 100 г творога 5% — около 17 г.',
+      faq: [
+        { q: 'Можно ли набрать норму белка без протеина?', a: 'Да. Протеин — просто удобная еда. Курица, яйца, творог, рыба, говядина и бобовые закрывают норму без добавок.' },
+        { q: 'Сколько белка усваивается за один раз?', a: 'Организм усваивает весь белок, просто медленнее. Удобно делить норму на 3–4 приёма по 25–40 г.' },
+        { q: 'Вредно ли много белка?', a: 'Для здорового человека 1,6–2 г на кг безопасны. При болезнях почек норму обсуждают с врачом.' },
+      ],
+    },
+    uz: {
+      name: 'Oqsil kalkulyatori',
+      title: 'Kuniga qancha oqsil kerak: vazn va maqsad boʻyicha kalkulyator',
+      desc: 'Ozish yoki mushak yigʻish uchun kunlik oqsil meʼyorini hisoblang. Grammlar, oddiy ovqatdan misollar va bir ovqatlanishga oqsil.',
+      h1: 'Kuniga qancha oqsil kerak: kalkulyator',
+      lead: 'Vazningiz, maqsadingiz va qanchalik tez-tez mashq qilishingizni kiriting. Kalkulyator oqsil meʼyorini grammda koʻrsatadi va uni tushunarli ovqatga aylantiradi.',
+      how: 'Qanday hisoblaymiz',
+      howText: 'Mashgʻulotsiz har kg vaznga 1,2 g oqsil yetadi. Haftasiga 2–3 mashgʻulotda — 1,6 g, 4 va undan koʻpda — 1,8 g. Ozishda 0,2 g qoʻshamiz: oqsil kamomadda mushaklarni saqlashga yordam beradi. Taqqoslash uchun: 100 g tovuq koʻkragida taxminan 23 g oqsil, bitta tuxumda — taxminan 6 g, 100 g 5% li tvorogda — taxminan 17 g.',
+      faq: [
+        { q: 'Proteinsiz oqsil meʼyorini yigʻsa boʻladimi?', a: 'Ha. Protein — shunchaki qulay ovqat. Tovuq, tuxum, tvorog, baliq, mol goʻshti va dukkaklilar meʼyorni qoʻshimchalarsiz yopadi.' },
+        { q: 'Bir martada qancha oqsil hazm boʻladi?', a: 'Organizm hamma oqsilni hazm qiladi, faqat sekinroq. Meʼyorni 25–40 g dan 3–4 ovqatlanishga boʻlish qulay.' },
+        { q: 'Koʻp oqsil zararlimi?', a: 'Sogʻlom odam uchun har kg ga 1,6–2 g xavfsiz. Buyrak kasalliklarida meʼyorni shifokor bilan kelishiladi.' },
+      ],
+    },
+    cta: { ru: 'Тренер Formada посчитает белок по фото тарелки и скажет, сколько ещё добрать', uz: 'Formada murabbiyi likopcha suratidan oqsilni hisoblaydi va yana qancha kerakligini aytadi' },
+  },
+];
+
+export const calcBySlug = Object.fromEntries(CALCS.map((c) => [c.slug, c]));
