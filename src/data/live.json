@@ -5,19 +5,15 @@
     "a": {
       "name": "Синдаров",
       "flag": "UZ",
-      "score": "5"
+      "score": "5,5"
     },
     "b": {
       "name": "Гукеш",
       "flag": "IN",
-      "score": "3"
+      "score": "3,5"
     },
-    "after": "после 8 партий из 14 · до победы 7,5",
+    "after": "после 9 партий из 14 · до победы 7,5",
     "games": [
-      {
-        "n": 9,
-        "start": "2026-12-04T19:00:00+05:00"
-      },
       {
         "n": 10,
         "start": "2026-12-06T19:00:00+05:00"
@@ -41,7 +37,7 @@
     ],
     "watch": "YouTube-канал FIDE · фан-зона в университете Вебстер",
     "url": "/ru/zhurnal/sindarov-gukesh-match/",
-    "source": "https://www.gazeta.uz/ru/2026/12/03/sindarov-gukesh-8/",
-    "updated": "2026-12-04"
+    "source": "https://www.gazeta.uz/ru/2026/12/04/sindarov-gukesh-9/",
+    "updated": "2026-12-05"
   }
 }

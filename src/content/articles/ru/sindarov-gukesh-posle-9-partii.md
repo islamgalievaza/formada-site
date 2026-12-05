@@ -30,7 +30,7 @@ sources:
     url: https://kun.uz/ru/news/2026/12/05/gukesh-i-sindarov-sygrali-vnichyu-v-devyatoy-partii-63582
   - title: "ESPN: Синдаров сохраняет контроль над матчем"
     url: https://www.espn.com/chess/story/_/id/50683423/gukesh-sindarov-live-fide-world-chess-championship-2026-game-9-latest-updates
-draft: true
+draft: false
 ---
 
 9-я партия матча за шахматную корону, 4 декабря, закончилась вничью на 41-м ходу. Это третья ничья подряд после двух побед Синдарова. Счёт 5,5 : 3,5, до победы в матче нужно 7,5 очка.
