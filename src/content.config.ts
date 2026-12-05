@@ -5,7 +5,7 @@ import { z } from 'astro/zod';
 /** Статьи журнала: src/content/articles/<lang>/<slug>.md
  *  draft: true — видно только при разработке, на сайт не попадает, пока Азамат не одобрит. */
 const articles = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
+  loader: glob({ pattern: '**/*.md', base: './src/content/articles', generateId: ({ entry, data }) => `${data.lang ?? entry.split('/')[0]}/${data.slug ?? entry}` }),
   schema: z.object({
     lang: z.enum(['ru', 'uz']),
     slug: z.string().regex(/^[a-z0-9-]+$/),

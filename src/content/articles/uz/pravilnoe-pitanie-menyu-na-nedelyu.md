@@ -1,0 +1,111 @@
+---
+lang: uz
+slug: pravilnoe-pitanie-menyu-na-nedelyu
+title: "Toʻgʻri ovqatlanish: Toshkentdagi oddiy mahsulotlardan haftalik menyu"
+description: "Bozor va Korzinka mahsulotlaridan 7 kunlik toʻgʻri ovqatlanish menyusi: nonushta, tushlik, kechki ovqat, gazak, xaridlar roʻyxati va porsiyani moslash."
+kicker: "7 kun"
+summary:
+  - "Tovuq, tuxum, tvorog, yorma va sabzavotdan taxminan 1400–1800 kkal lik 7 kunlik menyu"
+  - "Har ovqatda oqsil, tushlik va kechki ovqatda likopchaning yarmi sabzavot"
+  - "Palov, shoʻrva va non menyuda qoladi, faqat hisoblangan porsiyalarda"
+  - "Porsiyani moslash oson: garnir va nonni olib tashlang yoki qoʻshing"
+rubric: guide
+date: 2026-12-05
+author: "Formada tahririyati"
+sources:
+  - title: "JSST: sogʻlom ovqatlanish (axborot byulleteni)"
+    url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+  - title: "USDA FoodData Central — mahsulotlar ozuqaviy qiymati bazasi"
+    url: https://fdc.nal.usda.gov/
+draft: false
+---
+
+Internetda «toʻgʻri ovqatlanish» koʻpincha avokado, kinoa va qizil baliq koʻrinishida boʻladi — qimmat va Toshkentga toʻgʻri kelmaydi. Normal ratsion har qanday bozor va Korzinkada bor narsalardan yigʻiladi: tovuq, mol goʻshti, tuxum, tvorog, qatiq, grechka, guruch, mosh, sabzavotlar va mavsumiy mevalar. Quyida haftalik menyu, oddiy qoidalar va xaridlar roʻyxati.
+
+Menyu kuniga taxminan 1400–1800 kkal ga moʻljallangan — bu koʻp ayollar uchun ozish yoki boʻyi past va kam harakatlilar uchun vaznni saqlash. Oʻz raqamingizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang va porsiyalarni moslang.
+
+## Menyu tayangan qoidalar
+
+JSST ratsionni sabzavot, meva, dukkaklilar va butun donli yormalar atrofida qurishni, qoʻshilgan shakar va tuzni cheklashni maslahat beradi. Amalda bu toʻrtta qoida:
+
+1. **Har ovqatda oqsil.** Kaftdek goʻsht, baliq, 2–3 ta tuxum, bir quti tvorog yoki bir porsiya dukkakli.
+2. **Tushlik va kechki ovqatda likopchaning yarmi sabzavot.** Qishda — karam, sabzi, lavlagi, turp, qovoq, issiqxona bodring va pomidorlari.
+3. **Garnir — likopchaning choragi.** Grechka, guruch, mosh, kartoshka, bir boʻlak non.
+4. **Yogʻni qoshiq bilan oʻlchang.** Bir osh qoshiq yogʻ — taxminan 120 kkal. Uy ovqatida yogʻ koʻpincha tuyulganidan koʻp boʻladi.
+
+## Haftalik menyu
+
+Garnir grammlari — pishgan holda.
+
+| Kun | Nonushta | Tushlik | Kechki ovqat | Gazak |
+|---|---|---|---|---|
+| Du | suvda 60 g quruq suli boʻtqa + 2 ta tuxum | [shoʻrva](/uz/kaloriya/shurpa/) bir kosa + 50 g non | 150 g pishirilgan tovuq, 150 g grechka, karam salati | 200 g qatiq, olma |
+| Se | 200 g tvorog, xurmo | 150 g grechka, 150 g tovuq, bodring va pomidor | 400 g [dimlama](/uz/kaloriya/dimlama/) | mandarin, 20 g yongʻoq |
+| Ch | pomidorli 3 tuxumli omlet, 50 g non | bir kosa [mastava](/uz/kaloriya/mastava/) | 150 g dimlangan mol goʻshti, dimlangan karam | 150 g tvorog |
+| Pa | 1% sutda 60 g suli boʻtqa + banan | 200 g pishgan mosh sabzavot va 100 g mol goʻshti bilan | 200 g pishirilgan baliq, 120 g guruch, achchiq-chuchuk | 250 ml 1% kefir |
+| Ju | 2 ta tuxum, 100 g suzma, bodring, 50 g non | 150 g tovuq, 200 g qaynatilgan kartoshka, salat | bir kosa shoʻrva | olma, 200 g qatiq |
+| Sh | 200 g tvorog, yarimta anor | 250 g uy [palovi](/uz/kaloriya/plov/) + katta likopcha achchiq-chuchuk | sabzavotli 3 tuxumli omlet, 50 g non | 2 ta mandarin |
+| Ya | yogʻsiz tovada tvorogli sirniki, 3 dona | 200 g tovuq shashlik, achchiq-chuchuk, 50 g non | sabzavot va qatiq bilan 150 g pishgan noʻxat | 250 ml kefir |
+
+Shanba kuni palov — ataylab. 250 g uy palovi — taxminan 500 kkal. Katta likopcha achchiq-chuchuk bilan va nonsiz u kunga bemalol sigʻadi.
+
+## Bu qancha kaloriya
+
+Ortiqcha yogʻsiz pishirsangiz, har kuni taxminan 1400–1800 kkal va 80–130 g oqsil chiqadi. Aniq hisob goʻshtning yogʻliligi, yogʻ va porsiya hajmiga bogʻliq.
+
+Bazamizdan moʻljallar (USDA):
+
+| Mahsulot | 100 g da kkal | 100 g da oqsil |
+|---|---|---|
+| Pishirilgan tovuq toʻshi | 165 | 31 g |
+| Dimlangan mol goʻshti | 191 | 32 g |
+| Qaynatilgan tuxum | 155 | 12,6 g |
+| Tvorog 5% | 98 | 11 g |
+| Qatiq | 61 | 3,5 g |
+| Pishgan grechka | 92 | 3,4 g |
+| Pishgan guruch | 130 | 2,7 g |
+| Pishgan mosh | 105 | 7 g |
+| Pishgan noʻxat | 164 | 8,9 g |
+
+## Menyuni oʻzingizga qanday moslash
+
+- **1400 kkal kerak:** tushlikdagi nonni va kechki garnirning yarmini olib tashlang.
+- **2000–2200 kkal kerak** (erkaklar, faollar): tushlik va kechki ovqatga 100–150 g garnir, bir boʻlak non va bir porsiya yongʻoq qoʻshing.
+- **Ogʻirlik bilan mashq qilasiz:** oqsil qoʻshing — kuniga yana 100 g tovuq yoki tvorog. Sizga qanchasi kerakligini [oqsil kalkulyatori](/uz/kalkulyator/belok/) koʻrsatadi.
+- **Goʻsht yemaysiz:** tuxum, tvorog, mosh, noʻxat, loviya bilan almashtiring. Dukkaklilarda 100 g ga oqsil kamroq, porsiyalar kattaroq boʻladi.
+
+## Bir kishi uchun haftalik xaridlar roʻyxati
+
+| Qayerda | Nima |
+|---|---|
+| Bozor | tovuq (file yoki butun) 1,2–1,5 kg, mol goʻshti 500 g, karam, sabzi, piyoz, kartoshka 1 kg, pomidor va bodring, koʻkat, xurmo, anor, mandarin, olma, mosh 300 g, noʻxat 300 g |
+| Doʻkon | tuxum 15–20 dona, tvorog 800 g–1 kg, qatiq va kefir 1,5–2 l, suzma 200 g, suli 500 g, grechka 500 g, guruch 300 g, baliq 400 g |
+| Uyda bor | yogʻ, tuz, ziravorlar, choy |
+
+## Osonroq pishirish uchun
+
+- **2–3 kunga pishiring.** Yakshanba kuni hafta boshi uchun tovuqni pishiring va grechka qaynating, chorshanba kuni — takror.
+- **Mosh va noʻxatni kechqurun ivitib qoʻying** — tezroq pishadi.
+- **Shoʻrvalarni katta qozonda qiling.** Shoʻrva va mastava muzlatkichda 2–3 kun turadi.
+- **Qovurish oʻrniga pishiring.** Duxovka yoki qopqoqli tova — 1–2 qoshiq yogʻ kamroq.
+
+## Mehmonda va toʻyda qanday buzilmaslik
+
+Hafta zoʻr oʻtishi mumkin, keyin esa toʻy, tugʻilgan kun yoki ota-onanikida yakshanba palovi boʻladi. Bu normal, menyu bundan buzilmaydi.
+
+- **Salat va goʻshtdan boshlang.** Toʻyda dasturxonda doim achchiq-chuchuk, koʻkat, qaynatilgan goʻsht bor — palovdan oldin ular bilan toʻyish mumkin.
+- **Palov — bitta porsiya**, qoʻshimchasiz va nonsiz.
+- **Shirinlik — haqiqatan xohlaganingiz bitta.** Hammasidan «bir boʻlakdan» tatib koʻrmang.
+- **Ertasiga — odatiy menyu.** «Jazo» sifatida och kun kerak emas: bir kechadagi ortiqcha oylik natijaga deyarli taʼsir qilmaydi.
+
+Toʻy va mehmonlar har dam olish kuni boʻlsa, haftaga oldindan bitta erkin ovqatni qoʻshib, ish kunlari garnirni biroz kamaytirgan osonroq.
+
+## Koʻp beriladigan savollar
+
+**Non yeyish mumkinmi?** Ha. 50 g boʻlak — taxminan 140 kkal. Muammo har ovqatga yarim non ketganda boshlanadi.
+
+**Shirinlik-chi?** Choyga bir-ikkita konfet yoki kuniga bir boʻlak holva, agar hisoblasangiz, sigʻadi. Choydagi shakarni asta-sekin olib tashlagan maʼqul: piyolaga ikki qoshiq — taxminan 40 kkal.
+
+**Nima ichish kerak?** Suv, shakarsiz choy, qahva. Sharbat va gazli ichimliklar toʻydirmaydigan kaloriyalar.
+
+**Oltidan keyin yeyish mumkinmi?** Vaqt kunlik umumiy miqdorchalik muhim emas. Qachon qulay boʻlsa, shunda kechki ovqat qiling.
