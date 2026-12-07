@@ -5,6 +5,7 @@ import AdSlot from '../../../components/AdSlot.astro';
 import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
 import { upcoming, TYPES, LEVEL, price, type SportEvent } from '../../../data/events';
+import { coverFor } from '../../../data/covers';
 import { articles } from '../../../articles';
 const live = new Set((await articles('ru')).map((a) => a.data.slug));
 
@@ -24,6 +25,12 @@ const fmtDay = (iso: string) => {
   return { num: d.getDate(), mon: d.toLocaleDateString('ru-RU', { month: 'long' }).replace(/^./, (c) => c), wd: d.toLocaleDateString('ru-RU', { weekday: 'long' }), dow: d.getDay() };
 };
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Афиша' }];
+// Полоска дней: сегодня и 6 дней вперёд, сколько событий в каждый день
+const week = Array.from({ length: 7 }, (_, i) => {
+  const iso = new Date(Date.parse(today + 'T00:00:00Z') + i * 864e5).toISOString().slice(0, 10);
+  const dd = new Date(iso + 'T00:00:00Z');
+  return { iso, n: list.filter((e) => e.date <= iso && (e.end_date ?? e.date) >= iso).length, num: dd.getUTCDate(), wd: i === 0 ? 'сегодня' : i === 1 ? 'завтра' : dd.toLocaleDateString('ru-RU', { weekday: 'short', timeZone: 'UTC' }) };
+});
 const ld = list.map((e) => ({
   '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
   startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
@@ -50,6 +57,10 @@ const ld = list.map((e) => ({
     {types.map((t) => <button type="button" class="chip" data-f={`t-${t}`}><span class="ldot" style={`background:${TYPES[t]?.color}`}></span>{TYPES[t]?.ru ?? t}</button>)}
   </div>
 
+  <div class="wkdays" role="group" aria-label="Дни недели">
+    {week.map((w) => <button type="button" class="wkd chip" data-f={`d-${w.iso}`} disabled={w.n === 0}><span class="wkd-wd">{w.wd}</span><b>{w.num}</b><span class="wkd-n">{w.n ? `${w.n} соб.` : 'нет'}</span></button>)}
+  </div>
+
   <div class="days" id="days">
     {order.map((date) => {
       const evs = byDate.get(date)!;
@@ -60,7 +71,8 @@ const ld = list.map((e) => ({
              : <div class="day-head"><span class="day-num now">идёт</span><span><b>сейчас</b><br />уже начались</span></div>}
           <div class="day-list">
             {evs.map((e) => (
-              <article class="ev" data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+                {coverFor(e) && <img class="ev-img" src={coverFor(e)!.src} alt="" width="160" height="160" loading="lazy" decoding="async" />}
                 <div class="ev-top">
                   <span class="ev-type">{TYPES[e.type]?.ru ?? e.type}</span>
                   {e.time && <span class="ev-time">{e.time}</span>}
@@ -103,17 +115,17 @@ const ld = list.map((e) => ({
       for (const e of evs) {
         const { type, date = '', end = '', free } = e.dataset;
         const past = end < today;
-        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}`;
+        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}` || (filter.startsWith('d-') && date <= filter.slice(2) && end >= filter.slice(2));
         e.hidden = past || !ok;
         if (!e.hidden) shown++;
       }
       document.querySelectorAll<HTMLElement>('.day').forEach((d) => (d.hidden = !d.querySelector('.ev:not([hidden])')));
       (document.getElementById('empty') as HTMLElement).hidden = shown > 0;
     }
-    document.querySelectorAll<HTMLButtonElement>('.filters .chip').forEach((b) =>
+    document.querySelectorAll<HTMLButtonElement>('.filters .chip, .wkdays .chip').forEach((b) =>
       b.addEventListener('click', () => {
-        filter = b.dataset.f ?? 'all';
-        document.querySelectorAll('.filters .chip').forEach((x) => x.classList.toggle('on', x === b));
+        filter = b.classList.contains('on') && b.classList.contains('wkd') ? 'all' : b.dataset.f ?? 'all';
+        document.querySelectorAll('.filters .chip, .wkdays .chip').forEach((x) => x.classList.toggle('on', x.getAttribute('data-f') === filter));
         apply();
       }),
     );

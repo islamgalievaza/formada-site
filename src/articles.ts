@@ -9,6 +9,11 @@ export const rubricName = {
   ru: { news: 'Новости', sport: 'Спорт', menu: 'Меню недели', engineer: 'Как это устроено', story: 'Истории', compare: 'Замеры', guide: 'Гиды', opinion: 'Мнение редакции', razbor: 'Разборы' },
   uz: { news: 'Yangiliklar', sport: 'Sport', menu: 'Hafta menyusi', engineer: 'Bu qanday ishlaydi', story: 'Hikoyalar', compare: 'Oʻlchovlar', guide: 'Qoʻllanmalar', opinion: 'Tahririyat fikri', razbor: 'Tahlillar' },
 } as Record<Lang, Record<string, string>>;
+/** Подводка рубрики: 1–2 предложения под заголовком. */
+export const rubricLead = {
+  ru: { news: 'Коротко о спорте, еде и здоровье в Узбекистане: что случилось и что это значит для вас.', sport: 'Наши спортсмены, турниры и результаты: шахматы, бокс, дзюдо, футбол и всё, где Узбекистан на пьедестале.', menu: 'Меню на неделю из обычного магазина с ценами в сумах и калориями: готовим просто, едим сытно, укладываемся в бюджет.', engineer: 'Разбираем, как устроены залы, абонементы, диеты и добавки: откуда деньги и где подвох.', story: 'Истории людей, которые тренируются, худеют и выступают в Узбекистане.', compare: 'Сами взвешиваем, считаем и сравниваем: порции, цены и калории в цифрах.', guide: 'Пошаговые гиды: как начать бегать, выбрать зал, собрать тарелку.', opinion: 'Что редакция думает о спорте и здоровье в Узбекистане.', razbor: 'Подробные разборы матчей, турниров и решений.' },
+  uz: { news: 'Oʻzbekistonda sport, ovqat va salomatlik haqida qisqacha.', sport: 'Sportchilarimiz, turnirlar va natijalar.', menu: 'Oddiy doʻkondan haftalik menyu: soʻmdagi narxlar va kaloriyalar bilan.', engineer: 'Zallar, abonementlar, parhezlar qanday ishlaydi.', story: 'Oʻzbekistonda mashq qilayotgan odamlar hikoyalari.', compare: 'Oʻzimiz tortamiz, hisoblaymiz va solishtiramiz.', guide: 'Bosqichma-bosqich qoʻllanmalar.', opinion: 'Tahririyat fikri.', razbor: 'Batafsil tahlillar.' },
+} as Record<Lang, Record<string, string>>;
 /** Цвет рубрики: фон обложки и метка. Тёмные насыщенные тона, белый текст читается на всех. */
 export const rubricColor: Record<string, string> = {
   news: '#2459d6',

@@ -27,7 +27,7 @@ for (const l of ['ru', 'uz']) {
 }
 // События: прошедшие не отдаём в sitemap (страница остаётся с noindex)
 const todayTash = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
-const pastEvents = new Set(read('events.json').filter((e) => (e.end_date ?? e.date) < todayTash).map((e) => e.id));
+const pastEvents = new Set(read('events.json').filter((e) => !e.repeat && (e.end_date ?? e.date) < todayTash).map((e) => e.id));
 // Каталог спорта (OSM): в sitemap только страницы с данными
 const placesRaw = read('places.json');
 const richPlace = new Set(placesRaw.filter((p) => [p.address, p.phone, p.website, p.opening_hours, p.instagram, p.telegram].filter(Boolean).length >= 1).map((p) => p.slug));
@@ -51,12 +51,37 @@ const newest = Object.values(artMod).sort().pop() || new Date().toISOString();
 const FRESH = /^\/(ru|uz)\/(zhurnal\/|rubrika\/[^/]+\/|afisha\/)?$/;
 const pubCount = (l) => Object.values(pub[l]).reduce((a, b) => a + b, 0);
 
+// Поиск по сайту: после сборки собираем из готовых страниц маленький индекс /ru/search.json и /uz/search.json
+const searchIndex = {
+  name: 'formada-search-index',
+  hooks: {
+    'astro:build:done': ({ dir }) => {
+      const root = dir.pathname.replace(/%20/g, ' ');
+      const dec = (x) => x.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ');
+      const out = { ru: [], uz: [] };
+      const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = d + f.name; if (f.isDirectory()) walk(p + '/'); else if (f.name === 'index.html') add(p); } };
+      const add = (p) => {
+        const u = p.slice(root.length - 1).replace(/index\.html$/, '');
+        const m = u.match(/^\/(ru|uz)\//); if (!m || /\/(poisk|404|izbrannoe)\//.test(u)) return;
+        const h = fs.readFileSync(p, 'utf8');
+        if (/<meta name="robots" content="noindex/.test(h)) return;
+        const t = dec(((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || (h.match(/<title>([^<]*)/) || [])[1] || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
+        const d = dec((h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '').slice(0, 110);
+        if (t) out[m[1]].push([t, u, d]);
+      };
+      walk(root);
+      for (const l of ['ru', 'uz']) fs.writeFileSync(root + l + '/search.json', JSON.stringify(out[l]));
+    },
+  },
+};
+
 export default defineConfig({
   site: 'https://formada.uz',
   trailingSlash: 'always',
   build: { inlineStylesheets: 'always' },
   markdown: { rehypePlugins: [rehypeMidCta] },
   integrations: [
+    searchIndex,
     sitemap({
       i18n: { defaultLocale: 'ru', locales: { ru: 'ru', uz: 'uz-Latn' } },
       // Отдельный файл на раздел — в Search Console видно, какой раздел сколько проиндексирован
@@ -74,7 +99,7 @@ export default defineConfig({
       },
       filter: (page) => {
         const p = new URL(page).pathname;
-        if (p === '/' || p.includes('/404')) return false;
+        if (p === '/' || p.includes('/404') || p.includes('/poisk/') || p.includes('/izbrannoe/')) return false;
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
         if (d) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;

@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LANGS, type Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const ru = lang === 'ru';
+const quick = ru
+  ? [['плов', 'Калории плова'], ['забег', 'Забеги'], ['бассейн', 'Бассейны'], ['пресс', 'Упражнения на пресс'], ['Синдаров', 'Синдаров'], ['калькулятор', 'Калькуляторы']]
+  : [['palov', 'Palov'], ['zal', 'Zallar'], ['mashq', 'Mashqlar'], ['kalkulyator', 'Kalkulyator']];
+---
+<Base lang={lang} title={ru ? 'Поиск по Formada' : 'Formadadan qidirish'} description={ru ? 'Поиск по статьям, калориям блюд и продуктов, упражнениям, залам и афише Formada.' : 'Formada maqolalari, kaloriyalar, mashqlar va zallar boʻyicha qidiruv.'} route="poisk" noindex>
+  <section class="srch">
+    <h1>{ru ? 'Поиск' : 'Qidiruv'}</h1>
+    <form class="srch-f" role="search" action="" onsubmit="return false">
+      <input id="q" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder={ru ? 'Плов, бассейн Чиланзар, Синдаров…' : 'Palov, basseyn, mashq…'} aria-label={ru ? 'Что найти' : 'Nima qidiramiz'} autofocus />
+    </form>
+    <div class="srch-quick">{quick.map(([q, l]) => <button type="button" class="chip-b" data-q={q}>{l}</button>)}</div>
+    <p class="srch-n" id="n" aria-live="polite"></p>
+    <ol class="srch-r" id="r"></ol>
+  </section>
+  <script define:vars={{ lang }}>
+    const SEC = lang === 'ru'
+      ? [['/kaloriya/produkt', 'Продукты'], ['/kaloriya/kafe', 'Кафе'], ['/kaloriya', 'Калории'], ['/kalkulyator', 'Калькуляторы'], ['/zhurnal', 'Журнал'], ['/rubrika', 'Журнал'], ['/uprazhnen', 'Упражнения'], ['/afisha', 'Афиша'], ['/zal', 'Залы'], ['/mesto', 'Спорт'], ['/sport', 'Спорт'], ['/lyudi', 'Люди']]
+      : [['/kaloriya/produkt', 'Mahsulotlar'], ['/kaloriya', 'Kaloriya'], ['/kalkulyator', 'Kalkulyator'], ['/zhurnal', 'Jurnal'], ['/rubrika', 'Jurnal'], ['/uprazhnen', 'Mashqlar'], ['/zal', 'Zallar']];
+    const sec = (u) => (SEC.find(([p]) => u.includes(p)) || [, ''])[1];
+    const norm = (x) => x.toLowerCase().replace(/ё/g, 'е').replace(/[ʻʼ‘’']/g, '').replace(/[^\p{L}\p{N}\s]/gu, ' ');
+    const q = document.getElementById('q'), out = document.getElementById('r'), n = document.getElementById('n');
+    let data = null;
+    const load = async () => { if (!data) data = (await (await fetch(`/${lang}/search.json`)).json()).map(([t, u, d]) => ({ t, u, d, nt: norm(t), nd: norm(d) })); return data; };
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    const run = async () => {
+      const v = norm(q.value).trim();
+      history.replaceState(null, '', v ? `?q=${encodeURIComponent(q.value.trim())}` : location.pathname);
+      if (v.length < 2) { out.innerHTML = ''; n.textContent = ''; return; }
+      const words = v.split(/\s+/).filter(Boolean).map((w) => (w.length > 4 ? w.slice(0, w.length - 1) : w));
+      const all = await load();
+      const hits = [];
+      for (const it of all) {
+        let s = 0, ok = true;
+        for (const w of words) {
+          const i = it.nt.indexOf(w);
+          if (i === 0) s += 6; else if (i > 0) s += it.nt[i - 1] === ' ' ? 4 : 2; else if (it.nd.includes(w)) s += 1; else { ok = false; break; }
+        }
+        if (ok) hits.push([s - it.t.length / 200, it]);
+      }
+      hits.sort((a, b) => b[0] - a[0]);
+      n.textContent = hits.length ? (lang === 'ru' ? `Нашлось: ${hits.length}` : `Topildi: ${hits.length}`) : (lang === 'ru' ? 'Ничего не нашлось. Попробуйте короче: «плов», «бег», «Юнусабад».' : 'Hech narsa topilmadi.');
+      out.innerHTML = hits.slice(0, 50).map(([, it]) => `<li><a href="${it.u}"><span class="srch-s">${esc(sec(it.u))}</span><strong>${esc(it.t)}</strong>${it.d ? `<span class="srch-d">${esc(it.d)}</span>` : ''}</a></li>`).join('');
+    };
+    let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 120); });
+    q.addEventListener('focus', load, { once: true });
+    document.querySelectorAll('.srch-quick [data-q]').forEach((b) => b.addEventListener('click', () => { q.value = b.dataset.q; run(); q.focus(); }));
+    const p = new URLSearchParams(location.search).get('q'); if (p) { q.value = p; run(); }
+  </script>
+</Base>

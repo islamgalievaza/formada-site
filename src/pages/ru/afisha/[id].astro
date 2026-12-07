@@ -5,8 +5,9 @@ import Crumbs from '../../../components/Crumbs.astro';
 import Icon from '../../../components/Icon.astro';
 import { INBOX } from '../../../i18n';
 import { districts } from '../../../data';
-import { events, TYPES, LEVEL, price, type SportEvent } from '../../../data/events';
+import { events, TYPES, LEVEL, price, repeatDays, type SportEvent } from '../../../data/events';
 import { articles } from '../../../articles';
+import { coverFor } from '../../../data/covers';
 
 export function getStaticPaths() {
   return events.map((e) => ({ params: { id: e.id }, props: { e } }));
@@ -36,28 +37,46 @@ const ld = [{
 }];
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Афиша', url: '/ru/afisha/' }, { name: e.title }];
 const fmtD = (iso: string) => d(iso, { day: 'numeric', month: 'short' });
+const cover = coverFor(e);
+// «В календарь»: готовый .ics прямо в ссылке; без времени — событие на весь день
+const ymd = (iso: string) => iso.replace(/-/g, '');
+const addDay = (iso: string, n: number) => new Date(Date.parse(iso + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+const esc = (x: string) => x.replace(/[\\,;]/g, (c) => '\\' + c).replace(/\n/g, ' ');
+const tStart = e.time ? `DTSTART;TZID=Asia/Tashkent:${ymd(e.date)}T${e.time.replace(':', '')}00` : `DTSTART;VALUE=DATE:${ymd(e.date)}`;
+const tEnd = e.time
+  ? `DTEND;TZID=Asia/Tashkent:${ymd(e.end_date ?? e.date)}T${String(Math.min(23, +e.time.slice(0, 2) + 2)).padStart(2, '0')}${e.time.slice(3)}00`
+  : `DTEND;VALUE=DATE:${ymd(addDay(e.end_date ?? e.date, 1))}`;
+const rrule = (() => { const m: Record<number, string> = { 0: 'SU', 1: 'MO', 2: 'TU', 3: 'WE', 4: 'TH', 5: 'FR', 6: 'SA' }; const ds = repeatDays(e.repeat); return ds.length ? `RRULE:FREQ=WEEKLY;BYDAY=${ds.map((x) => m[x]).join(',')}` : ''; })();
+const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Formada//afisha//RU', 'BEGIN:VEVENT', `UID:${e.id}@formada.uz`, `DTSTAMP:${ymd(today)}T000000Z`, tStart, tEnd, rrule, `SUMMARY:${esc(e.title)}`, `LOCATION:${esc([e.place, e.address, 'Ташкент'].filter(Boolean).join(', '))}`, `DESCRIPTION:${esc(e.desc + ' https://formada.uz/ru/afisha/' + e.id + '/')}`, 'BEGIN:VALARM', 'TRIGGER:-PT2H', 'ACTION:DISPLAY', `DESCRIPTION:${esc(e.title)}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].filter(Boolean).join('\r\n');
+const icsHref = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+const mapHref = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent([e.place, e.address].filter(Boolean).join(', ') + ', Ташкент');
+const line = [e.end_date ? when : d(e.date, { weekday: 'short', day: 'numeric', month: 'long' }), e.time, dname && `${dname}`, price(e)].filter(Boolean).join(' · ');
 ---
 <Base lang="ru" title={title} description={description} route={`afisha/${e.id}`} alts={['ru']} noindex={past} jsonld={ld}>
   <article class="evp" style={`--tc:${T.color}`}>
     <Crumbs items={items} />
+    {cover && <figure class="evp-cover"><img src={cover.src.replace('-800.jpg', '.jpg')} srcset={`${cover.src} 800w, ${cover.src.replace('-800.jpg', '.jpg')} 1600w`} sizes="(max-width: 860px) 100vw, 820px" alt="" width="1600" height="900" fetchpriority="high" /><figcaption>Иллюстрация, не с самого события · <a href={cover.url} rel="nofollow noopener">{cover.author}</a>, {cover.license}</figcaption></figure>}
     <div class="evp-head">
-      <span class="evp-ico"><Icon name={ICON[e.type] ?? 'run'} size={30} /></span>
+      <span class="evp-ico"><Icon name={ICON[e.type] ?? 'run'} size={26} /></span>
       <span class="evp-type">{T.ru}{e.repeat && ` · ${e.repeat}`}</span>
     </div>
     <h1>{e.title}</h1>
     {past && <p class="evp-past">Это событие уже прошло. Ближайшие — в <a href="/ru/afisha/">афише</a>.</p>}
-    <dl class="evp-facts">
-      <div><dt>Когда</dt><dd>{when}{e.time && <><br /><b>{e.time}</b></>}</dd></div>
-      <div><dt>Где</dt><dd>{e.place}{e.address && <><br />{e.address}</>}{dname && <><br />{dname} район</>}</dd></div>
-      <div><dt>Цена</dt><dd><b>{price(e)}</b>{e.price_note && <><br />{e.price_note}</>}</dd></div>
-      <div><dt>Уровень</dt><dd>{LEVEL[e.level] ?? 'для всех'}</dd></div>
-    </dl>
+    <p class="evp-line"><b>{line}</b></p>
     <p class="evp-desc">{e.desc}</p>
     <div class="evp-actions">
       {e.reg_url && !past && <a class="btn" href={e.reg_url} rel="nofollow noopener">Регистрация</a>}
-      {e.article && live.has(e.article) && <a class="chip" href={`/ru/zhurnal/${e.article}/`}>Читать материал</a>}
-      <a class="evp-src" href={e.source_url} rel="nofollow noopener">Анонс организатора</a>
+      {!past && <a class="btn-o" href={icsHref} download={`${e.id}.ics`}><Icon name="calendar-plus" size={18} stroke={2} />В календарь</a>}
+      <a class="btn-o" href={mapHref} rel="nofollow noopener" target="_blank"><Icon name="route" size={18} stroke={2} />Маршрут</a>
+      <button type="button" class="btn-o" data-share={`${e.title} — ${line}`}><Icon name="share" size={18} stroke={2} />Поделиться</button>
+      <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `ev:${e.id}`, t: e.title, u: `/ru/afisha/${e.id}/`, k: 'Афиша' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>В избранное</span></button>
     </div>
+    <dl class="evp-facts">
+      <div><dt>Где</dt><dd>{e.place}{e.address && `, ${e.address}`}{dname && ` · ${dname} район`}</dd></div>
+      <div><dt>Цена</dt><dd>{price(e)}{e.price_note && ` · ${e.price_note}`}</dd></div>
+      <div><dt>Уровень</dt><dd>{LEVEL[e.level] ?? 'для всех'}</dd></div>
+      <div><dt>Источник</dt><dd><a href={e.source_url} rel="nofollow noopener">{e.source}</a>{e.article && live.has(e.article) && <> · <a href={`/ru/zhurnal/${e.article}/`}>материал Formada</a></>}</dd></div>
+    </dl>
     <p class="note">Данные из анонса организатора на {d(today, { day: 'numeric', month: 'long' })}. Время и цены иногда меняются — перед выходом сверьтесь со ссылкой на регистрацию.</p>
   </article>
 
@@ -66,10 +85,13 @@ const fmtD = (iso: string) => d(iso, { day: 'numeric', month: 'short' });
       <h2>Ещё в афише</h2>
       <div class="week-strip">
         {others.map((x) => (
-          <a class="wk" href={`/ru/afisha/${x.id}/`} style={`--tc:${TYPES[x.type]?.color ?? '#5b6961'}`}>
-            <span class="wk-tags"><span class="wk-when">{fmtD(x.date)}</span><span class="ev-type">{TYPES[x.type]?.ru ?? x.type}</span></span>
-            <strong>{x.title}</strong>
-            <span class="wk-meta">{x.time && `${x.time} · `}{x.place}</span>
+          <a class:list={['wk', { 'wk-pic': coverFor(x) }]} href={`/ru/afisha/${x.id}/`} style={`--tc:${TYPES[x.type]?.color ?? '#5b6961'}`}>
+            {coverFor(x) && <span class="wk-img"><img src={coverFor(x)!.src} alt="" width="800" height="450" loading="lazy" decoding="async" /></span>}
+            <span class="wk-body">
+              <span class="wk-tags"><span class="wk-when">{fmtD(x.date)}</span><span class="ev-type">{TYPES[x.type]?.ru ?? x.type}</span></span>
+              <strong>{x.title}</strong>
+              <span class="wk-meta">{x.time && `${x.time} · `}{x.place}</span>
+            </span>
           </a>
         ))}
       </div>

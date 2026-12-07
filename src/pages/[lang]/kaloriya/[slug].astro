@@ -63,36 +63,87 @@ const related = dishes.filter((d) => d.slug !== dish.slug).slice(0, 6);
     <p class="answer" set:html={copy.answer} />
   </section>
 
+  <section class="dish-tool" data-dish={JSON.stringify(dish.variants.map((v) => ({ l: v.label[lang], k: v.kcal, p: v.p, f: v.f, c: v.c })))} data-g={p0.g} data-lang={lang}>
+    <h2>{lang === 'ru' ? 'Сколько в вашей порции' : 'Porsiyangizda qancha'}</h2>
+    {dish.variants.length > 1 && (
+      <div class="seg" role="group" aria-label={s.variant}>
+        {dish.variants.map((v, i) => <button type="button" class:list={['seg-b', { on: i === 0 }]} data-v={i}>{v.label[lang]}</button>)}
+      </div>
+    )}
+    <div class="dt-out">
+      <div class="dt-k"><b data-o="k">{fmt(lang, k0)}</b> <span>{s.kcal}</span></div>
+      <div class="dt-g"><span data-o="g">{p0.g}</span> {s.g}</div>
+    </div>
+    <input class="dt-range" type="range" min="50" max="800" step="10" value={p0.g} aria-label={lang === 'ru' ? 'Вес порции, г' : 'Porsiya vazni, g'} />
+    <div class="dt-por">
+      {dish.variants.flatMap((v, vi) => v.portions.map((p) => <button type="button" class="chip-b" data-g={p.g} data-v={vi}>{p[lang]} · {p.g} {s.g}</button>))}
+    </div>
+    <ul class="dt-m">
+      <li><span>{s.p}</span><b data-o="p">—</b></li>
+      <li><span>{s.f}</span><b data-o="f">—</b></li>
+      <li><span>{s.c}</span><b data-o="c">—</b></li>
+    </ul>
+    <p class="dt-like" data-o="like"></p>
+    <div class="dt-cmp">
+      <label>{lang === 'ru' ? 'Сравнить с' : 'Solishtirish'} <select data-cmp>
+        <option value="">—</option>
+        {related.concat(dishes.filter((d) => d.slug !== dish.slug && !related.includes(d))).map((d) => <option value={JSON.stringify({ n: d.name[lang], k: kcalFor(d.variants[0], d.variants[0].portions[0].g), g: d.variants[0].portions[0].g, u: href(lang, 'kaloriya', d.slug) })}>{d.name[lang]}</option>)}
+      </select></label>
+      <p class="dt-cmp-out" data-o="cmp"></p>
+    </div>
+  </section>
+
   <section>
     <h2>{copy.macros}</h2>
-    <div class="tbl">
-      <table>
-        <thead><tr><th>{s.variant}</th><th class="n">{s.kcal} {s.per100}</th><th class="n">{s.p}</th><th class="n">{s.f}</th><th class="n">{s.c}</th></tr></thead>
-        <tbody>
-          {dish.variants.map((v) => (
-            <tr><td><Light kcal100={v.kcal} lang={lang} label /> {v.label[lang]}</td><td class="n"><b>{v.kcal}</b></td><td class="n">{v.p} {s.g}</td><td class="n">{v.f} {s.g}</td><td class="n">{v.c} {s.g}</td></tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-    <div class="tbl">
-      <table>
-        <thead><tr><th>{s.portion}</th><th class="n">{s.g}</th><th class="n">{s.kcal}</th><th class="n">{s.p}</th></tr></thead>
-        <tbody>
-          {dish.variants.flatMap((v) => v.portions.map((p) => (
-            <tr>
-              <td>{p[lang]}{dish.variants.length > 1 && <span class="note"> · {v.label[lang]}</span>}</td>
-              <td class="n">{p.g}</td>
-              <td class="n"><b>{kcalFor(v, p.g)}</b></td>
-              <td class="n">{Math.round((v.p * p.g) / 100)} {s.g}</td>
-            </tr>
-          )))}
-        </tbody>
-      </table>
+    <div class="var-cards">
+      {dish.variants.map((v) => (
+        <div class="var-card">
+          <div class="vc-h"><Light kcal100={v.kcal} lang={lang} label /> <span>{v.label[lang]}</span></div>
+          <div class="vc-k"><b>{v.kcal}</b> {s.kcal} {s.per100}</div>
+          <div class="vc-m"><span>{s.p} <b>{v.p}</b></span><span>{s.f} <b>{v.f}</b></span><span>{s.c} <b>{v.c}</b></span></div>
+        </div>
+      ))}
     </div>
     {dish.note && <p>{dish.note[lang]}</p>}
     <LightLegend lang={lang} />
   </section>
+  <script>
+    const root = document.querySelector<HTMLElement>('.dish-tool');
+    if (root) {
+      const V = JSON.parse(root.dataset.dish!) as { l: string; k: number; p: number; f: number; c: number }[];
+      const ru = root.dataset.lang === 'ru';
+      let vi = 0; let g = +root.dataset.g!;
+      const nf = new Intl.NumberFormat('ru-RU');
+      const o = (k: string) => root.querySelector<HTMLElement>(`[data-o="${k}"]`)!;
+      const range = root.querySelector<HTMLInputElement>('.dt-range')!;
+      const sel = root.querySelector<HTMLSelectElement>('[data-cmp]')!;
+      const r1 = (x: number) => (Math.round(x * 10) / 10).toString().replace('.', ',');
+      const draw = () => {
+        const v = V[vi]; const k = Math.round((v.k * g) / 100);
+        o('k').textContent = nf.format(k); o('g').textContent = String(g);
+        o('p').textContent = r1((v.p * g) / 100) + (ru ? ' г' : ' g'); o('f').textContent = r1((v.f * g) / 100) + (ru ? ' г' : ' g'); o('c').textContent = r1((v.c * g) / 100) + (ru ? ' г' : ' g');
+        const walk = Math.round(k / 4), run = Math.round(k / 11), pct = Math.round((k / 2000) * 100);
+        o('like').innerHTML = ru
+          ? `Это <b>${walk} мин</b> быстрой ходьбы или <b>${run} мин</b> бега · <b>${pct}%</b> дневной нормы 2000 ккал`
+          : `Bu <b>${walk} daqiqa</b> tez yurish yoki <b>${run} daqiqa</b> yugurish · kunlik 2000 kkal meʼyorining <b>${pct}%</b>`;
+        root.querySelectorAll<HTMLElement>('.seg-b').forEach((b) => b.classList.toggle('on', +b.dataset.v! === vi));
+        root.querySelectorAll<HTMLElement>('.chip-b').forEach((b) => { b.hidden = +b.dataset.v! !== vi; b.classList.toggle('on', +b.dataset.g! === g && +b.dataset.v! === vi); });
+        if (sel.value) {
+          const c = JSON.parse(sel.value) as { n: string; k: number; g: number; u: string };
+          const d = k - c.k;
+          o('cmp').innerHTML = (ru
+            ? `<a href="${c.u}">${c.n}</a>, обычная порция ${c.g} г — <b>${nf.format(c.k)} ккал</b>. `
+            : `<a href="${c.u}">${c.n}</a>, oddiy porsiya ${c.g} g — <b>${nf.format(c.k)} kkal</b>. `)
+            + (d === 0 ? (ru ? 'Одинаково.' : 'Bir xil.') : ru ? `Ваша порция ${d > 0 ? 'больше' : 'меньше'} на <b>${nf.format(Math.abs(d))} ккал</b>.` : `Sizning porsiyangiz <b>${nf.format(Math.abs(d))} kkal</b> ${d > 0 ? 'koʻproq' : 'kamroq'}.`);
+        } else o('cmp').textContent = '';
+      };
+      range.addEventListener('input', () => { g = +range.value; draw(); });
+      root.querySelectorAll<HTMLElement>('.seg-b').forEach((b) => b.addEventListener('click', () => { vi = +b.dataset.v!; draw(); }));
+      root.querySelectorAll<HTMLElement>('.chip-b').forEach((b) => b.addEventListener('click', () => { vi = +b.dataset.v!; g = +b.dataset.g!; range.value = String(g); draw(); }));
+      sel.addEventListener('change', draw);
+      draw();
+    }
+  </script>
 
   <BotCta lang={lang} tag={`dish_${dish.slug}`} text={s.cta.dish} />
 

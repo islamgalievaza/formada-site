@@ -22,7 +22,20 @@ export const TYPES: Record<string, { ru: string; color: string; bot?: string }> 
   other: { ru: 'Другое', color: '#5b6961' },
 };
 export const LEVEL: Record<string, string> = { beginner: 'для новичков', all: 'для всех', advanced: 'для подготовленных', spectator: 'смотреть' };
-export const events = (raw as SportEvent[]).sort((a, b) => a.date.localeCompare(b.date) || (a.time ?? '').localeCompare(b.time ?? ''));
+/** Сегодня по Ташкенту (UTC+5), YYYY-MM-DD. */
+export const todayTash = () => new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
+const WD: [RegExp, number][] = [[/пн|понедельник/, 1], [/вт(?!о)|вторник/, 2], [/ср(?!о)|сред/, 3], [/чт|четверг/, 4], [/пт|пятниц/, 5], [/сб|суббот/, 6], [/вс|воскресень/, 0]];
+/** Дни недели повторяющегося события («каждую субботу», «пн, ср и пт»). */
+export const repeatDays = (r?: string) => (r ? WD.filter(([re]) => re.test(r.toLowerCase())).map(([, d]) => d) : []);
+/** Для еженедельных событий переносит дату на ближайший подходящий день не раньше сегодняшнего. */
+const roll = (e: SportEvent, today = todayTash()): SportEvent => {
+  const days = repeatDays(e.repeat);
+  if (!days.length || e.end_date || e.date >= today) return e;
+  const d = new Date(today + 'T00:00:00Z');
+  for (let i = 0; i < 7; i++) { if (days.includes(d.getUTCDay())) break; d.setUTCDate(d.getUTCDate() + 1); }
+  return { ...e, date: d.toISOString().slice(0, 10) };
+};
+export const events = (raw as SportEvent[]).map((e) => roll(e)).sort((a, b) => a.date.localeCompare(b.date) || (a.time ?? '').localeCompare(b.time ?? ''));
 /** Будущие события относительно даты сборки (сайт пересобирается каждый день). */
-export const upcoming = (today = new Date().toISOString().slice(0, 10)) => events.filter((e) => (e.end_date ?? e.date) >= today);
+export const upcoming = (today = todayTash()) => events.filter((e) => (e.end_date ?? e.date) >= today);
 export const price = (e: SportEvent) => (e.price_uzs === 0 ? 'бесплатно' : e.price_uzs ? `${new Intl.NumberFormat('ru-RU').format(e.price_uzs)} сум` : 'цену уточняйте');

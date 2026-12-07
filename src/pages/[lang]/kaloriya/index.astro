@@ -30,16 +30,16 @@ const rows = dishes.flatMap((d) => d.variants.map((v) => ({ d, v, p: v.portions[
     <p class="lead">{copy.lead}</p>
   </section>
   <LightLegend lang={lang} />
-  <div class="tbl">
+  <div class="tbl kc-tbl">
     <table>
       <thead><tr><th>{copy.dish}</th><th class="n">{s.kcal} {s.per100}</th><th>{s.portion}</th><th class="n">{s.kcal} {s.inPortion}</th></tr></thead>
       <tbody>
         {rows.map(({ d, v, p }) => (
           <tr>
             <td><Light kcal100={v.kcal} lang={lang} /> <a href={href(lang, 'kaloriya', d.slug)}>{d.name[lang]}</a>{d.variants.length > 1 && <span class="note"> · {v.label[lang]}</span>}</td>
-            <td class="n">{v.kcal}</td>
-            <td>{p[lang]}, {p.g} {s.g}</td>
-            <td class="n"><b>{kcalFor(v, p.g)}</b></td>
+            <td class="n kc-100">{v.kcal}</td>
+            <td class="kc-por">{p[lang]}, {p.g} {s.g}</td>
+            <td class="n kc-k"><b>{kcalFor(v, p.g)}</b><span class="kc-u"> {s.kcal}</span></td>
           </tr>
         ))}
       </tbody>

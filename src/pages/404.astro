@@ -1,9 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
+const links = [
+  ['/ru/afisha/', 'Афиша', 'забеги, турниры, тренировки'],
+  ['/ru/kaloriya/', 'Калории блюд', 'плов, самса, лагман'],
+  ['/ru/uprazhneniya/', 'Упражнения', 'техника на все мышцы'],
+  ['/ru/zhurnal/', 'Журнал', 'новости и разборы'],
+];
 ---
 <Base lang="ru" title="Страница не найдена — Formada" description="Такой страницы нет." route="404" noindex alts={["ru"]}>
-  <section>
+  <section class="nf">
     <h1>Такой страницы нет</h1>
-    <p>Посмотрите <a href="/ru/kaloriya/">калории узбекских блюд</a>, <a href="/ru/kalkulyator/kalorii/">калькулятор калорий</a> или <a href="/uz/">oʻzbekcha versiya</a>.</p>
+    <p class="lead">Возможно, ссылка устарела. Найдите нужное поиском или загляните в разделы.</p>
+    <form class="srch-f" action="/ru/poisk/" role="search"><input type="search" name="q" placeholder="Плов, бассейн, Синдаров…" aria-label="Что найти" /><button class="btn" type="submit">Найти</button></form>
+    <div class="nf-links">{links.map(([u, t, d]) => <a href={u}><strong>{t}</strong><span>{d}</span></a>)}</div>
+    <p class="note"><a href="/uz/">Oʻzbekcha versiya</a></p>
   </section>
 </Base>

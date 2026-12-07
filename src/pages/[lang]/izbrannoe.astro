@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LANGS, type Lang } from '../../i18n';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const ru = lang === 'ru';
+---
+<Base lang={lang} title={ru ? 'Избранное — Formada' : 'Saqlanganlar — Formada'} description={ru ? 'Сохранённые события, упражнения, залы и блюда.' : 'Saqlangan materiallar.'} route="izbrannoe" noindex>
+  <section>
+    <h1>{ru ? 'Избранное' : 'Saqlanganlar'}</h1>
+    <p class="lead">{ru ? 'Что вы отметили сердечком. Хранится только в этом браузере, регистрация не нужна.' : 'Yurakcha bilan belgilaganlaringiz. Faqat shu brauzerda saqlanadi.'}</p>
+    <ol class="srch-r" id="fav-list"></ol>
+    <p class="note" id="fav-empty" hidden>{ru ? 'Пока пусто. Нажмите «В избранное» на событии, упражнении, зале или блюде.' : 'Hozircha boʻsh.'}</p>
+  </section>
+  <script>
+    const list = (() => { try { return JSON.parse(localStorage.getItem('formada-fav') || '[]'); } catch { return []; } })() as { id: string; t: string; u: string; k: string }[];
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    const box = document.getElementById('fav-list')!;
+    box.innerHTML = list.map((f) => `<li><a href="${esc(f.u)}"><span class="srch-s">${esc(f.k)}</span><strong>${esc(f.t)}</strong></a></li>`).join('');
+    document.getElementById('fav-empty')!.hidden = list.length > 0;
+  </script>
+</Base>

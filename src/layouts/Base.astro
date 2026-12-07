@@ -43,6 +43,9 @@ const siteLd = route === '' ? [
   { '@context': 'https://schema.org', '@type': 'NewsMediaOrganization', name: 'Formada', url: site, logo: new URL('/logo-512.png', Astro.site).href, sameAs: ['https://t.me/formada_uzb', 'https://www.instagram.com/formada.uz', 'https://www.threads.com/@formada.uz', 'https://www.youtube.com/@formadauz'], publishingPrinciples: new URL(href(lang, 'kak-my-rabotaem'), Astro.site).href },
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Formada', url: abs(lang), inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru' },
 ] : [];
+// Лента «Цифры» — только на главной и в журнале: на остальных страницах она съедала экран телефона
+const showTicker = route === '' || route.startsWith('zhurnal') || route.startsWith('rubrika');
+const searchUrl = href(lang, 'poisk');
 const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zhurnal' && path.startsWith(href(lang, 'rubrika')));
 ---
 <!doctype html>
@@ -96,11 +99,12 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           {lang === 'ru' ? <a href="/ru/sport/" class:list={[{ on: path.startsWith('/ru/sport') || path.startsWith('/ru/mesto') || active('zallar') || active('zal') }]}>Спорт</a> : <a href={href(lang, 'zallar')} class:list={[{ on: active('zallar') || active('zal') }]}>{s.nav.gyms}</a>}
           {lang === 'ru' && <a href="/ru/lyudi/" class:list={[{ on: path.startsWith('/ru/lyudi') }]}>Люди</a>}
         </nav>
+        <a class="srch-head" href={searchUrl} aria-label={lang === 'ru' ? 'Поиск по сайту' : 'Saytdan qidirish'}><Icon name="search" size={18} stroke={2.2} /></a>
         <a class="tg-head" href={CHANNEL} rel="noopener" aria-label={lang === 'ru' ? 'Telegram-канал Formada' : 'Formada Telegram kanali'}><Icon name="brand-telegram" size={16} stroke={2} /><span>Telegram</span></a>
         <a class="lang" href={alts.includes(other) ? href(other, ...parts) : href(other, 'zhurnal')} hreflang={other === 'uz' ? 'uz-Latn' : 'ru'} lang={other}>{other === 'uz' ? 'UZ' : 'RU'}</a>
       </div>
     </header>
-    <Ticker lang={lang} />
+    {showTicker && <Ticker lang={lang} />}
     <main class="in">
       <slot />
     </main>
@@ -130,11 +134,38 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           <li><a href="https://www.threads.com/@formada.uz" rel="me">Threads</a></li>
           {BOT_ON && <li><a href="https://t.me/Formada_app">{s.coach}</a></li>}
           {lang === 'ru' && <li><a href="/ru/reklama/">Реклама на Formada</a></li>}
+          <li><a href={href(lang, 'izbrannoe')}>{lang === 'ru' ? 'Избранное' : 'Saqlanganlar'}</a></li>
           <li><a href={href(lang, 'kak-my-rabotaem')}>{lang === 'ru' ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></li>
           {lang === 'ru' && <li><a href="/ru/rss.xml">RSS</a></li>}
         </ul>
       </div>
       <div class="in foot-mark" aria-hidden="true">formada<span>.uz</span></div>
     </footer>
+    <script>
+      // Поделиться и избранное: работают на любой странице, где есть кнопки [data-share] и [data-fav]. Избранное хранится только в этом браузере.
+      const KEY = 'formada-fav';
+      const favs = (): { id: string; t: string; u: string; k: string }[] => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
+      const paint = () => { const ids = new Set(favs().map((f) => f.id)); document.querySelectorAll<HTMLElement>('[data-fav]').forEach((b) => { const on = ids.has(JSON.parse(b.dataset.fav!).id); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); const sp = b.querySelector('span'); if (sp && !b.classList.contains('fav-ico')) sp.textContent = on ? (document.documentElement.lang === 'ru' ? 'В избранном' : 'Saqlangan') : (document.documentElement.lang === 'ru' ? 'В избранное' : 'Saqlash'); }); };
+      document.addEventListener('click', async (ev) => {
+        const t = ev.target as HTMLElement;
+        const fb = t.closest<HTMLElement>('[data-fav]');
+        if (fb) { ev.preventDefault(); const it = JSON.parse(fb.dataset.fav!); const list = favs(); const i = list.findIndex((f) => f.id === it.id); if (i >= 0) list.splice(i, 1); else list.unshift(it); localStorage.setItem(KEY, JSON.stringify(list.slice(0, 200))); paint(); return; }
+        const sb = t.closest<HTMLElement>('[data-share]');
+        if (sb) {
+          const url = sb.dataset.url || location.href.split('?')[0]; const text = sb.dataset.share || document.title;
+          if (navigator.share) { try { await navigator.share({ title: text, url }); } catch {} }
+          else { await navigator.clipboard?.writeText(url); const old = sb.innerHTML; sb.textContent = document.documentElement.lang === 'ru' ? 'Ссылка скопирована' : 'Havola nusxalandi'; setTimeout(() => (sb.innerHTML = old), 1800); }
+        }
+      });
+      paint();
+      // Меню на телефоне прокручивается: показываем активный раздел и тень у края, пока есть куда листать
+      const nav = document.querySelector<HTMLElement>('header.top nav');
+      if (nav) {
+        const on = nav.querySelector<HTMLElement>('a.on');
+        if (on && on.offsetLeft + on.offsetWidth > nav.clientWidth) nav.scrollLeft = on.offsetLeft - 16;
+        const upd = () => { nav.classList.toggle('more-r', nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 4); nav.classList.toggle('more-l', nav.scrollLeft > 4); };
+        nav.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
+      }
+    </script>
   </body>
 </html>
