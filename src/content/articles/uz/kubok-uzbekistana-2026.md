@@ -18,7 +18,7 @@ sources:
     url: https://www.gazetabirja.uz/88722-11-25-navbahor-i-lokomotiv-vyshli-v-final-kubka-uzbekistana.html
   - title: "Professional Futbol Ligasi (Instagram, @uzpfl): final chiptalari"
     url: https://www.instagram.com/p/Dgpt3Xfg6ZH/
-draft: true
+draft: false
 ---
 
 2026-yilgi Oʻzbekiston kubogi finalida namanganlik «Navbahor» va toshkentlik «Lokomotiv» oʻynaydi. Oʻyin 10-dekabr kuni soat 18:00 da Toshkentdagi «Paxtakor» stadionida boʻladi. PFL maʼlumotiga koʻra, chiptalar 8-dekabrdan sotuvga chiqadi.

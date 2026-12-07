@@ -18,7 +18,7 @@ sources:
     url: https://www.gazetabirja.uz/88722-11-25-navbahor-i-lokomotiv-vyshli-v-final-kubka-uzbekistana.html
   - title: "Профессиональная футбольная лига (Instagram, @uzpfl): билеты на финал"
     url: https://www.instagram.com/p/Dgpt3Xfg6ZH/
-draft: true
+draft: false
 ---
 
 В финале Кубка Узбекистана 2026 года сыграют наманганский «Навбахор» и ташкентский «Локомотив». Матч пройдёт 10 декабря в 18:00 на стадионе «Пахтакор» в Ташкенте. Билеты, по данным ПФЛ, поступают в продажу 8 декабря.
