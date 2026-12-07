@@ -8,6 +8,15 @@
                                                                   за последние 10 дней — бери другое.
   python3 -I tools/photo.py recent                                 — что использовали за 10 дней.
 
+  Права (Портал/Редакция/Источники и права v1.0.md):
+  use … --tier A|B|C|D [--source <ссылка на оригинал>] [--handle @автор]
+     A свободная лицензия/своё · B официальное фото события с подписью (нужен --source)
+     C по разрешению автора (нужно разрешение в учёте) · D цитата до 3 с (нужен --source)
+     Источник из Канал/жалобы.json — СТОП.
+  perm add "<кто>" --handle @x --scope "…" --proof "<ссылка/скрин>"   — записать «да» автора
+  perm check @x                                                     — есть ли разрешение (код 2 = нет)
+  perm list
+
 Учёт: Портал/Канал/фото-учёт.json (по содержимому файла, так что переименование не обманет).
 """
 import hashlib, json, pathlib, re, subprocess, sys, time, urllib.parse, urllib.request
@@ -96,16 +105,65 @@ def get(title, slug):
     print(f"Скачано: {out}. Перед публикацией: python3 -I tools/photo.py use {out} --where {slug}")
 
 
-def use(path, where, source=None):
+PERM = pathlib.Path(__file__).resolve().parents[2] / "Канал" / "разрешения.json"
+BLOCK = pathlib.Path(__file__).resolve().parents[2] / "Канал" / "жалобы.json"
+TIERS = {"A": "свободная лицензия / своё", "B": "официальное фото события с подписью", "C": "по разрешению автора", "D": "цитата до 3 с"}
+
+
+def jload(p):
+    return json.loads(p.read_text()) if p.exists() else []
+
+
+def blocked(text):
+    t = (text or "").lower()
+    for b in jload(BLOCK):
+        for k in [b.get("handle"), b.get("domain"), b.get("who")]:
+            if k and k.lower() in t:
+                return b
+    return None
+
+
+def perm_ok(handle):
+    h = handle.lower().lstrip("@")
+    for r in jload(PERM):
+        if r.get("handle", "").lower().lstrip("@") == h and r.get("status") == "да":
+            return r
+    return None
+
+
+def perm(a):
+    sub = a[0] if a else "list"
+    rows = jload(PERM)
+    if sub == "add":
+        opt = lambda k, d="": a[a.index(k) + 1] if k in a else d
+        rows.append({"who": a[1], "handle": opt("--handle"), "scope": opt("--scope", "фото и видео с отметкой"),
+                     "proof": opt("--proof"), "status": opt("--status", "да"), "at": datetime.now().isoformat(timespec="minutes")})
+        PERM.write_text(json.dumps(rows, ensure_ascii=False, indent=1)); print("ок, разрешение записано")
+    elif sub == "check":
+        r = perm_ok(a[1]); print(f"ДА: {r['scope']} ({r['at'][:10]}, {r['proof']})" if r else "НЕТ разрешения"); sys.exit(0 if r else 2)
+    else:
+        for r in rows: print(r["status"], r["who"], r.get("handle"), r["scope"])
+
+
+def use(path, where, source=None, tier="A", handle=None):
+    if tier not in TIERS:
+        print(f"СТОП: уровень {tier}? Есть: {TIERS}"); sys.exit(2)
+    b = blocked(f"{source} {handle}")
+    if b:
+        print(f"СТОП: источник в списке жалоб ({b.get('who') or b.get('handle')}): {b.get('why')}. Не использовать."); sys.exit(2)
+    if tier == "C" and not (handle and perm_ok(handle)):
+        print(f"СТОП: нет разрешения от {handle}. Сначала запрос и photo.py perm add."); sys.exit(2)
+    if tier in "BD" and not source:
+        print("СТОП: для уровня B/D нужен --source (ссылка на оригинал)"); sys.exit(2)
     rows = load()
     h = sha(path)
     for r in recent_rows(rows):
         if r["sha"] == h and r["where"] != where:
             print(f"СТОП: это фото уже было {r['at'][:16]} в «{r['where']}». Найди другое: python3 -I tools/photo.py find \"…\"")
             sys.exit(2)
-    rows.append({"sha": h, "file": str(path), "where": where, "at": datetime.now().isoformat(timespec="minutes"), "source": source})
+    rows.append({"sha": h, "file": str(path), "where": where, "at": datetime.now().isoformat(timespec="minutes"), "source": source, "tier": tier, "handle": handle})
     save(rows)
-    print("ок, записано")
+    print(f"ок, записано (уровень {tier}: {TIERS[tier]})")
 
 
 def main(a):
@@ -118,7 +176,10 @@ def main(a):
     elif cmd == "get":
         get(a[1], a[2])
     elif cmd == "use":
-        use(a[1], a[a.index("--where") + 1])
+        opt = lambda k: a[a.index(k) + 1] if k in a else None
+        use(a[1], opt("--where"), opt("--source"), opt("--tier") or "A", opt("--handle"))
+    elif cmd == "perm":
+        perm(a[1:])
     elif cmd == "recent":
         for r in recent_rows(load()):
             print(r["at"], r["where"], pathlib.Path(r["file"]).name)
