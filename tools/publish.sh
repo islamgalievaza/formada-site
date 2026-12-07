@@ -21,5 +21,6 @@ sh tools/deploy.sh | tail -2
 [ $# -gt 0 ] && git add "$@" && git -c user.name="Azamat Islamgaliev" -c user.email="islamgalievaza@users.noreply.github.com" commit -q -m "$MSG
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
-K=$(cat ~/.github_key); git push -q "https://x-access-token:${K}@github.com/islamgalievaza/formada-site.git" main 2>&1 | sed "s/${K}/***/g"
+GHU() { if [ -d /home/user/formada-site/.git ]; then echo "https://github.com/islamgalievaza/$1.git"; else echo "https://x-access-token:$(cat ~/.github_key)@github.com/islamgalievaza/$1.git"; fi; }  # в облаке ключ подставляет прокси GitHub
+K=$(cat ~/.github_key); git push -q "$(GHU formada-site)" main 2>&1 | sed "s/${K}/***/g"
 echo "опубликовано"
