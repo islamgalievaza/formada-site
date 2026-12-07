@@ -11,6 +11,7 @@ import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles'
 import { cafes, allCafeDishes } from '../../data/cafes';
 import { upcoming, TYPES, price } from '../../data/events';
 import SportHome from '../../components/SportHome.astro';
+import Matchboard from '../../components/Matchboard.astro';
 import KcalDuel from '../../components/KcalDuel.astro';
 import People from '../../components/People.astro';
 import PhotoStory from '../../components/PhotoStory.astro';
@@ -32,7 +33,13 @@ const pool = photoArts.filter((a) => a !== lead).slice(0, 6);
 const news = all.filter((a) => a.data.rubric === 'news' && a !== lead && (lang !== 'ru' || !pool.includes(a))).slice(0, 5);
 const uzLead = lang === 'uz' ? (all.find((a) => a.data.photo && a.data.rubric !== 'news') ?? null) : null;
 const uzPics = lang === 'uz' ? all.filter((a) => a.data.photo && a !== uzLead) : [];
-const uzSide = uzPics.slice(0, 2);
+// Табло (шахматы, финал Кубка) — как на русской главной: пока событие впереди или идёт; каждое занимает место одного материала сбоку.
+const now0 = Date.now();
+const uzBoards = lang === 'uz' ? [
+  ...(live.match.games.some((g) => +new Date(g.start) + 6 * 3600e3 > now0) ? [live.match] : []),
+  ...((live as any).cup && now0 > +new Date((live as any).cup.games[0].start) - 3 * 86400e3 && now0 < +new Date((live as any).cup.games[0].start) + 86400e3 ? [(live as any).cup] : []),
+] : [];
+const uzSide = uzPics.slice(0, Math.max(0, 2 - uzBoards.length));
 const uzMosaic = uzPics.slice(2, 6);
 const dp = dishPhotos as Record<string, { src: string }>;
 const uzKinds = [
@@ -117,7 +124,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
         <p class="today-date"><span class="hand">{c.hand}</span></p>
         <div class="today-grid">
           <PhotoStory a={uzLead} size="xl" eager lang={lang} />
-          <div class="today-side">{uzSide.map((a) => <PhotoStory a={a} size="m" lang={lang} />)}</div>
+          <div class="today-side">{uzBoards.map((m) => <Matchboard m={m} lang="uz" />)}{uzSide.map((a) => <PhotoStory a={a} size="m" lang={lang} />)}</div>
         </div>
       </section>
       <nav class="kinds" aria-label={c.tools}>

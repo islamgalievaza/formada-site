@@ -34,7 +34,14 @@
     "watch": "YouTube-канал FIDE · фан-зона в университете Вебстер",
     "url": "/ru/zhurnal/sindarov-gukesh-match/",
     "source": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "uz": {
+      "title": "Shaxmat boʻyicha jahon chempionligi uchun oʻyin",
+      "a": "Sindarov",
+      "b": "Gukesh",
+      "url": "/uz/zhurnal/sindarov-gukesh-10-partiya/",
+      "watch": "FIDE YouTube kanali"
+    }
   },
   "cup": {
     "title": "Финал Кубка Узбекистана по футболу",
@@ -59,6 +66,14 @@
     ],
     "watch": "Счёт — по данным ПФЛ",
     "url": "/ru/zhurnal/lokomotiv-navbahor-final-kubka-uzbekistana-2026/",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "uz": {
+      "title": "Futbol boʻyicha Oʻzbekiston kubogi finali",
+      "a": "Navbahor",
+      "b": "Lokomotiv",
+      "url": "/uz/zhurnal/lokomotiv-navbahor-final-kubka-uzbekistana-2026/",
+      "watch": "Hisob — PFL maʼlumotlari",
+      "sport": "futbol"
+    }
   }
 }

@@ -2,37 +2,50 @@
 // Табло главного матча: счёт, отсчёт до следующей партии (считается в браузере), ссылка на материал.
 import live from '../data/live.json';
 // m — любое табло из live.json (match — шахматы, cup — финал Кубка); unit 'match' — один матч вместо серии партий.
-interface Props { m?: any }
+interface Props { m?: any; lang?: string }
 const m = Astro.props.m ?? live.match;
 const one = m.unit === 'match';
+const uz = Astro.props.lang === 'uz' && m.uz ? m.uz : null;
+// подпись под счётом по-узбекски считаем из русской (её обновляют скрипты счёта), чтобы не вести два текста
+const afterUz = (ru: string) => {
+  const g = ru.match(/после (\d+) парт/); if (g) return `${g[1]} partiyadan soʻng · gʻalabaga 7,5 ochko`;
+  if (/матч окончен/.test(ru)) return 'oʻyin yakunlandi';
+  if (/идёт матч/.test(ru)) return 'oʻyin davom etmoqda · «Paxtakor» stadioni';
+  if (/финал окончен/.test(ru)) return 'final yakunlandi · PFL maʼlumotlari';
+  if (/10 декабря/.test(ru)) return '10-dekabr, 18:00 · «Paxtakor» stadioni';
+  return '';
+};
+const L = uz
+  ? { tag: one ? uz.sport : 'oʻyin', title: uz.title, a: uz.a, b: uz.b, url: uz.url, after: afterUz(m.after), watch: uz.watch, next: one ? 'boshlanishiga' : 'keyingi partiya' }
+  : { tag: one ? m.sport.toLowerCase() : 'матч', title: m.title, a: m.a.name, b: m.b.name, url: m.url, after: m.after, watch: m.watch, next: one ? 'до начала' : 'следующая партия' };
 ---
-<a class="board" href={m.url}>
-  <span class="board-top"><span class="board-live">{one ? m.sport.toLowerCase() : 'матч'}</span>{m.title}</span>
+<a class="board" href={L.url}>
+  <span class="board-top"><span class="board-live">{L.tag}</span>{L.title}</span>
   <span class="board-row">
-    <span class="board-side">{m.a.flag && <span class="board-flag">{m.a.flag}</span>}<span class="board-name">{m.a.name}</span></span>
+    <span class="board-side">{m.a.flag && <span class="board-flag">{m.a.flag}</span>}<span class="board-name">{L.a}</span></span>
     <span class="board-score"><b>{m.a.score}</b><i>:</i><b>{m.b.score}</b></span>
-    <span class="board-side r">{m.b.flag && <span class="board-flag">{m.b.flag}</span>}<span class="board-name">{m.b.name}</span></span>
+    <span class="board-side r">{m.b.flag && <span class="board-flag">{m.b.flag}</span>}<span class="board-name">{L.b}</span></span>
   </span>
-  <span class="board-after">{m.after}</span>
-  <span class="board-next" data-games={JSON.stringify(m.games)} data-one={one ? '1' : ''}><span class="board-next-l">{one ? 'до начала' : 'следующая партия'}</span><span class="board-cd">—</span></span>
-  <span class="board-watch">{m.watch}</span>
+  <span class="board-after">{L.after}</span>
+  <span class="board-next" data-games={JSON.stringify(m.games)} data-one={one ? '1' : ''} data-uz={uz ? '1' : ''}><span class="board-next-l">{L.next}</span><span class="board-cd">—</span></span>
+  <span class="board-watch">{L.watch}</span>
 </a>
 <script>
   document.querySelectorAll<HTMLElement>('.board-next').forEach((el) => {
     const games: { n: number; start: string }[] = JSON.parse(el.dataset.games || '[]');
     const label = el.querySelector('.board-next-l')!, cd = el.querySelector('.board-cd')!;
-    const one = !!el.dataset.one;
+    const one = !!el.dataset.one, uz = !!el.dataset.uz;
     const tick = () => {
       const now = Date.now();
       const live = games.find((g) => now >= +new Date(g.start) && now < +new Date(g.start) + 6 * 3600e3);
       if (live && one && now > +new Date(live.start) + 3 * 3600e3) { el.hidden = true; return; }
-      if (live) { label.textContent = one ? `${live.n}` : `${live.n}-я партия`; cd.textContent = 'идёт сейчас'; el.classList.add('on'); return; }
+      if (live) { label.textContent = one ? (uz ? 'Final' : `${live.n}`) : (uz ? `${live.n}-partiya` : `${live.n}-я партия`); cd.textContent = uz ? 'hozir' : 'идёт сейчас'; el.classList.add('on'); return; }
       const g = games.find((x) => +new Date(x.start) > now);
       if (!g) { el.hidden = true; return; }
       const s = Math.floor((+new Date(g.start) - now) / 1000);
       const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), mi = Math.floor((s % 3600) / 60), se = s % 60;
-      label.textContent = one ? `${g.n} через` : `${g.n}-я партия через`;
-      cd.textContent = d > 0 ? `${d} д ${h} ч ${mi} мин` : `${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}:${String(se).padStart(2, '0')}`;
+      label.textContent = uz ? (one ? 'Finalgacha' : `${g.n}-partiyagacha`) : (one ? `${g.n} через` : `${g.n}-я партия через`);
+      cd.textContent = d > 0 ? (uz ? `${d} kun ${h} soat ${mi} daq` : `${d} д ${h} ч ${mi} мин`) : `${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}:${String(se).padStart(2, '0')}`;
     };
     tick(); setInterval(tick, 1000);
   });
