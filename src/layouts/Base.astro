@@ -39,7 +39,7 @@ const fresh = (await articles(lang)).slice(0, 6);
 // Разметка сайта и издания — только на главных
 const site = new URL('/', Astro.site).href;
 const siteLd = route === '' ? [
-  { '@context': 'https://schema.org', '@type': 'NewsMediaOrganization', name: 'Formada', url: site, logo: new URL('/logo-512.png', Astro.site).href, sameAs: ['https://t.me/formada_uzb'], publishingPrinciples: new URL(href(lang, 'kak-my-rabotaem'), Astro.site).href },
+  { '@context': 'https://schema.org', '@type': 'NewsMediaOrganization', name: 'Formada', url: site, logo: new URL('/logo-512.png', Astro.site).href, sameAs: ['https://t.me/formada_uzb', 'https://www.instagram.com/formada.uz', 'https://www.threads.com/@formada.uz', 'https://www.youtube.com/@formadauz'], publishingPrinciples: new URL(href(lang, 'kak-my-rabotaem'), Astro.site).href },
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Formada', url: abs(lang), inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru' },
 ] : [];
 const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zhurnal' && path.startsWith(href(lang, 'rubrika')));
@@ -123,6 +123,9 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
         </ul>
         <ul class="foot-links">
           <li><a href="https://t.me/formada_uzb">Telegram · Formada.uz</a></li>
+          <li><a href="https://www.instagram.com/formada.uz" rel="me">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@formadauz" rel="me">YouTube Shorts</a></li>
+          <li><a href="https://www.threads.com/@formada.uz" rel="me">Threads</a></li>
           {BOT_ON && <li><a href="https://t.me/Formada_app">{s.coach}</a></li>}
           {lang === 'ru' && <li><a href="/ru/reklama/">Реклама на Formada</a></li>}
           <li><a href={href(lang, 'kak-my-rabotaem')}>{lang === 'ru' ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></li>
