@@ -47,7 +47,6 @@ const pools = covers as Record<string, Cover[]>;
 const turn: Record<string, number> = {};
 const coverOf = (e: { type: string }) => { const p = pools[e.type]; if (!p?.length) return null; const k = turn[e.type] ?? 0; turn[e.type] = k + 1; return p[k % p.length]; };
 const stripC = strip.map((e) => ({ e, c: coverOf(e) }));
-const credits = [...new Map(stripC.filter((x) => x.c).map((x) => [x.c!.src, x.c!])).values()];
 const medalColor: Record<string, string> = { gold: '#e6b400', silver: '#9aa5ad', bronze: '#c26b2c' };
 const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short' });
 ---
@@ -92,7 +91,6 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
       ))}
       <a class="wk wk-all" href="/ru/afisha/"><strong>Вся афиша</strong><span>забеги, турниры, йога и открытые тренировки</span></a>
     </div>
-    {credits.length > 0 && <p class="wk-credits">Фото на обложках — иллюстрации, не с самих событий: {credits.map((c, i) => <>{i > 0 && ', '}<a href={c.url} rel="nofollow noopener" target="_blank">{c.author}</a> ({c.license})</>)}, Wikimedia Commons.</p>}
   </section>
 )}
 
@@ -101,13 +99,11 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
     <h2>Итоги недели: наши</h2>
     <div class="medal-grid">
       {results.map((r) => (
-        <a class="md md-face" href={r.link} rel={r.ext ? "nofollow noopener" : undefined} target={r.ext ? "_blank" : undefined} data-src={r.ext ? "1" : undefined} style={`--mc:${medalColor[r.medal] ?? sportColor[r.sport] ?? '#1f7a54'};--kc:${sportColor[r.sport] ?? '#0f3a2b'}`}>
-          <span class="md-ring">{r.photo ? <img src={r.photo} width="160" height="160" alt="" loading="lazy" decoding="async" /> : <Icon name={sportIcon[r.sport] ?? 'karate'} size={30} stroke={1.8} />}</span>
+        <a class="md md-face" href={r.link} rel={r.ext ? "nofollow noopener" : undefined} target={r.ext ? "_blank" : undefined} data-src={r.ext ? "1" : undefined} style={`--mc:${medalColor[r.medal] ?? '#d8dfd9'};--kc:${sportColor[r.sport] ?? '#0f3a2b'}`}>
+          <span class="md-ring">{r.photo ? <img src={r.photo} width="120" height="120" alt="" loading="lazy" decoding="async" /> : <Icon name={sportIcon[r.sport] ?? 'karate'} size={24} stroke={1.8} />}</span>
           <span class="md-body">
-            <span class="md-top"><span class="md-sport">{r.sport}</span>{r.medal && <span class={`md-medal ${r.medal}`}>{medalName[r.medal]}</span>}<span class="md-date">{fmtD(r.date)}</span></span>
+            <span class="md-top">{r.medal ? <span class={`md-medal ${r.medal}`}>{medalName[r.medal]}</span> : r.score && <span class="md-sc">{r.score}</span>}<span>{r.sport} · {fmtD(r.date)}</span></span>
             <strong>{r.title}</strong>
-            {r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}
-            <span class="md-what">{r.text}</span>
           </span>
         </a>
       ))}

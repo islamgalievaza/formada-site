@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { t, href, langPaths, type Lang } from '../../i18n';
+import covers from '../../data/afisha-covers.json';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -42,4 +43,7 @@ const rules = ru
     ))}
   </ol>
   <p class="note">{ru ? 'Связаться с редакцией:' : 'Tahririyat bilan aloqa:'} <a href="https://t.me/formada_uzb">t.me/formada_uzb</a></p>
+  {ru && (
+    <p class="note" id="foto-afisha">Фото на обложках афиши на главной — иллюстрации по виду спорта, не с самих событий. Авторы: {[...new Map(Object.values(covers).flat().map((c: any) => [c.url, c])).values()].map((c: any, i) => <>{i > 0 && ', '}<a href={c.url} rel="nofollow noopener" target="_blank">{c.author}</a> ({c.license})</>)}, Wikimedia Commons.</p>
+  )}
 </Base>
