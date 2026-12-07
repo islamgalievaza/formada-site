@@ -99,7 +99,12 @@
    "url": "https://chekhov.uz/clubs/farhad",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.283634,
+   "lon": 69.193096,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-gagarin",
@@ -189,7 +194,12 @@
    "url": "https://nikasport.uz",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.277337,
+   "lon": 69.205131,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-fidokor",
@@ -374,7 +384,12 @@
    "url": "https://befit.uz/contacts/",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.324358,
+   "lon": 69.2959,
+   "exact": true
+  }
  },
  {
   "slug": "befit-eco",
@@ -420,7 +435,12 @@
    "url": "https://befit.uz/contacts/",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.309849,
+   "lon": 69.295199,
+   "exact": true
+  }
  },
  {
   "slug": "befit-one",
@@ -470,7 +490,12 @@
    "url": "https://befit.uz/contacts/",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.324358,
+   "lon": 69.2959,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-salom",
@@ -517,7 +542,12 @@
    "url": "https://chekhov.uz/clubs/salom",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.327608,
+   "lon": 69.34314,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-underground",
@@ -563,7 +593,12 @@
    "url": "https://chekhov.uz/clubs/underground",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.328739,
+   "lon": 69.323359,
+   "exact": true
+  }
  },
  {
   "slug": "nika-sport-chimgan",
@@ -687,7 +722,12 @@
    "url": "https://ozonefc-newport.uz/",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.312844,
+   "lon": 69.330096,
+   "exact": true
+  }
  },
  {
   "slug": "top-gym-parkent",
@@ -744,7 +784,12 @@
    "url": "https://1fit.app/en/tashkent/studios/2507-top-gym-ttz",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.359585,
+   "lon": 69.387564,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-sagban",
@@ -771,7 +816,12 @@
    "url": "https://chekhov.uz/clubs/sagban",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.344128,
+   "lon": 69.232432,
+   "exact": true
+  }
  },
  {
   "slug": "befit-sky",
@@ -816,7 +866,12 @@
    "url": "https://befit.uz/contacts/",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.316244,
+   "lon": 69.252625,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-anhor",
@@ -983,7 +1038,12 @@
    "url": "https://nikasport.uz",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.213637,
+   "lon": 69.208293,
+   "exact": true
+  }
  },
  {
   "slug": "fitmax-yashnobod",
@@ -1071,7 +1131,12 @@
    "url": "https://chekhov.uz/clubs/family",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.369601,
+   "lon": 69.318067,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-yulduz",
@@ -1118,7 +1183,12 @@
    "url": "https://chekhov.uz/clubs/yulduz",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.322739,
+   "lon": 69.282773,
+   "exact": true
+  }
  },
  {
   "slug": "lemonfit-one",
@@ -1155,7 +1225,12 @@
    "url": "https://www.goldenpages.uz/company/?Id=108063",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.36729,
+   "lon": 69.305087,
+   "exact": true
+  }
  },
  {
   "slug": "nero-fit",
@@ -1191,7 +1266,12 @@
    "url": "https://www.goldenpages.uz/company/?Id=116447",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.332696,
+   "lon": 69.288485,
+   "exact": true
+  }
  },
  {
   "slug": "nika-sport-yunusobod",
