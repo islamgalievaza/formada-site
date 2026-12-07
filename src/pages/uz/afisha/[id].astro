@@ -55,7 +55,7 @@ const icsHref = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
 const mapHref = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent([allEvents.find((x) => x.id === e.id)!.place, e.address].filter(Boolean).join(', ') + ', Ташкент');
 const line = [e.end_date ? when : d(e.date, { weekday: 'short', day: 'numeric', month: 'long' }), e.time, dname && `${dname}`, priceUz(e)].filter(Boolean).join(' · ');
 ---
-<Base lang="uz" title={title} description={description} route={`afisha/${e.id}`} alts={['ru', 'uz']} noindex={past} jsonld={ld}>
+<Base lang="uz" title={title} description={description} route={`afisha/${e.id}`} image={`/og/ev-uz-${e.id}.png`} alts={['ru', 'uz']} noindex={past} jsonld={ld}>
   <article class="evp" style={`--tc:${T.color}`}>
     <Crumbs items={items} />
     {cover && <figure class="evp-cover"><img src={cover.src.replace('-800.jpg', '.jpg')} srcset={`${cover.src} 800w, ${cover.src.replace('-800.jpg', '.jpg')} 1600w`} sizes="(max-width: 860px) 100vw, 820px" alt="" width="1600" height="900" fetchpriority="high" /><figcaption>Illyustratsiya, tadbirning oʻzidan emas · <a href={cover.url} rel="nofollow noopener">{cover.author}</a>, {cover.license}</figcaption></figure>}

@@ -58,7 +58,7 @@ const faqLd = {
 const photo = (dishPhotos as Record<string, { src: string; big: string; author: string; license: string; url: string }>)[dish.slug];
 const related = dishes.filter((d) => d.slug !== dish.slug).slice(0, 6);
 ---
-<Base lang={lang} title={copy.title} description={copy.desc} route={`kaloriya/${dish.slug}`} image={photo?.big} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
+<Base lang={lang} title={copy.title} description={copy.desc} route={`kaloriya/${dish.slug}`} image={`/og/dish-${lang}-${dish.slug}.png`} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
   <section>
     <Crumbs items={items} />
     <h1>{copy.h1}</h1>

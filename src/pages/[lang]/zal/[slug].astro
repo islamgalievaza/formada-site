@@ -38,7 +38,7 @@ const minPrice = (x: Gym) => (x.prices.length ? Math.min(...x.prices.map((p) => 
 const title = lang === 'ru' ? `${name}: цены, часы работы, адрес — Formada` : `${name}: narxlar, ish vaqti, manzil — Formada`;
 const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов, часы работы, адрес и как записаться.` : `${name} (${d.uz}): abonement narxlari, ish vaqti, manzil va qanday yozilish.`;
 ---
-<Base lang={lang} title={title} description={desc} route={`zal/${gym.slug}`} noindex={!!gym.demo} jsonld={gym.demo ? [] : [crumbsLd(Astro.site!, items, here), ld]}>
+<Base lang={lang} title={title} description={desc} route={`zal/${gym.slug}`} image={`/og/gym-${lang}-${gym.slug}.png`} noindex={!!gym.demo} jsonld={gym.demo ? [] : [crumbsLd(Astro.site!, items, here), ld]}>
   {gym.demo && <p class="demo">{c.demo}</p>}
   <section>
     <Crumbs items={items} />
