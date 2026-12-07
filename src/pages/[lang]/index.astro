@@ -78,6 +78,7 @@ const c = {
     read: 'Yana oʻqing', dishes: 'Taomlarimizda qancha kaloriya bor', allDishes: 'Barcha taomlar',
   },
 }[lang];
+const SHOW_HEROES = false; // рубрика «Что я ем за неделю», вернём позже
 ---
 <Base lang={lang} title={c.title} description={c.desc} route="">
   {lang === 'ru' ? (
@@ -191,7 +192,8 @@ const c = {
     </div>
   </section>
 
-  {lang === 'ru' && (
+  {/* Рубрика «Что я ем за неделю» скрыта 07.12 по просьбе Азамата — вернуть: SHOW_HEROES = true */}
+  {SHOW_HEROES && lang === 'ru' && (
     <section class="heroes">
       <div class="heroes-text">
         <span class="hand">новая рубрика</span>

@@ -5,7 +5,7 @@
 import json, re, urllib.request, urllib.parse, datetime as dt, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-OUT = HERE.parents[2] / "Мониторинг"
+OUT = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/formada-portal").is_dir() else pathlib.Path("/home/user/formada-portal"))(HERE.parents[2]) / "Мониторинг"
 SEEDS = {
     "ru": ["калорийность ", "сколько калорий в ", "калории в ", "как похудеть ", "похудеть за ", "диета для ",
            "зал ташкент ", "фитнес ташкент ", "спортзал ", "бассейн ташкент ", "йога ташкент ", "бег ташкент ",

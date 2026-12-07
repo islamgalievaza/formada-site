@@ -12,7 +12,7 @@
 import json, re, sys, time, urllib.parse, urllib.request, urllib.error, datetime as dt, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
-PORTAL = HERE.parents[2]                                  # Портал
+PORTAL = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/formada-portal").is_dir() else pathlib.Path("/home/user/formada-portal"))(HERE.parents[2])                                  # Портал
 OUT = PORTAL / "Мониторинг"
 SRC = PORTAL / "Соцсети" / "Источники для разрешений v1.0.md"
 SEEN = HERE / "ig_seen.json"
