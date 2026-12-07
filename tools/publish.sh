@@ -22,5 +22,13 @@ sh tools/deploy.sh | tail -2
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
 GHU() { if [ -d /home/user/formada-site/.git ]; then echo "https://github.com/islamgalievaza/$1.git"; else echo "https://x-access-token:$(cat ~/.github_key)@github.com/islamgalievaza/$1.git"; fi; }  # в облаке ключ подставляет прокси GitHub
-K=$(cat ~/.github_key); git push -q "$(GHU formada-site)" main 2>&1 | sed "s/${K}/***/g"
+K=$(cat ~/.github_key); U="$(GHU formada-site)"
+# Сначала забрать чужие коммиты (на ноутбуке у main нет upstream — простой git pull молча ничего не делает), потом отправить; при гонке — ещё раз.
+for t in 1 2 3; do
+  git pull -q --rebase --autostash "$U" main 2>&1 | sed "s/${K}/***/g"
+  if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then git rebase --abort; echo "КОНФЛИКТ — не отправлено, разобрать вручную"; exit 1; fi
+  git push -q "$U" HEAD:main 2>&1 | sed "s/${K}/***/g"
+  [ "$(git ls-remote "$U" refs/heads/main | cut -c1-40)" = "$(git rev-parse HEAD)" ] && break
+  [ $t = 3 ] && { echo "push не прошёл за 3 попытки"; exit 1; }; sleep 5
+done
 echo "опубликовано"
