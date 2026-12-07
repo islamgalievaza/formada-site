@@ -10,9 +10,9 @@
     "b": {
       "name": "Гукеш",
       "flag": "IN",
-      "score": "4"
+      "score": "5"
     },
-    "after": "после 10 партий из 14 · до победы 7,5",
+    "after": "после 11 партий из 14 · до победы 7,5",
     "games": [
       {
         "n": 11,
@@ -34,7 +34,7 @@
     "watch": "YouTube-канал FIDE · фан-зона в университете Вебстер",
     "url": "/ru/zhurnal/sindarov-gukesh-match/",
     "source": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "uz": {
       "title": "Shaxmat boʻyicha jahon chempionligi uchun oʻyin",
       "a": "Sindarov",
