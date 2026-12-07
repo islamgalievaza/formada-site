@@ -1,0 +1,40 @@
+---
+// Первый экран «B» (дни без партии): главное фото на всю ширину, заголовок поверх.
+// Если матч ещё идёт — узкая полоса счёта над фото со ссылкой на материал матча.
+import live from '../data/live.json';
+import { href } from '../i18n';
+import { rubricName, rubricColor, fmtDateShort, readingMinutes, minLabel, cardImage, heroSrcset, type Article } from '../articles';
+interface Props { a: Article; eager?: boolean }
+const { a, eager = false } = Astro.props;
+const m = live.match;
+const hasNext = m.games.some((g) => +new Date(g.start) + 6 * 3600e3 > Date.now());
+---
+<div class="hero-b">
+  {hasNext && (
+    <a class="scorebar" href={m.url}>
+      <span class="board-live">матч</span>
+      <span class="sb-names"><span>{m.a.name}</span><b>{m.a.score}<i>:</i>{m.b.score}</b><span>{m.b.name}</span></span>
+      <span class="sb-next" data-games={JSON.stringify(m.games)}></span>
+    </a>
+  )}
+  <a class="hero-full" href={href('ru', 'zhurnal', a.data.slug)} style={`--rc:${rubricColor[a.data.rubric]}`}>
+    <img src={cardImage(a)} srcset={heroSrcset(a)} sizes="(max-width: 1280px) 100vw, 1240px" width="1600" height="840" alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    {a.data.kicker && <span class="kick">{a.data.kicker}</span>}
+    <span class="hero-cap">
+      <span class="meta"><span class="rdot"></span>{rubricName.ru[a.data.rubric]} · {fmtDateShort('ru', a.data.date)} · {minLabel('ru', readingMinutes(a))}</span>
+      <strong>{a.data.title}</strong>
+      <span class="s">{a.data.description}</span>
+    </span>
+  </a>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.sb-next').forEach((el) => {
+    const games: { n: number; start: string }[] = JSON.parse(el.dataset.games || '[]');
+    const now = Date.now();
+    const g = games.find((x) => +new Date(x.start) + 6 * 3600e3 > now);
+    if (!g) { el.closest('.scorebar')?.remove(); return; }
+    const d = new Date(g.start).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', timeZone: 'Asia/Tashkent' });
+    const t = new Date(g.start).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Tashkent' });
+    el.textContent = `${g.n}-я партия — ${d} в ${t}`;
+  });
+</script>

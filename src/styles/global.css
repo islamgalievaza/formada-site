@@ -733,3 +733,26 @@ a.pp:hover img{transform:scale(1.04)}
 .tg-strip-b{flex:none;color:var(--lime);font-weight:700;white-space:nowrap}
 .tg-strip:hover .tg-strip-b{text-decoration:underline}
 @media (max-width:480px){.tg-strip{flex-wrap:wrap}.tg-strip-b{flex-basis:100%;padding-left:48px}}
+
+/* Первый экран v2 (07.12): A — фото + табло в день партии, B — фото на всю ширину в остальные дни */
+.today[data-hero=calm] .hero-a,.today[data-hero=match] .hero-b{display:none}
+.today .today-grid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.today .lead-a img{aspect-ratio:16/9}
+@media (max-width:820px){.today .today-grid{grid-template-columns:1fr}.today .today-grid .board{order:-1}}
+.hero-b{display:grid;gap:10px}
+.scorebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--ink);color:var(--on-ink);border-radius:14px;padding:10px 16px;text-decoration:none;font-size:14px;font-weight:600}
+.scorebar:hover{background:var(--ink-2)}
+.sb-names{display:inline-flex;align-items:center;gap:10px;color:#fff;font-family:var(--display);font-weight:700}
+.sb-names b{color:var(--lime);font-size:20px;font-variant-numeric:tabular-nums}
+.sb-names i{font-style:normal;color:var(--on-ink-muted);margin:0 2px}
+.sb-next{color:var(--on-ink-muted);margin-left:auto}
+.hero-full{position:relative;display:block;border-radius:22px;overflow:hidden;background:var(--ink);color:#fff;text-decoration:none;aspect-ratio:21/9;min-height:380px}
+.hero-full img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform .6s}
+.hero-full .kick{z-index:2}
+.hero-full:hover img{transform:scale(1.03)}
+.hero-cap{position:absolute;inset:auto 0 0 0;display:flex;flex-direction:column;gap:10px;padding:120px clamp(18px,4vw,44px) clamp(20px,3vw,36px);background:linear-gradient(transparent,rgba(5,20,13,.55) 35%,rgba(5,20,13,.92))}
+.hero-cap .meta{color:rgba(255,255,255,.85)}
+.hero-cap strong{font-family:var(--display);font-weight:700;font-size:clamp(24px,3.6vw,44px);line-height:1.1;max-width:24ch;text-wrap:balance}
+.hero-cap .s{max-width:62ch;color:rgba(255,255,255,.85);font-size:16px;line-height:1.5}
+@media (max-width:820px){.hero-full{aspect-ratio:4/5;min-height:0}.hero-cap .s{display:none}.sb-next{margin-left:0;width:100%;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.hero-full img{transition:none}}
