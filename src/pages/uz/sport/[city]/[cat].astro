@@ -1,0 +1,47 @@
+---
+import NearMe from '../../../../components/NearMe.astro';
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import AdSlot from '../../../../components/AdSlot.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { CITIES, CATS, CATS_UZ, places, MIN_LIST, placeNameUz } from '../../../../data/places';
+import { districts } from '../../../../data';
+export function getStaticPaths() {
+  const keys = new Set(places.filter((p) => p.city !== 'other').map((p) => `${p.city}|${p.category}`));
+  return [...keys].map((k) => { const [city, cat] = k.split('|'); return { params: { city, cat } }; });
+}
+const { city, cat } = Astro.params as { city: string; cat: string };
+const C = CITIES[city]; const K = CATS[cat]; const KU = CATS_UZ[cat];
+const list = places.filter((p) => p.city === city && p.category === cat).map((p) => ({ ...p, nm: placeNameUz(p) })).sort((a, b) => Number(!!b.address) - Number(!!a.address) || a.nm.localeCompare(b.nm, 'uz'));
+const byDist = city === 'tashkent' ? districts.map((d) => ({ d, n: list.filter((p) => (p as any).district === d.slug).length })).filter((x) => x.n) : [];
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport', url: '/uz/sport/' }, { name: C.uz, url: `/uz/sport/${city}/` }, { name: KU.many }];
+const ld = [crumbsLd(Astro.site!, items, `/uz/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/uz/mesto/${p.slug}/`, name: p.nm })) }];
+---
+<Base lang="uz" title={`${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={`${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{C.uz}da {KU.many.toLowerCase()}</h1>
+    <p class="lead">OpenStreetMap maʼlumotlari boʻyicha {list.length} ta joy. Manzil, ish vaqti va qanday borishni koʻrish uchun bosing.</p>
+  </section>
+  {list.length > 2 && <NearMe target="#pl-list" lang="uz" />}
+  <div class="pl-list" id="pl-list">
+    {list.map((p) => (
+      <a class="pl" href={`/uz/mesto/${p.slug}/`} style={`--kc:${K.color}`} data-lat={p.lat} data-lon={p.lon}>
+        <strong>{p.nm}</strong>
+        <span>{p.address ?? 'manzil aniqlanmoqda'}</span>
+        <span class="pl-tags">{p.opening_hours && <em>ish vaqti bor</em>}{p.phone && <em>telefon</em>}{(p.website || p.instagram || p.telegram) && <em>sayt yoki ijtimoiy tarmoq</em>}</span>
+      </a>
+    ))}
+  </div>
+  {byDist.length > 0 && <section>
+    <h2>Toshkent tumanlari boʻyicha</h2>
+    <p class="chips">{byDist.map(({ d, n }) => <a href={`/uz/zallar/${d.slug}/`}>{d.uz} · {n}</a>)}</p>
+  </section>}
+  <AdSlot slot="article" />
+  <p class="note">Maʼlumot: © OpenStreetMap ishtirokchilari (ODbL litsenziyasi). Xato topdingizmi yoki oʻz joyingizni qoʻshmoqchimisiz — <a href="https://t.me/formada_uzb?direct">bizga yozing</a>.</p>
+</Base>
+<style>
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;color:var(--fg);background:var(--surface)}
+  .chips a:hover{border-color:var(--accent)}
+</style>

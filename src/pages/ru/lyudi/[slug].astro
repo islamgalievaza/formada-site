@@ -6,6 +6,7 @@ import { INBOX, CHANNEL } from '../../../i18n';
 import Icon from '../../../components/Icon.astro';
 import sport from '../../../data/sport.json';
 import live from '../../../data/live.json';
+import peopleUz from '../../../data/people-uz.json';
 
 export function getStaticPaths() {
   return (sport.people as any[]).map((p) => ({ params: { slug: p.slug }, props: { p } }));
@@ -22,7 +23,7 @@ const description = `${p.name} — ${kind[p.kind].toLowerCase()}, ${p.sport.toLo
 const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: kind[p.kind], nationality: { '@type': 'Country', name: 'Узбекистан' }, image: `https://formada.uz${p.photo.src}`, description: p.why, url: `https://formada.uz/ru/lyudi/${p.slug}/` }];
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта', url: '/ru/lyudi/' }, { name: p.name }];
 ---
-<Base lang="ru" title={title} description={description} route={`lyudi/${p.slug}`} alts={['ru']} image={p.photo.src} jsonld={ld}>
+<Base lang="ru" title={title} description={description} route={`lyudi/${p.slug}`} alts={(peopleUz as Record<string, unknown>)[p.slug] ? ['ru', 'uz'] : ['ru']} image={p.photo.src} jsonld={ld}>
   <Crumbs items={items} />
   <article class="who">
     <figure class="who-pic">

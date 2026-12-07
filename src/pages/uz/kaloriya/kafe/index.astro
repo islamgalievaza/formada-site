@@ -1,0 +1,51 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import CafeTable from '../../../../components/CafeTable.astro';
+import LightLegend from '../../../../components/LightLegend.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { cafes, allCafeDishesUz as allCafeDishes } from '../../../../data/cafes';
+
+const n = allCafeDishes.length;
+const light = [...allCafeDishes].sort((a, b) => a.kcal - b.kcal).slice(0, 10);
+const heavy = [...allCafeDishes].sort((a, b) => b.kcal - a.kcal).slice(0, 10);
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/kaloriya/' }, { name: 'Toshkent kafelari' }];
+const title = 'Toshkent kafelaridagi taomlar kaloriyasi: Evos, Les Ailes, Max Way, Oqtepa va boshqalar';
+const desc = `Toshkentdagi ${cafes.chains.length} ta tarmoqning ${n} ta taomi: kaloriya, oqsil, yogʻ va uglevod. Lavash, burger, pitsa, shaurma. Eng yengil va eng ogʻir taomlar.`;
+---
+<Base lang="uz" title={`${title} — Formada`} description={desc} route="kaloriya/kafe" alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, '/uz/kaloriya/kafe/')]}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Toshkent kafelarida kaloriya</h1>
+    <p class="lead">{cafes.chains.length} ta tarmoqdan {n} ta taom: biz haqiqatan buyurtma qiladigan lavash, burger yoki pitsada qancha kaloriya bor.</p>
+  </section>
+
+  <div class="grid chains">
+    {cafes.chains.map((c) => (
+      <a class="card" href={`/uz/kaloriya/kafe/${c.slug}/`}>
+        <strong>{c.chain}</strong>
+        <span class="k">{c.dishes[0].kcal}–{c.dishes[c.dishes.length - 1].kcal}</span>
+        <span class="s">kkal · {c.dishes.length} ta taom</span>
+      </a>
+    ))}
+  </div>
+
+  <LightLegend lang="uz" />
+  <section>
+    <h2>Eng yengil 10 ta taom</h2>
+    <CafeTable rows={light} showChain lang="uz" />
+  </section>
+  <section>
+    <h2>Eng kaloriyali 10 ta taom</h2>
+    <CafeTable rows={heavy} showChain lang="uz" />
+  </section>
+
+  <BotCta lang="uz" tag="cafe_list_uz" text="Kafeda buyurtma qildingizmi? Rasmga oling — Formada murabbiyi hisoblab, kunlik limitga yozib qoʻyadi" />
+
+  <section class="faq">
+    <h3>Raqamlar qayerdan</h3>
+    <p>Porsiya vazni — tarmoq sayti yoki ilovasidagi menyudan. Agar tarmoq kaloriyani eʼlon qilsa, shuni qoʻyamiz («tarmoqdan»). Boʻlmasa, tahririyat taom tarkibi boʻyicha hisoblaydi («baho»): lavash, goʻsht, sous, pishloq. Baho haqiqiysidan 10–20% farq qilishi mumkin: kafelarda sousni har xil soladi.</p>
+    <p class="note">Maʼlumot {cafes.checked.split('-').reverse().join('.')} da yigʻilgan. Menyu oʻzgaradi — farq koʻrsangiz, <a href="https://t.me/formada_uzb">Telegram</a>ga yozing. <a href="/uz/kak-my-rabotaem/">Qanday ishlaymiz</a></p>
+  </section>
+</Base>

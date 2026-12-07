@@ -1,0 +1,65 @@
+---
+// Odam sahifasi (oʻzbekcha): kim, asosiysi, manba. Haftalik natijalar faqat ruscha boʻlgani uchun bu yerda yoʻq.
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { INBOX, CHANNEL } from '../../../i18n';
+import Icon from '../../../components/Icon.astro';
+import sport from '../../../data/sport.json';
+import uz from '../../../data/people-uz.json';
+const U = uz as Record<string, { name: string; sport: string; line: string; why: string }>;
+const all = (sport.people as any[]).filter((p) => U[p.slug]).map((p) => ({ ...p, ...U[p.slug] }));
+
+export function getStaticPaths() {
+  const U2 = uz as Record<string, { name: string; sport: string; line: string; why: string }>;
+  return (sport.people as any[]).filter((p) => U2[p.slug]).map((p) => ({ params: { slug: p.slug }, props: { p: { ...p, ...U2[p.slug] } } }));
+}
+const { p } = Astro.props as { p: any };
+const kind: Record<string, string> = { athlete: 'Sportchi', blogger: 'Bloger', coach: 'Murabbiy' };
+const others = all.filter((x) => x.slug !== p.slug).slice(0, 4);
+const title = `${p.name}: ${p.sport.toLowerCase()}, natijalar va yangiliklar | Formada`;
+const description = `${p.name} — ${kind[p.kind].toLowerCase()}, ${p.sport.toLowerCase()}. ${p.line}`.slice(0, 200);
+const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: kind[p.kind], nationality: { '@type': 'Country', name: 'Oʻzbekiston' }, image: `https://formada.uz${p.photo.src}`, description: p.why, url: `https://formada.uz/uz/lyudi/${p.slug}/` }];
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport odamlari', url: '/uz/lyudi/' }, { name: p.name }];
+---
+<Base lang="uz" title={title} description={description} route={`lyudi/${p.slug}`} alts={['ru', 'uz']} image={p.photo.src} jsonld={ld}>
+  <Crumbs items={items} />
+  <article class="who">
+    <figure class="who-pic">
+      <img src={p.photo.src} alt={p.name} width="500" height="600" />
+      <figcaption>Surat: <a href={p.photo.url} rel="nofollow noopener">{p.photo.author}</a>, {p.photo.license}</figcaption>
+    </figure>
+    <div class="who-text">
+      <span class="pp-k">{p.sport} · {kind[p.kind].toLowerCase()}</span>
+      <h1>{p.name}</h1>
+      <p class="who-line">{p.line}</p>
+      <p>{p.why}</p>
+      <ul class="who-facts">
+        <li><b>{p.sport}</b><span>sport turi</span></li>
+        <li><b>{kind[p.kind]}</b><span>kim</span></li>
+      </ul>
+      <div class="evp-actions">
+        <a class="btn" href={CHANNEL} rel="noopener">Telegramda kuzatish</a>
+        <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `p:${p.slug}`, t: p.name, u: `/uz/lyudi/${p.slug}/`, k: 'Odamlar' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>Saralanganlarga</span></button>
+        <button type="button" class="btn-o" data-share={p.name}><Icon name="share" size={18} stroke={2} /><span>Ulashish</span></button>
+      </div>
+      <a class="evp-src" href={p.source_url} rel="nofollow noopener">Manba</a>
+    </div>
+  </article>
+
+  <section class="people">
+    <h2>Yana sport odamlari</h2>
+    <div class="people-row">
+      {others.map((x) => (
+        <a class="pp" href={`/uz/lyudi/${x.slug}/`}>
+          <img src={x.photo.src} alt={x.name} width="500" height="600" loading="lazy" />
+          <figcaption><span class="pp-k">{x.sport}</span><strong>{x.name}</strong></figcaption>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <aside class="cta">
+    <p>Oʻzbekistonda mashq qilasiz, musobaqalarda qatnashasiz yoki sport haqida blog yuritasizmi? Natijalaringiz haqida aytib bering.</p>
+    <a class="btn" href={INBOX} rel="noopener">Oʻzim haqimda aytish</a>
+  </aside>
+</Base>

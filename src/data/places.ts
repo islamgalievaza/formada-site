@@ -45,3 +45,45 @@ export const distKm = (a: Place, b: Place) => {
 };
 /** У места достаточно данных для отдельной индексируемой страницы: адрес, телефон, сайт или часы. */
 export const rich = (p: Place) => [p.address, p.phone, p.website, p.opening_hours, p.instagram, p.telegram].filter(Boolean).length >= 1;
+
+// ── Узбекская версия ──
+export const CATS_UZ: Record<string, { one: string; many: string }> = {
+  gym: { one: 'Fitnes va trenajyor zali', many: 'Fitnes-klublar va trenajyor zallari' },
+  pool: { one: 'Basseyn', many: 'Basseynlar' },
+  martial: { one: 'Yakkakurash', many: 'Yakkakurash seksiyalari' },
+  tennis: { one: 'Tennis va padel', many: 'Tennis va padel kortlari' },
+  football: { one: 'Futbol maydoni', many: 'Futbol va mini-futbol maydonlari' },
+  stadium: { one: 'Stadion', many: 'Stadionlar' },
+  yoga: { one: 'Yoga', many: 'Yoga studiyalari' },
+  dance: { one: 'Raqs', many: 'Raqs studiyalari' },
+  chess: { one: 'Shaxmat', many: 'Shaxmat klublari' },
+  ice: { one: 'Muz maydoni', many: 'Muz maydonlari' },
+  horse: { one: 'Ot sporti', many: 'Ot sporti klublari' },
+  kids: { one: 'Bolalar sport maktabi', many: 'Bolalar sport maktablari' },
+  shop: { one: 'Sport tovarlari', many: 'Sport tovarlari doʻkonlari' },
+  other_sport: { one: 'Sport', many: 'Boshqa sport joylari' },
+};
+/** «в Ташкенте» по-узбекски: Toshkentda. */
+export const cityInUz = (c: string) => (c === 'other' ? 'Oʻzbekistonda' : `${CITIES[c].uz}da`);
+// Общие слова в названиях из OSM → узбекский; остальное (имена, бренды) — транслитом.
+const WORDS: [RegExp, string][] = [
+  [/спортивный комплекс|спорткомплекс/gi, 'sport majmuasi'], [/тренажёрный зал|тренажерный зал|качалка/gi, 'trenajyor zali'], [/спорт ?зал|спортзал/gi, 'sport zali'],
+  [/фитнес[- ]?клуб/gi, 'fitnes klub'], [/фитнес[- ]?центр/gi, 'fitnes markaz'], [/фитнес/gi, 'fitnes'], [/мини[- ]?стадион/gi, 'mini stadion'],
+  [/центральный стадион/gi, 'markaziy stadion'], [/городской стадион/gi, 'shahar stadioni'], [/стадион университета/gi, 'universitet stadioni'], [/стадион/gi, 'stadion'],
+  [/настольный теннис/gi, 'stol tennisi'], [/теннисный комплекс/gi, 'tennis majmuasi'], [/теннисный корт/gi, 'tennis korti'], [/детский бассейн/gi, 'bolalar basseyni'],
+  [/городской бассейн/gi, 'shahar basseyni'], [/зимний бассейн/gi, 'qishki basseyn'], [/плавательный центр/gi, 'suzish markazi'], [/бассейн/gi, 'basseyn'],
+  [/мини футбол площадка/gi, 'mini futbol maydoni'], [/баскетбольная площадка/gi, 'basketbol maydoni'], [/баскетбольная секция/gi, 'basketbol seksiyasi'],
+  [/футбольная школа/gi, 'futbol maktabi'], [/футбольный интернат/gi, 'futbol internati'], [/футбол клуб/gi, 'futbol klubi'], [/картодром/gi, 'kartodrom'],
+  [/скалодром/gi, 'skalodrom'], [/велотрек/gi, 'velotrek'], [/велосипедный базар/gi, 'velosiped bozori'], [/дворец бокса/gi, 'boks saroyi'], [/бильярдная/gi, 'bilyardxona'],
+  [/спорт магазин/gi, 'sport doʻkoni'], [/база спортивной гребли/gi, 'eshkak eshish bazasi'], [/вольная борьба|волная борьба/gi, 'erkin kurash'], [/спорткомплекс по фехтованию/gi, 'qilichbozlik sport majmuasi'],
+  [/прокат горнолыжного снаряжения/gi, 'togʻ chang‘isi jihozlari ijarasi'], [/ремонт лыж и сноубордов/gi, 'chang‘i va snoubord taʼmiri'], [/турник/gi, 'turnik'],
+];
+const TR: Record<string, string> = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'yo', ж: 'j', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'x', ц: 's', ч: 'ch', ш: 'sh', щ: 'sh', ъ: 'ʼ', ы: 'i', ь: '', э: 'e', ю: 'yu', я: 'ya', ў: 'oʻ', қ: 'q', ғ: 'gʻ', ҳ: 'h' };
+const translit = (s: string) => s.replace(/[а-яёўқғҳ]/gi, (ch) => { const lo = ch.toLowerCase(); const t = TR[lo] ?? ''; return ch === lo ? t : t.charAt(0).toUpperCase() + t.slice(1); });
+export const placeNameUz = (p: Place) => {
+  let s = p.name.uz || p.name.ru;
+  if (!/[а-яё]/i.test(s)) return s;
+  for (const [a, b] of WORDS) s = s.replace(a, b);
+  s = translit(s).replace(/‘/g, 'ʻ');
+  return s.charAt(0).toUpperCase() + s.slice(1);
+};

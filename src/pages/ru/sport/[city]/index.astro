@@ -11,7 +11,7 @@ const { city } = Astro.params as { city: string };
 const C = CITIES[city]; const all = inCity(city); const cats = cityCats(city);
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Спорт', url: '/ru/sport/' }, { name: C.ru }];
 ---
-<Base lang="ru" title={`Спорт ${C.in}: залы, бассейны, секции — ${all.length} мест | Formada`} description={`Где заниматься спортом ${C.in}: ${cats.slice(0, 5).map((k) => CATS[k].many.toLowerCase()).join(', ')}. Адреса, часы работы и контакты.`} route={`sport/${city}`} alts={['ru']} noindex={all.length < 3} jsonld={[crumbsLd(Astro.site!, items, `/ru/sport/${city}/`)]}>
+<Base lang="ru" title={`Спорт ${C.in}: залы, бассейны, секции — ${all.length} мест | Formada`} description={`Где заниматься спортом ${C.in}: ${cats.slice(0, 5).map((k) => CATS[k].many.toLowerCase()).join(', ')}. Адреса, часы работы и контакты.`} route={`sport/${city}`} alts={['ru', 'uz']} noindex={all.length < 3} jsonld={[crumbsLd(Astro.site!, items, `/ru/sport/${city}/`)]}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>Спорт {C.in}</h1>

@@ -95,9 +95,8 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           <a href={href(lang, 'zhurnal')} class:list={[{ on: active('zhurnal') }]}>{s.nav.mag}</a>
           <a href={href(lang, 'kaloriya')} class:list={[{ on: active('kaloriya') }]}>{s.nav.kcal}</a>
           <a href={href(lang, 'uprazhneniya')} class:list={[{ on: active('uprazhneniya') || active('uprazhnenie') }]}>{lang === 'ru' ? 'Упражнения' : 'Mashqlar'}</a>
-          {lang !== 'ru' && <a href={href(lang, 'kalkulyator')} class:list={[{ on: active('kalkulyator') }]}>{s.nav.calc}</a>}
-          {lang === 'ru' ? <a href="/ru/sport/" class:list={[{ on: path.startsWith('/ru/sport') || path.startsWith('/ru/mesto') || active('zallar') || active('zal') }]}>Спорт</a> : <a href={href(lang, 'zallar')} class:list={[{ on: active('zallar') || active('zal') }]}>{s.nav.gyms}</a>}
-          {lang === 'ru' && <a href="/ru/lyudi/" class:list={[{ on: path.startsWith('/ru/lyudi') }]}>Люди</a>}
+          <a href={`/${lang}/sport/`} class:list={[{ on: path.startsWith(`/${lang}/sport`) || path.startsWith(`/${lang}/mesto`) || active('zallar') || active('zal') }]}>{lang === 'ru' ? 'Спорт' : 'Sport'}</a>
+          <a href={`/${lang}/lyudi/`} class:list={[{ on: path.startsWith(`/${lang}/lyudi`) }]}>{lang === 'ru' ? 'Люди' : 'Odamlar'}</a>
         </nav>
         <a class="srch-head" href={searchUrl} aria-label={lang === 'ru' ? 'Поиск по сайту' : 'Saytdan qidirish'}><Icon name="search" size={18} stroke={2.2} /></a>
         <a class="tg-head" href={CHANNEL} rel="noopener" aria-label={lang === 'ru' ? 'Telegram-канал Formada' : 'Formada Telegram kanali'}><Icon name="brand-telegram" size={16} stroke={2} /><span>Telegram</span></a>

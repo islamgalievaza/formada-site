@@ -1,0 +1,30 @@
+---
+// Odamlar sahifasi (oʻzbekcha): faqat people-uz.json da tarjimasi bor odamlar.
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { INBOX } from '../../../i18n';
+import sport from '../../../data/sport.json';
+import uz from '../../../data/people-uz.json';
+const U = uz as Record<string, { name: string; sport: string; line: string; why: string }>;
+const people = (sport.people as any[]).filter((p) => U[p.slug]).map((p) => ({ ...p, ...U[p.slug] }));
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport odamlari' }];
+---
+<Base lang="uz" title="Oʻzbekiston sport odamlari: chempionlar, murabbiylar va atletlar | Formada" description="Sindarov, Jalolov, Abdusattorov, Keldiyorova va boshqalar: kim ular, nimaga erishgan. Qisqa va manbalar bilan." route="lyudi" alts={['ru', 'uz']}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Sport odamlari</h1>
+    <p class="lead">Chempionlarimiz, murabbiylar va atletlar: kim ular va hozir nima bilan band.</p>
+  </section>
+  <div class="people-grid">
+    {people.map((p) => (
+      <a class="pp" href={`/uz/lyudi/${p.slug}/`}>
+        <img src={p.photo.src} alt={p.name} width="500" height="600" loading="lazy" />
+        <figcaption><span class="pp-k">{p.sport}</span><strong>{p.name}</strong><span class="pp-why">{p.line}</span></figcaption>
+      </a>
+    ))}
+  </div>
+  <aside class="cta">
+    <p>Murabbiy, atlet yoki fitnes-blogermisiz? Natijalaringiz bilan boʻlishing — eng yaxshi hikoyalar toʻplamga va kanalimizga tushadi.</p>
+    <a class="btn" href={INBOX} rel="noopener">Oʻzim haqimda aytish</a>
+  </aside>
+</Base>

@@ -24,7 +24,7 @@ const hours = p.opening_hours ? (p.opening_hours.trim() === '24/7' ? 'кругл
 const where = p.city !== 'other' ? C.in : 'в Узбекистане';
 const desc = `${p.name.ru} — ${K.ru.toLowerCase()} ${where}${p.address ? `, ${p.address}` : ''}. Адрес на карте${p.opening_hours ? ', часы работы' : ''}${p.phone ? ', телефон' : ''} и что рядом.`;
 ---
-<Base lang="ru" title={`${p.name.ru} — ${K.ru.toLowerCase()} ${where} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru']} noindex={!rich(p)} jsonld={ld}>
+<Base lang="ru" title={`${p.name.ru} — ${K.ru.toLowerCase()} ${where} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!rich(p)} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
   <article class="plc">
     <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{K.ru}{p.city !== 'other' && ` · ${C.ru}`}</span></div>

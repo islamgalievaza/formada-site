@@ -1,0 +1,50 @@
+{
+ "javokhir-sindarov": {
+  "name": "Javohir Sindarov",
+  "sport": "Shaxmat",
+  "line": "Shaxmat tojini talashmoqda va amaldagi jahon chempionidan oldinda.",
+  "why": "Jahon toji uchun oʻyinda daʼvogar: 7 partiyadan keyin Gukeshdan 4,5:2,5 hisobida oldinda."
+ },
+ "nodirbek-abdusattorov": {
+  "name": "Nodirbek Abdusattorov",
+  "sport": "Shaxmat",
+  "line": "2021-yilgi tezkor shaxmat boʻyicha jahon chempioni. Samarqandda birinchi doskada shaxsiy oltin oldi.",
+  "why": "2021-yilgi tezkor shaxmat boʻyicha jahon chempioni, Samarqanddagi 2026-yilgi Olimpiadada birinchi doskada shaxsiy oltin oldi; reytingi 2780 (2026-yil oktyabr)."
+ },
+ "bakhodir-jalolov": {
+  "name": "Bahodir Jalolov",
+  "sport": "Boks",
+  "line": "Ikki karra olimpiya chempioni. Professional ringda birorta ham magʻlubiyat yoʻq.",
+  "why": "Ikki karra olimpiya chempioni, magʻlubiyatsiz professional ogʻir vazn bokschisi; 17.10.2026 da Londonda Solomon Dakresni yengdi."
+ },
+ "abdukodir-khusanov": {
+  "name": "Abduqodir Husanov",
+  "sport": "Futbol",
+  "line": "«Manchester Siti» va Oʻzbekiston terma jamoasi himoyachisi.",
+  "why": "«Manchester Siti» va terma jamoa himoyachisi; Kursiv reytingi boʻyicha Instagramdagi eng mashhur oʻzbek futbolchisi."
+ },
+ "akbar-djuraev": {
+  "name": "Akbar Djurayev",
+  "sport": "Ogʻir atletika",
+  "line": "2026-yilgi jahon chempionatida uchta oltin va 110 kg gacha vaznda jahon rekordlari.",
+  "why": "Ningbodagi (Xitoy) 2026-yilgi jahon chempionatida 110 kg vaznda uchta oltin yutdi va jahon rekordlarini yangiladi (siltab koʻtarish 198, jami 432)."
+ },
+ "diyora-keldiyorova": {
+  "name": "Diyora Keldiyorova",
+  "sport": "Dzyudo",
+  "line": "Yozgi sport turlarida Oʻzbekistonning birinchi olimpiya chempionkasi. Kuzda tatamiga qaytdi.",
+  "why": "Yozgi sport turlarida Oʻzbekistonning birinchi olimpiya chempionkasi; 2026-yil kuzida katta sportga qaytdi."
+ },
+ "mikhail-volinkin": {
+  "name": "Mixail Volinkin",
+  "sport": "Bodibilding",
+  "line": "Markaziy Osiyodan IFBB professional kartasini olgan birinchi kulturist.",
+  "why": "Markaziy Osiyodan IFBB pro-kartasini olgan birinchi sportchi (Arnold Amateur 2018 mutlaq gʻolibi)."
+ },
+ "rustam-kasimdzhanov": {
+  "name": "Rustam Qosimjonov",
+  "sport": "Shaxmat",
+  "line": "Samarqanddagi Shaxmat olimpiadasida gʻolib boʻlgan terma jamoa murabbiyi.",
+  "why": "Samarqanddagi 2026-yilgi Shaxmat olimpiadasida gʻolib boʻlgan terma jamoa murabbiyi."
+ }
+}

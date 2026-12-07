@@ -24,7 +24,7 @@ const quick = ru
   <script define:vars={{ lang }}>
     const SEC = lang === 'ru'
       ? [['/kaloriya/produkt', 'Продукты'], ['/kaloriya/kafe', 'Кафе'], ['/kaloriya', 'Калории'], ['/kalkulyator', 'Калькуляторы'], ['/zhurnal', 'Журнал'], ['/rubrika', 'Журнал'], ['/uprazhnen', 'Упражнения'], ['/afisha', 'Афиша'], ['/zal', 'Залы'], ['/mesto', 'Спорт'], ['/sport', 'Спорт'], ['/lyudi', 'Люди']]
-      : [['/kaloriya/produkt', 'Mahsulotlar'], ['/kaloriya', 'Kaloriya'], ['/kalkulyator', 'Kalkulyator'], ['/zhurnal', 'Jurnal'], ['/rubrika', 'Jurnal'], ['/uprazhnen', 'Mashqlar'], ['/zal', 'Zallar']];
+      : [['/kaloriya/produkt', 'Mahsulotlar'], ['/kaloriya/kafe', 'Kafe'], ['/kaloriya', 'Kaloriya'], ['/kalkulyator', 'Kalkulyator'], ['/zhurnal', 'Jurnal'], ['/rubrika', 'Jurnal'], ['/uprazhnen', 'Mashqlar'], ['/afisha', 'Afisha'], ['/zal', 'Zallar'], ['/mesto', 'Sport'], ['/sport', 'Sport'], ['/lyudi', 'Odamlar']];
     const sec = (u) => (SEC.find(([p]) => u.includes(p)) || [, ''])[1];
     const norm = (x) => x.toLowerCase().replace(/ё/g, 'е').replace(/[ʻʼ‘’']/g, '').replace(/[^\p{L}\p{N}\s]/gu, ' ');
     const q = document.getElementById('q'), out = document.getElementById('r'), n = document.getElementById('n');

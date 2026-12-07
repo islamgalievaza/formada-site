@@ -1,0 +1,26 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import Icon from '../../../../components/Icon.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { CITIES, CATS, CATS_UZ, inCity, cityCats, places } from '../../../../data/places';
+export function getStaticPaths() {
+  return Object.keys(CITIES).filter((c) => c !== 'other' && places.some((p) => p.city === c)).map((city) => ({ params: { city } }));
+}
+const { city } = Astro.params as { city: string };
+const C = CITIES[city]; const all = inCity(city); const cats = cityCats(city);
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport', url: '/uz/sport/' }, { name: C.uz }];
+---
+<Base lang="uz" title={`${C.uz}da sport: zallar, basseynlar, seksiyalar — ${all.length} ta joy | Formada`} description={`${C.uz}da qayerda sport bilan shugʻullanish: ${cats.slice(0, 5).map((k) => CATS_UZ[k].many.toLowerCase()).join(', ')}. Manzil, ish vaqti va kontaktlar.`} route={`sport/${city}`} alts={['ru', 'uz']} noindex={all.length < 3} jsonld={[crumbsLd(Astro.site!, items, `/uz/sport/${city}/`)]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{C.uz}da sport</h1>
+    <p class="lead">Xaritada {all.length} ta joy: nima bilan shugʻullanmoqchi ekaningizni tanlang.</p>
+  </section>
+  <div class="cat-grid">
+    {cats.map((k) => {
+      const n = all.filter((p) => p.category === k).length;
+      return <a class="cat" href={`/uz/sport/${city}/${k}/`} style={`--kc:${CATS[k].color}`}><span class="cat-i"><Icon name={CATS[k].icon} size={26} /></span><strong>{CATS_UZ[k].many}</strong><span class="cat-n">{n}</span></a>;
+    })}
+  </div>
+</Base>

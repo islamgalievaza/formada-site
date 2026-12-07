@@ -16,7 +16,7 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блю�
 const title = 'Калорийность блюд в кафе Ташкента: Evos, Les Ailes, Max Way, Oqtepa и другие';
 const desc = `Калории, белки, жиры и углеводы ${n} блюд из ${cafes.chains.length} сетей Ташкента: лаваши, бургеры, пицца, шаурма. Самые лёгкие и самые тяжёлые позиции.`;
 ---
-<Base lang="ru" title={`${title} — Formada`} description={desc} route="kaloriya/kafe" alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, '/ru/kaloriya/kafe/')]}>
+<Base lang="ru" title={`${title} — Formada`} description={desc} route="kaloriya/kafe" alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, '/ru/kaloriya/kafe/')]}>
   <section class="page-head">
     <Crumbs items={items} />
     <h1>Калории в кафе Ташкента</h1>

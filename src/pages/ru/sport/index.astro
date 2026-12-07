@@ -7,7 +7,7 @@ import { places, CITIES, CATS, inCity, cityCats } from '../../../data/places';
 const cities = Object.keys(CITIES).filter((c) => c !== 'other' && inCity(c).length > 0).sort((a, b) => inCity(b).length - inCity(a).length);
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Спорт по городам' }];
 ---
-<Base lang="ru" title="Где заниматься спортом в Узбекистане: залы, бассейны, секции по городам | Formada" description={`${places.length} спортивных мест в ${cities.length} городах Узбекистана: фитнес-клубы, бассейны, единоборства, теннис, футбол, детские спортшколы. Адреса, часы, контакты.`} route="sport" alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, '/ru/sport/')]}>
+<Base lang="ru" title="Где заниматься спортом в Узбекистане: залы, бассейны, секции по городам | Formada" description={`${places.length} спортивных мест в ${cities.length} городах Узбекистана: фитнес-клубы, бассейны, единоборства, теннис, футбол, детские спортшколы. Адреса, часы, контакты.`} route="sport" alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, '/ru/sport/')]}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>Спорт по городам Узбекистана</h1>

@@ -104,11 +104,11 @@ export default defineConfig({
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
         if (d) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;
-        const pl = p.match(/^\/ru\/mesto\/([^/]+)\/$/);
+        const pl = p.match(/^\/(?:ru|uz)\/mesto\/([^/]+)\/$/);
         if (pl) return richPlace.has(pl[1]);
-        const sc = p.match(/^\/ru\/sport\/([^/]+)\/([^/]+)\/$/);
+        const sc = p.match(/^\/(?:ru|uz)\/sport\/([^/]+)\/([^/]+)\/$/);
         if (sc) return (cityCat[sc[1] + '|' + sc[2]] || 0) >= 2;
-        const sci = p.match(/^\/ru\/sport\/([^/]+)\/$/);
+        const sci = p.match(/^\/(?:ru|uz)\/sport\/([^/]+)\/$/);
         if (sci) return (cityCount[sci[1]] || 0) >= 3;
         const ev = p.match(/^\/ru\/afisha\/([^/]+)\/$/);
         if (ev) return !pastEvents.has(ev[1]);

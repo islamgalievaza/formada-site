@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import { crumbsLd } from '../../../crumbs';
+import { places, CITIES, CATS, inCity, cityCats } from '../../../data/places';
+const cities = Object.keys(CITIES).filter((c) => c !== 'other' && inCity(c).length > 0).sort((a, b) => inCity(b).length - inCity(a).length);
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Shaharlar boʻyicha sport' }];
+---
+<Base lang="uz" title="Oʻzbekistonda qayerda sport bilan shugʻullanish: zallar, basseynlar, seksiyalar | Formada" description={`Oʻzbekistonning ${cities.length} ta shahrida ${places.length} ta sport joyi: fitnes-klublar, basseynlar, yakkakurash, tennis, futbol, bolalar sport maktablari. Manzil, ish vaqti, kontaktlar.`} route="sport" alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, '/uz/sport/')]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>Oʻzbekiston shaharlarida sport</h1>
+    <p class="lead">{places.length} ta joy: zallar, basseynlar, seksiyalar, kortlar va stadionlar. Manzil va kontaktlar OpenStreetMap maʼlumotlari boʻyicha — borishdan oldin ish vaqti va narxni aniqlang.</p>
+  </section>
+  <div class="city-grid">
+    {cities.map((c) => (
+      <a class="city" href={`/uz/sport/${c}/`}>
+        <strong>{CITIES[c].uz}</strong>
+        <span class="city-n">{inCity(c).length} ta joy</span>
+        <span class="city-cats">{cityCats(c).slice(0, 6).map((k) => <span style={`--kc:${CATS[k].color}`}><Icon name={CATS[k].icon} size={16} stroke={2} /></span>)}</span>
+      </a>
+    ))}
+  </div>
+</Base>

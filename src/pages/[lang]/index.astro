@@ -190,6 +190,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
       <a class="tool" href={href(lang, 'kalkulyator', 'kalorii')}><span class="tool-n">kcal</span><strong>{c.calc}</strong><span class="s">{c.calcText}</span></a>
       <a class="tool" href={href(lang, 'zallar')}><span class="tool-n">{realGyms.length}</span><strong>{c.gymsT}</strong><span class="s">{c.gymsText}</span></a>
       {lang === 'ru' && <a class="tool" href="/ru/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Калории в кафе</strong><span class="s">Evos, Les Ailes, Max Way и ещё {cafes.chains.length - 3} сетей Ташкента</span></a>}
+      {lang === 'uz' && <a class="tool" href="/uz/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Kafelarda kaloriya</strong><span class="s">Evos, Les Ailes, Max Way va Toshkentning yana {cafes.chains.length - 3} ta tarmogʻi</span></a>}
     </div>
   </section>
 

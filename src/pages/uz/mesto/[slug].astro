@@ -1,0 +1,60 @@
+---
+import StaticMap from '../../../components/StaticMap.astro';
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Icon from '../../../components/Icon.astro';
+import AdSlot from '../../../components/AdSlot.astro';
+import { crumbsLd } from '../../../crumbs';
+import { places, CITIES, CATS, CATS_UZ, cityInUz, distKm, rich, placeNameUz, type Place } from '../../../data/places';
+export function getStaticPaths() { return places.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props as { p: Place };
+const C = CITIES[p.city]; const K = CATS[p.category]; const KU = CATS_UZ[p.category];
+const name = placeNameUz(p);
+const near = places.filter((q) => q.slug !== p.slug).map((q) => ({ q, d: distKm(p, q) })).filter((x) => x.d < 5).sort((a, b) => a.d - b.d).slice(0, 6);
+const ig = p.instagram ? (p.instagram.startsWith('http') ? p.instagram : `https://instagram.com/${p.instagram.replace(/^@/, '')}`) : null;
+const tg = p.telegram ? (p.telegram.startsWith('http') ? p.telegram : `https://t.me/${p.telegram.replace(/^@/, '')}`) : null;
+const yandex = `https://yandex.uz/maps/?pt=${p.lon},${p.lat}&z=17&l=map`;
+const google = `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
+const osm = `https://www.openstreetmap.org/${p.osm_type}/${p.osm_id}`;
+const cityLink = p.city !== 'other' ? `/uz/sport/${p.city}/${p.category}/` : '/uz/sport/';
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport', url: '/uz/sport/' }, ...(p.city !== 'other' ? [{ name: C.uz, url: `/uz/sport/${p.city}/` }, { name: KU.many, url: cityLink }] : []), { name }];
+const type = p.category === 'gym' ? 'ExerciseGym' : p.category === 'pool' ? 'PublicSwimmingPool' : p.category === 'stadium' ? 'StadiumOrArena' : p.category === 'shop' ? 'SportingGoodsStore' : 'SportsActivityLocation';
+const ld = [crumbsLd(Astro.site!, items, `/uz/mesto/${p.slug}/`), { '@context': 'https://schema.org', '@type': type, name, ...(p.address ? { address: { '@type': 'PostalAddress', streetAddress: p.address, addressLocality: C.uz, addressCountry: 'UZ' } } : {}), geo: { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lon }, ...(p.phone ? { telephone: p.phone } : {}), ...(p.website ? { url: p.website } : {}), ...(p.opening_hours ? { openingHours: p.opening_hours } : {}) }];
+const D: Record<string, string> = { Mo: 'Du', Tu: 'Se', We: 'Ch', Th: 'Pa', Fr: 'Ju', Sa: 'Sh', Su: 'Ya', PH: 'bayramlar', off: 'dam olish' };
+const hours = p.opening_hours ? (p.opening_hours.trim() === '24/7' ? 'kecha-kunduz' : p.opening_hours.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH|off)\b/g, (m) => D[m]).replace(/-/g, '–').replace(/;\s*/g, '; ')) : null;
+const where = cityInUz(p.city);
+const desc = `${name} — ${where} ${KU.one.toLowerCase()}${p.address ? `, ${p.address}` : ''}. Xaritadagi manzil${p.opening_hours ? ', ish vaqti' : ''}${p.phone ? ', telefon' : ''} va yaqin atrofdagi joylar.`;
+---
+<Base lang="uz" title={`${name} — ${where} ${KU.one.toLowerCase()} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!rich(p)} jsonld={ld}>
+  <Crumbs items={items.slice(0, -1)} />
+  <article class="plc">
+    <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{KU.one}{p.city !== 'other' && ` · ${C.uz}`}</span></div>
+    <h1>{name}</h1>
+    {p.name.ru && p.name.ru !== name && <p class="muted">{p.name.ru}</p>}
+    <StaticMap lat={p.lat} lon={p.lon} title={`${name} xaritada`} href={yandex} lang="uz" />
+    <dl class="evp-facts" style={`--tc:${K.color}`}>
+      <div><dt>Manzil</dt><dd>{p.address ?? 'koʻrsatilmagan — xaritadagi nuqtaga qarang'}</dd></div>
+      {p.opening_hours && <div><dt>Ish vaqti</dt><dd>{hours}</dd></div>}
+      {p.phone && <div><dt>Telefon</dt><dd><a href={`tel:${p.phone.replace(/\s/g, '')}`}>{p.phone}</a></dd></div>}
+      {p.sports && p.sports.length > 0 && <div><dt>Sport turlari</dt><dd>{p.sports.join(', ')}</dd></div>}
+    </dl>
+    <div class="evp-actions">
+      <a class="btn" href={yandex} rel="nofollow noopener">Yandex Xaritada ochish</a>
+      <a class="chip" href={google} rel="nofollow noopener">Google Maps</a>
+      {p.website && <a class="chip" href={p.website} rel="nofollow noopener">Sayt</a>}
+      {ig && <a class="chip" href={ig} rel="nofollow noopener">Instagram</a>}
+      {tg && <a class="chip" href={tg} rel="nofollow noopener">Telegram</a>}
+    </div>
+    <p class="note">Maʼlumot OpenStreetMap dan (© OpenStreetMap ishtirokchilari, ODbL), <a href={osm} rel="nofollow noopener">xaritadagi nuqta</a>. Ish vaqti va narxlar oʻzgarishi mumkin — borishdan oldin aniqlang.</p>
+  </article>
+  {near.length > 0 && (
+    <section>
+      <h2>Yaqin atrofda</h2>
+      <div class="pl-list">
+        {near.map(({ q, d }) => <a class="pl" href={`/uz/mesto/${q.slug}/`} style={`--kc:${CATS[q.category].color}`}><strong>{placeNameUz(q)}</strong><span>{CATS_UZ[q.category].one} · {d < 1 ? `${Math.round(d * 1000)} m` : `${d.toFixed(1).replace('.', ',')} km`}</span></a>)}
+      </div>
+    </section>
+  )}
+  <AdSlot slot="article" />
+  <aside class="cta"><p>Bu sizning zalingiz yoki seksiyangizmi? Ish vaqti, narxlar va suratlarni yuboring — sahifani bepul yangilaymiz.</p><a class="btn" href="https://t.me/formada_uzb?direct" rel="noopener">Yozish</a></aside>
+</Base>

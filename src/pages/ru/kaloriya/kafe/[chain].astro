@@ -25,7 +25,7 @@ for (const d of c.dishes) { const k = d.name.split(/[\s,]/)[0].toLowerCase(); gr
 const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ from: g[g.length - 1], to: g[0], save: g[g.length - 1].kcal - g[0].kcal })).filter((x) => x.save >= 100).sort((a, b) => b.save - a.save).slice(0, 3);
 const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein / b.kcal - a.protein / a.kcal).slice(0, 3);
 ---
-<Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, here)]}>
+<Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, here)]}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>Калорийность меню {c.chain}</h1>

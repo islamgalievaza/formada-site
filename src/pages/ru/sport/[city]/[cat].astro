@@ -17,7 +17,7 @@ const byDist = city === 'tashkent' ? districts.map((d) => ({ d, n: list.filter((
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Спорт', url: '/ru/sport/' }, { name: C.ru, url: `/ru/sport/${city}/` }, { name: K.many }];
 const ld = [crumbsLd(Astro.site!, items, `/ru/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/ru/mesto/${p.slug}/`, name: p.name.ru })) }];
 ---
-<Base lang="ru" title={`${K.many} ${C.in} — ${list.length} адресов на карте | Formada`} description={`${K.many} ${C.in}: ${list.slice(0, 4).map((p) => p.name.ru).join(', ')} и другие. Адреса, часы работы, телефоны и сайты.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru']} noindex={list.length < MIN_LIST} jsonld={ld}>
+<Base lang="ru" title={`${K.many} ${C.in} — ${list.length} адресов на карте | Formada`} description={`${K.many} ${C.in}: ${list.slice(0, 4).map((p) => p.name.ru).join(', ')} и другие. Адреса, часы работы, телефоны и сайты.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>{K.many} {C.in}</h1>

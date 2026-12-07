@@ -1,0 +1,56 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import CafeTable from '../../../../components/CafeTable.astro';
+import LightLegend from '../../../../components/LightLegend.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { cafes, chainUz, type Chain } from '../../../../data/cafes';
+
+export function getStaticPaths() {
+  return cafes.chains.map((c) => ({ params: { chain: c.slug }, props: { c: chainUz(c) } }));
+}
+const { c } = Astro.props as { c: Chain };
+const official = c.dishes.filter((d) => d.src === 'официально').length;
+const lightest = c.dishes[0];
+const heaviest = c.dishes[c.dishes.length - 1];
+const here = `/uz/kaloriya/kafe/${c.slug}/`;
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/kaloriya/' }, { name: 'Toshkent kafelari', url: '/uz/kaloriya/kafe/' }, { name: c.chain }];
+const title = `${c.chain} menyusi kaloriyasi, Toshkent: ${c.dishes.length} ta taom, OYU bilan`;
+const desc = `${c.chain} taomlarida qancha kaloriya bor: ${c.dishes.length} ta taom vazni, oqsil, yogʻ va uglevodi bilan. Eng yengili — ${lightest.name} (${lightest.kcal} kkal), eng ogʻiri — ${heaviest.name} (${heaviest.kcal} kkal).`.slice(0, 200);
+const others = cafes.chains.filter((x) => x.slug !== c.slug);
+// «Чем заменить»: внутри одного вида блюда (первое слово названия) — самое тяжёлое → самое лёгкое
+const groups = new Map<string, typeof c.dishes>();
+for (const d of c.dishes) { const k = d.name.split(/[\s,]/)[0].toLowerCase(); groups.set(k, [...(groups.get(k) ?? []), d]); }
+const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ from: g[g.length - 1], to: g[0], save: g[g.length - 1].kcal - g[0].kcal })).filter((x) => x.save >= 100).sort((a, b) => b.save - a.save).slice(0, 3);
+const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein / b.kcal - a.protein / a.kcal).slice(0, 3);
+---
+<Base lang="uz" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, here)]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{c.chain} menyusi kaloriyasi</h1>
+    <p class="answer">Eng yengili — <b>{lightest.name}</b>: {lightest.kcal} kkal. Eng ogʻiri — <b>{heaviest.name}</b>: {heaviest.kcal} kkal, bu 1800 kkal kunlik meʼyorning taxminan {Math.round(heaviest.kcal / 18)}%.</p>
+  </section>
+  <LightLegend lang="uz" />
+  {easy.length > 0 && (
+    <section class="easy">
+      <h2>500 kkal gacha nima olish mumkin</h2>
+      <div class="easy-row">{easy.map((x) => <div class="easy-c"><strong>{x.name}</strong><span><b>{x.kcal}</b> kkal · oqsil {x.protein} g</span></div>)}</div>
+    </section>
+  )}
+  <h2 class="ord-h">Buyurtmangizni yigʻing</h2>
+  <p class="ord-s">Taomlarni belgilang, pastda jami chiqadi. Limitga yana sigʻadiganini yashil bilan koʻrsatamiz.</p>
+  <CafeTable rows={c.dishes} order lang="uz" />
+  {swaps.length > 0 && (
+    <section class="swaps">
+      <h2>Nima bilan almashtirish</h2>
+      <ul>{swaps.map((x) => <li><span class="was">{x.from.name}</span> → <b>{x.to.name}</b><span class="sticker">−{x.save} kkal</span></li>)}</ul>
+    </section>
+  )}
+  <p class="note">{official > 0 ? `${c.dishes.length} ta taomdan ${official} tasi — tarmoqning oʻz maʼlumoti, qolganlari — tahririyatning tarkib boʻyicha bahosi.` : 'Tarmoq kaloriyani eʼlon qilmaydi: barcha raqamlar — tahririyatning tarkib va menyudagi vazn boʻyicha bahosi.'} {c.site && <>Menyu: <a href={c.site} rel="nofollow noopener">{new URL(c.site).hostname}</a>.</>}</p>
+  <BotCta lang="uz" tag={`cafe_${c.slug.replace(/-/g, '_')}_uz`} text={`${c.chain}da buyurtma qildingizmi? Rasmga oling — Formada murabbiyi hisoblab, kunga qancha qolganini aytadi`} />
+  <section>
+    <h2>Boshqa tarmoqlar</h2>
+    <ul class="chips">{others.map((x) => <li><a href={`/uz/kaloriya/kafe/${x.slug}/`}>{x.chain}</a></li>)}</ul>
+  </section>
+</Base>
