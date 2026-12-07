@@ -5,19 +5,15 @@
     "a": {
       "name": "Синдаров",
       "flag": "UZ",
-      "score": "5,5"
+      "score": "6"
     },
     "b": {
       "name": "Гукеш",
       "flag": "IN",
-      "score": "3,5"
+      "score": "4"
     },
-    "after": "после 9 партий из 14 · до победы 7,5",
+    "after": "после 10 партий из 14 · до победы 7,5",
     "games": [
-      {
-        "n": 10,
-        "start": "2026-12-06T19:00:00+05:00"
-      },
       {
         "n": 11,
         "start": "2026-12-07T19:00:00+05:00"
@@ -37,7 +33,7 @@
     ],
     "watch": "YouTube-канал FIDE · фан-зона в университете Вебстер",
     "url": "/ru/zhurnal/sindarov-gukesh-match/",
-    "source": "https://www.gazeta.uz/ru/2026/12/04/sindarov-gukesh-9/",
-    "updated": "2026-12-05"
+    "source": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
+    "updated": "2026-12-07"
   }
 }
