@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { t, href, langPaths, type Lang } from '../../i18n';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t[lang];
+const ru = lang === 'ru';
+const title = ru ? 'Политика конфиденциальности' : 'Maxfiylik siyosati';
+const desc = ru
+  ? 'Какие данные собирают сайт formada.uz, бот @Formada_app и наши аккаунты в соцсетях, зачем и как их удалить.'
+  : 'formada.uz sayti, @Formada_app boti va ijtimoiy tarmoqlardagi akkauntlarimiz qanday maʼlumot yigʻadi, nima uchun va uni qanday oʻchirish mumkin.';
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: title }];
+const sections: [string, string, string?][] = ru
+  ? [
+      ['Кто мы', 'Formada — медиа о спортивной жизни Узбекистана: сайт formada.uz, Telegram-канал t.me/formada_uzb, аккаунты @formada.uz в Instagram и Threads, страница Formada в Facebook, канал @formadauz на YouTube и Telegram-бот @Formada_app. Эта политика описывает, какие данные мы получаем во всех этих местах.'],
+      ['Сайт formada.uz', 'Мы не просим на сайте имя, телефон или почту. Для статистики посещений стоит Яндекс Метрика: она ставит файлы cookie и собирает обезличенные данные — какие страницы открыты, с какого устройства и из какого города примерно. Эти данные нужны, чтобы понимать, какие материалы читают. Игры и калькуляторы на сайте хранят ваши ответы только в вашем браузере (localStorage) и никуда их не отправляют.'],
+      ['Бот @Formada_app', 'Бот ведёт питание, тренировки и вес. Он хранит то, что вы сами ему присылаете: сообщения, фото еды, голосовые, вес, тренировки и цели, а также ваш Telegram ID и имя в Telegram. Данные лежат в защищённой базе (Supabase) и нужны только для работы бота: считать калории, напоминать и подстраивать план. Мы не продаём их и не передаём рекламодателям. Чтобы отвечать, бот передаёт сервису искусственного интеллекта ваши сообщения и то, что нужно для ответа: как вас называть, цифры питания и тренировок. Номер телефона бот не получает и не передаёт.'],
+      ['Соцсети и комментарии', 'Через официальные API Meta (Instagram, Facebook, Threads) и Google (YouTube) мы публикуем свои посты и отвечаем на комментарии. Для этого мы получаем публичные комментарии под нашими постами и публичные посты в Threads по ключевым словам о спорте Узбекистана: имя аккаунта, текст и ссылку. Любой наш ответ сначала одобряет редактор-человек. Эти записи хранятся не дольше 30 дней и нужны только для решения, отвечать ли. Явный спам под нашими постами мы скрываем.'],
+      ['Кому передаём', 'Никому не продаём. Данные обрабатывают только сервисы, без которых ничего не работает: хостинг сайта (GitHub Pages), база данных (Supabase), сервис искусственного интеллекта для бота, Яндекс Метрика, Telegram, Meta и Google — по их собственным правилам. Если закон Узбекистана обяжет нас передать данные госорганам, мы сделаем это только в пределах закона.'],
+      ['Как удалить данные', 'Напишите боту @Formada_app или в Telegram-канал t.me/formada_uzb: «удалите мои данные». В течение 7 дней мы удалим всё, что связано с вашим Telegram ID или аккаунтом в соцсетях, и ответим, что сделано. Cookie Яндекс Метрики можно удалить в настройках браузера или отключить блокировщиком.', 'udalenie'],
+      ['Изменения', 'Если политика изменится, мы обновим эту страницу и дату ниже. Вопросы — t.me/formada_uzb.'],
+    ]
+  : [
+      ['Biz kimmiz', 'Formada — Oʻzbekiston sport hayoti haqidagi media: formada.uz sayti, t.me/formada_uzb Telegram kanali, Instagram va Threadsdagi @formada.uz akkauntlari, Facebookdagi Formada sahifasi, YouTubedagi @formadauz kanali va @Formada_app Telegram boti. Ushbu siyosat bularning barchasida qanday maʼlumot olishimizni tushuntiradi.'],
+      ['formada.uz sayti', 'Saytda ism, telefon yoki pochta soʻramaymiz. Tashriflar statistikasi uchun Yandex Metrika ishlaydi: u cookie fayllarini qoʻyadi va shaxsiylashtirilmagan maʼlumot yigʻadi — qaysi sahifalar ochilgani, qanday qurilmadan va taxminan qaysi shahardan. Saytdagi oʻyin va kalkulyatorlar javoblaringizni faqat brauzeringizda (localStorage) saqlaydi va hech qayerga yubormaydi.'],
+      ['@Formada_app boti', 'Bot ovqatlanish, mashgʻulot va vaznni yuritadi. U siz yuborgan narsalarni saqlaydi: xabarlar, ovqat suratlari, ovozli xabarlar, vazn, mashgʻulotlar va maqsadlar, shuningdek Telegram ID va Telegramdagi ismingiz. Maʼlumotlar himoyalangan bazada (Supabase) turadi va faqat bot ishlashi uchun kerak. Ularni sotmaymiz va reklama beruvchilarga bermaymiz. Javob berish uchun bot sunʼiy intellekt xizmatiga xabarlaringizni va javob uchun kerakli narsalarni yuboradi: sizga qanday murojaat qilish, ovqatlanish va mashgʻulot raqamlari. Telefon raqamini bot olmaydi va yubormaydi.'],
+      ['Ijtimoiy tarmoqlar va izohlar', 'Meta (Instagram, Facebook, Threads) va Google (YouTube) rasmiy API orqali postlarimizni joylaymiz va izohlarga javob beramiz. Buning uchun postlarimiz ostidagi ochiq izohlarni va Oʻzbekiston sporti haqidagi kalit soʻzlar boʻyicha Threadsdagi ochiq postlarni olamiz: akkaunt nomi, matn va havola. Har bir javobimizni avval inson-muharrir tasdiqlaydi. Bu yozuvlar 30 kundan ortiq saqlanmaydi. Postlarimiz ostidagi aniq spamni yashiramiz.'],
+      ['Kimga beramiz', 'Hech kimga sotmaymiz. Maʼlumotlarni faqat ishlash uchun zarur xizmatlar qayta ishlaydi: sayt xostingi (GitHub Pages), maʼlumotlar bazasi (Supabase), bot uchun sunʼiy intellekt xizmati, Yandex Metrika, Telegram, Meta va Google — ularning oʻz qoidalari boʻyicha.'],
+      ['Maʼlumotlarni qanday oʻchirish mumkin', '@Formada_app botiga yoki t.me/formada_uzb Telegram kanaliga «maʼlumotlarimni oʻchiring» deb yozing. 7 kun ichida Telegram ID yoki ijtimoiy tarmoqdagi akkauntingiz bilan bogʻliq hamma narsani oʻchiramiz va javob beramiz. Yandex Metrika cookie fayllarini brauzer sozlamalarida oʻchirish mumkin.', 'udalenie'],
+      ['Oʻzgarishlar', 'Siyosat oʻzgarsa, ushbu sahifani va quyidagi sanani yangilaymiz. Savollar — t.me/formada_uzb.'],
+    ];
+---
+<Base lang={lang} title={`${title} — Formada`} description={desc} route="konfidencialnost">
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>{title}</h1>
+    <p class="lead">{desc}</p>
+  </section>
+  <ol class="rules">
+    {sections.map(([h, p, id]) => (
+      <li id={id}><h2>{h}</h2><p>{p}</p></li>
+    ))}
+  </ol>
+  <p class="note">{ru ? 'Действует с 7 декабря 2026 года. Связаться:' : '2026-yil 7-dekabrdan amal qiladi. Aloqa:'} <a href="https://t.me/formada_uzb">t.me/formada_uzb</a></p>
+</Base>
