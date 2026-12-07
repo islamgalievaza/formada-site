@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
+import Icon from '../../../components/Icon.astro';
 import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { gyms, districts, type Gym } from '../../../data';
@@ -28,6 +29,11 @@ if (gym.phone) ld.telephone = gym.phone;
 if (gym.bookingUrl || gym.instagram) ld.sameAs = [gym.bookingUrl, gym.instagram].filter(Boolean);
 if (gym.brand) ld.brand = { '@type': 'Brand', name: gym.brand };
 if (gym.hours.length && gym.hours.every((h) => h.code)) ld.openingHours = gym.hours.map((h) => `${h.code} ${h.open}-${h.close}`);
+const ru = lang === 'ru';
+const route = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent(`${gym.name.ru}, ${gym.address.ru}`);
+const nearby = gyms.filter((x) => !x.demo && x.slug !== gym.slug && x.district === gym.district).slice(0, 4);
+const nearby2 = nearby.length ? nearby : gyms.filter((x) => !x.demo && x.slug !== gym.slug).slice(0, 4);
+const minPrice = (x: Gym) => (x.prices.length ? Math.min(...x.prices.map((p) => p.amount)) : null);
 const title = lang === 'ru' ? `${name}: цены, часы работы, адрес — Formada` : `${name}: narxlar, ish vaqti, manzil — Formada`;
 const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов, часы работы, адрес и как записаться.` : `${name} (${d.uz}): abonement narxlari, ish vaqti, manzil va qanday yozilish.`;
 ---
@@ -37,6 +43,12 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
     <Crumbs items={items} />
     <h1>{name}</h1>
     <ul class="chips">{gym.types.map((x) => <li>{s.gymTypes[x] ?? x}</li>)}</ul>
+    {gym.hours.length > 0 && <p class="open-now" data-hours={JSON.stringify(gym.hours.map((h) => [h.code, h.open, h.close]))} data-lang={lang} hidden></p>}
+    <div class="evp-actions gym-act">
+      <a class="btn-o" href={route} rel="nofollow noopener" target="_blank"><Icon name="route" size={18} stroke={2} />{ru ? 'Маршрут' : 'Yoʻnalish'}</a>
+      {gym.phone && <a class="btn-o" href={`tel:${gym.phone.replace(/\s/g, '')}`}>{ru ? 'Позвонить' : 'Qoʻngʻiroq'}</a>}
+      <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `gym:${gym.slug}`, t: name, u: here, k: ru ? 'Залы' : 'Zallar' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>{ru ? 'В избранное' : 'Saqlash'}</span></button>
+    </div>
   </section>
 
   <dl class="facts">
@@ -57,6 +69,26 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
   </section>
 
   <BotCta lang={lang} tag={`gym_${gym.slug}`} text={s.cta.gym} />
+
+  {nearby2.length > 0 && (
+    <section>
+      <h2>{nearby.length ? (ru ? `Ещё залы: ${d.ru}` : `Yana zallar: ${d.uz}`) : (ru ? 'Другие залы' : 'Boshqa zallar')}</h2>
+      <div class="pl-list">{nearby2.map((x) => <a class="pl" href={href(lang, 'zal', x.slug)}><strong>{x.name[lang]}</strong><span>{x.address[lang]}</span>{minPrice(x) && <span class="pl-tags"><em>{ru ? 'от' : 'dan'} {som(lang, minPrice(x)!)}</em></span>}</a>)}</div>
+    </section>
+  )}
+  <script>
+    document.querySelectorAll<HTMLElement>('.open-now').forEach((el) => {
+      const H = JSON.parse(el.dataset.hours!) as [string, string, string][]; const ru = el.dataset.lang === 'ru';
+      const now = new Date(Date.now() + 5 * 3600e3); const dow = now.getUTCDay(); const hm = now.toISOString().slice(11, 16);
+      const D = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
+      const inRange = (code: string) => code.split(',').some((part) => { const [a, b] = part.split('-'); if (!b) return D.indexOf(a) === dow; const i = D.indexOf(a), j = D.indexOf(b); return i <= j ? dow >= i && dow <= j : dow >= i || dow <= j; });
+      const today = H.find(([c]) => inRange(c));
+      if (!today) { el.textContent = ru ? 'Сегодня закрыто' : 'Bugun yopiq'; el.classList.add('closed'); }
+      else if (hm >= today[1] && hm < today[2]) { el.textContent = ru ? `Открыто до ${today[2]}` : `${today[2]} gacha ochiq`; el.classList.add('open'); }
+      else { el.textContent = hm < today[1] ? (ru ? `Закрыто, откроется в ${today[1]}` : `Yopiq, ${today[1]} da ochiladi`) : (ru ? 'Сегодня уже закрыто' : 'Bugun yopildi'); el.classList.add('closed'); }
+      el.hidden = false;
+    });
+  </script>
 
   <p class="note">{c.src}: {gym.source.url ? <a href={gym.source.url} rel="nofollow noopener">{new URL(gym.source.url).hostname}</a> : '—'} · {c.checked} {date(lang, gym.source.checked)}</p>
 </Base>

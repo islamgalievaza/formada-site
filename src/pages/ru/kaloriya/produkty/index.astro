@@ -22,6 +22,15 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блю�
     <span class="hand">белка на каждые 100 ккал</span>
   </section>
 
+  <div class="pf" role="search">
+    <input id="pf-q" type="search" placeholder="Найти продукт: гречка, творог, банан…" aria-label="Найти продукт" autocomplete="off" />
+    <div class="seg" role="group" aria-label="Сортировка">
+      <button type="button" class="seg-b on" data-sort="">Как есть</button>
+      <button type="button" class="seg-b" data-sort="k">Меньше ккал</button>
+      <button type="button" class="seg-b" data-sort="p">Больше белка</button>
+    </div>
+    <p class="pf-n" id="pf-n" aria-live="polite"></p>
+  </div>
   <nav class="grp-nav" aria-label="Группы продуктов">{foodGroups.map((g, i) => <a href={`#g${i}`}>{g}</a>)}</nav>
   <LightLegend />
   {foodGroups.map((g, i) => (
@@ -29,10 +38,31 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блю�
       <h2>{g}</h2>
       <div class="fd-list">
         {foods.filter((x) => x.group === g).map((x) => (
-          <a href={`/ru/kaloriya/produkt/${x.slug}/`}><Light kcal100={x.kcal} /> <span>{x.name_ru}</span><b>{Math.round(x.kcal)} ккал</b></a>
+          <a href={`/ru/kaloriya/produkt/${x.slug}/`} data-k={Math.round(x.kcal)} data-p={proteinPer100kcal(x)}><Light kcal100={x.kcal} /> <span>{x.name_ru}</span><b>{Math.round(x.kcal)} ккал</b></a>
         ))}
       </div>
     </section>
   ))}
   <p class="note">Данные: USDA FoodData Central (Министерство сельского хозяйства США), на 100 г съедобной части. Для некоторых местных продуктов взят ближайший аналог — это отмечено на странице продукта. <a href="/ru/kak-my-rabotaem/">Как мы работаем</a></p>
+  <script>
+    const q = document.getElementById('pf-q') as HTMLInputElement;
+    const n = document.getElementById('pf-n')!;
+    const lists = [...document.querySelectorAll<HTMLElement>('.fd-list')];
+    lists.forEach((l) => [...l.children].forEach((a, i) => ((a as HTMLElement).dataset.i = String(i))));
+    const norm = (x: string) => x.toLowerCase().replace(/ё/g, 'е');
+    let sort = '';
+    const run = () => {
+      const v = norm(q.value.trim()); let shown = 0;
+      for (const l of lists) {
+        const items = [...l.children] as HTMLElement[];
+        items.sort((a, b) => sort === 'k' ? +a.dataset.k! - +b.dataset.k! : sort === 'p' ? +b.dataset.p! - +a.dataset.p! : +a.dataset.i! - +b.dataset.i!).forEach((a) => l.appendChild(a));
+        let c = 0; for (const a of items) { const ok = !v || norm(a.textContent || '').includes(v); a.hidden = !ok; if (ok) c++; }
+        (l.closest('section') as HTMLElement).hidden = c === 0; shown += c;
+      }
+      (document.querySelector('.grp-nav') as HTMLElement).hidden = !!v;
+      n.textContent = v ? (shown ? `Нашлось: ${shown}` : 'Не нашли. Попробуйте короче или другое слово.') : '';
+    };
+    q.addEventListener('input', run);
+    document.querySelectorAll<HTMLElement>('.pf .seg-b').forEach((b) => b.addEventListener('click', () => { sort = b.dataset.sort!; document.querySelectorAll('.pf .seg-b').forEach((x) => x.classList.toggle('on', x === b)); run(); }));
+  </script>
 </Base>

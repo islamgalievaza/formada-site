@@ -11,7 +11,7 @@ function layoutLint() {
   for (const el of all) {
     const s = getComputedStyle(el);
     if (s.overflowX === 'visible' && s.overflowY === 'visible') continue;
-    if (el.closest('svg,[data-lint-ok]') || s.webkitLineClamp !== 'none') continue;
+    if (el.closest('svg,[data-lint-ok],.sr-only') || s.webkitLineClamp !== 'none') continue;
     const tall = el.scrollHeight - el.clientHeight, wide = el.scrollWidth - el.clientWidth;
     const scrollsX = /auto|scroll/.test(s.overflowX), scrollsY = /auto|scroll/.test(s.overflowY);
     if (tall > 2 && !scrollsY) out.push(['обрезано по высоте', name(el), `+${tall}px`]);
@@ -39,7 +39,7 @@ function layoutLint() {
   if (document.documentElement.scrollWidth > innerWidth + 1) out.push(['страница шире экрана', '', `${document.documentElement.scrollWidth - innerWidth}px`]);
   // 4. мелкие цели для пальца (только на узком экране)
   if (innerWidth < 600) for (const el of all.filter((e) => e.matches('a,button'))) {
-    const r = el.getBoundingClientRect(); if (r.height < 32 && !el.closest('p,li,td,th,figcaption,.crumbs,.note,.ev-place,.md-ev,[data-lint-ok]')) out.push(['мелкая кнопка', name(el), `${Math.round(r.width)}×${Math.round(r.height)}`]);
+    const r = el.getBoundingClientRect(); if (r.height < 32 && !el.closest('p,li,td,th,dd,figcaption,.crumbs,.note,.ev-place,.md-ev,[data-lint-ok]')) out.push(['мелкая кнопка', name(el), `${Math.round(r.width)}×${Math.round(r.height)}`]);
   }
   // 5. текст вылезает из плашки (nowrap)
   for (const el of all) { const s = getComputedStyle(el); if (s.whiteSpace === 'nowrap' && s.overflowX === 'visible' && el.scrollWidth > el.clientWidth + 2 && el.clientWidth > 0 && s.display !== 'inline') out.push(['текст шире плашки', name(el), `+${el.scrollWidth - el.clientWidth}px`]); }

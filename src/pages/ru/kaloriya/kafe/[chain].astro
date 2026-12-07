@@ -23,6 +23,7 @@ const others = cafes.chains.filter((x) => x.slug !== c.slug);
 const groups = new Map<string, typeof c.dishes>();
 for (const d of c.dishes) { const k = d.name.split(/[\s,]/)[0].toLowerCase(); groups.set(k, [...(groups.get(k) ?? []), d]); }
 const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ from: g[g.length - 1], to: g[0], save: g[g.length - 1].kcal - g[0].kcal })).filter((x) => x.save >= 100).sort((a, b) => b.save - a.save).slice(0, 3);
+const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein / b.kcal - a.protein / a.kcal).slice(0, 3);
 ---
 <Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, here)]}>
   <section class="page-head">
@@ -31,7 +32,15 @@ const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ fro
     <p class="answer">Самое лёгкое — <b>{lightest.name}</b>: {lightest.kcal} ккал. Самое тяжёлое — <b>{heaviest.name}</b>: {heaviest.kcal} ккал, это примерно {Math.round(heaviest.kcal / 18)}% дневной нормы в 1800 ккал.</p>
   </section>
   <LightLegend />
-  <CafeTable rows={c.dishes} />
+  {easy.length > 0 && (
+    <section class="easy">
+      <h2>Что взять до 500 ккал</h2>
+      <div class="easy-row">{easy.map((x) => <div class="easy-c"><strong>{x.name}</strong><span><b>{x.kcal}</b> ккал · белка {x.protein} г</span></div>)}</div>
+    </section>
+  )}
+  <h2 class="ord-h">Соберите свой заказ</h2>
+  <p class="ord-s">Отметьте блюда, внизу появится итог. Зелёным подсветим то, что ещё помещается в лимит.</p>
+  <CafeTable rows={c.dishes} order />
   {swaps.length > 0 && (
     <section class="swaps">
       <h2>Чем заменить</h2>

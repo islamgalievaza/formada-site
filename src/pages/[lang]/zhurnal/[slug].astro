@@ -38,11 +38,12 @@ const all = await articles(lang);
 const sameRubric = all.filter((x) => x.data.slug !== d.slug && x.data.rubric === d.rubric);
 const related = [...sameRubric, ...all.filter((x) => x.data.slug !== d.slug && x.data.rubric !== d.rubric)].slice(0, 3);
 const L = lang === 'ru'
-  ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте также', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Formada — спортивная жизнь Узбекистана: афиша, результаты наших спортсменов, еда и залы. Пишем своими словами и проверяем цифры по первоисточникам.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
+  ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте дальше', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Formada — спортивная жизнь Узбекистана: афиша, результаты наших спортсменов, еда и залы. Пишем своими словами и проверяем цифры по первоисточникам.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
   : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Yana oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Formada — Toshkentdagi ovqat, mashgʻulot va zallar haqidagi media. Haqiqiy narxlar va birlamchi manbalar asosida hisoblaymiz.', note: 'Material shifokor maslahatini almashtirmaydi.' };
 const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(d.title)}`;
 ---
 <Base lang={lang} title={`${d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} image={cover} ogType="article" jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
+  <div class="read-bar" aria-hidden="true"><span></span></div>
   {d.draft && <p class="demo">{L.draft}</p>}
   <article class="article" style={`--rc:${rubricColor[d.rubric]}`}>
     <header class="a-head">
@@ -91,6 +92,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
     <span>{L.share}</span>
     <a class="chip" href={tgShare} rel="noopener">{L.tg}</a>
     <button class="chip" type="button" id="copy-link" data-url={url} data-ok={L.copied}>{L.copy}</button>
+    <button class="chip fav" type="button" data-fav={JSON.stringify({ id: `a:${d.slug}`, t: d.title, u: here, k: lang === 'ru' ? 'Статьи' : 'Maqolalar' })} aria-pressed="false"><span>{lang === 'ru' ? 'В избранное' : 'Saqlash'}</span></button>
   </div>
 
   <section class="author">
@@ -109,6 +111,12 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
   {related.length > 0 && <section><h2>{L.more}</h2><ArticleList lang={lang} items={related} layout="grid" /></section>}
 
   <script>
+    const bar = document.querySelector<HTMLElement>('.read-bar span');
+    const art = document.querySelector<HTMLElement>('.prose');
+    if (bar && art) {
+      const upd = () => { const r = art.getBoundingClientRect(); const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight * 0.6))); bar.style.transform = `scaleX(${p})`; };
+      addEventListener('scroll', upd, { passive: true }); upd();
+    }
     const b = document.getElementById('copy-link');
     b?.addEventListener('click', async () => {
       const url = b.dataset.url ?? location.href;

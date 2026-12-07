@@ -1,4 +1,5 @@
 ---
+import NearMe from '../../../../components/NearMe.astro';
 import Base from '../../../../layouts/Base.astro';
 import Crumbs from '../../../../components/Crumbs.astro';
 import AdSlot from '../../../../components/AdSlot.astro';
@@ -22,9 +23,10 @@ const ld = [crumbsLd(Astro.site!, items, `/ru/sport/${city}/${cat}/`), { '@conte
     <h1>{K.many} {C.in}</h1>
     <p class="lead">{list.length} мест по данным OpenStreetMap. Нажмите, чтобы увидеть адрес, часы и как добраться.</p>
   </section>
-  <div class="pl-list">
+  {list.length > 2 && <NearMe target="#pl-list" />}
+  <div class="pl-list" id="pl-list">
     {list.map((p) => (
-      <a class="pl" href={`/ru/mesto/${p.slug}/`} style={`--kc:${K.color}`}>
+      <a class="pl" href={`/ru/mesto/${p.slug}/`} style={`--kc:${K.color}`} data-lat={p.lat} data-lon={p.lon}>
         <strong>{p.name.ru}</strong>
         <span>{p.address ?? 'адрес уточняется'}</span>
         <span class="pl-tags">{p.opening_hours && <em>часы указаны</em>}{p.phone && <em>телефон</em>}{(p.website || p.instagram || p.telegram) && <em>сайт или соцсети</em>}</span>

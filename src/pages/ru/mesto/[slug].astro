@@ -29,6 +29,7 @@ const desc = `${p.name.ru} — ${K.ru.toLowerCase()} ${where}${p.address ? `, ${
     <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{K.ru}{p.city !== 'other' && ` · ${C.ru}`}</span></div>
     <h1>{p.name.ru}</h1>
     {p.name.uz && p.name.uz !== p.name.ru && <p class="muted">{p.name.uz}</p>}
+    <iframe class="plc-map" title={`${p.name.ru} на карте`} loading="lazy" referrerpolicy="no-referrer" src={`https://www.openstreetmap.org/export/embed.html?bbox=${p.lon - 0.006},${p.lat - 0.0035},${p.lon + 0.006},${p.lat + 0.0035}&layer=mapnik&marker=${p.lat},${p.lon}`}></iframe>
     <dl class="evp-facts" style={`--tc:${K.color}`}>
       <div><dt>Адрес</dt><dd>{p.address ?? 'не указан — смотрите точку на карте'}</dd></div>
       {p.opening_hours && <div><dt>Часы работы</dt><dd>{hours}</dd></div>}

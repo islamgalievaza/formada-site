@@ -1,21 +1,22 @@
 ---
 import type { CafeDish } from '../data/cafes';
 import Light from './Light.astro';
-interface Props { rows: (CafeDish & { chain?: string; chainSlug?: string })[]; showChain?: boolean }
-const { rows, showChain = false } = Astro.props;
+interface Props { rows: (CafeDish & { chain?: string; chainSlug?: string })[]; showChain?: boolean; order?: boolean }
+const { rows, showChain = false, order = false } = Astro.props;
 ---
-<div class="tbl">
+<div class:list={['tbl', 'cafe-tbl', { 'cafe-order': order }]}>
   <table>
-    <thead><tr><th>Блюдо</th>{showChain && <th>Сеть</th>}<th class="n">Вес, г</th><th class="n">Ккал</th><th class="n">Б</th><th class="n">Ж</th><th class="n">У</th><th>Данные</th></tr></thead>
+    <thead><tr>{order && <th class="c-ck"><span class="sr-only">В заказ</span></th>}<th>Блюдо</th>{showChain && <th>Сеть</th>}<th class="n">Вес, г</th><th class="n">Ккал</th><th class="n">Б</th><th class="n">Ж</th><th class="n">У</th><th>Данные</th></tr></thead>
     <tbody>
       {rows.map((d) => (
-        <tr>
-          <td><Light kcal100={(d.kcal / d.grams) * 100} /> {d.name}</td>
-          {showChain && <td><a href={`/ru/kaloriya/kafe/${d.chainSlug}/`}>{d.chain}</a></td>}
-          <td class="n">{d.grams}</td>
-          <td class="n"><b>{d.kcal}</b></td>
-          <td class="n">{d.protein}</td><td class="n">{d.fat}</td><td class="n">{d.carbs}</td>
-          <td>{d.src === 'официально'
+        <tr data-k={d.kcal} data-p={d.protein} data-f={d.fat} data-c={d.carbs}>
+          {order && <td class="c-ck"><input type="checkbox" aria-label={`В заказ: ${d.name}`} /></td>}
+          <td class="c-n"><Light kcal100={(d.kcal / d.grams) * 100} /> {d.name}</td>
+          {showChain && <td class="c-ch"><a href={`/ru/kaloriya/kafe/${d.chainSlug}/`}>{d.chain}</a></td>}
+          <td class="n c-g">{d.grams}<span class="c-u"> г</span></td>
+          <td class="n c-k"><b>{d.kcal}</b><span class="c-u"> ккал</span></td>
+          <td class="n c-m">{d.protein}</td><td class="n c-m">{d.fat}</td><td class="n c-m">{d.carbs}</td>
+          <td class="c-s">{d.src === 'официально'
             ? <span class="tag ok">от сети</span>
             : <span class="tag est" title={d.note ?? ''}>оценка</span>}{d.source_url && <> · <a href={d.source_url} rel="nofollow noopener">меню</a></>}</td>
         </tr>
@@ -23,3 +24,32 @@ const { rows, showChain = false } = Astro.props;
     </tbody>
   </table>
 </div>
+{order && (
+  <div class="order-bar" hidden>
+    <div class="ob-sum"><b data-o="k">0</b> ккал <span class="ob-m">Б <b data-o="p">0</b> · Ж <b data-o="f">0</b> · У <b data-o="c">0</b></span></div>
+    <label class="ob-lim">Уложиться в <input type="number" inputmode="numeric" min="200" max="3000" step="50" value="700" aria-label="Лимит ккал" /> ккал</label>
+    <span class="ob-left" data-o="left"></span>
+    <button type="button" class="ob-clear">Сбросить</button>
+  </div>
+)}
+<script>
+  document.querySelectorAll<HTMLElement>('.cafe-order').forEach((box) => {
+    const bar = box.nextElementSibling as HTMLElement | null; if (!bar?.classList.contains('order-bar')) return;
+    const lim = bar.querySelector<HTMLInputElement>('input')!;
+    const o = (k: string) => bar.querySelector<HTMLElement>(`[data-o="${k}"]`)!;
+    const rows = [...box.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    const draw = () => {
+      let k = 0, p = 0, f = 0, c = 0, n = 0;
+      for (const r of rows) { const on = r.querySelector<HTMLInputElement>('input')!.checked; r.classList.toggle('picked', on); if (on) { n++; k += +r.dataset.k!; p += +r.dataset.p!; f += +r.dataset.f!; c += +r.dataset.c!; } }
+      const left = +lim.value - k;
+      for (const r of rows) r.classList.toggle('fits', n > 0 && !r.querySelector<HTMLInputElement>('input')!.checked && +r.dataset.k! <= left);
+      bar.hidden = n === 0;
+      o('k').textContent = String(k); o('p').textContent = String(Math.round(p)); o('f').textContent = String(Math.round(f)); o('c').textContent = String(Math.round(c));
+      o('left').textContent = left >= 0 ? `осталось ${left} — зелёным то, что ещё влезает` : `перебор на ${-left} ккал`;
+      o('left').classList.toggle('over', left < 0);
+    };
+    box.addEventListener('change', draw); lim.addEventListener('input', draw);
+    bar.querySelector('.ob-clear')!.addEventListener('click', () => { rows.forEach((r) => (r.querySelector<HTMLInputElement>('input')!.checked = false)); draw(); });
+    rows.forEach((r) => r.querySelector('.c-n')?.addEventListener('click', () => { const i = r.querySelector<HTMLInputElement>('input')!; i.checked = !i.checked; draw(); }));
+  });
+</script>

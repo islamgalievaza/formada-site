@@ -2,7 +2,8 @@
 // Страница человека: лицо, кто это, главное своими словами, результаты из «Итогов недели», материалы.
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
-import { INBOX } from '../../../i18n';
+import { INBOX, CHANNEL } from '../../../i18n';
+import Icon from '../../../components/Icon.astro';
 import sport from '../../../data/sport.json';
 import live from '../../../data/live.json';
 
@@ -36,6 +37,16 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта'
       {match && (
         <a class="who-match" href={match.url}><span>{match.title}</span><b>{match.a.score} : {match.b.score}</b><span>{match.a.name} — {match.b.name} · {match.after}</span></a>
       )}
+      <ul class="who-facts">
+        <li><b>{p.sport}</b><span>вид спорта</span></li>
+        <li><b>{kind[p.kind]}</b><span>кто</span></li>
+        {results.length > 0 && <li><b>{results.length}</b><span>{results.length === 1 ? 'результат' : results.length < 5 ? 'результата' : 'результатов'} у нас</span></li>}
+      </ul>
+      <div class="evp-actions">
+        <a class="btn" href={CHANNEL} rel="noopener">Следить в Telegram</a>
+        <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `p:${p.slug}`, t: p.name, u: `/ru/lyudi/${p.slug}/`, k: 'Люди' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>В избранное</span></button>
+        <button type="button" class="btn-o" data-share={p.name}><Icon name="share" size={18} stroke={2} /><span>Поделиться</span></button>
+      </div>
       <a class="evp-src" href={p.source_url} rel="nofollow noopener">Источник</a>
     </div>
   </article>
@@ -43,16 +54,14 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта'
   {results.length > 0 && (
     <section class="medals">
       <h2>Последние результаты</h2>
-      <div class="medal-grid">
+      <ol class="tl">
         {results.map((r) => (
-          <a class="md" href={r.source_url} rel="nofollow noopener" target="_blank" data-src="1">
-            <span class="md-top"><span class="md-sport">{r.sport}</span><span class="md-date">{fmtD(r.date)}</span></span>
-            <strong>{r.title}</strong>
-            {r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}
-            <span class="md-what">{r.text}</span>
-          </a>
+          <li>
+            <time datetime={r.date}>{fmtD(r.date)}</time>
+            <a href={r.source_url} rel="nofollow noopener" target="_blank"><strong>{r.title}</strong>{r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}<span class="md-what">{r.text}</span></a>
+          </li>
         ))}
-      </div>
+      </ol>
     </section>
   )}
 

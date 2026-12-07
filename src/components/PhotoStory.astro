@@ -1,17 +1,17 @@
 ---
 // Карточка материала «фото во всю карточку, заголовок поверх» — для первого экрана и мозаики главной.
 // size: xl — главный материал, m — сбоку от табло, s — плитка мозаики.
-import { href } from '../i18n';
+import { href, type Lang } from '../i18n';
 import { rubricName, rubricColor, fmtDateShort, readingMinutes, minLabel, cardImage, heroSrcset, type Article } from '../articles';
-interface Props { a: Article; size?: 'xl' | 'm' | 's'; eager?: boolean }
-const { a, size = 's', eager = false } = Astro.props;
+interface Props { a: Article; size?: 'xl' | 'm' | 's'; eager?: boolean; lang?: Lang }
+const { a, size = 's', eager = false, lang = 'ru' } = Astro.props;
 const sizes = size === 'xl' ? '(max-width: 820px) 100vw, 800px' : size === 'm' ? '(max-width: 820px) 100vw, 420px' : '(max-width: 600px) 50vw, 300px';
 ---
-<a class={`ps ps-${size}`} href={href('ru', 'zhurnal', a.data.slug)} style={`--rc:${rubricColor[a.data.rubric]}`}>
+<a class={`ps ps-${size}`} href={href(lang, 'zhurnal', a.data.slug)} style={`--rc:${rubricColor[a.data.rubric]}`}>
   <img src={cardImage(a)} srcset={heroSrcset(a)} sizes={sizes} width="1200" height="630" alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
   {size !== 's' && a.data.kicker && <span class="kick">{a.data.kicker}</span>}
   <span class="ps-cap">
-    <span class="ps-meta"><span class="rdot"></span>{rubricName.ru[a.data.rubric]}{size === 'xl' && ` · ${fmtDateShort('ru', a.data.date)} · ${minLabel('ru', readingMinutes(a))}`}</span>
+    <span class="ps-meta"><span class="rdot"></span>{rubricName[lang][a.data.rubric]}{size === 'xl' && ` · ${fmtDateShort(lang, a.data.date)} · ${minLabel(lang, readingMinutes(a))}`}</span>
     <strong>{a.data.title}</strong>
     {size === 'xl' && <span class="ps-desc">{a.data.description}</span>}
   </span>

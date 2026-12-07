@@ -54,7 +54,7 @@ const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g
   </section>
 
   <form class="calc" id="calc">
-    <label for="sex">{c.sex}<select id="sex"><option value="m">{c.m}</option><option value="w">{c.w}</option></select></label>
+    <div class="lbl">{c.sex}<div class="seg" role="radiogroup" aria-label={c.sex}><button type="button" class="seg-b on" role="radio" aria-checked="true" data-sex="m">{c.m}</button><button type="button" class="seg-b" role="radio" aria-checked="false" data-sex="w">{c.w}</button></div><input type="hidden" id="sex" value="m" /></div>
     <label for="age">{c.age}<input id="age" type="number" inputmode="numeric" min="16" max="90" value="30" /></label>
     <label for="height">{c.height}<input id="height" type="number" inputmode="numeric" min="120" max="230" value="175" /></label>
     <label for="weight">{c.weight}<input id="weight" type="number" inputmode="decimal" min="35" max="250" value="85" /></label>
@@ -69,6 +69,15 @@ const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g
     <div class="card"><span class="s">{c.lose}</span><span class="k" id="r-lose">2 100</span><span class="s" id="r-plov">{c.perDay}</span></div>
     <div class="card"><span class="s">{c.protein}</span><span class="k" id="r-prot">136 {c.g}</span><span class="s">1,6 {c.g}/kg</span></div>
   </div>
+
+  <section class="day-plan" aria-live="polite">
+    <h2>{lang === 'ru' ? 'Как это выглядит за день' : 'Bir kunda qanday koʻrinadi'}</h2>
+    <ul class="dp" id="dp"></ul>
+    <div class="dp-act">
+      <button type="button" class="btn" id="card-btn"><span>{lang === 'ru' ? 'Картинка для сторис' : 'Stories uchun rasm'}</span></button>
+      <button type="button" class="btn-o" data-share={lang === 'ru' ? 'Калькулятор калорий Formada' : 'Formada kaloriya kalkulyatori'}>{lang === 'ru' ? 'Поделиться ссылкой' : 'Havolani ulashish'}</button>
+    </div>
+  </section>
 
   <BotCta lang={lang} tag="calc_kcal" text={s.cta.calc} />
 
@@ -93,7 +102,33 @@ const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g
       $('r-lose').textContent = nf.format(lose);
       $('r-prot').textContent = nf.format(Math.round(w * 1.6)) + ' ' + ui.g;
       $('r-plov').textContent = ui.plov.replace('{n}', (lose / 700).toFixed(1).replace('.', ','));
+      const ru = ui.locale.startsWith('ru');
+      const parts = ru ? [['Завтрак', .25, 'овсянка с яйцом и чаем'], ['Обед', .35, 'плов 350 г — это 700 ккал'], ['Перекус', .15, 'фрукт и кефир'], ['Ужин', .25, 'курица с овощами']] : [['Nonushta', .25, 'suli yormasi va tuxum'], ['Tushlik', .35, 'palov 350 g — 700 kkal'], ['Tamaddi', .15, 'meva va kefir'], ['Kechki ovqat', .25, 'tovuq va sabzavot']];
+      $('dp').innerHTML = parts.map(([n, k, ex]) => `<li><b>${n}</b><span class="dp-k">${nf.format(Math.round((lose * k) / 10) * 10)} ${ru ? 'ккал' : 'kkal'}</span><span class="dp-ex">${ex}</span></li>`).join('');
+      window.__calc = { keep, lose, prot: Math.round(w * 1.6) };
     }
+    document.querySelectorAll('[data-sex]').forEach((b) => b.addEventListener('click', () => {
+      $('sex').value = b.dataset.sex;
+      document.querySelectorAll('[data-sex]').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', String(x === b)); });
+      run();
+    }));
+    $('card-btn').addEventListener('click', async () => {
+      const ru = ui.locale.startsWith('ru'); const r = window.__calc; if (!r) return;
+      const cv = document.createElement('canvas'); cv.width = 1080; cv.height = 1920; const x = cv.getContext('2d');
+      await document.fonts.ready;
+      x.fillStyle = '#0f3a2b'; x.fillRect(0, 0, 1080, 1920);
+      x.fillStyle = '#d9f25c'; x.font = '700 56px Unbounded, sans-serif'; x.fillText('formada.uz', 90, 170);
+      x.fillStyle = '#fff'; x.font = '600 64px Manrope, sans-serif'; x.fillText(ru ? 'Моя норма калорий' : 'Mening kaloriya meʼyorim', 90, 420);
+      const row = (y, label, val) => { x.fillStyle = '#b9d3c5'; x.font = '600 46px Manrope, sans-serif'; x.fillText(label, 90, y); x.fillStyle = '#fff'; x.font = '700 150px Unbounded, sans-serif'; x.fillText(val, 90, y + 170); };
+      row(620, ru ? 'чтобы худеть, в день' : 'ozish uchun, kuniga', nf.format(r.lose));
+      row(1000, ru ? 'держать вес, в день' : 'vaznni saqlash uchun', nf.format(r.keep));
+      row(1380, ru ? 'белка в день, г' : 'kunlik oqsil, g', nf.format(r.prot));
+      x.fillStyle = '#d9f25c'; x.font = '600 44px Manrope, sans-serif'; x.fillText(ru ? 'Посчитай свою → formada.uz/ru/kalkulyator' : 'Oʻzingiznikini hisoblang → formada.uz', 90, 1800);
+      const blob = await new Promise((res) => cv.toBlob(res, 'image/png'));
+      const file = new File([blob], 'formada-kalorii.png', { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch { return; } }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'formada-kalorii.png'; a.click();
+    });
     $('calc').addEventListener('input', run);
     $('calc').addEventListener('submit', (e) => e.preventDefault());
     run();
