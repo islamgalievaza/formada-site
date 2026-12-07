@@ -988,3 +988,5 @@ a.pp:hover img{transform:scale(1.04)}
 @media (max-width:600px){.mosaic-long .mosaic-grid{grid-template-columns:1fr}.mosaic-long .ps-s{aspect-ratio:16/10;min-height:0}.mosaic-long .ps-s strong{font-size:18px}}
 .wo-shared{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:14px;background:#eaf6ef;border:1px solid #bfe3cf;margin:0 0 var(--sp-4)}
 .wo-shared p{margin:0}
+.gym-pic{margin-top:16px;max-width:720px}
+.gym-pic img{aspect-ratio:16/9}

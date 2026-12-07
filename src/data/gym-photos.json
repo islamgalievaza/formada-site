@@ -1,0 +1,212 @@
+{
+ "befit-box": {
+  "src": "/images/zal/befit-box-800.jpg",
+  "big": "/images/zal/befit-box.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/befit_box/142685354309/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/10700956/2a0000018cc4da751d52bc7cc4ffe98fe389/XXXL"
+ },
+ "befit-eco": {
+  "src": "/images/zal/befit-eco-800.jpg",
+  "big": "/images/zal/befit-eco.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/befit_eco/213905355502/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/15286626/2a0000019850490c07caee6e77ebc390b489/XXXL"
+ },
+ "befit-one": {
+  "src": "/images/zal/befit-one-800.jpg",
+  "big": "/images/zal/befit-one.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/befit_one/213562015945/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/1025206/2a00000186a208b13e3d37e435b12f127749/XXXL"
+ },
+ "befit-sky": {
+  "src": "/images/zal/befit-sky-800.jpg",
+  "big": "/images/zal/befit-sky.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/befit/180370950353/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/7982580/2a000001898cc38571be9e4b7206dd1bfffe/XXXL"
+ },
+ "buka-gym": {
+  "src": "/images/zal/buka-gym-800.jpg",
+  "big": "/images/zal/buka-gym.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/buka_gym/151937374597/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/6950449/2a000001848662e27e2ebb05df59f4ba5dac/XXXL"
+ },
+ "chekhov-anhor": {
+  "src": "/images/zal/chekhov-anhor-800.jpg",
+  "big": "/images/zal/chekhov-anhor.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/anhor",
+  "img": "https://static.tildacdn.net/tild3138-6536-4236-a263-653164366566/DSV06289.jpg"
+ },
+ "chekhov-family": {
+  "src": "/images/zal/chekhov-family-800.jpg",
+  "big": "/images/zal/chekhov-family.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/family",
+  "img": "https://thb.tildacdn.net/tild3933-6464-4535-a337-373464333132/-/resize/1600x/DSV06516.jpg"
+ },
+ "chekhov-farhad": {
+  "src": "/images/zal/chekhov-farhad-800.jpg",
+  "big": "/images/zal/chekhov-farhad.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/farhad",
+  "img": "https://thb.tildacdn.net/tild6230-6331-4737-b066-333739633131/-/resize/1600x/ART08259.jpg"
+ },
+ "chekhov-fidokor": {
+  "src": "/images/zal/chekhov-fidokor-800.jpg",
+  "big": "/images/zal/chekhov-fidokor.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/chekhov",
+  "img": "https://static.tildacdn.net/tild3136-3635-4366-a636-366137633634/DSV06462.jpg"
+ },
+ "chekhov-gagarin": {
+  "src": "/images/zal/chekhov-gagarin-800.jpg",
+  "big": "/images/zal/chekhov-gagarin.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/gagarin",
+  "img": "https://thb.tildacdn.net/tild3862-6131-4363-a431-323937356364/-/resize/1600x/IMG_6844.PNG"
+ },
+ "chekhov-light": {
+  "src": "/images/zal/chekhov-light-800.jpg",
+  "big": "/images/zal/chekhov-light.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/light",
+  "img": "https://thb.tildacdn.net/tild6639-6266-4566-b233-663032396335/-/resize/1600x/DSV06384.jpg"
+ },
+ "chekhov-sagban": {
+  "src": "/images/zal/chekhov-sagban-800.jpg",
+  "big": "/images/zal/chekhov-sagban.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/sagban",
+  "img": "https://static.tildacdn.net/tild3230-3230-4561-a132-643865666166/photo_2026-02-04_17-.jpg"
+ },
+ "chekhov-salom": {
+  "src": "/images/zal/chekhov-salom-800.jpg",
+  "big": "/images/zal/chekhov-salom.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/salom",
+  "img": "https://thb.tildacdn.net/tild3062-6337-4338-b865-356663353137/-/resize/1600x/DSV06468.jpg"
+ },
+ "chekhov-underground": {
+  "src": "/images/zal/chekhov-underground-800.jpg",
+  "big": "/images/zal/chekhov-underground.jpg",
+  "source": "сайт Chekhov Sport Club",
+  "url": "https://chekhov.uz/clubs/underground",
+  "img": "https://thb.tildacdn.net/tild3237-6438-4139-b239-343563623565/-/resize/1600x/DSV06006.jpg"
+ },
+ "chekhov-yulduz": {
+  "src": "/images/zal/chekhov-yulduz-800.jpg",
+  "big": "/images/zal/chekhov-yulduz.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/chekhov/33338827280/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/5234013/2a000001821fd8241c6adf60697b9f6be04f/XXXL"
+ },
+ "fitmax-yashnobod": {
+  "src": "/images/zal/fitmax-yashnobod-800.jpg",
+  "big": "/images/zal/fitmax-yashnobod.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/fitmax/199393180880/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/4547379/2a00000179203150ebc4184dd78c2d89d4d1/XXXL"
+ },
+ "lemonfit-one": {
+  "src": "/images/zal/lemonfit-one-800.jpg",
+  "big": "/images/zal/lemonfit-one.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/lemonfit/48269384671/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/16011054/2a00000198ccc1a35a3d3e2b09f3b8462313/XXXL"
+ },
+ "nero-fit": {
+  "src": "/images/zal/nero-fit-800.jpg",
+  "big": "/images/zal/nero-fit.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/nero_fit/191068283447/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/15389647/2a000001998421481c9b321cc2b11a4b2dd5/XXXL"
+ },
+ "nika-sport-chimgan": {
+  "src": "/images/zal/nika-sport-chimgan-800.jpg",
+  "big": "/images/zal/nika-sport-chimgan.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/nika_sport_chimgan/148408846131/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/13929277/2a00000190de12cf51d645964833f185e63e/XXXL"
+ },
+ "nika-sport-integro": {
+  "src": "/images/zal/nika-sport-integro-800.jpg",
+  "big": "/images/zal/nika-sport-integro.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/nika_sport_integro/138868820366/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/1524599/2a0000016a0f79b93cbe043c549f62e942d7/XXXL"
+ },
+ "nika-sport-sergeli": {
+  "src": "/images/zal/nika-sport-sergeli-800.jpg",
+  "big": "/images/zal/nika-sport-sergeli.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/nika_sport/39633006164/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/15344725/2a00000197b66a77b6d6bd111bd18e21828b/XXXL"
+ },
+ "nika-sport-yunusobod": {
+  "src": "/images/zal/nika-sport-yunusobod-800.jpg",
+  "big": "/images/zal/nika-sport-yunusobod.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/nika_sport/244517193639/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/16874376/2a000001997a7e7d75a4b856d1a028f971d1/XXXL"
+ },
+ "ozone-darhan": {
+  "src": "/images/zal/ozone-darhan-800.jpg",
+  "big": "/images/zal/ozone-darhan.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/ozonefc/220034402534/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/7650129/2a000001840e355556e7b9e0b9d8ee904e32/XXXL"
+ },
+ "ozone-nukus": {
+  "src": "/images/zal/ozone-nukus-800.jpg",
+  "big": "/images/zal/ozone-nukus.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/ozonefc/188510641676/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/6010116/2a000001840e2b79592240d772c4d82f53a4/XXXL"
+ },
+ "ozone-parkent": {
+  "src": "/images/zal/ozone-parkent-800.jpg",
+  "big": "/images/zal/ozone-parkent.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/ozonefc/82251599316/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/15294995/2a000001984f7c29f8ed8fe53d8a4894aec9/XXXL"
+ },
+ "power-fitness-extreme-club": {
+  "src": "/images/zal/power-fitness-extreme-club-800.jpg",
+  "big": "/images/zal/power-fitness-extreme-club.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/power_fitness_club/5527045331/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/18128678/2a0000019e651ea8b72874d93f8baf3569b9/XXXL"
+ },
+ "proform-yunusobod": {
+  "src": "/images/zal/proform-yunusobod-800.jpg",
+  "big": "/images/zal/proform-yunusobod.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/proform/220210881646/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/10637974/2a0000018c250e1f7381e10c003f9d0ad7b2/XXXL"
+ },
+ "top-gym-parkent": {
+  "src": "/images/zal/top-gym-parkent-800.jpg",
+  "big": "/images/zal/top-gym-parkent.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/top_gym/78079369113/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/16323929/2a00000198b7f806c2f9a868ae6eee55ab5a/XXXL"
+ },
+ "top-gym-ttz": {
+  "src": "/images/zal/top-gym-ttz-800.jpg",
+  "big": "/images/zal/top-gym-ttz.jpg",
+  "source": "2ГИС",
+  "url": "https://2gis.uz/tashkent/firm/70000001037618935/tab/photos",
+  "img": "https://i4.photo.2gis.com/images/branch/0/30258560165617432_4d24.jpg"
+ },
+ "ufc-gym-uzbekistan": {
+  "src": "/images/zal/ufc-gym-uzbekistan-800.jpg",
+  "big": "/images/zal/ufc-gym-uzbekistan.jpg",
+  "source": "Яндекс Карты",
+  "url": "https://yandex.uz/maps/org/ufc_gym/67015715244/gallery/",
+  "img": "https://avatars.mds.yandex.net/get-altay/10637174/2a0000018cf81ad8e302d47a9d10b86dda85/XXXL"
+ }
+}

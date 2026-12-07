@@ -5,12 +5,14 @@ import { events, TYPES, TYPES_UZ, uzOf } from '../../data/events';
 import { coverFor } from '../../data/covers';
 import { dishes, gyms, districts } from '../../data';
 import dishPhotos from '../../data/dish-photos.json';
+import gymPhotos from '../../data/gym-photos.json';
 
 // Превью для событий, блюд и залов: те же карточки, что у статей.
 const MON = { ru: ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'], uz: ['yan', 'fev', 'mar', 'apr', 'may', 'iyn', 'iyl', 'avg', 'sen', 'okt', 'noy', 'dek'] };
 const day = (lang: 'ru' | 'uz', iso: string) => { const [, m, d] = iso.split('-').map(Number); return lang === 'ru' ? `${d} ${MON.ru[m - 1]}` : `${d}-${MON.uz[m - 1]}`; };
 const sum = (lang: 'ru' | 'uz', n: number) => `${new Intl.NumberFormat('ru-RU').format(n)} ${lang === 'ru' ? 'сум' : 'soʻm'}`;
 const DP = dishPhotos as Record<string, { src: string; big: string }>;
+const GP = gymPhotos as Record<string, { src: string; big: string }>;
 function extra() {
   const out: { params: { name: string }; props: Record<string, unknown> }[] = [];
   for (const e of events) {
@@ -34,7 +36,7 @@ function extra() {
         title: lang === 'ru' ? `${g.name.ru}: цены, часы работы, адрес` : `${g.name.uz}: narxlar, ish vaqti, manzil`,
         label: lang === 'ru' ? `Зал · ${dist?.ru ?? 'Ташкент'}` : `Zal · ${dist?.uz ?? 'Toshkent'}`,
         kicker: min ? (lang === 'ru' ? `от ${sum('ru', min)}` : `${sum('uz', min)} dan`) : undefined,
-        color: '#0f3a2b',
+        color: '#0f3a2b', photo: GP[g.slug]?.big,
       } });
     }
   }

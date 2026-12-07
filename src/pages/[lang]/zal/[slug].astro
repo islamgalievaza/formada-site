@@ -7,6 +7,7 @@ import StaticMap from '../../../components/StaticMap.astro';
 import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { gyms, districts, type Gym } from '../../../data';
+import gymPhotos from '../../../data/gym-photos.json';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => gyms.map((gym) => ({ params: { lang, slug: gym.slug }, props: { gym } })));
@@ -31,6 +32,8 @@ if (gym.bookingUrl || gym.instagram) ld.sameAs = [gym.bookingUrl, gym.instagram]
 if (gym.brand) ld.brand = { '@type': 'Brand', name: gym.brand };
 if (gym.hours.length && gym.hours.every((h) => h.code)) ld.openingHours = gym.hours.map((h) => `${h.code} ${h.open}-${h.close}`);
 const ru = lang === 'ru';
+const photo = (gymPhotos as Record<string, { src: string; big: string; source: string; url: string }>)[gym.slug];
+if (photo) ld.image = new URL(photo.big, Astro.site).href;
 const route = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent(`${gym.name.ru}, ${gym.address.ru}`);
 const nearby = gyms.filter((x) => !x.demo && x.slug !== gym.slug && x.district === gym.district).slice(0, 4);
 const nearby2 = nearby.length ? nearby : gyms.filter((x) => !x.demo && x.slug !== gym.slug).slice(0, 4);
@@ -50,6 +53,7 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
       {gym.phone && <a class="btn-o" href={`tel:${gym.phone.replace(/\s/g, '')}`}>{ru ? 'Позвонить' : 'Qoʻngʻiroq'}</a>}
       <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `gym:${gym.slug}`, t: name, u: here, k: ru ? 'Залы' : 'Zallar' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>{ru ? 'В избранное' : 'Saqlash'}</span></button>
     </div>
+    {photo && <figure class="dish-pic gym-pic"><img src={photo.src} srcset={`${photo.src} 800w, ${photo.big} 1600w`} sizes="(max-width: 760px) 100vw, 720px" alt={ru ? `Зал ${name}` : `${name} zali`} width="800" height="450" fetchpriority="high" /><figcaption>{ru ? 'Фото' : 'Foto'}: <a href={photo.url} rel="nofollow noopener">{ru ? photo.source : photo.source.replace('Яндекс Карты', 'Yandex Xaritalar').replace('2ГИС', '2GIS').replace('сайт Chekhov Sport Club', 'Chekhov Sport Club sayti')}</a></figcaption></figure>}
   </section>
 
   <dl class="facts">
