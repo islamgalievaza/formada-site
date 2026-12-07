@@ -2,6 +2,21 @@
  "note": "Собрано 03.12.2026 из import/2026-12-03 спорт узбекистана.json. Ники Instagram не публикуем, пока не подтверждены или человек сам не дал согласие через бота.",
  "results": [
   {
+   "id": "kubok-prezidenta-2026",
+   "date": "2026-12-07",
+   "sport": "Шахматы",
+   "who": "Мухаммадзохид Суяров, Умар Исомов",
+   "what": "Суяров — 2-е место в Masters (5,5 из 9), Исомов — 1-е место в Open-B (8 из 9)",
+   "event": "5-й Международный кубок Президента по шахматам, Ташкент",
+   "medal": null,
+   "score": null,
+   "source_url": "https://www.uzdaily.uz/ru/v-tashkente-zavershilsia-piatyi-mezhdunarodnyi-kubok-prezidenta/",
+   "source": "UzDaily",
+   "note": null,
+   "title": "Суяров второй в Masters, Исомов выиграл Open-B",
+   "text": "Masters 5-го Кубка Президента с фондом $100 000 выиграл немец Фредерик Сване (7,5 из 9). В Open-B семь из десяти лучших — узбекистанцы."
+  },
+  {
    "id": "abdusattorov-london-super-rapid-2026",
    "date": "2026-12-07",
    "sport": "Шахматы",
