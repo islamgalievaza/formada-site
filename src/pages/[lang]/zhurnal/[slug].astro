@@ -30,7 +30,7 @@ const ld = {
   image: [new URL(cover, Astro.site).href],
   datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
   author: { '@type': 'Organization', name: d.author, url: new URL('/', Astro.site).href },
-  publisher: { '@type': 'Organization', name: 'Formada', url: new URL('/', Astro.site).href },
+  publisher: { '@type': 'Organization', name: 'Formada', url: new URL('/', Astro.site).href, logo: { '@type': 'ImageObject', url: new URL('/logo-512.png', Astro.site).href, width: 512, height: 512 } },
   mainEntityOfPage: url,
 };
 const all = await articles(lang);

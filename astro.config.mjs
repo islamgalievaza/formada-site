@@ -33,6 +33,22 @@ const placesRaw = read('places.json');
 const richPlace = new Set(placesRaw.filter((p) => [p.address, p.phone, p.website, p.opening_hours, p.instagram, p.telegram].filter(Boolean).length >= 1).map((p) => p.slug));
 const cityCount = {}; const cityCat = {};
 for (const p of placesRaw) { cityCount[p.city] = (cityCount[p.city] || 0) + 1; const k = p.city + '|' + p.category; cityCat[k] = (cityCat[k] || 0) + 1; }
+// Даты статей для <lastmod>: Google по ним решает, что перепроверить первым
+const artMod = {};
+for (const l of ['ru', 'uz']) {
+  const dir = new URL(`./src/content/articles/${l}/`, import.meta.url);
+  if (!fs.existsSync(dir)) continue;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md'))) {
+    const fm = fs.readFileSync(new URL(f, dir), 'utf8');
+    if (/^draft:\s*true/m.test(fm)) continue;
+    const slug = (fm.match(/^slug:\s*([a-z0-9-]+)/m) || [])[1];
+    const d = (fm.match(/^updated:\s*["']?([0-9T:.+\-Z ]+)/m) || fm.match(/^date:\s*["']?([0-9T:.+\-Z ]+)/m) || [])[1];
+    if (slug && d && !isNaN(new Date(d.trim()))) artMod[`/${l}/zhurnal/${slug}/`] = new Date(d.trim()).toISOString();
+  }
+}
+const newest = Object.values(artMod).sort().pop() || new Date().toISOString();
+// Разделы, которые меняются с каждой новой статьёй
+const FRESH = /^\/(ru|uz)\/(zhurnal\/|rubrika\/[^/]+\/|afisha\/)?$/;
 const pubCount = (l) => Object.values(pub[l]).reduce((a, b) => a + b, 0);
 
 export default defineConfig({
@@ -43,6 +59,19 @@ export default defineConfig({
   integrations: [
     sitemap({
       i18n: { defaultLocale: 'ru', locales: { ru: 'ru', uz: 'uz-Latn' } },
+      // Отдельный файл на раздел — в Search Console видно, какой раздел сколько проиндексирован
+      chunks: {
+        zhurnal: (i) => (/\/(zhurnal|rubrika)\//.test(i.url) ? i : undefined),
+        kaloriya: (i) => (/\/kaloriya\//.test(i.url) ? i : undefined),
+        sport: (i) => (/\/(sport|mesto|zal|zallar|afisha|lyudi)\//.test(i.url) ? i : undefined),
+        uprazhneniya: (i) => (/\/(uprazhnenie|uprazhneniya)\//.test(i.url) ? i : undefined),
+      },
+      serialize: (i) => {
+        const p = new URL(i.url).pathname;
+        if (artMod[p]) i.lastmod = artMod[p];
+        else if (FRESH.test(p)) i.lastmod = newest;
+        return i;
+      },
       filter: (page) => {
         const p = new URL(page).pathname;
         if (p === '/' || p.includes('/404')) return false;

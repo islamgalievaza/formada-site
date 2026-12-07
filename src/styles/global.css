@@ -692,3 +692,12 @@ a.pp:hover img{transform:scale(1.04)}
 .plc{display:flex;flex-direction:column;gap:var(--sp-4);max-width:820px}
 .plc h1{font-size:var(--t-2xl);line-height:var(--lh-tight)}
 .grp-nav{display:flex;flex-wrap:wrap;gap:var(--sp-2)}.grp-nav a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:99px;background:var(--surface);border:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600;font-size:14px}.grp-nav a:hover{border-color:var(--ink)}
+
+/* Подвал: свежие материалы */
+.foot-fresh{margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot-fresh-h{font-family:var(--display);font-weight:700;font-size:15px;color:#fff;margin:0 0 12px}
+.foot-fresh ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 24px}
+@media (max-width:900px){.foot-fresh ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.foot-fresh ul{grid-template-columns:1fr}}
+.foot-fresh a{color:rgba(255,255,255,.82);text-decoration:none;font-size:14px;line-height:1.35;display:block}
+.foot-fresh a:hover{color:var(--lime)}

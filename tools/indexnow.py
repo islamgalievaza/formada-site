@@ -11,7 +11,7 @@ except Exception as e:
     ok = subprocess.run(["curl", "-sf", "--resolve", "formada.uz:443:185.199.108.153", f"https://formada.uz/{key}.txt"], capture_output=True).returncode == 0
     if not ok:
         sys.exit(f"formada.uz пока не открывается ({e.__class__.__name__}) — IndexNow пропущен")
-urls = re.findall(r"<loc>([^<]+)</loc>", (ROOT / "dist/sitemap-0.xml").read_text())
+urls = [u for f in sorted((ROOT / "dist").glob("sitemap-*.xml")) if f.name != "sitemap-index.xml" for u in re.findall(r"<loc>([^<]+)</loc>", f.read_text())]
 if "--all" not in sys.argv:
     changed = subprocess.run(["git", "diff", "--name-only", "HEAD~1"], cwd=ROOT, capture_output=True, text=True).stdout
     slugs = re.findall(r"articles/(?:ru|uz)/([a-z0-9-]+)\.md", changed)
