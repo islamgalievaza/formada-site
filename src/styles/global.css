@@ -497,11 +497,23 @@ section>h2::before{width:12px;height:12px;margin-top:.08em}
 .people-join p{line-height:var(--lh-snug)}
 /* лента */
 .feed-grid{gap:var(--sp-5)}
-/* табло: имена строкой сверху, счёт отдельной строкой — на любой ширине, без наложений */
-.board-row{grid-template-columns:1fr 1fr;grid-template-areas:"a b" "s s";row-gap:var(--sp-2)}
-.board-side{grid-area:a}
+/* табло 07.12: игрок — счёт — игрок в одну линию, всё по центру; размеры от ширины самой карточки (cqi); узкая карточка — имена строкой, счёт под ними */
+.board{justify-content:flex-start;min-height:0;container-type:inline-size}
+.board-row{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"a s b";column-gap:3cqi;row-gap:0;align-items:center;margin-top:auto}
+.board-side,.board-side.r{grid-area:a;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:var(--sp-2);min-width:0}
 .board-side.r{grid-area:b}
-.board-score{grid-area:s;justify-content:center;font-size:clamp(56px,6vw,76px)}
+.board-name{font-size:clamp(15px,4cqi,28px);white-space:nowrap}
+.board-score{grid-area:s;justify-content:center;font-size:clamp(52px,16cqi,112px);font-variant-numeric:tabular-nums}
+.board-after{margin-top:calc(var(--sp-2) * -1)}
+.board-next{margin-bottom:auto}
+.board-watch{text-align:center}
+@container (max-width:470px){
+  .board-row{grid-template-columns:1fr 1fr;grid-template-areas:"a b" "s s";row-gap:var(--sp-2)}
+  .board-side{flex-direction:row;justify-content:flex-start}
+  .board-side.r{flex-direction:row-reverse;justify-content:flex-start}
+  .board-name{font-size:17px}
+  .board-score{font-size:64px}
+}
 .wk-tags .ev-type,.wk-when{font-size:12px;font-weight:700;padding:.55em .7em}
 .md-score{font-family:var(--display);font-weight:700;font-size:24px;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
 
