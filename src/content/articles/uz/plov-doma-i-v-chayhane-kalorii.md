@@ -18,7 +18,7 @@ sources:
     url: https://formada.uz/uz/kaloriya/non/
   - title: "USDA FoodData Central — oziq-ovqat tarkibi bazasi"
     url: https://fdc.nal.usda.gov/
-draft: true
+draft: false
 ---
 
 Palovni «ogʻir ovqat» deyishadi, lekin qanchalik ogʻirligini kam kishi biladi. Biz [taomlar jadvalimizdagi](/uz/kaloriya/plov/) raqamlarni oldik va uydagi likopcha choyxonadagisidan nimasi bilan farq qilishini, butun tushlik esa qancha turishini hisobladik.

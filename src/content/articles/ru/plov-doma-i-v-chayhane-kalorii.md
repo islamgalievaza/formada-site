@@ -18,7 +18,7 @@ sources:
     url: https://formada.uz/ru/kaloriya/non/
   - title: "USDA FoodData Central — база пищевой ценности продуктов"
     url: https://fdc.nal.usda.gov/
-draft: true
+draft: false
 ---
 
 Плов называют «тяжёлой едой», но мало кто знает, насколько тяжёлой. Мы взяли цифры из нашей [таблицы блюд](/ru/kaloriya/plov/) и посчитали, чем отличается тарелка дома от тарелки в чайхане — и во что обходится весь обед целиком.
