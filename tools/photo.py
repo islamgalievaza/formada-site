@@ -8,10 +8,10 @@
                                                                   за последние 10 дней — бери другое.
   python3 -I tools/photo.py recent                                 — что использовали за 10 дней.
 
-  Права (Портал/Редакция/Источники и права v1.0.md):
-  use … --tier A|B|C|D [--source <ссылка на оригинал>] [--handle @автор]
+  Права (Портал/Редакция/Источники и права v1.1.md):
+  use … --tier A|B|C|D|E [--source <ссылка на оригинал>] [--handle @автор]
      A свободная лицензия/своё · B официальное фото события с подписью (нужен --source)
-     C по разрешению автора (нужно разрешение в учёте) · D цитата до 3 с (нужен --source)
+     C по разрешению автора (нужно разрешение в учёте) · D цитата · E публичный материал (нужен --source)
      Источник из Канал/жалобы.json — СТОП.
   perm add "<кто>" --handle @x --scope "…" --proof "<ссылка/скрин>"   — записать «да» автора
   perm check @x                                                     — есть ли разрешение (код 2 = нет)
@@ -107,7 +107,7 @@ def get(title, slug):
 
 PERM = pathlib.Path(__file__).resolve().parents[2] / "Канал" / "разрешения.json"
 BLOCK = pathlib.Path(__file__).resolve().parents[2] / "Канал" / "жалобы.json"
-TIERS = {"A": "свободная лицензия / своё", "B": "официальное фото события с подписью", "C": "по разрешению автора", "D": "цитата до 3 с"}
+TIERS = {"A": "свободная лицензия / своё", "B": "официальное фото события с подписью", "C": "по разрешению автора", "D": "цитата до 3 с", "E": "публичный материал с указанием источника"}
 
 
 def jload(p):
@@ -153,8 +153,8 @@ def use(path, where, source=None, tier="A", handle=None):
         print(f"СТОП: источник в списке жалоб ({b.get('who') or b.get('handle')}): {b.get('why')}. Не использовать."); sys.exit(2)
     if tier == "C" and not (handle and perm_ok(handle)):
         print(f"СТОП: нет разрешения от {handle}. Сначала запрос и photo.py perm add."); sys.exit(2)
-    if tier in "BD" and not source:
-        print("СТОП: для уровня B/D нужен --source (ссылка на оригинал)"); sys.exit(2)
+    if tier in "BDE" and not source:
+        print("СТОП: для уровня B/D/E нужен --source (ссылка на оригинал)"); sys.exit(2)
     rows = load()
     h = sha(path)
     for r in recent_rows(rows):
