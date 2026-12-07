@@ -17,9 +17,12 @@ const all = await articles('ru');
 const menu = all.find((a) => a.data.rubric === 'menu');
 const air = all.find((a) => a.data.slug.startsWith('vozduh'));
 const m = live.match;
+const c = (live as any).cup;
+const cupT = c ? +new Date(c.games[0].start) : 0;
+const cupItem = c && Date.now() > cupT - 3 * 86400e3 && Date.now() < cupT + 86400e3 ? [{ n: Date.now() < cupT ? '10.12' : `${c.a.score} : ${c.b.score}`, t: `${c.a.name} — ${c.b.name}, финал Кубка`, u: c.url }] : [];
 const free = upcoming().filter((e) => e.price_uzs === 0).length;
 const items = [
-  ...(ru ? [{ n: `${m.a.score} : ${m.b.score}`, t: `${m.a.name} — ${m.b.name}`, u: m.url }, { n: String(free), t: 'бесплатных тренировок и забегов в афише', u: '/ru/afisha/#free' }] : []),
+  ...(ru ? [...cupItem, { n: `${m.a.score} : ${m.b.score}`, t: `${m.a.name} — ${m.b.name}`, u: m.url }, { n: String(free), t: 'бесплатных тренировок и забегов в афише', u: '/ru/afisha/#free' }] : []),
   { n: `${fmt(lang, kcalFor(plov.variants[0], 350))} ${ru ? 'ккал' : 'kkal'}`, t: ru ? 'тарелка плова' : 'bir likopcha palov', u: href(lang, 'kaloriya', 'plov') },
   { n: `${kcalFor(samsa.variants[0], 120)} ${ru ? 'ккал' : 'kkal'}`, t: ru ? 'одна самса' : 'bitta somsa', u: href(lang, 'kaloriya', 'samsa') },
   ...(menu && ru ? [{ n: menu.data.kicker ?? '', t: 'неделя еды на одного', u: href(lang, 'zhurnal', menu.data.slug) }] : []),

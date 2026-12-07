@@ -38,7 +38,10 @@ const results = (sport.results as any[]).filter((r) => (seen.has(r.who) ? false 
 const people = (sport.people as any[]).slice(0, 8);
 // Табло показываем, пока у матча есть партия впереди (или идёт); иначе сбоку два материала с фото.
 const matchOn = live.match.games.some((g) => +new Date(g.start) + 6 * 3600e3 > Date.now());
-const nSide = matchOn ? 1 : 2;
+// Финал Кубка: табло за 3 дня до начала и сутки после.
+const cupT = live.cup ? +new Date(live.cup.games[0].start) : 0;
+const cupOn = !!live.cup && Date.now() > cupT - 3 * 86400e3 && Date.now() < cupT + 86400e3;
+const nSide = Math.max(0, 2 - (matchOn ? 1 : 0) - (cupOn ? 1 : 0));
 const sideStories = pool.slice(0, nSide);
 const mosaic = pool.slice(nSide, nSide + 4);
 // Обложка события: фото привязанной статьи, иначе фото по виду спорта; одинаковые виды берут разные кадры по очереди.
@@ -56,6 +59,7 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
     {lead && <PhotoStory a={lead} size="xl" eager />}
     <div class="today-side">
       {matchOn && <Matchboard />}
+      {cupOn && <Matchboard m={live.cup} />}
       {sideStories.map((a) => <PhotoStory a={a} size="m" />)}
     </div>
   </div>

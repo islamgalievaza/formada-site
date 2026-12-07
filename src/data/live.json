@@ -35,5 +35,30 @@
     "url": "/ru/zhurnal/sindarov-gukesh-match/",
     "source": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
     "updated": "2026-12-07"
+  },
+  "cup": {
+    "title": "Финал Кубка Узбекистана по футболу",
+    "sport": "Футбол",
+    "unit": "match",
+    "a": {
+      "name": "Навбахор",
+      "flag": "",
+      "score": "–"
+    },
+    "b": {
+      "name": "Локомотив",
+      "flag": "",
+      "score": "–"
+    },
+    "after": "10 декабря, 18:00 · стадион «Пахтакор»",
+    "games": [
+      {
+        "n": "Финал",
+        "start": "2026-12-10T18:00:00+05:00"
+      }
+    ],
+    "watch": "Счёт — по данным ПФЛ",
+    "url": "/ru/zhurnal/lokomotiv-navbahor-final-kubka-uzbekistana-2026/",
+    "updated": "2026-12-07"
   }
 }
