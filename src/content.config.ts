@@ -15,7 +15,7 @@ const articles = defineCollection({
     summary: z.array(z.string()).max(5).optional(),
     /** короткая подпись на обложке: «349 000 сум», «AQI 225» */
     kicker: z.string().max(24).optional(),
-    rubric: z.enum(['news', 'sport', 'menu', 'engineer', 'story', 'compare', 'guide']),
+    rubric: z.enum(['news', 'sport', 'menu', 'engineer', 'story', 'compare', 'guide', 'opinion', 'razbor']),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     author: z.string().default('Редакция Formada'),
