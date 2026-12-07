@@ -1,0 +1,106 @@
+{
+ "run": [
+  {
+   "src": "/images/zhurnal/afisha-run-1-800.jpg",
+   "author": "Ian S",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Runners_on_the_274th_parkrun_-_geograph.org.uk_-_4512445.jpg"
+  },
+  {
+   "src": "/images/zhurnal/gde-begat-v-tashkente-800.jpg",
+   "author": "Ella's page",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Eco_Park_in_Tashkent.jpg"
+  },
+  {
+   "src": "/images/zhurnal/zabeg-8-dekabrya-botanicheskiy-sad-800.jpg",
+   "author": "MinaUktamova",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tashkent_Botanical_garden.jpg"
+  }
+ ],
+ "tennis": [
+  {
+   "src": "/images/zhurnal/afisha-tennis-1-800.jpg",
+   "author": "Daniel from Galashiels, United Kingdom",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Female_Tennis_Player_About_to_Serve_(6736686675).jpg"
+  }
+ ],
+ "workout": [
+  {
+   "src": "/images/zhurnal/afisha-workout-1-800.jpg",
+   "author": "Kiet Le (photos · photo sets)",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rope_climb_in_CrossFit_workout_DSC2538.jpg"
+  }
+ ],
+ "chess": [
+  {
+   "src": "/images/zhurnal/afisha-chess-1-800.jpg",
+   "author": "Jorge Royan",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Paris_-_Playing_chess_at_the_Jardins_du_Luxembourg_-_2966.jpg"
+  },
+  {
+   "src": "/images/zhurnal/sindarov-gukesh-match-800.jpg",
+   "author": "Bunyod Rustamov",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov_-_Жавохир_Синдаров.jpg"
+  },
+  {
+   "src": "/images/zhurnal/abdusattorov-vyigral-london-chess-classic-2026-800.jpg",
+   "author": "Husniddin Ato",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nodirbek_Abdusattorov_chess_player.jpg"
+  }
+ ],
+ "fight": [
+  {
+   "src": "/images/zhurnal/afisha-fight-1-800.jpg",
+   "author": "BugWarp",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:AUS_vs_ARG_Girls%27_lightweight_Bronze_Medal_Bout_2018_YOG_(338).JPG"
+  }
+ ],
+ "yoga": [
+  {
+   "src": "/images/zhurnal/afisha-yoga-1-800.jpg",
+   "author": "Vahagn",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Outdoor_yoga_class_in_Vaduz_Liechtenstein_Himalayan_Yoga_Center.JPG"
+  }
+ ],
+ "gymnastics": [
+  {
+   "src": "/images/zhurnal/afisha-gymnastics-1-800.jpg",
+   "author": "Ayuntamiento Roquetas de Mar",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Spare_rhythmic_gymnastics_equipment.jpg"
+  }
+ ],
+ "fencing": [
+  {
+   "src": "/images/zhurnal/afisha-fencing-1-800.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Romania_v_France_EFS_2013_Fencing_WCH_t165941.jpg"
+  }
+ ],
+ "football": [
+  {
+   "src": "/images/zhurnal/afisha-football-1-800.jpg",
+   "author": "PattayaPatrol",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:DFC_5325_Evening_match_under_the_pines_-_youth_teams_battle_on_the_floodlit_pitch_as_a_coral_sunset_lights_the_sky.jpg"
+  }
+ ],
+ "skating": [
+  {
+   "src": "/images/zhurnal/afisha-skating-1-800.jpg",
+   "author": "Annanaïg",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ice_skating_rink_-_Rockefeller_center.jpg"
+  }
+ ]
+}

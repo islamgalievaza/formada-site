@@ -21,9 +21,13 @@ const s = t[lang];
 const all = await articles(lang);
 import live from '../../data/live.json';
 const boardSlug = live.match.url.split('/').filter(Boolean).pop();
-const lead = all.find((a) => a.data.rubric !== 'news' && (lang !== 'ru' || a.data.slug !== boardSlug));
-const news = all.filter((a) => a.data.rubric === 'news' && a !== lead).slice(0, 4);
-const more = all.filter((a) => a !== lead && a.data.rubric !== 'news').slice(0, 3);
+const lead0 = all.find((a) => a.data.rubric !== 'news' && (lang !== 'ru' || a.data.slug !== boardSlug));
+// ru-главная: главное и мозаика — только материалы с фото
+const photoArts = all.filter((a) => a.data.photo && a.data.slug !== boardSlug);
+const lead = lang === 'ru' ? (lead0?.data.photo ? lead0 : photoArts.find((a) => a.data.rubric !== 'news') ?? lead0) : lead0;
+const pool = photoArts.filter((a) => a !== lead).slice(0, 6);
+const news = all.filter((a) => a.data.rubric === 'news' && a !== lead && (lang !== 'ru' || !pool.includes(a))).slice(0, 5);
+const more = lang === 'ru' ? [] : all.filter((a) => a !== lead && a.data.rubric !== 'news').slice(0, 3);
 const realGyms = gyms.filter((g) => !g.demo);
 const areas = districts.filter((d) => gymsIn(d.slug).some((g) => !g.demo));
 const c = {
@@ -62,11 +66,11 @@ const c = {
 <Base lang={lang} title={c.title} description={c.desc} route="">
   {lang === 'ru' ? (
     <>
-      <SportHome lead={lead} />
+      <SportHome lead={lead} pool={pool} />
       {(news.length > 0 || more.length > 0) && (
         <section class="feed">
-          <h2>Новости и разборы</h2>
-          <div class="feed-grid">
+          <h2>Коротко</h2>
+          <div class="feed-grid feed-short">
             {more.length > 0 && <ArticleList lang={lang} items={more} layout="grid" />}
             {news.length > 0 && (
               <aside class="newsbox" style={`--rc:${rubricColor.news}`}>

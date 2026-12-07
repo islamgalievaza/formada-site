@@ -1,16 +1,18 @@
 ---
-// Верх главной (только ru): дата дня, табло матча + главный материал, полоса видов спорта, афиша на 7 дней, итоги недели, люди спорта.
+// Верх главной (только ru), макет «больше картинок» 07.12: главное фото + табло и второй материал, виды спорта,
+// мозаика «Главное за неделю», афиша с обложками, итоги недели с лицами, ролики Formada.
 import Matchboard from './Matchboard.astro';
 import Icon from './Icon.astro';
 import AdSlot from './AdSlot.astro';
-import LeadArticle from './LeadArticle.astro';
-import HeroCalm from './HeroCalm.astro';
+import PhotoStory from './PhotoStory.astro';
+import covers from '../data/afisha-covers.json';
+import reels from '../data/reels.json';
 import live from '../data/live.json';
 import { upcoming, TYPES, price } from '../data/events';
 import sport from '../data/sport.json';
 import type { Article } from '../articles';
-interface Props { lead?: Article }
-const { lead } = Astro.props;
+interface Props { lead?: Article; pool?: Article[] }
+const { lead, pool = [] } = Astro.props;
 const week = upcoming().filter((e) => e.date <= new Date(Date.now() + 8 * 864e5).toISOString().slice(0, 10));
 const strip = [...new Map(week.map((e) => [e.id, e])).values()].slice(0, 12);
 const kinds = [
@@ -32,38 +34,33 @@ const sportIcon: Record<string, string> = { 'Футбол': 'ball-football', 'Ш
 const sportColor: Record<string, string> = { 'Футбол': '#1f7a54', 'Шахматы': '#14201a', 'Бокс': '#d61f69', 'Дзюдо': '#2459d6', 'Тхэквондо': '#7b61ff', 'Паратхэквондо': '#0d8f8a' };
 const personOf = (who: string) => (sport.people as any[]).find((p) => who.includes(p.name.split(' ').pop().slice(0, -1)));
 const seen = new Set<string>();
-const results = (sport.results as any[]).filter((r) => (seen.has(r.who) ? false : (seen.add(r.who), true))).slice(0, 8).map((r) => { const pp = personOf(r.who); return { ...r, link: pp ? `/ru/lyudi/${pp.slug}/` : r.source_url, ext: !pp }; });
+const results = (sport.results as any[]).filter((r) => (seen.has(r.who) ? false : (seen.add(r.who), true))).slice(0, 8).map((r) => { const pp = personOf(r.who); return { ...r, link: pp ? `/ru/lyudi/${pp.slug}/` : r.source_url, ext: !pp, photo: pp?.photo?.src ?? null }; });
 const people = (sport.people as any[]).slice(0, 8);
-// Первый экран: «match» (A: фото + табло) в день партии — с полуночи по Ташкенту до конца партии (+6 ч), иначе «calm» (B: фото на всю ширину).
-// Решение принимается при сборке и пересчитывается в браузере тем же правилом (скрипт внизу).
-const tashDay = (t: number) => new Date(t + 5 * 3600e3).toISOString().slice(0, 10);
-const heroMode = (games: { start: string }[], now: number) =>
-  games.some((g) => { const st = +new Date(g.start); return now < st + 6 * 3600e3 && (now >= st || tashDay(st) === tashDay(now)); }) ? 'match' : 'calm';
-const mode = heroMode(live.match.games, Date.now());
+// Табло показываем, пока у матча есть партия впереди (или идёт); иначе сбоку два материала с фото.
+const matchOn = live.match.games.some((g) => +new Date(g.start) + 6 * 3600e3 > Date.now());
+const nSide = matchOn ? 1 : 2;
+const sideStories = pool.slice(0, nSide);
+const mosaic = pool.slice(nSide, nSide + 4);
+// Обложка события: фото привязанной статьи, иначе фото по виду спорта; одинаковые виды берут разные кадры по очереди.
+type Cover = { src: string; author: string; license: string; url: string };
+const pools = covers as Record<string, Cover[]>;
+const turn: Record<string, number> = {};
+const coverOf = (e: { type: string }) => { const p = pools[e.type]; if (!p?.length) return null; const k = turn[e.type] ?? 0; turn[e.type] = k + 1; return p[k % p.length]; };
+const stripC = strip.map((e) => ({ e, c: coverOf(e) }));
+const credits = [...new Map(stripC.filter((x) => x.c).map((x) => [x.c!.src, x.c!])).values()];
+const medalColor: Record<string, string> = { gold: '#e6b400', silver: '#9aa5ad', bronze: '#c26b2c' };
 const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short' });
 ---
-<section class="today" data-hero={lead ? mode : 'match'} data-games={JSON.stringify(live.match.games)}>
+<section class="today">
   <p class="today-date"><span id="today-date"></span><span class="hand">спортивная жизнь Узбекистана</span></p>
-  <div class="today-grid hero-a">
-    {lead && <LeadArticle lang="ru" a={lead} />}
-    <Matchboard />
+  <div class="today-grid">
+    {lead && <PhotoStory a={lead} size="xl" eager />}
+    <div class="today-side">
+      {matchOn && <Matchboard />}
+      {sideStories.map((a) => <PhotoStory a={a} size="m" />)}
+    </div>
   </div>
-  {lead && <HeroCalm a={lead} eager={mode === 'calm'} />}
 </section>
-<script>
-  {
-    const sec = document.querySelector<HTMLElement>('.today[data-hero]');
-    if (sec && sec.querySelector('.hero-b')) {
-      const games: { start: string }[] = JSON.parse(sec.dataset.games || '[]');
-      const day = (t: number) => new Date(t + 5 * 3600e3).toISOString().slice(0, 10);
-      const pick = () => {
-        const now = Date.now();
-        sec.dataset.hero = games.some((g) => { const st = +new Date(g.start); return now < st + 6 * 3600e3 && (now >= st || day(st) === day(now)); }) ? 'match' : 'calm';
-      };
-      pick(); setInterval(pick, 60e3);
-    }
-  }
-</script>
 
 <nav class="kinds" aria-label="Виды спорта">
   {kinds.map((k) => <a href={k.u} style={`--kc:${k.c}`}><span class="kinds-i"><Icon name={k.i} size={30} /></span><span>{k.t}</span></a>)}
@@ -71,20 +68,31 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
 
 <AdSlot slot="home" />
 
+{mosaic.length >= 2 && (
+  <section class="mosaic">
+    <h2>Главное за неделю</h2>
+    <div class="mosaic-grid">{mosaic.map((a) => <PhotoStory a={a} size="s" />)}</div>
+  </section>
+)}
+
 {strip.length > 0 && (
   <section class="week">
     <h2>Куда пойти на этой неделе</h2>
     <div class="week-strip">
-      {strip.map((e) => (
-        <a class="wk" href={`/ru/afisha/${e.id}/`} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`} data-start={e.date} data-end={e.end_date ?? e.date}>
-          <span class="wk-tags"><span class="wk-when" data-when>{fmtD(e.date)}</span><span class="ev-type">{TYPES[e.type]?.ru ?? e.type}</span></span>
-          <strong>{e.title}</strong>
-          <span class="wk-meta">{e.time && `${e.time} · `}{e.place}</span>
-          {e.price_uzs !== null ? <span class:list={['wk-price', { free: e.price_uzs === 0 }]}>{price(e)}</span> : e.repeat && <span class="wk-price muted">{e.repeat}</span>}
+      {stripC.map(({ e, c }) => (
+        <a class:list={['wk', { 'wk-pic': c }]} href={`/ru/afisha/${e.id}/`} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`} data-start={e.date} data-end={e.end_date ?? e.date}>
+          {c && <span class="wk-img"><img src={c.src} width="800" height="530" alt="" loading="lazy" decoding="async" /></span>}
+          <span class="wk-body">
+            <span class="wk-tags"><span class="wk-when" data-when>{fmtD(e.date)}</span><span class="ev-type">{TYPES[e.type]?.ru ?? e.type}</span></span>
+            <strong>{e.title}</strong>
+            <span class="wk-meta">{e.time && `${e.time} · `}{e.place}</span>
+            {e.price_uzs !== null ? <span class:list={['wk-price', { free: e.price_uzs === 0 }]}>{price(e)}</span> : e.repeat && <span class="wk-price muted">{e.repeat}</span>}
+          </span>
         </a>
       ))}
       <a class="wk wk-all" href="/ru/afisha/"><strong>Вся афиша</strong><span>забеги, турниры, йога и открытые тренировки</span></a>
     </div>
+    {credits.length > 0 && <p class="wk-credits">Фото на обложках — иллюстрации, не с самих событий: {credits.map((c, i) => <>{i > 0 && ', '}<a href={c.url} rel="nofollow noopener" target="_blank">{c.author}</a> ({c.license})</>)}, Wikimedia Commons.</p>}
   </section>
 )}
 
@@ -93,16 +101,29 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
     <h2>Итоги недели: наши</h2>
     <div class="medal-grid">
       {results.map((r) => (
-        <a class="md" href={r.link} rel={r.ext ? "nofollow noopener" : undefined} target={r.ext ? "_blank" : undefined} data-src={r.ext ? "1" : undefined}>
-          <span class="md-top">
-            <span class="md-ico" style={`--kc:${sportColor[r.sport] ?? '#0f3a2b'}`}><Icon name={sportIcon[r.sport] ?? 'karate'} size={18} stroke={2} /></span>
-            <span class="md-sport">{r.sport}</span>
-            {r.medal && <span class={`md-medal ${r.medal}`}>{medalName[r.medal]}</span>}
-            <span class="md-date">{fmtD(r.date)}</span>
+        <a class="md md-face" href={r.link} rel={r.ext ? "nofollow noopener" : undefined} target={r.ext ? "_blank" : undefined} data-src={r.ext ? "1" : undefined} style={`--mc:${medalColor[r.medal] ?? sportColor[r.sport] ?? '#1f7a54'};--kc:${sportColor[r.sport] ?? '#0f3a2b'}`}>
+          <span class="md-ring">{r.photo ? <img src={r.photo} width="160" height="160" alt="" loading="lazy" decoding="async" /> : <Icon name={sportIcon[r.sport] ?? 'karate'} size={30} stroke={1.8} />}</span>
+          <span class="md-body">
+            <span class="md-top"><span class="md-sport">{r.sport}</span>{r.medal && <span class={`md-medal ${r.medal}`}>{medalName[r.medal]}</span>}<span class="md-date">{fmtD(r.date)}</span></span>
+            <strong>{r.title}</strong>
+            {r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}
+            <span class="md-what">{r.text}</span>
           </span>
-          <strong>{r.title}</strong>
-          {r.score && <span class="md-score">{r.score.replace(':', ' : ')}</span>}
-          <span class="md-what">{r.text}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
+
+{reels.length > 0 && (
+  <section class="reels">
+    <div class="reels-head"><h2>Formada за минуту</h2><a href="https://www.instagram.com/formada.uz/" rel="noopener" target="_blank">Все ролики в Instagram</a></div>
+    <div class="reels-strip">
+      {reels.map((r) => (
+        <a class="reel" href={r.url} rel="noopener" target="_blank" data-reel={r.id}>
+          <img src={r.cover} width="480" height="854" alt="" loading="lazy" decoding="async" />
+          <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="reel-t">{r.title}</span>
         </a>
       ))}
     </div>
