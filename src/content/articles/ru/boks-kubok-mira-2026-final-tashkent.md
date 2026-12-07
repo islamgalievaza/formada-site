@@ -22,7 +22,7 @@ sources:
     url: https://kun.uz/en/news/2026/12/04/uzbekistan-tops-world-boxing-cup-standings-with-eight-gold-medals-63489
   - title: "Daryo: Бокс. Ўзбекистон Жаҳон Кубогини 15 та медал билан якунлади"
     url: https://daryo.uz/uz/2026/12/03/boks-ozbekiston-jahon-kubogini-15-ta-medal-bilan-yakunladi/
-draft: true
+draft: false
 ---
 
 В четверг, 3 декабря, в Ташкенте завершился финал Кубка мира World Boxing. Сборная Узбекистана заняла первое место: 15 медалей — 8 золотых, 5 серебряных и 2 бронзовые. Об этом сообщают Kun.uz и Daryo. В решающие бои вышли 13 узбекских боксёров — больше, чем у любой другой команды.
