@@ -5,7 +5,7 @@
 import json, re, html, urllib.request, datetime as dt, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-OUT = HERE.parents[2] / "Мониторинг"
+OUT = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/formada-portal").is_dir() else pathlib.Path("/home/user/formada-portal"))(HERE.parents[2]) / "Мониторинг"
 SEEN = HERE / "events_seen.json"
 UA = "Mozilla/5.0 (FormadaMonitor; editorial research)"
 TZ = dt.timezone(dt.timedelta(hours=5))

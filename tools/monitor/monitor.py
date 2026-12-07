@@ -8,7 +8,7 @@
 import html, json, re, sys, urllib.request, email.utils, datetime as dt, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
-OUT = HERE.parents[2] / "Мониторинг"          # Портал/Мониторинг
+OUT = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/formada-portal").is_dir() else pathlib.Path("/home/user/formada-portal"))(HERE.parents[2]) / "Мониторинг"          # Портал/Мониторинг
 SEEN = HERE / "seen.json"
 UA = "Mozilla/5.0 (FormadaMonitor; editorial research)"
 TZ = dt.timezone(dt.timedelta(hours=5))         # Ташкент

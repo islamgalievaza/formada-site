@@ -7,7 +7,7 @@
 """
 import json, sys, pathlib, uuid, urllib.request
 CHAT = "-1006084378685"
-ROOT = pathlib.Path(__file__).absolute().parents[2]          # Портал/
+ROOT = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/formada-portal").is_dir() else pathlib.Path("/home/user/formada-portal"))(pathlib.Path(__file__).resolve().parents[2])          # Портал/
 SENT = ROOT / "Канал" / "Отправлено.json"
 TOKEN = (pathlib.Path.home() / ".formada_tg_key").read_text().strip()
 API = f"https://api.telegram.org/bot{TOKEN}/"

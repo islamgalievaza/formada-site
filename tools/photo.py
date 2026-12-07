@@ -105,8 +105,8 @@ def get(title, slug):
     print(f"Скачано: {out}. Перед публикацией: python3 -I tools/photo.py use {out} --where {slug}")
 
 
-PERM = pathlib.Path(__file__).absolute().parents[2] / "Канал" / "разрешения.json"
-BLOCK = pathlib.Path(__file__).absolute().parents[2] / "Канал" / "жалобы.json"
+PERM = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/formada-portal").is_dir() else pathlib.Path("/home/user/formada-portal"))(pathlib.Path(__file__).resolve().parents[2]) / "Канал" / "разрешения.json"
+BLOCK = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/formada-portal").is_dir() else pathlib.Path("/home/user/formada-portal"))(pathlib.Path(__file__).resolve().parents[2]) / "Канал" / "жалобы.json"
 TIERS = {"A": "свободная лицензия / своё", "B": "официальное фото события с подписью", "C": "по разрешению автора", "D": "цитата до 3 с", "E": "публичный материал с указанием источника"}
 
 
