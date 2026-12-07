@@ -4,8 +4,6 @@ import Matchboard from './Matchboard.astro';
 import Icon from './Icon.astro';
 import AdSlot from './AdSlot.astro';
 import LeadArticle from './LeadArticle.astro';
-import HeroCalm from './HeroCalm.astro';
-import live from '../data/live.json';
 import { upcoming, TYPES, price } from '../data/events';
 import sport from '../data/sport.json';
 import type { Article } from '../articles';
@@ -34,36 +32,15 @@ const personOf = (who: string) => (sport.people as any[]).find((p) => who.includ
 const seen = new Set<string>();
 const results = (sport.results as any[]).filter((r) => (seen.has(r.who) ? false : (seen.add(r.who), true))).slice(0, 8).map((r) => { const pp = personOf(r.who); return { ...r, link: pp ? `/ru/lyudi/${pp.slug}/` : r.source_url, ext: !pp }; });
 const people = (sport.people as any[]).slice(0, 8);
-// Первый экран: «match» (A: фото + табло) в день партии — с полуночи по Ташкенту до конца партии (+6 ч), иначе «calm» (B: фото на всю ширину).
-// Решение принимается при сборке и пересчитывается в браузере тем же правилом (скрипт внизу).
-const tashDay = (t: number) => new Date(t + 5 * 3600e3).toISOString().slice(0, 10);
-const heroMode = (games: { start: string }[], now: number) =>
-  games.some((g) => { const st = +new Date(g.start); return now < st + 6 * 3600e3 && (now >= st || tashDay(st) === tashDay(now)); }) ? 'match' : 'calm';
-const mode = heroMode(live.match.games, Date.now());
 const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short' });
 ---
-<section class="today" data-hero={lead ? mode : 'match'} data-games={JSON.stringify(live.match.games)}>
+<section class="today">
   <p class="today-date"><span id="today-date"></span><span class="hand">спортивная жизнь Узбекистана</span></p>
-  <div class="today-grid hero-a">
-    {lead && <LeadArticle lang="ru" a={lead} />}
+  <div class="today-grid">
     <Matchboard />
+    {lead && <LeadArticle lang="ru" a={lead} />}
   </div>
-  {lead && <HeroCalm a={lead} eager={mode === 'calm'} />}
 </section>
-<script>
-  {
-    const sec = document.querySelector<HTMLElement>('.today[data-hero]');
-    if (sec && sec.querySelector('.hero-b')) {
-      const games: { start: string }[] = JSON.parse(sec.dataset.games || '[]');
-      const day = (t: number) => new Date(t + 5 * 3600e3).toISOString().slice(0, 10);
-      const pick = () => {
-        const now = Date.now();
-        sec.dataset.hero = games.some((g) => { const st = +new Date(g.start); return now < st + 6 * 3600e3 && (now >= st || day(st) === day(now)); }) ? 'match' : 'calm';
-      };
-      pick(); setInterval(pick, 60e3);
-    }
-  }
-</script>
 
 <nav class="kinds" aria-label="Виды спорта">
   {kinds.map((k) => <a href={k.u} style={`--kc:${k.c}`}><span class="kinds-i"><Icon name={k.i} size={30} /></span><span>{k.t}</span></a>)}
