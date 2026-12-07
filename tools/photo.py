@@ -105,8 +105,8 @@ def get(title, slug):
     print(f"Скачано: {out}. Перед публикацией: python3 -I tools/photo.py use {out} --where {slug}")
 
 
-PERM = pathlib.Path(__file__).resolve().parents[2] / "Канал" / "разрешения.json"
-BLOCK = pathlib.Path(__file__).resolve().parents[2] / "Канал" / "жалобы.json"
+PERM = pathlib.Path(__file__).absolute().parents[2] / "Канал" / "разрешения.json"
+BLOCK = pathlib.Path(__file__).absolute().parents[2] / "Канал" / "жалобы.json"
 TIERS = {"A": "свободная лицензия / своё", "B": "официальное фото события с подписью", "C": "по разрешению автора", "D": "цитата до 3 с", "E": "публичный материал с указанием источника"}
 
 

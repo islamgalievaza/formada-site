@@ -1,13 +1,13 @@
 """Публикация в Telegram-канал Formada.uz (t.me/formada_uzb) через бота-админа.
 Запуск: python3 -I tools/channel_post.py "<очередь.json>" [--only id1,id2] [--dry] [--edit — заменить вышедшие посты с полем "edit": message_id]
 Каждый пост: {"id", "text" (HTML Telegram), "photo": путь к картинке или null, "pin": true/false}.
-С 07.12 (v1.1, Азамат: «нужно как раньше с картинками») пост БЕЗ картинки не уходит: нет photo — скрипт сам
-делает фирменную карточку без фото (channel_card.mjs -) с русским заголовком поста; не получилось — ошибка, текст не шлём.
+С 07.12 (v1.2, Азамат: «нужно как раньше с картинками», образец — пост про змеиное мясо) пост БЕЗ картинки не уходит:
+нет photo — скрипт берёт фото статьи по ссылке в посте и делает карточку «фото + заголовок»; фото нет — ошибка, текст не шлём.
 Отправленные id пишутся в Канал/Отправлено.json — повторно не уходят. Ключ берётся из ~/.formada_tg_key и не печатается.
 """
 import json, sys, pathlib, uuid, urllib.request
 CHAT = "-1006084378685"
-ROOT = pathlib.Path(__file__).resolve().parents[2]          # Портал/
+ROOT = pathlib.Path(__file__).absolute().parents[2]          # Портал/
 SENT = ROOT / "Канал" / "Отправлено.json"
 TOKEN = (pathlib.Path.home() / ".formada_tg_key").read_text().strip()
 API = f"https://api.telegram.org/bot{TOKEN}/"
@@ -37,20 +37,33 @@ def call(method, fields, file=None, field="photo"):
 def strip(t):
     return re.sub(r"<[^>]+>", "", t).replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").strip()
 
+def front(md, key):
+    m = re.search(rf"^{key}:\s*\"?(.*?)\"?\s*$", md, re.M)
+    return m.group(1) if m else ""
+
 def ensure_photo(p):
-    """Нет картинки → карточка Formada без фото с заголовком поста (русский, если пост двуязычный)."""
+    """Нет картинки → карточка в стиле «фото + заголовок» из фото статьи, на которую ведёт пост.
+    Фото нет и у статьи → пост НЕ отправляем (голым текстом не выходит, правило 07.12)."""
     if p.get("photo"):
         return p["photo"]
     heads = [strip(h) for h in re.findall(r"<b>(.*?)</b>", p["text"], re.S)]
-    cyr = [h for h in heads if re.search(r"[а-яё]", h, re.I)]
-    title = (cyr or heads or [strip(p["text"]).split("\n")[0]])[0][:90]
+    title = (heads or [strip(p["text"]).split("\n")[0]])[0][:60]
+    m = re.search(r"formada\.uz/(ru|uz)/zhurnal/([\w-]+)", p["text"])
+    md = ROOT / "formada-site/src/content/articles" / (m.group(1) if m else "ru") / f"{m.group(2) if m else '-'}.md"
+    text = md.read_text(encoding="utf-8") if md.exists() else ""
+    src = front(text, "  src")
+    pic = ROOT / "formada-site/public" / src.lstrip("/") if src else None
+    if not pic or not pic.exists():
+        raise SystemExit(f"{p['id']}: нет картинки и нет фото статьи — пост не отправлен. Найди фото (photo.py) и сделай карточку --title.")
+    credit = "Фото: " + ", ".join(x for x in (front(text, "  author"), front(text, "  license")) if x)
     rel = f"Канал/картинки/{p['id']} авто v1.0.png"
     import subprocess
-    r = subprocess.run(["node", str(ROOT / "formada-site/tools/channel_card.mjs"), "-", str(ROOT / rel), "--sub", title],
-                       cwd=ROOT / "formada-site", capture_output=True, text=True)
+    cmd = ["node", str(ROOT / "formada-site/tools/channel_card.mjs"), str(pic), str(ROOT / rel), "--title", title, "--credit", credit]
+    if front(text, "kicker"): cmd += ["--kicker", front(text, "kicker")]
+    r = subprocess.run(cmd, cwd=ROOT / "formada-site", capture_output=True, text=True)
     if r.returncode != 0 or not (ROOT / rel).exists():
-        raise SystemExit(f"{p['id']}: нет картинки и карточку сделать не вышло — пост не отправлен ({r.stderr.strip()[:200]})")
-    print("карточка без фото:", rel)
+        raise SystemExit(f"{p['id']}: карточку сделать не вышло — пост не отправлен ({r.stderr.strip()[:200]})")
+    print("карточка из фото статьи:", rel)
     return rel
 
 def main():

@@ -17,7 +17,7 @@ G = f"https://graph.facebook.com/{V}"
 PAGE = "1600218636500645"
 IG = "17841456304296375"
 TOKEN = (pathlib.Path.home() / ".meta_formada_key").read_text().strip()
-ROOT = pathlib.Path(__file__).resolve().parents[2]  # Портал/
+ROOT = pathlib.Path(__file__).absolute().parents[2]  # Портал/
 LOG = ROOT / "Соцсети" / "Опубликовано.json"
 
 
