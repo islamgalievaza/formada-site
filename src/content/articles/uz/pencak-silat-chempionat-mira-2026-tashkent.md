@@ -13,7 +13,7 @@ date: 2026-12-07
 sources:
   - title: "Sport vazirligi (Telegram)"
     url: https://t.me/Minsportuz/99108
-draft: true
+draft: false
 ---
 
 Toshkent Olimpiya shaharchasida yoshlar va kattalar oʻrtasida pencak silat boʻyicha 21-jahon chempionati start oldi. Bu haqda Oʻzbekiston Sport vazirligi Telegramda xabar berdi.
