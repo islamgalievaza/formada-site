@@ -2,21 +2,28 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import { href, LANGS, CHANNEL, type Lang } from '../../i18n';
+import { EXERCISES, groupById } from '../../exercises';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
 const lang = Astro.params.lang as Lang;
 const ru = lang === 'ru';
+// Справочник для ссылки «?w=slug,slug»: по ней друг открывает ту же тренировку.
+const all = Object.fromEntries(EXERCISES.map((e) => [e.slug, [e[lang].name, e[lang].sets, groupById[e.group]?.[lang].name ?? '']]));
 ---
 <Base lang={lang} title={ru ? 'Моя тренировка — Formada' : 'Mening mashgʻulotim — Formada'} description={ru ? 'Тренировка из упражнений Formada: порядок, подходы и повторения.' : 'Formada mashqlaridan mashgʻulot.'} route="trenirovka" noindex>
-  <section class="wo" data-lang={lang} data-ex={href(lang, 'uprazhnenie')}>
+  <section class="wo" data-lang={lang} data-ex={href(lang, 'uprazhnenie')} data-all={JSON.stringify(all)}>
     <h1>{ru ? 'Моя тренировка' : 'Mening mashgʻulotim'}</h1>
     <p class="lead">{ru ? 'Упражнения, которые вы добавили. Порядок можно менять стрелками. Хранится в этом браузере.' : 'Qoʻshgan mashqlaringiz. Tartibni oʻqlar bilan oʻzgartiring.'}</p>
+    <div class="wo-shared" id="wo-shared" hidden>
+      <p><b>{ru ? 'Вам прислали тренировку' : 'Sizga mashgʻulot yuborishdi'}</b> <span id="wo-shared-n"></span></p>
+      <button type="button" class="btn" id="wo-take">{ru ? 'Сохранить себе' : 'Oʻzimga saqlash'}</button>
+    </div>
     <ol class="wo-list" id="wo-list"></ol>
     <div class="wo-empty" id="wo-empty" hidden>
       <p>{ru ? 'Пока пусто. Откройте упражнения и нажмите «В тренировку» или «+».' : 'Hozircha boʻsh. Mashqlarni oching va «+» ni bosing.'}</p>
       <a class="btn" href={href(lang, 'uprazhneniya')}>{ru ? 'К упражнениям' : 'Mashqlarga'}</a>
     </div>
     <div class="wo-act" id="wo-act" hidden>
-      <button type="button" class="btn" id="wo-share"><Icon name="share" size={18} stroke={2} /> {ru ? 'Отправить себе' : 'Oʻzimga yuborish'}</button>
+      <button type="button" class="btn" id="wo-share"><Icon name="share" size={18} stroke={2} /> {ru ? 'Отправить ссылкой' : 'Havola bilan yuborish'}</button>
       <button type="button" class="btn-o" id="wo-copy">{ru ? 'Скопировать текстом' : 'Matn sifatida nusxalash'}</button>
       <button type="button" class="btn-o" id="wo-clear">{ru ? 'Очистить' : 'Tozalash'}</button>
     </div>
@@ -27,8 +34,24 @@ const ru = lang === 'ru';
     type W = { s: string; n: string; sets: string; g: string };
     const root = document.querySelector<HTMLElement>('.wo')!;
     const ru = root.dataset.lang === 'ru'; const exUrl = root.dataset.ex!;
-    const get = (): W[] => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
-    const set = (l: W[]) => { localStorage.setItem(KEY, JSON.stringify(l)); draw(); };
+    const ALL = JSON.parse(root.dataset.all!) as Record<string, [string, string, string]>;
+    const fromSlugs = (sl: string[]): W[] => sl.filter((x) => ALL[x]).map((x) => ({ s: x, n: ALL[x][0], sets: ALL[x][1], g: ALL[x][2] }));
+    const wp = new URLSearchParams(location.search).get('w');
+    let shared: W[] | null = wp ? fromSlugs(wp.split(',')).slice(0, 30) : null;
+    if (shared && !shared.length) shared = null;
+    const mine = (): W[] => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
+    const get = (): W[] => shared ?? mine();
+    const set = (l: W[]) => { if (shared) shared = l; else localStorage.setItem(KEY, JSON.stringify(l)); draw(); };
+    const link = () => 'https://formada.uz' + location.pathname + '?w=' + get().map((w) => w.s).join(',');
+    if (shared) {
+      document.getElementById('wo-shared')!.hidden = false;
+      document.getElementById('wo-shared-n')!.textContent = ru ? `— упражнений: ${shared.length}` : `— mashqlar: ${shared.length}`;
+      document.getElementById('wo-take')!.addEventListener('click', (ev) => {
+        localStorage.setItem(KEY, JSON.stringify(shared)); shared = null; history.replaceState(null, '', location.pathname);
+        document.getElementById('wo-shared')!.hidden = true; draw();
+        (window as any).fmGoal?.('workout_take');
+      });
+    }
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
     const text = () => (ru ? 'Моя тренировка (formada.uz):\n' : 'Mashgʻulotim (formada.uz):\n') + get().map((w, i) => `${i + 1}. ${w.n} — ${w.sets}`).join('\n');
     function draw() {
@@ -45,15 +68,16 @@ const ru = lang === 'ru';
       set(l);
     });
     document.getElementById('wo-share')!.addEventListener('click', async () => {
-      const t = text();
-      if (navigator.share) { try { await navigator.share({ text: t }); return; } catch { return; } }
-      location.href = 'https://t.me/share/url?url=' + encodeURIComponent('https://formada.uz' + location.pathname.replace('trenirovka', 'uprazhneniya')) + '&text=' + encodeURIComponent(t);
+      const t = text(); const u = link();
+      (window as any).fmGoal?.('workout_share');
+      if (navigator.share) { try { await navigator.share({ text: t, url: u }); return; } catch { return; } }
+      location.href = 'https://t.me/share/url?url=' + encodeURIComponent(u) + '&text=' + encodeURIComponent(t);
     });
-    document.getElementById('wo-copy')!.addEventListener('click', async (ev) => { await navigator.clipboard?.writeText(text()); (ev.target as HTMLElement).textContent = ru ? 'Скопировано' : 'Nusxalandi'; });
+    document.getElementById('wo-copy')!.addEventListener('click', async (ev) => { await navigator.clipboard?.writeText(text() + '\n' + link()); (ev.target as HTMLElement).textContent = ru ? 'Скопировано' : 'Nusxalandi'; });
     document.getElementById('wo-clear')!.addEventListener('click', () => { if (confirm(ru ? 'Очистить тренировку?' : 'Tozalansinmi?')) set([]); });
     draw();
   </script>
-  <style>
+  <style is:global>
     .wo-list{list-style:none;counter-reset:w;margin:8px 0 16px;padding:0;display:flex;flex-direction:column;gap:8px}
     .wo-list li{counter-increment:w;display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 12px 12px 14px}
     .wo-list li::before{content:counter(w);font-family:var(--display);font-size:20px;color:var(--ink);min-width:24px}

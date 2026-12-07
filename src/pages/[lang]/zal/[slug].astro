@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
 import Icon from '../../../components/Icon.astro';
+import StaticMap from '../../../components/StaticMap.astro';
 import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { gyms, districts, type Gym } from '../../../data';
@@ -67,6 +68,13 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
     ) : <p>{c.unknown}</p>}
     {(gym.bookingUrl || gym.instagram) && <p class="chips">{gym.bookingUrl && <a class="btn" href={gym.bookingUrl} rel="noopener nofollow">{c.book}</a>}{gym.instagram && <a class="btn" href={gym.instagram} rel="noopener nofollow">{c.ig}</a>}</p>}
   </section>
+
+  {gym.geo && (
+    <section>
+      <StaticMap lat={gym.geo.lat} lon={gym.geo.lon} title={ru ? `${name} на карте` : `${name} xaritada`} href={route} lang={lang} />
+      {!gym.geo.exact && <p class="note">{ru ? 'Точка примерная — по улице. Точный вход уточняйте по телефону.' : 'Nuqta taxminiy — koʻcha boʻyicha.'}</p>}
+    </section>
+  )}
 
   <BotCta lang={lang} tag={`gym_${gym.slug}`} text={s.cta.gym} />
 

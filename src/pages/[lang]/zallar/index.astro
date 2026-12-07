@@ -2,7 +2,8 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import { t, href, langPaths, type Lang } from '../../../i18n';
-import { districts, gymsIn, MIN_GYMS } from '../../../data';
+import { districts, gymsIn, gyms, MIN_GYMS } from '../../../data';
+import NearMe from '../../../components/NearMe.astro';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -12,6 +13,7 @@ const c = {
   ru: { title: 'Фитнес-залы Ташкента по районам: цены и адреса — Formada', desc: 'Тренажёрные залы и фитнес-клубы Ташкента по районам: цены абонементов, часы работы, адреса.', h1: 'Фитнес-залы Ташкента по районам', lead: 'Выберите район: покажем залы рядом, цены абонементов и часы работы.', soon: 'Каталог наполняется: мы проверяем каждый зал по официальному сайту или напрямую у клуба.', gyms: 'залов' },
   uz: { title: 'Toshkent sport zallari tumanlar boʻyicha: narxlar va manzillar — Formada', desc: 'Toshkent tumanlaridagi trenajyor zallari va fitnes klublar: abonement narxlari, ish vaqti, manzillar.', h1: 'Toshkent sport zallari tumanlar boʻyicha', lead: 'Tumanni tanlang: yaqin zallar, abonement narxlari va ish vaqtini koʻrsatamiz.', soon: 'Katalog toʻldirilmoqda: har bir zalni rasmiy sayt yoki klubning oʻzi orqali tekshiramiz.', gyms: 'ta zal' },
 }[lang];
+const located = gyms.filter((g) => !g.demo && g.geo);
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms }];
 ---
 <Base lang={lang} title={c.title} description={c.desc} route="zallar" noindex={live.length === 0}>
@@ -29,4 +31,14 @@ const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms }
     ))}
   </div>
   {live.length === 0 && <p class="note">{c.soon}</p>}
+  {located.length > 0 && (
+    <section>
+      <h2>{lang === 'ru' ? 'Залы рядом с вами' : 'Sizga yaqin zallar'}</h2>
+      <NearMe target="#gym-near" lang={lang} />
+      <div class="pl-list" id="gym-near">
+        {located.map((g) => <a class="pl" href={href(lang, 'zal', g.slug)} data-lat={g.geo!.lat} data-lon={g.geo!.lon}><strong>{g.name[lang]}</strong><span>{g.address[lang]}</span></a>)}
+      </div>
+      <p class="note">{lang === 'ru' ? `Пока с точками на карте ${located.length} из ${gyms.filter((g) => !g.demo).length} залов, остальные добавляем.` : `Hozircha xaritada ${located.length} ta zal bor, qolganlarini qoʻshyapmiz.`}</p>
+    </section>
+  )}
 </Base>

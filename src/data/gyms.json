@@ -145,7 +145,12 @@
    "url": "https://chekhov.uz/clubs/gagarin",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.28309,
+   "lon": 69.222315,
+   "exact": true
+  }
  },
  {
   "slug": "nika-sport-integro",
@@ -231,7 +236,12 @@
    "url": "https://chekhov.uz/clubs/chekhov",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.295783,
+   "lon": 69.272189,
+   "exact": true
+  }
  },
  {
   "slug": "chekhov-light",
@@ -279,7 +289,12 @@
    "url": "https://chekhov.uz/clubs/light",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.299738,
+   "lon": 69.277373,
+   "exact": true
+  }
  },
  {
   "slug": "ozone-nukus",
@@ -307,7 +322,12 @@
    "url": "https://quick.ozone.uz/",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.286185,
+   "lon": 69.271291,
+   "exact": true
+  }
  },
  {
   "slug": "befit-box",
@@ -591,7 +611,12 @@
    "url": "https://nikasport.uz",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.35473,
+   "lon": 69.364298,
+   "exact": false
+  }
  },
  {
   "slug": "ozone-darhan",
@@ -621,7 +646,12 @@
    "url": "https://quick.ozone.uz/",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.319946,
+   "lon": 69.30064,
+   "exact": true
+  }
  },
  {
   "slug": "ozone-parkent",
@@ -683,7 +713,12 @@
    "url": "https://1fit.app/en/tashkent/studios/1901-top-gym",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.315018,
+   "lon": 69.329154,
+   "exact": true
+  }
  },
  {
   "slug": "top-gym-ttz",
@@ -828,7 +863,12 @@
    "url": "https://chekhov.uz/clubs/anhor",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.328207,
+   "lon": 69.266601,
+   "exact": true
+  }
  },
  {
   "slug": "ufc-gym-uzbekistan",
@@ -858,7 +898,12 @@
    "url": "https://www.goldenpages.uz/company/?Id=115662",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.314767,
+   "lon": 69.24427,
+   "exact": true
+  }
  },
  {
   "slug": "buka-gym",
@@ -894,7 +939,12 @@
    "url": "https://www.goldenpages.uz/company/?Id=89910",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.271433,
+   "lon": 69.261775,
+   "exact": true
+  }
  },
  {
   "slug": "nika-sport-sergeli",
@@ -969,7 +1019,12 @@
    "url": "https://maps.yango.com/org/fitmax/199393180880/",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.286619,
+   "lon": 69.366213,
+   "exact": false
+  }
  },
  {
   "slug": "chekhov-family",
@@ -1165,7 +1220,12 @@
    "url": "https://nikasport.uz",
    "checked": "2026-12-03"
   },
-  "confidence": "high"
+  "confidence": "high",
+  "geo": {
+   "lat": 41.368677,
+   "lon": 69.293221,
+   "exact": false
+  }
  },
  {
   "slug": "power-fitness-extreme-club",
@@ -1194,7 +1254,12 @@
    "url": "https://www.1fit.app/en/tashkent/studios/1617-power-fitness-тц-stroy-center",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.370342,
+   "lon": 69.28999,
+   "exact": false
+  }
  },
  {
   "slug": "proform-yunusobod",
@@ -1239,6 +1304,11 @@
    "url": "https://maps.yango.com/org/proform/220210881646/",
    "checked": "2026-12-03"
   },
-  "confidence": "medium"
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.311341,
+   "lon": 69.274444,
+   "exact": false
+  }
  }
 ]

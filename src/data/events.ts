@@ -39,3 +39,17 @@ export const events = (raw as SportEvent[]).map((e) => roll(e)).sort((a, b) => a
 /** Будущие события относительно даты сборки (сайт пересобирается каждый день). */
 export const upcoming = (today = todayTash()) => events.filter((e) => (e.end_date ?? e.date) >= today);
 export const price = (e: SportEvent) => (e.price_uzs === 0 ? 'бесплатно' : e.price_uzs ? `${new Intl.NumberFormat('ru-RU').format(e.price_uzs)} сум` : 'цену уточняйте');
+
+// ——— Узбекская афиша: перевод лежит в events-uz.json по id. Событие без перевода на uz-странице не показываем.
+import uzRaw from './events-uz.json';
+type UzText = { title: string; place: string; desc: string; repeat?: string; price_note?: string };
+const UZ = uzRaw as Record<string, UzText>;
+export const TYPES_UZ: Record<string, string> = { run: 'Yugurish', chess: 'Shaxmat', football: 'Futbol', fight: 'Yakkakurash', ski: 'Changʻi va snoubord', hike: 'Sayohat', workout: 'Mashgʻulotlar', yoga: 'Yoga', cycling: 'Velosiped', tennis: 'Tennis va padel', kids: 'Bolalar uchun', gymnastics: 'Gimnastika', fencing: 'Qilichbozlik', skating: 'Konki', other: 'Boshqa' };
+export const LEVEL_UZ: Record<string, string> = { beginner: 'yangi boshlovchilar uchun', all: 'hamma uchun', advanced: 'tayyorlanganlar uchun', spectator: 'tomosha qilish' };
+export const priceUz = (e: SportEvent) => (e.price_uzs === 0 ? 'bepul' : e.price_uzs ? `${new Intl.NumberFormat('ru-RU').format(e.price_uzs)} soʻm` : 'narxini aniqlang');
+/** Событие с узбекским текстом или null, если перевода ещё нет. */
+export const uzOf = (e: SportEvent): SportEvent | null => {
+  const u = UZ[e.id]; if (!u) return null;
+  return { ...e, title: u.title, place: u.place, desc: u.desc, repeat: e.repeat ? u.repeat ?? e.repeat : undefined, price_note: u.price_note ?? null };
+};
+export const hasUz = (id: string) => id in UZ;

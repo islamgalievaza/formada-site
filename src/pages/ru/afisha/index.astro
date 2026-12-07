@@ -40,7 +40,7 @@ const ld = list.map((e) => ({
   url: e.reg_url ?? e.source_url,
 }));
 ---
-<Base lang="ru" title="Спортивная афиша Ташкента: забеги, турниры, тренировки — Formada" description="Куда пойти заниматься спортом в Ташкенте: забеги, шахматные турниры, открытые тренировки, походы и горнолыжный сезон. Даты, цены, регистрация." route="afisha" alts={['ru']} noindex={list.length === 0} jsonld={ld}>
+<Base lang="ru" title="Спортивная афиша Ташкента: забеги, турниры, тренировки — Formada" description="Куда пойти заниматься спортом в Ташкенте: забеги, шахматные турниры, открытые тренировки, походы и горнолыжный сезон. Даты, цены, регистрация." route="afisha" alts={['ru', 'uz']} noindex={list.length === 0} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items} />
     <h1>Спортивная афиша Ташкента</h1>

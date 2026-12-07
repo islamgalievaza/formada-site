@@ -1,31 +1,32 @@
 ---
 // «Рядом со мной»: по геолокации сортирует карточки [data-lat][data-lon] внутри списка и подписывает расстояние. Координаты никуда не отправляются.
-interface Props { target: string }
-const { target } = Astro.props;
+interface Props { target: string; lang?: 'ru' | 'uz' }
+const { target, lang = 'ru' } = Astro.props;
 ---
-<div class="nearme" data-target={target}>
-  <button type="button" class="btn-o nm-b">📍 Показать ближайшие ко мне</button>
+<div class="nearme" data-target={target} data-lang={lang}>
+  <button type="button" class="btn-o nm-b">📍 {lang === 'ru' ? 'Показать ближайшие ко мне' : 'Menga eng yaqinlarini koʻrsatish'}</button>
   <span class="nm-s" aria-live="polite"></span>
 </div>
 <script>
   document.querySelectorAll<HTMLElement>('.nearme').forEach((box) => {
     const b = box.querySelector<HTMLButtonElement>('.nm-b')!; const st = box.querySelector<HTMLElement>('.nm-s')!;
     const list = document.querySelector<HTMLElement>(box.dataset.target!); if (!list) { box.hidden = true; return; }
+    const ru = box.dataset.lang !== 'uz';
     const R = (x: number) => (x * Math.PI) / 180;
     const dist = (a: number, b: number, c: number, d: number) => { const h = Math.sin(R(c - a) / 2) ** 2 + Math.cos(R(a)) * Math.cos(R(c)) * Math.sin(R(d - b) / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
     b.addEventListener('click', () => {
-      if (!navigator.geolocation) { st.textContent = 'Браузер не умеет определять место.'; return; }
-      st.textContent = 'Определяем, где вы…';
+      if (!navigator.geolocation) { st.textContent = ru ? 'Браузер не умеет определять место.' : 'Brauzer joylashuvni aniqlay olmaydi.'; return; }
+      st.textContent = ru ? 'Определяем, где вы…' : 'Joylashuvingiz aniqlanmoqda…';
       navigator.geolocation.getCurrentPosition((pos) => {
         const { latitude: la, longitude: lo } = pos.coords;
         const items = [...list.querySelectorAll<HTMLElement>('[data-lat]')].map((el) => ({ el, d: dist(la, lo, +el.dataset.lat!, +el.dataset.lon!) }));
         items.sort((x, y) => x.d - y.d).forEach(({ el, d }) => {
           let t = el.querySelector<HTMLElement>('.nm-d'); if (!t) { t = document.createElement('span'); t.className = 'nm-d'; el.prepend(t); }
-          t.textContent = d < 1 ? `${Math.round(d * 1000)} м от вас` : `${d.toFixed(1).replace('.', ',')} км от вас`;
+          t.textContent = d < 1 ? `${Math.round(d * 1000)} ${ru ? 'м от вас' : 'm uzoqlikda'}` : `${d.toFixed(1).replace('.', ',')} ${ru ? 'км от вас' : 'km uzoqlikda'}`;
           list.appendChild(el);
         });
-        st.textContent = 'Отсортировали: ближайшие сверху.';
-      }, () => { st.textContent = 'Не получилось: разрешите доступ к местоположению в браузере.'; }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
+        st.textContent = ru ? 'Отсортировали: ближайшие сверху.' : 'Saralandi: eng yaqinlari tepada.';
+      }, () => { st.textContent = ru ? 'Не получилось: разрешите доступ к местоположению в браузере.' : 'Boʻlmadi: brauzerda joylashuvga ruxsat bering.'; }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
     });
   });
 </script>

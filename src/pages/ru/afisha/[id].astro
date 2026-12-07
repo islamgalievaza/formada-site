@@ -5,7 +5,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import Icon from '../../../components/Icon.astro';
 import { INBOX } from '../../../i18n';
 import { districts } from '../../../data';
-import { events, TYPES, LEVEL, price, repeatDays, type SportEvent } from '../../../data/events';
+import { events, TYPES, LEVEL, price, repeatDays, hasUz, type SportEvent } from '../../../data/events';
 import { articles } from '../../../articles';
 import { coverFor } from '../../../data/covers';
 
@@ -52,7 +52,7 @@ const icsHref = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
 const mapHref = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent([e.place, e.address].filter(Boolean).join(', ') + ', Ташкент');
 const line = [e.end_date ? when : d(e.date, { weekday: 'short', day: 'numeric', month: 'long' }), e.time, dname && `${dname}`, price(e)].filter(Boolean).join(' · ');
 ---
-<Base lang="ru" title={title} description={description} route={`afisha/${e.id}`} alts={['ru']} noindex={past} jsonld={ld}>
+<Base lang="ru" title={title} description={description} route={`afisha/${e.id}`} alts={hasUz(e.id) ? ['ru', 'uz'] : ['ru']} noindex={past} jsonld={ld}>
   <article class="evp" style={`--tc:${T.color}`}>
     <Crumbs items={items} />
     {cover && <figure class="evp-cover"><img src={cover.src.replace('-800.jpg', '.jpg')} srcset={`${cover.src} 800w, ${cover.src.replace('-800.jpg', '.jpg')} 1600w`} sizes="(max-width: 860px) 100vw, 820px" alt="" width="1600" height="900" fetchpriority="high" /><figcaption>Иллюстрация, не с самого события · <a href={cover.url} rel="nofollow noopener">{cover.author}</a>, {cover.license}</figcaption></figure>}

@@ -1,0 +1,136 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { botLink, BOT_ON, INBOX } from '../../../i18n';
+import { districts } from '../../../data';
+import { upcoming, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, type SportEvent } from '../../../data/events';
+import { coverFor } from '../../../data/covers';
+import { articles } from '../../../articles';
+const live = new Set((await articles('uz')).map((a) => a.data.slug));
+
+const today = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10); // Ташкент UTC+5
+const list = upcoming(today).map(uzOf).filter((x): x is SportEvent => !!x);
+const NOW = 'now';
+const byDate = new Map<string, SportEvent[]>();
+for (const e of list) {
+  const key = e.date < today ? NOW : e.date; // начались раньше и ещё идут
+  byDate.set(key, [...(byDate.get(key) ?? []), e]);
+}
+const order = [...byDate.keys()].sort((x, y) => (x === NOW ? -1 : y === NOW ? 1 : x.localeCompare(y)));
+const types = [...new Set(list.map((e) => e.type))];
+const dname = (slug: string | null) => districts.find((d) => d.slug === slug)?.uz;
+const MON = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+const WDL = ['yakshanba', 'dushanba', 'seshanba', 'chorshanba', 'payshanba', 'juma', 'shanba'];
+const WD = ['ya', 'du', 'se', 'chor', 'pa', 'ju', 'sha'];
+const fmtDay = (iso: string) => {
+  const d = new Date(iso + 'T00:00:00Z');
+  return { num: d.getUTCDate(), mon: MON[d.getUTCMonth()], wd: WDL[d.getUTCDay()], dow: d.getUTCDay() };
+};
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Afisha' }];
+// Полоска дней: сегодня и 6 дней вперёд, сколько событий в каждый день
+const week = Array.from({ length: 7 }, (_, i) => {
+  const iso = new Date(Date.parse(today + 'T00:00:00Z') + i * 864e5).toISOString().slice(0, 10);
+  const dd = new Date(iso + 'T00:00:00Z');
+  return { iso, n: list.filter((e) => e.date <= iso && (e.end_date ?? e.date) >= iso).length, num: dd.getUTCDate(), wd: i === 0 ? 'bugun' : i === 1 ? 'ertaga' : WD[dd.getUTCDay()] };
+});
+const ld = list.map((e) => ({
+  '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
+  startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
+  eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.address ?? e.place, addressLocality: 'Toshkent', addressCountry: 'UZ' } },
+  ...(e.price_uzs !== null ? { offers: { '@type': 'Offer', price: String(e.price_uzs), priceCurrency: 'UZS', url: e.reg_url ?? e.source_url } } : {}),
+  url: e.reg_url ?? e.source_url,
+}));
+---
+<Base lang="uz" title="Toshkent sport afishasi: yugurishlar, turnirlar, mashgʻulotlar — Formada" description="Toshkentda qayerda sport bilan shugʻullanish mumkin: yugurishlar, shaxmat turnirlari, ochiq mashgʻulotlar. Sanalar, narxlar, roʻyxatdan oʻtish." route="afisha" alts={['ru', 'uz']} noindex={list.length === 0} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Toshkent sport afishasi</h1>
+    <p class="lead">Yugurishlar, turnirlar, ochiq mashgʻulotlar. Faqat tashkilotchilardan topgan tadbirlarimiz — sana, narx va roʻyxat havolasi bilan.</p>
+    <span class="hand">har kuni yangilaymiz</span>
+  </section>
+
+  
+  <div class="filters" role="group" aria-label="Afisha filtrlari">
+    <button type="button" class="chip on" data-f="all">Hammasi</button>
+    <button type="button" class="chip" data-f="weekend">Dam olish kunlari</button>
+    <button type="button" class="chip" data-f="free">Bepul</button>
+    {types.map((t) => <button type="button" class="chip" data-f={`t-${t}`}><span class="ldot" style={`background:${TYPES[t]?.color}`}></span>{TYPES_UZ[t] ?? t}</button>)}
+  </div>
+
+  <div class="wkdays" role="group" aria-label="Hafta kunlari">
+    {week.map((w) => <button type="button" class="wkd chip" data-f={`d-${w.iso}`} disabled={w.n === 0}><span class="wkd-wd">{w.wd}</span><b>{w.num}</b><span class="wkd-n">{w.n ? `${w.n} ta` : 'yoʻq'}</span></button>)}
+  </div>
+
+  <div class="days" id="days">
+    {order.map((date) => {
+      const evs = byDate.get(date)!;
+      const d = date === NOW ? null : fmtDay(date);
+      return (
+        <section class="day" data-date={date}>
+          {d ? <div class="day-head"><span class="day-num">{d.num}</span><span><b>{d.mon}</b><br />{d.wd}</span></div>
+             : <div class="day-head"><span class="day-num now">hozir</span><span><b>davom etmoqda</b><br />allaqachon boshlangan</span></div>}
+          <div class="day-list">
+            {evs.map((e) => (
+              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+                {coverFor(e) && <img class="ev-img" src={coverFor(e)!.src} alt="" width="160" height="160" loading="lazy" decoding="async" />}
+                <div class="ev-top">
+                  <span class="ev-type">{TYPES_UZ[e.type] ?? e.type}</span>
+                  {e.time && <span class="ev-time">{e.time}</span>}
+                  {e.repeat && <span class="ev-repeat">{e.repeat}</span>}
+                  <span class:list={['ev-price', { free: e.price_uzs === 0 }]}>{priceUz(e)}</span>
+                </div>
+                <h2><a class="ev-link" href={`/uz/afisha/${e.id}/`}>{e.title}</a></h2>
+                <p>{e.desc}</p>
+                <p class="ev-place">{e.place}{e.address && `, ${e.address}`}{dname(e.district) && ` · ${dname(e.district)}`}{e.end_date && ` · ${fmtDay(e.end_date).num}-${fmtDay(e.end_date).mon}gacha`}</p>
+                <div class="ev-actions">
+                  {e.reg_url && <a class="btn" href={e.reg_url} rel="nofollow noopener">Roʻyxatdan oʻtish</a>}
+                                    {e.article && live.has(e.article) && <a class="chip" href={`/uz/zhurnal/${e.article}/`}>Batafsil</a>}
+                  <span class="note">{LEVEL_UZ[e.level] ?? ''} · <a href={e.source_url} rel="nofollow noopener">{e.source}</a>{e.price_note && ` · ${e.price_note}`}</span>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+  <p class="empty" id="empty" hidden>Bu filtr boʻyicha tadbir yoʻq. «Hammasi»ni tanlang.</p>
+
+  <aside class="cta">
+    <p>Toshkentda yugurish, turnir yoki ochiq mashgʻulot oʻtkazasizmi? Eʼlonni yuboring — afishaga bepul qoʻshamiz.</p>
+    <a class="btn" href={INBOX} rel="noopener">Eʼlon yuborish</a>
+  </aside>
+
+  <script>
+    const today = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10); // Ташкент UTC+5
+    const d0 = new Date(today + 'T00:00:00Z');
+    const toSat = (6 - d0.getUTCDay() + 7) % 7;
+    const sat = new Date(d0.getTime() + toSat * 864e5).toISOString().slice(0, 10);
+    const sun = new Date(d0.getTime() + (toSat + 1) * 864e5).toISOString().slice(0, 10);
+    const evs = [...document.querySelectorAll<HTMLElement>('.ev')];
+    let filter = 'all';
+    function apply() {
+      let shown = 0;
+      for (const e of evs) {
+        const { type, date = '', end = '', free } = e.dataset;
+        const past = end < today;
+        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}` || (filter.startsWith('d-') && date <= filter.slice(2) && end >= filter.slice(2));
+        e.hidden = past || !ok;
+        if (!e.hidden) shown++;
+      }
+      document.querySelectorAll<HTMLElement>('.day').forEach((d) => (d.hidden = !d.querySelector('.ev:not([hidden])')));
+      (document.getElementById('empty') as HTMLElement).hidden = shown > 0;
+    }
+    document.querySelectorAll<HTMLButtonElement>('.filters .chip, .wkdays .chip').forEach((b) =>
+      b.addEventListener('click', () => {
+        filter = b.classList.contains('on') && b.classList.contains('wkd') ? 'all' : b.dataset.f ?? 'all';
+        document.querySelectorAll('.filters .chip, .wkdays .chip').forEach((x) => x.classList.toggle('on', x.getAttribute('data-f') === filter));
+        apply();
+      }),
+    );
+    const h = location.hash.slice(1);
+    const pre = h && document.querySelector<HTMLButtonElement>(`.filters .chip[data-f="${h}"]`);
+    if (pre) pre.click(); else apply();
+  </script>
+</Base>

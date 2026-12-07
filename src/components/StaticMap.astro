@@ -1,0 +1,28 @@
+---
+// Карта без сторонних скриптов: 3×3 плитки OpenStreetMap вокруг точки, маркер по центру, нажатие — в Яндекс Карты.
+// Встроенная карта OSM (iframe) у части пользователей оставалась серой, а плитки грузятся надёжно.
+interface Props { lat: number; lon: number; title: string; href: string; z?: number; lang?: 'ru' | 'uz' }
+const { lat, lon, title, href, z = 16, lang = 'ru' } = Astro.props;
+const n = 2 ** z;
+const fx = ((lon + 180) / 360) * n;
+const fy = ((1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2) * n;
+const tx = Math.floor(fx), ty = Math.floor(fy);
+const px = (fx - tx) * 256, py = (fy - ty) * 256; // точка внутри центральной плитки
+const tiles = [-1, 0, 1].flatMap((dy) => [-1, 0, 1].map((dx) => ({ dx, dy, src: `https://tile.openstreetmap.org/${z}/${tx + dx}/${ty + dy}.png` })));
+---
+<a class="smap" data-lint-ok href={href} target="_blank" rel="nofollow noopener" aria-label={title}>
+  <span class="smap-in" style={`--px:${(256 + px).toFixed(1)}px;--py:${(256 + py).toFixed(1)}px`}>
+    {tiles.map((t) => <img src={t.src} alt="" width="256" height="256" loading="lazy" decoding="async" style={`left:${(t.dx + 1) * 256}px;top:${(t.dy + 1) * 256}px`} />)}
+  </span>
+  <span class="smap-pin" aria-hidden="true"></span>
+  <span class="smap-cta">{lang === 'ru' ? 'Открыть в картах ↗' : 'Xaritada ochish ↗'}</span>
+  <span class="smap-cr">© OpenStreetMap</span>
+</a>
+<style>
+  .smap{position:relative;display:block;height:260px;border-radius:16px;overflow:hidden;background:#e8e4dc;margin:4px 0 8px;text-decoration:none}
+  .smap-in{position:absolute;left:50%;top:50%;width:768px;height:768px;transform:translate(calc(-1 * var(--px)),calc(-1 * var(--py)))}
+  .smap-in img{position:absolute;width:256px;height:256px;max-width:none}
+  .smap-pin{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-26px 0 0 -13px;background:#d61f69;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 2px 6px rgba(0,0,0,.35)}
+  .smap-cta{position:absolute;right:10px;top:10px;background:#fff;color:#14201a;font-weight:700;font-size:13px;padding:6px 10px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+  .smap-cr{position:absolute;right:0;bottom:0;background:rgba(255,255,255,.8);color:#333;font-size:11px;padding:2px 6px}
+</style>

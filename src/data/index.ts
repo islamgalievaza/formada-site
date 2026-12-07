@@ -12,6 +12,7 @@ export type Gym = {
   address: L10n; hours: { code?: string; days: L10n; open: string; close: string }[];
   phone: string | null; bookingUrl: string | null; instagram: string | null;
   prices: { kind: string; amount: number; source?: string | null }[]; confidence?: string; source: { url: string | null; checked: string };
+  geo?: { lat: number; lon: number; exact: boolean };
 };
 
 export const dishes = dishesRaw as Dish[];

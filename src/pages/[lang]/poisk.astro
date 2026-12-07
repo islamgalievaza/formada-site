@@ -48,8 +48,15 @@ const quick = ru
       }
       hits.sort((a, b) => b[0] - a[0]);
       n.textContent = hits.length ? (lang === 'ru' ? `Нашлось: ${hits.length}` : `Topildi: ${hits.length}`) : (lang === 'ru' ? 'Ничего не нашлось. Попробуйте короче: «плов», «бег», «Юнусабад».' : 'Hech narsa topilmadi.');
+      logQ(q.value.trim(), hits.length);
       out.innerHTML = hits.slice(0, 50).map(([, it]) => `<li><a href="${it.u}"><span class="srch-s">${esc(sec(it.u))}</span><strong>${esc(it.t)}</strong>${it.d ? `<span class="srch-d">${esc(it.d)}</span>` : ''}</a></li>`).join('');
     };
+    // Статистика поиска для Метрики: только текст запроса и сколько нашлось, без данных о человеке.
+    // Пишем запрос, когда человек перестал печатать 2,5 с; один и тот же — один раз.
+    let lt, last = '';
+    const send = (g, p) => { window.fmParams && window.fmParams(p); window.fmGoal && window.fmGoal(g); };
+    const logQ = (v, k) => { clearTimeout(lt); lt = setTimeout(() => { const s = v.toLowerCase().slice(0, 80); if (s.length < 2 || s === last) return; last = s; send(k ? 'search' : 'search_zero', { search: { [lang]: { [k ? 'нашлось' : 'ноль']: s } } }); }, 2500); };
+    out.addEventListener('click', (e) => { const a = e.target.closest('a'); if (a) { clearTimeout(lt); const s = q.value.trim().toLowerCase().slice(0, 80); send('search_click', { search: { [lang]: { 'открыли': { [s]: a.getAttribute('href') } } } }); } });
     let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 120); });
     q.addEventListener('focus', load, { once: true });
     document.querySelectorAll('.srch-quick [data-q]').forEach((b) => b.addEventListener('click', () => { q.value = b.dataset.q; run(); q.focus(); }));
