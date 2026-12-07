@@ -69,7 +69,7 @@ Bemalol almashtirish mumkin: tovuqni kurka, baliq yoki mol goʻshtiga; grechkani
 
 ## Quritishda mashqlar
 
-Asosiy xato — quritishda «kardio va yengil ogʻirliklarga oʻtish». Mushaklar yuklama olgunча saqlanadi. Shuning uchun kuch mashqlari oʻsha ishchi ogʻirliklar bilan qoladi, kardio esa ustidan qoʻshiladi.
+Asosiy xato — quritishda «kardio (yugurish, velosiped, uzoq yurish) va yengil ogʻirliklarga oʻtish». Mushaklar yuklama olgunча saqlanadi. Shuning uchun kuch mashqlari oʻsha ishchi ogʻirliklar bilan qoladi, kardio esa ustidan qoʻshiladi.
 
 **Haftalik reja:**
 

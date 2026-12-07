@@ -99,10 +99,10 @@ Sokin mashgʻulot — yengil yugurish, piyoda yurish, choʻzilish — uchun, aga
 
 ## Mashgʻulotdan keyin
 
-Yuklamadan keyin mushaklarni tiklash uchun oqsil va zaxiralarni toʻldirish uchun uglevod kerak. Xalqaro sport ovqatlanishi jamiyati (ISSN) bir qabulga 20–40 g oqsilni moʻljal qiladi. Masalan, guruch bilan yarim tovuq koʻkragi yoki banan bilan 200 g tvorog. Kunlik oqsil meʼyoringizni [oqsil kalkulyatorida](/uz/kalkulyator/belok/), umumiy hisobni esa [BJU kalkulyatorida](/uz/kalkulyator/bzhu/) hisoblashingiz mumkin.
+Yuklamadan keyin mushaklarni tiklash uchun oqsil va zaxiralarni toʻldirish uchun uglevod kerak. Xalqaro sport ovqatlanishi jamiyati (ISSN) bir qabulga 20–40 g oqsilni moʻljal qiladi. Masalan, guruch bilan yarim tovuq koʻkragi yoki banan bilan 200 g tvorog. Kunlik oqsil meʼyoringizni [oqsil kalkulyatorida](/uz/kalkulyator/belok/), umumiy hisobni esa [BJU (oqsil, yogʻ, uglevod) kalkulyatorida](/uz/kalkulyator/bzhu/) hisoblashingiz mumkin.
 
 ## Agar ozayotgan boʻlsangiz
 
-Mashgʻulot oldidan tamaddi «ortiqcha» kaloriya emas, balki kunlik meʼyorning bir qismi. Zaldan bir soat oldin yeyilgan banan, umumiy hisobga kiritilsa, defitsitga bemalol sigʻadi. Ovqatsiz mashgʻulot koʻpincha sustroq oʻtadi, kechqurun esa koʻproq yegisi keladi. Defitsitni qanday hisoblash — «[Kaloriya defitsiti: qancha kerak](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/)» qoʻllanmasida.
+Mashgʻulot oldidan tamaddi «ortiqcha» kaloriya emas, balki kunlik meʼyorning bir qismi. Zaldan bir soat oldin yeyilgan banan, umumiy hisobga kiritilsa, defitsitga (sarflaganingizdan kam yeyish) bemalol sigʻadi. Ovqatsiz mashgʻulot koʻpincha sustroq oʻtadi, kechqurun esa koʻproq yegisi keladi. Defitsitni qanday hisoblash — «[Kaloriya defitsiti: qancha kerak](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/)» qoʻllanmasida.
 
 Zalga endi qatnay boshlagan boʻlsangiz — nimadan boshlash kerakligi «[Yangi boshlovchilar uchun zalda mashgʻulotlar](/uz/zhurnal/trenirovki-v-zale-dlya-nachinayushchih/)» qoʻllanmasida.

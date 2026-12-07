@@ -46,7 +46,7 @@ Kreatin mashq va ovqatlanishning oʻrnini bosmaydi. U ogʻirlik bilan muntazam s
 
 **Qachon.** Kunning istalgan vaqtida. Asosiysi — har kuni, mashqsiz kunlarda ham. Koʻpchilikka unutmaslik uchun zaldan keyin yoki nonushta bilan ichish qulay.
 
-**Nima bilan.** Suv, sharbat, protein, boʻtqa — farqi yoʻq. Kreatin sovuq suvda yomon eriydi, shuning uchun yaxshilab aralashtir yoki darhol ich.
+**Nima bilan.** Suv, sharbat, protein (oqsil kukuni), boʻtqa — farqi yoʻq. Kreatin sovuq suvda yomon eriydi, shuning uchun yaxshilab aralashtir yoki darhol ich.
 
 **Yuklama: kerakmi yoki yoʻq.** Ikki yoʻl bor:
 

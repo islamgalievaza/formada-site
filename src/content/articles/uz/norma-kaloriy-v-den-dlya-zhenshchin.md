@@ -48,7 +48,7 @@ Vaznni saqlash meʼyoridan 15–20% ayiring:
 | 2000 kkal | 1600–1700 |
 | 2200 kkal | 1760–1870 |
 
-Hisob qanday tuzilganini [kaloriya defitsiti haqidagi qoʻllanmada](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/) koʻrib chiqdik.
+Hisob qanday tuzilganini [kaloriya defitsiti (sarflaganingizdan kamroq kaloriya yeyish) haqidagi qoʻllanmada](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/) koʻrib chiqdik.
 
 ## Nega 1200 kkal emas
 
@@ -70,7 +70,7 @@ Hisobda 1300–1400 kkal dan kam chiqsa, ovqatni yana kesgandan koʻra harakat (
 | Yogʻlar | kilosiga kamida 0,8 g | 52 g dan |
 | Uglevodlar | qolgan kaloriyalar | odatda 120–200 g |
 
-Ayollarga yogʻni kilosiga 0,7–0,8 g dan pastga tushirish kerak emas: u gormonlarning normal ishlashi uchun zarur. Raqamlaringizni [OYU kalkulyatorida](/uz/kalkulyator/bzhu/) hisoblash qulay.
+Ayollarga yogʻni kilosiga 0,7–0,8 g dan pastga tushirish kerak emas: u gormonlarning normal ishlashi uchun zarur. Raqamlaringizni [OYU (oqsil, yogʻ, uglevod) kalkulyatorida](/uz/kalkulyator/bzhu/) hisoblash qulay.
 
 ## Tarozisiz kaloriyani qanday chamalash
 

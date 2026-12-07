@@ -30,7 +30,7 @@ Agar sizda qandli diabet, qalqonsimon bez, yurak yoki buyrak kasalligi boʻlsa, 
 
 Meʼyoriy surʼat — haftasiga 0,5–1 kg. Ortiqcha vazn qancha koʻp boʻlsa, boshida shuncha tez ketadi. Birinchi haftada tarozi koʻpincha minus 1,5–2 kg koʻrsatadi: bu glikogen zaxiralari bilan birga suv chiqib ketishi, yogʻ bir haftada bunchalik tez yonmaydi.
 
-Moʻljal uchun: bir kilogramm yogʻ toʻqimasida shartli ravishda 7700 kkal atrofida energiya bor. Kuniga 500 kkal defitsit haftasiga taxminan yarim kilo beradi. Bu taxminiy raqam — organizm moslashadi va vaqt oʻtishi bilan surʼat sekinlashadi.
+Moʻljal uchun: bir kilogramm yogʻ toʻqimasida shartli ravishda 7700 kkal atrofida energiya bor. Kuniga 500 kkal defitsit (sarflaganingizdan kam yeyish) haftasiga taxminan yarim kilo beradi. Bu taxminiy raqam — organizm moslashadi va vaqt oʻtishi bilan surʼat sekinlashadi.
 
 ## 1-qadam. Qancha sarflashingizni biling
 
@@ -124,7 +124,7 @@ Plato hammada boʻladi. Tartib bilan tekshiring:
 3. Qadamlar kamaymadimi? Qishda ular koʻpincha ikki baravar kamayadi.
 4. 3 hafta oʻtdimi? Kamroq boʻlsa — bu hali plato emas.
 
-Boshida [tana vazni indeksini](/uz/kalkulyator/imt/) tekshirib olish foydali: TVI allaqachon meʼyorda boʻlsa, keyingi ozish sekinroq va qiyinroq, maqsadni bel va koʻzgu boʻyicha qoʻygan maʼqul.
+Boshida [tana vazni indeksini](/uz/kalkulyator/imt/) tekshirib olish foydali: TVI (tana vazni indeksi) allaqachon meʼyorda boʻlsa, keyingi ozish sekinroq va qiyinroq, maqsadni bel va koʻzgu boʻyicha qoʻygan maʼqul.
 
 ## Qachon shifokor kerak
 

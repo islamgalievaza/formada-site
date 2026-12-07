@@ -20,7 +20,7 @@ sources:
 draft: false
 ---
 
-Zalda ham, ijtimoiy tarmoqlarda ham koʻp maslahat berishadi: «Ozmoqchi boʻlsang — protein ich». Goʻyo kukunning oʻzi qorinni ketkazadigandek eshitiladi. Bunday emas. Lekin ozishda oqsil haqiqatan muhim, protein esa uni yigʻishning qulay yoʻli boʻlishi mumkin. Bu qanday ishlashi va kokteylni ratsionga qanday qoʻshsa foyda berishini tushuntiramiz.
+Zalda ham, ijtimoiy tarmoqlarda ham koʻp maslahat berishadi: «Ozmoqchi boʻlsang — protein ich» (oqsil kukuni). Goʻyo kukunning oʻzi qorinni ketkazadigandek eshitiladi. Bunday emas. Lekin ozishda oqsil haqiqatan muhim, protein esa uni yigʻishning qulay yoʻli boʻlishi mumkin. Bu qanday ishlashi va kokteylni ratsionga qanday qoʻshsa foyda berishini tushuntiramiz.
 
 ## Protein yogʻ yoqadimi
 

@@ -91,7 +91,7 @@ Emizish paytida bir qoʻl bilan yeyish mumkin boʻlgan narsalarni yaqin tuting: 
 ## Emizish davrida nima mumkin emas
 
 - **Ozdiruvchi choylar, «detoks» va kapsulalar.** Koʻp oʻtlar va moddalar sutga oʻtadi, bunday vositalarning tarkibi esa koʻpincha nomaʼlum. Batafsil — [choy va yogʻ yoquvchilar tahlilimizda](/uz/zhurnal/chay-kapsuly-zhiroszhigateli-dlya-pohudeniya/).
-- **Intervalli ochlik va och qolish** — shifokor bilan kelishmasdan.
+- **Intervalli ochlik (faqat maʼlum soatlarda ovqatlanish) va och qolish** — shifokor bilan kelishmasdan.
 - **Ozdiruvchi dorilar** — faqat shifokor toʻgʻridan-toʻgʻri ruxsat bersa.
 - **Ketoda uglevodni keskin kesish** — buni ham shifokor bilan muhokama qiling.
 

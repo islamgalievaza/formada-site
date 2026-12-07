@@ -37,7 +37,7 @@ Londonda dunyoning kuchli shaxmatchilarini jamlagan London Super Rapid tezkor sh
 
 Bu Abdusattorovning Londondagi ketma-ket ikkinchi haftasi. Tezkor turnirdan oldin u ketma-ket ikkinchi yil London Chess Classic gʻolibi boʻldi: 9 tur, 5 gʻalaba va 4 durang, magʻlubiyatsiz.
 
-Deyarli sakkiz yuz ishtirokchili ochiq turnir — boshqa format: qisqa vaqt nazorati, ketma-ket koʻp tur, bitta xato topdagi oʻringa tushadi. Ogʻir klassik turnirdan keyin bunday davrada oltinchi oʻrin — mustahkam natija.
+Deyarli sakkiz yuz ishtirokchili ochiq turnir — boshqa format: qisqa vaqt nazorati (har bir partiyaga beriladigan vaqt), ketma-ket koʻp tur, bitta xato topdagi oʻringa tushadi. Ogʻir klassik turnirdan keyin bunday davrada oltinchi oʻrin — mustahkam natija.
 
 ## Keyin nima
 

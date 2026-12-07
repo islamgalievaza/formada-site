@@ -20,7 +20,7 @@ sources:
 draft: false
 ---
 
-Kaloriya defitsiti — usiz yogʻ ketmaydigan yagona shart. Keto, intervalli ochlik, alohida ovqatlanish, «oltidan keyin yemaslik» — bularning hammasi kamroq yeyishga qanchalik yordam bersa, shunchalik ishlaydi. Qancha kesish kerak, oʻz raqamingizni qanday hisoblash va nega hisobni deyarli har doim tuzatishga toʻgʻri kelishini koʻrib chiqamiz.
+Kaloriya defitsiti — usiz yogʻ ketmaydigan yagona shart. Keto (deyarli uglevodsiz), intervalli ochlik (faqat maʼlum soatlarda ovqatlanish), alohida ovqatlanish, «oltidan keyin yemaslik» — bularning hammasi kamroq yeyishga qanchalik yordam bersa, shunchalik ishlaydi. Qancha kesish kerak, oʻz raqamingizni qanday hisoblash va nega hisobni deyarli har doim tuzatishga toʻgʻri kelishini koʻrib chiqamiz.
 
 ## Kaloriya defitsiti nima
 
@@ -101,7 +101,7 @@ Oylar davomida ketma-ket ozish ogʻir: charchoq yigʻiladi, uyqu yomonlashadi, o
 
 ## Defitsitni och qolmasdan qanday ushlash
 
-- **Avval oqsil.** Vazn kilosiga 1,2–2 g, [OYU kalkulyatorida](/uz/kalkulyator/bzhu/) hisoblash qulay. Oqsil bir kaloriyaga eng toʻyimli.
+- **Avval oqsil.** Vazn kilosiga 1,2–2 g, [OYU (oqsil, yogʻ, uglevod) kalkulyatorida](/uz/kalkulyator/bzhu/) hisoblash qulay. Oqsil bir kaloriyaga eng toʻyimli.
 - **Hajmni sabzavot bilan.** Shoʻrva, dimlama, achchiq-chuchuk, salatlar kam kaloriyaga koʻp ovqat beradi. Bir likopcha achchiq-chuchuk — taxminan 37 kkal, bir kosa [dimlama](/uz/kaloriya/dimlama/) — taxminan 380.
 - **Yogʻni alohida hisoblang.** Bir qoshiq paxta yoki kungaboqar yogʻi — taxminan 120 kkal. Palov, qovurilgan goʻsht va somsada u koʻp va koʻrinmaydi.
 - **Qadamlar.** Kuniga qoʻshimcha 3000 qadam — ortiqcha ochliksiz taxminan 100–150 kkal sarf.

@@ -96,7 +96,7 @@ Vaznni oddiy qoida bilan oshiring: barcha yondashuvlarda yuqori chegarani bajard
 
 ## Qancha kardio qilish kerak
 
-Sogʻliq uchun JSST haftasiga 150–300 daqiqa oʻrtacha faollikni tavsiya qiladi. Buni yurish bilan yigʻish mumkin: kuniga 8–10 ming qadam, kechki shahar boʻylab sayr, lift oʻrniga zinapoya. Xohlasangiz, kuch mashgʻulotidan keyin qiyalikdagi yoʻlakcha yoki ellipsda 15–20 daqiqa qoʻshing.
+Kardio — chidamlilik yuklamasi: tez yurish, yugurish, velosiped. Sogʻliq uchun JSST haftasiga 150–300 daqiqa oʻrtacha faollikni tavsiya qiladi. Buni yurish bilan yigʻish mumkin: kuniga 8–10 ming qadam, kechki shahar boʻylab sayr, lift oʻrniga zinapoya. Xohlasangiz, kuch mashgʻulotidan keyin qiyalikdagi yoʻlakcha yoki ellipsda 15–20 daqiqa qoʻshing.
 
 Oyoqlarni «quritish» uchun soatlab kardio kerak emas. Kardio haddan tashqari koʻp boʻlsa, ogʻir yondashuvlarga kuch kam qoladi, shaklni esa aynan ular quradi.
 

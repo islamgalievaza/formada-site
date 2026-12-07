@@ -18,7 +18,7 @@ sources:
 draft: false
 ---
 
-Glutamin koʻpincha sportpit javonida protein va BCAA yonida turadi. Uni «tiklanish, immunitet va mushak oʻsishi uchun» deb sotishadi. Ishonarli eshitiladi, ayniqsa qishda, atrofdagilar kasal boʻlib yurganda. Glutamin haqida aslida nima maʼlum va unga pul sarflashga arziydimi — koʻrib chiqamiz.
+Glutamin koʻpincha sportpit javonida protein (oqsil kukuni) va BCAA (kapsuladagi aminokislotalar) yonida turadi. Uni «tiklanish, immunitet va mushak oʻsishi uchun» deb sotishadi. Ishonarli eshitiladi, ayniqsa qishda, atrofdagilar kasal boʻlib yurganda. Glutamin haqida aslida nima maʼlum va unga pul sarflashga arziydimi — koʻrib chiqamiz.
 
 ## Glutamin nima
 
@@ -86,7 +86,7 @@ Jigar yoki buyrak kasalliklari, nevrologik kasalliklar boʻlsa, homilador yoki e
 
 Zalga borib, normal ovqatlanadigan koʻpchilik uchun — yoʻq. U Toshkentdagi sportpit doʻkonlarida va Uzum Market kabi marketpleyslarda sotiladi, lekin pulni ovqatga sarflash foydaliroq: oʻnta tuxum, tvorog, tovuq yoki loviya. Ular glutaminni ham, qolgan barcha aminokislotalarni ham, mushakka haqiqatan kerak boʻlgan oqsilni ham beradi.
 
-Dalillari yaxshi qoʻshimcha xohlasang, [kreatin](/uz/zhurnal/kreatin-kak-prinimat-i-mify/)ning dalil bazasi ancha kuchli. Oqsil yetmasa — eng osoni uni ovqatdan yoki oddiy [proteindan](/uz/zhurnal/protein-chto-eto-i-kak-pit/) olish.
+Dalillari yaxshi qoʻshimcha xohlasang, [kreatin (mushak kuchi uchun qoʻshimcha)](/uz/zhurnal/kreatin-kak-prinimat-i-mify/)ning dalil bazasi ancha kuchli. Oqsil yetmasa — eng osoni uni ovqatdan yoki oddiy [proteindan](/uz/zhurnal/protein-chto-eto-i-kak-pit/) olish.
 
 ## Xulosa
 

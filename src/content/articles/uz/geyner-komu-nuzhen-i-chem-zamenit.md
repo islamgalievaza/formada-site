@@ -24,7 +24,7 @@ Ovqatlanish haqidagi maqolalarning koʻpi — qanday ozish haqida. Lekin teskari
 
 ## Gayner nima
 
-Gayner (inglizcha gain — «yigʻmoq» soʻzidan) — asosan uglevod va bir qism oqsildan iborat kukun. Odatda uglevod va oqsil nisbati 2:1 dan 4:1 gacha. Koʻpincha yogʻ, vitaminlar, baʼzan kreatin qoʻshilgan.
+Gayner (inglizcha gain — «yigʻmoq» soʻzidan) — asosan uglevod va bir qism oqsildan iborat kukun. Odatda uglevod va oqsil nisbati 2:1 dan 4:1 gacha. Koʻpincha yogʻ, vitaminlar, baʼzan kreatin (mushak kuchi uchun qoʻshimcha) qoʻshilgan.
 
 Gaynerning asosiy vazifasi — kichik hajmda koʻp kaloriya berish. Turli gaynerlarda porsiya juda farq qiladi: bir necha yuzdan 1000 kkal va undan koʻproqqacha. Yorliqdagi jadvalga qara.
 

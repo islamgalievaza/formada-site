@@ -21,13 +21,13 @@ Toshkentda umumiy mukofot jamgʻarmasi $100 000 boʻlgan beshinchi Xalqaro Prezi
 
 ## Masters: Suyarov — ikkinchi
 
-Nemis grossmeysteri Frederik Svane 9 dan 7,5 ochko bilan gʻolib boʻldi. Oʻzbekistonlik Muhammadzohid Suyarov 5,5 ochko bilan ikkinchi oʻrinni egalladi. Armaniston grossmeysteri Aram Akopyan 5 ochko bilan qoʻshimcha koʻrsatkichlar boʻyicha uchinchi boʻldi.
+Nemis grossmeysteri (grossmeyster — eng yuqori shaxmat unvoni) Frederik Svane 9 dan 7,5 ochko bilan gʻolib boʻldi. Oʻzbekistonlik Muhammadzohid Suyarov 5,5 ochko bilan ikkinchi oʻrinni egalladi. Armaniston grossmeysteri Aram Akopyan 5 ochko bilan qoʻshimcha koʻrsatkichlar boʻyicha uchinchi boʻldi.
 
 Oʻntalikka, shuningdek, hindistonlik Aravind Chitambaram (5), fransiyalik Etyen Bakro (4,5), oʻzbekistonlik Jahongir Vohidov va Humoyun Begmuratov (4 tadan), ukrainalik Anton Korobov (3,5), oʻzbekistonlik Abdimalik Abdisalimov va nemis Aleksandr Donchenko (3 tadan) kirdi. Birinchi uch oʻrin uchun mukofotlar — $10 000, $8 000 va $7 000.
 
 ## Open-A: uch nafar 7 ochkodan
 
-Uch shaxmatchi 7 ochkodan toʻpladi, qoʻshimcha koʻrsatkichlar boʻyicha birinchi oʻrin grossmeyster Rudik Makaryanga nasib etdi. Ikkinchi — xalqaro usta Aleksandr Usov, uchinchi — grossmeyster Yevgeniy Alekseyev. Oʻzbekistonliklar ichida eng yaxshi natija FIDE ustasi Sadullo Azizovda: 11-oʻrin, 6 ochko. Uchlik mukofotlari — $8 000, $6 000 va $5 000.
+Uch shaxmatchi 7 ochkodan toʻpladi, qoʻshimcha koʻrsatkichlar boʻyicha birinchi oʻrin grossmeyster Rudik Makaryanga nasib etdi. Ikkinchi — xalqaro usta Aleksandr Usov, uchinchi — grossmeyster Yevgeniy Alekseyev. Oʻzbekistonliklar ichida eng yaxshi natija FIDE ustasi (Xalqaro shaxmat federatsiyasi unvoni, grossmeysterdan past) Sadullo Azizovda: 11-oʻrin, 6 ochko. Uchlik mukofotlari — $8 000, $6 000 va $5 000.
 
 ## Open-B: Isomov gʻalabasi
 

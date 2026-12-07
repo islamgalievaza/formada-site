@@ -117,6 +117,6 @@ Ortiqcha mashgʻulotlar ham xalaqit beradi. Koʻproq shugʻullangingiz kelsa, to
 
 ## Qoʻshimchalar haqida
 
-Massa yigʻish uchun ovqat yetarli. Kukun protein — ovqat bilan oqsilni toʻldira olmasangiz, qulay usul, xolos. Kreatin monogidrat — kuch mashqlari uchun yaxshi ilmiy asosga ega kam sonli qoʻshimchalardan biri. Qolganlari — «geyner», «buster», «yogʻ yoqar» — koʻp jihatdan marketing. Buyrak kasalligi boʻlsa yoki dori ichsangiz, qoʻshimchalar haqida avval shifokordan soʻrang.
+Massa yigʻish uchun ovqat yetarli. Kukun protein — ovqat bilan oqsilni toʻldira olmasangiz, qulay usul, xolos. Kreatin monogidrat (mushak kuchi uchun qoʻshimcha) — kuch mashqlari uchun yaxshi ilmiy asosga ega kam sonli qoʻshimchalardan biri. Qolganlari — «geyner», «buster», «yogʻ yoqar» — koʻp jihatdan marketing. Buyrak kasalligi boʻlsa yoki dori ichsangiz, qoʻshimchalar haqida avval shifokordan soʻrang.
 
 Bu dastur boʻyicha 8–12 haftadan keyin ish vaznlari, koʻkrak, qoʻl va bel aylanasini solishtiring. Vaznlar va aylanalar oshgan, bel esa deyarli oʻzgarmagan boʻlsa — hammasi toʻgʻri ketmoqda.

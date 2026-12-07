@@ -22,7 +22,7 @@ sources:
 draft: false
 ---
 
-Instagram va Telegramda har kuni «xipcha qomat choyi», «yapon kapsulalari», «bir oyda minus 10 kg yogʻ yoquvchi» sotiladi. Vaʼdalar bir xil: dieta va sportsiz ozasiz. Shunday vositalardan birortasi ishlaganida, butun dunyo undan foydalanar, shifokorlar esa kaloriya defitsiti haqida gapirishni toʻxtatardi.
+Instagram va Telegramda har kuni «xipcha qomat choyi», «yapon kapsulalari», «bir oyda minus 10 kg yogʻ yoquvchi» sotiladi. Vaʼdalar bir xil: dieta va sportsiz ozasiz. Shunday vositalardan birortasi ishlaganida, butun dunyo undan foydalanar, shifokorlar esa kaloriya defitsiti (sarflaganingizdan kamroq kaloriya yeyish) haqida gapirishni toʻxtatardi.
 
 Ichida odatda nima borligi, tadqiqotlardan nima maʼlumligi va haqiqiy xavf qayerdaligini koʻrib chiqamiz. Asosiy manba — AQSH Milliy sogʻliqni saqlash institutlari Ozuqaviy qoʻshimchalar boshqarmasi (NIH ODS) sharhlari, havolalar pastda.
 
@@ -70,7 +70,7 @@ Shubhali vosita belgilari: faqat direkt va Telegram orqali sotiladi, normal roʻ
 
 Semizlikka qarshi dorilar mavjud — masalan, semaglutid va tirzepatid. Ular haqiqatan vaznni kamaytirishga yordam beradi, taʼsiri katta klinik tadqiqotlarda oʻrganilgan. Lekin:
 
-- ularni shifokor koʻrsatma boʻyicha buyuradi, odatda TVI 30 dan yoki vazn bilan bogʻliq kasalliklar boʻlsa 27 dan;
+- ularni shifokor koʻrsatma boʻyicha buyuradi, odatda TVI (tana vazni indeksi) 30 dan yoki vazn bilan bogʻliq kasalliklar boʻlsa 27 dan;
 - qarshi koʻrsatmalari va nojoʻya taʼsirlari bor (koʻngil aynishi, oshqozon muammolari va boshqalar);
 - internetda va «qoʻldan» soxta va kelib chiqishi nomaʼlum preparatlar koʻp.
 
@@ -78,7 +78,7 @@ Semizlikka qarshi dorilar mavjud — masalan, semaglutid va tirzepatid. Ular haq
 
 ## Sport qoʻshimchalari-chi?
 
-Protein va kreatin — yaxshi isbotlangan normal qoʻshimchalar, lekin ular «yogʻ yoqmaydi». Protein — ovqat bilan meʼyorni yigʻish qiyin boʻlsa, shunchaki qulay oqsil. Qancha oqsil kerakligini [oqsil kalkulyatorida](/uz/kalkulyator/belok/) hisoblang.
+Protein (oqsil kukuni) va kreatin (mushak kuchi uchun qoʻshimcha) — yaxshi isbotlangan normal qoʻshimchalar, lekin ular «yogʻ yoqmaydi». Protein — ovqat bilan meʼyorni yigʻish qiyin boʻlsa, shunchaki qulay oqsil. Qancha oqsil kerakligini [oqsil kalkulyatorida](/uz/kalkulyator/belok/) hisoblang.
 
 ## Nega vosita ishlayotgandek tuyuladi
 

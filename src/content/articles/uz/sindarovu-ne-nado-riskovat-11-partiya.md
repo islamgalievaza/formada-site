@@ -57,7 +57,7 @@ Oxirgi ikki partiyada Gukesh keskinlashtirishga bordi. 9-partiyada xavfli zamona
 
 ## Nima notoʻgʻri ketishi mumkin
 
-«Tavakkal qilmaslik» — «oʻtirib kutish» degani emas. 9-partiyada Sindarov gʻalabaga yaqin edi, lekin vaqt tanqisligida uni boy berdi. 10-partiyada, oʻzining soʻzlariga koʻra, unga «omad kulib boqdi» ([bu haqda yozgandik](/uz/zhurnal/sindarov-mne-povezlo-10-partiya/)). Passiv oʻyin tashabbusni beradi, Gukesh esa uni ola biladi. Bugun eng muhimi — soatdagi vaqt zaxirasi va oqlarda zaif joy boʻlmagan pozitsiya. Agar Gukeshning oʻzi oʻzini xavfga qoʻysa, jazolash kerak: sovgʻadan voz kechilmaydi.
+«Tavakkal qilmaslik» — «oʻtirib kutish» degani emas. 9-partiyada Sindarov gʻalabaga yaqin edi, lekin vaqt tanqisligida (soatda vaqt deyarli qolmaganda) uni boy berdi. 10-partiyada, oʻzining soʻzlariga koʻra, unga «omad kulib boqdi» ([bu haqda yozgandik](/uz/zhurnal/sindarov-mne-povezlo-10-partiya/)). Passiv oʻyin tashabbusni beradi, Gukesh esa uni ola biladi. Bugun eng muhimi — soatdagi vaqt zaxirasi va oqlarda zaif joy boʻlmagan pozitsiya. Agar Gukeshning oʻzi oʻzini xavfga qoʻysa, jazolash kerak: sovgʻadan voz kechilmaydi.
 
 ## Xulosa
 

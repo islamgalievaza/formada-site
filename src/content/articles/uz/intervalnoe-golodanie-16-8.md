@@ -86,7 +86,7 @@ Qahvaga ozgina sut (bir-ikki qoshiq) maqsad ozish boʻlsa, unchalik buzmaydi, le
 16/8 da mashq qilish mumkin, lekin oynani zalga moslagan yaxshi.
 
 - **Kunduzi yoki kechqurun mashq** — eng oson variant: allaqachon ovqatlangansiz, kuch yetadi.
-- **Ertalab nahorga** — oʻzini yaxshi his qiladiganlarga mos. Nahorga yengil kardio odatda yaxshi oʻtadi, ogʻir oʻtirib-turishlar — hammaga emas. Bosh aylansa, mashqni boshqa vaqtga oʻtkazing.
+- **Ertalab nahorga** — oʻzini yaxshi his qiladiganlarga mos. Nahorga yengil kardio (yurish, velosiped, yengil yugurish) odatda yaxshi oʻtadi, ogʻir oʻtirib-turishlar — hammaga emas. Bosh aylansa, mashqni boshqa vaqtga oʻtkazing.
 - **Kuch mashqidan keyin** bir-ikki soat ichida ovqatlanishga harakat qiling: oqsil va uglevod, masalan guruchli tovuq yoki bananli tvorog.
 
 «Nahorga» koʻproq yogʻ yoqib boʻlmaydi: sutka boʻyicha natijani umumiy defitsit belgilaydi, mashq vaqti deyarli taʼsir qilmaydi.
