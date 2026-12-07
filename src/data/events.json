@@ -590,5 +590,23 @@
   "source_url": "https://begaem.uz/events/komandnye-trenirovki/2026-12-03-tashkent",
   "source": "Begaem.uz",
   "repeat": "каждый вторник и четверг"
+ },
+ {
+  "id": "tennis-masters-singles-meridian-3jan",
+  "title": "Теннисный турнир «Мастерс NTRP 4–4.5», одиночный, мужчины",
+  "type": "tennis",
+  "date": "2027-01-03",
+  "end_date": null,
+  "time": "16:00",
+  "place": "Теннисный центр «Меридиан», Бешкурган",
+  "address": null,
+  "district": null,
+  "price_uzs": 400000,
+  "price_note": "на 7 декабря заявлено 6 из 8, ещё 4 в листе ожидания; участие подтверждает организатор",
+  "level": "advanced",
+  "desc": "Первый любительский турнир 2027 года для мужчин уровня 4.0–4.5 на харде: две группы по четыре, разыгрываются все места.",
+  "reg_url": "https://playon.uz/tournaments/cmxc4c5uo00k301pldcgn3ykv",
+  "source_url": "https://playon.uz/tournaments/cmxc4c5uo00k301pldcgn3ykv",
+  "source": "PlayOn"
  }
 ]
