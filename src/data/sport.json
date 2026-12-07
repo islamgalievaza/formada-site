@@ -2,6 +2,21 @@
  "note": "Собрано 03.12.2026 из import/2026-12-03 спорт узбекистана.json. Ники Instagram не публикуем, пока не подтверждены или человек сам не дал согласие через бота.",
  "results": [
   {
+   "id": "abdusattorov-london-super-rapid-2026",
+   "date": "2026-12-07",
+   "sport": "Шахматы",
+   "who": "Нодирбек Абдусатторов",
+   "what": "6-е место среди 786 участников: 7 побед, 2 ничьи, 1 поражение в 10 турах",
+   "event": "London Super Rapid 2026, Лондон",
+   "medal": null,
+   "score": null,
+   "source_url": "https://daryo.uz/2026/12/07/nodirbek-abdusattorov-london-super-rapid-turnirida-6-orinni-egalladi/",
+   "source": "Daryo",
+   "note": null,
+   "title": "Абдусатторов — шестой на London Super Rapid",
+   "text": "После победы в London Chess Classic Нодирбек сыграл открытый рапид в Лондоне и занял 6-е место из 786. Первые три места — Карлсен, Сарин и Вашье-Лаграв с 9 очками."
+  },
+  {
    "id": "sindarov-gukesh-g10",
    "date": "2026-12-06",
    "sport": "Шахматы",
