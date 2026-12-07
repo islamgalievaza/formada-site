@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 // Formada: статический сайт. Каждая страница собирается в готовый HTML.
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
@@ -56,7 +57,7 @@ const searchIndex = {
   name: 'formada-search-index',
   hooks: {
     'astro:build:done': ({ dir }) => {
-      const root = dir.pathname.replace(/%20/g, ' ');
+      const root = fileURLToPath(dir).replace(/\/?$/, '/');
       const dec = (x) => x.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ');
       const out = { ru: [], uz: [] };
       const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = d + f.name; if (f.isDirectory()) walk(p + '/'); else if (f.name === 'index.html') add(p); } };
