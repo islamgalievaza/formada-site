@@ -7,6 +7,7 @@ import LightLegend from '../../../components/LightLegend.astro';
 import { t, href, fmt, date, CHECKED, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { dishes, kcalFor, type Dish } from '../../../data';
+import dishPhotos from '../../../data/dish-photos.json';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => dishes.map((dish) => ({ params: { lang, slug: dish.slug }, props: { dish } })));
@@ -54,13 +55,17 @@ const faqLd = {
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: [[copy.q1, copy.a1], [copy.q2, copy.a2]].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 };
+const photo = (dishPhotos as Record<string, { src: string; big: string; author: string; license: string; url: string }>)[dish.slug];
 const related = dishes.filter((d) => d.slug !== dish.slug).slice(0, 6);
 ---
-<Base lang={lang} title={copy.title} description={copy.desc} route={`kaloriya/${dish.slug}`} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
+<Base lang={lang} title={copy.title} description={copy.desc} route={`kaloriya/${dish.slug}`} image={photo?.big} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
   <section>
     <Crumbs items={items} />
     <h1>{copy.h1}</h1>
-    <p class="answer" set:html={copy.answer} />
+    <div class:list={['dish-hero', { 'has-pic': photo }]}>
+      {photo && <figure class="dish-pic"><img src={photo.src} srcset={`${photo.src} 800w, ${photo.big} 1600w`} sizes="(max-width: 700px) 100vw, 420px" alt={name} width="800" height="600" fetchpriority="high" /><figcaption>{lang === 'ru' ? 'Фото' : 'Foto'}: <a href={photo.url} rel="nofollow noopener">{photo.author}</a>, {photo.license}</figcaption></figure>}
+      <p class="answer" set:html={copy.answer} />
+    </div>
   </section>
 
   <section class="dish-tool" data-dish={JSON.stringify(dish.variants.map((v) => ({ l: v.label[lang], k: v.kcal, p: v.p, f: v.f, c: v.c })))} data-g={p0.g} data-lang={lang}>

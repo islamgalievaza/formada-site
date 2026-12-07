@@ -1,0 +1,38 @@
+---
+// «Собери тренировку»: кнопки [data-wo] кладут упражнение в список (в этом браузере), внизу панель со счётчиком.
+import { href, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+---
+<a class="wo-bar" href={href(lang, 'trenirovka')} hidden data-lang={lang}>
+  <span class="wo-n">0</span><span class="wo-t">{ru ? 'упражнений в тренировке' : 'mashq mashgʻulotda'}</span><span class="wo-go">{ru ? 'Открыть' : 'Ochish'} →</span>
+</a>
+<script>
+  const KEY = 'formada-workout';
+  type W = { s: string; n: string; sets: string; g: string };
+  const get = (): W[] => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
+  const bar = document.querySelector<HTMLElement>('.wo-bar');
+  const ru = bar?.dataset.lang === 'ru';
+  const paint = () => {
+    const list = get(); const has = new Set(list.map((w) => w.s));
+    if (bar) { bar.hidden = list.length === 0; bar.querySelector('.wo-n')!.textContent = String(list.length); }
+    document.querySelectorAll<HTMLElement>('[data-wo]').forEach((b) => {
+      const on = has.has(JSON.parse(b.dataset.wo!).s); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on));
+      const sp = b.querySelector('span'); if (sp) sp.textContent = on ? (ru ? 'В тренировке ✓' : 'Qoʻshildi ✓') : (ru ? 'В тренировку' : 'Mashgʻulotga');
+    });
+  };
+  document.querySelectorAll<HTMLElement>('[data-wo]').forEach((b) => b.addEventListener('click', () => {
+    const it = JSON.parse(b.dataset.wo!) as W; const list = get(); const i = list.findIndex((w) => w.s === it.s);
+    if (i >= 0) list.splice(i, 1); else list.push(it);
+    localStorage.setItem(KEY, JSON.stringify(list.slice(0, 30))); paint();
+  }));
+  paint();
+</script>
+<style>
+  .wo-bar{position:fixed;z-index:20;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;border-radius:99px;padding:8px 10px 8px 8px;box-shadow:0 8px 24px rgba(15,58,43,.3);font-weight:600;font-size:15px;white-space:nowrap;max-width:calc(100vw - 24px)}
+  .wo-bar[hidden]{display:none}
+  .wo-n{background:var(--lime);color:var(--ink);font-family:var(--display);min-width:32px;height:32px;border-radius:99px;display:grid;place-items:center;padding:0 8px}
+  .wo-go{color:var(--lime)}
+  @media (max-width:380px){.wo-t{display:none}}
+</style>

@@ -1,0 +1,82 @@
+---
+// Карта мышц: силуэт спереди и сзади, основные мышцы — ярко, помогающие — светлее.
+// Зоны определяем по русским названиям мышц из данных упражнения, поэтому рисунок есть у всех 120 упражнений.
+interface Props { main: string[]; extra: string[]; lang: 'ru' | 'uz'; mini?: boolean }
+const { main, extra, lang, mini = false } = Astro.props;
+const RULES: [RegExp, string[]][] = [
+  [/задн\S* дельт/i, ['rdelt']],
+  [/передн\S* дельт|^плечи$/i, ['fdelt']],
+  [/средн\S* дельт|надостн|ротатор/i, ['fdelt', 'rdelt']],
+  [/бицепс бедра|задн\S* поверхност/i, ['ham']],
+  [/трицепс|локтев/i, ['tri']],
+  [/бицепс|плечев|плечелучев/i, ['bi']],
+  [/предплеч|хват|рук/i, ['fore']],
+  [/груд/i, ['chest']],
+  [/косые/i, ['obl']],
+  [/пресс|живот|кора|поперечн/i, ['abs']],
+  [/широчайш|кругл|зубчат/i, ['lats']],
+  [/ромбовид|верх спины|лопатк/i, ['upback']],
+  [/трапец/i, ['traps', 'upback']],
+  [/разгибател\S* спин/i, ['lowback']],
+  [/спин/i, ['lats', 'upback']],
+  [/ягодиц|отводящ|фасци/i, ['glute']],
+  [/приводящ/i, ['add']],
+  [/квадрицепс|сгибател\S* бедр|мышцы ног/i, ['quad']],
+  [/икр|камбал/i, ['calf']],
+];
+const zonesOf = (list: string[]) => new Set(list.flatMap((m) => RULES.filter(([re]) => re.test(m)).flatMap(([, z]) => z)));
+const M = zonesOf(main);
+const E = zonesOf(extra);
+const cardio = [...main, ...extra].some((m) => /сердеч/i.test(m));
+if (cardio) { ['quad', 'calf', 'glute', 'ham'].forEach((z) => { if (!M.has(z)) E.add(z); }); }
+const c = (z: string) => (M.has(z) ? 'mm-m' : E.has(z) ? 'mm-e' : 'mm-n');
+const L = lang === 'ru' ? { front: 'спереди', back: 'сзади', main: 'основные', extra: 'помогают', cardio: 'и сердце', alt: 'Какие мышцы работают' } : { front: 'oldindan', back: 'orqadan', main: 'asosiy', extra: 'yordamchi', cardio: 'va yurak', alt: 'Qaysi mushaklar ishlaydi' };
+---
+<figure class:list={['mm', { 'mm-mini': mini }]}>
+  <svg viewBox="0 0 220 190" role="img" aria-label={`${L.alt}: ${main.join(', ')}`}>
+    <g class="mm-body">
+      <circle cx="55" cy="14" r="10" /><rect x="51" y="22" width="8" height="8" rx="3" />
+      <circle cx="165" cy="14" r="10" /><rect x="161" y="22" width="8" height="8" rx="3" />
+      <rect x="42" y="84" width="26" height="12" rx="5" /><rect x="152" y="84" width="26" height="4" rx="2" />
+      <ellipse cx="25" cy="98" rx="4" ry="5" /><ellipse cx="85" cy="98" rx="4" ry="5" /><ellipse cx="135" cy="98" rx="4" ry="5" /><ellipse cx="195" cy="98" rx="4" ry="5" />
+      <ellipse cx="47" cy="180" rx="6" ry="3.5" /><ellipse cx="63" cy="180" rx="6" ry="3.5" /><ellipse cx="157" cy="180" rx="6" ry="3.5" /><ellipse cx="173" cy="180" rx="6" ry="3.5" />
+    </g>
+    <!-- спереди -->
+    <ellipse class={c('fdelt')} cx="35" cy="40" rx="8" ry="7.5" /><ellipse class={c('fdelt')} cx="75" cy="40" rx="8" ry="7.5" />
+    <ellipse class={c('chest')} cx="47" cy="45" rx="9" ry="7.5" /><ellipse class={c('chest')} cx="63" cy="45" rx="9" ry="7.5" />
+    <ellipse class={c('bi')} cx="30" cy="60" rx="5.5" ry="10" /><ellipse class={c('bi')} cx="80" cy="60" rx="5.5" ry="10" />
+    <ellipse class={c('fore')} cx="27" cy="82" rx="4.5" ry="10" /><ellipse class={c('fore')} cx="83" cy="82" rx="4.5" ry="10" />
+    <rect class={c('abs')} x="48" y="54" width="14" height="29" rx="5" />
+    <ellipse class={c('obl')} cx="43" cy="68" rx="4" ry="11" /><ellipse class={c('obl')} cx="67" cy="68" rx="4" ry="11" />
+    <ellipse class={c('quad')} cx="46.5" cy="116" rx="7.5" ry="19" /><ellipse class={c('quad')} cx="63.5" cy="116" rx="7.5" ry="19" />
+    <ellipse class={c('add')} cx="53" cy="106" rx="2.2" ry="9" /><ellipse class={c('add')} cx="57" cy="106" rx="2.2" ry="9" />
+    <ellipse class={c('calf')} cx="47" cy="155" rx="5" ry="15" /><ellipse class={c('calf')} cx="63" cy="155" rx="5" ry="15" />
+    <!-- сзади -->
+    <path class={c('traps')} d="M165 28 L184 38 L165 50 L146 38 Z" />
+    <ellipse class={c('rdelt')} cx="145" cy="41" rx="8" ry="7.5" /><ellipse class={c('rdelt')} cx="185" cy="41" rx="8" ry="7.5" />
+    <rect class={c('upback')} x="157" y="44" width="16" height="13" rx="4" />
+    <path class={c('lats')} d="M150 48 Q146 62 156 76 L161 76 L159 58 Z" /><path class={c('lats')} d="M180 48 Q184 62 174 76 L169 76 L171 58 Z" />
+    <rect class={c('lowback')} x="159" y="60" width="12" height="22" rx="4" />
+    <ellipse class={c('tri')} cx="140" cy="60" rx="5.5" ry="10" /><ellipse class={c('tri')} cx="190" cy="60" rx="5.5" ry="10" />
+    <ellipse class={c('fore')} cx="137" cy="82" rx="4.5" ry="10" /><ellipse class={c('fore')} cx="193" cy="82" rx="4.5" ry="10" />
+    <ellipse class={c('glute')} cx="157" cy="94" rx="8.5" ry="9" /><ellipse class={c('glute')} cx="173" cy="94" rx="8.5" ry="9" />
+    <ellipse class={c('ham')} cx="157" cy="122" rx="7.5" ry="17" /><ellipse class={c('ham')} cx="173" cy="122" rx="7.5" ry="17" />
+    <ellipse class={c('calf')} cx="157" cy="155" rx="6" ry="14" /><ellipse class={c('calf')} cx="173" cy="155" rx="6" ry="14" />
+    {!mini && <><text x="55" y="189" text-anchor="middle">{L.front}</text><text x="165" y="189" text-anchor="middle">{L.back}</text></>}
+  </svg>
+  {!mini && <figcaption><span><i class="mm-m"></i>{L.main}{cardio && ` ${L.cardio}`}</span><span><i class="mm-e"></i>{L.extra}</span></figcaption>}
+</figure>
+<style>
+  .mm{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 14px 10px;display:flex;flex-direction:column;gap:8px}
+  .mm-mini{padding:6px;border:0;border-radius:12px;background:var(--bg)}
+  .mm svg{width:100%;max-width:420px;height:auto;align-self:center;display:block}
+  .mm-body *{fill:#e4e8e2}
+  .mm-n{fill:#e4e8e2;stroke:#fff;stroke-width:1}
+  .mm-e{fill:#9fd8b8;stroke:#fff;stroke-width:1}
+  .mm-m{fill:#d61f69;stroke:#fff;stroke-width:1}
+  .mm text{font:600 8px/1 var(--body);fill:var(--muted)}
+  .mm figcaption{display:flex;justify-content:center;gap:16px;font-size:13px;font-weight:600;color:var(--muted)}
+  .mm figcaption span{display:inline-flex;align-items:center;gap:6px}
+  .mm figcaption i{display:inline-block;width:12px;height:12px;border-radius:4px}
+  .mm figcaption i.mm-m{background:#d61f69}.mm figcaption i.mm-e{background:#9fd8b8}
+</style>

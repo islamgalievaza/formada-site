@@ -62,7 +62,7 @@ const searchIndex = {
       const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = d + f.name; if (f.isDirectory()) walk(p + '/'); else if (f.name === 'index.html') add(p); } };
       const add = (p) => {
         const u = p.slice(root.length - 1).replace(/index\.html$/, '');
-        const m = u.match(/^\/(ru|uz)\//); if (!m || /\/(poisk|404|izbrannoe)\//.test(u)) return;
+        const m = u.match(/^\/(ru|uz)\//); if (!m || /\/(poisk|404|izbrannoe|trenirovka)\//.test(u)) return;
         const h = fs.readFileSync(p, 'utf8');
         if (/<meta name="robots" content="noindex/.test(h)) return;
         const t = dec(((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || (h.match(/<title>([^<]*)/) || [])[1] || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
@@ -99,7 +99,7 @@ export default defineConfig({
       },
       filter: (page) => {
         const p = new URL(page).pathname;
-        if (p === '/' || p.includes('/404') || p.includes('/poisk/') || p.includes('/izbrannoe/')) return false;
+        if (p === '/' || p.includes('/404') || p.includes('/poisk/') || p.includes('/izbrannoe/') || p.includes('/trenirovka/')) return false;
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
         if (d) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;

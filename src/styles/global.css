@@ -899,3 +899,11 @@ a.pp:hover img{transform:scale(1.04)}
 .evp .evp-facts dd{font-size:15px}
 .evp-ico{width:40px;height:40px;border-radius:12px}
 .wk-pic .wk-img img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+
+/* Блюдо: фото рядом с ответом */
+.dish-hero.has-pic{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:20px;align-items:center}
+@media (max-width:700px){.dish-hero.has-pic{grid-template-columns:1fr;gap:12px}}
+.dish-pic{margin:0}
+.dish-pic img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.dish-pic figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+.dish-pic figcaption a{color:inherit}

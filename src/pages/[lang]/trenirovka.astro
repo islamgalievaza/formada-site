@@ -1,0 +1,70 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { href, LANGS, CHANNEL, type Lang } from '../../i18n';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const ru = lang === 'ru';
+---
+<Base lang={lang} title={ru ? 'Моя тренировка — Formada' : 'Mening mashgʻulotim — Formada'} description={ru ? 'Тренировка из упражнений Formada: порядок, подходы и повторения.' : 'Formada mashqlaridan mashgʻulot.'} route="trenirovka" noindex>
+  <section class="wo" data-lang={lang} data-ex={href(lang, 'uprazhnenie')}>
+    <h1>{ru ? 'Моя тренировка' : 'Mening mashgʻulotim'}</h1>
+    <p class="lead">{ru ? 'Упражнения, которые вы добавили. Порядок можно менять стрелками. Хранится в этом браузере.' : 'Qoʻshgan mashqlaringiz. Tartibni oʻqlar bilan oʻzgartiring.'}</p>
+    <ol class="wo-list" id="wo-list"></ol>
+    <div class="wo-empty" id="wo-empty" hidden>
+      <p>{ru ? 'Пока пусто. Откройте упражнения и нажмите «В тренировку» или «+».' : 'Hozircha boʻsh. Mashqlarni oching va «+» ni bosing.'}</p>
+      <a class="btn" href={href(lang, 'uprazhneniya')}>{ru ? 'К упражнениям' : 'Mashqlarga'}</a>
+    </div>
+    <div class="wo-act" id="wo-act" hidden>
+      <button type="button" class="btn" id="wo-share"><Icon name="share" size={18} stroke={2} /> {ru ? 'Отправить себе' : 'Oʻzimga yuborish'}</button>
+      <button type="button" class="btn-o" id="wo-copy">{ru ? 'Скопировать текстом' : 'Matn sifatida nusxalash'}</button>
+      <button type="button" class="btn-o" id="wo-clear">{ru ? 'Очистить' : 'Tozalash'}</button>
+    </div>
+    <p class="note">{ru ? 'Новичкам: начните с 2–3 упражнений и лёгкого веса. При боли в суставах или спине — сначала к врачу.' : 'Yangi boshlovchilarga: 2–3 mashq va yengil vazndan boshlang.'} <a href={CHANNEL}>{ru ? 'Новые программы — в Telegram-канале' : 'Yangi dasturlar — Telegram kanalda'}</a>.</p>
+  </section>
+  <script>
+    const KEY = 'formada-workout';
+    type W = { s: string; n: string; sets: string; g: string };
+    const root = document.querySelector<HTMLElement>('.wo')!;
+    const ru = root.dataset.lang === 'ru'; const exUrl = root.dataset.ex!;
+    const get = (): W[] => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
+    const set = (l: W[]) => { localStorage.setItem(KEY, JSON.stringify(l)); draw(); };
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    const text = () => (ru ? 'Моя тренировка (formada.uz):\n' : 'Mashgʻulotim (formada.uz):\n') + get().map((w, i) => `${i + 1}. ${w.n} — ${w.sets}`).join('\n');
+    function draw() {
+      const l = get();
+      document.getElementById('wo-empty')!.hidden = l.length > 0;
+      document.getElementById('wo-act')!.hidden = l.length === 0;
+      document.getElementById('wo-list')!.innerHTML = l.map((w, i) => `<li><div class="wo-i"><a href="${exUrl}${esc(w.s)}/"><strong>${esc(w.n)}</strong></a><span>${esc(w.sets)}</span><em>${esc(w.g)}</em></div><div class="wo-b"><button type="button" data-up="${i}" aria-label="↑" ${i === 0 ? 'disabled' : ''}>↑</button><button type="button" data-dn="${i}" aria-label="↓" ${i === l.length - 1 ? 'disabled' : ''}>↓</button><button type="button" data-rm="${i}" aria-label="${ru ? 'Убрать' : 'Olib tashlash'}">✕</button></div></li>`).join('');
+    }
+    document.getElementById('wo-list')!.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest('button'); if (!b) return; const l = get();
+      if (b.dataset.rm) { l.splice(+b.dataset.rm, 1); }
+      if (b.dataset.up) { const i = +b.dataset.up; [l[i - 1], l[i]] = [l[i], l[i - 1]]; }
+      if (b.dataset.dn) { const i = +b.dataset.dn; [l[i + 1], l[i]] = [l[i], l[i + 1]]; }
+      set(l);
+    });
+    document.getElementById('wo-share')!.addEventListener('click', async () => {
+      const t = text();
+      if (navigator.share) { try { await navigator.share({ text: t }); return; } catch { return; } }
+      location.href = 'https://t.me/share/url?url=' + encodeURIComponent('https://formada.uz' + location.pathname.replace('trenirovka', 'uprazhneniya')) + '&text=' + encodeURIComponent(t);
+    });
+    document.getElementById('wo-copy')!.addEventListener('click', async (ev) => { await navigator.clipboard?.writeText(text()); (ev.target as HTMLElement).textContent = ru ? 'Скопировано' : 'Nusxalandi'; });
+    document.getElementById('wo-clear')!.addEventListener('click', () => { if (confirm(ru ? 'Очистить тренировку?' : 'Tozalansinmi?')) set([]); });
+    draw();
+  </script>
+  <style>
+    .wo-list{list-style:none;counter-reset:w;margin:8px 0 16px;padding:0;display:flex;flex-direction:column;gap:8px}
+    .wo-list li{counter-increment:w;display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 12px 12px 14px}
+    .wo-list li::before{content:counter(w);font-family:var(--display);font-size:20px;color:var(--ink);min-width:24px}
+    .wo-i{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+    .wo-i a{color:var(--fg);text-decoration:none}
+    .wo-i span{font-size:14px}
+    .wo-i em{font-style:normal;font-size:12px;color:var(--muted)}
+    .wo-b{display:flex;gap:4px}
+    .wo-b button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:15px}
+    .wo-b button[disabled]{opacity:.35;cursor:default}
+    .wo-act{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+    .wo-act .btn{display:inline-flex;align-items:center;gap:6px}
+  </style>
+</Base>

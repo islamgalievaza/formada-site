@@ -1,4 +1,7 @@
 ---
+import MuscleMap from '../../../components/MuscleMap.astro';
+import Icon from '../../../components/Icon.astro';
+import WorkoutBar from '../../../components/WorkoutBar.astro';
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
@@ -35,16 +38,19 @@ const ld = [crumbsLd(Astro.site!, items, here), {
       <h2>{title as string}</h2>
       <div class="grid ex-list">
         {(arr as typeof list).map((e) => (
-          <a class="card" href={href(lang, 'uprazhnenie', e.slug)}>
-            <strong>{e[lang].name}</strong>
+          <div class="card ex-card">
+            <MuscleMap main={e.ru.main} extra={e.ru.extra} lang={lang} mini />
+            <a class="ex-a" href={href(lang, 'uprazhnenie', e.slug)}><strong>{e[lang].name}</strong></a>
             <span class="s">{e[lang].main.join(', ')}</span>
             <span class="tags"><span>{EQUIP[e.equipment]?.[lang] ?? e.equipment}</span><span>{LEVEL[lang][e.level]}</span></span>
-          </a>
+            <button type="button" class="wo-add wo-mini" aria-label={lang === 'ru' ? `Добавить в тренировку: ${e[lang].name}` : `Mashgʻulotga qoʻshish: ${e[lang].name}`} data-wo={JSON.stringify({ s: e.slug, n: e[lang].name, sets: e[lang].sets, g: x.h1 })}><Icon name="plus" size={18} stroke={2.4} /></button>
+          </div>
         ))}
       </div>
     </section>
   ))}
   <BotCta lang={lang} tag={`ex_${g.id}`} text={L.cta} />
+  <WorkoutBar lang={lang} />
   <section>
     <h2>{L.other}</h2>
     <p class="chips">{GROUPS.filter((o) => o.id !== g.id && EXERCISES.some((e) => e.group === o.id)).map((o) => <a href={href(lang, 'uprazhneniya', o.id)}>{o[lang].h1}</a>)}</p>
@@ -53,6 +59,14 @@ const ld = [crumbsLd(Astro.site!, items, here), {
 <style>
   .ex-list{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
   .ex-list strong{font-size:16.5px}
+  .ex-card{position:relative;display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:14px;row-gap:4px;align-items:start;padding-right:56px}
+  .ex-card :global(.mm-mini){grid-row:1/4;grid-column:1;align-self:center}
+  .ex-card > :not(.mm){grid-column:2}
+  .ex-a{color:var(--fg);text-decoration:none}
+  .ex-a::after{content:'';position:absolute;inset:0;border-radius:inherit}
+  .ex-card:hover{border-color:var(--ink)}
+  .wo-mini{position:absolute;z-index:1;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer}
+  .wo-mini.on{background:var(--lime);color:var(--ink)}
   .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
   .tags span{font-size:12.5px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--muted)}
   .chips{display:flex;flex-wrap:wrap;gap:8px}

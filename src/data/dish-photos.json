@@ -1,0 +1,79 @@
+{
+ "plov": {
+  "src": "/images/zhurnal/dish-plov2-800.jpg",
+  "big": "/images/zhurnal/dish-plov2.jpg",
+  "author": "Sinchalak Musulmon",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:10_kg_plov_at_wedding_ceremony.jpg"
+ },
+ "samsa": {
+  "src": "/images/zhurnal/dish-samsa-800.jpg",
+  "big": "/images/zhurnal/dish-samsa.jpg",
+  "author": "Shuhrataxmedov",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%27Parmuda%27-uzbek_samsa-02.jpg"
+ },
+ "naryn": {
+  "src": "/images/zhurnal/dish-naryn-800.jpg",
+  "big": "/images/zhurnal/dish-naryn.jpg",
+  "author": "Прикли",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Woman_in_the_Chorsu_bazaar_selling_naryn._Tashkent,_Uzbekistan,_2024.jpg"
+ },
+ "dimlama": {
+  "src": "/images/zhurnal/dish-dimlama-800.jpg",
+  "big": "/images/zhurnal/dish-dimlama.jpg",
+  "author": "Shahriyor06",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dimlama.jpg"
+ },
+ "mastava": {
+  "src": "/images/zhurnal/dish-mastava-800.jpg",
+  "big": "/images/zhurnal/dish-mastava.jpg",
+  "author": "Olexdj",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83%D0%BF_%D0%9C%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B0.jpg"
+ },
+ "shashlyk": {
+  "src": "/images/zhurnal/dish-shashlyk-800.jpg",
+  "big": "/images/zhurnal/dish-shashlyk.jpg",
+  "author": "Muharramxon",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shashlik-national_food_of_Uzbekistan.jpg"
+ },
+ "non": {
+  "src": "/images/zhurnal/dish-non-800.jpg",
+  "big": "/images/zhurnal/dish-non.jpg",
+  "author": "Benjamin Goetzinger",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Uzbek_bread,_obi_non,_lepyoshka.jpg"
+ },
+ "belyash": {
+  "src": "/images/zhurnal/dish-belyash-800.jpg",
+  "big": "/images/zhurnal/dish-belyash.jpg",
+  "author": "Banznerfahrer",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Belyash_Handy_131.jpg"
+ },
+ "lagman": {
+  "src": "/images/zhurnal/dish-lagman-800.jpg",
+  "big": "/images/zhurnal/dish-lagman.jpg",
+  "author": "Svetlov Artem",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lagman_Moscow_2023.jpg"
+ },
+ "shurpa": {
+  "src": "/images/zhurnal/dish-shurpa-800.jpg",
+  "big": "/images/zhurnal/dish-shurpa.jpg",
+  "author": "Nikolai Bulykin",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4,_%D1%81%D0%BE%D1%80%D0%BF%D0%B0_%D0%B2_%D1%83%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC_%D0%BA%D0%B0%D1%84%D0%B5.jpg"
+ },
+ "achichuk": {
+  "src": "/images/zhurnal/dish-achichuk-800.jpg",
+  "big": "/images/zhurnal/dish-achichuk.jpg",
+  "author": "Olexdj",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%87%D1%96%D0%BA-%D1%87%D1%83%D1%87%D1%83%D0%BA.jpg"
+ }
+}
