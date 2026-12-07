@@ -8,6 +8,14 @@ summary:
   - "Финал: «Навбахор» — «Локомотив», 10 декабря, 18:00, стадион «Пахтакор» в Ташкенте"
   - "«Навбахор»: 3:1 с «Газалкентом» в 1/4, 1:0 с АГМК в 1/2"
   - "«Локомотив»: 4:2 с «Нефтчи» в 1/4, 2:0 с «Андижаном» в дополнительное время в 1/2"
+photo:
+  src: /images/zhurnal/kubok-uzbekistana-2026.jpg
+  caption: "«Андижан» празднует победу в финале Кубка Узбекистана 2024"
+  author: "AnvarxonM"
+  url: https://commons.wikimedia.org/wiki/File:Andijan_football_club_is_the_winner_of_the_2024_Uzbekistan_Cup_final.jpg
+  license: "CC BY 4.0"
+  licenseUrl: https://creativecommons.org/licenses/by/4.0/
+  source: "Wikimedia Commons"
 rubric: sport
 date: 2026-12-07
 botTag: sport_football

@@ -8,6 +8,14 @@ summary:
   - "Final: «Navbahor» — «Lokomotiv», 10-dekabr, soat 18:00, Toshkentdagi «Paxtakor» stadioni"
   - "«Navbahor»: chorak finalda «Gʻazalkent»ni 3:1, yarim finalda AGMKni 1:0 hisobida yengdi"
   - "«Lokomotiv»: chorak finalda «Neftchi»ni 4:2, yarim finalda «Andijon»ni qoʻshimcha vaqtda 2:0 hisobida yengdi"
+photo:
+  src: /images/zhurnal/kubok-uzbekistana-2026.jpg
+  caption: "«Andijon» 2024-yilgi Oʻzbekiston kubogi finalidagi gʻalabani nishonlamoqda"
+  author: "AnvarxonM"
+  url: https://commons.wikimedia.org/wiki/File:Andijan_football_club_is_the_winner_of_the_2024_Uzbekistan_Cup_final.jpg
+  license: "CC BY 4.0"
+  licenseUrl: https://creativecommons.org/licenses/by/4.0/
+  source: "Wikimedia Commons"
 rubric: sport
 date: 2026-12-07
 botTag: sport_football
