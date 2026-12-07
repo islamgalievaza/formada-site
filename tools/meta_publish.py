@@ -1,0 +1,138 @@
+"""Публикация Formada в Instagram (@formada.uz) и на страницу Facebook «Formada» через официальный API Meta.
+Токен — вечный токен системного пользователя formada-radar из ~/.meta_formada_key (не печатается).
+
+Запуск:
+  python3 -I tools/meta_publish.py reel  <видео.mp4> <подпись.txt> [--ig] [--fb] [--id <метка>] [--cover <обложка.png|jpg>]
+  Обложка Reels обязательна (решение Азамата 07.12): channel_card.mjs <фото> <выход> --reel --title … 
+  python3 -I tools/meta_publish.py photo <картинка.jpg|png> <подпись.txt> [--ig] [--fb] [--id <метка>]
+Без --ig/--fb публикует в оба места. Что уже вышло, пишется в Портал/Соцсети/Опубликовано.json
+по метке (--id, иначе имя файла) — второй раз то же самое не уйдёт.
+Instagram берёт картинку только по публичной ссылке, поэтому photo в Instagram — через страницу Facebook (картинка
+сначала грузится туда скрытно, ссылка на неё отдаётся Instagram).
+"""
+import json, sys, time, uuid, pathlib, urllib.request, urllib.parse, urllib.error
+
+V = "v21.0"
+G = f"https://graph.facebook.com/{V}"
+PAGE = "1600218636500645"
+IG = "17841456304296375"
+TOKEN = (pathlib.Path.home() / ".meta_formada_key").read_text().strip()
+ROOT = pathlib.Path(__file__).resolve().parents[2]  # Портал/
+LOG = ROOT / "Соцсети" / "Опубликовано.json"
+
+
+def req(url, data=None, headers=None, method=None):
+    r = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+    try:
+        return json.load(urllib.request.urlopen(r, timeout=300))
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"Ошибка Meta: {e.read().decode()[:500]}")
+
+
+def post(path, fields, token=TOKEN):
+    fields = {**fields, "access_token": token}
+    return req(f"{G}/{path}", urllib.parse.urlencode(fields).encode())
+
+
+def get(path, fields, token=TOKEN):
+    return req(f"{G}/{path}?" + urllib.parse.urlencode({**fields, "access_token": token}))
+
+
+def multipart(url, fields, fname, data, ctype):
+    b = uuid.uuid4().hex
+    body = b""
+    for k, v in fields.items():
+        body += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    body += f'--{b}\r\nContent-Disposition: form-data; name="source"; filename="{fname}"\r\nContent-Type: {ctype}\r\n\r\n'.encode()
+    body += data + f"\r\n--{b}--\r\n".encode()
+    return req(url, body, {"Content-Type": f"multipart/form-data; boundary={b}"})
+
+
+def page_token():
+    return get(PAGE, {"fields": "access_token"})["access_token"]
+
+
+def ig_wait(cid):
+    for _ in range(90):
+        s = get(cid, {"fields": "status_code,status"})
+        if s.get("status_code") == "FINISHED":
+            return
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            raise SystemExit(f"Instagram не принял файл: {s.get('status')}")
+        time.sleep(5)
+    raise SystemExit("Instagram слишком долго обрабатывает файл")
+
+
+def ig_finish(cid):
+    ig_wait(cid)
+    mid = post(f"{IG}/media_publish", {"creation_id": cid})["id"]
+    return get(mid, {"fields": "permalink"}).get("permalink")
+
+
+def ig_reel(video, caption, cover=None):
+    f = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"}
+    if cover:  # Instagram берёт обложку только по ссылке: грузим её скрытым фото на страницу и отдаём ссылку
+        f["cover_url"] = fb_photo(cover, "", published=False)[1]
+    c = post(f"{IG}/media", f)
+    data = video.read_bytes()
+    req(c["uri"], data, {"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"}, "POST")
+    return ig_finish(c["id"])
+
+
+def ig_photo(url, caption):
+    c = post(f"{IG}/media", {"image_url": url, "caption": caption})
+    return ig_finish(c["id"])
+
+
+def fb_video(video, caption, cover=None):
+    r = multipart(f"https://graph-video.facebook.com/{V}/{PAGE}/videos",
+                  {"description": caption, "access_token": page_token()}, video.name, video.read_bytes(), "video/mp4")
+    if cover:  # обложка видео на странице: отдельным запросом к /thumbnails
+        ct = "image/png" if cover.suffix.lower() == ".png" else "image/jpeg"
+        try:
+            multipart(f"{G}/{r['id']}/thumbnails", {"is_preferred": "true", "access_token": page_token()}, cover.name, cover.read_bytes(), ct)
+        except SystemExit as e:
+            print("fb: обложку не принял —", e)
+    return f"https://www.facebook.com/{r['id']}"
+
+
+def fb_photo(img, caption, published=True):
+    ct = "image/png" if img.suffix.lower() == ".png" else "image/jpeg"
+    r = multipart(f"{G}/{PAGE}/photos",
+                  {"caption": caption, "published": "true" if published else "false", "access_token": page_token()},
+                  img.name, img.read_bytes(), ct)
+    pid = r["id"]
+    url = get(pid, {"fields": "images"}, page_token())["images"][0]["source"]
+    return f"https://www.facebook.com/{r.get('post_id', pid)}", url
+
+
+def main():
+    kind, src, cap = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.Path(sys.argv[3]).read_text(encoding="utf-8").strip()
+    where = [w for w in ("ig", "fb") if f"--{w}" in sys.argv] or ["ig", "fb"]
+    key = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else src.stem
+    cover = pathlib.Path(sys.argv[sys.argv.index("--cover") + 1]) if "--cover" in sys.argv else None
+    if kind == "reel" and not cover:
+        print("ВНИМАНИЕ: ролик без обложки (--cover) — Азамат просил обложку у каждого Reels")
+    log = json.loads(LOG.read_text()) if LOG.exists() else {}
+    done = log.setdefault(key, {})
+    for w in where:
+        if w in done:
+            print(f"{w}: уже вышло — {done[w]}")
+            continue
+        if kind == "reel":
+            done[w] = ig_reel(src, cap, cover) if w == "ig" else fb_video(src, cap, cover)
+        elif kind == "photo":
+            if w == "fb":
+                done[w] = fb_photo(src, cap)[0]
+            else:
+                _, url = fb_photo(src, "", published=False)
+                done[w] = ig_photo(url, cap)
+        else:
+            raise SystemExit("вид: reel или photo")
+        done[f"{w}_time"] = time.strftime("%Y-%m-%d %H:%M")
+        LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1))
+        print(f"{w}: {done[w]}")
+
+
+if __name__ == "__main__":
+    main()
