@@ -13,3 +13,29 @@ export const kcalPortion = (x: Food, g: number) => Math.round((x.kcal * g) / 100
 export const proteinPer100kcal = (x: Food) => (x.kcal > 0 ? r1((x.p / x.kcal) * 100) : 0);
 /** Родительный падеж для заголовков: «Калорийность хурмы» — простое правило, где не уверены, оставляем «Калорийность: Хурма». */
 export const usdaUrl = (id: number) => `https://fdc.nal.usda.gov/food-details/${id}/nutrients`;
+
+// ── Узбекская версия: страницы /uz/kaloriya/produkt/<slug>/ есть только у продуктов с name_uz ──
+export const uzFoods = foods.filter((x) => x.name_uz).map((x) => ({ ...x, name_uz: x.name_uz!.replace(/(?<=[OoGg])['’`‘]/g, 'ʻ').replace(/['’`]/g, 'ʼ') })).sort((a, b) => a.name_uz!.localeCompare(b.name_uz!, 'uz'));
+export const groupUz: Record<string, string> = {
+  'Мясо и птица': 'Goʻsht va parranda', 'Овощи и зелень': 'Sabzavot va koʻkat', 'Крупы и гарниры': 'Yormalar va garnirlar',
+  'Фрукты': 'Mevalar', 'Молочные продукты': 'Sut mahsulotlari', 'Рыба и морепродукты': 'Baliq va dengiz mahsulotlari',
+  'Напитки': 'Ichimliklar', 'Сухофрукты и орехи': 'Quruq mevalar va yongʻoqlar', 'Хлеб и выпечка': 'Non va pishiriqlar',
+  'Сладости': 'Shirinliklar', 'Бобовые': 'Dukkaklilar', 'Масла и жиры': 'Yogʻlar', 'Снеки': 'Gazaklar', 'Яйца': 'Tuxum',
+};
+export const stateUz: Record<string, string> = {
+  'сырой': 'xom', 'свежий': 'yangi', 'варёный': 'qaynatilgan', 'жареный': 'qovurilgan', 'запечённый': 'pishirilgan', 'сушёный': 'quritilgan',
+  'консервированный': 'konserva', 'гриль': 'gril', 'солёный': 'tuzlangan', 'квашеный': 'achitilgan', 'копчёный': 'dudlangan',
+  'вяленый': 'quritilgan', 'тушёный': 'dimlangan', 'маринованный': 'marinadlangan', 'поджаренный': 'qizartirilgan',
+};
+const PU: [RegExp, string][] = [
+  [/стакан(а)? \(240 мл\)/g, 'stakan (240 ml)'], [/стакан 250 мл/g, 'stakan 250 ml'], [/ст\. ложк[аи]/g, 'osh qoshiq'], [/ч\. ложка/g, 'choy qoshiq'],
+  [/шт\./g, 'dona'], [/очень крупный/g, 'juda katta'], [/крупный/g, 'katta'], [/средний/g, 'oʻrtacha'], [/мелкий/g, 'kichik'],
+  [/нарезанный/g, 'toʻgʻralgan'], [/ломтиками/g, 'boʻlaklab'], [/тёртый/g, 'qirgʻichlangan'], [/целые/g, 'butun'], [/половинки/g, 'yarimta'], [/пюре/g, 'pyure'],
+  [/^порция$/g, 'porsiya'], [/порция/g, 'porsiya'], [/ломти[кь]/g, 'tilim'], [/кусочек|кусок/g, 'boʻlak'], [/½ филе|филе/g, 'file'], [/горсть/g, 'hovuch'],
+  [/банка/g, 'banka'], [/бутылка/g, 'shisha'], [/ л\b/g, ' l'], [/ мл\b/g, ' ml'], [/лист/g, 'barg'], [/плитка/g, 'plitka'], [/пачка/g, 'qadoq'],
+  [/побег/g, 'novda'], [/кочан/g, 'bosh'], [/голень/g, 'boldir'], [/бедро/g, 'son'], [/печенье/g, 'pechenye'], [/бокал/g, 'qadah'], [/ядро/g, 'magʻiz'],
+  [/стебель/g, 'poya'], [/булочка/g, 'bulochka'], [/стаканчик/g, 'stakancha'], [/грудка/g, 'koʻkrak'], [/стейк/g, 'steyk'], [/лепёшка/g, 'non'],
+  [/рюмка/g, 'ryumka'], [/стопка/g, 'stopka'], [/финик/g, 'xurmo'], [/початок/g, 'soʻta'], [/окорочок/g, 'son'], [/яйцо/g, 'tuxum'], [/палочка/g, 'tayoqcha'],
+];
+/** Перевод подписи порции. Если в подписи осталась кириллица — порцию на узбекской странице не показываем. */
+export const portionUz = (ru: string) => { let s = ru; for (const [a, b] of PU) s = s.replace(a, b); return /[а-яё]/i.test(s) ? null : s; };

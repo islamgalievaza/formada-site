@@ -1,0 +1,91 @@
+---
+// Mahsulot sahifasi (oʻzbekcha): 100 g dagi kaloriya va OYU, porsiyalar, oʻxshash mahsulotlar. Maʼlumot: USDA (CC0).
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import Light from '../../../../components/Light.astro';
+import AdSlot from '../../../../components/AdSlot.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { light, lightName } from '../../../../data';
+import { uzFoods, groupUz, stateUz, portionUz, kcalPortion, proteinPer100kcal, usdaUrl, type Food } from '../../../../data/foods';
+
+export function getStaticPaths() {
+  return uzFoods.map((x) => ({ params: { slug: x.slug }, props: { x } }));
+}
+const { x } = Astro.props as { x: Food };
+const name = x.name_uz!;
+const same = uzFoods.filter((y) => y.group === x.group && y.slug !== x.slug);
+const lighter = same.filter((y) => y.kcal < x.kcal * 0.85 && y.kcal > x.kcal * 0.35 && y.kcal >= 10).sort((a, b) => b.kcal - a.kcal).slice(0, 4);
+const n = (v: number) => String(v).replace('.', ',');
+const similar = [...same].sort((a, b) => Math.abs(a.kcal - x.kcal) - Math.abs(b.kcal - x.kcal)).slice(0, 6);
+const portions = x.portions.map((p) => ({ ...p, uz: portionUz(p.ru) })).filter((p) => p.uz);
+const p1 = portions[0];
+const zone = lightName.uz[light(x.kcal)];
+const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
+const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
+const title = `${name}: kaloriyasi va OYU 100 g da | Formada`;
+const description = `100 g da ${Math.round(x.kcal)} kkal, oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g.${p1 ? ` ${p1.uz} (${p1.g} g) — ${kcalPortion(x, p1.g)} kkal.` : ''} USDA maʼlumoti.`.slice(0, 200);
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/kaloriya/' }, { name: 'Mahsulotlar', url: '/uz/kaloriya/produkty/' }, { name }];
+const faq = [
+  { q: `${name}: 100 g da necha kaloriya bor?`, a: `${Math.round(x.kcal)} kkal. Oqsil — ${n(x.p)} g, yogʻ — ${n(x.f)} g, uglevod — ${n(x.c)} g.` },
+  ...(p1 ? [{ q: `${p1.uz}: necha kaloriya?`, a: `Taxminan ${kcalPortion(x, p1.g)} kkal, agar ${p1.uz} ${p1.g} g boʻlsa.` }] : []),
+  { q: 'Bu koʻpmi yoki ozmi?', a: `Bizning svetoforda bu — ${zone}: 100 g da 120 kkal dan kam — yashil, 120–250 — sariq, 250 dan koʻp — qizil zona. Svetofor kaloriya zichligini koʻrsatadi, «foydali — zararli»ni emas.` },
+];
+const ld = [
+  crumbsLd(Astro.site!, items, `/uz/kaloriya/produkt/${x.slug}/`),
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base lang="uz" title={title} description={description} route={`kaloriya/produkt/${x.slug}`} alts={['ru', 'uz']} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <span class="eyebrow">{groupUz[x.group] ?? x.group}{x.state && stateUz[x.state] ? ` · ${stateUz[x.state]}` : ''}</span>
+    <h1>{name}: kaloriyasi va OYU</h1>
+  </section>
+
+  <section class="fd">
+    <div class="fd-main">
+      <div class="fd-k"><b>{n(Math.round(x.kcal))}</b><span>kkal<br />100 g da</span></div>
+      <Light kcal100={x.kcal} lang="uz" label />
+      <dl class="fd-m">
+        <div><dt>Oqsil</dt><dd>{n(x.p)} g</dd></div>
+        <div><dt>Yogʻ</dt><dd>{n(x.f)} g</dd></div>
+        <div><dt>Uglevod</dt><dd>{n(x.c)} g</dd></div>
+        {x.fiber != null && <div><dt>Kletchatka</dt><dd>{n(x.fiber!)} g</dd></div>}
+        {x.sugar != null && <div><dt>Qand</dt><dd>{n(x.sugar!)} g</dd></div>}
+      </dl>
+      <div class="fd-bar" aria-label="Kaloriyaning oqsil, yogʻ va uglevoddan ulushi">
+        <i style={`width:${share.p}%;background:#2459d6`}></i><i style={`width:${share.f}%;background:#e4572e`}></i><i style={`width:${share.c}%;background:#c6a700`}></i>
+      </div>
+      <p class="note">Kaloriya: oqsildan {share.p}% · yogʻdan {share.f}% · uglevoddan {share.c}% · har 100 kkal ga oqsil — {n(proteinPer100kcal(x))} g</p>
+    </div>
+    {portions.length > 0 && (
+      <div class="fd-por">
+        <h2>Porsiyada</h2>
+        <ul>{portions.map((p) => <li><span>{p.uz![0].toUpperCase() + p.uz!.slice(1)} · {p.g} g{p.est && '*'}</span><b>{kcalPortion(x, p.g)} kkal</b></li>)}</ul>
+        {portions.some((p) => p.est) && <p class="note">* porsiya vazni taxminiy</p>}
+      </div>
+    )}
+  </section>
+
+  {lighter.length > 0 && (
+    <section>
+      <h2>Kaloriyani kamaytirish uchun nima bilan almashtirish mumkin</h2>
+      <div class="fd-list">{lighter.map((y) => <a href={`/uz/kaloriya/produkt/${y.slug}/`}><Light kcal100={y.kcal} lang="uz" /> <span>{y.name_uz}</span><b>{Math.round(y.kcal)} kkal</b></a>)}</div>
+    </section>
+  )}
+
+  {similar.length > 0 && (
+    <section>
+      <h2>Oʻxshash mahsulotlar</h2>
+      <div class="fd-list">{similar.map((y) => <a href={`/uz/kaloriya/produkt/${y.slug}/`}><Light kcal100={y.kcal} lang="uz" /> <span>{y.name_uz}</span><b>{Math.round(y.kcal)} kkal</b></a>)}</div>
+    </section>
+  )}
+
+  <section>
+    <h2>Koʻp soʻraladigan savollar</h2>
+    <div class="faq">{faq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+  </section>
+
+  <AdSlot slot="article" />
+  <p class="note">Manba: USDA FoodData Central — «<a href={usdaUrl(x.usda_id)} rel="nofollow noopener">{x.usda_name}</a>». Raqamlar 100 g isteʼmol qilinadigan qism uchun; aniq mahsulot va retseptda farq qilishi mumkin. <a href="/uz/kak-my-rabotaem/">Qanday ishlaymiz</a></p>
+</Base>

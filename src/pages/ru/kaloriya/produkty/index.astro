@@ -9,7 +9,7 @@ import { foods, foodGroups, proteinPer100kcal } from '../../../../data/foods';
 const topProtein = [...foods].filter((x) => x.p >= 10).sort((a, b) => proteinPer100kcal(b) - proteinPer100kcal(a)).slice(0, 6);
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блюд', url: '/ru/kaloriya/' }, { name: 'Продукты' }];
 ---
-<Base lang="ru" title="Калорийность продуктов: таблица КБЖУ на 100 г — 470+ продуктов | Formada" description={`Калории, белки, жиры и углеводы ${foods.length} продуктов: фрукты, овощи, крупы, мясо, молочка, напитки. На 100 г и на порцию, по данным USDA.`} route="kaloriya/produkty" alts={['ru']} jsonld={[crumbsLd(Astro.site!, items, '/ru/kaloriya/produkty/')]}>
+<Base lang="ru" title="Калорийность продуктов: таблица КБЖУ на 100 г — 470+ продуктов | Formada" description={`Калории, белки, жиры и углеводы ${foods.length} продуктов: фрукты, овощи, крупы, мясо, молочка, напитки. На 100 г и на порцию, по данным USDA.`} route="kaloriya/produkty" alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, '/ru/kaloriya/produkty/')]}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>Калорийность продуктов</h1>

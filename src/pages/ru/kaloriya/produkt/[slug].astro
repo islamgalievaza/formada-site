@@ -33,7 +33,7 @@ const ld = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base lang="ru" title={title} description={description} route={`kaloriya/produkt/${x.slug}`} alts={['ru']} jsonld={ld}>
+<Base lang="ru" title={title} description={description} route={`kaloriya/produkt/${x.slug}`} alts={x.name_uz ? ['ru', 'uz'] : ['ru']} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <span class="eyebrow">{x.group}{x.state ? ` · ${x.state}` : ''}</span>

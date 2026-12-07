@@ -1,4 +1,6 @@
 ---
+import { uzFoods } from '../../../data/foods';
+const uzCount = uzFoods.length;
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
@@ -45,6 +47,7 @@ const rows = dishes.flatMap((d) => d.variants.map((v) => ({ d, v, p: v.portions[
   </div>
   <p class="note">{s.source} 03.12.2026.</p>
   {lang === 'ru' && <a class="tool" href="/ru/kaloriya/produkty/"><span class="tool-n">{productsRaw.length}</span><strong>Калорийность продуктов</strong><span class="s">Крупы, курица, яйца, творог, овощи — и где больше белка на калорию</span></a>}
+  {lang === 'uz' && <a class="tool" href="/uz/kaloriya/produkty/"><span class="tool-n">{uzCount}</span><strong>Mahsulotlar kaloriyasi</strong><span class="s">Yormalar, tovuq, tuxum, tvorog, sabzavotlar — va qaysi birida kaloriyaga oqsil koʻproq</span></a>}
   {lang === 'ru' && <a class="tool" href="/ru/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Калории в кафе Ташкента</strong><span class="s">Лаваши, бургеры, пицца и шаурма из {cafes.chains.length} сетей: Evos, Les Ailes, Max Way, Oqtepa, KFC и других</span></a>}
   <BotCta lang={lang} tag="kcal_list" text={s.cta.dish} />
 </Base>

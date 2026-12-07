@@ -1,0 +1,39 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import Light from '../../../../components/Light.astro';
+import LightLegend from '../../../../components/LightLegend.astro';
+import { crumbsLd } from '../../../../crumbs';
+import { uzFoods, groupUz, proteinPer100kcal } from '../../../../data/foods';
+
+const groups = [...new Set(uzFoods.map((x) => x.group))];
+const topProtein = [...uzFoods].filter((x) => x.p >= 10).sort((a, b) => proteinPer100kcal(b) - proteinPer100kcal(a)).slice(0, 6);
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/kaloriya/' }, { name: 'Mahsulotlar' }];
+---
+<Base lang="uz" title={`Mahsulotlar kaloriyasi: 100 g dagi OYU jadvali — ${uzFoods.length} ta mahsulot | Formada`} description={`${uzFoods.length} ta mahsulotning kaloriyasi, oqsil, yogʻ va uglevodi: mevalar, sabzavotlar, yormalar, goʻsht, sut mahsulotlari. 100 g va porsiya uchun, USDA maʼlumoti.`} route="kaloriya/produkty" alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, '/uz/kaloriya/produkty/')]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>Mahsulotlar kaloriyasi</h1>
+    <p class="lead">{uzFoods.length} ta mahsulot: bozorda va Korzinkada sotiladiganlari. Mahsulotni bosing — porsiyalar, OYU va nima bilan almashtirish mumkinligi.</p>
+  </section>
+
+  <section>
+    <h2>Har bir kaloriyaga eng koʻp oqsil</h2>
+    <ol class="podium">{topProtein.map((x) => <li><b>{String(proteinPer100kcal(x)).replace('.', ',')} g</b> <a href={`/uz/kaloriya/produkt/${x.slug}/`}>{x.name_uz}</a></li>)}</ol>
+    <span class="hand">har 100 kkal ga oqsil</span>
+  </section>
+
+  <nav class="grp-nav" aria-label="Mahsulot guruhlari">{groups.map((g, i) => <a href={`#g${i}`}>{groupUz[g] ?? g}</a>)}</nav>
+  <LightLegend />
+  {groups.map((g, i) => (
+    <section id={`g${i}`}>
+      <h2>{groupUz[g] ?? g}</h2>
+      <div class="fd-list">
+        {uzFoods.filter((x) => x.group === g).map((x) => (
+          <a href={`/uz/kaloriya/produkt/${x.slug}/`}><Light kcal100={x.kcal} lang="uz" /> <span>{x.name_uz}</span><b>{Math.round(x.kcal)} kkal</b></a>
+        ))}
+      </div>
+    </section>
+  ))}
+  <p class="note">Maʼlumot: USDA FoodData Central (AQSh Qishloq xoʻjaligi vazirligi), 100 g isteʼmol qilinadigan qism uchun. <a href="/uz/kak-my-rabotaem/">Qanday ishlaymiz</a></p>
+</Base>
