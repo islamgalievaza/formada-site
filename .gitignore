@@ -4,3 +4,5 @@ dist/
 .DS_Store
 tools/monitor/seen.json
 tools/monitor/events_seen.json
+tools/monitor/ig_seen.json
+tools/monitor/ig_last_run.txt

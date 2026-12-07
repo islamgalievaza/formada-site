@@ -1,5 +1,6 @@
 // Картинка для поста в канал / Instagram: фото ситуации на весь кадр, плашка Formada, по желанию одна крупная цифра или счёт.
-// Без заголовков на картинке — рассказывает текст поста.
+// С 07.12 основной вид — headline (как у Aura Media): фото на весь кадр, снизу затемнение, крупный белый заголовок,
+// над ним рубрика лаймом, под ним строка подробностей. Запуск: --title "…" [--kicker "Слух"] [--sub "…"].
 // Запуск: node tools/channel_card.mjs <фото.jpg|-> <выход.png> [--badge "4,5 : 2,5"] [--sub "Синдаров — Гукеш"] [--credit "Фото: …"] [--square]
 //   [--layout full|corner|split|type] — вид карточки; без флага выбирается сам по имени файла, чтобы лента не была одинаковой.
 //   [--focus top|center|bottom] — какую часть фото оставить при обрезке. Фото «-» = карточка без фото (только цифра и подпись).
@@ -19,11 +20,12 @@ const fonts = [
 ];
 const [photo, out, ...rest] = process.argv.slice(2);
 const arg = (k) => { const i = rest.indexOf(k); return i >= 0 ? rest[i + 1] : undefined; };
-const badge = arg('--badge'), sub = arg('--sub'), credit = arg('--credit');
-const W = 1280, H = rest.includes('--square') ? 1280 : 720;
+const badge = arg('--badge'), sub = arg('--sub'), credit = arg('--credit'), title = arg('--title'), kicker = arg('--kicker');
+const REEL = rest.includes('--reel');   // обложка Reels/Shorts 1080×1920: всё важное в середине (сетка IG режет до 3:4, снизу и сверху — кнопки)
+const W = REEL ? 1080 : 1280, H = REEL ? 1920 : (rest.includes('--square') ? 1280 : 720);
 const LAYOUTS = ['full', 'corner', 'split'];
 const hash = [...path.basename(out)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-const layout = photo === '-' ? 'type' : (arg('--layout') || LAYOUTS[hash % LAYOUTS.length]);
+const layout = photo === '-' ? 'type' : (arg('--layout') || (title ? 'headline' : LAYOUTS[hash % LAYOUTS.length]));
 const focus = { top: 'center 20%', center: 'center', bottom: 'center 80%' }[arg('--focus') || 'top'] || 'center 20%';
 const INK = '#0f3a2b', LIME = '#c6f05e';
 const h = (type, style, ...children) => ({ type, props: { style: { display: 'flex', ...style }, children: children.length === 1 ? children[0] : children } });
@@ -38,7 +40,35 @@ const cred = (right, color = 'rgba(255,255,255,0.75)') => (credit ? [h('div', { 
 const big = (size) => h('div', { alignSelf: 'flex-start', background: LIME, color: INK, fontFamily: 'UnbLat, UnbCyr', fontSize: size, lineHeight: 1, padding: '14px 26px', borderRadius: 20, boxShadow: '0 8px 0 rgba(0,0,0,0.25)' }, nb(badge));
 
 let tree;
-if (layout === 'split') {
+if (layout === 'headline' && REEL) {
+  // Reels: фото во весь кадр, затемнение к центру-низу, заголовок крупно в зоне y≈860–1400 (видна и в сетке 3:4, и в ленте)
+  const tsize = title.length > 28 ? 84 : 100;
+  tree = h('div', { width: W, height: H, position: 'relative', fontFamily: 'ManLat, ManCyr', color: '#fff', background: '#0b1410' },
+    img(0, W),
+    h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, backgroundImage: 'linear-gradient(180deg, rgba(6,14,10,0.30) 0%, rgba(6,14,10,0) 18%, rgba(6,14,10,0) 36%, rgba(6,14,10,0.80) 58%, rgba(6,14,10,0.92) 100%)' }),
+    h('div', { position: 'absolute', left: 0, width: W, top: 300, justifyContent: 'center', alignItems: 'center', gap: 14, fontFamily: 'UnbLat, UnbCyr', fontSize: 40, color: '#fff', textShadow: '0 2px 10px rgba(0,0,0,0.45)' },
+      h('div', { width: 54, height: 54, borderRadius: 13, background: LIME, color: INK, alignItems: 'center', justifyContent: 'center', fontSize: 34 }, 'F'),
+      h('div', { alignItems: 'baseline' }, 'formada', h('span', { color: LIME }, '.uz'))),
+    h('div', { position: 'absolute', left: 80, right: 80, top: 900, flexDirection: 'column', alignItems: 'center', gap: 26, textAlign: 'center' },
+      ...(kicker ? [h('div', { background: LIME, color: INK, fontFamily: 'UnbLat, UnbCyr', fontSize: 34, letterSpacing: 1, padding: '10px 22px', borderRadius: 12 }, kicker.toUpperCase())] : []),
+      h('div', { fontSize: tsize, lineHeight: 1.06, letterSpacing: -1.5, maxWidth: W - 160, justifyContent: 'center', textAlign: 'center', textShadow: '0 2px 14px rgba(0,0,0,0.35)' }, nb(title)),
+      ...(sub ? [h('div', { fontSize: 40, lineHeight: 1.25, color: 'rgba(255,255,255,0.82)', maxWidth: W - 160, justifyContent: 'center', textAlign: 'center' }, sub)] : [])),
+    ...(credit ? [h('div', { position: 'absolute', left: 0, width: W, top: 1560, justifyContent: 'center', fontSize: 24, color: 'rgba(255,255,255,0.6)' }, credit)] : []));
+} else if (layout === 'headline') {
+  // как Aura Media: фото во весь кадр, мягкое затемнение снизу, заголовок слева снизу
+  const tsize = title.length > 34 ? 60 : 72;
+  tree = h('div', { width: W, height: H, position: 'relative', fontFamily: 'ManLat, ManCyr', color: '#fff', background: '#0b1410' },
+    img(0, W),
+    h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, backgroundImage: 'linear-gradient(180deg, rgba(6,14,10,0.35) 0%, rgba(6,14,10,0) 22%, rgba(6,14,10,0) 38%, rgba(6,14,10,0.78) 72%, rgba(6,14,10,0.94) 100%)' }),
+    h('div', { position: 'absolute', left: 56, top: 44, alignItems: 'center', gap: 12, fontFamily: 'UnbLat, UnbCyr', fontSize: 30, color: '#fff', textShadow: '0 2px 10px rgba(0,0,0,0.45)' },
+      h('div', { width: 40, height: 40, borderRadius: 10, background: LIME, color: INK, alignItems: 'center', justifyContent: 'center', fontSize: 25 }, 'F'),
+      h('div', { alignItems: 'baseline' }, 'formada', h('span', { color: LIME }, '.uz'))),
+    h('div', { position: 'absolute', left: 56, right: 56, bottom: sub ? 52 : 58, flexDirection: 'column', alignItems: 'flex-start', gap: 14 },
+      ...(kicker ? [h('div', { background: LIME, color: INK, fontFamily: 'UnbLat, UnbCyr', fontSize: 22, letterSpacing: 1, padding: '7px 14px', borderRadius: 8 }, kicker.toUpperCase())] : []),
+      h('div', { fontSize: tsize, lineHeight: 1.08, letterSpacing: -1, maxWidth: W - 112, textShadow: '0 2px 14px rgba(0,0,0,0.35)' }, nb(title)),
+      ...(sub ? [h('div', { fontSize: 26, color: 'rgba(255,255,255,0.78)', maxWidth: W - 112 }, sub)] : [])),
+    ...(credit ? [h('div', { position: 'absolute', right: 28, top: 30, fontSize: 16, color: 'rgba(255,255,255,0.7)', textShadow: '0 1px 4px rgba(0,0,0,0.6)' }, credit)] : []));
+} else if (layout === 'split') {
   // фото слева, справа тёмная колонка с цифрой
   const pw = Math.round(W * 0.62);
   tree = h('div', { width: W, height: H, position: 'relative', fontFamily: 'ManLat, ManCyr', color: '#fff', background: INK },
