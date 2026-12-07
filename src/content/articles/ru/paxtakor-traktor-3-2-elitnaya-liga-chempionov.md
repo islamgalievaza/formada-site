@@ -18,7 +18,7 @@ sources:
     url: https://www.instagram.com/p/DgnbboBm4Je/
   - title: "Профессиональная футбольная лига (Instagram, @uzpfl): итог 6-го тура"
     url: https://www.instagram.com/p/DgpztceAkt2/
-draft: true
+draft: false
 ---
 
 «Пахтакор» дома обыграл иранский «Трактор» со счётом 3:2 в 6-м туре Элитной лиги чемпионов АФК. Об этом сообщает клуб в Instagram.

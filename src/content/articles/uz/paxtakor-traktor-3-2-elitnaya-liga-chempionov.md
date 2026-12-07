@@ -18,7 +18,7 @@ sources:
     url: https://www.instagram.com/p/DgnbboBm4Je/
   - title: "Professional futbol ligasi (Instagram, @uzpfl): 6-tur natijasi"
     url: https://www.instagram.com/p/DgpztceAkt2/
-draft: true
+draft: false
 ---
 
 «Paxtakor» uyda Eronning «Traktor» jamoasini 3:2 hisobida magʻlub etdi. Bu haqda klub Instagramda xabar berdi.
