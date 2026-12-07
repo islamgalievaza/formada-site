@@ -713,3 +713,23 @@ a.pp:hover img{transform:scale(1.04)}
 @media (max-width:560px){.foot-fresh ul{grid-template-columns:1fr}}
 .foot-fresh a{color:rgba(255,255,255,.82);text-decoration:none;font-size:14px;line-height:1.35;display:block}
 .foot-fresh a:hover{color:var(--lime)}
+
+/* Telegram-канал @formada_uzb: кнопка в шапке, блок после статьи, плашка под заголовком */
+.tg-head{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:99px;background:var(--lime);color:var(--ink);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+.tg-head:hover{filter:brightness(1.05)}
+.tg-head .ico{flex:none}
+@media (max-width:640px){.top .in{column-gap:12px}.tg-head{margin-left:auto}.tg-head+.lang{margin-left:0}}
+@media (max-width:440px){.tg-head{width:36px;min-height:36px;padding:0;justify-content:center}.tg-head span{display:none}}
+.tg-cta{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px 20px}
+.tg-cta-i{width:48px;height:48px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center}
+.tg-cta-t{display:flex;flex-direction:column;gap:6px;min-width:0}
+.tg-cta .tg-cta-h{font-family:var(--display);font-weight:700;font-size:var(--t-lg,20px);line-height:1.2;color:#fff;flex:none}
+.tg-cta .tg-cta-p{font-weight:400;color:var(--on-ink-muted);line-height:1.45;flex:none}
+.tg-cta .btn{white-space:nowrap}
+@media (max-width:640px){.tg-cta{grid-template-columns:auto 1fr;align-items:start}.tg-cta-i{width:40px;height:40px}.tg-cta .btn{grid-column:1/-1;text-align:center}}
+.tg-strip{display:flex;align-items:center;gap:12px;margin-top:var(--sp-4,16px);padding:12px 16px;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;line-height:1.35}
+.tg-strip-i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center}
+.tg-strip-t{flex:1;min-width:0}
+.tg-strip-b{flex:none;color:var(--lime);font-weight:700;white-space:nowrap}
+.tg-strip:hover .tg-strip-b{text-decoration:underline}
+@media (max-width:480px){.tg-strip{flex-wrap:wrap}.tg-strip-b{flex-basis:100%;padding-left:48px}}

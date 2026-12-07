@@ -6,7 +6,8 @@ import '@fontsource/unbounded/600.css';
 import '@fontsource/unbounded/700.css';
 import '@fontsource/caveat/600.css';
 import '../styles/global.css';
-import { t, href, BOT_ON, type Lang } from '../i18n';
+import { t, href, BOT_ON, CHANNEL, type Lang } from '../i18n';
+import Icon from '../components/Icon.astro';
 import Ticker from '../components/Ticker.astro';
 import Analytics from '../components/Analytics.astro';
 import { articles } from '../articles';
@@ -95,6 +96,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           {lang === 'ru' ? <a href="/ru/sport/" class:list={[{ on: path.startsWith('/ru/sport') || path.startsWith('/ru/mesto') || active('zallar') || active('zal') }]}>Спорт</a> : <a href={href(lang, 'zallar')} class:list={[{ on: active('zallar') || active('zal') }]}>{s.nav.gyms}</a>}
           {lang === 'ru' && <a href="/ru/lyudi/" class:list={[{ on: path.startsWith('/ru/lyudi') }]}>Люди</a>}
         </nav>
+        <a class="tg-head" href={CHANNEL} rel="noopener" aria-label={lang === 'ru' ? 'Telegram-канал Formada' : 'Formada Telegram kanali'}><Icon name="brand-telegram" size={16} stroke={2} /><span>Telegram</span></a>
         <a class="lang" href={alts.includes(other) ? href(other, ...parts) : href(other, 'zhurnal')} hreflang={other === 'uz' ? 'uz-Latn' : 'ru'} lang={other}>{other === 'uz' ? 'UZ' : 'RU'}</a>
       </div>
     </header>

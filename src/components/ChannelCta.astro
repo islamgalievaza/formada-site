@@ -1,0 +1,23 @@
+---
+// Приглашение в Telegram-канал @formada_uzb. variant="block" — после статьи, "strip" — плашка в начале (матчи, живой счёт).
+import Icon from './Icon.astro';
+import { CHANNEL, type Lang } from '../i18n';
+interface Props { lang: Lang; variant?: 'block' | 'strip'; text?: string }
+const { lang, variant = 'block', text } = Astro.props;
+const L = lang === 'ru'
+  ? { h: 'Живой счёт и новости — в Telegram', p: 'Короткие посты о спорте Узбекистана: результаты, наши спортсмены, афиша выходных.', b: 'Подписаться' }
+  : { h: 'Jonli hisob va yangiliklar — Telegramda', p: 'Oʻzbekiston sporti haqida qisqa postlar: natijalar, sportchilarimiz, dam olish kunlari afishasi.', b: 'Obuna boʻlish' };
+---
+{variant === 'strip' ? (
+  <a class="tg-strip" href={CHANNEL} rel="noopener">
+    <span class="tg-strip-i"><Icon name="brand-telegram" size={20} stroke={2} /></span>
+    <span class="tg-strip-t">{text ?? L.h}</span>
+    <span class="tg-strip-b">{L.b} →</span>
+  </a>
+) : (
+  <aside class="cta tg-cta">
+    <span class="tg-cta-i" aria-hidden="true"><Icon name="brand-telegram" size={26} stroke={2} /></span>
+    <div class="tg-cta-t"><p class="tg-cta-h">{L.h}</p><p class="tg-cta-p">{L.p}</p></div>
+    <a class="btn" href={CHANNEL} rel="noopener">{L.b}</a>
+  </aside>
+)}

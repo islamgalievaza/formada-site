@@ -6,6 +6,7 @@ export const langPaths = () => LANGS.map((lang) => ({ params: { lang } }));
 export const BOT_ON = false;
 /** Входящие редакции: личные сообщения канала Formada.uz — контакты Азамата не светятся. */
 export const INBOX = 'https://t.me/formada_uzb?direct';
+export const CHANNEL = 'https://t.me/formada_uzb';
 export const BOT = 'Formada_app';
 /** Ссылка в бота с меткой страницы: видно, какая страница привела человека. */
 export const botLink = (tag: string) =>

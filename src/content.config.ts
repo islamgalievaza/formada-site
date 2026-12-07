@@ -32,6 +32,8 @@ const articles = defineCollection({
     }).optional(),
     botTag: z.string().optional(),
     cta: z.string().optional(),
+    /** плашка-приглашение в Telegram-канал под заголовком (матчи, живой счёт) */
+    channelNote: z.string().max(90).optional(),
     draft: z.boolean().default(true),
   }),
 });

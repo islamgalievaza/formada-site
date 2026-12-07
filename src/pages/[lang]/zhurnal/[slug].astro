@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
+import ChannelCta from '../../../components/ChannelCta.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import ArticleList from '../../../components/ArticleList.astro';
 import { t, href, type Lang } from '../../../i18n';
@@ -53,6 +54,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
         <span class="avatar" aria-hidden="true">F</span>
         <span><b>{d.author}</b><br />{fmtDate(lang, d.date)}{d.updated && ` · ${L.upd} ${fmtDate(lang, d.updated)}`} · {minLabel(lang, mins)} {L.read}</span>
       </div>
+      {d.channelNote && <ChannelCta lang={lang} variant="strip" text={d.channelNote} />}
     </header>
 
     {d.photo && (
@@ -81,6 +83,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
     </div>
   </article>
 
+  <ChannelCta lang={lang} />
   <BotCta lang={lang} tag={d.botTag ?? `art_${d.slug}`} text={d.cta ?? s.cta.article} />
   {lang === 'ru' && <AdSlot slot="article" />}
 
