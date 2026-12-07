@@ -20,7 +20,7 @@ sources:
     url: https://www.instagram.com/p/Dgpt3Xfg6ZH/
   - title: "«Навбахор» (Instagram, @fcnavbahor_): до финала три дня"
     url: https://www.instagram.com/reel/DgpUTvqtvcN/
-draft: true
+draft: false
 ---
 
 Профессиональная футбольная лига Узбекистана назвала лучших по итогам ноября. Тренером месяца стал Мирко Елич из «Локомотива», игроком месяца — полузащитник той же команды Темурходжа Абдухоликов. Об этом сообщает ПФЛ в Instagram.

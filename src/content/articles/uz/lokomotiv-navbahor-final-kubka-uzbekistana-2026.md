@@ -20,7 +20,7 @@ sources:
     url: https://www.instagram.com/p/Dgpt3Xfg6ZH/
   - title: "«Navbahor» (Instagram, @fcnavbahor_): finalgacha uch kun"
     url: https://www.instagram.com/reel/DgpUTvqtvcN/
-draft: true
+draft: false
 ---
 
 Professional Futbol Ligasi noyabr oyi yakunlari boʻyicha eng yaxshilarni aniqladi. Oyning murabbiyi — «Lokomotiv» bosh murabbiyi Mirko Yelichich, oyning futbolchisi — shu jamoa futbolchisi Temurxoʻja Abduxoliqov. Bu haqda PFL Instagramda xabar berdi.
