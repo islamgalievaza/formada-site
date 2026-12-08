@@ -1,0 +1,69 @@
+---
+// «Formada’da reklama» — brendlar uchun mediakit (uz-versiya ru/reklama.astro asosida).
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Icon from '../../components/Icon.astro';
+import { INBOX } from '../../i18n';
+import { events } from '../../data/events';
+import sport from '../../data/sport.json';
+import { dishes, gyms } from '../../data';
+import { allCafeDishes } from '../../data/cafes';
+const formats = [
+  { i: 'barbell', t: 'Hafta hamkori', w: 'Bosh sahifa', d: 'Kun tablosi ostida brendingiz, sarlavha va havola bilan banner — Formada’ni ochgan har kim buni koʻradi.', who: 'zallar, sport ovqatlari, jihozlar, ilovalar' },
+  { i: 'run', t: 'Homiylikdagi afisha', w: 'Toshkent sport afishasi', d: 'Haftaning barcha yugurishlari, turnirlari va ochiq mashgʻulotlari ustida sizning brendingiz. Mashgʻulotga tayyorlanayotgan auditoriya.', who: 'yugurish va padel klublari, poyabzal doʻkonlari, ichimliklar' },
+  { i: 'tools-kitchen-2', t: 'Maqolalarda blok', w: 'Jurnal materiallari', d: 'Mavzuingizga oid maqolalar ostida brend kartochkasi: ovqatlanish, yugurish, zallar, katta sport.', who: 'toʻgʻri ovqat yetkazish, kafelar, klinikalar, sport tibbiyoti' },
+  { i: 'ball-football', t: 'Kanalda post', w: 't.me/formada_uzb', d: 'Bizning uslubdagi post: voqea surati va asosiy gap qisqacha, «Reklama» belgisi va sizga havola bilan.', who: 'tadbirlar, ochilishlar, aksiyalar' },
+  { i: 'chess-knight', t: 'Rukn homiysi', w: '«Hafta yakunlari», «Dam olish kunlari qayerga borish mumkin»', d: 'Muntazam rukn sizning nomingiz bilan chiqadi: saytda va kanalda «… homiyligida».', who: 'banklar, yirik brendlar, federatsiyalar' },
+];
+const facts = [
+  { n: events.length, t: 'afishadagi tadbir' },
+  { n: (sport.results as any[]).length, t: 'sportchilarimiz natijasi' },
+  { n: dishes.length + allCafeDishes.length, t: 'kaloriyali taom' },
+  { n: gyms.length, t: 'Toshkent zali' },
+];
+const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Reklama' }];
+---
+<Base lang="uz" title="Formada’da reklama — Toshkent sport media" description="Formada’da reklama formatlari: hafta hamkori, homiylikdagi afisha, maqolalarda blok, Telegram-kanalda post, ruknlar homiyligi. Zallar, sport ovqatlari, jihozlar va klublar uchun." route="reklama" alts={['ru','uz']}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Formada’da reklama</h1>
+    <p class="lead">Formada — Oʻzbekiston sport hayoti: afisha, sportchilarimiz natijalari, zallar va oʻzimizning taomlar kaloriyasi. Oʻquvchimiz allaqachon mashq qiladi yoki boshlamoqchi — unga zallar, jihozlar, sport ovqatlari va klublar qiziq.</p>
+  </section>
+
+  <section>
+    <h2>Saytda hozir nima bor</h2>
+    <div class="kit-facts">
+      {facts.map((f) => <div><b>{f.n}</b><span>{f.t}</span></div>)}
+    </div>
+    <p class="note">Biz yosh mediamiz, 2026-yil dekabrida ishga tushganmiz. Tashrif va oʻtishlarni Yandeks Metrikada hisoblaymiz, joylashtirishdan oldin hamkorlarga koʻrsatamiz, keyin esa koʻrsatuv va bosishlar boʻyicha hisobot yuboramiz.</p>
+  </section>
+
+  <section>
+    <h2>Formatlar</h2>
+    <div class="kit-formats">
+      {formats.map((f) => (
+        <article class="kit-f">
+          <span class="kit-ico"><Icon name={f.i} size={24} /></span>
+          <strong>{f.t}</strong>
+          <span class="kit-where">{f.w}</span>
+          <p>{f.d}</p>
+          <span class="kit-who">Mos keladi: {f.who}</span>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <h2>Qoidalarimiz</h2>
+    <ul class="kit-rules">
+      <li>Har bir joylashtirish «Reklama» deb belgilanadi — oʻquvchi doim reklama qayerda, bizning material qayerda ekanini koʻradi.</li>
+      <li>Reklamani yangiliklar bilan aralashtirmaymiz: maqoladagi baholar, reytinglar va raqamlar sotilmaydi.</li>
+      <li>Narx format va muddatga bogʻliq. Yozing — taklif va boʻsh sanalarni yuboramiz.</li>
+    </ul>
+  </section>
+
+  <aside class="cta">
+    <p>Zalingiz, klubingiz, doʻkoningiz yoki tadbiringiz haqida gapirib bermoqchimisiz? Telegramda yozing — bir kun ichida javob beramiz.</p>
+    <a class="btn" href={INBOX} rel="noopener">Reklama haqida yozish</a>
+  </aside>
+</Base>
