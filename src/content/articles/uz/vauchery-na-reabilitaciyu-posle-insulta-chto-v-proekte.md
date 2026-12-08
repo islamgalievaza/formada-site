@@ -18,7 +18,7 @@ sources:
     url: https://24.kg/article/uzbekistancam-hotyat-vydavat-vauchery-na-besplatnuyu-reabilitaciyu-posle-insulta
   - title: "Anhor.uz: Узбекистан запустит бесплатную реабилитацию по ваучерам"
     url: https://anhor.uz/ru/news/besplatnaya-reabilitaciya-elektronnyye-vauchery
-draft: true
+draft: false
 ---
 
 Oʻzbekistonda bepul reabilitatsiya uchun elektron vaucherlar* joriy etilishi rejalashtirilmoqda. Vazirlar Mahkamasi qarori loyihasi jamoatchilik muhokamasiga qoʻyilgan, ya'ni bu hali qonun emas. Mablagʻ Davlat ijtimoiy himoya jamgʻarmasidan toʻgʻridan-toʻgʻri xizmat koʻrsatuvchi tashkilotlarga oʻtadi, bemor esa QR-kodli vaucher oladi.

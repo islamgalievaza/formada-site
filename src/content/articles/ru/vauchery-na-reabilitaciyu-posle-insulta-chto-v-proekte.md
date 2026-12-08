@@ -18,7 +18,7 @@ sources:
     url: https://24.kg/article/uzbekistancam-hotyat-vydavat-vauchery-na-besplatnuyu-reabilitaciyu-posle-insulta
   - title: "Anhor.uz: Узбекистан запустит бесплатную реабилитацию по ваучерам"
     url: https://anhor.uz/ru/news/besplatnaya-reabilitaciya-elektronnyye-vauchery
-draft: true
+draft: false
 ---
 
 В Узбекистане хотят ввести электронные ваучеры* на бесплатную реабилитацию. Проект постановления Кабинета министров вынесен на общественное обсуждение, то есть это ещё не закон. Деньги пойдут из Государственного фонда социальной защиты напрямую организациям, которые лечат и восстанавливают людей, а пациент получит ваучер с QR-кодом.
