@@ -17,6 +17,10 @@ for f in glob.glob(D+'/**/*.html',recursive=True):
     if not os.path.exists(D+u+('index.html' if u.endswith('/') else '')): bad.add(u)
 if bad: print('битые ссылки:', sorted(bad)); raise SystemExit(1)
 PY
+# плитки статей: текст не должен вылезать за центральную зону (на сайте их режут по центру)
+if python3 -c 'import PIL' 2>/dev/null; then python3 tools/tile-check.py dist
+elif command -v uv >/dev/null; then uv run -q --with pillow python tools/tile-check.py dist
+else echo "ВНИМАНИЕ: нет Pillow — плитки не проверены"; fi
 sh tools/deploy.sh | tail -2
 [ $# -gt 0 ] && git add "$@" && git -c user.name="Azamat Islamgaliev" -c user.email="islamgalievaza@users.noreply.github.com" commit -q -m "$MSG
 
