@@ -608,5 +608,23 @@
   "reg_url": "https://playon.uz/tournaments/cmxc4c5uo00k301pldcgn3ykv",
   "source_url": "https://playon.uz/tournaments/cmxc4c5uo00k301pldcgn3ykv",
   "source": "PlayOn"
+ },
+ {
+  "id": "tennis-men-singles-rtshor-20dec",
+  "title": "Мужской одиночный теннисный турнир (NTRP 2.5–4.0), РТШОР",
+  "type": "tennis",
+  "date": "2026-12-20",
+  "end_date": null,
+  "time": "11:00",
+  "place": "РТШОР, массив Ялангач",
+  "address": "Мирзо-Улугбекский район, массив Ялангач, 26А/1",
+  "district": "mirzo-ulugbek",
+  "price_uzs": 400000,
+  "price_note": "на 8 декабря заявлено 15 из 24; взнос организатору лично, участие подтверждает организатор",
+  "level": "all",
+  "desc": "Любительский турнир для мужчин уровня 2.5–4.0 на трёх крытых кортах: 8 групп по 3, затем плей-офф, один сет. Для участников — фуршет и лёгкий обед.",
+  "reg_url": "https://playon.uz/tournaments/cmxd6nh4j00q001pld6zejmeo",
+  "source_url": "https://playon.uz/tournaments/cmxd6nh4j00q001pld6zejmeo",
+  "source": "PlayOn"
  }
 ]
