@@ -14,7 +14,7 @@ date: 2026-12-08
 sources:
   - title: "JSST: Sodium reduction (axborot byulleteni)"
     url: https://www.who.int/news-room/fact-sheets/detail/salt-reduction
-draft: true
+draft: false
 ---
 
 **5 gramm** — Jahon sogʻliqni saqlash tashkiloti (JSST) tavsiyasiga koʻra, kattalar uchun kunlik tuzning yuqori chegarasi. Bu bir choy qoshiqdan biroz kam, va bu raqamga barcha tuz kiradi: tuzdonadagi, nondagi, tayyor sous va kolbasadagi tuz, faqat stolda qoʻshganingiz emas.

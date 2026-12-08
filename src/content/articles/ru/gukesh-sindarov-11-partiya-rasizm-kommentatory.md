@@ -18,7 +18,7 @@ sources:
     url: https://thefederal.com/category/sports/gukesh-sindarov-game-11-commentators-racial-remarks-row-265453
   - title: "Zee News: Spanish Commentators face racism backlash"
     url: https://english.zeenews.com/sports/article-brown-banana-curry-masala-for-dinner-spanish-commentators-face-racism-backlash-over-remarks-during-d-gukeshs-game-11-victory-3164205
-draft: true
+draft: false
 ---
 
 Вокруг матча за мировую шахматную корону разгорелся скандал, не связанный с ходами на доске. По данным индийских изданий (Outlook India, The Federal, Zee News), в соцсетях разошёлся фрагмент испаноязычной трансляции Chess.com 11-й партии, в которой Гукеш обыграл Синдарова. На записи один из комментаторов, как пишут издания, говорит с утрированным «индийским» акцентом; называются фразы «brown banana» и «curry masala for dinner».

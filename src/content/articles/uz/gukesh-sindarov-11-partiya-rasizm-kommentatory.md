@@ -18,7 +18,7 @@ sources:
     url: https://thefederal.com/category/sports/gukesh-sindarov-game-11-commentators-racial-remarks-row-265453
   - title: "Zee News: Spanish Commentators face racism backlash"
     url: https://english.zeenews.com/sports/article-brown-banana-curry-masala-for-dinner-spanish-commentators-face-racism-backlash-over-remarks-during-d-gukeshs-game-11-victory-3164205
-draft: true
+draft: false
 ---
 
 Jahon shaxmat tojini talashayotgan match atrofida taxtadagi yurishlarga aloqasi yoʻq janjal chiqdi. Hind nashrlari (Outlook India, The Federal, Zee News) maʼlumotiga koʻra, Gukesh Sindarovni yutgan 11-partiyaning Chess.com ispan tilidagi translyatsiyasidan lavha tarmoqda tarqaldi. Nashrlar yozishicha, yozuvda sharhlovchilardan biri «hindcha» talaffuzni boʻrttirib taqlid qiladi; «brown banana» va «curry masala for dinner» iboralari keltiriladi.
