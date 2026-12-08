@@ -15,7 +15,7 @@ sources:
     url: https://t.me/UZDAILY/89515
   - title: "Oʻzbekiston futbol assotsiatsiyasi (Instagram): U-20 Osiyo kubogi qurʼasi"
     url: https://www.instagram.com/p/Dgr8u9DDcFa/
-draft: true
+draft: false
 ---
 
 20 yoshgacha futbolchilar oʻrtasidagi yoshlar Osiyo kubogiga qurʼa tashlandi. UzDaily maʼlumotiga koʻra, Oʻzbekiston terma jamoasi B guruhiga Saudiya Arabistoni, Indoneziya va Livan bilan tushdi.
