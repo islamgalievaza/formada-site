@@ -2,7 +2,7 @@
 lang: uz
 slug: anok-prezident-berraf-izbran
 title: "Mustafa Berraf Gonkongdagi Bosh Assambleyada ANOC prezidenti etib saylandi"
-description: "Gonkongda Milliy Olimpiya qoʻmitalari assotsiatsiyasining XXVIII Bosh Assambleyasida Afrika NOQlari rahbari Mustafa Berraf prezident etib saylandi. Oʻzbekistondan Otabek Umarov va Oybek Kasimov qatnashdi."
+description: "Gonkongda ANOC Bosh Assambleyasida Afrika NOQlari rahbari Mustafa Berraf prezident etib saylandi. Oʻzbekistondan Otabek Umarov va Oybek Kasimov qatnashdi."
 kicker: "Olimpiya harakati"
 summary:
   - "Gonkongda ANOC (Milliy Olimpiya qoʻmitalari assotsiatsiyasi) XXVIII Bosh Assambleyasi oʻtmoqda"
@@ -13,7 +13,7 @@ date: 2026-12-08
 sources:
   - title: "Oʻzbekiston Milliy Olimpiya qoʻmitasi (Instagram): Mustafa Berraf ANOC prezidenti etib saylandi"
     url: https://www.instagram.com/p/DgsRvpLjOiH/
-draft: true
+draft: false
 ---
 
 Gonkongda Milliy Olimpiya qoʻmitalari assotsiatsiyasining (ANOC — dunyo milliy olimpiya qoʻmitalarini birlashtiruvchi tashkilot) XXVIII Bosh Assambleyasi ish boshladi. Oʻzbekiston Milliy olimpiya qoʻmitasining Instagramdagi maʼlumotiga koʻra, kun tartibiga muvofiq tashkilotning yangi rahbari saylandi.
