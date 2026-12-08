@@ -22,7 +22,7 @@ date: 2026-12-08
 sources:
   - title: "УзА: Наши тяжелоатлеты поборются за рейтинговые очки Олимпиады «Лос-Анджелес-2028», 07.12.2026"
     url: https://uza.uz/ru/posts/nashi-tyazheloatlety-poboryutsya-za-reytingovye-ochki-olimpiady-los-andzheles-2028_953190
-draft: true
+draft: false
 ---
 
 В Дохе начался первый квалификационный турнир* по тяжёлой атлетике к Олимпийским играм 2028 года в Лос-Анджелесе. Он называется WF Qualifier I и продлится до 16 декабря. От Узбекистана выступают 12 человек.

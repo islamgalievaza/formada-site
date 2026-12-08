@@ -25,7 +25,7 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/physical-activity
   - title: "NHS — Physical activity guidelines for adults aged 19 to 64"
     url: https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
-draft: true
+draft: false
 ---
 
 Agar [jihozsiz dasturni](/uz/zhurnal/trenirovki-doma-bez-inventarya-4-nedeli/) tugatgan boʻlsangiz, keyingi qadam — gantel. Bu mushaklarga oʻz vazningiz yetmaydigan yuklamani qaytarishning eng arzon yoʻli: mashqlar maʼnosi bir xil, lekin vaznni asta-sekin qoʻshib borish mumkin. Quyida bir juft gantel uchun toʻrt haftalik reja. U yangi boshlovchilarga ham, tanaffusdan keyin qaytganlarga ham mos.

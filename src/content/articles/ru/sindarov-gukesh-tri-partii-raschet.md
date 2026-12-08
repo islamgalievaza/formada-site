@@ -24,7 +24,7 @@ sources:
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/
   - title: "Formada: матч Синдаров — Гукеш, расписание и счёт"
     url: https://formada.uz/ru/zhurnal/sindarov-gukesh-match/
-draft: true
+draft: false
 ---
 
 После 11-й партии счёт в матче за шахматную корону — **6 : 5** в пользу Синдарова. Осталось три партии: 12-я сегодня, 8 декабря, в 19:00 по Ташкенту (Синдаров играет чёрными), 13-я — 10 декабря, 14-я — 11 декабря. Побеждает тот, кто первым наберёт 7,5 очка. Считаем, что для этого нужно каждому.

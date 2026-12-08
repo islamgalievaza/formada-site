@@ -22,7 +22,7 @@ date: 2026-12-08
 sources:
   - title: "UzA: Наши тяжелоатлеты поборются за рейтинговые очки Олимпиады «Лос-Анджелес-2028», 07.12.2026"
     url: https://uza.uz/ru/posts/nashi-tyazheloatlety-poboryutsya-za-reytingovye-ochki-olimpiady-los-andzheles-2028_953190
-draft: true
+draft: false
 ---
 
 Dohada 2028-yil Los-Anjeles Olimpiya oʻyinlariga ogʻir atletika boʻyicha birinchi saralash turniri* boshlandi. U WF Qualifier I deb ataladi va 16-dekabrgacha davom etadi. Oʻzbekistondan 12 kishi chiqmoqda.

@@ -24,7 +24,7 @@ sources:
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/
   - title: "Formada: матч Синдаров — Гукеш, расписание и счёт"
     url: https://formada.uz/ru/zhurnal/sindarov-gukesh-match/
-draft: true
+draft: false
 ---
 
 11-partiyadan keyin shaxmat toji uchun matchdagi hisob — Sindarov foydasiga **6 : 5**. Uch partiya qoldi: 12-si bugun, 8-dekabr, Toshkent vaqti bilan 19:00 da (Sindarov qora donalar bilan oʻynaydi), 13-si — 10-dekabr, 14-si — 11-dekabr. 7,5 ochkoga birinchi yetgan gʻalaba qiladi. Buning uchun har biriga nima kerakligini hisoblaymiz.
