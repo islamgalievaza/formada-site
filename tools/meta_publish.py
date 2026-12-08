@@ -69,14 +69,45 @@ def ig_finish(cid):
     return get(mid, {"fields": "permalink"}).get("permalink")
 
 
+def media_url(video):
+    """Публичная ссылка на ролик для Instagram: коммит с одним файлом в ветку media публичного репозитория formada-site
+    (сайт эту ветку не собирает), ссылка raw.githubusercontent.com. Ветка перезаписывается каждый раз —
+    файл нужен, только пока Instagram его качает (ig_finish ждёт FINISHED)."""
+    import subprocess
+    site = pathlib.Path(__file__).resolve().parents[1]
+    key = pathlib.Path.home() / ".github_key"
+    url = ("https://github.com/islamgalievaza/formada-site.git" if pathlib.Path("/home/user/formada-site/.git").is_dir() or not key.exists()
+           else f"https://x-access-token:{key.read_text().strip()}@github.com/islamgalievaza/formada-site.git")
+    name = f"reel-{uuid.uuid4().hex[:10]}.mp4"
+    g = lambda *a, inp=None: subprocess.run(["git", *a], cwd=site, input=inp, capture_output=True, text=True, check=True).stdout.strip()
+    blob = g("hash-object", "-w", str(video))
+    tree = g("mktree", inp=f"100644 blob {blob}\t{name}\n")
+    commit = g("-c", "user.name=formada", "-c", "user.email=formada@users.noreply.github.com", "commit-tree", tree, "-m", "media: ролик для Instagram")
+    r = subprocess.run(["git", "push", "-q", "-f", url, f"{commit}:refs/heads/media"], cwd=site, capture_output=True, text=True)
+    if r.returncode: raise SystemExit("ветка media не отправилась: " + r.stderr.replace(url, "***")[-200:])
+    return f"https://raw.githubusercontent.com/islamgalievaza/formada-site/media/{name}"
+
+
 def ig_reel(video, caption, cover=None):
     f = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"}
     if cover:  # Instagram берёт обложку только по ссылке: грузим её скрытым фото на страницу и отдаём ссылку
         f["cover_url"] = fb_photo(cover, "", published=False)[1]
     c = post(f"{IG}/media", f)
     data = video.read_bytes()
-    req(c["uri"], data, {"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"}, "POST")
-    return ig_finish(c["id"])
+    try:
+        req(c["uri"], data, {"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"}, "POST")
+    except SystemExit as e:  # 08.12: Meta отвечает ProcessingFailedError, хотя файл принят (статус FINISHED) — решает статус контейнера
+        if "ProcessingFailedError" not in str(e):
+            raise
+        print("instagram: загрузка ответила ProcessingFailedError — проверяю статус контейнера")
+    try:
+        return ig_finish(c["id"])
+    except SystemExit as e:
+        # 08.12: прямая загрузка обрабатывает видео синхронно и рвётся через ~30 с — ролики длиннее ~45 с не проходили.
+        # По ссылке Instagram качает и обрабатывает сам, без этого лимита (проверено: оба ролика про Синдарова вышли).
+        print(f"instagram: прямая загрузка не прошла ({str(e)[:80]}) — гружу по ссылке")
+        f.pop("upload_type"); f["video_url"] = media_url(video)
+        return ig_finish(post(f"{IG}/media", f)["id"])
 
 
 def ig_photo(url, caption):
