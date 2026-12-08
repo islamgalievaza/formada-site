@@ -14,7 +14,7 @@ date: 2026-12-08
 sources:
   - title: "OʻzMOQ (Instagram): Gukesh birinchi gʻalabasini qoʻlga kiritdi, 11-partiya"
     url: https://www.instagram.com/p/DgqL3Aou17Q/
-draft: true
+draft: false
 ---
 
 Gukesh jahon shaxmat toji uchun bahsning 11-partiyasida gʻalaba qozondi. Sindarov oq donalarda oʻynadi va imkoniyatni boy berdi: partiya 68-yurishda tugadi. Hozir hisob **6 : 5** — Sindarov oldinda, uch partiya qoldi.
@@ -27,7 +27,7 @@ Sindarovning ustunligi ikki ochkodan bir ochkogacha qisqardi. Bahsda gʻalaba uc
 
 ## Keyingi qadam
 
-12-partiya — bugun, 8-dekabr, Toshkent vaqti bilan 19:00 da. Sindarov qora donalarda oʻynaydi. Soʻng 10 va 11-dekabr kunlari 13 va 14-partiyalar boʻladi. Batafsil — [bahs haqidagi asosiy maqolada](/uz/zhurnal/sindarov-gukesh-match/).
+12-partiya — bugun, 8-dekabr, Toshkent vaqti bilan 19:00 da. Sindarov qora donalarda oʻynaydi. Soʻng 10 va 11-dekabr kunlari 13 va 14-partiyalar boʻladi. Batafsil — [bahs haqidagi asosiy maqolada](/ru/zhurnal/sindarov-gukesh-match/).
 
 ## Bu nimani anglatadi
 

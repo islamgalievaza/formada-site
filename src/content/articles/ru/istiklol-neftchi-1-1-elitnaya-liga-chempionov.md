@@ -18,7 +18,7 @@ sources:
     url: https://www.instagram.com/p/DgqQ7sFBmRm/
   - title: "«Нефтчи» (Instagram): пресс-конференция"
     url: https://www.instagram.com/reel/Dgqh2BgstNg/
-draft: true
+draft: false
 ---
 
 «Нефтчи» не проиграл в гостях у «Истиклола»: 1:1 в 6-м туре Элитной лиги чемпионов АФК. Гости отыгрались на последних секундах основного времени.

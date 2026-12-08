@@ -18,7 +18,7 @@ sources:
     url: https://www.instagram.com/p/DgqQ7sFBmRm/
   - title: "«Neftchi» (Instagram): matbuot anjumani"
     url: https://www.instagram.com/reel/Dgqh2BgstNg/
-draft: true
+draft: false
 ---
 
 «Neftchi» «Istiqlol» mehmonida yutqazmadi: OFK Elit Chempionlar ligasining 6-turida hisob 1:1. Fargʻona jamoasi hisobni oʻyinning oxirgi daqiqalarida tenglashtirdi.
