@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DguCYlUDJoM/
   - title: "UzA: Akademik eshkak eshish — terma jamoa 8 ta medal qoʻlga kiritdi"
     url: https://uza.uz/ru/posts/akademicheskaya-greblya-sbornaya-uzbekistana-zavoevala-8-medaley-na-chempionate-azii_955181
-draft: true
+draft: false
 ---
 
 Oʻzbekiston terma jamoasi akademik eshkak eshish boʻyicha 19 va 23 yoshgacha boʻlganlar Osiyo chempionatlarida 8 ta medal qoʻlga kiritdi. Musobaqa Hindistonning Puna shahrida oʻtdi: qitʼaning 17 ta mamlakatidan 600 ga yaqin sportchi qatnashdi. Oʻzbekiston 3 oltin, 3 kumush va 2 bronza oldi — bu haqda Milliy olimpiya qoʻmitasi maʼlum qildi.
