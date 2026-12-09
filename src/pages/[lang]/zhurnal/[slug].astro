@@ -8,7 +8,7 @@ import AdSlot from '../../../components/AdSlot.astro';
 import ArticleList from '../../../components/ArticleList.astro';
 import { t, href, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { articles, rubricName, rubricSlug, rubricColor, fmtDate, readingMinutes, minLabel, ogPath, heroSrcset, type Article } from '../../../articles';
+import { articles, rubricName, rubricSlug, rubricColor, fmtDate, readingMinutes, minLabel, ogPath, heroSrcset, relatedTo, hubFor, type Article } from '../../../articles';
 
 export async function getStaticPaths() {
   const all = await articles();
@@ -35,11 +35,13 @@ const ld = {
   mainEntityOfPage: url,
 };
 const all = await articles(lang);
-const sameRubric = all.filter((x) => x.data.slug !== d.slug && x.data.rubric === d.rubric);
-const related = [...sameRubric, ...all.filter((x) => x.data.slug !== d.slug && x.data.rubric !== d.rubric)].slice(0, 3);
+// «Читайте также»: 3 статьи той же рубрики и темы (общие слова в заголовке и подводке), см. relatedTo в src/articles.ts
+const related = relatedTo(a, all, 3);
+// ссылка на статью-хаб о герое (Синдаров, Хусанов), если хаб опубликован
+const hub = hubFor(a, all);
 const L = lang === 'ru'
-  ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте дальше', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Formada — спортивная жизнь Узбекистана: афиша, результаты наших спортсменов, еда и залы. Пишем своими словами и проверяем цифры по первоисточникам.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
-  : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Yana oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Formada — Toshkentdagi ovqat, mashgʻulot va zallar haqidagi media. Haqiqiy narxlar va birlamchi manbalar asosida hisoblaymiz.', note: 'Material shifokor maslahatini almashtirmaydi.' };
+  ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте также', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Formada — спортивная жизнь Узбекистана: афиша, результаты наших спортсменов, еда и залы. Пишем своими словами и проверяем цифры по первоисточникам.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
+  : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Shuningdek oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Formada — Toshkentdagi ovqat, mashgʻulot va zallar haqidagi media. Haqiqiy narxlar va birlamchi manbalar asosida hisoblaymiz.', note: 'Material shifokor maslahatini almashtirmaydi.' };
 const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(d.title)}`;
 ---
 <Base lang={lang} title={`${d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} image={cover} ogType="article" jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
@@ -80,7 +82,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
           </nav>
         )}
       </aside>
-      <div class="prose"><Content /></div>
+      <div class="prose"><Content />{hub && <p class="hub-link"><a href={href(lang, 'zhurnal', hub.slug)}>{hub.text}</a></p>}</div>
     </div>
   </article>
 
@@ -108,7 +110,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
     </section>
   )}
 
-  {related.length > 0 && <section><h2>{L.more}</h2><ArticleList lang={lang} items={related} layout="grid" /></section>}
+  {related.length > 0 && <section class="related"><h2>{L.more}</h2><ArticleList lang={lang} items={related} layout="grid" /></section>}
 
   <script>
     const bar = document.querySelector<HTMLElement>('.read-bar span');

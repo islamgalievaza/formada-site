@@ -7,7 +7,8 @@ import { t, href, langPaths, type Lang } from '../../i18n';
 import Light from '../../components/Light.astro';
 import { INBOX } from '../../i18n';
 import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
-import { articles, rubricName, rubricColor, fmtDateShort } from '../../articles';
+import { articles, rubricName, rubricColor, fmtDateShort, readingNow } from '../../articles';
+import Reading from '../../components/Reading.astro';
 import { cafes, allCafeDishes } from '../../data/cafes';
 import { upcoming, TYPES, price } from '../../data/events';
 import SportHome from '../../components/SportHome.astro';
@@ -52,6 +53,8 @@ const uzKinds = [
   { t: 'Qidiruv', i: 'search', c: '#b45309', u: href(lang, 'poisk') },
 ];
 const more = lang === 'ru' ? [] : all.filter((a) => a !== lead && a.data.rubric !== 'news').slice(0, 3);
+// «Читают сейчас»: не повторяем то, что уже стоит выше на главной
+const reading = readingNow(lang, all, lang === 'ru' ? [lead, ...pool].filter(Boolean) as typeof all : [uzLead, ...uzSide, ...uzMosaic, lead].filter(Boolean) as typeof all).items;
 const realGyms = gyms.filter((g) => !g.demo);
 const areas = districts.filter((d) => gymsIn(d.slug).some((g) => !g.demo));
 const c = {
@@ -92,7 +95,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
   {lang === 'ru' ? (
     <>
       <h1 class="sr-only">Formada — спортивная жизнь Узбекистана: афиша, результаты, калории и залы</h1>
-      <SportHome lead={lead} pool={pool} />
+      <SportHome lead={lead} pool={pool}><Reading slot="reading" lang={lang} items={reading} /></SportHome>
       {(news.length > 0 || more.length > 0) && (
         <section class="feed">
           <h2>Коротко</h2>
@@ -136,6 +139,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
           <div class="mosaic-grid">{uzMosaic.map((a) => <PhotoStory a={a} size="s" lang={lang} />)}</div>
         </section>
       )}
+      <Reading lang={lang} items={reading} />
       {news.length > 0 && (
         <aside class="newsbox" style={`--rc:${rubricColor.news}`}>
           <h2><span class="rdot"></span>{c.news}</h2>
@@ -169,7 +173,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
         )}
       </section>
     )}
-  
+    <Reading lang={lang} items={reading} />
   </>
   )}
     {lang === 'ru' && soon.length > 0 && (

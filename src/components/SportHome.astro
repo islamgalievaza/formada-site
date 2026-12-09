@@ -78,6 +78,8 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
   </section>
 )}
 
+<slot name="reading" />
+
 {strip.length > 0 && (
   <section class="week">
     <h2>Куда пойти на этой неделе</h2>

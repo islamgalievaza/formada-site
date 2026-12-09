@@ -1,0 +1,28 @@
+---
+// «Читают сейчас» на главной RU и UZ: 5 статей с номерами 1–5.
+// Порядок: самые читаемые по Метрике (src/data/popular.json), запас — свежие важные. Подбор — readingNow() в src/articles.ts.
+import { href, type Lang } from '../i18n';
+import { rubricName, rubricColor, fmtDateShort, cardImage, type Article } from '../articles';
+interface Props { lang: Lang; items: Article[] }
+const { lang, items } = Astro.props;
+const h = lang === 'ru' ? 'Читают сейчас' : 'Hozir oʻqishyapti';
+---
+{items.length >= 3 && (
+  <section class="reading" aria-labelledby={`reading-${lang}`}>
+    <h2 id={`reading-${lang}`}>{h}</h2>
+    <ol class="rd-list">
+      {items.map((a, i) => (
+        <li>
+          <a class="rd" href={href(lang, 'zhurnal', a.data.slug)} style={`--rc:${rubricColor[a.data.rubric]}`}>
+            <span class="rd-n" aria-hidden="true">{i + 1}</span>
+            <span class="rd-text">
+              <span class="meta"><span class="rdot"></span>{rubricName[lang][a.data.rubric]}<span class="rd-date"> · {fmtDateShort(lang, a.data.date)}</span></span>
+              <strong>{a.data.title}</strong>
+            </span>
+            <img class="rd-pic" src={cardImage(a)} width="120" height="84" alt="" loading="lazy" decoding="async" />
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
