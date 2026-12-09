@@ -19,7 +19,7 @@ sources:
     url: https://centralasia.media/art:32891
   - title: "CentralAsia.media: Oʻzbekiston terma jamoasi Paraoʻyinlarda 45 oltin yutdi"
     url: https://centralasia.media/art:36226/
-draft: true
+draft: false
 ---
 
 **Bizning pozitsiyamiz: Xurshid Qodirovni “kasallikni yenggan odam” emas, chempion deb atash kerak.** Tashxis uning hikoyasining bir qismi, ammo uni sovrinli oʻringa metrlar va soniyalar olib chiqdi.
