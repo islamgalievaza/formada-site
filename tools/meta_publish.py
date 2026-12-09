@@ -5,12 +5,16 @@
   python3 -I tools/meta_publish.py reel  <видео.mp4> <подпись.txt> [--ig] [--fb] [--id <метка>] [--cover <обложка.png|jpg>]
   Обложка Reels обязательна (решение Азамата 07.12): channel_card.mjs <фото> <выход> --reel --title … 
   python3 -I tools/meta_publish.py photo <картинка.jpg|png> <подпись.txt> [--ig] [--fb] [--id <метка>]
-Без --ig/--fb публикует в оба места. Что уже вышло, пишется в Портал/Соцсети/Опубликовано.json
+  --collab user1,user2   — соавторы Instagram (Collab, до 3 аккаунтов, без @): поле collaborators контейнера (Reels и фото ленты),
+                           и @упоминания строкой в конце подписи Instagram (если их там ещё нет). В Facebook не уходит.
+                           Аккаунты — только из Портал/Соцсети/Аккаунты спортсменов v1.0.json. Приглашённый принимает соавторство сам.
+  --dry-run              — ничего не отправлять, показать, что ушло бы (поля без токена).
+Без --ig/--fb публикует только в Instagram (Facebook с 09.12 не ведём, --fb — только по явной просьбе). Что уже вышло, пишется в Портал/Соцсети/Опубликовано.json
 по метке (--id, иначе имя файла) — второй раз то же самое не уйдёт.
 Instagram берёт картинку только по публичной ссылке, поэтому photo в Instagram — через страницу Facebook (картинка
 сначала грузится туда скрытно, ссылка на неё отдаётся Instagram).
 """
-import json, sys, time, uuid, pathlib, urllib.request, urllib.parse, urllib.error
+import json, re, sys, time, uuid, pathlib, urllib.request, urllib.parse, urllib.error
 
 V = "v21.0"
 G = f"https://graph.facebook.com/{V}"
@@ -88,8 +92,31 @@ def media_url(video):
     return f"https://raw.githubusercontent.com/islamgalievaza/formada-site/media/{name}"
 
 
-def ig_reel(video, caption, cover=None):
+def collab_args(argv):
+    """--collab a,b,c → ["a","b","c"]: без @, только допустимые имена Instagram, не больше 3 (лимит API)."""
+    if "--collab" not in argv:
+        return []
+    raw = argv[argv.index("--collab") + 1] if argv.index("--collab") + 1 < len(argv) else ""
+    names = [u.strip().lstrip("@") for u in raw.split(",") if u.strip().lstrip("@")]
+    bad = [u for u in names if not re.fullmatch(r"[A-Za-z0-9._]{1,30}", u)]
+    if bad:
+        raise SystemExit(f"--collab: неверные имена {bad}")
+    names = list(dict.fromkeys(names))
+    if len(names) > 3:
+        print(f"--collab: Instagram берёт до 3 соавторов — оставляю {names[:3]}, без {names[3:]}")
+    return names[:3]
+
+
+def with_mentions(caption, names):
+    """@упоминания соавторов — последней строкой подписи Instagram, если их ещё нет в тексте."""
+    miss = [u for u in names if f"@{u.lower()}" not in caption.lower()]
+    return caption + ("\n\n" + " ".join("@" + u for u in miss) if miss else "")
+
+
+def ig_reel(video, caption, cover=None, collab=None):
     f = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"}
+    if collab:  # 09.12: соавторы (Instagram Collab) — список имён JSON-строкой, до 3; только Feed-фото, Reels, карусели
+        f["collaborators"] = json.dumps(collab)
     if cover:  # Instagram берёт обложку только по ссылке: грузим её скрытым фото на страницу и отдаём ссылку
         f["cover_url"] = fb_photo(cover, "", published=False)[1]
     c = post(f"{IG}/media", f)
@@ -110,8 +137,8 @@ def ig_reel(video, caption, cover=None):
         return ig_finish(post(f"{IG}/media", f)["id"])
 
 
-def ig_photo(url, caption):
-    c = post(f"{IG}/media", {"image_url": url, "caption": caption})
+def ig_photo(url, caption, collab=None):
+    c = post(f"{IG}/media", {"image_url": url, "caption": caption, **({"collaborators": json.dumps(collab)} if collab else {})})
     return ig_finish(c["id"])
 
 
@@ -139,11 +166,18 @@ def fb_photo(img, caption, published=True):
 
 def main():
     kind, src, cap = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.Path(sys.argv[3]).read_text(encoding="utf-8").strip()
-    where = [w for w in ("ig", "fb") if f"--{w}" in sys.argv] or ["ig", "fb"]
+    where = [w for w in ("ig", "fb") if f"--{w}" in sys.argv] or ["ig"]   # с 09.12 Facebook не ведём: по умолчанию только Instagram
     key = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else src.stem
     cover = pathlib.Path(sys.argv[sys.argv.index("--cover") + 1]) if "--cover" in sys.argv else None
     if kind == "reel" and not cover:
         print("ВНИМАНИЕ: ролик без обложки (--cover) — Азамат просил обложку у каждого Reels")
+    collab = collab_args(sys.argv)
+    ig_cap = with_mentions(cap, collab) if collab else cap
+    if "--dry-run" in sys.argv:
+        print(json.dumps({"вид": kind, "файл": str(src), "куда": where, "метка": key, "обложка": str(cover) if cover else None,
+                          "instagram": {"caption": ig_cap, **({"collaborators": json.dumps(collab)} if collab else {})},
+                          "facebook": {"description": cap}}, ensure_ascii=False, indent=1))
+        return
     log = json.loads(LOG.read_text()) if LOG.exists() else {}
     done = log.setdefault(key, {})
     for w in where:
@@ -151,16 +185,18 @@ def main():
             print(f"{w}: уже вышло — {done[w]}")
             continue
         if kind == "reel":
-            done[w] = ig_reel(src, cap, cover) if w == "ig" else fb_video(src, cap, cover)
+            done[w] = ig_reel(src, ig_cap, cover, collab) if w == "ig" else fb_video(src, cap, cover)
         elif kind == "photo":
             if w == "fb":
                 done[w] = fb_photo(src, cap)[0]
             else:
                 _, url = fb_photo(src, "", published=False)
-                done[w] = ig_photo(url, cap)
+                done[w] = ig_photo(url, ig_cap, collab)
         else:
             raise SystemExit("вид: reel или photo")
         done[f"{w}_time"] = time.strftime("%Y-%m-%d %H:%M")
+        if w == "ig" and collab:
+            done["ig_collab"] = collab
         LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1))
         print(f"{w}: {done[w]}")
 
