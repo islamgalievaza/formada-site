@@ -22,7 +22,7 @@ sources:
     url: https://www.uzdaily.uz/ru/ministerstvo-zdravookhraneniia-v-uzbekistane-kolichestvo-bolnykh-sakharnym-diabetom-bolee-245-tysiach-iz-nikh-bolee-23-tysiach-detei-879-podrostkov/
   - title: "Anhor.uz: диабет 2 типа может быть диагностирован в разы реже, чем встречается"
     url: https://anhor.uz/ru/news/diabetes-underdiagnosed-ten-fold
-draft: true
+draft: false
 ---
 
 **830 миллионов** человек в мире жили с диабетом в 2022 году. В 1990-м их было 200 миллионов. Это данные Всемирной организации здравоохранения (ВОЗ); в 2022 году диабет был у 14% взрослых, а в 1990-м — у 7%. Ниже — что из этого следует для нас: без диагнозов и без рецептов диеты, это решает врач.

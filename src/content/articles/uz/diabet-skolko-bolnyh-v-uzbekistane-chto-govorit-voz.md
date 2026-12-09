@@ -22,7 +22,7 @@ sources:
     url: https://www.uzdaily.uz/ru/ministerstvo-zdravookhraneniia-v-uzbekistane-kolichestvo-bolnykh-sakharnym-diabetom-bolee-245-tysiach-iz-nikh-bolee-23-tysiach-detei-879-podrostkov/
   - title: "Anhor.uz: 2-tur diabet hisobdagidan koʻp uchrashi mumkin"
     url: https://anhor.uz/ru/news/diabetes-underdiagnosed-ten-fold
-draft: true
+draft: false
 ---
 
 **830 million** kishi 2022-yilda diabet bilan yashagan. 1990-yilda ular 200 million edi. Bu Jahon sogʻliqni saqlash tashkiloti (JSST) maʼlumoti; 2022-yilda kattalarning 14 foizida diabet boʻlgan, 1990-yilda esa 7 foizida. Quyida bu biz uchun nimani anglatishini yozamiz: tashxis qoʻyish va parhez belgilash — vrach ishi.
