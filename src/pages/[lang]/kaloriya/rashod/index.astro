@@ -1,0 +1,78 @@
+---
+// Хаб «Расход калорий»: все активности одной таблицей (вес 70 кг), по группам, со ссылками на страницы.
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import { t, href, fmt, date, langPaths, type Lang } from '../../../../i18n';
+import { crumbsLd } from '../../../../crumbs';
+import { ACTIVITIES, ACT_CHECKED, COMPENDIUM, burn, mainMet, CAT, type Activity } from '../../../../data/activities';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const ru = lang === 'ru';
+const s = t[lang];
+const top = [...ACTIVITIES].sort((a, b) => mainMet(b) - mainMet(a));
+const hi = top[0], lo = top[top.length - 1];
+const n1 = (n: number) => String(n).replace('.', ',');
+const c = ru
+  ? {
+      title: 'Сколько калорий сжигают бег, ходьба, плавание и другие занятия — таблица — Formada',
+      desc: `Расход калорий на ${ACTIVITIES.length} видов активности за 30 минут и час: ходьба, бег, велосипед, плавание, скакалка, зал, футбол, борьба. Таблица по весу, расчёт по MET (Compendium 2024).`,
+      h1: 'Расход калорий: сколько сжигает каждое занятие',
+      lead: `Сколько калорий тратится за 30 минут и за час ходьбы, бега, плавания, тренировки в зале и ещё ${ACTIVITIES.length - 4} занятий. В таблице — человек весом 70 кг; на странице каждого занятия есть расчёт для веса от 50 до 100 кг и калькулятор.`,
+      answer: `Больше всего калорий из нашего списка уходит на занятие «${hi.ru.name}» — около <b>${fmt(lang, burn(mainMet(hi), 70, 60))} ккал в час</b> при весе 70 кг. Меньше всего — «${lo.ru.name}»: около ${burn(mainMet(lo), 70, 60)} ккал. Обычная ходьба — около ${burn(mainMet(ACTIVITIES[0]), 70, 60)} ккал в час.`,
+      act: 'Занятие', m30: '30 мин', m60: '1 час',
+      howH: 'Откуда цифры',
+      how: 'Расход = MET × вес × время. MET — сколько энергии занятие тратит по сравнению с покоем, значения взяты из научного справочника Compendium of Physical Activities 2024. Это оценка для здорового взрослого: у конкретного человека расход может отличаться на 10–20%. Похудение всё равно идёт через питание — движение помогает создать дефицит калорий и сохранить мышцы.',
+      src: 'Источник MET', checked: 'Проверено', more: 'Ещё по теме',
+    }
+  : {
+      title: 'Yugurish, yurish, suzish va boshqa mashgʻulotlar necha kaloriya yoqadi — jadval — Formada',
+      desc: `${ACTIVITIES.length} xil faollikda 30 daqiqa va 1 soatdagi kaloriya sarfi: piyoda yurish, yugurish, velosiped, suzish, arqon, zal, futbol, kurash. Vazn boʻyicha jadval, MET (Compendium 2024) boʻyicha.`,
+      h1: 'Kaloriya sarfi: har bir mashgʻulot necha kaloriya yoqadi',
+      lead: `Piyoda yurish, yugurish, suzish, zaldagi mashq va yana ${ACTIVITIES.length - 4} ta mashgʻulotda 30 daqiqa va 1 soatda qancha kaloriya sarflanadi. Jadvalda — 70 kg vaznli odam; har bir mashgʻulot sahifasida 50 dan 100 kg gacha vazn uchun hisob va kalkulyator bor.`,
+      answer: `Roʻyxatimizda eng koʻp kaloriyani «${hi.uz.name}» yoqadi — 70 kg vaznda <b>soatiga taxminan ${fmt(lang, burn(mainMet(hi), 70, 60))} kkal</b>. Eng kami — «${lo.uz.name}»: taxminan ${burn(mainMet(lo), 70, 60)} kkal. Oddiy piyoda yurish — soatiga taxminan ${burn(mainMet(ACTIVITIES[0]), 70, 60)} kkal.`,
+      act: 'Mashgʻulot', m30: '30 daq', m60: '1 soat',
+      howH: 'Raqamlar qayerdan',
+      how: 'Sarf = MET × vazn × vaqt. MET — mashgʻulot dam olishga nisbatan qancha energiya sarflashi, qiymatlar Compendium of Physical Activities 2024 ilmiy maʼlumotnomasidan olingan. Bu sogʻlom katta yoshli odam uchun baho: aniq odamda sarf 10–20% farq qilishi mumkin. Ozish baribir ovqatlanish orqali boʻladi — harakat kaloriya kamomadini yaratishga va mushakni saqlashga yordam beradi.',
+      src: 'MET manbasi', checked: 'Tekshirilgan sana', more: 'Mavzuga oid',
+    };
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.kcal, url: href(lang, 'kaloriya') }, { name: ru ? 'Расход калорий' : 'Kaloriya sarfi' }];
+const here = href(lang, 'kaloriya', 'rashod');
+const groups = (Object.keys(CAT) as Activity['cat'][]).map((k) => ({ k, list: ACTIVITIES.filter((a) => a.cat === k).sort((a, b) => mainMet(b) - mainMet(a)) })).filter((g) => g.list.length);
+const listLd = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: ACTIVITIES.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a[lang].name, url: new URL(href(lang, 'kaloriya', 'rashod', a.slug), Astro.site).href })) };
+---
+<Base lang={lang} title={c.title} description={c.desc} route="kaloriya/rashod" jsonld={[crumbsLd(Astro.site!, items, here), listLd]}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.lead}</p>
+    <p class="answer" set:html={c.answer} />
+  </section>
+  {groups.map((g) => (
+    <section>
+      <h2>{CAT[g.k][lang]}</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>{c.act}</th><th class="n">MET</th><th class="n">{c.m30}</th><th class="n">{c.m60}</th></tr></thead>
+          <tbody>
+            {g.list.map((a) => <tr><td><a href={href(lang, 'kaloriya', 'rashod', a.slug)}>{a[lang].name}</a></td><td class="n">{n1(mainMet(a))}</td><td class="n">{fmt(lang, burn(mainMet(a), 70, 30))} {s.kcal}</td><td class="n"><b>{fmt(lang, burn(mainMet(a), 70, 60))}</b> {s.kcal}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+  <section>
+    <h2>{c.howH}</h2>
+    <p>{c.how}</p>
+    <ul class="chips">
+      <li><a href={href(lang, 'kalkulyator', 'kalorii')}>{ru ? 'Дневная норма калорий' : 'Kunlik kaloriya meʼyori'}</a></li>
+      <li><a href={href(lang, 'kalkulyator', 'idealnyy-ves')}>{ru ? 'Идеальный вес' : 'Ideal vazn'}</a></li>
+      <li><a href={href(lang, 'kaloriya')}>{s.crumbs.kcal}</a></li>
+      <li><a href={href(lang, 'kaloriya', 'produkty')}>{ru ? 'Калорийность продуктов' : 'Mahsulotlar kaloriyasi'}</a></li>
+      <li><a href={href(lang, 'uprazhneniya', 'kardio')}>{ru ? 'Кардио-упражнения' : 'Kardio mashqlar'}</a></li>
+    </ul>
+  </section>
+  <BotCta lang={lang} tag="burn_list" text={s.cta.dish} />
+  <p class="note">{c.src}: <a href={COMPENDIUM} rel="noopener">2024 Adult Compendium of Physical Activities</a>. {c.checked} {date(lang, ACT_CHECKED)}.</p>
+</Base>

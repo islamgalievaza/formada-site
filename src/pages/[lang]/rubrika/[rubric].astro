@@ -11,11 +11,14 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const { r } = Astro.props as { r: string };
 const items = (await articles(lang)).filter((a) => a.data.rubric === r);
+// hreflang только на язык, где рубрика тоже индексируется (3+ опубликованных статьи), иначе Google видит ссылку на noindex
+const live = async (l: Lang) => (await articles(l)).filter((a) => a.data.rubric === r && !a.data.draft).length >= 3;
+const alts = (await Promise.all(LANGS.map(async (l) => ((await live(l)) ? l : null)))).filter(Boolean) as Lang[];
 const name = rubricName[lang][r];
 const s = t[lang];
 const items2 = [{ name: s.crumbs.home, url: href(lang) }, { name: s.nav.mag, url: href(lang, 'zhurnal') }, { name }];
 ---
-<Base lang={lang} title={`${name} — Formada`} description={`${name}. ${rubricLead[lang][r]}`} route={`rubrika/${rubricSlug[r]}`} noindex={items.filter((a) => !a.data.draft).length < 3}>
+<Base lang={lang} title={`${name} — Formada`} description={`${name}. ${rubricLead[lang][r]}`} route={`rubrika/${rubricSlug[r]}`} alts={alts.includes(lang) ? alts : [lang]} noindex={items.filter((a) => !a.data.draft).length < 3}>
   <section>
     <Crumbs items={items2} />
     <h1>{name}</h1>

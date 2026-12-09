@@ -5,13 +5,14 @@ import Icon from '../../../components/Icon.astro';
 import { t, href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { CALCS } from '../../../calcs';
+import { ACTIVITIES } from '../../../data/activities';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const s = t[lang];
 const c = {
-  ru: { title: 'Фитнес-калькуляторы онлайн: калории, ИМТ, БЖУ, белок — Formada', desc: 'Бесплатные калькуляторы для тех, кто тренируется и следит за питанием: норма калорий, ИМТ, БЖУ, процент жира, максимум в жиме, вода и белок.', h1: 'Калькуляторы для зала и питания', lead: 'Посчитайте норму калорий, белка и воды, индекс массы тела, процент жира и свой максимум в жиме. Бесплатно, без регистрации.', crumb: 'Калькуляторы', kcal: 'Калькулятор калорий', kcalD: 'Сколько калорий в день, чтобы худеть или держать вес' },
-  uz: { title: 'Onlayn fitnes kalkulyatorlari: kaloriya, TVI, OYU, oqsil — Formada', desc: 'Mashq qiladigan va ovqatlanishini kuzatadiganlar uchun bepul kalkulyatorlar: kaloriya meʼyori, TVI, OYU, yogʻ foizi, jim maksimumi, suv va oqsil.', h1: 'Zal va ovqatlanish uchun kalkulyatorlar', lead: 'Kaloriya, oqsil va suv meʼyorini, tana vazni indeksini, yogʻ foizini va jimdagi maksimumingizni hisoblang. Bepul, roʻyxatdan oʻtmasdan.', crumb: 'Kalkulyatorlar', kcal: 'Kaloriya kalkulyatori', kcalD: 'Ozish yoki vaznni saqlash uchun kuniga qancha kaloriya' },
+  ru: { title: 'Фитнес-калькуляторы онлайн: калории, ИМТ, БЖУ, белок — Formada', desc: 'Бесплатные калькуляторы для тех, кто тренируется и следит за питанием: норма калорий, ИМТ, БЖУ, процент жира, максимум в жиме, вода, белок и идеальный вес.', h1: 'Калькуляторы для зала и питания', lead: 'Посчитайте норму калорий, белка и воды, индекс массы тела, процент жира и свой максимум в жиме. Бесплатно, без регистрации.', crumb: 'Калькуляторы', kcal: 'Калькулятор калорий', kcalD: 'Сколько калорий в день, чтобы худеть или держать вес' },
+  uz: { title: 'Onlayn fitnes kalkulyatorlari: kaloriya, TVI, OYU, oqsil — Formada', desc: 'Mashq qiladigan va ovqatlanishini kuzatadiganlar uchun bepul kalkulyatorlar: kaloriya meʼyori, TVI, OYU, yogʻ foizi, jim maksimumi, suv, oqsil va ideal vazn.', h1: 'Zal va ovqatlanish uchun kalkulyatorlar', lead: 'Kaloriya, oqsil va suv meʼyorini, tana vazni indeksini, yogʻ foizini va jimdagi maksimumingizni hisoblang. Bepul, roʻyxatdan oʻtmasdan.', crumb: 'Kalkulyatorlar', kcal: 'Kaloriya kalkulyatori', kcalD: 'Ozish yoki vaznni saqlash uchun kuniga qancha kaloriya' },
 }[lang];
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: c.crumb }];
 const here = href(lang, 'kalkulyator');
@@ -31,6 +32,11 @@ const list = [{ slug: 'kalorii', icon: 'flame', name: c.kcal, d: c.kcalD }, ...C
         <span class="s">{x.d}</span>
       </a>
     ))}
+    <a class="card" href={href(lang, 'kaloriya', 'rashod')}>
+      <Icon name="run" size={28} />
+      <strong>{lang === 'ru' ? 'Расход калорий на спорт' : 'Sportda kaloriya sarfi'}</strong>
+      <span class="s">{lang === 'ru' ? `Сколько калорий сжигают бег, ходьба, плавание и ещё ${ACTIVITIES.length - 3} занятия` : `Yugurish, yurish, suzish va yana ${ACTIVITIES.length - 3} ta mashgʻulot necha kaloriya yoqadi`}</span>
+    </a>
   </div>
 </Base>
 <style>

@@ -70,6 +70,7 @@ const ui = {
     <div class="grid calc-grid">
       <a class="card" href={href(lang, 'kalkulyator', 'kalorii')}><Icon name="flame" size={24} /><strong>{lang === 'ru' ? 'Калькулятор калорий' : 'Kaloriya kalkulyatori'}</strong></a>
       {others.map((o) => <a class="card" href={href(lang, 'kalkulyator', o.slug)}><Icon name={o.icon} size={24} /><strong>{o[lang].name}</strong></a>)}
+      <a class="card" href={href(lang, 'kaloriya', 'rashod')}><Icon name="run" size={24} /><strong>{lang === 'ru' ? 'Сколько калорий сжигает спорт' : 'Sport necha kaloriya yoqadi'}</strong></a>
     </div>
   </section>
 
@@ -125,6 +126,16 @@ const ui = {
         set(0, `${nf(p)} ${W.g}`, `${nf(k, 1)} ${W.g}/${W.kg}`);
         set(1, `${nf(Math.round(p / 23 * 100))} ${W.chick}`, `${W.eggs} ${nf(Math.round(p / 6))}`);
         set(2, `${nf(Math.round(p / 4))} ${W.g}`, '× 4');
+      },
+      'idealnyy-ves'() {
+        const m = $('sex').value === 'm', h = v('height'); if (!h) return;
+        const inch = h / 2.54 - 60;
+        const f = m ? [[50, 2.3], [52, 1.9], [56.2, 1.41], [48, 2.7]] : [[45.5, 2.3], [49, 1.7], [53.1, 1.36], [45.5, 2.2]];
+        const all = f.map(([a, b]) => a + b * inch);
+        const hm = h / 100;
+        set(0, `${nf(all[0])} ${W.kg}`);
+        set(1, `${nf(Math.min(...all))}–${nf(Math.max(...all))} ${W.kg}`);
+        set(2, `${nf(18.5 * hm * hm)}–${nf(24.9 * hm * hm)} ${W.kg}`);
       },
     };
     const run = () => runs[ui.kind] && runs[ui.kind]();

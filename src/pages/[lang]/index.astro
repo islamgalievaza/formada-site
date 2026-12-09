@@ -10,6 +10,7 @@ import { dishes, districts, gyms, gymsIn, kcalFor } from '../../data';
 import { articles, rubricName, rubricColor, fmtDateShort, readingNow } from '../../articles';
 import Reading from '../../components/Reading.astro';
 import { cafes, allCafeDishes } from '../../data/cafes';
+import { ACTIVITIES } from '../../data/activities';
 import { upcoming, TYPES, price } from '../../data/events';
 import SportHome from '../../components/SportHome.astro';
 import Matchboard from '../../components/Matchboard.astro';
@@ -199,6 +200,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
     <div class="tools">
       <a class="tool" href={href(lang, 'kaloriya')}><span class="tool-n">{dishes.length}</span><strong>{c.kcal}</strong><span class="s">{c.kcalText}</span></a>
       <a class="tool" href={href(lang, 'kalkulyator', 'kalorii')}><span class="tool-n">kcal</span><strong>{c.calc}</strong><span class="s">{c.calcText}</span></a>
+      <a class="tool" href={href(lang, 'kaloriya', 'rashod')}><span class="tool-n">{ACTIVITIES.length}</span><strong>{lang === 'ru' ? 'Расход калорий' : 'Kaloriya sarfi'}</strong><span class="s">{lang === 'ru' ? 'Сколько сжигают ходьба, бег, плавание и зал' : 'Yurish, yugurish, suzish va zal necha kaloriya yoqadi'}</span></a>
       <a class="tool" href={href(lang, 'zallar')}><span class="tool-n">{realGyms.length}</span><strong>{c.gymsT}</strong><span class="s">{c.gymsText}</span></a>
       {lang === 'ru' && <a class="tool" href="/ru/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Калории в кафе</strong><span class="s">Evos, Les Ailes, Max Way и ещё {cafes.chains.length - 3} сетей Ташкента</span></a>}
       {lang === 'uz' && <a class="tool" href="/uz/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Kafelarda kaloriya</strong><span class="s">Evos, Les Ailes, Max Way va Toshkentning yana {cafes.chains.length - 3} ta tarmogʻi</span></a>}

@@ -11,6 +11,7 @@ import { crumbsLd } from '../../../crumbs';
 import { dishes, kcalFor } from '../../../data';
 import { cafes, allCafeDishes } from '../../../data/cafes';
 import productsRaw from '../../../data/products.json';
+import { ACTIVITIES } from '../../../data/activities';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -50,5 +51,6 @@ const rows = dishes.flatMap((d) => d.variants.map((v) => ({ d, v, p: v.portions[
   {lang === 'uz' && <a class="tool" href="/uz/kaloriya/produkty/"><span class="tool-n">{uzCount}</span><strong>Mahsulotlar kaloriyasi</strong><span class="s">Yormalar, tovuq, tuxum, tvorog, sabzavotlar — va qaysi birida kaloriyaga oqsil koʻproq</span></a>}
   {lang === 'ru' && <a class="tool" href="/ru/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Калории в кафе Ташкента</strong><span class="s">Лаваши, бургеры, пицца и шаурма из {cafes.chains.length} сетей: Evos, Les Ailes, Max Way, Oqtepa, KFC и других</span></a>}
   {lang === 'uz' && <a class="tool" href="/uz/kaloriya/kafe/"><span class="tool-n">{allCafeDishes.length}</span><strong>Toshkent kafelarida kaloriya</strong><span class="s">{cafes.chains.length} ta tarmoqdan lavash, burger, pitsa va shaurma: Evos, Les Ailes, Max Way, Oqtepa, KFC va boshqalar</span></a>}
+  <a class="tool" href={href(lang, 'kaloriya', 'rashod')}><span class="tool-n">{ACTIVITIES.length}</span><strong>{lang === 'ru' ? 'Сколько калорий сжигает спорт' : 'Sport necha kaloriya yoqadi'}</strong><span class="s">{lang === 'ru' ? 'Ходьба, бег, плавание, зал, футбол, борьба: расход за 30 минут и час по вашему весу' : 'Piyoda yurish, yugurish, suzish, zal, futbol, kurash: vazningiz boʻyicha 30 daqiqa va 1 soatdagi sarf'}</span></a>
   <BotCta lang={lang} tag="kcal_list" text={s.cta.dish} />
 </Base>

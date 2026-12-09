@@ -243,6 +243,40 @@ export const CALCS: Calc[] = [
     },
     cta: { ru: 'Тренер Formada посчитает белок по фото тарелки и скажет, сколько ещё добрать', uz: 'Formada murabbiyi likopcha suratidan oqsilni hisoblaydi va yana qancha kerakligini aytadi' },
   },
+  {
+    slug: 'idealnyy-ves', icon: 'scale',
+    fields: [sex, height],
+    out: { ru: ['По формуле Девайна', 'Разброс четырёх формул', 'Здоровый вес по ИМТ'], uz: ['Devine formulasi boʻyicha', 'Toʻrt formula oraligʻi', 'TVI boʻyicha sogʻlom vazn'] },
+    ru: {
+      name: 'Калькулятор идеального веса',
+      title: 'Калькулятор идеального веса по росту: 4 формулы и норма по ИМТ',
+      desc: 'Какой вес считается идеальным для вашего роста: расчёт по четырём медицинским формулам и диапазон здорового веса по ИМТ. Для мужчин и женщин.',
+      h1: 'Калькулятор идеального веса по росту',
+      lead: 'Выберите пол и введите рост. Покажем идеальный вес по формуле Девайна, разброс четырёх известных формул и диапазон здорового веса по ИМТ — между ними и ищите свою цифру.',
+      how: 'Как считается идеальный вес',
+      howText: 'Все четыре формулы берут за основу рост 152,4 см (5 футов) и прибавляют вес за каждый дюйм (2,54 см) сверх него. Девайн (1974): мужчины 50 кг + 2,3 кг за дюйм, женщины 45,5 кг + 2,3 кг. Робинсон (1983): мужчины 52 + 1,9, женщины 49 + 1,7. Миллер (1983): мужчины 56,2 + 1,41, женщины 53,1 + 1,36. Хамви (1964): мужчины 48 + 2,7, женщины 45,5 + 2,2. Формулу Девайна врачи до сих пор используют для расчёта доз лекарств, поэтому она самая известная. Пример: женщина ростом 165 см — это 65 дюймов, на 5 больше базы, 45,5 + 5 × 2,3 ≈ 57 кг. Диапазон по ИМТ — это вес, при котором индекс массы тела от 18,5 до 24,9 (норма ВОЗ). Формулы не учитывают мышцы и телосложение, поэтому это ориентир, а не приговор.',
+      faq: [
+        { q: 'Какая формула идеального веса самая точная?', a: 'Точной для всех нет: формулы выведены на средних людях и не видят мышцы. Чаще всего используют формулу Девайна. Надёжнее смотреть сразу на разброс формул и на диапазон здорового веса по ИМТ.' },
+        { q: 'Какой идеальный вес при росте 170 см?', a: 'По Девайну: для мужчины около 66 кг, для женщины около 61 кг. Здоровый диапазон по ИМТ для роста 170 см — от 53 до 72 кг.' },
+        { q: 'Что делать, если мой вес выше идеального?', a: 'Если вес в пределах нормы ИМТ, менять ничего не обязательно. Если выше — посчитайте дневную норму калорий и держите небольшой дефицит: 0,5–1 кг в неделю — безопасный темп.' },
+      ],
+    },
+    uz: {
+      name: 'Ideal vazn kalkulyatori',
+      title: 'Ideal vazn kalkulyatori: boʻyga qarab ideal vazn qancha',
+      desc: 'Boʻyingiz uchun qanday vazn ideal hisoblanadi: toʻrtta tibbiy formula boʻyicha hisob va TVI boʻyicha sogʻlom vazn oraligʻi. Erkaklar va ayollar uchun.',
+      h1: 'Boʻyga qarab ideal vazn kalkulyatori',
+      lead: 'Jinsni tanlang va boʻyingizni kiriting. Devine formulasi boʻyicha ideal vazn, toʻrtta mashhur formula oraligʻi va TVI boʻyicha sogʻlom vazn oraligʻini koʻrsatamiz — oʻz raqamingizni shular orasidan qidiring.',
+      how: 'Ideal vazn qanday hisoblanadi',
+      howText: 'Toʻrttala formula ham 152,4 sm (5 fut) boʻyni asos qilib oladi va undan ortiq har bir dyuym (2,54 sm) uchun vazn qoʻshadi. Devine (1974): erkaklar 50 kg + har dyuymga 2,3 kg, ayollar 45,5 kg + 2,3 kg. Robinson (1983): erkaklar 52 + 1,9, ayollar 49 + 1,7. Miller (1983): erkaklar 56,2 + 1,41, ayollar 53,1 + 1,36. Hamwi (1964): erkaklar 48 + 2,7, ayollar 45,5 + 2,2. Devine formulasidan shifokorlar hozir ham dori dozasini hisoblashda foydalanadi, shuning uchun u eng mashhuri. Misol: boʻyi 165 sm ayol — bu 65 dyuym, asosdan 5 ta koʻp, 45,5 + 5 × 2,3 ≈ 57 kg. TVI oraligʻi — tana vazni indeksi 18,5 dan 24,9 gacha boʻladigan vazn (JSST meʼyori). Formulalar mushak va tana tuzilishini hisobga olmaydi, shuning uchun bu hukm emas, moʻljal.',
+      faq: [
+        { q: 'Ideal vaznning qaysi formulasi eng aniq?', a: 'Hamma uchun aniq formula yoʻq: ular oʻrtacha odamlarda chiqarilgan va mushakni koʻrmaydi. Koʻpincha Devine formulasi ishlatiladi. Formulalar oraligʻi va TVI boʻyicha sogʻlom vaznga birga qarash ishonchliroq.' },
+        { q: '170 sm boʻyda ideal vazn qancha?', a: 'Devine boʻyicha: erkak uchun taxminan 66 kg, ayol uchun taxminan 61 kg. 170 sm boʻy uchun TVI boʻyicha sogʻlom oraliq — 53 dan 72 kg gacha.' },
+        { q: 'Vaznim idealdan yuqori boʻlsa nima qilish kerak?', a: 'Agar vazn TVI meʼyori ichida boʻlsa, hech narsani oʻzgartirish shart emas. Yuqori boʻlsa — kunlik kaloriya meʼyorini hisoblang va kichik kamomad saqlang: haftasiga 0,5–1 kg — xavfsiz surʼat.' },
+      ],
+    },
+    cta: { ru: 'Тренер Formada доведёт до вашего веса: посчитает калории по фото и напомнит о тренировке', uz: 'Formada murabbiyi sizni oʻz vazningizga yetkazadi: suratdan kaloriyani hisoblaydi va mashgʻulotni eslatadi' },
+  },
 ];
 
 export const calcBySlug = Object.fromEntries(CALCS.map((c) => [c.slug, c]));

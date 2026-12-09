@@ -22,7 +22,8 @@ const p1 = portions[0];
 const zone = lightName.uz[light(x.kcal)];
 const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
 const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
-const title = `${name}: kaloriyasi va OYU 100 g da | Formada`;
+// «pomidor kaloriyasi» — uzbekcha qidiruv shunday: nom + kaloriyasi, raqam sarlavhada
+const title = `${name} kaloriyasi: 100 g da ${Math.round(x.kcal)} kkal, oqsil, yogʻ, uglevod | Formada`;
 const description = `100 g da ${Math.round(x.kcal)} kkal, oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g.${p1 ? ` ${p1.uz} (${p1.g} g) — ${kcalPortion(x, p1.g)} kkal.` : ''} USDA maʼlumoti.`.slice(0, 200);
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/kaloriya/' }, { name: 'Mahsulotlar', url: '/uz/kaloriya/produkty/' }, { name }];
 const faq = [
@@ -39,7 +40,7 @@ const ld = [
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <span class="eyebrow">{groupUz[x.group] ?? x.group}{x.state && stateUz[x.state] ? ` · ${stateUz[x.state]}` : ''}</span>
-    <h1>{name}: kaloriyasi va OYU</h1>
+    <h1>{name} kaloriyasi va OYU</h1>
   </section>
 
   <section class="fd">

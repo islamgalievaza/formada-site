@@ -1,0 +1,222 @@
+---
+// Страница «Сколько калорий сжигает <активность>»: ответ сверху, таблица по весу, мини-калькулятор, FAQ, похожие активности, блюда.
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import { t, href, fmt, date, LANGS, type Lang } from '../../../../i18n';
+import { crumbsLd } from '../../../../crumbs';
+import { dishes, kcalFor } from '../../../../data';
+import { ACTIVITIES, ACT_CHECKED, COMPENDIUM_CITE, burn, mainMet, compendiumUrl, CAT, type Activity } from '../../../../data/activities';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => ACTIVITIES.map((a) => ({ params: { lang, slug: a.slug }, props: { a } })));
+}
+const lang = Astro.params.lang as Lang;
+const { a } = Astro.props as { a: Activity };
+const ru = lang === 'ru';
+const s = t[lang];
+const x = a[lang];
+const v0 = a.variants[a.main];
+const met = v0.met;
+const k30 = burn(met, 70, 30), k60 = burn(met, 70, 60);
+const n1 = (n: number) => String(n).replace('.', ',');
+const WEIGHTS = [50, 60, 70, 80, 90, 100];
+const vName = (v: (typeof a.variants)[number]) => (ru ? v.ru : v.uz);
+const low = (str: string) => str[0].toLowerCase() + str.slice(1);
+// сколько минут этой активности «стоит» обычная порция блюда (вес 70 кг, основной вариант)
+const DISH = ['plov', 'samsa', 'lagman', 'shashlyk', 'non'];
+const perMin = (met * 70) / 60;
+const dishRows = DISH.map((sl) => dishes.find((d) => d.slug === sl)).filter(Boolean).map((d) => {
+  const v = d!.variants[0]; const p = v.portions[0]; const k = kcalFor(v, p.g);
+  const m = k / perMin;
+  return { d: d!, p, k, min: m >= 60 ? Math.round(m / 5) * 5 : Math.max(1, Math.round(m)) };
+});
+const hm = (m: number) => (m < 60 ? `${m} ${ru ? 'мин' : 'daq'}` : `${Math.floor(m / 60)} ${ru ? 'ч' : 'soat'}${m % 60 ? ` ${m % 60} ${ru ? 'мин' : 'daq'}` : ''}`);
+const plov = dishRows.find((r) => r.d.slug === 'plov');
+// похожие: та же группа, потом самые популярные; таблица для сравнения при 70 кг
+const POP = ['hodba', 'beg', 'plavanie', 'velosiped', 'skakalka', 'silovaya-trenirovka'];
+const related = [...ACTIVITIES.filter((o) => o.cat === a.cat && o.slug !== a.slug), ...POP.map((sl) => ACTIVITIES.find((o) => o.slug === sl)!).filter((o) => o.cat !== a.cat && o.slug !== a.slug)].slice(0, 8);
+const fat = Math.round((7700 / (met * 70)) * 10) / 10; // часов на ~1 кг жира (≈7700 ккал) — ориентир
+
+const howMuch = a.ru.gen.startsWith('на ') ? `Сколько нужно заниматься ${a.ru.gen}` : `Сколько ${a.ru.gen} нужно`;
+const copy = ru
+  ? {
+      title: `Сколько калорий ${x.burns} за 30 минут и час — таблица по весу — Formada`,
+      desc: `${x.name}: при весе 70 кг — около ${k30} ккал за 30 минут и ${fmt(lang, k60)} ккал за час. Таблица для веса 50–100 кг${a.variants.length > 1 ? ' и разной интенсивности' : ''}, расчёт по MET (Compendium 2024).`,
+      h1: `Сколько калорий ${x.burns}`,
+      answer: `Человек весом 70 кг за 30 минут ${x.gen} тратит около <b>${k30} ккал</b>, за час — около <b>${fmt(lang, k60)} ккал</b> (${low(v0.ru)}). Чем больше вес и выше темп, тем больше расход — точные цифры для своего веса смотрите в таблице.`,
+      tWeight: `${x.name}: расход по весу`, tWeightSub: `${v0.ru}, MET ${n1(met)}`, weight: 'Вес', min30: '30 минут', min60: '1 час',
+      tVar: 'Расход при разной интенсивности (вес 70 кг)', variant: 'Вариант', code: 'Код Compendium',
+      calcH: 'Посчитать для себя', calcW: 'Вес, кг', calcM: 'Время, мин', calcV: 'Интенсивность', calcOut: 'Сожжёте примерно',
+      howH: 'Как мы считаем',
+      how: `Расход калорий = MET × вес в килограммах × время в часах. MET показывает, во сколько раз занятие тратит больше энергии, чем спокойный отдых сидя: у варианта «${low(v0.ru)}» он равен ${n1(met)}. Пример для 70 кг и 30 минут: ${n1(met)} × 70 × 0,5 = ${n1(Math.round(met * 35 * 10) / 10)} ккал, округляем до ${k30}. Значения MET взяты из Compendium of Physical Activities 2024 — это справочник учёных, по которому считают расход калорий фитнес-браслеты и научные исследования.`,
+      dep: `Цифры — ориентир для здорового взрослого. Реальный расход может отличаться на 10–20%: он зависит от возраста, доли мышц, тренированности и пауз. Отдых между подходами и остановки в таблицу не входят — считайте только время, когда вы действительно двигаетесь.`,
+      dishH: `${howMuch}, чтобы сжечь блюдо`,
+      dishSub: 'Вес 70 кг, обычная порция',
+      relH: 'Сравните с другими занятиями', relSub: 'Вес 70 кг, ккал',
+      faqH: 'Частые вопросы',
+      faq: [
+        { q: `Сколько калорий ${x.burns} за 30 минут?`, a: `При весе 60 кг — около ${burn(met, 60, 30)} ккал, 70 кг — около ${k30} ккал, 80 кг — около ${burn(met, 80, 30)} ккал (${low(v0.ru)}).` },
+        { q: `Сколько калорий ${x.burns} за час?`, a: `При весе 60 кг — около ${fmt(lang, burn(met, 60, 60))} ккал, 70 кг — около ${fmt(lang, k60)} ккал, 80 кг — около ${fmt(lang, burn(met, 80, 60))} ккал. ${a.variants.length > 1 ? `В зависимости от интенсивности при 70 кг — от ${fmt(lang, burn(Math.min(...a.variants.map((v) => v.met)), 70, 60))} до ${fmt(lang, burn(Math.max(...a.variants.map((v) => v.met)), 70, 60))} ккал.` : ''}` },
+        ...(plov ? [{ q: `${howMuch}, чтобы сжечь тарелку плова?`, a: `Тарелка домашнего плова (${plov.p.g} г) — около ${plov.k} ккал. Человеку весом 70 кг понадобится примерно ${hm(plov.min)} (${low(v0.ru)}).` }] : []),
+        { q: `Можно ли похудеть с помощью этого занятия?`, a: `Само по себе — медленно: чтобы потратить около 7700 ккал (примерно столько энергии в 1 кг жира), человеку весом 70 кг нужно около ${n1(fat)} ч такой нагрузки. Худеют за счёт дефицита калорий в питании, а движение помогает его увеличить и сохранить мышцы.` },
+      ],
+      src: 'Источник MET', checked: 'Проверено', calc: 'Дневная норма калорий', all: 'Все занятия',
+      formula: 'ккал = MET × вес × часы',
+    }
+  : {
+      title: `${x.name} necha kaloriya yoqadi: 30 daqiqa va 1 soatda — Formada`,
+      desc: `${x.name} kaloriya sarfi: 70 kg vaznda 30 daqiqada taxminan ${k30} kkal, 1 soatda ${fmt(lang, k60)} kkal. 50–100 kg vazn${a.variants.length > 1 ? ' va turli jadallik' : ''} uchun jadval, MET (Compendium 2024) boʻyicha.`,
+      h1: `${x.name} necha kaloriya yoqadi`,
+      answer: `70 kg vaznli odam 30 daqiqada taxminan <b>${k30} kkal</b>, 1 soatda taxminan <b>${fmt(lang, k60)} kkal</b> sarflaydi (${low(v0.uz)}). Vazn qancha koʻp va sur’at qancha yuqori boʻlsa, sarf shuncha koʻp — oʻz vazningiz uchun aniq raqamlar jadvalda.`.replace('sur’at', 'surʼat'),
+      tWeight: `${x.name}: vazn boʻyicha sarf`, tWeightSub: `${v0.uz}, MET ${n1(met)}`, weight: 'Vazn', min30: '30 daqiqa', min60: '1 soat',
+      tVar: 'Turli jadallikda sarf (vazn 70 kg)', variant: 'Turi', code: 'Compendium kodi',
+      calcH: 'Oʻzingiz uchun hisoblang', calcW: 'Vazn, kg', calcM: 'Vaqt, daqiqa', calcV: 'Jadallik', calcOut: 'Taxminan yoqasiz',
+      howH: 'Qanday hisoblaymiz',
+      how: `Kaloriya sarfi = MET × kilogrammdagi vazn × soatdagi vaqt. MET mashgʻulot oʻtirib dam olishdan necha baravar koʻp energiya sarflashini koʻrsatadi: «${low(v0.uz)}» turida u ${n1(met)} ga teng. 70 kg va 30 daqiqa uchun misol: ${n1(met)} × 70 × 0,5 = ${n1(Math.round(met * 35 * 10) / 10)} kkal, ${k30} gacha yaxlitlaymiz. MET qiymatlari Compendium of Physical Activities 2024 dan olingan — bu olimlarning maʼlumotnomasi, fitnes-bilaguzuklar va ilmiy tadqiqotlar kaloriya sarfini shu boʻyicha hisoblaydi.`,
+      dep: `Raqamlar sogʻlom katta yoshli odam uchun moʻljal. Haqiqiy sarf 10–20% farq qilishi mumkin: u yosh, mushak ulushi, chiniqqanlik va tanaffuslarga bogʻliq. Yondashuvlar orasidagi dam va toʻxtashlar jadvalga kirmaydi — faqat haqiqatan harakatlanayotgan vaqtni hisoblang.`,
+      dishH: `Taomni yoqish uchun qancha ${x.low} kerak`,
+      dishSub: 'Vazn 70 kg, odatiy porsiya',
+      relH: 'Boshqa mashgʻulotlar bilan solishtiring', relSub: 'Vazn 70 kg, kkal',
+      faqH: 'Koʻp soʻraladigan savollar',
+      faq: [
+        { q: `${x.name} 30 daqiqada necha kaloriya yoqadi?`, a: `60 kg vaznda — taxminan ${burn(met, 60, 30)} kkal, 70 kg — taxminan ${k30} kkal, 80 kg — taxminan ${burn(met, 80, 30)} kkal (${low(v0.uz)}).` },
+        { q: `${x.name} 1 soatda necha kaloriya yoqadi?`, a: `60 kg vaznda — taxminan ${fmt(lang, burn(met, 60, 60))} kkal, 70 kg — taxminan ${fmt(lang, k60)} kkal, 80 kg — taxminan ${fmt(lang, burn(met, 80, 60))} kkal. ${a.variants.length > 1 ? `Jadallikka qarab 70 kg da — ${fmt(lang, burn(Math.min(...a.variants.map((v) => v.met)), 70, 60))} dan ${fmt(lang, burn(Math.max(...a.variants.map((v) => v.met)), 70, 60))} kkal gacha.` : ''}` },
+        ...(plov ? [{ q: `Bir likopcha oshni yoqish uchun qancha ${x.low} kerak?`, a: `Bir likopcha uy palovi (${plov.p.g} g) — taxminan ${plov.k} kkal. 70 kg vaznli odamga taxminan ${hm(plov.min)} kerak boʻladi (${low(v0.uz)}).` }] : []),
+        { q: `Shu mashgʻulot bilan ozsa boʻladimi?`, a: `Oʻzi bilan — sekin: taxminan 7700 kkal sarflash uchun (1 kg yogʻda taxminan shuncha energiya bor) 70 kg vaznli odamga shunday yukdan taxminan ${n1(fat)} soat kerak. Ovqatlanishdagi kaloriya kamomadi hisobiga ozishadi, harakat esa uni oshirishga va mushakni saqlashga yordam beradi.` },
+      ],
+      src: 'MET manbasi', checked: 'Tekshirilgan sana', calc: 'Kunlik kaloriya meʼyori', all: 'Barcha mashgʻulotlar',
+      formula: 'kkal = MET × vazn × soat',
+    };
+
+const hub = ru ? 'Расход калорий' : 'Kaloriya sarfi';
+const items = [
+  { name: s.crumbs.home, url: href(lang) },
+  { name: s.crumbs.kcal, url: href(lang, 'kaloriya') },
+  { name: hub, url: href(lang, 'kaloriya', 'rashod') },
+  { name: x.name },
+];
+const here = href(lang, 'kaloriya', 'rashod', a.slug);
+const faqLd = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: copy.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const calcData = JSON.stringify(a.variants.map((v) => v.met));
+---
+<Base lang={lang} title={copy.title} description={copy.desc} route={`kaloriya/rashod/${a.slug}`} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
+  <section>
+    <Crumbs items={items} />
+    <h1>{copy.h1}</h1>
+    <p class="answer" set:html={copy.answer} />
+  </section>
+
+  <section>
+    <h2>{copy.tWeight}</h2>
+    <p class="note">{copy.tWeightSub}</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>{copy.weight}</th><th class="n">{copy.min30}</th><th class="n">{copy.min60}</th></tr></thead>
+        <tbody>
+          {WEIGHTS.map((w) => <tr><td>{w} {ru ? 'кг' : 'kg'}</td><td class="n">{fmt(lang, burn(met, w, 30))} {s.kcal}</td><td class="n"><b>{fmt(lang, burn(met, w, 60))}</b> {s.kcal}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {a.variants.length > 1 && (
+    <section>
+      <h2>{copy.tVar}</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>{copy.variant}</th><th class="n">MET</th><th class="n">{copy.min30}</th><th class="n">{copy.min60}</th></tr></thead>
+          <tbody>
+            {a.variants.map((v) => <tr><td>{vName(v)}</td><td class="n">{n1(v.met)}</td><td class="n">{fmt(lang, burn(v.met, 70, 30))}</td><td class="n"><b>{fmt(lang, burn(v.met, 70, 60))}</b></td></tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <section>
+    <h2>{copy.calcH}</h2>
+    <form class="calc burn-calc" data-met={calcData}>
+      <label>{copy.calcW}<input name="w" type="number" inputmode="decimal" min="30" max="250" step="0.1" value="70" /></label>
+      <label>{copy.calcM}<input name="m" type="number" inputmode="numeric" min="1" max="600" value="30" /></label>
+      {a.variants.length > 1 && <label>{copy.calcV}<select name="v">{a.variants.map((v, i) => <option value={i} selected={i === a.main}>{vName(v)}</option>)}</select></label>}
+    </form>
+    <div class="res"><div class="card"><span class="s">{copy.calcOut}</span><span class="k" data-o="k">{k30} {s.kcal}</span><span class="s">{copy.formula}</span></div></div>
+  </section>
+  <script>
+    document.querySelectorAll<HTMLFormElement>('.burn-calc').forEach((f) => {
+      const M = JSON.parse(f.dataset.met!) as number[];
+      const out = f.parentElement!.querySelector<HTMLElement>('[data-o="k"]')!;
+      const unit = document.documentElement.lang === 'ru' ? 'ккал' : 'kkal';
+      const nf = new Intl.NumberFormat('ru-RU');
+      const num = (n: string) => +String((f.elements.namedItem(n) as HTMLInputElement | null)?.value ?? '').replace(',', '.');
+      const run = () => {
+        const sel = f.elements.namedItem('v') as HTMLSelectElement | null;
+        const met = M[sel ? +sel.value : 0];
+        const w = num('w'), m = num('m');
+        if (!(w > 0 && m > 0)) { out.textContent = '—'; return; }
+        out.textContent = `${nf.format(Math.round((met * w * m) / 60))} ${unit}`;
+      };
+      f.addEventListener('input', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
+    });
+  </script>
+
+  <section>
+    <h2>{x.name}: {ru ? 'что важно знать' : 'nimani bilish kerak'}</h2>
+    <p>{x.note}</p>
+    <h2>{copy.howH}</h2>
+    <p>{copy.how}</p>
+    <p>{copy.dep}</p>
+  </section>
+
+  <BotCta lang={lang} tag={`burn_${a.slug}`} text={s.cta.dish} />
+
+  <section>
+    <h2>{copy.dishH}</h2>
+    <p class="note">{copy.dishSub}</p>
+    <div class="tbl">
+      <table>
+        <tbody>
+          {dishRows.map((r) => <tr><td><a href={href(lang, 'kaloriya', r.d.slug)}>{r.d.name[lang]}</a><span class="note"> · {r.p[lang]}, {r.p.g} {s.g}</span></td><td class="n">{r.k} {s.kcal}</td><td class="n"><b>{hm(r.min)}</b></td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>{copy.relH}</h2>
+    <p class="note">{copy.relSub}</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>{CAT[a.cat][lang]}{ru ? ' и другое' : ' va boshqalar'}</th><th class="n">{copy.min30}</th><th class="n">{copy.min60}</th></tr></thead>
+        <tbody>
+          {related.map((o) => <tr><td><a href={href(lang, 'kaloriya', 'rashod', o.slug)}>{o[lang].name}</a></td><td class="n">{fmt(lang, burn(mainMet(o), 70, 30))}</td><td class="n">{fmt(lang, burn(mainMet(o), 70, 60))}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+    <ul class="chips rel-links">
+      <li><a href={href(lang, 'kaloriya', 'rashod')}>{copy.all}</a></li>
+      <li><a href={href(lang, 'kalkulyator', 'kalorii')}>{copy.calc}</a></li>
+      <li><a href={href(lang, 'kaloriya')}>{s.crumbs.kcal}</a></li>
+      {(a.cat === 'cardio' || a.cat === 'gym') && <li><a href={href(lang, 'uprazhneniya', a.cat === 'cardio' ? 'kardio' : '')}>{ru ? (a.cat === 'cardio' ? 'Кардио-упражнения' : 'Упражнения') : (a.cat === 'cardio' ? 'Kardio mashqlar' : 'Mashqlar')}</a></li>}
+    </ul>
+  </section>
+
+  <section class="faq">
+    <h2>{copy.faqH}</h2>
+    {copy.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <p class="note">{copy.src}: <a href={compendiumUrl(a)} rel="noopener">2024 Adult Compendium of Physical Activities</a> ({COMPENDIUM_CITE.replace(' и др.', ru ? ' и др.' : ' va boshq.')}), {ru ? 'коды' : 'kodlar'} {a.variants.map((v) => v.code).join(', ')}. {copy.checked} {date(lang, ACT_CHECKED)}.</p>
+</Base>
+
+<style>
+  .faq details{border-bottom:1px solid var(--line);padding:12px 0}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq p{margin:8px 0 0}
+  .rel-links{margin-top:12px}
+  .burn-calc{margin-bottom:12px}
+</style>

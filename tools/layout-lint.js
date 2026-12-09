@@ -4,7 +4,7 @@
 // Запуск: (() => { ...этот файл... ; return layoutLint(); })()
 function layoutLint() {
   const out = [];
-  const vis = (el) => { const r = el.getBoundingClientRect(); const s = getComputedStyle(el); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && !el.closest('[hidden]'); };
+  const vis = (el) => { const r = el.getBoundingClientRect(); const s = getComputedStyle(el); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && !el.closest('[hidden]') && !el.closest('details:not([open]) > :not(summary)'); }; // свёрнутый ответ FAQ не виден
   const name = (el) => el.tagName.toLowerCase() + (el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\s+/).slice(0, 2).join('.') : '') + (el.textContent ? ` «${el.textContent.trim().slice(0, 30)}»` : '');
   const all = [...document.querySelectorAll('body *')].filter(vis);
   // 1. обрезка: блок с прокруткой/обрезкой, у которого содержимое выше или шире, чем он сам (кроме намеренной прокрутки вбок)

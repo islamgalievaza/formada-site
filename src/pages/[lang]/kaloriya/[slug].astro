@@ -8,6 +8,7 @@ import { t, href, fmt, date, CHECKED, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { dishes, kcalFor, type Dish } from '../../../data';
 import dishPhotos from '../../../data/dish-photos.json';
+import { actBySlug, burn } from '../../../data/activities';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => dishes.map((dish) => ({ params: { lang, slug: dish.slug }, props: { dish } })));
@@ -20,6 +21,16 @@ const p0 = v0.portions[0];
 const k0 = kcalFor(v0, p0.g);
 const name = dish.name[lang];
 const nameLow = lang === 'ru' ? dish.gen : name;
+// Узбекский запрос: «osh kaloriyasi», «somsada necha kaloriya» — второе народное название в заголовок, если оно другое слово
+const norm = (w: string) => w.toLowerCase().replace(/[ʻʼ'’`\s-]/g, '');
+const uzAlias = dish.aliases.uz.find((w) => norm(w) !== norm(dish.name.uz));
+const uzHead = uzAlias ? `${uzAlias[0].toUpperCase() + uzAlias.slice(1)} (${dish.name.uz.toLowerCase()})` : dish.name.uz;
+// Сколько двигаться, чтобы потратить порцию (вес 70 кг)
+const burnActs = ['hodba', 'beg', 'velosiped', 'plavanie'].map((sl) => actBySlug[sl]).filter(Boolean).map((a) => {
+  const m = k0 / (a.variants[a.main].met * 70 / 60);
+  return { a, min: m >= 60 ? Math.round(m / 5) * 5 : Math.max(1, Math.round(m)) };
+});
+const hm = (m: number) => (m < 60 ? `${m} ${lang === 'ru' ? 'мин' : 'daqiqa'}` : `${Math.floor(m / 60)} ${lang === 'ru' ? 'ч' : 'soat'}${m % 60 ? ` ${m % 60} ${lang === 'ru' ? 'мин' : 'daqiqa'}` : ''}`);
 
 const copy = lang === 'ru'
   ? {
@@ -34,9 +45,9 @@ const copy = lang === 'ru'
       macros: 'Белки, жиры и углеводы',
     }
   : {
-      title: `${name} kaloriyasi: bir porsiya va 100 g da qancha kaloriya — Formada`,
+      title: `${uzHead} kaloriyasi: ${name.toLowerCase()}da necha kaloriya bor — porsiya va 100 g — Formada`,
       desc: `100 g ${name.toLowerCase()}da taxminan ${v0.kcal} kkal, ${p0.g} g porsiyada taxminan ${k0} kkal. Oqsil, yogʻ, uglevod va tayyorlash turlari.`,
-      h1: `${name} kaloriyasi`,
+      h1: `${uzHead} kaloriyasi`,
       answer: `100 g ${name.toLowerCase()}da taxminan <b>${v0.kcal} kkal</b> bor. ${p0.uz[0].toUpperCase() + p0.uz.slice(1)}, ${p0.g} g — taxminan <b>${fmt(lang, k0)} kkal</b>.`,
       q1: `Bir porsiya ${name.toLowerCase()}da qancha kaloriya bor?`,
       a1: dish.variants.map((v) => v.portions.map((p) => `${v.label.uz.toLowerCase()}, ${p.uz} (${p.g} g) — taxminan ${kcalFor(v, p.g)} kkal`).join('; ')).join('; ') + '.',
@@ -149,6 +160,15 @@ const related = dishes.filter((d) => d.slug !== dish.slug).slice(0, 6);
       draw();
     }
   </script>
+
+  <section>
+    <h2>{lang === 'ru' ? `Сколько двигаться, чтобы потратить порцию ${nameLow}` : `Bir porsiya ${name.toLowerCase()}ni yoqish uchun qancha harakat kerak`}</h2>
+    <p class="note">{lang === 'ru' ? `${p0.ru[0].toUpperCase() + p0.ru.slice(1)}, ${p0.g} г — около ${fmt(lang, k0)} ккал. Вес человека 70 кг.` : `${p0.uz[0].toUpperCase() + p0.uz.slice(1)}, ${p0.g} g — taxminan ${fmt(lang, k0)} kkal. Odam vazni 70 kg.`}</p>
+    <ul class="chips burn-chips">
+      {burnActs.map((b) => <li><a href={href(lang, 'kaloriya', 'rashod', b.a.slug)}>{b.a[lang].name}</a> — <b>{hm(b.min)}</b></li>)}
+      <li><a href={href(lang, 'kaloriya', 'rashod')}>{lang === 'ru' ? 'Расход калорий на другие занятия' : 'Boshqa mashgʻulotlarda kaloriya sarfi'}</a></li>
+    </ul>
+  </section>
 
   <BotCta lang={lang} tag={`dish_${dish.slug}`} text={s.cta.dish} />
 

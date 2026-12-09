@@ -3,14 +3,18 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import rehypeMidCta from './src/plugins/rehype-mid-cta.mjs';
 
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`./src/data/${f}`, import.meta.url), 'utf8'));
 const gyms = read('gyms.json').filter((g) => !g.demo);
 const districts = read('districts.json');
 export const MIN_GYMS = 3; // страница района индексируется, только если в ней 3+ зала
+// Те же правила, что на странице района (zallar/[district].astro): проверенные залы + места из OSM этого района
+const DISTRICT_CATS = ['gym', 'pool', 'martial', 'yoga', 'dance', 'tennis', 'football', 'kids', 'other_sport'];
+const placesAll = read('places.json');
 const liveDistricts = new Set(
-  districts.filter((d) => gyms.filter((g) => g.district === d.slug).length >= MIN_GYMS).map((d) => d.slug)
+  districts.filter((d) => gyms.filter((g) => g.district === d.slug).length + placesAll.filter((p) => p.city === 'tashkent' && p.district === d.slug && DISTRICT_CATS.includes(p.category)).length >= MIN_GYMS).map((d) => d.slug)
 );
 
 // Опубликованные статьи: язык → рубрика → число. Пустые разделы не идут в sitemap.
@@ -48,6 +52,27 @@ for (const l of ['ru', 'uz']) {
   }
 }
 const newest = Object.values(artMod).sort().pop() || new Date().toISOString();
+// <lastmod> для страниц из данных (калории, калькуляторы, упражнения, спорт): дата последнего коммита их исходников.
+// Нет git или файл ещё не закоммичен — дата сборки (новая страница и правда свежая).
+const gitDate = (...paths) => {
+  try {
+    const out = execFileSync('git', ['log', '-1', '--format=%cI', '--', ...paths], { cwd: fileURLToPath(new URL('.', import.meta.url)), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    return out ? new Date(out).toISOString() : new Date().toISOString();
+  } catch { return undefined; }
+};
+const DATA_MOD = [
+  [/\/kaloriya\/rashod\//, gitDate('src/data/activities.ts', 'src/pages/[lang]/kaloriya/rashod')],
+  [/\/kaloriya\/kafe\//, gitDate('src/data/cafes.json', 'src/data/cafes-uz.json', 'src/pages/ru/kaloriya/kafe', 'src/pages/uz/kaloriya/kafe')],
+  [/\/kaloriya\/produkt/, gitDate('src/data/foods.json', 'src/pages/ru/kaloriya/produkt', 'src/pages/uz/kaloriya/produkt', 'src/pages/ru/kaloriya/produkty', 'src/pages/uz/kaloriya/produkty')],
+  [/\/kaloriya\//, gitDate('src/data/dishes.json', 'src/pages/[lang]/kaloriya/[slug].astro', 'src/pages/[lang]/kaloriya/index.astro')],
+  [/\/kalkulyator\//, gitDate('src/calcs.ts', 'src/pages/[lang]/kalkulyator')],
+  [/\/(uprazhnenie|uprazhneniya)\//, gitDate('src/data/exercises', 'src/exercises.ts', 'src/pages/[lang]/uprazhnenie', 'src/pages/[lang]/uprazhneniya')],
+  [/\/(sport|mesto)\//, gitDate('src/data/places.json', 'src/pages/ru/sport', 'src/pages/uz/sport', 'src/pages/ru/mesto', 'src/pages/uz/mesto')],
+  [/\/(zal|zallar)\//, gitDate('src/data/gyms.json', 'src/data/places.json', 'src/pages/[lang]/zal', 'src/pages/[lang]/zallar')],
+  [/\/lyudi\//, gitDate('src/pages/ru/lyudi', 'src/pages/uz/lyudi', 'src/data/people-uz.json')],
+  [/\/afisha\/[^/]+\/$/, gitDate('src/data/events.json', 'src/data/events-uz.json')],
+];
+const PAGES_MOD = gitDate('src/pages', 'src/layouts');
 // Разделы, которые меняются с каждой новой статьёй
 const FRESH = /^\/(ru|uz)\/(zhurnal\/|rubrika\/[^/]+\/|afisha\/)?$/;
 const pubCount = (l) => Object.values(pub[l]).reduce((a, b) => a + b, 0);
@@ -96,6 +121,7 @@ export default defineConfig({
         const p = new URL(i.url).pathname;
         if (artMod[p]) i.lastmod = artMod[p];
         else if (FRESH.test(p)) i.lastmod = newest;
+        else { const m = DATA_MOD.find(([re]) => re.test(p)); const d = m ? m[1] : PAGES_MOD; if (d) i.lastmod = d; }
         return i;
       },
       filter: (page) => {
@@ -110,7 +136,7 @@ export default defineConfig({
         if (sc) return (cityCat[sc[1] + '|' + sc[2]] || 0) >= 2;
         const sci = p.match(/^\/(?:ru|uz)\/sport\/([^/]+)\/$/);
         if (sci) return (cityCount[sci[1]] || 0) >= 3;
-        const ev = p.match(/^\/ru\/afisha\/([^/]+)\/$/);
+        const ev = p.match(/^\/(?:ru|uz)\/afisha\/([^/]+)\/$/);
         if (ev) return !pastEvents.has(ev[1]);
         const j = p.match(/^\/(ru|uz)\/zhurnal\/$/);
         if (j) return pubCount(j[1]) > 0;
