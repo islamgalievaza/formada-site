@@ -19,7 +19,7 @@ sources:
     url: https://upl.uz/sport/68916-news.html
   - title: "Vikipediya: 2026-yil shaxmat boʻyicha jahon chempionligi oʻyini"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2026
-draft: true
+draft: false
 ---
 
 Sarlavhadagi summa bashorat emas, oddiy hisob. Oʻyin qoidalariga koʻra, har bir shaxmatchi yutgan har bir klassik partiyasi uchun 200 000 dollar oladi. Javohir Sindarovning bunday gʻalabalari uchta, yaʼni bu maʼlumotga koʻra u 600 000 dollarni allaqachon ishlab boʻldi.

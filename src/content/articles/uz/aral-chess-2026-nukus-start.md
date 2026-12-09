@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DguHeP_Ci0f/
   - title: "Turnirning rasmiy sayti"
     url: https://www.aralchess.uz
-draft: true
+draft: false
 ---
 
 Aral Chess 2026 xalqaro shaxmat turniri 9–14-dekabr kunlari Nukusda (Qoraqalpogʻiston) oʻtadi. Buni Oʻzbekiston shaxmat federatsiyasi Instagramda xabar qildi. Tashkilotchilar — Qoraqalpogʻiston Respublikasi Joqargʻi Kengesi va federatsiya. Ochilish marosimi 10-dekabr kuni soat 8:30 da.
