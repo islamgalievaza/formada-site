@@ -21,7 +21,7 @@ sources:
     url: https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html
   - title: "USDA FoodData Central — пищевая ценность продуктов"
     url: https://fdc.nal.usda.gov/
-draft: true
+draft: false
 ---
 
 «Как похудеть на 5 кг» — один из самых частых запросов про вес. Хорошая новость: 5 кг — достижимая цель без голодовок и «чудо-чаёв». Плохая: за неделю это не получится, и если обещают — это в основном вода, которая вернётся.

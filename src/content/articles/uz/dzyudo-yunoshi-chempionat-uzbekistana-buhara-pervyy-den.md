@@ -13,7 +13,7 @@ date: 2026-12-09
 sources:
   - title: "Oʻzbekiston dzyudo federatsiyasi (Instagram): chempionat birinchi kuni natijalari"
     url: https://www.instagram.com/p/Dgt4pwYDTjc/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston dzyudo federatsiyasi matbuot xizmati Instagramda maʼlum qilishicha, Buxoro tumanidagi sport maktabi manejida oʻsmirlar oʻrtasida mamlakat chempionati boshlandi. Qoraqalpogʻiston, barcha viloyatlar va Toshkent shahridan 2010–2011-yillarda, maxsus ruxsatnoma bilan esa 2012-yilda tugʻilgan oʻsmirlar kurashmoqda.

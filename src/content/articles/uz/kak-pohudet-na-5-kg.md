@@ -21,7 +21,7 @@ sources:
     url: https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html
   - title: "USDA FoodData Central — mahsulotlarning oziqaviy qiymati"
     url: https://fdc.nal.usda.gov/
-draft: true
+draft: false
 ---
 
 «5 kg qanday ozish mumkin» — vazn haqidagi eng koʻp qidiriladigan savollardan biri. Yaxshi xabar: 5 kg — och qolmasdan va «moʻjizaviy choy»larsiz erishiladigan maqsad. Yomon xabar: bir haftada bu boʻlmaydi, va agar va'da berishsa, bu asosan suv, u qaytib keladi.
