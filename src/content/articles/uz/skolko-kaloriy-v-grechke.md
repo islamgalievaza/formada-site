@@ -16,7 +16,7 @@ sources:
     url: https://fdc.nal.usda.gov/
   - title: "Formada: mahsulotlar kaloriyasi jadvali (USDA maʼlumotlari asosida)"
     url: https://formada.uz/uz/kaloriya/
-draft: true
+draft: false
 ---
 
 «Grechkada necha kaloriya bor?» — ozishni xohlaydiganlar va shunchaki ovqatlanishini kuzatadiganlar eng koʻp beradigan savollardan biri. Va eng koʻp xato ham shu yerda: qadoqda 346 kkal yozilgan, likopchada esa har 100 g da 100 kkaldan kam. Nega bunday ekanini va adashmaslikni tushuntiramiz.

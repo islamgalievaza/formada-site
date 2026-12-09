@@ -14,7 +14,7 @@ date: 2026-12-09
 sources:
   - title: "Stadion.uz: amerikalik mutaxassis Sindarovning gʻalabasini «Terminator»ga qiyosladi"
     url: https://stadion.uz/n/593366/t
-draft: true
+draft: false
 ---
 
 Amerikalik xalqaro master va mashhur shaxmat blogeri Levi Rozman (GothamChess) jahon chempionligi uchun bahsning 12-partiyasida Javohir Sindarovning oʻyinini yuqori baholadi. Bu haqda Stadion.uz xabar bermoqda.
