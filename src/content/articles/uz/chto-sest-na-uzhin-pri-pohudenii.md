@@ -29,7 +29,7 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
   - title: "JSST: semizlik va ortiqcha vazn (axborot varaqasi)"
     url: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
-draft: true
+draft: false
 ---
 
 «Ozish uchun kechki ovqatga nima yeyish kerak» — ovqatlanish haqidagi eng koʻp qidiriladigan savollardan biri. Javob koʻrinadiganidan qisqaroq: kechki ovqat toʻyimli, ammo kaloriyasi kam boʻlishi kerak. Buning uchun uch narsa kerak: hajm (shoʻrva, sabzavot), yetarli oqsil va ortiqcha yogʻning kamligi.
@@ -98,9 +98,9 @@ Bu parhez emas, shablon. Oqsilni (tovuq ↔ kurka ↔ tunets) va sabzavotni (bod
 ## Kechki ovqatda besh doimiy xato
 
 1. **Kechki ovqatni butunlay tashlab yuborish.** Tunga kelib kuchli ochlik paydo boʻladi va choyli non bilan «uzilish» tejalgan hamma narsani osongina yeb qoʻyadi.
-2. **«Foydali»ni bepul deb hisoblash.** Yongʻoq, quritilgan meva, asal va avokado foydali, ammo kaloriyali: bir hovuch yongʻoq (30 g) — deyarli 200 kkal. Batafsil — «[Yongʻoq kaloriyasi: bir hovuchda qancha](/uz/zhurnal/kaloriynost-orehov-gorst/)» maqolasida.
+2. **«Foydali»ni bepul deb hisoblash.** Yongʻoq, quritilgan meva, asal va avokado foydali, ammo kaloriyali: bir hovuch yongʻoq (30 g) — deyarli 200 kkal. Batafsil — «[Yongʻoq kaloriyasi: bir hovuchda qancha](/ru/zhurnal/kaloriynost-orehov-gorst/)» maqolasida.
 3. **Yogʻni unutish.** Tayyor taomlarda yogʻ koʻpincha koʻrinadiganidan koʻp: qovurilgan sabzavot va yogʻli «uy» salati jadvallarda yoʻq 100–200 kkal qoʻshadi.
-4. **Kaloriyani ichish.** Shirin choy, kompot va sharbat toʻyintirmaydi, ammo yuzlab kilokaloriya qoʻshadi. Ichimliklarda aynan nima borligi — [jadvalimizda](/uz/zhurnal/kaloriynost-napitkov-pivo-vino-kola/).
+4. **Kaloriyani ichish.** Shirin choy, kompot va sharbat toʻyintirmaydi, ammo yuzlab kilokaloriya qoʻshadi. Ichimliklarda aynan nima borligi — [jadvalimizda](/ru/zhurnal/kaloriynost-napitkov-pivo-vino-kola/).
 5. **Porsiyani hisobga olmay yeyish.** 400 g mastava likopchasi — 320 kkal, 700 g da esa — 560. Bir marta likopchangizni tortib, hajmini eslab qoling.
 
 ## Kechki ovqatga 15 daqiqada nimalar tayyor boʻlishi uchun uyda nima saqlash kerak

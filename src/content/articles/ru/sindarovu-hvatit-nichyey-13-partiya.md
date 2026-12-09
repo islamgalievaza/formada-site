@@ -25,7 +25,7 @@ sources:
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
   - title: "Википедия: матч за звание чемпиона мира по шахматам 2026"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2026
-draft: true
+draft: false
 ---
 
 Завтра, 10 декабря, в 19:00 по Ташкенту — 13-я партия матча за шахматную корону. Синдаров ведёт **7 : 5**, для победы нужно 7,5 очка. Мы считаем: ему не нужно ничего доказывать. Спокойная ничья в четверг — это не трусость, а самый короткий путь к титулу.

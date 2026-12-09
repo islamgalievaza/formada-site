@@ -25,7 +25,7 @@ sources:
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
   - title: "Vikipediya: 2026-yilgi shaxmat boʻyicha jahon chempionligi uchun bahs"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2026
-draft: true
+draft: false
 ---
 
 Ertaga, 10-dekabr, Toshkent vaqti bilan 19:00 da — shaxmat tojiga bahsning 13-partiyasi. Sindarov **7 : 5** hisobida oldinda, gʻalaba uchun 7,5 ochko kerak. Biz shunday deb hisoblaymiz: unga hech narsani isbotlash shart emas. Payshanba kuni xotirjam durang — qoʻrqoqlik emas, unvonga eng qisqa yoʻl.

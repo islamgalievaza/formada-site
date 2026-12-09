@@ -29,7 +29,7 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
   - title: "ВОЗ: ожирение и избыточный вес (информационный бюллетень)"
     url: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
-draft: true
+draft: false
 ---
 
 «Что съесть на ужин при похудении» — один из самых частых запросов про питание. Ответ короче, чем кажется: ужин должен быть сытным, но не калорийным. Для этого нужны три вещи: много объёма (суп, овощи), достаточно белка и мало лишнего масла.

@@ -24,7 +24,7 @@ sources:
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
   - title: "Википедия: матч за звание чемпиона мира по шахматам 2026"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2026
-draft: true
+draft: false
 ---
 
 Жавохир Синдаров выиграл 12-ю партию матча за звание чемпиона мира и ведёт у Гукеша **7 : 5**. Победа в матче — за тем, кто первым наберёт 7,5 очка, поэтому Синдарову осталось добыть **половину очка** в двух оставшихся партиях.

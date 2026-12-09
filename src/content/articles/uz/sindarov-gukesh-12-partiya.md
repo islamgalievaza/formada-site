@@ -24,7 +24,7 @@ sources:
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
   - title: "Vikipediya: 2026-yilgi shaxmat boʻyicha jahon chempionligi uchun bahs"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2026
-draft: true
+draft: false
 ---
 
 Javohir Sindarov jahon shaxmat chempionligi uchun bahsning 12-partiyasida gʻalaba qozonib, Gukeshdan **7 : 5** hisobida oldinda. Bahsda 7,5 ochko birinchi toʻplagan yutadi, shuning uchun Sindarovga qolgan ikki partiyada **yarim ochko** yetarli.
@@ -53,7 +53,7 @@ Hisob 7 : 5. Ikki partiya qoldi, Gukesh bahsni tay-brekka* faqat ketma-ket ikkit
 
 <i>* TAY-BREK — 14 ta asosiy partiyadan keyin hisob teng boʻlsa, oʻynaladigan qoʻshimcha tezkor partiyalar.</i>
 
-Bahs haqida batafsil, jadval va birga tomosha qilish joylari — [asosiy maqolada](/uz/zhurnal/sindarov-gukesh-match/). Variantlarni oldindan hisoblagan edik: «[Gukesh bahsni faqat 27 variantdan 4 tasida yutishi mumkin](/uz/zhurnal/sindarov-gukesh-tri-partii-raschet/)».
+Bahs haqida batafsil, jadval va birga tomosha qilish joylari — [asosiy maqolada](/ru/zhurnal/sindarov-gukesh-match/). Variantlarni oldindan hisoblagan edik: «[Gukesh bahsni faqat 27 variantdan 4 tasida yutishi mumkin](/uz/zhurnal/sindarov-gukesh-tri-partii-raschet/)».
 
 ## Bu nimani anglatadi
 

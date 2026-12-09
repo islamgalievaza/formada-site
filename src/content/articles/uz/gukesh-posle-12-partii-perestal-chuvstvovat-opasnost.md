@@ -14,7 +14,7 @@ date: 2026-12-09
 sources:
   - title: "Kun.uz: Gukesh: «Hali hammasi tugamadi»"
     url: https://kun.uz/ru/news/2026/12/09/gukesh-eshche-ne-vse-koncheno-63995
-draft: true
+draft: false
 ---
 
 Shaxmat boʻyicha jahon chempionligi uchun bahsning 12-partiyasidan keyin Gukesh oʻz xatosini ochiq tan oldi. Bu haqda Kun.uz matbuot anjumaniga tayanib yozgan. Hisob — **7 : 5**, Sindarov oldinda.
