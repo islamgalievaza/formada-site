@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/Dguh3YVghs8/
   - title: "Professional futbol ligasi (Instagram): «Bunyodkor» Superligadagi oʻrnini saqlab qoldi"
     url: https://www.instagram.com/p/Dguh9ffAcpL/
-draft: true
+draft: false
 ---
 
 «Bunyodkor» ikkinchi oʻtish oʻyinida* «Surxon»ni 2:0 hisobida yutib, Superligadagi oʻrnini saqlab qoldi. Bu haqda Professional futbol ligasi Instagramda xabar berdi. Uchrashuv 9-dekabr kuni soat 15:00 da boshlangan.
