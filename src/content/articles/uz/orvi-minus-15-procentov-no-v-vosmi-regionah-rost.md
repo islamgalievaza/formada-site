@@ -19,7 +19,7 @@ sources:
     url: https://t.me/ssvuz/23751
   - title: "Daryo: Oʻzbekistonda gripp va ORVI boʻyicha epidemiologik vaziyat barqaror, 26.11.2026"
     url: https://daryo.uz/2026/11/26/ozbekistonda-gripp-va-orvi-boyicha-epidemiologik-vaziyat-barqaror-ekani-malum-qilindi/
-draft: true
+draft: false
 ---
 
 Shamollash mavsumida adashib qolish oson: bir yangilik «kasallanish kamaymoqda» deydi, boshqasi «hududlarda oshmoqda». Ikkalasi ham toʻgʻri. Bu qanday uygʻunlashishini tahlil qilamiz.

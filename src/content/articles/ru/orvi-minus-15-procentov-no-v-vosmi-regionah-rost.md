@@ -19,7 +19,7 @@ sources:
     url: https://t.me/ssvuz/23751
   - title: "Daryo: эпидемиологическая ситуация по гриппу и ОРВИ в Узбекистане стабильна, 26.11.2026"
     url: https://daryo.uz/2026/11/26/ozbekistonda-gripp-va-orvi-boyicha-epidemiologik-vaziyat-barqaror-ekani-malum-qilindi/
-draft: true
+draft: false
 ---
 
 В сезон простуд легко запутаться: одни новости говорят «заболеваемость падает», другие — «растёт в регионах». Обе правы. Разбираем, как это сочетается.
