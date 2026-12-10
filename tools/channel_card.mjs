@@ -40,6 +40,8 @@ if (rest.includes('--reel')) {
   type = 'news'; d = { photo: pic, kicker, title: sub || '', credit, focus };
 }
 if (type === 'reelCover' && !pic) { console.error('обложке Reels нужно фото'); process.exit(1); }
+// 10.12 (Азамат): пост без фото не выходит — карточка «текст на зелёном» только с явным --no-photo-ok (табло счёта можно без фото)
+if (type === 'news' && !pic && !rest.includes('--no-photo-ok')) { console.error('нет фото: найди фото (Commons, og:image источника, кадр официального видео) — см. cloud/tasks/00 Общее, раздел Telegram'); process.exit(2); }
 fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
 await render(type, d, path.resolve(out));
 console.log('ok', out, type);
