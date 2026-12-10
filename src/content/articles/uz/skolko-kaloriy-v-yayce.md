@@ -16,7 +16,7 @@ sources:
     url: https://fdc.nal.usda.gov/
   - title: "Formada: mahsulotlar kaloriyasi jadvali (USDA maʼlumotlari asosida)"
     url: https://formada.uz/uz/kaloriya/
-draft: true
+draft: false
 ---
 
 «Bitta tuxumda necha kaloriya bor?» — eng keng tarqalgan nonushta haqidagi savol. Qisqa javob: bitta qaynatilgan tuxumda taxminan 78 kkal. Lekin bu raqam tuxum hajmiga va uni qanday pishirganingizga bogʻliq — tartib bilan koʻramiz.
