@@ -25,8 +25,8 @@ const ld = [
 const others = CALCS.filter((o) => o.slug !== c.slug);
 const ui = {
   kind: c.slug, lang,
-  w: { ru: { under: 'Недостаток веса', norm: 'Норма', over: 'Лишний вес', obese: 'Ожирение', kg: 'кг', g: 'г', l: 'л', lean: 'Подтянутая форма', ok: 'Норма', high: 'Выше нормы', eggs: 'или яиц, шт.:', chick: 'г куриной грудки', glass: 'стаканов', kcal: 'ккал' },
-       uz: { under: 'Vazn yetishmaydi', norm: 'Meʼyor', over: 'Ortiqcha vazn', obese: 'Semizlik', kg: 'kg', g: 'g', l: 'l', lean: 'Tarang shakl', ok: 'Meʼyor', high: 'Meʼyordan yuqori', eggs: 'yoki tuxum, dona:', chick: 'g tovuq koʻkragi', glass: 'stakan', kcal: 'kkal' } }[lang],
+  w: { ru: { under: 'Недостаток веса', norm: 'Норма', over: 'Лишний вес', obese: 'Ожирение', kg: 'кг', g: 'г', l: 'л', lean: 'Подтянутая форма', ok: 'Норма', high: 'Выше нормы', eggs: 'или яиц, шт.:', chick: 'г куриной грудки', glass: 'стаканов', kcal: 'ккал', wk: 'нед.', km: 'км', h: 'ч', m: 'мин', bpm: 'ударов в минуту' },
+       uz: { under: 'Vazn yetishmaydi', norm: 'Meʼyor', over: 'Ortiqcha vazn', obese: 'Semizlik', kg: 'kg', g: 'g', l: 'l', lean: 'Tarang shakl', ok: 'Meʼyor', high: 'Meʼyordan yuqori', eggs: 'yoki tuxum, dona:', chick: 'g tovuq koʻkragi', glass: 'stakan', kcal: 'kkal', wk: 'hafta', km: 'km', h: 'soat', m: 'daq.', bpm: 'urish/daqiqa' } }[lang],
 };
 ---
 <Base lang={lang} title={`${x.title} — Formada`} description={x.desc} route={`kalkulyator/${c.slug}`} jsonld={ld}>
@@ -126,6 +126,30 @@ const ui = {
         set(0, `${nf(p)} ${W.g}`, `${nf(k, 1)} ${W.g}/${W.kg}`);
         set(1, `${nf(Math.round(p / 23 * 100))} ${W.chick}`, `${W.eggs} ${nf(Math.round(p / 6))}`);
         set(2, `${nf(Math.round(p / 4))} ${W.g}`, '× 4');
+      },
+      'deficit-kalorii'() {
+        const tdee = v('tdee'), lose = v('lose'), pace = +$('pace').value; if (!tdee || !lose) return;
+        const def = (pace * 7700) / 7, eat = Math.max(1200, Math.round(tdee - def)), real = tdee - eat;
+        set(0, `${nf(eat)} ${W.kcal}`, eat === 1200 && tdee - def < 1200 ? '≥ 1200' : ''); set(1, `${nf(real)} ${W.kcal}`);
+        set(2, real > 0 ? `${nf(Math.ceil((lose * 7700) / (real * 7)))} ${W.wk}` : '—');
+      },
+      'shagi-v-kalorii'() {
+        const st = v('steps'), w = v('weight'), h = v('height'); if (!st || !w || !h) return;
+        const km = (st * h * 0.415) / 100000, min = st / 100;
+        set(0, `${nf(km * w * 0.5)} ${W.kcal}`); set(1, `${nf(km, 1)} ${W.km}`);
+        set(2, min >= 60 ? `${Math.floor(min / 60)} ${W.h} ${nf(Math.round(min % 60))} ${W.m}` : `${nf(Math.round(min))} ${W.m}`);
+      },
+      'temp-bega'() {
+        const d = v('dist'), t = v('min') * 60 + v('sec'); if (!d || !t) return;
+        const mmss = (x) => { x = Math.round(x); return `${Math.floor(x / 60)}:${String(x % 60).padStart(2, '0')}`; };
+        const hm = (x) => { x = Math.round(x); return `${Math.floor(x / 3600)}:${String(Math.floor((x % 3600) / 60)).padStart(2, '0')}:${String(x % 60).padStart(2, '0')}`; };
+        const pace = t / d;
+        set(0, mmss(pace), `/ ${W.km}`); set(1, nf((d / t) * 3600, 1)); set(2, hm(pace * 21.0975));
+      },
+      'pulsovye-zony'() {
+        const a = v('age'); if (!a) return;
+        const mx = 208 - 0.7 * a, r = (x, y) => `${nf(mx * x)}–${nf(mx * y)}`;
+        set(0, `${nf(mx)}`, W.bpm); set(1, r(0.6, 0.7), W.bpm); set(2, r(0.7, 0.85), W.bpm);
       },
       'idealnyy-ves'() {
         const m = $('sex').value === 'm', h = v('height'); if (!h) return;
