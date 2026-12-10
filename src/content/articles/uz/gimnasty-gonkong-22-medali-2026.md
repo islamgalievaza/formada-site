@@ -20,7 +20,7 @@ photo:
 sources:
   - title: "UzA: Наши гимнасты на международном турнире завоевали 22 медали"
     url: https://uza.uz/ru/posts/nashi-gimnasty-na-mezhdunarodnom-turnire-zavoevali-22-medali_956453
-draft: true
+draft: false
 ---
 
 Gonkongda sport gimnastikasi boʻyicha xalqaro turnir yakunlandi. UzA xabariga koʻra, Oʻzbekiston terma jamoasi 22 ta medal bilan qaytdi: 8 oltin, 11 kumush va 3 bronza.

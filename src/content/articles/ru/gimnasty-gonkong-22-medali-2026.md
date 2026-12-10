@@ -20,7 +20,7 @@ photo:
 sources:
   - title: "UzA: Наши гимнасты на международном турнире завоевали 22 медали"
     url: https://uza.uz/ru/posts/nashi-gimnasty-na-mezhdunarodnom-turnire-zavoevali-22-medali_956453
-draft: true
+draft: false
 ---
 
 В Гонконге завершился международный турнир по спортивной гимнастике. Сборная Узбекистана, как сообщает UzA, вернулась с 22 медалями: 8 золотых, 11 серебряных и 3 бронзовые.
