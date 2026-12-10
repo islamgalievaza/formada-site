@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/Dgw2yXqoca6/
   - title: "«Andijon» FK (Instagram): Begʻamov — sport direktori"
     url: https://www.instagram.com/p/Dgw2OjzIf3L/
-draft: true
+draft: false
 ---
 
 «Andijon» futbol klubi 2027-yilgi mavsum oldidan bosh murabbiyni almashtirdi. Bu haqda klub 10-dekabr kuni rasmiy Instagram sahifasida xabar berdi. Jamoani gruzin mutaxassisi Kaxaber Chxetiani boshqaradi, u 2027-yilgi mavsumda ish boshlaydi. Oldingi bosh murabbiy Islom Ahmedovga klub mehnati uchun minnatdorchilik bildirdi.
