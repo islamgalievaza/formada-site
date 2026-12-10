@@ -20,6 +20,14 @@ sources:
   - title: "CentralAsia.media: Oʻzbekiston terma jamoasi Paraoʻyinlarda 45 oltin yutdi"
     url: https://centralasia.media/art:36226/
 draft: false
+photo:
+  src: /images/zhurnal/kodirov-dcp-tri-zolota-parasport-bez-zhalosti.jpg
+  caption: "Xurshid Qodirov Paraosiyo oʻyinlari-2026 medallari bilan"
+  author: "Kun.uz"
+  url: https://kun.uz/ru/news/2026/12/09/nelzya-ostanavlivatsya-na-puti-k-mechte-kak-khurshid-kodirov-proshyol-put-ot-diagnoza-dtsp-do-tryokh-zolotykh-medaley-paraaziatskikh-igr-640
+  license: "фото издания, с указанием источника"
+  licenseUrl: https://kun.uz/ru/news/2026/12/09/nelzya-ostanavlivatsya-na-puti-k-mechte-kak-khurshid-kodirov-proshyol-put-ot-diagnoza-dtsp-do-tryokh-zolotykh-medaley-paraaziatskikh-igr-640
+  source: "Kun.uz"
 ---
 
 **Bizning pozitsiyamiz: Xurshid Qodirovni “kasallikni yenggan odam” emas, chempion deb atash kerak.** Tashxis uning hikoyasining bir qismi, ammo uni sovrinli oʻringa metrlar va soniyalar olib chiqdi.

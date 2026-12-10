@@ -20,6 +20,14 @@ sources:
   - title: "CentralAsia.media: Сборная Узбекистана завоевала 45 золотых на Параазиатских играх"
     url: https://centralasia.media/art:36226/
 draft: false
+photo:
+  src: /images/zhurnal/kodirov-dcp-tri-zolota-parasport-bez-zhalosti.jpg
+  caption: "Хуршид Кодиров с медалями Параазиатских игр 2026"
+  author: "Kun.uz"
+  url: https://kun.uz/ru/news/2026/12/09/nelzya-ostanavlivatsya-na-puti-k-mechte-kak-khurshid-kodirov-proshyol-put-ot-diagnoza-dtsp-do-tryokh-zolotykh-medaley-paraaziatskikh-igr-640
+  license: "фото издания, с указанием источника"
+  licenseUrl: https://kun.uz/ru/news/2026/12/09/nelzya-ostanavlivatsya-na-puti-k-mechte-kak-khurshid-kodirov-proshyol-put-ot-diagnoza-dtsp-do-tryokh-zolotykh-medaley-paraaziatskikh-igr-640
+  source: "Kun.uz"
 ---
 
 **Наша позиция: Хуршида Кодирова нужно называть чемпионом, а не «человеком, победившим болезнь».** Диагноз — часть его истории, но на пьедестал его поставили метры и секунды.

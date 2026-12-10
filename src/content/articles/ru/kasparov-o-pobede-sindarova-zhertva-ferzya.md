@@ -17,6 +17,14 @@ sources:
   - title: "FIDE: 12-я партия — Синдаров побеждает в день рождения"
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
 draft: false
+photo:
+  src: /images/zhurnal/kasparov-o-pobede-sindarova-zhertva-ferzya-2.jpg
+  caption: "Гарри Каспаров, 2017 год"
+  author: "Gage Skidmore"
+  url: https://commons.wikimedia.org/wiki/File:Garry_Kasparov_(37097592314).jpg
+  license: "CC BY-SA 2.0"
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.0/
+  source: "Wikimedia Commons"
 ---
 
 Бывший чемпион мира Гарри Каспаров высоко оценил победу Жавохира Синдарова над Гукешем в 12-й партии. По данным Daryo, его впечатлила комбинация с жертвой ферзя*: позиция из этой партии, по его словам, «украсит множество праздничных тортов» — так в шахматной среде шутят о красивых финальных позициях.

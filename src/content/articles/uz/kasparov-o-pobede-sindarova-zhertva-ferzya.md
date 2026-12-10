@@ -17,6 +17,14 @@ sources:
   - title: "FIDE: 12-partiya — Sindarov tugʻilgan kunida gʻalaba qozondi"
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
 draft: false
+photo:
+  src: /images/zhurnal/kasparov-o-pobede-sindarova-zhertva-ferzya-2.jpg
+  caption: "Garri Kasparov, 2017-yil"
+  author: "Gage Skidmore"
+  url: https://commons.wikimedia.org/wiki/File:Garry_Kasparov_(37097592314).jpg
+  license: "CC BY-SA 2.0"
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.0/
+  source: "Wikimedia Commons"
 ---
 
 Sobiq jahon chempioni Garri Kasparov Javohir Sindarovning 12-partiyada Gukesh ustidan qozongan gʻalabasini yuqori baholadi. Daryo maʼlumotiga koʻra, uni farzin qurbonligi* bilan qilingan kombinatsiya hayratga solgan: uning soʻzlariga koʻra, bu partiyadagi pozitsiya «koʻplab bayram tortlarini bezaydi».
