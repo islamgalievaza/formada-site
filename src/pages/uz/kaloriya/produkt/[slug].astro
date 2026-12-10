@@ -29,6 +29,8 @@ const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/k
 const faq = [
   { q: `${name}: 100 g da necha kaloriya bor?`, a: `${Math.round(x.kcal)} kkal. Oqsil — ${n(x.p)} g, yogʻ — ${n(x.f)} g, uglevod — ${n(x.c)} g.` },
   ...(p1 ? [{ q: `${p1.uz}: necha kaloriya?`, a: `Taxminan ${kcalPortion(x, p1.g)} kkal, agar ${p1.uz} ${p1.g} g boʻlsa.` }] : []),
+  { q: `${name} — oqsil, yogʻ va uglevod qancha?`, a: `100 g da: oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g, jami ${Math.round(x.kcal)} kkal.` },
+  { q: `${name}: 50, 150 va 200 g da necha kaloriya?`, a: `50 g — ${Math.round(x.kcal * 0.5)} kkal, 150 g — ${Math.round(x.kcal * 1.5)} kkal, 200 g — ${Math.round(x.kcal * 2)} kkal.` },
   { q: 'Bu koʻpmi yoki ozmi?', a: `Bizning svetoforda bu — ${zone}: 100 g da 120 kkal dan kam — yashil, 120–250 — sariq, 250 dan koʻp — qizil zona. Svetofor kaloriya zichligini koʻrsatadi, «foydali — zararli»ni emas.` },
 ];
 const ld = [
