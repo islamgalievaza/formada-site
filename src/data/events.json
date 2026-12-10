@@ -626,5 +626,23 @@
   "reg_url": "https://playon.uz/tournaments/cmxd6nh4j00q001pld6zejmeo",
   "source_url": "https://playon.uz/tournaments/cmxd6nh4j00q001pld6zejmeo",
   "source": "PlayOn"
+ },
+ {
+  "id": "tennis-men-doubles-meridian-13dec",
+  "title": "Мужской парный теннисный турнир (любители)",
+  "type": "tennis",
+  "date": "2026-12-13",
+  "end_date": null,
+  "time": "10:00",
+  "place": "Теннисный центр «Меридиан», Бешкурган",
+  "address": null,
+  "district": null,
+  "price_uzs": 350000,
+  "price_note": "с игрока (700 000 сум за пару); на 10 декабря занято 9 из 12 пар",
+  "level": "all",
+  "desc": "Хард, 4 группы по 3 пары и плей-офф, играют один сет. Участие подтверждает организатор.",
+  "reg_url": "https://playon.uz/tournaments/cmxeg0ty2002a01nzgvda2wcm",
+  "source_url": "https://playon.uz/tournaments/cmxeg0ty2002a01nzgvda2wcm",
+  "source": "PlayOn"
  }
 ]
