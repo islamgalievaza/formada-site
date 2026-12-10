@@ -50,14 +50,14 @@
     "a": {
       "name": "Навбахор",
       "flag": "",
-      "score": "–"
+      "score": "0"
     },
     "b": {
       "name": "Локомотив",
       "flag": "",
-      "score": "–"
+      "score": "0"
     },
-    "after": "10 декабря, 18:00 · стадион «Пахтакор»",
+    "after": "идёт матч · стадион «Пахтакор»",
     "games": [
       {
         "n": "Финал",
@@ -66,7 +66,7 @@
     ],
     "watch": "Счёт — по данным ПФЛ",
     "url": "/ru/zhurnal/lokomotiv-navbahor-final-kubka-uzbekistana-2026/",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "uz": {
       "title": "Futbol boʻyicha Oʻzbekiston kubogi finali",
       "a": "Navbahor",
