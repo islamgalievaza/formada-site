@@ -16,7 +16,7 @@ sources:
     url: https://daryo.uz/ru/2026/12/10/eta-pozitsiya-ukrasit-mnojestvo-prazdnichnix-tortov-kasparov-otreagiroval-na-pobedu-sindarova/
   - title: "FIDE: 12-я партия — Синдаров побеждает в день рождения"
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
-draft: true
+draft: false
 ---
 
 Бывший чемпион мира Гарри Каспаров высоко оценил победу Жавохира Синдарова над Гукешем в 12-й партии. По данным Daryo, его впечатлила комбинация с жертвой ферзя*: позиция из этой партии, по его словам, «украсит множество праздничных тортов» — так в шахматной среде шутят о красивых финальных позициях.

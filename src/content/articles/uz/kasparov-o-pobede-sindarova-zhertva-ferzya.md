@@ -16,7 +16,7 @@ sources:
     url: https://daryo.uz/ru/2026/12/10/eta-pozitsiya-ukrasit-mnojestvo-prazdnichnix-tortov-kasparov-otreagiroval-na-pobedu-sindarova/
   - title: "FIDE: 12-partiya — Sindarov tugʻilgan kunida gʻalaba qozondi"
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
-draft: true
+draft: false
 ---
 
 Sobiq jahon chempioni Garri Kasparov Javohir Sindarovning 12-partiyada Gukesh ustidan qozongan gʻalabasini yuqori baholadi. Daryo maʼlumotiga koʻra, uni farzin qurbonligi* bilan qilingan kombinatsiya hayratga solgan: uning soʻzlariga koʻra, bu partiyadagi pozitsiya «koʻplab bayram tortlarini bezaydi».
