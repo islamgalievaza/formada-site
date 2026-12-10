@@ -2,7 +2,7 @@
 lang: uz
 slug: myaso-iz-rossii-dogovorilis-ili-rassmotreli
 title: "Rossiyadan goʻsht: «kelishdi» yoki «koʻrib chiqdi» — va nega narx hozircha tushmaydi"
-description: "Nuz.uz Oʻzbekiston va Rossiya oltita hududdan chorva va goʻsht yetkazib berishni tiklashga kelishdi, deb yozdi. «Praym» esa masala faqat koʻrib chiqilganini xabar qildi. Nima aniq, narxga taʼsiri qanday — tahlil."
+description: "Nuz.uz: oltita hududdan chorva va goʻsht yetkazib berishni tiklashga kelishildi. «Praym»: masala faqat koʻrib chiqildi. Nima aniq va goʻsht narxiga taʼsiri qanday."
 kicker: "Tahlil"
 summary:
   - "9-dekabr kuni Moskvada Oziq-ovqat xavfsizligi qoʻmitasi raisi Azizbek Urunov va Rosselxoznadzor rahbari Sergey Dankvert uchrashdi"
@@ -21,7 +21,7 @@ sources:
     url: https://www.spot.uz/ru/2026/12/07/prices-nov26/
   - title: "Gazeta.uz: Oʻzbekiston goʻsht ishlab chiqarishni 400 ming tonnaga oshirmoqchi, 27.11.2026"
     url: https://www.gazeta.uz/ru/2026/11/27/meat-uzbekistan/
-draft: true
+draft: false
 ---
 
 Bitta uchrashuv haqidagi ikki sarlavha turlicha gapiradi. [Nuz.uz](https://nuz.uz/2026/12/10/uzbekistan-gotovitsya-vozobnovit-import-rossijskogo-skota-i-myasa-iz-shesti-regionov/) yozadi: Oʻzbekiston va Rossiya oltita rossiya hududidan yirik shoxli chorva va goʻsht yetkazib berishni tiklashga **kelishdi**. «[Praym](https://1prime.ru/20261209/uzbekistan-875902168.html)» esa bu masala uchrashuvda **koʻrib chiqilganini** xabar qiladi. «Qaror qildik» bilan «muhokama qildik» oʻrtasidagi farq goʻsht sotib oladigan odam uchun muhim.
