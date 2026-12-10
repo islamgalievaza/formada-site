@@ -5,14 +5,14 @@
     "a": {
       "name": "Синдаров",
       "flag": "UZ",
-      "score": "7"
+      "score": "7,5"
     },
     "b": {
       "name": "Гукеш",
       "flag": "IN",
-      "score": "5"
+      "score": "5,5"
     },
-    "after": "после 12 партий из 14 · до победы 7,5",
+    "after": "матч окончен после 13 партий",
     "games": [
       {
         "n": 11,
@@ -34,7 +34,7 @@
     "watch": "YouTube-канал FIDE · фан-зона в университете Вебстер",
     "url": "/ru/zhurnal/sindarov-gukesh-match/",
     "source": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "uz": {
       "title": "Shaxmat boʻyicha jahon chempionligi uchun oʻyin",
       "a": "Sindarov",
