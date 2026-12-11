@@ -20,7 +20,7 @@ date: 2026-12-11
 sources:
   - title: "Podrobno.uz: Каннаваро рекомендовали оставить главным тренером сборной Узбекистана до Кубка Азии — СМИ"
     url: https://podrobno.uz/cat/sport/kannavaro-rekomendovali-ostavit-glavnym-trenerom-sbornoy-uzbekistana-do-kubka-azii-smi/
-draft: true
+draft: false
 ---
 
 Фабио Каннаваро рекомендовали сохранить пост главного тренера сборной Узбекистана как минимум до конца Кубка Азии-2027. Об этом по данным Podrobno.uz сообщает Eurasia Football со ссылкой на источники; один из них назвал инициаторов рекомендации «уважаемыми людьми». Это слух: подтверждения от Футбольной ассоциации Узбекистана нет.

@@ -2,7 +2,7 @@
 lang: uz
 slug: kannavaro-sbornaya-uzbekistana-do-kubka-azii-2027-sluh
 title: "Kannavaroga 2027-yilgi Osiyo kubogigacha Oʻzbekiston terma jamoasini boshqarishni davom ettirish tavsiya etilgan — OAV maʼlumoti"
-description: "Eurasia Football maʼlumotiga koʻra, «hurmatli insonlar» Kannavaroni Osiyo kubogi tugaguncha terma jamoa bosh murabbiyi lavozimida qoldirishni tavsiya qilgan. Shartnoma — 2027-yil oktyabrigacha, rasmiy bayonot yoʻq."
+description: "Eurasia Football maʼlumotiga koʻra, Kannavaroni Osiyo kubogi tugaguncha terma jamoa bosh murabbiyi lavozimida qoldirish tavsiya etilgan. Shartnoma — 2027-yil oktyabrigacha, rasmiy bayonot yoʻq."
 kicker: "Mish-mish"
 summary:
   - "Eurasia Football manbalarga tayanib yozishicha, Kannavaroga kamida 2027-yilgi Osiyo kubogi yakuniga qadar Oʻzbekiston terma jamoasi bosh murabbiyi boʻlib qolish tavsiya etilgan"
@@ -20,7 +20,7 @@ date: 2026-12-11
 sources:
   - title: "Podrobno.uz: Каннаваро рекомендовали оставить главным тренером сборной Узбекистана до Кубка Азии — СМИ"
     url: https://podrobno.uz/cat/sport/kannavaro-rekomendovali-ostavit-glavnym-trenerom-sbornoy-uzbekistana-do-kubka-azii-smi/
-draft: true
+draft: false
 ---
 
 Fabio Kannavaroga Oʻzbekiston terma jamoasi bosh murabbiyi lavozimini kamida 2027-yilgi Osiyo kubogi yakuniga qadar saqlab qolish tavsiya etilgan. Podrobno.uz maʼlumotiga koʻra, bu haqda Eurasia Football manbalarga tayanib yozgan; manbalardan biri tavsiya tashabbuskorlarini «hurmatli insonlar» deb atagan. Bu — mish-mish: Oʻzbekiston futbol assotsiatsiyasi tasdigʻi yoʻq.
