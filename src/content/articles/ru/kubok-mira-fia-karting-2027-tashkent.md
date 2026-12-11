@@ -14,7 +14,7 @@ date: 2026-12-11
 sources:
   - title: "Национальный олимпийский комитет Узбекистана (Instagram): Кубок мира FIA Karting в Ташкенте"
     url: https://www.instagram.com/p/Dgy7exts-0Z/
-draft: true
+draft: false
 ---
 
 Ташкент впервые примет Кубок мира FIA Karting Arrive and Drive. Об этом 11 декабря сообщил в Instagram Национальный олимпийский комитет Узбекистана. Турнир пройдёт в столице с 15 по 17 октября 2027 года.

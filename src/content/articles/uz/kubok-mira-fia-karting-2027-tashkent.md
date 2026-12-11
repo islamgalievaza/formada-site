@@ -14,7 +14,7 @@ date: 2026-12-11
 sources:
   - title: "Oʻzbekiston Milliy olimpiya qoʻmitasi (Instagram): FIA Karting jahon kubogi Toshkentda"
     url: https://www.instagram.com/p/Dgy7exts-0Z/
-draft: true
+draft: false
 ---
 
 Toshkent birinchi marta FIA Karting Arrive and Drive jahon kubogiga mezbonlik qiladi. Buni 11-dekabr kuni Oʻzbekiston Milliy olimpiya qoʻmitasi Instagramda maʼlum qildi. Turnir poytaxtda 2027-yil 15–17-oktyabr kunlari oʻtadi.
