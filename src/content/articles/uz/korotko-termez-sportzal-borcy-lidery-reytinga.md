@@ -15,7 +15,7 @@ sources:
     url: https://t.me/Minsportuz/99297
   - title: "Milliy Olimpiya qoʻmitasi (Instagram): 2 nafar kurashchimiz yilni jahon reytingi yetakchilari sifatida yakunlaydi"
     url: https://www.instagram.com/p/DgzvezijCg2/
-draft: true
+draft: false
 ---
 
 **Termiz: yangi zal.** Termiz olimpiya va paralimpiya sport turlariga tayyorlash markazida zamonaviy sport zali hamda kamondan otish majmuasi ochildi. Bu haqda Sport vazirligi Telegramda xabar berdi. Tantanada sport vaziri Adham Ikramov, sportchilar va murabbiylar qatnashdi. Vazir sharoitlar bilan tanishib, yosh sportchilar bilan suhbatlashdi. Zal oʻlchami — 24 × 42 metr, qurilishga investitsiya dasturlaridan 8,5 milliard soʻm yoʻnaltirilgan.
