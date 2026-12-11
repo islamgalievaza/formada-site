@@ -22,7 +22,7 @@ sources:
     url: https://dunyo.info/ru/news/from-triumph-in-samarkand-to-a-global-chess-hub
   - title: "UzDaily: Жавохир Синдаров стал чемпионом мира по шахматам"
     url: https://www.uzdaily.uz/ru/zhavokhir-sindarov-stal-chempionom-mira-po-shakhmatam
-draft: true
+draft: false
 ---
 
 Oʻzbekiston shaxmat boʻyicha jahon chempioniga ega boʻldi. Endi asosiy savol — yulduzlarga qancha pul sarflanishi emas, oddiy bolaning uyi yonida shaxmat toʻgaragi paydo boʻladimi. **Biz rejaning ishlaganini aynan shu bilan baholash kerak deb hisoblaymiz.**
@@ -31,7 +31,7 @@ Oʻzbekiston shaxmat boʻyicha jahon chempioniga ega boʻldi. Endi asosiy savol 
 
 Samarqanddagi Olimpiadadan keyin terma jamoalar bilan uchrashuvda (Dunyo AA materiali 29-sentabrda chiqqan) Prezident maqsadlarni aytdi. Har viloyat, tuman va mahallada iqtidorli bolalarni erta aniqlash va ularga kuchli murabbiylar biriktirish. Ayollar shaxmati va parashaxmat uchun alohida tizim. Toshkent xalqaro shaxmat akademiyasining Samarqand, Xorazm va Fargʻonadagi filiallari. FIDE reytingi* 1500 dan yuqori oʻyinchilarga davlat xususiy klublardagi oʻqish xarajatlarining yarmini qoplaydi. Shuningdek, «Uzbekistan Grand Chess» turnirlari va Yangi Toshkentda 500 oʻrinli shaxmat saroyi.
 
-Asos allaqachon bor: 2018-yildagi qarorga koʻra maktablarda shaxmat oʻqitila boshlandi, murabbiylar tayyorlanib, klublar ochildi. Oʻtgan oʻn yilda mamlakatning 17 shaxmatchisi xalqaro grossmeyster** boʻldi, ulardan beshtasi ayol. Chempionning oʻzi haqida — [Sindarov tarjimai holida](/uz/zhurnal/zhavohir-sindarov-biografiya/).
+Asos allaqachon bor: 2018-yildagi qarorga koʻra maktablarda shaxmat oʻqitila boshlandi, murabbiylar tayyorlanib, klublar ochildi. Oʻtgan oʻn yilda mamlakatning 17 shaxmatchisi xalqaro grossmeyster** boʻldi, ulardan beshtasi ayol.
 
 ## Uch dalil
 
