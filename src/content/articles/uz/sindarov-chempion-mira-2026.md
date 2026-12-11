@@ -22,7 +22,7 @@ sources:
     url: https://www.uzdaily.uz/ru/zhavokhir-sindarov-stal-chempionom-mira-po-shakhmatam
   - title: "Gazeta.uz: Президент наградил Жавохира Синдарова орденом «За выдающиеся заслуги»"
     url: https://www.gazeta.uz/ru/2026/12/11/award/
-draft: true
+draft: false
 ---
 
 Javohir Sindarov shaxmat boʻyicha jahon chempioni boʻldi. Jenevadagi bahsning 13-partiyasida u amaldagi chempion Gukesh bilan durang oʻynadi va bahsni **7,5 : 5,5** hisobida yutdi. Unga durang yetarli edi: oldin u 5-, 6- va 12-partiyalarda gʻalaba qozonib, ustunlik orttirgan edi. Bu haqda UzDaily va «Gazeta» xabar bermoqda.
