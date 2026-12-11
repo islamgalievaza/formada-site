@@ -14,7 +14,7 @@ date: 2026-12-11
 sources:
   - title: "Sport vazirligi (Telegram): Termizda Bosh prokuror kubogi uchun xalqaro turnir boshlandi"
     url: https://t.me/Minsportuz/99263
-draft: true
+draft: false
 ---
 
 Termizdagi "Kurash markazi" sport majmuasida yunon-rum, erkin va ayollar kurashi boʻyicha Oʻzbekiston Respublikasi Bosh prokurori kubogi uchun xalqaro turnir boshlandi. Bu haqda 11-dekabr kuni Sport vazirligi Telegramda xabar berdi.
