@@ -19,7 +19,7 @@ date: 2026-12-11
 sources:
   - title: "Daryo: ПФЛ объяснила распределение квот на клубные турниры АФК, 10.12.2026"
     url: https://daryo.uz/ru/2026/12/10/pfl-obyasnila-raspredelenie-kvot-na-klubnie-turniri-afk/
-draft: true
+draft: false
 ---
 
 Professional futbol ligasi (PFL) Osiyo turnirlariga yoʻllanmalar atrofidagi savollarga javob berdi. Sabab — Oʻzbekiston Kubogi gʻolibi AFC Chempionlar ligasi-2* ning guruh bosqichidan oʻynashi haqidagi xabar. Kubok finali 10-dekabrda boʻlib oʻtdi, «Navbahor» «Lokomotiv» bilan oʻynadi. Manbada oʻyin natijasi keltirilmagan, shuning uchun biz uni yozmaymiz. Liganing tushuntirishi haqida Daryo xabar beradi.

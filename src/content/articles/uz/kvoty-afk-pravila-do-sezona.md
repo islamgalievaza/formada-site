@@ -19,7 +19,7 @@ date: 2026-12-11
 sources:
   - title: "Daryo: ПФЛ объяснила распределение квот на клубные турниры АФК, 10.12.2026"
     url: https://daryo.uz/ru/2026/12/10/pfl-obyasnila-raspredelenie-kvot-na-klubnie-turniri-afk/
-draft: true
+draft: false
 ---
 
 Bu Formada tahririyatining fikri, yangilik emas. Faktlar PFL bayonotidan olingan, uni Daryo qayta hikoya qilgan; bizning baholarimiz alohida belgilangan.

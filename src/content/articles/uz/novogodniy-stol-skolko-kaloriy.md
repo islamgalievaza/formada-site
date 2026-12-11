@@ -20,7 +20,7 @@ sources:
     url: https://formada.uz/uz/kaloriya/
   - title: "USDA FoodData Central"
     url: https://fdc.nal.usda.gov/
-draft: true
+draft: false
 ---
 
 Yangi yilgacha uch hafta qoldi, dasturxon esa hammasini hal qiladi: bitta salat emas, kechqurun yegan hamma narsaning yigʻindisi. Raqamlarni kaloriya bazamizdan oldik. Hamma raqam koʻrsatilgan porsiya uchun, bu moʻljal: uy palovining yogʻliligi har xil, likopcha oʻlchami ham har kimda boshqa. Kaloriya*, oqsil, yogʻ va uglevodlar har bir mahsulot sahifasida bor.
