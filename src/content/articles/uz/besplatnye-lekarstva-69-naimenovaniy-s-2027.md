@@ -19,7 +19,9 @@ sources:
 photo:
   src: /images/zhurnal/besplatnye-lekarstva-69-naimenovaniy-s-2027.jpg
   caption: "Dorixona javoni. Foto: Vzglyad.uz"
-draft: true
+  author: "Vzglyad.uz"
+  url: https://vzglyad.uz/2026/11/17/v-uzbekistane-rasshiryat-spisok-besplatnyh-lekarstv-kotorye-mozhno-budet-poluchit-po-elektronnomu-re/
+draft: false
 ---
 
 2027-yil 1-yanvar, juma kunidan boshlab oila shifokori retsepti boʻyicha dorixonadan bepul olish mumkin boʻlgan dorilar roʻyxati 28 tadan 69 taga oshadi. Bu — 41 ta yangi nom. Kengayish Sogʻliqni saqlash vazirligi buyrugʻida koʻzda tutilgan va Prezidentning 2027–2031-yillarga moʻljallangan sogʻliqni saqlash islohoti farmoni bilan bogʻliq. Gazeta.uz maʼlumotiga koʻra, yangi dorilar orasida bir necha turdagi insulin, yurak-qon tomir dorilari, antidepressantlar va onkologik bemorlar uchun ogʻriq qoldiruvchilar bor.

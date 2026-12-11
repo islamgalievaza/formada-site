@@ -19,7 +19,9 @@ sources:
 photo:
   src: /images/zhurnal/besplatnye-lekarstva-69-naimenovaniy-s-2027.jpg
   caption: "Аптечные полки с лекарствами. Фото: Vzglyad.uz"
-draft: true
+  author: "Vzglyad.uz"
+  url: https://vzglyad.uz/2026/11/17/v-uzbekistane-rasshiryat-spisok-besplatnyh-lekarstv-kotorye-mozhno-budet-poluchit-po-elektronnomu-re/
+draft: false
 ---
 
 С пятницы 1 января 2027 года перечень лекарств, которые можно бесплатно получить в аптеке по рецепту семейного врача, вырастет с 28 до 69 наименований. Это 41 новая позиция. Расширение предусмотрено приказом Минздрава и связано с президентским указом о реформе здравоохранения на 2027–2031 годы. Среди новых препаратов, по данным Gazeta.uz, — несколько видов инсулина, лекарства для сердца и сосудов, антидепрессанты и обезболивающие для онкологических больных.
