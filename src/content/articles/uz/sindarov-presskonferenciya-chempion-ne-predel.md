@@ -22,7 +22,7 @@ sources:
     url: https://uza.uz/ru/posts/javoxir-sindarov-ya-zavoeval-chempionskiy-titul-no-eto-esche-ne-predel_957273
   - title: "Kun.uz: «Navbatdagi partiyaga tayyorlana boshlagandim»"
     url: https://kun.uz/news/2026/12/11/navbatdagi-partiyaga-tayyorlana-boshlagandim-sindarov-13-partiyada-maglubiyatga-yaqin-bolganini-tan-oldi-64382
-draft: true
+draft: false
 ---
 
 Javohir Sindarov Jenevadagi yakuniy matbuot anjumanida uni jahon chempioniga aylantirgan 13-partiya qanday kechganini gapirib berdi. Buni UzA va Kun.uz xabar qilmoqda; barcha iqtiboslar ularning bayoni bo‘yicha.

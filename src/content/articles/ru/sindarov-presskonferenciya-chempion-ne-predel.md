@@ -22,7 +22,7 @@ sources:
     url: https://uza.uz/ru/posts/javoxir-sindarov-ya-zavoeval-chempionskiy-titul-no-eto-esche-ne-predel_957273
   - title: "Kun.uz: «Navbatdagi partiyaga tayyorlana boshlagandim»"
     url: https://kun.uz/news/2026/12/11/navbatdagi-partiyaga-tayyorlana-boshlagandim-sindarov-13-partiyada-maglubiyatga-yaqin-bolganini-tan-oldi-64382
-draft: true
+draft: false
 ---
 
 Жавохир Синдаров на заключительной пресс-конференции в Женеве рассказал, как прошла 13-я партия, которая сделала его чемпионом мира. Об этом сообщают UzA и Kun.uz; все цитаты — по их пересказу.
