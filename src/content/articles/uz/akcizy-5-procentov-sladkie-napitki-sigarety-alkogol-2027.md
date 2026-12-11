@@ -20,7 +20,7 @@ sources:
     url: https://www.spot.uz/ru/2026/12/09/excise-tax
   - title: "JSST: «3 by 35» tashabbusi — salomatlik soliqlari"
     url: https://www.who.int/initiatives/3-by-35
-draft: true
+draft: false
 ---
 
 Iqtisodiyot va moliya vazirligi 2027-yil «Fuqarolar uchun byudjet» loyihasida alkogol, tamaki mahsulotlarining bir qismi va shirin ichimliklar aksizini **5%** oshirishni taklif qilmoqda. Alkogol va tamaki uchun sana ma'lum — **2027-yil 1-aprel**; shirin ichimliklar uchun e'lon qilingan xabarlarda sana koʻrsatilmagan. Asosiysi: **bu hozircha loyiha, qabul qilingan qaror emas**; byudjet tasdiqlangunga qadar stavkalar oʻzgarishi mumkin.
