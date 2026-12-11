@@ -139,6 +139,16 @@ const ui = {
         set(0, `${nf(km * w * 0.5)} ${W.kcal}`); set(1, `${nf(km, 1)} ${W.km}`);
         set(2, min >= 60 ? `${Math.floor(min / 60)} ${W.h} ${nf(Math.round(min % 60))} ${W.m}` : `${nf(Math.round(min))} ${W.m}`);
       },
+      'kalorii-bega'() {
+        const d = v('dist'), w = v('weight'); if (!d || !w) return;
+        const m = d * 6;
+        set(0, `${nf(d * w)} ${W.kcal}`); set(1, `${nf(w)} ${W.kcal}`);
+        set(2, m >= 60 ? `${Math.floor(m / 60)} ${W.h} ${nf(Math.round(m % 60))} ${W.m}` : `${nf(Math.round(m))} ${W.m}`);
+      },
+      'kalorii-skakalka'() {
+        const t = v('min'), w = v('weight'); if (!t || !w) return;
+        set(0, `${nf(12 * w * t / 60)} ${W.kcal}`); set(1, `${nf(12 * w / 6)} ${W.kcal}`); set(2, nf(t * 120));
+      },
       'temp-bega'() {
         const d = v('dist'), t = v('min') * 60 + v('sec'); if (!d || !t) return;
         const mmss = (x) => { x = Math.round(x); return `${Math.floor(x / 60)}:${String(x % 60).padStart(2, '0')}`; };
