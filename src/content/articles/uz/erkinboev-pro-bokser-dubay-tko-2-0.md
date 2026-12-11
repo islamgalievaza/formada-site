@@ -19,7 +19,7 @@ date: 2026-12-11
 sources:
   - title: "Oʻzbekiston boks federatsiyasi (Instagram): Fazliddin Erkinboyevning Dubaydagi gʻalabasi"
     url: https://www.instagram.com/p/Dg0JkWPjbk4/
-draft: true
+draft: false
 ---
 
 Fazliddin Erkinboyev professional ringdagi ikkinchi jangida gʻalaba qozondi. Buni 11-dekabr kuni Oʻzbekiston boks federatsiyasi Instagramda maʼlum qildi. Dubayda, BATL Promotions professional boks oqshomida u ozarbayjonlik Rahim Aliyevni birinchi raunddayoq texnik nokaut bilan yengdi.
