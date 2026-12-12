@@ -24,7 +24,7 @@ photo:
   author: "ChessBase"
   url: https://en.chessbase.com/post/roman-vidonyak-interview-sindarov
   source: "ChessBase"
-draft: true
+draft: false
 ---
 
 Javohir Sindarov 2026-yil 10-dekabrda shaxmat tojini Gukeshga qarshi 7,5 : 5,5 hisobida yutganida, [uning gʻalabasi haqida hamma yozdi](/uz/zhurnal/sindarov-chempion-mira-2026/). Tayyorgarlik ortida turgan odam haqida esa ancha kam yozishdi. Bu — Munxenda yashovchi murabbiy Roman Vidonyak. Uning ishi haqida nima maʼlum va nima hali maʼlum emasligini aytamiz.
@@ -65,7 +65,7 @@ Intervyudan yana bir maʼlumot: Vidonyak shogirdini avval «Sunny Boy» deb atag
 
 ## Bizning fikrimiz
 
-Bu hikoyadagi asosiy xulosa sehrgar murabbiy haqida emas, oʻlchanuvchanlik haqida: koʻnikmalarga baho, tahlil qilingan pozitsiyalar, taxtada soatlar. Katta sportda shunday tayyorlanishadi. Shaxmat yanada ommalashadigan Oʻzbekiston uchun bu har qanday yosh sportchi tayyorgarligini qurish uchun namuna — [bu haqda avval ham yozgan edik](/uz/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle/). Chempionning oʻzi haqida — [biografiyamiz](/uz/zhurnal/zhavohir-sindarov-biografiya/).
+Bu hikoyadagi asosiy xulosa sehrgar murabbiy haqida emas, oʻlchanuvchanlik haqida: koʻnikmalarga baho, tahlil qilingan pozitsiyalar, taxtada soatlar. Katta sportda shunday tayyorlanishadi. Shaxmat yanada ommalashadigan Oʻzbekiston uchun bu har qanday yosh sportchi tayyorgarligini qurish uchun namuna — [bu haqda avval ham yozgan edik](/uz/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle/).
 
 ---
 
