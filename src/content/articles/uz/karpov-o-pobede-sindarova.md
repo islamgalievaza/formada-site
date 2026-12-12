@@ -13,7 +13,7 @@ date: 2026-12-12
 sources:
   - title: "UPL: Anatoliy Karpov Javohir Sindarovning tojiga baho berdi, 12.12.2026"
     url: https://upl.uz/sport/69015-news.html
-draft: true
+draft: false
 photo:
   src: /images/zhurnal/karpov-o-pobede-sindarova.jpg
   caption: "Anatoliy Karpov. Foto: UPL (arxiv kadri)"
