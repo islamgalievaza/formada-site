@@ -22,7 +22,7 @@ sources:
     url: https://www.uzdaily.uz/ru/sindarov-poluchil-shakhmatnuiu-koronu-na-tseremonii-v-zheneve/
   - title: "Upl.uz: Узбекский гроссмейстер Джавохир Синдаров получил корону чемпиона мира по шахматам, 12.12.2026"
     url: https://upl.uz/sport/69024-news.html
-draft: true
+draft: false
 ---
 
 Javohir Sindarov Jenevada jahon chempionligi uchun oʻynalgan match yopilish marosimida shaxmat tojini oldi. Bu haqda UzDaily va Upl.uz xabar beradi. Marosimda Oʻzbekiston davlat madhiyasi yangradi.

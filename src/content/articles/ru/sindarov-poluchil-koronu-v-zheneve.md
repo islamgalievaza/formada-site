@@ -22,7 +22,7 @@ sources:
     url: https://www.uzdaily.uz/ru/sindarov-poluchil-shakhmatnuiu-koronu-na-tseremonii-v-zheneve/
   - title: "Upl.uz: Узбекский гроссмейстер Джавохир Синдаров получил корону чемпиона мира по шахматам, 12.12.2026"
     url: https://upl.uz/sport/69024-news.html
-draft: true
+draft: false
 ---
 
 Жавохир Синдаров получил шахматную корону на церемонии закрытия матча за звание чемпиона мира в Женеве. Об этом сообщают UzDaily и Upl.uz. На церемонии прозвучал государственный гимн Узбекистана.
