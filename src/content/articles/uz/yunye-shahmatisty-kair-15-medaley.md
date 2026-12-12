@@ -21,7 +21,7 @@ date: 2026-12-12
 sources:
   - title: "UzA: Yosh shaxmatchilarimiz jahon chempionatida 15 ta medal qoʻlga kiritdi"
     url: https://uza.uz/ru/posts/nashi-yunye-shaxmatisty-zavoevali-15-medaley-na-chempionate-mira_957905
-draft: true
+draft: false
 ---
 
 Qohirada FIDE yoshlar oʻrtasida rapid va blits boʻyicha jahon chempionatining rapid qismi yakunlandi — musobaqalar oltita yosh toifasida oʻtdi. Oʻzbekiston terma jamoasi **15 ta medal** qoʻlga kiritdi: 4 oltin, 6 kumush va 5 bronza. Bu haqda UzA xabar berdi. Mamlakat nomidan jami 46 shaxmatchi chiqdi.
