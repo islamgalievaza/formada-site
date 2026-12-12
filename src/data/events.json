@@ -644,5 +644,23 @@
   "reg_url": "https://playon.uz/tournaments/cmxeg0ty2002a01nzgvda2wcm",
   "source_url": "https://playon.uz/tournaments/cmxeg0ty2002a01nzgvda2wcm",
   "source": "PlayOn"
+ },
+ {
+   "id": "ecoqanot-run-12dec",
+   "title": "Забег Eco Qanot на 5 км в Ботаническом саду",
+   "type": "run",
+   "date": "2026-12-12",
+   "end_date": null,
+   "time": "14:00",
+   "place": "Ташкентский ботанический сад имени Ф. Н. Русанова",
+   "address": "ул. Богишамол, 232",
+   "district": null,
+   "price_uzs": 25000,
+   "price_note": "участие по предварительной регистрации",
+   "level": "all",
+   "desc": "Финальный забег первого сезона бегового клуба Eco Qanot, дистанция 5 км. Всем участникам — сертификаты и вода, победителям — медали и дипломы.",
+   "reg_url": "https://www.afisha.uz/ru/sport/2026/12/11/ecoqanot1212",
+   "source_url": "https://www.afisha.uz/ru/sport/2026/12/11/ecoqanot1212",
+   "source": "Afisha.uz"
  }
 ]
