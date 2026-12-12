@@ -25,7 +25,7 @@ photo:
   author: "Free Press Journal"
   url: https://www.freepressjournal.in/sports/world-chess-championship-2026-javokhir-sindarov-beats-d-gukesh-to-lift-world-title-check-how-much-prize-money-the-uzbekistan-grandmaster-won
   source: "Free Press Journal"
-draft: true
+draft: false
 ---
 
 Три дня назад, когда матч ещё шёл, мы писали про [600 000 долларов за три победы Синдарова](/ru/zhurnal/600-tysyach-dollarov-sindarov-tri-pobedy/) и честно признали: как делится остальная сумма, мы не знаем. Теперь матч закончился [счётом 7,5 : 5,5](/ru/zhurnal/sindarov-chempion-mira-2026/), и итоговые цифры известны. Это наша «цифра дня»: **1 450 000 долларов**.
@@ -59,6 +59,6 @@ draft: true
 
 Чек Синдарова — 1 450 000 долларов, и он складывается из двух частей, которые легко спутать: 600 000 он заработал партиями, 850 000 — самим фактом, что дошёл до матча за корону. Для страны, где [ещё недавно шахматист № 46 мира](/ru/zhurnal/vidonyak-trener-sindarova-metod/) был скорее поводом для гордости, чем профессией с миллионными доходами, эта цифра меняет разговор о том, чего стоит шахматная карьера. Это наша оценка, а не данные организаторов.
 
-Подробнее о самом игроке — в [биографии Жавохира Синдарова](/ru/zhurnal/zhavohir-sindarov-biografiya/).
+Подробнее о самом игроке — в биографии Жавохира Синдарова.
 
 <i>* ТАЙ-БРЕЙК — дополнительные быстрые партии, если после 14 основных счёт равный.</i>

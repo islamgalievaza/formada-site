@@ -25,7 +25,7 @@ photo:
   author: "Free Press Journal"
   url: https://www.freepressjournal.in/sports/world-chess-championship-2026-javokhir-sindarov-beats-d-gukesh-to-lift-world-title-check-how-much-prize-money-the-uzbekistan-grandmaster-won
   source: "Free Press Journal"
-draft: true
+draft: false
 ---
 
 Uch kun oldin, match hali davom etayotganda, biz [Sindarovning uch gʻalabasi uchun 600 000 dollar](/uz/zhurnal/600-tysyach-dollarov-sindarov-tri-pobedy/) haqida yozgandik va ochiq tan olgandik: qolgan summa qanday boʻlinishini bilmaymiz. Endi match [7,5 : 5,5 hisobida tugadi](/uz/zhurnal/sindarov-chempion-mira-2026/), yakuniy raqamlar maʼlum. Bu bizning «kun raqami»: **1 450 000 dollar**.
@@ -59,6 +59,6 @@ Chess.com maʼlumotiga koʻra, qoida shunday: sovrin jamgʻarmasi — 2,5 mln do
 
 Sindarovning cheki — 1 450 000 dollar va u adashtirish oson ikki qismdan iborat: 600 000 ni partiyalar bilan topdi, 850 000 ni — toj uchun matchga chiqqanining oʻzi bilan. [Yaqin vaqtgacha dunyoda 46-oʻrindagi shaxmatchi](/uz/zhurnal/vidonyak-trener-sindarova-metod/) mamlakat uchun faxrlanish sababi boʻlib, million dollarlik daromadli kasb emas edi; bu raqam shaxmat karyerasi qancha turishi haqidagi suhbatni oʻzgartiradi. Bu bizning bahomiz, tashkilotchilar maʼlumoti emas.
 
-Oʻyinchi haqida batafsil — [Javohir Sindarov tarjimai holida](/uz/zhurnal/zhavohir-sindarov-biografiya/).
+Oʻyinchi haqida batafsil — Javohir Sindarov tarjimai holida.
 
 <i>* TAY-BREK — 14 ta asosiy partiyadan keyin hisob teng boʻlsa, oʻynaladigan qoʻshimcha tezkor partiyalar.</i>
