@@ -26,7 +26,7 @@ sources:
     url: https://kun.uz/news/2026/12/10/ozbekneftgaz-rivaldoning-qarzini-tolamasligini-malum-qildi-64227
   - title: "Kun.uz (EN): Government steps in with UZS 5bn to support Bunyodkor FC, 03.08.2026"
     url: https://kun.uz/en/news/2026/08/03/government-steps-in-with-uzs-5bn-to-support-bunyodkor-fc
-draft: true
+draft: false
 ---
 
 «Бунёдкор» остался в Суперлиге, но вопрос о деньгах клуба открыт: долг перед бразильцем Ривалдо — около 60 млрд сумов, и неделю назад казалось, что платить будет «Узбекнефтегаз». Потом компания ответила: клубы она не финансирует. Разбираем, что тут правда.

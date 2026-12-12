@@ -26,7 +26,7 @@ sources:
     url: https://kun.uz/news/2026/12/10/ozbekneftgaz-rivaldoning-qarzini-tolamasligini-malum-qildi-64227
   - title: "Kun.uz (EN): Government steps in with UZS 5bn to support Bunyodkor FC, 03.08.2026"
     url: https://kun.uz/en/news/2026/08/03/government-steps-in-with-uzs-5bn-to-support-bunyodkor-fc
-draft: true
+draft: false
 ---
 
 «Bunyodkor» Superligada qoldi, ammo klub pullari haqidagi savol ochiq: braziliyalik Rivaldo oldidagi qarz taxminan 60 mlrd soʻm, bir hafta oldin esa uni «Oʻzbekneftgaz» toʻlaydigandek tuyulgan edi. Keyin kompaniya klublarni moliyalashtirmasligini bildirdi. Bunda nima haqiqat — tahlil qilamiz.

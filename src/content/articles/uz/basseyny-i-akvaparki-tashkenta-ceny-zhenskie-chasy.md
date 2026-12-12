@@ -19,7 +19,7 @@ sources:
     url: https://www.nchpl.uz/ru/posts/toshkentdagi-akvaparklar
   - title: "OpenStreetMap: Toshkent basseynlari (joylar katalogimiz)"
     url: https://www.openstreetmap.org
-draft: true
+draft: false
 ---
 
 Toshkentda suzish bir kirishga 60–200 ming soʻm turadi, ayollar soatlari va chegirmalar esa suv bor deyarli har joyda bor. Biz Milliy kutubxonaning ikki yangi sharhidan (2026-yil iyun) narxlarni yigʻdik va bitta kirish aslida qancha turishini hisobladik. Narxlar oʻzgargan boʻlishi mumkin — **borishdan oldin qoʻngʻiroq qiling yoki muassasaning Instagramiga yozing**.
@@ -60,7 +60,7 @@ Seshanba yoki payshanba kuni 50% chegirma bilan borsangiz, «Quyoshli shahar»da
 
 ## Katalogimizda nima bor
 
-[Joylar katalogida](/uz/mesto/) ochiq xaritalardan yigʻilgan Toshkentning 19 ta basseyni bor. Narxlar yoʻq, ish vaqti ham hammasida maʼlum emas. Maʼlumoti borlari:
+Joylar katalogida ochiq xaritalardan yigʻilgan Toshkentning 19 ta basseyni bor. Narxlar yoʻq, ish vaqti ham hammasida maʼlum emas. Maʼlumoti borlari:
 
 - [Suv sporti saroyi](/uz/mesto/suv-sport-saroyi-tashkent/) (Iftixor koʻchasi, 1): du–sha 06:00–22:00, ya 06:00–18:00; oyning oxirgi yakshanbasi dam olish kuni.
 - [Oʻzbekiston Milliy universiteti suv sport saroyi](/uz/mesto/ozbekiston-milliy-universitet-suv-sport-saroyi-tashkent/): du–sha 08:00–21:30.

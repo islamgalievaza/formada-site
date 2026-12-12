@@ -22,7 +22,7 @@ sources:
     url: https://uza.uz/ru/posts/kogda-sostoitsya-vruchenie-mirovoy-shaxmatnoy-korony-javoxiru-sindarovu_957449
   - title: "Stadion.uz: Жавоҳир Синдоровга жаҳон шахмат тожи қачон ва қаерда топширилиши маълум бўлди"
     url: https://stadion.uz/n/593804/
-draft: true
+draft: false
 ---
 
 Javohir Sindarovga shaxmat tojini **bugun, shanba, 12-dekabr kuni Toshkent vaqti bilan soat 22:00 da** topshirishadi. Bu haqda UzA Oʻzbekiston shaxmat federatsiyasiga tayanib xabar beradi; sana, vaqt va joyni Stadion.uz ham tasdiqlaydi.
@@ -37,4 +37,4 @@ Unvonni Sindarov 10-dekabr kuni 13-partiyani durang bilan yakunlab, 7,5 : 5,5 hi
 
 ## Biz nima qilamiz
 
-Marosimni kuzatamiz va kanalda qanday oʻtganini aytib beramiz. Match va yangi chempion haqida hammasi — [match yakunlari tahlili](/uz/zhurnal/sindarov-chempion-mira-2026/) va [Sindarov tarjimai holi](/uz/zhurnal/zhavohir-sindarov-biografiya/) maqolalarida.
+Marosimni kuzatamiz va kanalda qanday oʻtganini aytib beramiz. Match va yangi chempion haqida hammasi — [match yakunlari tahlili](/uz/zhurnal/sindarov-chempion-mira-2026/) va Sindarov tarjimai holi maqolalarida.
