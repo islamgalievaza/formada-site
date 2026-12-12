@@ -149,6 +149,18 @@ const ui = {
         const t = v('min'), w = v('weight'); if (!t || !w) return;
         set(0, `${nf(12 * w * t / 60)} ${W.kcal}`); set(1, `${nf(12 * w / 6)} ${W.kcal}`); set(2, nf(t * 120));
       },
+      'kalorii-plavaniya'() {
+        const t = v('min'), w = v('weight'); if (!t || !w) return;
+        set(0, `${nf(6 * w * t / 60)} ${W.kcal}`); set(1, `${nf(6 * w / 6)} ${W.kcal}`); set(2, nf(t * 50));
+      },
+      'kalorii-hodby'() {
+        const t = v('min'), w = v('weight'); if (!t || !w) return;
+        set(0, `${nf(4 * w * t / 60)} ${W.kcal}`); set(1, `${nf(4 * w / 6)} ${W.kcal}`); set(2, nf(t * 110));
+      },
+      'kalorii-velosipeda'() {
+        const t = v('min'), w = v('weight'); if (!t || !w) return;
+        set(0, `${nf(8 * w * t / 60)} ${W.kcal}`); set(1, `${nf(8 * w / 6)} ${W.kcal}`); set(2, nf(t * 17 / 60, 1));
+      },
       'temp-bega'() {
         const d = v('dist'), t = v('min') * 60 + v('sec'); if (!d || !t) return;
         const mmss = (x) => { x = Math.round(x); return `${Math.floor(x / 60)}:${String(x % 60).padStart(2, '0')}`; };
