@@ -26,7 +26,7 @@ photo:
   license: "CC BY-SA 4.0"
   licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
   source: "Wikimedia Commons"
-draft: true
+draft: false
 ---
 
 Oʻzgidromet ogohlantirdi: kelgusi uch kunda Toshkentda havo ifloslanish darajasi ortishi mumkin. Sinoptiklarga koʻra, hafta davomida poytaxtda havo sovuq va yogʻinsiz boʻladi: kunduz +1…+7 °C, tunda −4…−5 °C. Xabarda ifloslanishning aniq raqami (AQI yoki zarrachalar konsentratsiyasi) yoʻq. Quyida muammo qayerdan kelishini va telefondagi indeksni qanday oʻqishni tushuntiramiz.
