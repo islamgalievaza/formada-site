@@ -20,7 +20,7 @@ photo:
   author: "FIDE / Michal Walusza"
   url: https://www.gazeta.uz/ru/2026/12/12/gukesh-sindarov/
   source: "FIDE (через Gazeta.uz)"
-draft: true
+draft: false
 ---
 
 Бывший чемпион мира Доммараджу Гукеш после поражения в матче за корону высоко оценил Жавохира Синдарова. Об этом пишет Gazeta.uz со ссылкой на интервью индийца Международной шахматной федерации (FIDE) и ChessBase India от 11 декабря.

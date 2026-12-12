@@ -20,7 +20,7 @@ photo:
   author: "FIDE / Michal Walusza"
   url: https://www.gazeta.uz/ru/2026/12/12/gukesh-sindarov/
   source: "FIDE (Gazeta.uz orqali)"
-draft: true
+draft: false
 ---
 
 Sobiq jahon chempioni Dommaraju Gukesh shaxmat tojiga matchdagi magʻlubiyatdan soʻng Javohir Sindarovni yuqori baholadi. Bu haqda Gazeta.uz Hindiston vakilining Xalqaro shaxmat federatsiyasi (FIDE) va ChessBase India’ga 11-dekabrdagi intervyusiga tayanib yozgan.
