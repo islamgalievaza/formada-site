@@ -83,6 +83,15 @@ def media_url(video):
     url = ("https://github.com/islamgalievaza/formada-site.git" if pathlib.Path("/home/user/formada-site/.git").is_dir() or not key.exists()
            else f"https://x-access-token:{key.read_text().strip()}@github.com/islamgalievaza/formada-site.git")
     name = f"reel-{uuid.uuid4().hex[:10]}.mp4"
+    video = pathlib.Path(video)
+    if video.stat().st_size > 95_000_000:   # 12.12: GitHub не принимает файлы >100 МБ; Instagram всё равно пережимает до ~4 Мбит/с
+        import tempfile
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], capture_output=True, text=True).stdout.strip() or 60)
+        kbps = min(8000, int(88_000_000 * 8 / 1000 / dur) - 160)
+        small = pathlib.Path(tempfile.gettempdir()) / f"ig-{video.stem}.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-c:v", "libx264", "-preset", "medium", "-b:v", f"{kbps}k", "-maxrate", f"{kbps}k",
+                        "-bufsize", f"{2*kbps}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(small)], check=True)
+        video = small
     g = lambda *a, inp=None: subprocess.run(["git", *a], cwd=site, input=inp, capture_output=True, text=True, check=True).stdout.strip()
     blob = g("hash-object", "-w", str(video))
     tree = g("mktree", inp=f"100644 blob {blob}\t{name}\n")
