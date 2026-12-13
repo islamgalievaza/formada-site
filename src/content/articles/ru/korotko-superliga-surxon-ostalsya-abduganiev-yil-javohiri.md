@@ -20,7 +20,7 @@ sources:
     url: https://www.instagram.com/p/Dg1vVMzDaW1/
   - title: "ПФЛ (Instagram): «Динамо» и Вадим Абрамов"
     url: https://www.instagram.com/p/Dg2xkhKNB7F/
-draft: true
+draft: false
 ---
 
 Профессиональная футбольная лига Узбекистана (ПФЛ) в Instagram сообщила о финале переходной серии и других итогах 12 декабря.

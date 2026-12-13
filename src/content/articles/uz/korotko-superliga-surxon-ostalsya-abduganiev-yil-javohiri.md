@@ -20,7 +20,7 @@ sources:
     url: https://www.instagram.com/p/Dg1vVMzDaW1/
   - title: "PFL (Instagram): «Dinamo» va Vadim Abramov"
     url: https://www.instagram.com/p/Dg2xkhKNB7F/
-draft: true
+draft: false
 ---
 
 Professional futbol ligasi (PFL) Instagramda 12-dekabr kungi oʻtish oʻyini va boshqa yangiliklar haqida xabar berdi.
