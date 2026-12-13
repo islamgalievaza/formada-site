@@ -161,6 +161,14 @@ const ui = {
         const t = v('min'), w = v('weight'); if (!t || !w) return;
         set(0, `${nf(8 * w * t / 60)} ${W.kcal}`); set(1, `${nf(8 * w / 6)} ${W.kcal}`); set(2, nf(t * 17 / 60, 1));
       },
+      'kalorii-yogi'() {
+        const t = v('min'), w = v('weight'); if (!t || !w) return;
+        set(0, `${nf(3 * w * t / 60)} ${W.kcal}`); set(1, `${nf(3 * w / 6)} ${W.kcal}`); set(2, `${nf(3 * w)} ${W.kcal}`);
+      },
+      'kalorii-silovoy'() {
+        const t = v('min'), w = v('weight'); if (!t || !w) return;
+        set(0, `${nf(3.5 * w * t / 60)} ${W.kcal}`); set(1, `${nf(3.5 * w / 6)} ${W.kcal}`); set(2, `${nf(3.5 * w)} ${W.kcal}`);
+      },
       'temp-bega'() {
         const d = v('dist'), t = v('min') * 60 + v('sec'); if (!d || !t) return;
         const mmss = (x) => { x = Math.round(x); return `${Math.floor(x / 60)}:${String(x % 60).padStart(2, '0')}`; };

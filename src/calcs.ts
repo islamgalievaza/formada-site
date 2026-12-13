@@ -594,6 +594,116 @@ export const CALCS: Calc[] = [
     },
     cta: { ru: 'Тренер Formada составит план велотренировок под ваш вес и цель', uz: 'Formada murabbiyi vazn va maqsadingizga mos velosiped mashgʻulotlari rejasini tuzadi' },
   },
+  {
+    slug: 'kalorii-yogi', icon: 'heart',
+    fields: [{ id: 'min', kind: 'num', min: 1, max: 480, value: 60, label: { ru: 'Время, минут', uz: 'Vaqt, daqiqa' } }, weight],
+    out: { ru: ['Сожжёте калорий', 'Калорий за 10 минут', 'Калорий за час'], uz: ['Yoqiladigan kaloriya', '10 daqiqada kaloriya', 'Bir soatda kaloriya'] },
+    ru: {
+      "name": "Калькулятор калорий в йоге",
+      "title": "Сколько калорий сжигает йога: калькулятор по весу и времени",
+      "desc": "Введите вес и время занятия — узнайте, сколько калорий сжигает йога. Сколько уходит за 30, 60 минут и за час.",
+      "h1": "Сколько калорий сжигает йога: калькулятор",
+      "lead": "Введите вес и длительность занятия в минутах. Калькулятор покажет, сколько калорий вы сожжёте, сколько уходит за 10 минут и за час.",
+      "how": "Как считаем",
+      "howText": "Спокойная йога (хатха) — нагрузка примерно в 3 раза выше покоя (3 MET*). Калории = 3 × вес в кг × время в часах. Например, при весе 70 кг за час уходит около 210 ккал, за 30 минут — около 105 ккал. Динамичные стили (виньяса, аштанга) дают больше — около 4–5 MET. Расчёт приблизительный. * MET — единица нагрузки: 1 MET — расход в покое.",
+      "faq": [
+            {
+                  "q": "Сколько калорий сжигает час йоги?",
+                  "a": "При весе 70 кг в спокойном стиле — около 210 ккал, при 60 кг — около 180, при 90 кг — около 270."
+            },
+            {
+                  "q": "Можно ли похудеть на йоге?",
+                  "a": "Йога сжигает меньше калорий, чем бег или плавание, но помогает гибкости, осанке и сну. Для похудения её сочетают с питанием и кардио."
+            },
+            {
+                  "q": "Какая йога сжигает больше калорий?",
+                  "a": "Динамичные стили — виньяса и аштанга: примерно 4–5 MET против 3 MET у спокойной хатха-йоги."
+            }
+      ]
+},
+    uz: {
+      "name": "Yogada kaloriya kalkulyatori",
+      "title": "Yoga necha kaloriya yoqadi: vazn va vaqt boʻyicha kalkulyator",
+      "desc": "Vazn va mashgʻulot vaqtini kiriting — yoga necha kaloriya yoqishini bilib oling. 30 va 60 daqiqada hamda bir soatda qancha ketadi.",
+      "h1": "Yoga necha kaloriya yoqadi: kalkulyator",
+      "lead": "Vazn va mashgʻulot davomiyligini daqiqada kiriting. Kalkulyator qancha kaloriya yoqishingizni, 10 daqiqada va bir soatda qancha ketishini koʻrsatadi.",
+      "how": "Qanday hisoblaymiz",
+      "howText": "Sokin yoga (hatha) — tinch holatdagidan taxminan 3 baravar yuqori yuklama (3 MET*). Kaloriya = 3 × vazn kg × vaqt soatda. Masalan, 70 kg vaznda bir soatda taxminan 210 kkal, 30 daqiqada — taxminan 105 kkal ketadi. Dinamik uslublar (vinyasa, ashtanga) koʻproq beradi — taxminan 4–5 MET. Hisob taxminiy. * MET — yuklama birligi: 1 MET — tinch holatdagi sarf.",
+      "faq": [
+            {
+                  "q": "Yoga bir soatda necha kaloriya yoqadi?",
+                  "a": "70 kg vaznda sokin uslubda — taxminan 210 kkal, 60 kg da — taxminan 180, 90 kg da — taxminan 270."
+            },
+            {
+                  "q": "Yoga bilan ozish mumkinmi?",
+                  "a": "Yoga yugurish yoki suzishdan kam kaloriya yoqadi, lekin egiluvchanlik, qomat va uyquga yordam beradi. Ozish uchun uni ovqatlanish va kardio bilan birga qilishadi."
+            },
+            {
+                  "q": "Qaysi yoga koʻproq kaloriya yoqadi?",
+                  "a": "Dinamik uslublar — vinyasa va ashtanga: taxminan 4–5 MET, sokin hatha-yogada esa 3 MET."
+            }
+      ]
+},
+    cta: {
+      "ru": "Тренер Formada составит план занятий и питания под ваш вес и цель",
+      "uz": "Formada murabbiyi vazn va maqsadingizga mos mashgʻulot va ovqatlanish rejasini tuzadi"
+},
+  },
+  {
+    slug: 'kalorii-silovoy', icon: 'barbell',
+    fields: [{ id: 'min', kind: 'num', min: 1, max: 480, value: 60, label: { ru: 'Время, минут', uz: 'Vaqt, daqiqa' } }, weight],
+    out: { ru: ['Сожжёте калорий', 'Калорий за 10 минут', 'Калорий за час'], uz: ['Yoqiladigan kaloriya', '10 daqiqada kaloriya', 'Bir soatda kaloriya'] },
+    ru: {
+      "name": "Калькулятор калорий в силовой тренировке",
+      "title": "Сколько калорий сжигает силовая тренировка: калькулятор по весу и времени",
+      "desc": "Введите вес и время тренировки с железом — узнайте, сколько калорий сжигает силовая тренировка в зале за 30, 60 минут и за час.",
+      "h1": "Сколько калорий сжигает силовая тренировка: калькулятор",
+      "lead": "Введите вес и длительность силовой тренировки в минутах. Калькулятор покажет, сколько калорий вы сожжёте, сколько уходит за 10 минут и за час.",
+      "how": "Как считаем",
+      "howText": "Силовая тренировка с обычными паузами между подходами — нагрузка примерно в 3,5 раза выше покоя (3,5 MET*). Калории = 3,5 × вес в кг × время в часах. Например, при весе 70 кг за час уходит около 245 ккал, за 30 минут — около 123 ккал. Круговая тренировка почти без пауз сжигает больше — около 6 MET. Расчёт приблизительный. * MET — единица нагрузки: 1 MET — расход в покое.",
+      "faq": [
+            {
+                  "q": "Сколько калорий сжигает час в зале с железом?",
+                  "a": "При весе 70 кг с обычными паузами — около 245 ккал, при 60 кг — около 210, при 90 кг — около 315."
+            },
+            {
+                  "q": "Силовая или кардио — что лучше для похудения?",
+                  "a": "Кардио сжигает больше калорий прямо на занятии, а силовая сохраняет мышцы при дефиците калорий. Лучше сочетать оба вида."
+            },
+            {
+                  "q": "Почему на тренажёре показывает больше калорий?",
+                  "a": "Браслеты и тренажёры часто завышают расход. Ориентируйтесь на расчёт по MET как на более осторожную оценку."
+            }
+      ]
+},
+    uz: {
+      "name": "Kuch mashgʻulotida kaloriya kalkulyatori",
+      "title": "Kuch mashgʻuloti necha kaloriya yoqadi: vazn va vaqt boʻyicha kalkulyator",
+      "desc": "Vazn va temir bilan mashgʻulot vaqtini kiriting — zalda kuch mashgʻuloti 30, 60 daqiqada va bir soatda necha kaloriya yoqishini bilib oling.",
+      "h1": "Kuch mashgʻuloti necha kaloriya yoqadi: kalkulyator",
+      "lead": "Vazn va kuch mashgʻuloti davomiyligini daqiqada kiriting. Kalkulyator qancha kaloriya yoqishingizni, 10 daqiqada va bir soatda qancha ketishini koʻrsatadi.",
+      "how": "Qanday hisoblaymiz",
+      "howText": "Yondashuvlar orasida odatiy tanaffuslar bilan kuch mashgʻuloti — tinch holatdagidan taxminan 3,5 baravar yuqori yuklama (3,5 MET*). Kaloriya = 3,5 × vazn kg × vaqt soatda. Masalan, 70 kg vaznda bir soatda taxminan 245 kkal, 30 daqiqada — taxminan 123 kkal ketadi. Deyarli tanaffussiz aylanma mashgʻulot koʻproq yoqadi — taxminan 6 MET. Hisob taxminiy. * MET — yuklama birligi: 1 MET — tinch holatdagi sarf.",
+      "faq": [
+            {
+                  "q": "Zalda temir bilan bir soat necha kaloriya yoqadi?",
+                  "a": "70 kg vaznda odatiy tanaffuslar bilan — taxminan 245 kkal, 60 kg da — taxminan 210, 90 kg da — taxminan 315."
+            },
+            {
+                  "q": "Ozish uchun nima yaxshi: kuch yoki kardio?",
+                  "a": "Kardio mashgʻulotning oʻzida koʻproq kaloriya yoqadi, kuch mashgʻuloti esa kaloriya tanqisligida mushaklarni saqlaydi. Ikkalasini birga qilgan yaxshi."
+            },
+            {
+                  "q": "Trenajor nega koʻproq kaloriya koʻrsatadi?",
+                  "a": "Bilaguzuk va trenajorlar sarfni koʻpincha oshirib koʻrsatadi. MET boʻyicha hisobni ehtiyotkorroq baho deb oling."
+            }
+      ]
+},
+    cta: {
+      "ru": "Тренер Formada составит силовую программу и питание под ваш вес и цель",
+      "uz": "Formada murabbiyi vazn va maqsadingizga mos kuch dasturi va ovqatlanish rejasini tuzadi"
+},
+  },
 ];
 
 export const calcBySlug = Object.fromEntries(CALCS.map((c) => [c.slug, c]));
