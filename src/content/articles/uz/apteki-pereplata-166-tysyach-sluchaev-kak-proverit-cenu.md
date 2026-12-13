@@ -24,7 +24,7 @@ photo:
   caption: "Dorixona javoni. Surat: Anhor.uz"
   author: "Anhor.uz"
   url: https://anhor.uz/ru/news/zavyshenie-tsen-lekarstva-uzbekistan-166-tysjach
-draft: true
+draft: false
 ---
 
 Dori — tanlovi deyarli yoʻq xarid: kerakli dorini shifokor yozib bergan, xaridor esa beriganini oladi. Shu sababli Raqobat qoʻmitasining raqamlari yoqimsiz. Bizning fikrimiz: narxni xariddan oldin xaridorning oʻzi tekshirishi kerak, chunki davlat tekshiruvi hozircha sotuvdan keyin keladi.
