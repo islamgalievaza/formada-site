@@ -21,7 +21,7 @@ photo:
   author: "Upl.uz (скриншот игры)"
   url: https://upl.uz/obshestvo/69023-news.html
   source: "Upl.uz"
-draft: true
+draft: false
 ---
 
 Counter-Strike skini haqidagi xabar bilan birga Sindarov atrofida ota-onalar uchun qoʻrqinchliroq hikoya ham paydo boʻldi: agenti Tom Gildning aytishicha, murabbiylardan biri chempionga taʼsir oʻtkazishni soʻragan, chunki u har tun taxminan ikki soat CS oʻynagan (Gildning X’dagi yozuvini [UzDaily](https://www.uzdaily.uz/ru/sindarovu-podarili-zhelannye-skiny-dlia-counter-strike-2/) shunday bayon qiladi). Shu Gild hazillashib unga Dragon Lore skinini va'da qilgan. Bu yerda nima aniq maʼlum, nima yoʻq? Va undan nimani olish kerak?

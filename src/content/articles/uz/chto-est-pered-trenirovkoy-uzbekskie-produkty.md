@@ -29,7 +29,7 @@ sources:
     url: https://fdc.nal.usda.gov/
   - title: "Formada: mahsulotlar kaloriyasi jadvali"
     url: https://formada.uz/uz/kaloriya/
-draft: true
+draft: false
 ---
 
 Zalga yangi kelganning asosiy savoli: kuch yetishi va yugurish yoʻlkasida koʻngil aynimasligi uchun nima yeyish kerak? Javob qisqa: **mashgʻulotdan 1–3 soat oldin uglevod, bevosita oldidan esa kam yogʻ va kam kletchatka (qoʻpol tolalar)**. Quyida bu likoblarda va porsiyalarda nimani anglatishini koʻrsatamiz. Raqamlar [kaloriya jadvalimizdan](/uz/kaloriya/) olingan, u USDA maʼlumotlariga asoslangan.
@@ -69,14 +69,14 @@ Bu yerda tez uglevodlar va kam kletchatka kerak — oshqozon ogʻirlashmasligi u
 | [Oq non](/uz/kaloriya/produkt/hleb-belyy/) | 1 boʻlak, 29 g | 14 g | 77 |
 | [Olma](/uz/kaloriya/produkt/yabloko/) | 1 oʻrtacha, 182 g | 25 g | 95 |
 
-Quritilgan mevalar sumkada yotadi, qulay. Lekin ularning bir grammida yangi mevadan uch-toʻrt baravar koʻp kaloriya bor — buni [xurmo va anorda allaqachon hisoblagan edik](/uz/zhurnal/kaloriynost-zimnih-fruktov-hurma-granat/). Mashgʻulot ogʻir boʻlsa va ertalab och qoringa borsangiz, banan yoki bir-ikki finik — oqilona minimum.
+Quritilgan mevalar sumkada yotadi, qulay. Lekin ularning bir grammida yangi mevadan uch-toʻrt baravar koʻp kaloriya bor — buni [xurmo va anorda allaqachon hisoblagan edik](/ru/zhurnal/kaloriynost-zimnih-fruktov-hurma-granat/). Mashgʻulot ogʻir boʻlsa va ertalab och qoringa borsangiz, banan yoki bir-ikki finik — oqilona minimum.
 
 ## Zalga borishdan oldin nimani olmaslik kerak
 
 - **Yogʻli va qovurilgan** — moyi koʻp palov, somsa, chebureklar. Yogʻ hazmni sekinlashtiradi, oshqozondagi ogʻirlik kafolatlangan.
 - **Koʻp kletchatka** — butun donli non, bir soat oldin katta likob sabzavot va dukkaklilar: [butun donli nonda](/uz/kaloriya/produkt/hleb-celnozernovoy/) 100 g ga 6 g kletchatka bor, oq nonda — 2,7 g.
 - **Katta porsiya tvorog**: [bir stakan tvorog](/uz/kaloriya/produkt/tvorog/) — 23 g oqsil va 9 g yogʻ, uglevod esa atigi 7 g. Kechki ovqat yoki mashgʻulotdan keyin ajoyib, lekin «yoqilgʻi» sifatida emas.
-- **Shirin gazli ichimliklar va energetiklar** — foydasiz kaloriya; bu haqda [ichimliklar jadvalida](/uz/zhurnal/kaloriynost-napitkov-pivo-vino-kola/) yozgan edik.
+- **Shirin gazli ichimliklar va energetiklar** — foydasiz kaloriya; bu haqda [ichimliklar jadvalida](/ru/zhurnal/kaloriynost-napitkov-pivo-vino-kola/) yozgan edik.
 
 ## Kun uchun misollar
 

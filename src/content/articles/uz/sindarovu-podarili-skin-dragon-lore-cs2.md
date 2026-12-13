@@ -21,7 +21,7 @@ photo:
   author: "FIDE (UzDaily orqali)"
   url: https://www.uzdaily.uz/ru/sindarovu-podarili-zhelannye-skiny-dlia-counter-strike-2/
   source: "UzDaily"
-draft: true
+draft: false
 ---
 
 Dunyo shaxmat chempioni Javohir Sindarov muxlisdan uzoq kutgan sovgʻasini oldi. 12-dekabr kuni u Instagram Stories’da Qe2 nomli foydalanuvchining oʻyin ichidagi buyum almashuvi taklifi skrinshotini joylab, joʻnatuvchiga ertalabini yoqimli qilgani uchun minnatdorchilik bildirdi. Gap Counter-Strike 2 oʻyini uchun AWP Dragon Lore skini* haqida — buni UzDaily xabar qilmoqda.

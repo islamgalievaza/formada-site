@@ -21,7 +21,7 @@ photo:
   author: "FIDE (через UzDaily)"
   url: https://www.uzdaily.uz/ru/sindarovu-podarili-zhelannye-skiny-dlia-counter-strike-2/
   source: "UzDaily"
-draft: true
+draft: false
 ---
 
 Чемпион мира по шахматам Жавохир Синдаров получил от поклонника подарок, который хотел давно. 12 декабря он выложил в Instagram Stories скриншот предложения обмена внутриигровым предметом от пользователя с ником Qe2 и поблагодарил отправителя за то, что тот сделал ему утро приятнее. Речь о скине* AWP Dragon Lore для игры Counter-Strike 2 — об этом сообщает UzDaily.

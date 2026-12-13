@@ -21,7 +21,7 @@ photo:
   author: "Upl.uz (скриншот игры)"
   url: https://upl.uz/obshestvo/69023-news.html
   source: "Upl.uz"
-draft: true
+draft: false
 ---
 
 Вместе с новостью о скине для Counter-Strike вокруг Синдарова всплыла история пострашнее для родителей: по словам его агента Тома Гилда, один из тренеров просил повлиять на чемпиона, потому что тот каждую ночь около двух часов играл в CS (так пересказывает пост Гилда в X издание [UzDaily](https://www.uzdaily.uz/ru/sindarovu-podarili-zhelannye-skiny-dlia-counter-strike-2/)). Тот же Гилд в шутку обещал ему в подарок скин Dragon Lore. Что здесь точно известно, а что — нет? И что из этого вынести?
