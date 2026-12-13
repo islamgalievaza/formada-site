@@ -26,7 +26,7 @@ photo:
   caption: "Javohir Sindarov Jenevada Oʻzbekiston bayrogʻi bilan. Surat: DT Next"
   author: "DT Next"
   url: https://www.dtnext.in/news/sports/from-0-8-to-world-champion-javokhir-sindarovs-road-to-dethroning-gukesh
-draft: true
+draft: false
 ---
 
 **8 dan 0.** Javohir Sindarov birinchi turnirida shuncha ochko yigʻdi. DT Next va ChessKid maʼlumotiga koʻra, u taxminan toʻrt yarim yoshda edi, figuralar yurishini esa startdan bir hafta oldin oʻrgangan. U barcha partiyalarni yutqazdi. Bugun esa shu odam — [jahon chempioni, matchni 7,5 : 5,5 hisobida yutgan](/uz/zhurnal/sindarov-chempion-mira-2026/).
@@ -36,7 +36,7 @@ draft: true
 - Shaxmatni unga bobosi Komil Sindarov oʻrgatgan.
 - Birinchi turnir — barcha partiyalar yutqazilgan. Nashrlar mayda tafsilotlarda farq qiladi: Open va DT Next sakkizta magʻlubiyat haqida yozadi, ChessKid raqamni keltirmaydi. Biz raqamni ikki nashr sarlavhasidan oldik va uni taxminiy deb hisoblaymiz.
 - ChessKid maʼlumotiga koʻra, yarim yildan keyin u oilada eng kuchli oʻyinchi boʻlgan, olti yoshida esa 7 yoshgacha Osiyo maktab birinchiligini yutgan.
-- Keyin — [12 yoshda grossmeyster](/uz/zhurnal/zhavohir-sindarov-biografiya/), 2025-yil Jahon kubogi va 2026-yil nomzodlar turniri gʻolibi.
+- Keyin — 12 yoshda grossmeyster, 2025-yil Jahon kubogi va 2026-yil nomzodlar turniri gʻolibi.
 
 ## Oddiy hisob
 
