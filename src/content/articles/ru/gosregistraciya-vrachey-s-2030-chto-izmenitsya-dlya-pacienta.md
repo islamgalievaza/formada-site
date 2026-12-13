@@ -26,7 +26,7 @@ photo:
   caption: "Врач со стетоскопом. Фото: Yuz.uz"
   author: "Yuz.uz"
   url: https://yuz.uz/ru/news/s-2030-goda-zanimatsia-medicinskoi-i-farmacevticeskoi-deiatel
-draft: true
+draft: false
 ---
 
 С 2030 года для врача и фармацевта появится новое условие допуска к работе: личная государственная регистрация специалиста. Что точно решено, а что пока нет — разбираем по датам.

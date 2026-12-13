@@ -26,7 +26,7 @@ photo:
   caption: "Stetoskopli shifokor. Surat: Yuz.uz"
   author: "Yuz.uz"
   url: https://yuz.uz/ru/news/s-2030-goda-zanimatsia-medicinskoi-i-farmacevticeskoi-deiatel
-draft: true
+draft: false
 ---
 
 2030-yildan shifokor va farmatsevt uchun ishga qoʻyilishning yangi sharti paydo boʻladi: mutaxassisning shaxsiy davlat roʻyxatidan oʻtishi. Nima aniq hal qilingan, nima hali yoʻq — sanalar boʻyicha tahlil qilamiz.
