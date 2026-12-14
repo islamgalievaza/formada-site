@@ -20,7 +20,7 @@ date: 2026-12-14
 sources:
   - title: "Национальный олимпийский комитет Узбекистана в Instagram (13.12)"
     url: https://www.instagram.com/p/Dg5VP5HgEfM/
-draft: true
+draft: false
 ---
 
 Узбекский таэквондист Жасурбек Жайсунов в весовой категории до 80 кг стал серебряным призёром престижного турнира World Taekwondo Grand Slam Champions Series, который прошёл в китайском городе Уси. Об этом сообщает Национальный олимпийский комитет Узбекистана в Instagram.

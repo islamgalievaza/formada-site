@@ -20,7 +20,7 @@ date: 2026-12-14
 sources:
   - title: "O‘zbekiston Milliy olimpiya qo‘mitasi Instagramda (13.12)"
     url: https://www.instagram.com/p/Dg5VP5HgEfM/
-draft: true
+draft: false
 ---
 
 O‘zbekistonlik taekvondochi Jasurbek Jaysunov 80 kg gacha vazn toifasida Xitoyning Usi shahrida o‘tgan nufuzli World Taekwondo Grand Slam Champions Series turnirining kumush sovrindori bo‘ldi. Bu haqda O‘zbekiston Milliy olimpiya qo‘mitasi Instagramda xabar berdi.
