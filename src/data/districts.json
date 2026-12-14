@@ -17,5 +17,16 @@
   {"slug":"namangan-sh","ru":"Наманган","uz":"Namangan","city":"namangan"},
   {"slug":"navoiy-sh","ru":"Навои","uz":"Navoiy","city":"navoi"},
   {"slug":"fargona-sh","ru":"Фергана","uz":"Fargʻona","city":"fergana"},
-  {"slug":"toshkent-vil","ru":"Ташкентская область","uz":"Toshkent viloyati","city":"tashkent-region"}
+  {"slug":"toshkent-vil","ru":"Ташкентская область","uz":"Toshkent viloyati","city":"tashkent-region"},
+  {"slug":"nukus-sh","ru":"Нукус","uz":"Nukus","city":"nukus"},
+  {"slug":"urganch-sh","ru":"Ургенч","uz":"Urganch","city":"urgench"},
+  {"slug":"xiva-sh","ru":"Хива","uz":"Xiva","city":"khiva"},
+  {"slug":"qarshi-sh","ru":"Карши","uz":"Qarshi","city":"karshi"},
+  {"slug":"shahrisabz-sh","ru":"Шахрисабз","uz":"Shahrisabz","city":"shahrisabz"},
+  {"slug":"termiz-sh","ru":"Термез","uz":"Termiz","city":"termez"},
+  {"slug":"denov-sh","ru":"Денау","uz":"Denov","city":"denau"},
+  {"slug":"jizzax-sh","ru":"Джизак","uz":"Jizzax","city":"jizzakh"},
+  {"slug":"guliston-sh","ru":"Гулистан","uz":"Guliston","city":"gulistan"},
+  {"slug":"qoqon-sh","ru":"Коканд","uz":"Qoʻqon","city":"kokand"},
+  {"slug":"margilon-sh","ru":"Маргилан","uz":"Margʻilon","city":"margilan"}
 ]

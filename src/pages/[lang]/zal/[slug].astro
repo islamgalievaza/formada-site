@@ -9,6 +9,8 @@ import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { CITIES, gyms, gymPages, allAreas as districts, cityOf, AMENITY, type Gym } from '../../../data';
 import gymPhotos from '../../../data/gym-photos.json';
+import gymGallery from '../../../data/gym-gallery.json';
+import GymGallery from '../../../components/GymGallery.astro';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => gymPages.map((gym) => ({ params: { lang, slug: gym.slug }, props: { gym } })));
@@ -34,7 +36,9 @@ if (gym.brand) ld.brand = { '@type': 'Brand', name: gym.brand };
 if (gym.hours.length && gym.hours.every((h) => h.code)) ld.openingHours = gym.hours.map((h) => `${h.code} ${h.open}-${h.close}`);
 const ru = lang === 'ru';
 const photo = (gymPhotos as Record<string, { src: string; big: string; source: string; url: string }>)[gym.slug];
-if (photo) ld.image = new URL(photo.big, Astro.site).href;
+type Pic = { src: string; big: string; source: string; url?: string | null };
+const pics: Pic[] = (gymGallery as Record<string, Pic[]>)[gym.slug] ?? (photo ? [photo] : []);
+if (pics.length) ld.image = pics.slice(0, 5).map((p) => new URL(p.big, Astro.site).href);
 const route = gym.geo ? `https://yandex.uz/maps/?rtext=~${gym.geo.lat},${gym.geo.lon}&rtt=auto` : 'https://yandex.uz/maps/?text=' + encodeURIComponent(`${gym.name.ru}, ${gym.address.ru}`);
 const nearby = gyms.filter((x) => !x.demo && x.slug !== gym.slug && x.district === gym.district).slice(0, 4);
 const nearby2 = nearby.length ? nearby : gyms.filter((x) => !x.demo && x.slug !== gym.slug).slice(0, 4);
@@ -48,7 +52,7 @@ const branches = gym.brand ? gyms.filter((x) => x.slug !== gym.slug && x.brand =
 const main = gym.duplicateOf ? gyms.find((x) => x.slug === gym.duplicateOf) : null;
 const firstHours = gym.hours[0];
 const faq: { q: string; a: string }[] = [];
-if (mMonth) faq.push(ru ? { q: `Сколько стоит месяц в ${name}?`, a: `Абонемент на месяц — от ${som(lang, mMonth)}${mStudent ? `, студенческий — от ${som(lang, mStudent)}` : ''}${clubDate ? `. Цены подтвердил клуб ${date(lang, clubDate)}` : '.'}` } : { q: `${name}da oylik abonement qancha turadi?`, a: `Oylik abonement — ${som(lang, mMonth)} dan${mStudent ? `, talabalar uchun — ${som(lang, mStudent)} dan` : ''}.` });
+if (mMonth) faq.push(ru ? { q: `Сколько стоит месяц в ${name}?`, a: `Абонемент на месяц — от ${som(lang, mMonth)}${mStudent ? `, студенческий — от ${som(lang, mStudent)}` : ''}${clubDate ? '. Цены подтверждены клубом.' : '.'}` } : { q: `${name}da oylik abonement qancha turadi?`, a: `Oylik abonement — ${som(lang, mMonth)} dan${mStudent ? `, talabalar uchun — ${som(lang, mStudent)} dan` : ''}.` });
 if (gym.prices.length) faq.push(ru ? { q: 'Можно прийти на одну тренировку?', a: mSingle ? `Да, разовое посещение — ${som(lang, mSingle)}.` : 'Разового посещения в прайсе клуба нет. Уточняйте по телефону.' } : { q: 'Bir martalik kelish mumkinmi?', a: mSingle ? `Ha, bir martalik tashrif — ${som(lang, mSingle)}.` : 'Klub narxlarida bir martalik tashrif yoʻq. Telefon orqali aniqlang.' });
 if (mYear) faq.push(ru ? { q: 'Сколько стоит год?', a: `Годовой абонемент — от ${som(lang, mYear)}.${gym.priceNote ? ' ' + gym.priceNote.ru : ''}` } : { q: 'Yillik abonement qancha?', a: `Yillik abonement — ${som(lang, mYear)} dan.${gym.priceNote ? ' ' + gym.priceNote.uz : ''}` });
 if (firstHours) faq.push(ru ? { q: `Во сколько открывается ${name}?`, a: gym.hours.map((h) => `${h.days.ru}: ${h.open}–${h.close}`).join('; ') + '.' } : { q: `${name} soat nechada ochiladi?`, a: gym.hours.map((h) => `${h.days.uz}: ${h.open}–${h.close}`).join('; ') + '.' });
@@ -63,7 +67,8 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
     <Crumbs items={items} />
     <h1>{name}</h1>
     {main && <p class="note">{ru ? 'Основная карточка этого зала: ' : 'Bu zalning asosiy sahifasi: '}<a href={href(lang, 'zal', main.slug)}>{main.name[lang]}</a></p>}
-    {(mMonth || mSingle) && <p class="gym-answer">{mMonth && <span>{ru ? 'Месяц' : 'Oylik'} — <b>{ru ? 'от ' : ''}{som(lang, mMonth)}{ru ? '' : ' dan'}</b></span>}{mSingle && <span>{ru ? 'Разовое' : 'Bir martalik'} — <b>{som(lang, mSingle)}</b></span>}{clubDate && <span class="club-ok">✓ {ru ? `цены подтвердил клуб ${date(lang, clubDate)}` : `narxlarni klub tasdiqladi, ${date(lang, clubDate)}`}</span>}</p>}
+    {(mMonth || mSingle) && <p class="gym-answer">{mMonth && <span>{ru ? 'Месяц' : 'Oylik'} — <b>{ru ? 'от ' : ''}{som(lang, mMonth)}{ru ? '' : ' dan'}</b></span>}{mSingle && <span>{ru ? 'Разовое' : 'Bir martalik'} — <b>{som(lang, mSingle)}</b></span>}</p>}
+    {clubDate && <div class="club-badge"><span class="club-badge-i" aria-hidden="true">✓</span><b>{ru ? 'Цены подтверждены клубом' : 'Narxlar klub tomonidan tasdiqlangan'}</b></div>}
     <ul class="chips">{gym.types.map((x) => <li>{s.gymTypes[x] ?? x}</li>)}</ul>
     {gym.hours.length > 0 && <p class="open-now" data-hours={JSON.stringify(gym.hours.map((h) => [h.code, h.open, h.close]))} data-lang={lang} hidden></p>}
     <div class="evp-actions gym-act">
@@ -71,7 +76,7 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
       {gym.phone && <a class="btn-o" href={`tel:${gym.phone.replace(/\s/g, '')}`}>{ru ? 'Позвонить' : 'Qoʻngʻiroq'}</a>}
       <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `gym:${gym.slug}`, t: name, u: here, k: ru ? 'Залы' : 'Zallar' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>{ru ? 'В избранное' : 'Saqlash'}</span></button>
     </div>
-    {photo && <figure class="dish-pic gym-pic"><img src={photo.src} srcset={`${photo.src} 800w, ${photo.big} 1600w`} sizes="(max-width: 760px) 100vw, 720px" alt={ru ? `Зал ${name}` : `${name} zali`} width="800" height="450" fetchpriority="high" /><figcaption>{ru ? 'Фото' : 'Foto'}: <a href={photo.url} rel="nofollow noopener">{ru ? photo.source : photo.source.replace('Яндекс Карты', 'Yandex Xaritalar').replace('2ГИС', '2GIS').replace('сайт Chekhov Sport Club', 'Chekhov Sport Club sayti')}</a></figcaption></figure>}
+    {pics.length > 0 && <GymGallery pics={pics} name={name} lang={lang} />}
   </section>
 
   <dl class="facts">
@@ -85,12 +90,13 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
     <h2>{c.prices}</h2>
     {gym.prices.length ? (
       <div class="tbl"><table><tbody>
-        {gym.prices.map((p) => <tr><td>{s.priceKinds[p.kind] ?? p.kind}{p.note?.[lang] && <span class="note"> · {p.note[lang]}</span>}{p.source && <> · <a class="note" href={p.source} rel="nofollow noopener">{c.priceSrc}</a></>}</td><td class="n"><b>{p.from ? (lang === 'ru' ? 'от ' : '') : ''}{som(lang, p.amount)}{p.from && lang === 'uz' ? ' dan' : ''}</b>{p.checked && <span class="note" style="display:block">{lang === 'ru' ? 'на' : ''} {date(lang, p.checked)}</span>}</td></tr>)}
+        {gym.prices.map((p) => <tr><td>{s.priceKinds[p.kind] ?? p.kind}{p.note?.[lang] && <span class="note"> · {p.note[lang]}</span>}{p.source && !p.byClub && <> · <a class="note" href={p.source} rel="nofollow noopener">{c.priceSrc}</a></>}</td><td class="n"><b>{p.from ? (lang === 'ru' ? 'от ' : '') : ''}{som(lang, p.amount)}{p.from && lang === 'uz' ? ' dan' : ''}</b>{p.checked && <span class="note" style="display:block">{lang === 'ru' ? 'на' : ''} {date(lang, p.checked)}</span>}</td></tr>)}
       </tbody></table></div>
     ) : <p>{c.unknown}</p>}
     {gym.priceNote && <p class="note">{gym.priceNote[lang]}</p>}
-    {club && <p class="note">{ru ? 'Цены прислал сам клуб в переписке с редакцией Formada. Если что-то изменилось — нажмите «Цена изменилась?» ниже.' : 'Narxlarni klubning oʻzi Formada tahririyatiga yubordi. Oʻzgargan boʻlsa — quyidagi tugmani bosing.'}</p>}
-    {(gym.bookingUrl || gym.instagram) && <p class="chips">{gym.bookingUrl && <a class="btn" href={gym.bookingUrl} rel="noopener nofollow">{c.book}</a>}{gym.instagram && <a class="btn" href={gym.instagram} rel="noopener nofollow">{c.ig}</a>}</p>}
+        {gym.tempClosed && <p class="muted">{ru ? 'В Google Картах место отмечено как временно закрытое — уточните перед визитом.' : 'Google Xaritada vaqtincha yopiq deb belgilangan — borishdan oldin aniqlang.'}</p>}
+    {gym.gmaps?.rating && <p class="muted">{ru ? `Рейтинг в Google Картах: ${String(gym.gmaps.rating).replace('.', ',')} из 5` : `Google Xaritadagi reyting: 5 dan ${gym.gmaps.rating}`}{gym.gmaps.reviews ? (ru ? ` (${gym.gmaps.reviews} отз.)` : ` (${gym.gmaps.reviews} ta sharh)`) : ''}</p>}
+    {(gym.bookingUrl || gym.instagram || gym.gmaps) && <p class="chips">{gym.bookingUrl && <a class="btn" href={gym.bookingUrl} rel="noopener nofollow">{c.book}</a>}{gym.instagram && <a class="btn" href={gym.instagram} rel="noopener nofollow">{c.ig}</a>}{gym.gmaps && <a class="btn" href={gym.gmaps.url} rel="noopener nofollow">{ru ? 'Google Карты' : 'Google Xarita'}</a>}</p>}
     {!gym.demo && <PriceReport lang={lang} slug={gym.slug} gym={gym.name.ru} />}
   </section>
 

@@ -16,7 +16,7 @@ const { lang, topic } = Astro.props;
 const ru = lang === 'ru'; const s = t[lang];
 const real = gyms.filter((g) => !g.demo);
 const monthOf = (g: Gym) => g.prices.find((p) => p.kind === 'month' || p.kind === 'women_month')?.amount ?? null;
-type Cfg = { main: Gym[]; extra?: Gym[]; extraH?: string; osm?: typeof places; title: string; h1: string; desc: string; lead: string; faq: { q: string; a: string }[]; empty: string };
+type Cfg = { main: Gym[]; extra?: Gym[]; extraH?: string; more?: Gym[]; moreH?: string; osm?: typeof places; title: string; h1: string; desc: string; lead: string; faq: { q: string; a: string }[]; empty: string };
 const city = Object.keys(CITIES).find((k) => CITIES[k].topic === topic) ?? 'tashkent';
 const CN = city === 'tashkent' ? { ru: 'Ташкента', in: 'в Ташкенте', uz: 'Toshkent' } : { ru: CITIES[city].gen, in: CITIES[city].in, uz: CITIES[city].uz };
 const inCityG = real.filter((g) => cityOf(g) === city);
@@ -39,11 +39,13 @@ if (topic === 'basseyn') {
 } else if (topic === 'zhenskie') {
   const main = inCityG.filter((g) => g.women);
   const extra = inCityG.filter((g) => !g.women && hasWomenOffer(g));
+  const more = real.filter((g) => g.women && cityOf(g) !== 'tashkent');
   cfg = { main, extra, extraH: ru ? 'Залы с женским тарифом или отдельными часами' : 'Ayollar tarifi bor zallar',
+    more, moreH: ru ? 'Женские залы в других городах' : 'Boshqa shaharlardagi ayollar zallari',
     title: ru ? 'Женские фитнес-клубы Ташкента: цены и адреса' : 'Toshkentdagi ayollar fitnes klublari: narxlar va manzillar',
     h1: ru ? 'Женские залы в Ташкенте' : 'Toshkentdagi ayollar zallari',
     desc: ru ? 'Фитнес-клубы Ташкента только для женщин и залы с женскими тарифами: адреса, часы, цены абонементов с датой проверки.' : 'Toshkentdagi faqat ayollar uchun fitnes klublar va ayollar tarifi bor zallar: manzil, ish vaqti, narxlar.',
-    lead: (ru ? `${main.length} ${pl(main.length, 'клуб', 'клуба', 'клубов')} только для женщин и ${extra.length} ${pl(extra.length, 'зал', 'зала', 'залов')} с женским тарифом.` : `Faqat ayollar uchun ${main.length} ta klub va ayollar tarifi bor ${extra.length} ta zal.`) + wrange([...main, ...extra]),
+    lead: (ru ? `${main.length} ${pl(main.length, 'женский зал или студия', 'женских зала и студии', 'женских залов и студий')} в Ташкенте, ещё ${more.length} в других городах и ${extra.length} ${pl(extra.length, 'зал', 'зала', 'залов')} с женским тарифом.` : `Toshkentda ayollar uchun ${main.length} ta zal va studiya, boshqa shaharlarda yana ${more.length} ta, ayollar tarifi bor ${extra.length} ta zal.`) + wrange([...main, ...extra]),
     faq: [{ q: ru ? 'Есть ли в Ташкенте фитнес-клубы только для женщин?' : 'Toshkentda faqat ayollar uchun fitnes klublar bormi?', a: main.length ? (ru ? 'Да: ' : 'Ha: ') + names(main) + '.' : (ru ? 'В нашей базе пока нет проверенных.' : 'Bazamizda hali tekshirilgani yoʻq.') },
       { q: ru ? 'Где в Ташкенте женский абонемент дешевле мужского?' : 'Qayerda ayollar abonementi arzonroq?', a: extra.length ? (ru ? 'Отдельный женский тариф есть в: ' : 'Alohida ayollar tarifi: ') + names(extra) + '.' : '—' }],
     empty: ru ? 'Проверяем клубы — скоро здесь будет список.' : 'Klublarni tekshiryapmiz.' };
@@ -80,7 +82,7 @@ if (topic === 'basseyn') {
 }
 const here = href(lang, 'zallar', topic);
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name: cfg.h1 }];
-const total = cfg.main.length + (cfg.extra?.length ?? 0) + (cfg.osm?.length ?? 0);
+const total = cfg.main.length + (cfg.more?.length ?? 0) + (cfg.extra?.length ?? 0) + (cfg.osm?.length ?? 0);
 const ld = [crumbsLd(Astro.site!, items, here),
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: cfg.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 const others = TOPICS.filter((x) => x !== topic);
@@ -95,6 +97,7 @@ const TN: Record<string, { ru: string; uz: string }> = { basseyn: { ru: 'С ба
   </section>
   <section><GymCollection lang={lang} gyms={cfg.main} empty={cfg.empty} women={topic === 'zhenskie'} /></section>
   {cfg.extra && cfg.extra.length > 0 && <section><h2>{cfg.extraH}</h2><GymCollection lang={lang} gyms={cfg.extra} women={topic === 'zhenskie'} /></section>}
+  {cfg.more && cfg.more.length > 0 && <section><h2>{cfg.moreH}</h2><GymCollection lang={lang} gyms={cfg.more} women /></section>}
   {cfg.osm && cfg.osm.length > 0 && (
     <section>
       <h2>{topic === 'basseyn' ? (ru ? 'Отдельные бассейны' : 'Alohida basseynlar') : (ru ? 'Ещё залы на карте' : 'Xaritadagi boshqa zallar')}</h2>

@@ -1,6 +1,8 @@
 import dishesRaw from './dishes.json';
 import districtsRaw from './districts.json';
 import gymsRaw from './gyms.json';
+import gymsExtra from './gyms-extra.json';
+import gymsGmaps from './gyms-gmaps.json';
 
 export type L10n = { ru: string; uz: string };
 export type Portion = { g: number; ru: string; uz: string };
@@ -19,6 +21,27 @@ export type Gym = {
   city?: string; women?: boolean; h24?: boolean;
   /** 14.12: из карточки 1fit — «метро рядом» и удобства (душ, сауна, парковка…) */
   metro_near?: boolean; amenities?: string[];
+  /** 14.12: карточка в Google Картах (ссылка, рейтинг), закрыт навсегда / временно */
+  gmaps?: { url: string; title?: string; rating?: number; reviews?: number; checked?: string }; closed?: boolean; tempClosed?: boolean;
+};
+type Extra = { hours?: Gym['hours']; website?: string; phone?: string; closed?: boolean; gmaps?: Gym['gmaps']; prices?: Gym['prices'] };
+/** 14.12: наложение из открытых источников (Google Карты, сайты клубов) — gyms.json не трогаем.
+ *  Заполняем только пустые поля. Цены: если у зала есть цена от клуба (byClub) — чужие не добавляем;
+ *  иначе добавляем вид цены, которого ещё нет. priceNote и duplicateOf не трогаем. */
+const mergeExtra = (g: Gym): Gym => {
+  const e = (gymsExtra as Record<string, Extra>)[g.slug];
+  if (!e) return g;
+  const r: Gym = { ...g };
+  if (!r.hours.length && e.hours?.length) r.hours = e.hours;
+  if (!r.bookingUrl && e.website) r.bookingUrl = e.website;
+  if (!r.phone && e.phone) r.phone = e.phone;
+  if (e.gmaps && !r.gmaps) r.gmaps = e.gmaps;
+  if (e.closed) r.closed = true;
+  if (e.prices?.length && !r.prices.some((p) => p.byClub)) {
+    const have = new Set(r.prices.map((p) => p.kind));
+    r.prices = [...r.prices, ...e.prices.filter((p) => !have.has(p.kind))];
+  }
+  return r;
 };
 
 export const dishes = dishesRaw as Dish[];
@@ -26,7 +49,7 @@ export const dishes = dishesRaw as Dish[];
 export const allAreas = districtsRaw as District[];
 export const districts = allAreas.filter((d) => !d.city);
 /** Демо-зал виден только при разработке и никогда не попадает в сборку для сайта. */
-export const gymPages = (gymsRaw as Gym[]).filter((g) => import.meta.env.DEV || !g.demo);
+export const gymPages = [...(gymsRaw as Gym[]).map(mergeExtra), ...(gymsGmaps as Gym[])].filter((g) => (import.meta.env.DEV || !g.demo) && !g.closed);
 export const gyms = gymPages.filter((g) => !g.duplicateOf);
 export const MIN_GYMS = 3;
 export const gymsIn = (d: string) => gyms.filter((g) => g.district === d);
@@ -40,6 +63,17 @@ export const CITIES: Record<string, { topic: string; ru: string; gen: string; in
   namangan: { topic: 'namangan', ru: 'Наманган', gen: 'Намангана', in: 'в Намангане', uz: 'Namangan' },
   navoi: { topic: 'navoi', ru: 'Навои', gen: 'Навои', in: 'в Навои', uz: 'Navoiy' },
   fergana: { topic: 'fergana', ru: 'Фергана', gen: 'Ферганы', in: 'в Фергане', uz: 'Fargʻona' },
+  nukus: { topic: 'nukus', ru: 'Нукус', gen: 'Нукуса', in: 'в Нукусе', uz: 'Nukus' },
+  urgench: { topic: 'urgench', ru: 'Ургенч', gen: 'Ургенча', in: 'в Ургенче', uz: 'Urganch' },
+  khiva: { topic: 'khiva', ru: 'Хива', gen: 'Хивы', in: 'в Хиве', uz: 'Xiva' },
+  karshi: { topic: 'karshi', ru: 'Карши', gen: 'Карши', in: 'в Карши', uz: 'Qarshi' },
+  shahrisabz: { topic: 'shahrisabz', ru: 'Шахрисабз', gen: 'Шахрисабза', in: 'в Шахрисабзе', uz: 'Shahrisabz' },
+  termez: { topic: 'termez', ru: 'Термез', gen: 'Термеза', in: 'в Термезе', uz: 'Termiz' },
+  denau: { topic: 'denau', ru: 'Денау', gen: 'Денау', in: 'в Денау', uz: 'Denov' },
+  jizzakh: { topic: 'jizzakh', ru: 'Джизак', gen: 'Джизака', in: 'в Джизаке', uz: 'Jizzax' },
+  gulistan: { topic: 'gulistan', ru: 'Гулистан', gen: 'Гулистана', in: 'в Гулистане', uz: 'Guliston' },
+  kokand: { topic: 'kokand', ru: 'Коканд', gen: 'Коканда', in: 'в Коканде', uz: 'Qoʻqon' },
+  margilan: { topic: 'margilan', ru: 'Маргилан', gen: 'Маргилана', in: 'в Маргилане', uz: 'Margʻilon' },
   'tashkent-region': { topic: 'toshkent-viloyati', ru: 'Ташкентская область', gen: 'Ташкентской области', in: 'в Ташкентской области', uz: 'Toshkent viloyati' },
 };
 /** Удобства из 1fit → подписи */

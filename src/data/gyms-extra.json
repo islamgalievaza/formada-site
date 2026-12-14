@@ -1,0 +1,6497 @@
+{
+ "chekhov-gagarin": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Gagarin&query_place_id=ChIJZT1rUgCLrjgRMe2m-kQHB5M",
+   "title": "Chekhov Gagarin",
+   "dist": 4,
+   "checked": "2026-12-14",
+   "rating": 3.7,
+   "reviews": 3
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "nika-sport-integro": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%22NIKA%20SPORT%22%20Integro&query_place_id=ChIJHXsELD2KrjgRyaRkjX0L7iI",
+   "title": "\"NIKA SPORT\" Integro",
+   "dist": 58,
+   "checked": "2026-12-14"
+  },
+  "website": "http://www.nikasport.uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": null,
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит (общий раздел сайта)",
+     "uz": "klub kartasi, cheksiz (saytning umumiy bo‘limi)"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 1900000,
+    "from": false,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 5000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 7900000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 700000,
+    "from": false,
+    "note": {
+     "ru": "групповые, 12 занятий",
+     "uz": "guruh, 12 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 560000,
+    "from": false,
+    "note": {
+     "ru": "групповые, 8 занятий",
+     "uz": "guruh, 8 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 420000,
+    "from": false,
+    "note": {
+     "ru": "групповые, 6 занятий",
+     "uz": "guruh, 6 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 580000,
+    "from": false,
+    "note": {
+     "ru": "дневные группы 14:00–17:00, 12 занятий",
+     "uz": "kunduzgi guruhlar 14:00–17:00, 12 ta"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 485000,
+    "from": false,
+    "note": {
+     "ru": "дневные группы, 8 занятий",
+     "uz": "kunduzgi guruhlar, 8 ta"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "chekhov-fidokor": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Sport&query_place_id=ChIJGQdszcSKrjgRjosuGAeCkwY",
+   "title": "Chekhov Sport",
+   "dist": 3,
+   "checked": "2026-12-14"
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "chekhov-light": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Light&query_place_id=ChIJZYyVh9CKrjgRZuB9HHZj8XA",
+   "title": "Chekhov Light",
+   "dist": 126,
+   "checked": "2026-12-14"
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "ozone-nukus": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=OZone%20Fitness%20Center&query_place_id=ChIJ-_9vaMeKrjgRZ8vrWarjTrE",
+   "title": "OZone Fitness Center",
+   "dist": 94,
+   "checked": "2026-12-14"
+  },
+  "website": "http://quick.ozone.uz/"
+ },
+ "befit-box": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BeFit%20SPA&query_place_id=ChIJJTRz0K6LrjgRvumTpDJFNfE",
+   "title": "BeFit SPA",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "website": "https://befit.uz/befit-spa/"
+ },
+ "befit-one": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BeFit%20SPA&query_place_id=ChIJJTRz0K6LrjgRvumTpDJFNfE",
+   "title": "BeFit SPA",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "website": "https://befit.uz/befit-spa/"
+ },
+ "chekhov-salom": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Salom&query_place_id=ChIJbYrmyU31rjgRLUK07DQh7TE",
+   "title": "Chekhov Salom",
+   "dist": 2,
+   "checked": "2026-12-14"
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "chekhov-underground": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Underground&query_place_id=ChIJhRTjv_71rjgRFEQrXIOc9ww",
+   "title": "Chekhov Underground",
+   "dist": 195,
+   "checked": "2026-12-14"
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "nika-sport-chimgan": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=NIKA%20SPORT%20Chimgan&query_place_id=ChIJM5lcNW70rjgRwPmk20HxlaI",
+   "title": "NIKA SPORT Chimgan",
+   "dist": 175,
+   "checked": "2026-12-14"
+  },
+  "website": "http://www.nikasport.uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": null,
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит (общий раздел сайта)",
+     "uz": "klub kartasi, cheksiz (saytning umumiy bo‘limi)"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 1900000,
+    "from": false,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 5000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 7900000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 740000,
+    "from": false,
+    "note": {
+     "ru": "тренажёрный зал, 12 занятий",
+     "uz": "trenajyor zali, 12 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 570000,
+    "from": false,
+    "note": {
+     "ru": "тренажёрный зал, 8 занятий",
+     "uz": "trenajyor zali, 8 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 440000,
+    "from": false,
+    "note": {
+     "ru": "тренажёрный зал, 6 занятий",
+     "uz": "trenajyor zali, 6 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 630000,
+    "from": false,
+    "note": {
+     "ru": "групповые, 12 занятий",
+     "uz": "guruh, 12 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 520000,
+    "from": false,
+    "note": {
+     "ru": "групповые, 8 занятий",
+     "uz": "guruh, 8 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 420000,
+    "from": false,
+    "note": {
+     "ru": "групповые, 6 занятий",
+     "uz": "guruh, 6 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 150000,
+    "from": false,
+    "note": {
+     "ru": "индивидуальное занятие",
+     "uz": "individual mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 480000,
+    "from": false,
+    "note": {
+     "ru": "«Активная суббота», безлимит",
+     "uz": "«Faol shanba», cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 470000,
+    "from": false,
+    "note": {
+     "ru": "дневные группы 12:00–16:00, 12 занятий",
+     "uz": "kunduzgi guruhlar 12:00–16:00, 12 ta"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 370000,
+    "from": false,
+    "note": {
+     "ru": "дневные группы, 8 занятий",
+     "uz": "kunduzgi guruhlar, 8 ta"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "ozone-darhan": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=OZone%20Fitness%20Centre&query_place_id=ChIJmW8ft9r0rjgRn7D2UHQ416k",
+   "title": "OZone Fitness Centre",
+   "dist": 24,
+   "checked": "2026-12-14"
+  },
+  "website": "https://quick.ozone.uz/"
+ },
+ "top-gym-parkent": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Top%20Gym&query_place_id=ChIJTwnCGAL1rjgREFmjmGtPYuU",
+   "title": "Top Gym",
+   "dist": 13,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "chekhov-sagban": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Sagban&query_place_id=ChIJ_ZLVYZ-NrjgRyrxCgni0_Qk",
+   "title": "Chekhov Sagban",
+   "dist": 14,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sh–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "website": "https://chekhov.uz/"
+ },
+ "befit-sky": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BEFIT%20SKY&query_place_id=ChIJKZHb23GLrjgR--fovLzXwXI",
+   "title": "BEFIT SKY",
+   "dist": 91,
+   "checked": "2026-12-14"
+  },
+  "website": "https://befit.uz/befit-sky/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 1 час",
+     "uz": "padel kort, 1 soat"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 30000,
+    "from": false,
+    "note": {
+     "ru": "аренда ракетки",
+     "uz": "raketka ijarasi"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   }
+  ]
+ },
+ "chekhov-anhor": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Anhor&query_place_id=ChIJM4kXFI6LrjgRp1iH5AglWSo",
+   "title": "Chekhov Anhor",
+   "dist": 97,
+   "checked": "2026-12-14"
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "ufc-gym-uzbekistan": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=UFC%20Gym%20Uzbekistan&query_place_id=ChIJ03OdDgGLrjgRJ-ifLY6SvQI",
+   "title": "UFC Gym Uzbekistan",
+   "dist": 66,
+   "checked": "2026-12-14"
+  },
+  "website": "https://ufcgym.uz/"
+ },
+ "buka-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BUKAGYM%20Training%20Center&query_place_id=ChIJf1FkDnuLrjgRr1x36VF-gXk",
+   "title": "BUKAGYM Training Center",
+   "dist": 30,
+   "checked": "2026-12-14"
+  },
+  "website": "http://www.bukagym.com/"
+ },
+ "nika-sport-sergeli": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A4%D0%B8%D1%82%D0%BD%D0%B5%D1%81%20%D0%BA%D0%BB%D1%83%D0%B1%20%22NIKA%20SPORT%22%20Sergeli&query_place_id=ChIJR_X5EIhhrjgRJ0JKOPX35EI",
+   "title": "Фитнес клуб \"NIKA SPORT\" Sergeli",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "website": "http://www.nikasport.uz/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит (общий раздел сайта)",
+     "uz": "klub kartasi, cheksiz (saytning umumiy bo‘limi)"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 1900000,
+    "from": false,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 5000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 7900000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "chekhov-family": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Family%20Fitness&query_place_id=ChIJwa2-OGvzrjgRuvvT3Bosilg",
+   "title": "Family Fitness",
+   "dist": 34,
+   "checked": "2026-12-14"
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "chekhov-yulduz": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Chekhov%20Yulduz&query_place_id=ChIJ3eLzSNiLrjgR5GNMTV9XdEk",
+   "title": "Chekhov Yulduz",
+   "dist": 17,
+   "checked": "2026-12-14"
+  },
+  "website": "https://chekhov.uz/"
+ },
+ "lemonfit-one": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=LEMONFIT&query_place_id=ChIJfxpfOQTzrjgRKy-Qr5xnZ0I",
+   "title": "LEMONFIT",
+   "dist": 26,
+   "checked": "2026-12-14"
+  },
+  "website": "https://lemon-fit.uz/"
+ },
+ "proform-dinamo": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Proform%20Dinamo&query_place_id=ChIJ5-5fJgD1rjgRcbdH4tLx5I4",
+   "title": "Proform Dinamo",
+   "dist": 88,
+   "checked": "2026-12-14"
+  },
+  "website": "https://proformdinamo.com/ru?utm_source=google&utm_medium=maps&utm_campaign=profile",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 12 посещений",
+     "uz": "1 oy, 12 ta tashrif"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "power-fitness-chilonzor": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Power%20Fitness&query_place_id=ChIJu4cnjDSKrjgRzWrqaQmBZRg",
+   "title": "Power Fitness",
+   "dist": 17,
+   "checked": "2026-12-14"
+  },
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 160000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, VIP 07:00–22:00",
+     "uz": "erkaklar, VIP 07:00–22:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month_day",
+    "amount": 620000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, 07:00–16:00",
+     "uz": "erkaklar, 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "women_month",
+    "amount": 525000,
+    "from": false,
+    "note": {
+     "ru": "женщины, VIP 07:00–22:00",
+     "uz": "ayollar, VIP 07:00–22:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "other",
+    "amount": 440000,
+    "from": false,
+    "note": {
+     "ru": "женщины, 1 месяц 07:00–16:00",
+     "uz": "ayollar, 1 oy 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "fitness-academy-samarkand": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=fitnessacademy&query_place_id=ChIJNX7X-2cZTT8RJfyQ0VBTgII",
+   "title": "fitnessacademy",
+   "dist": 16,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "flex-samarkand": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=FLEX%20CLUB%20777&query_place_id=ChIJ23P5Iz0ZTT8RnD56fd53Pi4",
+   "title": "FLEX CLUB 777",
+   "dist": 15,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "life-gym-samarkand": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Life%20GYM%20%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4&query_place_id=ChIJu3ljNfAZTT8RldsaQj0rVNo",
+   "title": "Life GYM Самарканд",
+   "dist": 20,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ],
+  "website": "http://life.gym.uz/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 250000,
+    "from": true,
+    "note": {
+     "ru": "диапазон 250 000–350 000 из карточки Яндекс Карт (дата не указана)",
+     "uz": "Yandex Xaritalar kartochkasidan 250 000–350 000 oraliq (sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/life_gym/44343737566/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "elite-samarkand": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitness%20Elite%20Samarkand&query_place_id=ChIJ20V4s1IZTT8RS2PC_oRhsFc",
+   "title": "Fitness Elite Samarkand",
+   "dist": 239,
+   "checked": "2026-12-14"
+  },
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 15000,
+    "from": true,
+    "note": {
+     "ru": "диапазон 15 000–30 000 из карточки Яндекс Карт, дата не указана",
+     "uz": "Yandex Xaritalar kartochkasidan 15 000–30 000, sana ko‘rsatilmagan"
+    },
+    "source": "https://yandex.uz/maps/org/elite/70301257943/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "olympia-samarkand": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitness%20club%20olympia%20sport%20zal&query_place_id=ChIJ3RIgaQAfTT8RXClCCOnM_QE",
+   "title": "Fitness club olympia sport zal",
+   "dist": 16,
+   "checked": "2026-12-14"
+  },
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 20000,
+    "from": false,
+    "note": {
+     "ru": "из карточки Яндекс Карт, дата не указана",
+     "uz": "Yandex Xaritalar kartochkasidan, sana ko‘rsatilmagan"
+    },
+    "source": "https://yandex.uz/maps/org/olympia/43508803984/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "atlant-club-samarkand": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=ATLANT%20CLUB%20777&query_place_id=ChIJR5v5iA8ZTT8RWRitrJZDt2M",
+   "title": "ATLANT CLUB 777",
+   "dist": 29,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "parliament-bukhara": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=PARLIAMENT&query_place_id=ChIJ4a8eHXEGUD8RHeuDtwRw62U",
+   "title": "PARLIAMENT",
+   "dist": 53,
+   "checked": "2026-12-14"
+  }
+ },
+ "sharkclub-bukhara": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=LifeFitness%20SharkClub&query_place_id=ChIJLT-EtqAFUD8RnljKqs19_bE",
+   "title": "LifeFitness SharkClub",
+   "dist": 167,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:30",
+    "close": "24:00"
+   }
+  ]
+ },
+ "city-sport-bukhara": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=CITY%20SPORT&query_place_id=ChIJNdCoEmEFUD8R3Cpodgd0VU8",
+   "title": "CITY SPORT",
+   "dist": 110,
+   "checked": "2026-12-14"
+  },
+  "website": "https://sofinurhall-citysport.taplink.ws/p/f21598/"
+ },
+ "usa-gym-bukhara": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Temp%20usa%20gym%20bukhara&query_place_id=ChIJMybFtlUFUD8Ru-U8INS44qA",
+   "title": "Temp usa gym bukhara",
+   "dist": 18,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Tu",
+    "days": {
+     "ru": "Пн–Вт",
+     "uz": "Du–Se"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   },
+   {
+    "code": "We-Fr",
+    "days": {
+     "ru": "Ср–Пт",
+     "uz": "Ch–Ju"
+    },
+    "open": "11:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "11:00",
+    "close": "23:30"
+   }
+  ]
+ },
+ "impulse-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=IMPULSE%20FITNESS&query_place_id=ChIJVffYaNntvDgR4ByuhWOOQFU",
+   "title": "IMPULSE FITNESS",
+   "dist": 6,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "fitness-house-andijan": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitnes%20House&query_place_id=ChIJWbH76XbtvDgRMOwrYBLKr6E",
+   "title": "Fitnes House",
+   "dist": 20,
+   "checked": "2026-12-14"
+  }
+ },
+ "basseyn-delfin-sportivnoy-shkoli-no2-g-andijan": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%91%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD%20%22%D0%94%D0%95%D0%9B%D0%AC%D0%A4%D0%98%D0%9D%22&query_place_id=ChIJTzmuycTtvDgRKW6Fy-5Ev48",
+   "title": "Бассейн \"ДЕЛЬФИН\"",
+   "dist": 26,
+   "checked": "2026-12-14",
+   "rating": 4.4,
+   "reviews": 24
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:00",
+    "close": "16:00"
+   }
+  ]
+ },
+ "life-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=LifeGYM&query_place_id=ChIJw-sDtufsvDgR-IP7gmcgdBA",
+   "title": "LifeGYM",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "alpomish-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=ALPOMISH%20FITNESS%20CLUB&query_place_id=ChIJv31Bg-rsvDgRHoCeGyFt60c",
+   "title": "ALPOMISH FITNESS CLUB",
+   "dist": 45,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "lafit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=CASL%20FIT&query_place_id=ChIJ4b3WOwDtvDgRt_2scxdnpnI",
+   "title": "CASL FIT",
+   "dist": 85,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "cross-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Cross%20Fitness%20Center&query_place_id=ChIJK-xWUNEJUD8RKdR-cOUkAco",
+   "title": "Cross Fitness Center",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "muscle-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=MUSCLEFIT_UZ&query_place_id=ChIJHc4jdPkFUD8RpFChuAhJzvI",
+   "title": "MUSCLEFIT_UZ",
+   "dist": 6,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
+  "website": "http://musclefit.uz/"
+ },
+ "life-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=LifeFitness%20SharkClub&query_place_id=ChIJLT-EtqAFUD8RnljKqs19_bE",
+   "title": "LifeFitness SharkClub",
+   "dist": 22,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:30",
+    "close": "24:00"
+   }
+  ]
+ },
+ "atlantis-pool": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Atlantis%20Pool%20%E2%80%94%20%D0%A6%D0%B5%D0%BD%D1%82%D1%80%20%D0%BE%D1%82%D0%B4%D1%8B%D1%85%D0%B0%20%D0%B8%20%D0%B1%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD&query_place_id=ChIJv3UG_uYFUD8R7YIMkmBoC5U",
+   "title": "Atlantis Pool — Центр отдыха и бассейн",
+   "dist": 82,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "website": "http://www.atlantispool.uz/"
+ },
+ "lion-sport-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Lion%20Sport%20Fitness&query_place_id=ChIJe4Vqm3KDuzgRiwFIE2hdaDY",
+   "title": "Lion Sport Fitness",
+   "dist": 53,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:30",
+    "close": "23:00"
+   }
+  ]
+ },
+ "fitcity-fergana": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitcity%20fergana&query_place_id=ChIJhRDjOQCFuzgRADIEQlDzT6E",
+   "title": "Fitcity fergana",
+   "dist": 15,
+   "checked": "2026-12-14"
+  }
+ },
+ "power-fitness-uzbekiston-ovozi": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=POWER%20FITNESS&query_place_id=ChIJLWa_cgCDuzgRfZEU4u80NUE",
+   "title": "POWER FITNESS",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "ladies-power-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Ladies%20Power%20Gym&query_place_id=ChIJ51d-RwWFuzgRHSxJrv-3cN8",
+   "title": "Ladies Power Gym",
+   "dist": 3,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "crossfit-fitness-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Crossfit%20fergana&query_place_id=ChIJ7yohPACFuzgRIJRXyCSQK9Q",
+   "title": "Crossfit fergana",
+   "dist": 16,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "komil-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Life%20Fitness&query_place_id=ChIJ21I3vv6DuzgRtyGfsjPjXgQ",
+   "title": "Life Fitness",
+   "dist": 11,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "power-fitness-massiv": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Power%20Fitness%20Gym&query_place_id=ChIJLaGNfACFuzgR37kdYAHNLs8",
+   "title": "Power Fitness Gym",
+   "dist": 19,
+   "checked": "2026-12-14"
+  }
+ },
+ "infinite-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Infinitefitness&query_place_id=ChIJy7kfYwBLuzgRPFuC8f4tc5Q",
+   "title": "Infinitefitness",
+   "dist": 18,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ]
+ },
+ "astral": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Astral%20Fitness%20Center&query_place_id=ChIJMaoXGyBLuzgRxpgi2JaG2qY",
+   "title": "Astral Fitness Center",
+   "dist": 3,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "astral-na-oromgoh": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=ASTRAL%20Fitness%20Oromgoh%20filiali&query_place_id=ChIJ25es5CRLuzgRFscz9c78kvE",
+   "title": "ASTRAL Fitness Oromgoh filiali",
+   "dist": 31,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "temiroof": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Temiroof%20Fight%20Club&query_place_id=ChIJjdcv0lBLuzgRjumOhIRO-eo",
+   "title": "Temiroof Fight Club",
+   "dist": 21,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Tu",
+    "days": {
+     "ru": "Пн–Вт",
+     "uz": "Du–Se"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   },
+   {
+    "code": "We",
+    "days": {
+     "ru": "Ср",
+     "uz": "Ch"
+    },
+    "open": "09:00",
+    "close": "20:00"
+   },
+   {
+    "code": "Th-Fr",
+    "days": {
+     "ru": "Чт–Пт",
+     "uz": "Pa–Ju"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "mac-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=MacFit&query_place_id=ChIJ1TCRRwBLuzgRu6IeAmu77nw",
+   "title": "MacFit",
+   "dist": 21,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "bm-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BM-FIT&query_place_id=ChIJQUPmQ05LuzgRaqTMkGf9B0g",
+   "title": "BM-FIT",
+   "dist": 11,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "legion-gym-navoi": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Legion%20gym&query_place_id=ChIJf_kySwDBUT8RCPjkb2K8t84",
+   "title": "Legion gym",
+   "dist": 11,
+   "checked": "2026-12-14"
+  }
+ },
+ "medved-fitnes-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Medved%20Fitness%20klub&query_place_id=ChIJUXj65w3HUT8RXlUm39Pp8ec",
+   "title": "Medved Fitness klub",
+   "dist": 184,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "olympia": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Olympia%20fitness%20gym&query_place_id=ChIJ6UJicgDHUT8R4JxCRI56_88",
+   "title": "Olympia fitness gym",
+   "dist": 2,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "arya-ayollar-fitnes-zali": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=ARYA%20fitness&query_place_id=ChIJL_4-vJQZTT8Rk3UDAy6ToUg",
+   "title": "ARYA fitness",
+   "dist": 20,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "usmonovs-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Usmonov'S%20FITNESS&query_place_id=ChIJ933myqkZTT8Rh4RLZIzCAUo",
+   "title": "Usmonov'S FITNESS",
+   "dist": 12,
+   "checked": "2026-12-14"
+  }
+ },
+ "bfb-profit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BFB%20PROFIT%20FITNESS&query_place_id=ChIJIW9JXQAZTT8RDGMzXV_insA",
+   "title": "BFB PROFIT FITNESS",
+   "dist": 2,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo",
+    "days": {
+     "ru": "Пн",
+     "uz": "Du"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Tu-Su",
+    "days": {
+     "ru": "Вт–Вс",
+     "uz": "Se–Ya"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "panda-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Panda%20GYM&query_place_id=ChIJFbDZRysZTT8RhFL82mEHvjU",
+   "title": "Panda GYM",
+   "dist": 52,
+   "checked": "2026-12-14"
+  }
+ },
+ "everest-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=EVEREST%20FITNESS%20GYM&query_place_id=ChIJXYSmdIsfTT8RNmE3RdGWKE8",
+   "title": "EVEREST FITNESS GYM",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "18:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "fitness-time": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=FitnessTime&query_place_id=ChIJlaVYJgCLrjgREK_vY-QdEPM",
+   "title": "FitnessTime",
+   "dist": 60,
+   "checked": "2026-12-14",
+   "rating": 5,
+   "reviews": 1
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
+  "website": "https://fitness-time-gym.vercel.app/"
+ },
+ "fit-time": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=FitTime&query_place_id=ChIJ0e_RYPmLrjgRIzMaEM2benQ",
+   "title": "FitTime",
+   "dist": 12,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "smstretching": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=SMSTRETCHING%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F%20%D1%80%D0%B0%D1%81%D1%82%D1%8F%D0%B6%D0%BA%D0%B8&query_place_id=ChIJa9dKPgCLrjgRrQR-GN1y87o",
+   "title": "SMSTRETCHING студия растяжки",
+   "dist": 5,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "two-friends": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=TWOFRIENDSGYM&query_place_id=ChIJEc1V8_2PrjgRwfvAefRhGko",
+   "title": "TWOFRIENDSGYM",
+   "dist": 46,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "02:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "08:30",
+    "close": "24:00"
+   }
+  ]
+ },
+ "un-fitness-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=UN%20Fitness%20Club&query_place_id=ChIJFYXuYQCNrjgR1E5WKQlui3w",
+   "title": "UN Fitness Club",
+   "dist": 9,
+   "checked": "2026-12-14",
+   "rating": 3.7,
+   "reviews": 3
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "ping-pong-dev": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Ping%20pong%20dev&query_place_id=ChIJCVk2bQCJrjgR5V2M-Bpyr1Y",
+   "title": "Ping pong dev",
+   "dist": 58,
+   "checked": "2026-12-14",
+   "rating": 5,
+   "reviews": 15
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "11:00",
+    "close": "02:00"
+   }
+  ],
+  "website": "https://t.me/pingpong_dev"
+ },
+ "wellme-humo-arena": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Wellme%20Humo%20Arena&query_place_id=ChIJVYS-a4CLrjgRX-na9lm5U3c",
+   "title": "Wellme Humo Arena",
+   "dist": 26,
+   "checked": "2026-12-14",
+   "rating": 5,
+   "reviews": 1
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "13:00",
+    "close": "20:30"
+   }
+  ],
+  "website": "https://wellme.uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 180000,
+    "from": false,
+    "note": null,
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 1600000,
+    "from": false,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "from": false,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 4900000,
+    "from": false,
+    "note": {
+     "ru": "72 занятия",
+     "uz": "72 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 7200000,
+    "from": false,
+    "note": {
+     "ru": "144 занятия",
+     "uz": "144 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 100000,
+    "from": false,
+    "note": {
+     "ru": "пробное занятие",
+     "uz": "sinov mashg‘uloti"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 4 занятия",
+     "uz": "1 oy, 4 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1050000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 8 занятий",
+     "uz": "1 oy, 8 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1200000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 12 занятий",
+     "uz": "1 oy, 12 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2200000,
+    "from": false,
+    "note": {
+     "ru": "семейный, 1 месяц, 12 занятий",
+     "uz": "oilaviy, 1 oy, 12 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "doyoga": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Do%20Yoga&query_place_id=ChIJo9BYKACLrjgRxQNX1jLxZcI",
+   "title": "Do Yoga",
+   "dist": 5,
+   "checked": "2026-12-14",
+   "rating": 5,
+   "reviews": 1
+  },
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 1 час",
+     "uz": "padel kort, 1 soat"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 25000,
+    "from": false,
+    "note": {
+     "ru": "аренда ракетки",
+     "uz": "raketka ijarasi"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   }
+  ]
+ },
+ "mens-fit-lady-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=MEN%E2%80%99S%20FIT&query_place_id=ChIJG5rH51yLrjgRxweHlmuRf3g",
+   "title": "MEN’S FIT",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ]
+ },
+ "xonsaroy-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=XONSAROY%20FITNESS&query_place_id=ChIJ0R9DdgDzrjgRRYoipG9-8Gs",
+   "title": "XONSAROY FITNESS",
+   "dist": 29,
+   "checked": "2026-12-14"
+  }
+ },
+ "gt-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=GT%20CLUB%20COMPLEX&query_place_id=ChIJu6RxdpXzrjgRMLEHkkvL71w",
+   "title": "GT CLUB COMPLEX",
+   "dist": 106,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "fitness-planet": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitness%20Planet&query_place_id=ChIJ6X3dKQCLrjgRUWnBDcx5lAA",
+   "title": "Fitness Planet",
+   "dist": 37,
+   "checked": "2026-12-14"
+  }
+ },
+ "pro-fit-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Gold's%20Gym&query_place_id=ChIJr69-wIDzrjgRblPzUqN6e4k",
+   "title": "Gold's Gym",
+   "dist": 22,
+   "checked": "2026-12-14"
+  }
+ },
+ "neofit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=NeoFit&query_place_id=ChIJf7VZLwCNrjgRgutuNhqm1vU",
+   "title": "NeoFit",
+   "dist": 16,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "atlantisfit-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Atlantis%20Fit%20%26%20Gym&query_place_id=ChIJY8SLoPBhrjgRrod4Pv53JCE",
+   "title": "Atlantis Fit & Gym",
+   "dist": 5,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "level-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Level%20GYM&query_place_id=ChIJIUmAGACLrjgRIu53QHR-t7E",
+   "title": "Level GYM",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "prices": [
+   {
+    "kind": "month_day",
+    "amount": 550000,
+    "from": false,
+    "note": {
+     "ru": "VIP Half Day 07:00–15:00 (предпродажа, данные сайта)",
+     "uz": "VIP Half Day 07:00–15:00 (oldindan sotuv)"
+    },
+    "source": "https://levelgym.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 770000,
+    "from": false,
+    "note": {
+     "ru": "VIP Full Day 07:00–23:00 (предпродажа)",
+     "uz": "VIP Full Day 07:00–23:00 (oldindan sotuv)"
+    },
+    "source": "https://levelgym.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "from": false,
+    "note": {
+     "ru": "VIP Annual (предпродажа)",
+     "uz": "VIP Annual (oldindan sotuv)"
+    },
+    "source": "https://levelgym.uz/",
+    "checked": "2026-12-14"
+   }
+  ],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
+  "website": "https://levelgym.uz/"
+ },
+ "barq-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BARQ%20GYM&query_place_id=ChIJ75nzqFNhrjgRW_WN-X7CC4c",
+   "title": "BARQ GYM",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "mens-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Men's%20Gym%20999&query_place_id=ChIJiUjEXvT1rjgRetfMjZJfuU8",
+   "title": "Men's Gym 999",
+   "dist": 12,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "strong-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Strong%20Gym&query_place_id=ChIJ78PEODGLrjgRBYUVAdhvymE",
+   "title": "Strong Gym",
+   "dist": 5,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "alpha-sport-sergeli-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=ALPHA%20SPORT%20FIT%20sergely&query_place_id=ChIJlWGFOyFhrjgRIarCgr-fJk0",
+   "title": "ALPHA SPORT FIT sergely",
+   "dist": 23,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "fitcity-yangixayot": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitcity%20yangihayot&query_place_id=ChIJ2yC5ZwBhrjgRrBr1zSc11Hw",
+   "title": "Fitcity yangihayot",
+   "dist": 5,
+   "checked": "2026-12-14"
+  }
+ },
+ "fitcity-fayziabad": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitcity%20Fayziobod&query_place_id=ChIJx8VxWwBfrjgRut1We3NSzFE",
+   "title": "Fitcity Fayziobod",
+   "dist": 36,
+   "checked": "2026-12-14"
+  }
+ },
+ "next-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=NEXTFIT&query_place_id=ChIJZ-44HxWNrjgR_x7H3BzY4nY",
+   "title": "NEXTFIT",
+   "dist": 43,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "proform-dinamo-combat-arena": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Proform%20Dinamo&query_place_id=ChIJ5-5fJgD1rjgRcbdH4tLx5I4",
+   "title": "Proform Dinamo",
+   "dist": 30,
+   "checked": "2026-12-14"
+  },
+  "website": "https://proformdinamo.com/ru?utm_source=google&utm_medium=maps&utm_campaign=profile"
+ },
+ "fitcity-sd": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=FitCity%20Samarqand%20Darvoza&query_place_id=ChIJydYP9guLrjgRGrN5WhI4sC8",
+   "title": "FitCity Samarqand Darvoza",
+   "dist": 13,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "sportivnaya-shkola-almazarskogo-rayona": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%94%D0%AE%D0%A1%D0%A8%202%20%D0%90%D0%BB%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0&query_place_id=ChIJO_y5PCuNrjgRSHxndazmtrY",
+   "title": "ДЮСШ 2 Алмазарского района",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo",
+    "days": {
+     "ru": "Пн",
+     "uz": "Du"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Tu-Fr",
+    "days": {
+     "ru": "Вт–Пт",
+     "uz": "Se–Ju"
+    },
+    "open": "09:00",
+    "close": "18:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "09:00",
+    "close": "14:00"
+   }
+  ],
+  "website": "https://t.me/olmazor2bosm"
+ },
+ "lady-fit-studio-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=LADY%20FIT%20STUDIO%20GYM&query_place_id=ChIJ88pzP22NrjgR9u4j3dmAAOU",
+   "title": "LADY FIT STUDIO GYM",
+   "dist": 4,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "09:00",
+    "close": "15:00"
+   }
+  ],
+  "website": "https://ladyfitstudio.uz/"
+ },
+ "highfit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Highfit&query_place_id=ChIJD0B9XdPzrjgR5MIaI27kH64",
+   "title": "Highfit",
+   "dist": 224,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ],
+  "website": "https://highfitclub.com/"
+ },
+ "my-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=My%20Fitness&query_place_id=ChIJS63-SAD1rjgR-qGa6ml4-M4",
+   "title": "My Fitness",
+   "dist": 18,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "merci-danse": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0%20%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%20%22Merci%20Danse%22&query_place_id=ChIJpdMfClCKrjgR1wvG4D6Xz3E",
+   "title": "Школа танцев \"Merci Danse\"",
+   "dist": 17,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "uzbekistan-top-team": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Uzbekistan%20Top%20Team%20(%D0%91%D0%96%D0%96%20%26%20%D0%93%D1%80%D0%B5%D0%BF%D0%BF%D0%BB%D0%B8%D0%BD%D0%B3)&query_place_id=ChIJ0esKizyLrjgRTZbPkpPOS5c",
+   "title": "Uzbekistan Top Team (БЖЖ & Грепплинг)",
+   "dist": 11,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "22:30"
+   }
+  ],
+  "website": "https://topteam.uz/"
+ },
+ "generation-iron-uzbekistan-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=GENERATION%20IRON%20GYM%20UZBEKISTAN&query_place_id=ChIJVUfXMDb1rjgREUZOlJwG2f4",
+   "title": "GENERATION IRON GYM UZBEKISTAN",
+   "dist": 3,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "sten-bridge": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Stenbridge%20Fitness%20Center&query_place_id=ChIJLVyK5RWLrjgRG0ljMOttLzQ",
+   "title": "Stenbridge Fitness Center",
+   "dist": 56,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "land-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%22LAND%20Fitness%22&query_place_id=ChIJsXmkKz2KrjgR-ar_lenunpc",
+   "title": "\"LAND Fitness\"",
+   "dist": 9,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month_day",
+    "amount": 650000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День» 00:00–15:00, безлимит",
+     "uz": "erkaklar, «Tun/Kun» 00:00–15:00, cheksiz"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ, безлимит",
+     "uz": "erkaklar, to‘liq kirish, cheksiz"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ",
+     "uz": "erkaklar, to‘liq kirish"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 2800000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ",
+     "uz": "erkaklar, to‘liq kirish"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 4200000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ",
+     "uz": "erkaklar, to‘liq kirish"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "from": false,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "women_month",
+    "amount": 650000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, безлимит",
+     "uz": "ayollar, to‘liq kirish, cheksiz"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 470000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День» 00:00–15:00, 12 посещений",
+     "uz": "erkaklar, «Tun/Kun» 00:00–15:00, 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День», 3 месяца",
+     "uz": "erkaklar, «Tun/Kun», 3 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2300000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День», 6 месяцев",
+     "uz": "erkaklar, «Tun/Kun», 6 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 3500000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День», 1 год",
+     "uz": "erkaklar, «Tun/Kun», 1 yil"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 570000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ, 12 занятий",
+     "uz": "erkaklar, to‘liq kirish, 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 12 посещений",
+     "uz": "ayollar, «Tun/Kun», 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 550000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», безлимит месяц",
+     "uz": "ayollar, «Tun/Kun», cheksiz oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1300000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 3 месяца",
+     "uz": "ayollar, «Tun/Kun», 3 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2000000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 6 месяцев",
+     "uz": "ayollar, «Tun/Kun», 6 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 3200000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 1 год",
+     "uz": "ayollar, «Tun/Kun», 1 yil"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 480000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 12 занятий",
+     "uz": "ayollar, to‘liq kirish, 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 3 месяца",
+     "uz": "ayollar, to‘liq kirish, 3 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2200000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 6 месяцев",
+     "uz": "ayollar, to‘liq kirish, 6 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 3700000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 1 год",
+     "uz": "ayollar, to‘liq kirish, 1 yil"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "персональный тренер, блок на месяц",
+     "uz": "shaxsiy murabbiy, oylik blok"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   }
+  ],
+  "website": "https://landfitness.uz/"
+ },
+ "power-fitness-na-sadika-azimova": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Power%20Fitness&query_place_id=ChIJGXKl4yv1rjgRM25oMBx7yrY",
+   "title": "Power Fitness",
+   "dist": 20,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   }
+  ],
+  "website": "https://fit.uz/clubs/274-power-fitness",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 300000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month",
+    "amount": 1450000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 4350000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 8700000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 17400000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month_day",
+    "amount": 1140000,
+    "from": false,
+    "note": {
+     "ru": "дневной 07:00–16:00",
+     "uz": "kunduzgi 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 3420000,
+    "from": false,
+    "note": {
+     "ru": "дневной 07:00–16:00",
+     "uz": "kunduzgi 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 6840000,
+    "from": false,
+    "note": {
+     "ru": "дневной 07:00–16:00",
+     "uz": "kunduzgi 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 13860000,
+    "from": false,
+    "note": {
+     "ru": "дневной 07:00–16:00",
+     "uz": "kunduzgi 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "platinum-gold-star": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Platinum%20fitness&query_place_id=ChIJ7wmGc82LrjgRW4KpZ4S5j2c",
+   "title": "Platinum fitness",
+   "dist": 1,
+   "checked": "2026-12-14"
+  }
+ },
+ "uzbek-talant": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=UzbekTalant&query_place_id=ChIJ9Wvb5Y_1rjgRZrJIAexYKCU",
+   "title": "UzbekTalant",
+   "dist": 3,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "11:00",
+    "close": "18:00"
+   }
+  ],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 470000,
+    "from": false,
+    "note": {
+     "ru": "Bollywood dance, месяц",
+     "uz": "Bollywood dance, oy"
+    },
+    "source": "https://t.me/uzbektalant/107",
+    "checked": "2026-10-27"
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "from": false,
+    "note": {
+     "ru": "Bollywood dance",
+     "uz": "Bollywood dance"
+    },
+    "source": "https://t.me/uzbektalant/107",
+    "checked": "2026-10-27"
+   },
+   {
+    "kind": "other",
+    "amount": 40000,
+    "from": false,
+    "note": {
+     "ru": "пробное занятие",
+     "uz": "sinov mashg‘uloti"
+    },
+    "source": "https://t.me/uzbektalant/107",
+    "checked": "2026-10-27"
+   }
+  ]
+ },
+ "artha-tsentr-yogi": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=ARTHA&query_place_id=ChIJ4VelTuSLrjgRzh13ZDg9d6o",
+   "title": "ARTHA",
+   "dist": 10,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "10:00",
+    "close": "21:30"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   }
+  ],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "from": false,
+    "note": {
+     "ru": "разовое занятие (виньяса, интегральная йога)",
+     "uz": "bir martalik mashg‘ulot (vinyasa, integral yoga)"
+    },
+    "source": "https://t.me/artha_uz/12760",
+    "checked": "2026-12-10"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "абонемент 4 занятия (хатха/аэройога с Гумарой)",
+     "uz": "4 ta mashg‘ulot abonementi (hatha/aeroyoga)"
+    },
+    "source": "https://t.me/artha_uz/12572",
+    "checked": "2026-11-16"
+   },
+   {
+    "kind": "other",
+    "amount": 880000,
+    "from": false,
+    "note": {
+     "ru": "абонемент 8 занятий (хатха/аэройога)",
+     "uz": "8 ta mashg‘ulot abonementi"
+    },
+    "source": "https://t.me/artha_uz/12572",
+    "checked": "2026-11-16"
+   },
+   {
+    "kind": "other",
+    "amount": 1200000,
+    "from": false,
+    "note": {
+     "ru": "абонемент 12 занятий (хатха/аэройога)",
+     "uz": "12 ta mashg‘ulot abonementi"
+    },
+    "source": "https://t.me/artha_uz/12572",
+    "checked": "2026-11-16"
+   },
+   {
+    "kind": "other",
+    "amount": 200000,
+    "from": false,
+    "note": {
+     "ru": "практика «Бали» в гамаках, разовая",
+     "uz": "«Bali» gamak amaliyoti, bir martalik"
+    },
+    "source": "https://t.me/artha_uz/12787",
+    "checked": "2026-12-13"
+   }
+  ]
+ },
+ "studiya-baleta-i-sovremennogo-tantsa-marii-levitskoy": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%8F%20%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0%20%D0%9C%D0%B0%D1%80%D0%B8%D0%B8%20%D0%9B%D0%B5%D0%B2%D0%B8%D1%86%D0%BA%D0%BE%D0%B9&query_place_id=ChIJU75cdFGLrjgRVLleypXDv7s",
+   "title": "Студия балета Марии Левицкой",
+   "dist": 38,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "website": "https://levistudio.uz/"
+ },
+ "trenajerniy-zal-tytan-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=TYTAN%20GYM&query_place_id=ChIJOUinFwBhrjgRVGZ0YTPC7no",
+   "title": "TYTAN GYM",
+   "dist": 53,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "trenajerniy-zal-life-time": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Lifetime%20Fitness&query_place_id=ChIJQW5O1EGMrjgRqnEyjTANxes",
+   "title": "Lifetime Fitness",
+   "dist": 16,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "23:30"
+   }
+  ],
+  "website": "http://www.facebook.com/Lifetimefitnessuz/"
+ },
+ "trenajerniy-zal-go-sport": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Go%20Sport%20GyM&query_place_id=ChIJKZFC0dOMrjgR7IHvZYkfhas",
+   "title": "Go Sport GyM",
+   "dist": 30,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "premier-elite": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Premier%20Fitness%20Elite%20Club&query_place_id=ChIJTcxWZV9erjgRESx99RFRA8g",
+   "title": "Premier Fitness Elite Club",
+   "dist": 30,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "dlux-dance-studio": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Dlux%20Dance%20Studio&query_place_id=ChIJdVD3ekyKrjgRCJobdDWo6ZE",
+   "title": "Dlux Dance Studio",
+   "dist": 20,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "website": "https://dlux.uz/"
+ },
+ "freedom-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Freedom%20gym%20club&query_place_id=ChIJoRasBoKLrjgRGo7NWDU-aKg",
+   "title": "Freedom gym club",
+   "dist": 3,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "just-sense-it": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Sense&query_place_id=ChIJaRnhzd_1rjgRI7QBbiBeeBo",
+   "title": "Sense",
+   "dist": 17,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "20:00"
+   }
+  ]
+ },
+ "trenajerniy-zal-gladiator": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Gladiator%20GYM&query_place_id=ChIJZXZ5LeWNrjgRE-ukXEqYox4",
+   "title": "Gladiator GYM",
+   "dist": 21,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "06:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "16:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "sevora-centre": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Spine%20Center&query_place_id=ChIJf8cCnsKLrjgRMUg0EVHLwxY",
+   "title": "Spine Center",
+   "dist": 97,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "15:00"
+   }
+  ],
+  "website": "http://spinecenter.uz/"
+ },
+ "women-kids-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Women%20%26%20kids&query_place_id=ChIJ1fFJDZD1rjgRNNtHwh3p64Q",
+   "title": "Women & kids",
+   "dist": 17,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "17:00"
+   }
+  ]
+ },
+ "lacus-basseyn": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Lotus%20elite&query_place_id=ChIJRfdPJan1rjgRyVTXcqcXDnA",
+   "title": "Lotus elite",
+   "dist": 33,
+   "checked": "2026-12-14"
+  }
+ },
+ "lady-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Lady%20Fitness%20.%20%D0%A2%D1%80%D0%B5%D0%BD%D0%B0%D0%B6%D0%B5%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BB%20%D0%B4%D0%BB%D1%8F%20%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD&query_place_id=ChIJR0axe2JfrjgR8JyMy0BQWsg",
+   "title": "Lady Fitness . Тренажерный зал для женщин",
+   "dist": 14,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "11:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "medion-sport": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Medion%20Sport&query_place_id=ChIJGwkmjx2LrjgReCFLav6vKes",
+   "title": "Medion Sport",
+   "dist": 12,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "website": "https://sport.medion.uz/?utm_source=google&utm_medium=profile"
+ },
+ "greenfit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Greenfit.uz&query_place_id=ChIJB-kj5IlhrjgRWTwQ4ZB1hfI",
+   "title": "Greenfit.uz",
+   "dist": 10,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "«Всё в одном»: тренажёрный зал + dance-mix + арабские танцы (акция до 31 декабря)",
+     "uz": "«Hammasi birga»: trenajor zali + dance-miks + arab raqslari (aksiya 31-dekabrgacha)"
+    },
+    "source": "https://greenfit.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "from": false,
+    "note": {
+     "ru": "тренажёрный зал, безлимит, Пн–Сб 09:00–21:00",
+     "uz": "trenajor zali, cheksiz, Du–Sha 09:00–21:00"
+    },
+    "source": "https://greenfit.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "групповое направление (арабские танцы, фитнес-микс, йога-стретчинг, ЛФК), 1 месяц",
+     "uz": "guruh yo‘nalishi (arab raqslari, fitnes-miks, yoga-streching, LFK), 1 oy"
+    },
+    "source": "https://greenfit.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "детские танцы 4–10 лет, 1 месяц, 12 занятий",
+     "uz": "bolalar raqslari 4–10 yosh, 1 oy, 12 ta"
+    },
+    "source": "https://greenfit.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 50000,
+    "from": false,
+    "note": {
+     "ru": "персональный тренер, 1 занятие",
+     "uz": "shaxsiy trener, 1 mashg‘ulot"
+    },
+    "source": "https://greenfit.uz/",
+    "checked": "2026-12-14"
+   }
+  ],
+  "website": "https://greenfit.uz/"
+ },
+ "superbody": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=SUPERBODY%20%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B7%D0%B0%D0%BB%20%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81%D0%B0%20%D0%B8%20%D1%82%D0%B0%D0%BD%D1%86%D0%B0&query_place_id=ChIJdTmA5mnzrjgRTv7ZHHf67qk",
+   "title": "SUPERBODY женский зал фитнеса и танца",
+   "dist": 12,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:30",
+    "close": "21:30"
+   }
+  ],
+  "website": "http://www.superbody.uz/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 900000,
+    "from": false,
+    "note": {
+     "ru": "стандарт: 12 тренировок в месяц",
+     "uz": "standart: oyiga 12 ta mashg‘ulot"
+    },
+    "source": "https://superbody.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 1600000,
+    "from": false,
+    "note": {
+     "ru": "VIP: 24 тренировки в месяц",
+     "uz": "VIP: oyiga 24 ta mashg‘ulot"
+    },
+    "source": "https://superbody.uz/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "lumen": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A2%D0%B2%D0%BE%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F%20-%20Lumen%20Uz&query_place_id=ChIJ_9tzVgX1rjgRxyQtaLDakzI",
+   "title": "Творческая студия - Lumen Uz",
+   "dist": 45,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "borijar": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Borjar&query_place_id=ChIJ4YH351aLrjgRccj2JiaLB4g",
+   "title": "Borjar",
+   "dist": 8,
+   "checked": "2026-12-14"
+  }
+ },
+ "gerakl": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A4%D0%B8%D1%82%D0%BD%D0%B5%D1%81%20%D0%BA%D0%BB%D1%83%D0%B1%20%D0%93%D0%B5%D1%80%D0%B0%D0%BA%D0%BB&query_place_id=ChIJXeR5EZ_2rjgR4kKZJaYrggw",
+   "title": "Фитнес клуб Геракл",
+   "dist": 9,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "alpha-sport-sergeli-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Alpha%20Sport%20Sergely%20gym%20%7C%20%D0%A8%D0%BE%D1%83%D1%80%D1%83%D0%BC%20ALPHA%20SPORT%20TECHNOLOGY&query_place_id=ChIJq9tSLA5hrjgR4qfMYT-jd2w",
+   "title": "Alpha Sport Sergely gym | Шоурум ALPHA SPORT TECHNOLOGY",
+   "dist": 9,
+   "checked": "2026-12-14"
+  },
+  "website": "http://alphasport.uz/"
+ },
+ "reforma": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Reforma%20fitness&query_place_id=ChIJgQCusHD1rjgRWI6lwkKRPwM",
+   "title": "Reforma fitness",
+   "dist": 10,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "spartak": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BF%D0%B0%D1%80%D1%82%D0%B0%D0%BA&query_place_id=ChIJtaZjD5z1rjgRtj9Ppp62-aw",
+   "title": "Спартак",
+   "dist": 58,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "spine-center-amira-temura": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Spine%20Center&query_place_id=ChIJf8cCnsKLrjgRMUg0EVHLwxY",
+   "title": "Spine Center",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "15:00"
+   }
+  ],
+  "website": "http://spinecenter.uz/"
+ },
+ "monaco-pool": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Monaco%20Aquapark&query_place_id=ChIJQ1AiYy_1rjgRdBbO2yXgQwA",
+   "title": "Monaco Aquapark",
+   "dist": 19,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "10:24",
+    "close": "21:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "24:00"
+   }
+  ],
+  "website": "https://monaqua.uz/"
+ },
+ "jacksoft-basseyn": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Basseyn%20JACKSOFT&query_place_id=ChIJDcX3myCJrjgRAr5lV-pZcNw",
+   "title": "Basseyn JACKSOFT",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "12:00",
+    "close": "16:45"
+   }
+  ]
+ },
+ "fitcity": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitcity&query_place_id=ChIJ63AjMy2JrjgRg6PQmLWO688",
+   "title": "Fitcity",
+   "dist": 40,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "blessed-fitness-stretching-studio": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BlessedStudio&query_place_id=ChIJY4U4HreLrjgRAsojWbYLyYo",
+   "title": "BlessedStudio",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ],
+  "website": "https://blessedstudio.uz/"
+ },
+ "body-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Bodyfit&query_place_id=ChIJXaYnTQCLrjgRnWKy38dqc3o",
+   "title": "Bodyfit",
+   "dist": 24,
+   "checked": "2026-12-14"
+  }
+ },
+ "sportway-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Sportway%20FIT&query_place_id=ChIJGf1LJub1rjgRdU1iALl2cw4",
+   "title": "Sportway FIT",
+   "dist": 15,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "balance": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Balance%20-%20%D0%A5%D1%83%D0%B4%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%B8%D0%BC%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B2%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D0%B5.%20%D0%A4%D0%B8%D1%82%D0%BD%D0%B5%D1%81%20%D0%B2%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D0%B5.%20%D0%A1%D1%82%D1%80%D0%B5%D1%82%D1%87%D0%B8%D0%BD%D0%B3%20%D0%B2%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D0%B5.&query_place_id=ChIJM-IBdq_1rjgRgntLK-rix34",
+   "title": "Balance - Художественная гимнастика в Ташкенте. Фитнес в Ташкенте. Стретчинг в Ташкенте.",
+   "dist": 21,
+   "checked": "2026-12-14",
+   "rating": 4.8,
+   "reviews": 16
+  },
+  "hours": [
+   {
+    "code": "Mo",
+    "days": {
+     "ru": "Пн",
+     "uz": "Du"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Tu",
+    "days": {
+     "ru": "Вт",
+     "uz": "Se"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   },
+   {
+    "code": "We",
+    "days": {
+     "ru": "Ср",
+     "uz": "Ch"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Th",
+    "days": {
+     "ru": "Чт",
+     "uz": "Pa"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Fr",
+    "days": {
+     "ru": "Пт",
+     "uz": "Ju"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sh–Ya"
+    },
+    "open": "10:00",
+    "close": "12:00"
+   }
+  ],
+  "website": "https://balance-studio.uz/?utm_source=google&utm_medium=maps"
+ },
+ "olimpia-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Olimpia%20Fitness%20club&query_place_id=ChIJqYcnRPVfrjgR4WMIP4oG0E0",
+   "title": "Olimpia Fitness club",
+   "dist": 89,
+   "checked": "2026-12-14"
+  }
+ },
+ "tosh-kuch": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Tosh%20Kuch%20Sport%20majmuasi&query_place_id=ChIJfcXBQ_KJrjgRe-iWMmuNGlA",
+   "title": "Tosh Kuch Sport majmuasi",
+   "dist": 26,
+   "checked": "2026-12-14",
+   "rating": 4.5,
+   "reviews": 13
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "rich-way": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Rich%20basseyn&query_place_id=ChIJ2dvCufl7rjgRZvD5Sp5s9Qs",
+   "title": "Rich basseyn",
+   "dist": 88,
+   "checked": "2026-12-14",
+   "rating": 4.2,
+   "reviews": 34
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "wellme": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Wellme&query_place_id=ChIJsViMMwCLrjgREIfc0PBZCBs",
+   "title": "Wellme",
+   "dist": 24,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:30",
+    "close": "21:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "13:30"
+   }
+  ],
+  "website": "https://wellme.uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 180000,
+    "from": false,
+    "note": null,
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 1600000,
+    "from": false,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "from": false,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 4900000,
+    "from": false,
+    "note": {
+     "ru": "72 занятия",
+     "uz": "72 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 7200000,
+    "from": false,
+    "note": {
+     "ru": "144 занятия",
+     "uz": "144 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 100000,
+    "from": false,
+    "note": {
+     "ru": "пробное занятие",
+     "uz": "sinov mashg‘uloti"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 4 занятия",
+     "uz": "1 oy, 4 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1050000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 8 занятий",
+     "uz": "1 oy, 8 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1200000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 12 занятий",
+     "uz": "1 oy, 12 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2200000,
+    "from": false,
+    "note": {
+     "ru": "семейный, 1 месяц, 12 занятий",
+     "uz": "oilaviy, 1 oy, 12 ta"
+    },
+    "source": "https://wellme.uz/zanyatiya",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "miss-fitness-uz": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Miss%20Fitness%20Uz&query_place_id=ChIJZUjmgB2PrjgRV9gYNqLWOxk",
+   "title": "Miss Fitness Uz",
+   "dist": 4,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "slim-fit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitness%20%26gym&query_place_id=ChIJn7mLvf2LrjgREo--jNFJHkA",
+   "title": "Fitness &gym",
+   "dist": 5,
+   "checked": "2026-12-14"
+  }
+ },
+ "broz-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Broz%20gym&query_place_id=ChIJjWDkjwONrjgR7EaBOSwOTac",
+   "title": "Broz gym",
+   "dist": 27,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "yoga-space": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Yoga%20Space&query_place_id=ChIJn3B58sSLrjgRCoKIER5R8cs",
+   "title": "Yoga Space",
+   "dist": 25,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "06:30",
+    "close": "21:30"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "08:30",
+    "close": "18:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "12:00",
+    "close": "16:00"
+   }
+  ],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 1300000,
+    "from": false,
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 ta mashg‘ulot"
+    },
+    "source": "https://yogaspace.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 2160000,
+    "from": false,
+    "note": {
+     "ru": "36 занятий, 90 дней",
+     "uz": "36 ta, 90 kun"
+    },
+    "source": "https://yogaspace.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3390000,
+    "from": false,
+    "note": {
+     "ru": "VIP безлимит с заморозкой 14 дней",
+     "uz": "VIP cheksiz, 14 kun muzlatish"
+    },
+    "source": "https://yogaspace.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1140000,
+    "from": false,
+    "note": {
+     "ru": "8 занятий, 30 дней",
+     "uz": "8 ta mashg‘ulot, 30 kun"
+    },
+    "source": "https://yogaspace.uz/",
+    "checked": "2026-12-14"
+   }
+  ],
+  "website": "https://yogaspace.uz/"
+ },
+ "stone-force": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Stone%20Force%20Fight%20Club&query_place_id=ChIJhTr8MESKrjgR5GzS-VH1qAE",
+   "title": "Stone Force Fight Club",
+   "dist": 5,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo",
+    "days": {
+     "ru": "Пн",
+     "uz": "Du"
+    },
+    "open": "17:00",
+    "close": "20:00"
+   },
+   {
+    "code": "Tu-Sa",
+    "days": {
+     "ru": "Вт–Сб",
+     "uz": "Se–Sh"
+    },
+    "open": "17:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "lady-fit-beruniy": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Lady%20Fit&query_place_id=ChIJ-yxi4N-NrjgRFrZmQjXtdYc",
+   "title": "Lady Fit",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "profi-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=PROFI%20FITNESS%20CLUB&query_place_id=ChIJ5ZCZEgCNrjgRT2FAUe_2SeY",
+   "title": "PROFI FITNESS CLUB",
+   "dist": 35,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "12:45",
+    "close": "21:45"
+   }
+  ]
+ },
+ "s-legkim-parom": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%20%D0%9B%D1%91%D0%B3%D0%BA%D0%B8%D0%BC%20%D0%9F%D0%B0%D1%80%D0%BE%D0%BC&query_place_id=ChIJJUD2SBz1rjgRwP3EKC2L1jA",
+   "title": "С Лёгким Паром",
+   "dist": 4,
+   "checked": "2026-12-14"
+  }
+ },
+ "space-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Space%20Fitness&query_place_id=ChIJQUn9ajmLrjgRqKK7A_zhcE0",
+   "title": "Space Fitness",
+   "dist": 1,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo",
+    "days": {
+     "ru": "Пн",
+     "uz": "Du"
+    },
+    "open": "07:00",
+    "close": "23:30"
+   },
+   {
+    "code": "Tu",
+    "days": {
+     "ru": "Вт",
+     "uz": "Se"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   },
+   {
+    "code": "We",
+    "days": {
+     "ru": "Ср",
+     "uz": "Ch"
+    },
+    "open": "07:00",
+    "close": "23:30"
+   },
+   {
+    "code": "Th",
+    "days": {
+     "ru": "Чт",
+     "uz": "Pa"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Fr",
+    "days": {
+     "ru": "Пт",
+     "uz": "Ju"
+    },
+    "open": "07:00",
+    "close": "23:30"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "love-to-dance-studio": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Love%20to%20Dance%20Studio&query_place_id=ChIJ_f0K9yP1rjgRigjGB2AMP7s",
+   "title": "Love to Dance Studio",
+   "dist": 31,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "wellness-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=WELLNESS%20GYM&query_place_id=ChIJrc8DrayNrjgRoEi2OfBO0hQ",
+   "title": "WELLNESS GYM",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ],
+  "website": "https://t.me/wellnessgymyunusobod"
+ },
+ "leras-berry": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Leras.berry%20Dance%20Studio&query_place_id=ChIJozgnNANhrjgR7pA5ysYFyJE",
+   "title": "Leras.berry Dance Studio",
+   "dist": 12,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "funky-sketchers": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Funky%20Sketchers&query_place_id=ChIJJ2d36dH0rjgRP1COhdn2qmA",
+   "title": "Funky Sketchers",
+   "dist": 14,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "17:30",
+    "close": "21:00"
+   }
+  ]
+ },
+ "dancegroup-gulnaz": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Dancegroup%20Gulnaz&query_place_id=ChIJmSl1IyBfrjgRH4Bls7dR4zI",
+   "title": "Dancegroup Gulnaz",
+   "dist": 10,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo",
+    "days": {
+     "ru": "Пн",
+     "uz": "Du"
+    },
+    "open": "07:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Tu",
+    "days": {
+     "ru": "Вт",
+     "uz": "Se"
+    },
+    "open": "07:00",
+    "close": "20:00"
+   },
+   {
+    "code": "We-Fr",
+    "days": {
+     "ru": "Ср–Пт",
+     "uz": "Ch–Ju"
+    },
+    "open": "07:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "cozy-nest-grinvich": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Cozy%20Nest&query_place_id=ChIJ_6IAho31rjgRmyChPPRsP88",
+   "title": "Cozy Nest",
+   "dist": 6,
+   "checked": "2026-12-14"
+  }
+ },
+ "troya": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Troya&query_place_id=ChIJAc0K3Yr7rjgRdzfbtNi8xb8",
+   "title": "Troya",
+   "dist": 4,
+   "checked": "2026-12-14"
+  }
+ },
+ "neo-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Neo.gym_chirchik&query_place_id=ChIJM94Ryq78rjgReuIJQIIQ9sI",
+   "title": "Neo.gym_chirchik",
+   "dist": 8,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "delfin-chirchiq": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%20%D0%94%D0%B5%D0%BB%D1%8C%D1%84%D0%B8%D0%BD&query_place_id=ChIJoQ8e48f9rjgRlkYNkJQXD7E",
+   "title": "Спорткомплекс Дельфин",
+   "dist": 15,
+   "checked": "2026-12-14",
+   "rating": 3.7,
+   "reviews": 15
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sh–Ya"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "xfit": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Deluxe%20fit%20chirchik&query_place_id=ChIJueXMpWv9rjgR0VATSmOSTNU",
+   "title": "Deluxe fit chirchik",
+   "dist": 9,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "gold-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Gold%20fitnes&query_place_id=ChIJA6ngNj8trjgRXNg6TzLHZtU",
+   "title": "Gold fitnes",
+   "dist": 21,
+   "checked": "2026-12-14"
+  }
+ },
+ "ritmix": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Ritmix%20-%20%D0%96%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81.%20%D0%94%D0%B6%D0%B0%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3%20%7C%20%D0%97%D1%83%D0%BC%D0%B1%D0%B0&query_place_id=ChIJV-X4ejv9rjgR3YfIsbtJOR4",
+   "title": "Ritmix - Женский фитнес. Джампинг | Зумба",
+   "dist": 29,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
+  "website": "https://ritmix.uz/"
+ },
+ "fitness-club-muxlisa": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=FITNES%20MUXLISA&query_place_id=ChIJ7Wt8BhSJrjgRB_8KHNrt8Ds",
+   "title": "FITNES MUXLISA",
+   "dist": 16,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "premium-fitness-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=PREMIUM%20Fitness%20%26%20Gym&query_place_id=ChIJNVXNhfTprzgR-tvwzvpdgtI",
+   "title": "PREMIUM Fitness & Gym",
+   "dist": 11,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "06:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "06:00",
+    "close": "21:30"
+   }
+  ]
+ },
+ "empire-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Empire%20Fitness&query_place_id=ChIJa8JTknXprzgRenwXflnz5VE",
+   "title": "Empire Fitness",
+   "dist": 38,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "fitness-liga": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=FitnessTime&query_place_id=ChIJlaVYJgCLrjgREK_vY-QdEPM",
+   "title": "FitnessTime",
+   "dist": 123,
+   "checked": "2026-12-14",
+   "rating": 5,
+   "reviews": 1
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
+  "website": "https://fitness-time-gym.vercel.app/",
+  "prices": [
+   {
+    "kind": "month_day",
+    "amount": 450000,
+    "from": false,
+    "note": {
+     "ru": "«Дневной 26»: календарный месяц, до 16:00",
+     "uz": "«Kunduzgi 26»: kalendar oy, 16:00 gacha"
+    },
+    "source": "https://fitnessliga.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "календарный месяц, 1 вход в день, 07:00–23:59",
+     "uz": "kalendar oy, kuniga 1 marta, 07:00–23:59"
+    },
+    "source": "https://fitnessliga.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "from": false,
+    "note": {
+     "ru": "«Дневной 12»: 12 посещений, Пн/Ср/Пт/Вс 07:00–16:00, Вт/Чт/Сб 10:00–16:00",
+     "uz": "«Kunduzgi 12»: 12 ta kirish, Du/Chor/Ju/Ya 07:00–16:00, Se/Pa/Sha 10:00–16:00"
+    },
+    "source": "https://fitnessliga.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "from": false,
+    "note": {
+     "ru": "женский тариф: 12 посещений, Вт/Чт/Сб 07:00–10:00",
+     "uz": "ayollar tarifi: 12 ta kirish, Se/Pa/Sha 07:00–10:00"
+    },
+    "source": "https://fitnessliga.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "«Стандарт 12»: 12 посещений",
+     "uz": "«Standart 12»: 12 ta kirish"
+    },
+    "source": "https://fitnessliga.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 800000,
+    "from": false,
+    "note": {
+     "ru": "«Стандарт 26»: 26 посещений",
+     "uz": "«Standart 26»: 26 ta kirish"
+    },
+    "source": "https://fitnessliga.uz/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "secret-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=SECRET%20CLUB&query_place_id=ChIJGVjocFH9rjgRdUqdj5UzVd4",
+   "title": "SECRET CLUB",
+   "dist": 7,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
+  "website": "http://appevent.ru/w/12832"
+ },
+ "paradise-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Paradise%20Pool&query_place_id=ChIJHbrsGab1rjgR_fSYjNj5BA4",
+   "title": "Paradise Pool",
+   "dist": 27,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "energy-fitness-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitness%20and%20Gym%20Energy%20(%D0%A2%D1%80%D0%B5%D0%BD%D0%B0%D0%B6%D0%B5%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BB)&query_place_id=ChIJDyVvOQBhrjgRLN9ZWCjtYRM",
+   "title": "Fitness and Gym Energy (Тренажерный зал)",
+   "dist": 18,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "zufa-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Zufa%20Fitness&query_place_id=ChIJ37cJOABhrjgRGaX9pctZaTw",
+   "title": "Zufa Fitness",
+   "dist": 10,
+   "checked": "2026-12-14",
+   "rating": 4,
+   "reviews": 1
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "23:30"
+   }
+  ]
+ },
+ "air-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=AirGYM&query_place_id=ChIJu3ZQewD1rjgRUCCuMSrFMRY",
+   "title": "AirGYM",
+   "dist": 18,
+   "checked": "2026-12-14"
+  }
+ },
+ "everest-fitness-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=EVEREST-FITNESS-CLUB&query_place_id=ChIJcQs6SwBhrjgRoCVyDY2wpXI",
+   "title": "EVEREST-FITNESS-CLUB",
+   "dist": 5,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Th",
+    "days": {
+     "ru": "Пн–Чт",
+     "uz": "Du–Pa"
+    },
+    "open": "10:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Fr",
+    "days": {
+     "ru": "Пт",
+     "uz": "Ju"
+    },
+    "open": "14:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sh"
+    },
+    "open": "10:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "14:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ "blackstar-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=BLACK%20STAR%20GYM&query_place_id=ChIJuao-SwCJrjgRjXyFSGcWl6Q",
+   "title": "BLACK STAR GYM",
+   "dist": 43,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ]
+ },
+ "street-ping-pong-beruni": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=STREET%20ping%20pong&query_place_id=ChIJs3gXJgCNrjgR3LiYQ60lp8g",
+   "title": "STREET ping pong",
+   "dist": 15,
+   "checked": "2026-12-14"
+  }
+ },
+ "body-balance": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Body%20Balance&query_place_id=ChIJF040i5L1rjgRbYpo4OcnL_I",
+   "title": "Body Balance",
+   "dist": 100,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "20:00"
+   }
+  ]
+ },
+ "woman-fitness": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Women%20Fitness&query_place_id=ChIJJUeCtHqNrjgRdy_JFWDq6Qw",
+   "title": "Women Fitness",
+   "dist": 17,
+   "checked": "2026-12-14"
+  }
+ },
+ "tonus-klub-parkentskaya": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Tonus-Club%20%D0%9F%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B0%D1%8F&query_place_id=ChIJmyAEYAD1rjgR4RelTI7y5h4",
+   "title": "Tonus-Club Паркентская",
+   "dist": 16,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "20:00"
+   }
+  ],
+  "website": "http://tonus-club.uz/"
+ },
+ "lady-fit-studio": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=LADY%20FIT%20STUDIO&query_place_id=ChIJf2hQbEKNrjgRNp5QZeReBS0",
+   "title": "LADY FIT STUDIO",
+   "dist": 4,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "09:00",
+    "close": "20:00"
+   }
+  ],
+  "website": "https://ladyfitstudio.uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": null,
+    "source": "https://ladyfitstudio.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "STANDARD, 12 занятий",
+     "uz": "STANDARD, 12 ta"
+    },
+    "source": "https://ladyfitstudio.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "MINI, 8 занятий",
+     "uz": "MINI, 8 ta mashg‘ulot"
+    },
+    "source": "https://ladyfitstudio.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 550000,
+    "from": false,
+    "note": {
+     "ru": "START, 10 занятий",
+     "uz": "START, 10 ta"
+    },
+    "source": "https://ladyfitstudio.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "MAXI, 36 занятий",
+     "uz": "MAXI, 36 ta"
+    },
+    "source": "https://ladyfitstudio.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2500000,
+    "from": false,
+    "note": {
+     "ru": "ULTRA, 72 занятия",
+     "uz": "ULTRA, 72 ta"
+    },
+    "source": "https://ladyfitstudio.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "дети, STANDARD 12 занятий",
+     "uz": "bolalar, STANDARD 12 ta"
+    },
+    "source": "https://ladyfitstudio.uz/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "life-time-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=LIFE%20TIME%20GYM&query_place_id=ChIJCa8hDQDxrjgRNuAYoG0uCD8",
+   "title": "LIFE TIME GYM",
+   "dist": 21,
+   "checked": "2026-12-14"
+  }
+ },
+ "fitza": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitza%20GYM&query_place_id=ChIJgY2sCwBfrjgRM4jigXclvSo",
+   "title": "Fitza GYM",
+   "dist": 23,
+   "checked": "2026-12-14"
+  }
+ },
+ "fitcity-sergeli": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitcity%20Sergeli&query_place_id=ChIJu5jxG5hhrjgRc_RGCn-MmQA",
+   "title": "Fitcity Sergeli",
+   "dist": 19,
+   "checked": "2026-12-14"
+  }
+ },
+ "fitcity-malika": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitcity%20Malika&query_place_id=ChIJPR1M8DuLrjgRGxRMQwqk8kw",
+   "title": "Fitcity Malika",
+   "dist": 28,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ "tennis-city": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Tennis%20City&query_place_id=ChIJE-mBNwCLrjgRTbhr7sHWOp4",
+   "title": "Tennis City",
+   "dist": 122,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "04:00",
+    "close": "01:00"
+   }
+  ]
+ },
+ "beruniy-ping-pong": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=STREET%20ping%20pong&query_place_id=ChIJs3gXJgCNrjgR3LiYQ60lp8g",
+   "title": "STREET ping pong",
+   "dist": 172,
+   "checked": "2026-12-14"
+  }
+ },
+ "avant-wellness-hotel": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Wellness%20Fitness%20and%20Swimming&query_place_id=ChIJnyeU2JCLrjgRmdiMwmOYfM4",
+   "title": "Wellness Fitness and Swimming",
+   "dist": 18,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ "fitness-embassy-qorasuv": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=Fitness%20Embassy%20Qorasuv&query_place_id=ChIJ3b8MCgD1rjgRWZsfJuTp2VQ",
+   "title": "Fitness Embassy Qorasuv",
+   "dist": 12,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "24:00"
+   }
+  ],
+  "website": "https://taplink.cc/ouz_style"
+ },
+ "crosslifting-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=CrossLifting&query_place_id=ChIJe9_0ckaJrjgRQdd4AcJ4fWE",
+   "title": "CrossLifting",
+   "dist": 18,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ]
+ },
+ "troya-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=TROYA%20GYM&query_place_id=ChIJ7SdJqiSNrjgRXiowiXy0g6E",
+   "title": "TROYA GYM",
+   "dist": 19,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:30"
+   }
+  ]
+ },
+ "legenda-fitness-club": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=%D0%A4%D0%B8%D1%82%D0%BD%D0%B5%D1%81%20%D0%BA%D0%BB%D1%83%D0%B1%20Legenda&query_place_id=ChIJWdrKfmD1rjgReMFIkDXr9xY",
+   "title": "Фитнес клуб Legenda",
+   "dist": 13,
+   "checked": "2026-12-14"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sh–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "website": "https://legendafitness.uz/"
+ },
+ "massa-gym": {
+  "gmaps": {
+   "url": "https://www.google.com/maps/search/?api=1&query=MASSA%20GYM%20Premium%20fitness%20club&query_place_id=ChIJMaxFTTYzrjgRaxDe28maJ1M",
+   "title": "MASSA GYM Premium fitness club",
+   "dist": 11,
+   "checked": "2026-12-14"
+  },
+  "website": "https://massagym-fc.mssg.me/"
+ },
+ "proform-yunusobod": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц, 12 посещений",
+     "uz": "1 oy, 12 ta tashrif"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "top-gym-yunusobod": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 1100000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1400000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1600000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "student_month",
+    "amount": 250000,
+    "from": false,
+    "note": {
+     "ru": "для студентов",
+     "uz": "talabalar uchun"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "gantel-fitness-yunusabad": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 1100000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1400000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1600000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "student_month",
+    "amount": 250000,
+    "from": false,
+    "note": {
+     "ru": "для студентов",
+     "uz": "talabalar uchun"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "top-gym-ttz": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 1100000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1400000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1600000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "top-gym-qoraqamish": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 35000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month",
+    "amount": 280000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 600000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 1000000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1300000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1400000,
+    "from": false,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "student_month",
+    "amount": 220000,
+    "from": false,
+    "note": {
+     "ru": "для студентов",
+     "uz": "talabalar uchun"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "top-gym-lisunova": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month_day",
+    "amount": 420000,
+    "from": false,
+    "note": {
+     "ru": "09:00–17:00",
+     "uz": "09:00–17:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "09:00–23:00",
+     "uz": "09:00–23:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 1350000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "from": false,
+    "note": null,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "from": false,
+    "note": {
+     "ru": "VIP, можно в рассрочку по 700 000 в месяц",
+     "uz": "VIP, oyiga 700 000 dan bo‘lib to‘lash mumkin"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "student_month",
+    "amount": 350000,
+    "from": false,
+    "note": {
+     "ru": "для студентов",
+     "uz": "talabalar uchun"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "other",
+    "amount": 800000,
+    "from": false,
+    "note": {
+     "ru": "персональный тренер",
+     "uz": "shaxsiy murabbiy"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "nero-fit": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "from": false,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, 12 посещений",
+     "uz": "erkaklar, 12 ta tashrif"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month",
+    "amount": 950000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 2249000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 4090000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 7499990,
+    "from": false,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "women_month",
+    "amount": 549000,
+    "from": false,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "other",
+    "amount": 1290000,
+    "from": false,
+    "note": {
+     "ru": "женщины, 3 месяца VIP",
+     "uz": "ayollar, 3 oy VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "other",
+    "amount": 2275000,
+    "from": false,
+    "note": {
+     "ru": "женщины, 6 месяцев VIP",
+     "uz": "ayollar, 6 oy VIP"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "other",
+    "amount": 4600000,
+    "from": false,
+    "note": {
+     "ru": "женщины, 1 год",
+     "uz": "ayollar, 1 yil"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "power-fitness-extreme-club": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 795000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, VIP 07:00–22:00",
+     "uz": "erkaklar, VIP 07:00–22:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month_day",
+    "amount": 655000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, 07:00–16:00",
+     "uz": "erkaklar, 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "women_month",
+    "amount": 555000,
+    "from": false,
+    "note": {
+     "ru": "женщины, VIP 07:00–22:00",
+     "uz": "ayollar, VIP 07:00–22:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "other",
+    "amount": 460000,
+    "from": false,
+    "note": {
+     "ru": "женщины, 1 месяц 07:00–16:00",
+     "uz": "ayollar, 1 oy 07:00–16:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "tower-gym": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "from": false,
+    "note": {
+     "ru": "Platinum 07:00–23:00",
+     "uz": "Platinum 07:00–23:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 1820000,
+    "from": false,
+    "note": {
+     "ru": "Platinum",
+     "uz": "Platinum"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 3200000,
+    "from": false,
+    "note": {
+     "ru": "Platinum",
+     "uz": "Platinum"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 5500000,
+    "from": false,
+    "note": {
+     "ru": "Platinum",
+     "uz": "Platinum"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month_day",
+    "amount": 550000,
+    "from": false,
+    "note": {
+     "ru": "Silver 07:00–12:00",
+     "uz": "Silver 07:00–12:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "month_day",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "Gold 12:00–18:00",
+     "uz": "Gold 12:00–18:00"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 1400000,
+    "from": false,
+    "note": {
+     "ru": "Silver",
+     "uz": "Silver"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 2510000,
+    "from": false,
+    "note": {
+     "ru": "Silver",
+     "uz": "Silver"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "from": false,
+    "note": {
+     "ru": "Silver",
+     "uz": "Silver"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 1550000,
+    "from": false,
+    "note": {
+     "ru": "Gold",
+     "uz": "Gold"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 2730000,
+    "from": false,
+    "note": {
+     "ru": "Gold",
+     "uz": "Gold"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 4800000,
+    "from": false,
+    "note": {
+     "ru": "Gold",
+     "uz": "Gold"
+    },
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   }
+  ]
+ },
+ "nika-sport-yunusobod": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит (общий раздел сайта)",
+     "uz": "klub kartasi, cheksiz (saytning umumiy bo‘limi)"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 1900000,
+    "from": false,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta mashg‘ulot"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 5000000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 7900000,
+    "from": false,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    },
+    "source": "https://nikasport.uz/%D0%A6%D0%B5%D0%BD%D1%8B/",
+    "checked": "2026-12-14"
+   }
+  ],
+  "website": "https://nikasport.uz"
+ },
+ "ozone-parkent": {},
+ "fitmax-yashnobod": {},
+ "befit-eco": {
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 1 час днём",
+     "uz": "padel kort, 1 soat kunduzi"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 450000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 1 час вечером",
+     "uz": "padel kort, 1 soat kechqurun"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 30000,
+    "from": false,
+    "note": {
+     "ru": "аренда ракетки падел",
+     "uz": "padel raketka ijarasi"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   }
+  ],
+  "website": "https://befit.uz/befit-eco/"
+ },
+ "volna-uz": {},
+ "airfit": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 800000,
+    "from": false,
+    "note": {
+     "ru": "зал, самостоятельно",
+     "uz": "zal, mustaqil"
+    },
+    "source": "https://airfit.uz/narxlar.html",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 700000,
+    "from": false,
+    "note": {
+     "ru": "зал, при покупке на 3 месяца — цена за месяц",
+     "uz": "zal, 3 oylik — oyiga narx"
+    },
+    "source": "https://airfit.uz/narxlar.html",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 650000,
+    "from": false,
+    "note": {
+     "ru": "зал, при покупке на 6 месяцев — цена за месяц",
+     "uz": "zal, 6 oylik — oyiga narx"
+    },
+    "source": "https://airfit.uz/narxlar.html",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1600000,
+    "from": false,
+    "note": {
+     "ru": "зал + персональный тренер, 1 месяц",
+     "uz": "zal + shaxsiy trener, 1 oy"
+    },
+    "source": "https://airfit.uz/narxlar.html",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 800000,
+    "from": false,
+    "note": {
+     "ru": "персональные занятия с тренером, 1 месяц",
+     "uz": "trener bilan shaxsiy mashg‘ulotlar, 1 oy"
+    },
+    "source": "https://airfit.uz/narxlar.html",
+    "checked": "2026-12-14"
+   }
+  ],
+  "website": "https://airfit.uz/"
+ },
+ "land-fitness-yangi-xayot": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month_day",
+    "amount": 650000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День» 00:00–15:00, безлимит",
+     "uz": "erkaklar, «Tun/Kun» 00:00–15:00, cheksiz"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ, безлимит",
+     "uz": "erkaklar, to‘liq kirish, cheksiz"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ",
+     "uz": "erkaklar, to‘liq kirish"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 2800000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ",
+     "uz": "erkaklar, to‘liq kirish"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 4200000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ",
+     "uz": "erkaklar, to‘liq kirish"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "from": false,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "women_month",
+    "amount": 650000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, безлимит",
+     "uz": "ayollar, to‘liq kirish, cheksiz"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 470000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День» 00:00–15:00, 12 посещений",
+     "uz": "erkaklar, «Tun/Kun» 00:00–15:00, 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День», 3 месяца",
+     "uz": "erkaklar, «Tun/Kun», 3 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2300000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День», 6 месяцев",
+     "uz": "erkaklar, «Tun/Kun», 6 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 3500000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, «Ночь/День», 1 год",
+     "uz": "erkaklar, «Tun/Kun», 1 yil"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 570000,
+    "from": false,
+    "note": {
+     "ru": "мужчины, полный доступ, 12 занятий",
+     "uz": "erkaklar, to‘liq kirish, 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 12 посещений",
+     "uz": "ayollar, «Tun/Kun», 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 550000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», безлимит месяц",
+     "uz": "ayollar, «Tun/Kun», cheksiz oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1300000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 3 месяца",
+     "uz": "ayollar, «Tun/Kun», 3 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2000000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 6 месяцев",
+     "uz": "ayollar, «Tun/Kun», 6 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 3200000,
+    "from": false,
+    "note": {
+     "ru": "женщины, «Ночь/День», 1 год",
+     "uz": "ayollar, «Tun/Kun», 1 yil"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 480000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 12 занятий",
+     "uz": "ayollar, to‘liq kirish, 12 ta"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1500000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 3 месяца",
+     "uz": "ayollar, to‘liq kirish, 3 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 2200000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 6 месяцев",
+     "uz": "ayollar, to‘liq kirish, 6 oy"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 3700000,
+    "from": false,
+    "note": {
+     "ru": "женщины, полный доступ, 1 год",
+     "uz": "ayollar, to‘liq kirish, 1 yil"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 700000,
+    "from": false,
+    "note": {
+     "ru": "персональный тренер, блок на месяц",
+     "uz": "shaxsiy murabbiy, oylik blok"
+    },
+    "source": "https://landfitness.uz/",
+    "checked": "2026-12-14"
+   }
+  ],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
+  "website": "https://landfitness.uz/"
+ },
+ "hero-park-eco-park": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": {
+     "ru": "арчери-таг, открытая игра (Экопарк)",
+     "uz": "archery tag, ochiq o‘yin (Ekopark)"
+    },
+    "source": "https://heropark.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 1200000,
+    "from": false,
+    "note": {
+     "ru": "арчери-таг, аренда арены до 20 игроков",
+     "uz": "archery tag, arena ijarasi 20 o‘yinchigacha"
+    },
+    "source": "https://heropark.uz/",
+    "checked": "2026-12-14"
+   }
+  ],
+  "website": "https://heropark.uz/"
+ },
+ "sky-padel": {
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 300000,
+    "from": false,
+    "note": {
+     "ru": "аренда корта до 4 человек, 1 час, будни 06:00–18:00",
+     "uz": "kort ijarasi 4 kishigacha, 1 soat, ish kunlari 06:00–18:00"
+    },
+    "source": "https://skypadel.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 350000,
+    "from": false,
+    "note": {
+     "ru": "аренда корта, 1 час, 18:00–00:00",
+     "uz": "kort ijarasi, 1 soat, 18:00–00:00"
+    },
+    "source": "https://skypadel.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 350000,
+    "from": false,
+    "note": {
+     "ru": "аренда корта, 1 час, суббота и воскресенье",
+     "uz": "kort ijarasi, 1 soat, shanba va yakshanba"
+    },
+    "source": "https://skypadel.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 25000,
+    "from": false,
+    "note": {
+     "ru": "аренда ракетки на игру",
+     "uz": "raketka ijarasi, bir o‘yin"
+    },
+    "source": "https://skypadel.uz/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "from": false,
+    "note": {
+     "ru": "1 час, 06:00–11:00 (данные Afisha, отличаются от сайта)",
+     "uz": "1 soat, 06:00–11:00 (Afisha ma’lumoti)"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 200000,
+    "from": false,
+    "note": {
+     "ru": "1 час, 11:00–17:00 (данные Afisha)",
+     "uz": "1 soat, 11:00–17:00 (Afisha)"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "from": false,
+    "note": {
+     "ru": "1 час, 17:00–00:00 (данные Afisha)",
+     "uz": "1 soat, 17:00–00:00 (Afisha)"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   }
+  ],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ],
+  "website": "https://skypadel.uz/"
+ },
+ "yunusobod-gallery-padel": {
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 300000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт до 4 человек, 60 мин, 06:00–18:00",
+     "uz": "padel kort 4 kishigacha, 60 daqiqa, 06:00–18:00"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 450000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 90 мин, 06:00–18:00",
+     "uz": "padel kort, 90 daqiqa, 06:00–18:00"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 550000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 120 мин, 06:00–18:00",
+     "uz": "padel kort, 120 daqiqa, 06:00–18:00"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 350000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 60 мин, 18:00–23:00",
+     "uz": "padel kort, 60 daqiqa, 18:00–23:00"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 90 мин, 18:00–23:00",
+     "uz": "padel kort, 90 daqiqa, 18:00–23:00"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт, 120 мин, 18:00–23:00",
+     "uz": "padel kort, 120 daqiqa, 18:00–23:00"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 25000,
+    "from": false,
+    "note": {
+     "ru": "аренда ракетки",
+     "uz": "raketka ijarasi"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   }
+  ]
+ },
+ "7-padel-sergeli": {
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "падел-корт до 4 человек, 1 час, 06:00–23:00",
+     "uz": "padel kort 4 kishigacha, 1 soat, 06:00–23:00"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   },
+   {
+    "kind": "other",
+    "amount": 25000,
+    "from": false,
+    "note": {
+     "ru": "аренда ракетки",
+     "uz": "raketka ijarasi"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/11/15/padel",
+    "checked": "2025-11-15"
+   }
+  ]
+ },
+ "alpamish-ice-arena": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "from": false,
+    "note": {
+     "ru": "каток, 30 минут, коньки включены",
+     "uz": "muzlik, 30 daqiqa, konki bilan"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/12/12/ice-rinks",
+    "checked": "2025-12-12"
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "note": {
+     "ru": "каток, 1 час",
+     "uz": "muzlik, 1 soat"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/12/12/ice-rinks",
+    "checked": "2025-12-12"
+   },
+   {
+    "kind": "other",
+    "amount": 650000,
+    "from": false,
+    "note": {
+     "ru": "12 сеансов сразу",
+     "uz": "birdaniga 12 seans"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/12/12/ice-rinks",
+    "checked": "2025-12-12"
+   },
+   {
+    "kind": "other",
+    "amount": 70000,
+    "from": false,
+    "note": {
+     "ru": "инструктор, 1 час",
+     "uz": "instruktor, 1 soat"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/12/12/ice-rinks",
+    "checked": "2025-12-12"
+   },
+   {
+    "kind": "other",
+    "amount": 4000000,
+    "from": false,
+    "note": {
+     "ru": "аренда всего катка, 1 час",
+     "uz": "butun muzlik ijarasi, 1 soat"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/12/12/ice-rinks",
+    "checked": "2025-12-12"
+   }
+  ]
+ },
+ "ledoviy-katok-riviera-mall": {
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "from": false,
+    "note": {
+     "ru": "взрослые",
+     "uz": "kattalar"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/12/12/ice-rinks",
+    "checked": "2025-12-12"
+   },
+   {
+    "kind": "other",
+    "amount": 45000,
+    "from": false,
+    "note": {
+     "ru": "дети до 9 лет",
+     "uz": "9 yoshgacha bolalar"
+    },
+    "source": "https://www.afisha.uz/ru/gorod/2025/12/12/ice-rinks",
+    "checked": "2025-12-12"
+   }
+  ]
+ },
+ "ayub-team": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "групповые занятия по боксу, Пн/Ср/Пт (зал в Яшнабаде)",
+     "uz": "guruh mashg‘ulotlari, Du/Chor/Ju (Yashnobod zali)"
+    },
+    "source": "https://t.me/ayub_team/193",
+    "checked": "2026-09-03"
+   }
+  ]
+ },
+ "ayub-team-sergeli": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "групповые занятия, Вт/Чт/Сб (зал у метро Чоштепа)",
+     "uz": "guruh mashg‘ulotlari, Se/Pa/Sha (Choshtepa metro zali)"
+    },
+    "source": "https://t.me/ayub_team/197",
+    "checked": "2026-09-03"
+   }
+  ]
+ }
+}
