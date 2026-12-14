@@ -11,7 +11,9 @@ export type Gym = {
   slug: string; demo?: boolean; brand: string; name: L10n; district: string; types: string[];
   address: L10n; hours: { code?: string; days: L10n; open: string; close: string }[];
   phone: string | null; bookingUrl: string | null; instagram: string | null;
-  prices: { kind: string; amount: number; source?: string | null; note?: L10n | null; checked?: string; from?: boolean }[]; confidence?: string; source: { url: string | null; checked: string };
+  prices: { kind: string; amount: number; source?: string | null; note?: L10n | null; checked?: string; from?: boolean; byClub?: boolean }[];
+  /** 14.12: общая сноска к ценам (НДС, рассрочка); duplicateOf — дубль другой карточки: страница остаётся (noindex), в списках не показываем */
+  priceNote?: L10n; duplicateOf?: string; confidence?: string; source: { url: string | null; checked: string };
   geo?: { lat: number; lon: number; exact: boolean };
   /** 14.12: город (по умолчанию Ташкент), «только для женщин», круглосуточно — для подборок /zallar/zhenskie/, /kruglosutochno/, городов */
   city?: string; women?: boolean; h24?: boolean;
@@ -24,7 +26,8 @@ export const dishes = dishesRaw as Dish[];
 export const allAreas = districtsRaw as District[];
 export const districts = allAreas.filter((d) => !d.city);
 /** Демо-зал виден только при разработке и никогда не попадает в сборку для сайта. */
-export const gyms = (gymsRaw as Gym[]).filter((g) => import.meta.env.DEV || !g.demo);
+export const gymPages = (gymsRaw as Gym[]).filter((g) => import.meta.env.DEV || !g.demo);
+export const gyms = gymPages.filter((g) => !g.duplicateOf);
 export const MIN_GYMS = 3;
 export const gymsIn = (d: string) => gyms.filter((g) => g.district === d);
 export const cityOf = (g: Gym) => g.city ?? 'tashkent';

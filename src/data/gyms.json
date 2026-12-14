@@ -1031,10 +1031,10 @@
  },
  {
   "slug": "top-gym-ttz",
-  "brand": "Top Gym",
+  "brand": "Gantel Fitness",
   "name": {
-   "ru": "Top Gym ТТЗ",
-   "uz": "Top Gym TTZ"
+   "ru": "Gantel Fitness, ТТЗ",
+   "uz": "Gantel Fitness, TTZ"
   },
   "district": "mirzo-ulugbek",
   "types": [
@@ -1051,52 +1051,63 @@
      "ru": "Пн–Сб",
      "uz": "Du–Sha"
     },
-    "open": "07:00",
-    "close": "24:00"
+    "open": "09:00",
+    "close": "23:00"
    }
   ],
   "phone": "+998 94 017 88 88",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://instagram.com/top_gym_uz",
   "prices": [
    {
     "kind": "month",
     "amount": 350000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
    },
    {
-    "kind": "single",
-    "amount": 40000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "kind": "student_month",
+    "amount": 250000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "студенты и школьники",
+     "uz": "talaba va oʻquvchilar"
+    }
    },
    {
-    "kind": "3m",
-    "amount": 800000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "kind": "2m",
+    "amount": 400000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "студенты и школьники",
+     "uz": "talaba va oʻquvchilar"
+    }
    },
    {
     "kind": "6m",
-    "amount": 1100000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "year",
-    "amount": 1400000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "year",
-    "amount": 1600000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "amount": 500000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
     "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "акция",
+     "uz": "aksiya"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 700000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "акция",
+     "uz": "aksiya"
     }
    }
   ],
@@ -1114,7 +1125,11 @@
    "music",
    "parking",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
+  }
  },
  {
   "slug": "chekhov-sagban",
@@ -2050,8 +2065,8 @@
   "slug": "top-gym-yunusobod",
   "brand": "Gantel Fitness",
   "name": {
-   "ru": "Gantel Fitness (Gantel Fitness (Top Gym)), Юнусабад",
-   "uz": "Gantel Fitness (Gantel Fitness (Top Gym)), Yunusobod"
+   "ru": "Gantel Fitness, Юнусабад",
+   "uz": "Gantel Fitness, Yunusobod"
   },
   "district": "yunusobod",
   "types": [
@@ -2068,8 +2083,8 @@
      "ru": "Пн–Сб",
      "uz": "Du–Sha"
     },
-    "open": "10:00",
-    "close": "22:00"
+    "open": "09:00",
+    "close": "23:00"
    }
   ],
   "phone": "+998 93 000 80 00",
@@ -2079,41 +2094,52 @@
    {
     "kind": "month",
     "amount": 350000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
    },
    {
     "kind": "student_month",
     "amount": 250000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "студенты и школьники",
+     "uz": "talaba va oʻquvchilar"
+    }
    },
    {
-    "kind": "3m",
-    "amount": 800000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "kind": "2m",
+    "amount": 400000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "студенты и школьники",
+     "uz": "talaba va oʻquvchilar"
+    }
    },
    {
     "kind": "6m",
-    "amount": 1100000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "year",
-    "amount": 1400000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "year",
-    "amount": 1600000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "amount": 500000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
     "note": {
-     "ru": "VIP, можно в рассрочку",
-     "uz": "VIP, boʻlib toʻlash mumkin"
+     "ru": "акция",
+     "uz": "aksiya"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 700000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "акция",
+     "uz": "aksiya"
     }
    }
   ],
@@ -2126,14 +2152,18 @@
    "lat": 41.376584,
    "lon": 69.311966,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
  {
   "slug": "top-gym-qoraqamish",
   "brand": "Gantel Fitness",
   "name": {
-   "ru": "Gantel Fitness (Gantel Fitness (Top Gym)), Каракамыш",
-   "uz": "Gantel Fitness (Gantel Fitness (Top Gym)), Qoraqamish"
+   "ru": "Gantel Fitness, Каракамыш",
+   "uz": "Gantel Fitness, Qoraqamish"
   },
   "district": "olmazor",
   "types": [
@@ -2145,10 +2175,10 @@
   },
   "hours": [
    {
-    "code": "Mo-Su",
+    "code": "Mo-Sa",
     "days": {
-     "ru": "Пн–Вс",
-     "uz": "Du–Ya"
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
     },
     "open": "09:00",
     "close": "23:00"
@@ -2161,47 +2191,44 @@
    {
     "kind": "month",
     "amount": 280000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "single",
-    "amount": 35000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
    },
    {
     "kind": "student_month",
     "amount": 220000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
    },
    {
-    "kind": "3m",
-    "amount": 600000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "kind": "2m",
+    "amount": 400000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
    },
    {
     "kind": "6m",
-    "amount": 1000000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "year",
-    "amount": 1300000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "year",
-    "amount": 1400000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "amount": 500000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
     "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "акция",
+     "uz": "aksiya"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 700000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "акция",
+     "uz": "aksiya"
     }
    }
   ],
@@ -2214,14 +2241,18 @@
    "lat": 41.365829,
    "lon": 69.204576,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
  {
   "slug": "top-gym-lisunova",
-  "brand": "Top Gym",
+  "brand": "Gantel Fitness",
   "name": {
-   "ru": "Top Gym, Лисунова",
-   "uz": "Top Gym, Lisunova"
+   "ru": "Gantel Fitness, Лисунова",
+   "uz": "Gantel Fitness, Lisunova"
   },
   "district": "yashnobod",
   "types": [
@@ -2249,60 +2280,79 @@
   ],
   "phone": "+998 94 017 88 88",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://instagram.com/top_gym_uz",
   "prices": [
    {
-    "kind": "month",
-    "amount": 500000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
     "note": {
-     "ru": "09:00–23:00",
-     "uz": "09:00–23:00"
+     "ru": "12 посещений 9:00–17:00, новым и студентам; в первый месяц + подписка 300 000",
+     "uz": "12 marta 9:00–17:00, yangi mijoz va talabalarga; birinchi oy + obuna 300 000"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "новым клиентам, безлимит 9:00–23:00",
+     "uz": "yangi mijozlarga, cheksiz 9:00–23:00"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 350000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "студенты и школьники",
+     "uz": "talaba va oʻquvchilar"
     }
    },
    {
     "kind": "month_day",
     "amount": 420000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
     "note": {
-     "ru": "09:00–17:00",
-     "uz": "09:00–17:00"
+     "ru": "9:00–17:00",
+     "uz": "9:00–17:00"
     }
    },
    {
-    "kind": "single",
-    "amount": 100000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "student_month",
-    "amount": 350000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "3m",
-    "amount": 1350000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "6m",
-    "amount": 2500000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
+    "kind": "month",
+    "amount": 520000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит 9:00–23:00",
+     "uz": "cheksiz 9:00–23:00"
+    }
    },
    {
     "kind": "year",
-    "amount": 4000000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "amount": 2000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
     "note": {
-     "ru": "VIP, рассрочка по 700 000 в месяц",
-     "uz": "VIP, oyiga 700 000 dan boʻlib toʻlash"
+     "ru": "новым клиентам, можно в рассрочку; девушкам — допуск в филиал Ташкент Сити",
+     "uz": "yangi mijozlarga, boʻlib toʻlash mumkin; qizlarga Tashkent Siti filialiga ham kirish"
     }
    }
   ],
@@ -2324,7 +2374,11 @@
    "parking",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
+  }
  },
  {
   "slug": "power-fitness-chilonzor",
@@ -9671,10 +9725,10 @@
  },
  {
   "slug": "gantel-fitness-yunusabad",
-  "brand": "GANTEL FITNESS",
+  "brand": "Gantel Fitness",
   "name": {
-   "ru": "GANTEL FITNESS (Юнусабад)",
-   "uz": "GANTEL FITNESS (Yunusabad)"
+   "ru": "Gantel Fitness, Юнусабад",
+   "uz": "Gantel Fitness, Yunusobod"
   },
   "district": "yunusobod",
   "types": [
@@ -9684,11 +9738,73 @@
    "ru": "Ташкент, улица Дехконабад, 51B",
    "uz": "Toshkent, Dehqonobod koʻchasi, 51B"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 94 017 88 88",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "student_month",
+    "amount": 250000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "студенты и школьники",
+     "uz": "talaba va oʻquvchilar"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 400000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "студенты и школьники",
+     "uz": "talaba va oʻquvchilar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 500000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "акция",
+     "uz": "aksiya"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 700000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "акция",
+     "uz": "aksiya"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/14-gantel-fitness-юнусабад",
    "checked": "2026-12-14"
@@ -9703,7 +9819,12 @@
    "shower",
    "parking",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
+  },
+  "duplicateOf": "top-gym-yunusobod"
  },
  {
   "slug": "fitness-time",
@@ -15091,24 +15212,86 @@
  },
  {
   "slug": "top-gym-sergeli",
-  "brand": "TOP GYM",
+  "brand": "Gantel Fitness",
   "name": {
-   "ru": "TOP GYM (Сергели)",
-   "uz": "TOP GYM (Sergeli)"
+   "ru": "Gantel Fitness, Сергели 4",
+   "uz": "Gantel Fitness, Sergeli 4"
   },
   "district": "sergeli",
   "types": [
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, улица Обихаёт, 6/1",
-   "uz": "Toshkent, Obixayot koʻchasi, 6/1"
+   "ru": "Ташкент, Сергели-4, улица Обихаёт, 6/1",
+   "uz": "Toshkent, Sergeli-4, Obixayot koʻchasi, 6/1"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 90 168 23 20",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "student_month",
+    "amount": 180000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 230000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 700000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 800000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/335-top-gym-сергели",
    "checked": "2026-12-14"
@@ -15118,6 +15301,10 @@
    "lat": 41.217327,
    "lon": 69.238927,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
  {
@@ -15231,10 +15418,10 @@
  },
  {
   "slug": "top-gym-tashkent-siti",
-  "brand": "Top Gym",
+  "brand": "Gantel Fitness",
   "name": {
-   "ru": "Top Gym (Ташкент Сити)",
-   "uz": "Top Gym (Tashkent Siti)"
+   "ru": "Gantel Fitness, Ташкент Сити",
+   "uz": "Gantel Fitness, Tashkent Siti"
   },
   "district": "shayxontohur",
   "types": [
@@ -15244,11 +15431,109 @@
    "ru": "Ташкент, махаллинский сход граждан Чакар",
    "uz": "Toshkent, Chakar MFY"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 94 999 52 63",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений 7:00–17:00, новым и студентам; в первый месяц + подписка 300 000",
+     "uz": "12 marta 7:00–17:00, yangi mijoz va talabalarga; birinchi oy + obuna 300 000"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "утро 7:00–7:30, 30 посещений",
+     "uz": "ertalab 7:00–7:30, 30 marta"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "новым клиентам, безлимит 7:00–23:00",
+     "uz": "yangi mijozlarga, cheksiz 7:00–23:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 690000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 420000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "year",
+    "amount": 2000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "для девушек",
+     "uz": "qizlar uchun"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 500000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/342-top-gym-ташкент-сити",
    "checked": "2026-12-14"
@@ -15258,6 +15543,10 @@
    "lat": 41.320565,
    "lon": 69.241941,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС. Годовые абонементы можно оплатить в рассрочку.",
+   "uz": "Narxlar QQSsiz. Yillik abonementni boʻlib toʻlash mumkin."
   }
  },
  {
@@ -24919,5 +25208,242 @@
    "music",
    "hairdryer"
   ]
+ },
+ {
+  "slug": "gantel-fitness-ibc",
+  "brand": "Gantel Fitness",
+  "name": {
+   "ru": "Gantel Fitness, IBC (Юнусабад)",
+   "uz": "Gantel Fitness, IBC (Yunusobod)"
+  },
+  "district": "yunusobod",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, проспект Амира Темура, 107Б (International Business Center)",
+   "uz": "Toshkent, Amir Temur shoh koʻchasi, 107B (International Business Center)"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ],
+  "phone": null,
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 2500000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "новым клиентам скидка 50%",
+     "uz": "yangi mijozlarga 50% chegirma"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 6000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "6m",
+    "amount": 10000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "year",
+    "amount": 15000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   }
+  ],
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
+  },
+  "source": {
+   "url": "https://instagram.com/top_gym_uz",
+   "checked": "2026-12-14"
+  },
+  "confidence": "high",
+  "geo": {
+   "lat": 41.3396831,
+   "lon": 69.2768451,
+   "exact": true
+  }
+ },
+ {
+  "slug": "gantel-fitness-ibn-sino",
+  "brand": "Gantel Fitness",
+  "name": {
+   "ru": "Gantel Fitness, Ибн Сина",
+   "uz": "Gantel Fitness, Ibn Sino"
+  },
+  "district": "shayxontohur",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, улица Жарарык (Ибн Сина)",
+   "uz": "Toshkent, Jarariq koʻchasi (Ibn Sino)"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": null,
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "student_month",
+    "amount": 200000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 250000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 600000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "6m",
+    "amount": 800000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "year",
+    "amount": 1000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   }
+  ],
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
+  },
+  "source": {
+   "url": "https://instagram.com/top_gym_uz",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.3390624,
+   "lon": 69.1781734,
+   "exact": false
+  }
+ },
+ {
+  "slug": "gantel-fitness-chirchik",
+  "brand": "Gantel Fitness",
+  "name": {
+   "ru": "Gantel Fitness, Чирчик",
+   "uz": "Gantel Fitness, Chirchiq"
+  },
+  "district": "toshkent-vil",
+  "city": "tashkent-region",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Чирчик, махалля Лола, 1-я улица Кичик нохия, 34D",
+   "uz": "Chirchiq, Lola MFY, 1-Kichik nohiya koʻchasi, 34D"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": null,
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true,
+    "note": {
+     "ru": "утренний тариф",
+     "uz": "ertalabki tarif"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 350000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   },
+   {
+    "kind": "year",
+    "amount": 2000000,
+    "source": "https://instagram.com/top_gym_uz",
+    "checked": "2026-12-14",
+    "byClub": true
+   }
+  ],
+  "priceNote": {
+   "ru": "Цены клуб указал без НДС.",
+   "uz": "Narxlar QQSsiz koʻrsatilgan."
+  },
+  "source": {
+   "url": "https://instagram.com/top_gym_uz",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium"
  }
 ]

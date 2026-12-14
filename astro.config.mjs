@@ -7,7 +7,8 @@ import { execFileSync } from 'node:child_process';
 import rehypeMidCta from './src/plugins/rehype-mid-cta.mjs';
 
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`./src/data/${f}`, import.meta.url), 'utf8'));
-const gyms = read('gyms.json').filter((g) => !g.demo);
+const gyms = read('gyms.json').filter((g) => !g.demo && !g.duplicateOf);
+const dupGyms = new Set(read('gyms.json').filter((g) => g.duplicateOf).map((g) => g.slug));
 const districts = read('districts.json');
 export const MIN_GYMS = 3; // страница района индексируется, только если в ней 3+ зала
 // Те же правила, что на странице района (zallar/[district].astro): проверенные залы + места из OSM этого района
@@ -127,6 +128,8 @@ export default defineConfig({
       filter: (page) => {
         const p = new URL(page).pathname;
         if (p === '/' || p.includes('/404') || p.includes('/poisk/') || p.includes('/izbrannoe/') || p.includes('/trenirovka/')) return false;
+        const zg = p.match(/^\/(?:ru|uz)\/zal\/([^/]+)\/$/);
+        if (zg && dupGyms.has(zg[1])) return false;
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
         if (d) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;
