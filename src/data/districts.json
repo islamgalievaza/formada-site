@@ -10,5 +10,7 @@
   {"slug":"yakkasaroy","ru":"Яккасарай","uz":"Yakkasaroy"},
   {"slug":"yangihayot","ru":"Янгихаёт","uz":"Yangihayot"},
   {"slug":"yashnobod","ru":"Яшнабад","uz":"Yashnobod"},
-  {"slug":"yunusobod","ru":"Юнусабад","uz":"Yunusobod"}
+  {"slug":"yunusobod","ru":"Юнусабад","uz":"Yunusobod"},
+  {"slug":"samarqand-sh","ru":"Самарканд","uz":"Samarqand","city":"samarkand"},
+  {"slug":"buxoro-sh","ru":"Бухара","uz":"Buxoro","city":"bukhara"}
 ]

@@ -6,7 +6,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import NearMe from '../../../components/NearMe.astro';
 import { t, href, som, date, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { districts, gymsIn, gyms, MIN_GYMS, type Gym } from '../../../data';
+import { districts, gymsIn, tashkentGyms as gyms, MIN_GYMS, type Gym } from '../../../data';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -125,6 +125,13 @@ const L = ru
     <Crumbs items={items.slice(0, -1)} />
     <h1>{c.h1}</h1>
     <p class="lead">{lead}</p>
+    <nav class="gtopics" aria-label={ru ? 'Подборки залов' : 'Zallar toʻplamlari'}>
+      <a class="chip" href={href(lang, 'zallar', 'basseyn')}>{ru ? '🏊 С бассейном' : '🏊 Basseynli'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'zhenskie')}>{ru ? '👩 Женские' : '👩 Ayollar uchun'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'kruglosutochno')}>{ru ? '🌙 Круглосуточно' : '🌙 Kecha-kunduz'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'samarkand')}>{ru ? 'Залы Самарканда' : 'Samarqand zallari'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'bukhara')}>{ru ? 'Залы Бухары' : 'Buxoro zallari'}</a>
+    </nav>
   </section>
 
   <section id="compare">
@@ -226,6 +233,7 @@ const L = ru
     .gt td:last-child{white-space:nowrap}
     .gt-addr{display:block;font-size:13px;color:var(--muted);margin-top:2px}
     .gt tbody tr+tr td{border-top:1px solid var(--line)}
+    .gtopics{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
     .gsave{display:flex;flex-direction:column;gap:8px;padding-left:20px;margin:0}
     @media (max-width:760px){
       .gt-wrap{border:0;background:none;overflow:visible}

@@ -4,9 +4,10 @@ import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
 import Icon from '../../../components/Icon.astro';
 import StaticMap from '../../../components/StaticMap.astro';
+import PriceReport from '../../../components/PriceReport.astro';
 import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { gyms, districts, type Gym } from '../../../data';
+import { gyms, allAreas as districts, cityOf, type Gym } from '../../../data';
 import gymPhotos from '../../../data/gym-photos.json';
 
 export function getStaticPaths() {
@@ -20,12 +21,12 @@ const c = lang === 'ru'
   ? { addr: 'Адрес', area: 'Район', hours: 'Часы работы', phone: 'Телефон', prices: 'Цены', what: 'Что есть', book: 'Сайт клуба', ig: 'Instagram клуба', priceSrc: 'источник цены', src: 'Источник', checked: 'Проверено', unknown: 'уточняйте у клуба', demo: 'Это пример шаблона. На сайт он не попадает.' }
   : { addr: 'Manzil', area: 'Tuman', hours: 'Ish vaqti', phone: 'Telefon', prices: 'Narxlar', what: 'Nimalar bor', book: 'Klub sayti', ig: 'Klub Instagrami', priceSrc: 'narx manbasi', src: 'Manba', checked: 'Tekshirilgan', unknown: 'klubdan aniqlang', demo: 'Bu shablon namunasi. Saytga chiqmaydi.' };
 const name = gym.name[lang];
-const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name: d[lang], url: href(lang, 'zallar', d.slug) }, { name }];
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name: d[lang], url: href(lang, 'zallar', d.city ?? d.slug) }, { name }];
 const here = href(lang, 'zal', gym.slug);
 // Разметка — только из подтверждённых полей, которые видны на странице.
 const ld: Record<string, unknown> = {
   '@context': 'https://schema.org', '@type': 'ExerciseGym', name, url: new URL(here, Astro.site).href,
-  address: { '@type': 'PostalAddress', streetAddress: gym.address[lang], addressLocality: lang === 'ru' ? 'Ташкент' : 'Toshkent', addressCountry: 'UZ' },
+  address: { '@type': 'PostalAddress', streetAddress: gym.address[lang], addressLocality: { tashkent: ['Ташкент', 'Toshkent'], samarkand: ['Самарканд', 'Samarqand'], bukhara: ['Бухара', 'Buxoro'] }[cityOf(gym)]?.[lang === 'ru' ? 0 : 1] ?? d.ru, addressCountry: 'UZ' },
 };
 if (gym.phone) ld.telephone = gym.phone;
 if (gym.bookingUrl || gym.instagram) ld.sameAs = [gym.bookingUrl, gym.instagram].filter(Boolean);
@@ -34,7 +35,7 @@ if (gym.hours.length && gym.hours.every((h) => h.code)) ld.openingHours = gym.ho
 const ru = lang === 'ru';
 const photo = (gymPhotos as Record<string, { src: string; big: string; source: string; url: string }>)[gym.slug];
 if (photo) ld.image = new URL(photo.big, Astro.site).href;
-const route = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent(`${gym.name.ru}, ${gym.address.ru}`);
+const route = gym.geo ? `https://yandex.uz/maps/?rtext=~${gym.geo.lat},${gym.geo.lon}&rtt=auto` : 'https://yandex.uz/maps/?text=' + encodeURIComponent(`${gym.name.ru}, ${gym.address.ru}`);
 const nearby = gyms.filter((x) => !x.demo && x.slug !== gym.slug && x.district === gym.district).slice(0, 4);
 const nearby2 = nearby.length ? nearby : gyms.filter((x) => !x.demo && x.slug !== gym.slug).slice(0, 4);
 const minPrice = (x: Gym) => (x.prices.length ? Math.min(...x.prices.map((p) => p.amount)) : null);
@@ -58,7 +59,7 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
 
   <dl class="facts">
     <dt>{c.addr}</dt><dd>{gym.address[lang]}</dd>
-    <dt>{c.area}</dt><dd><a href={href(lang, 'zallar', d.slug)}>{d[lang]}</a></dd>
+    <dt>{c.area}</dt><dd><a href={href(lang, 'zallar', d.city ?? d.slug)}>{d[lang]}</a></dd>
     <dt>{c.hours}</dt><dd>{gym.hours.length ? gym.hours.map((h) => <div>{h.days[lang]}: {h.open}–{h.close}</div>) : c.unknown}</dd>
     <dt>{c.phone}</dt><dd>{gym.phone ?? c.unknown}</dd>
   </dl>
@@ -71,6 +72,7 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
       </tbody></table></div>
     ) : <p>{c.unknown}</p>}
     {(gym.bookingUrl || gym.instagram) && <p class="chips">{gym.bookingUrl && <a class="btn" href={gym.bookingUrl} rel="noopener nofollow">{c.book}</a>}{gym.instagram && <a class="btn" href={gym.instagram} rel="noopener nofollow">{c.ig}</a>}</p>}
+    {!gym.demo && <PriceReport lang={lang} slug={gym.slug} gym={gym.name.ru} />}
   </section>
 
   {gym.geo && (
