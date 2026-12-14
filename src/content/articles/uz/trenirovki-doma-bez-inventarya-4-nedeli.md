@@ -20,21 +20,21 @@ sources:
 draft: false
 ---
 
-Hammaga ham zalga borish qulay emas: uzoq, qimmat, vaqt yoʻq, uyalasan. Uyda ham shugʻullanish mumkin va ancha samarali — ayniqsa dastlabki oylarda. Gilamcha, mustahkam stul yoki divan va haftasiga uch marta 30–40 daqiqa kerak. Quyida toʻrt haftalik reja, unda yuklama har hafta oshib boradi.
+Hammaga ham zalga borish qulay emas. Uzoq, qimmat, vaqt yoʻq, uyalasan. Uyda ham shugʻullanish mumkin va ancha samarali, ayniqsa dastlabki oylarda. Gilamcha, mustahkam stul yoki divan va haftasiga uch marta 30–40 daqiqa kerak. Quyida toʻrt haftalik reja, unda yuklama har hafta oshib boradi.
 
 ## Uy mashgʻulotlari aslida nima beradi
 
-Imkoniyatlar haqida ochiq gapiramiz. Oʻz tana vazni bilan mashqlar chidamlilik, asosiy kuch, muvofiqlikni yaxshi rivojlantiradi, tana markazi (kor) mushaklarini mustahkamlaydi. Yangi boshlovchiga 1–2 oyda sezilarli tortilish uchun shu yetarli.
+Oʻz tana vazni bilan mashqlar chidamlilik, asosiy kuch, muvofiqlikni yaxshi rivojlantiradi, tana markazi (kor) mushaklarini mustahkamlaydi. Yangi boshlovchiga 1–2 oyda sezilarli tortilish uchun shu yetarli.
 
-Cheklov ham bor: tashqi vaznsiz vaqt oʻtib mushaklarga yuklama yetmay qoladi. Vaznsiz oʻtirib-turish bir oydan keyin yengil boʻlib qoladi, shunda qiyinlashtirish kerak: bir oyoqda, sekinroq, pauza bilan. Maqsad jiddiy mushak oʻstirish boʻlsa, ertami-kechmi gantel, rezina yoki zal kerak boʻladi.
+Cheklov ham bor. Tashqi vaznsiz vaqt oʻtib mushaklarga yuklama yetmay qoladi. Vaznsiz oʻtirib-turish bir oydan keyin yengil boʻlib qoladi, shunda qiyinlashtirish kerak: bir oyoqda, sekinroq, pauza bilan. Agar maqsad jiddiy mushak oʻstirish boʻlsa, ertami-kechmi gantel, rezina yoki zal kerak boʻladi.
 
 ## Dastur qanday tuzilgan
 
-Ikki mashgʻulot — A va B — aylana shaklida. Mashqlarni qisqa dam bilan ketma-ket bajarasiz, oxirgisidan keyin 1,5–2 daqiqa dam va aylana qaytadan.
+Ikki mashgʻulot, A va B, aylana shaklida oʻtadi. Mashqlarni qisqa dam bilan ketma-ket bajarasiz, oxirgisidan keyin 1,5–2 daqiqa dam olasiz va aylana qaytadan boshlanadi.
 
-Jadval: dushanba — A, chorshanba — B, juma — A; keyingi hafta B-A-B. Qolgan kunlari — 30–40 daqiqa sayr. JSST kattalarga haftasiga 150–300 daqiqa oʻrtacha faollik va 2 va undan koʻp kun kuch mashqlarini tavsiya qiladi, bu reja ikkala qismni ham qoplaydi.
+Jadval: dushanba A, chorshanba B, juma A, keyingi hafta B-A-B. Qolgan kunlari 30–40 daqiqa sayr qiling. JSST kattalarga haftasiga 150–300 daqiqa oʻrtacha faollik va 2 va undan koʻp kun kuch mashqlarini tavsiya qiladi. Bu reja ikkala qismni ham qoplaydi.
 
-Har mashgʻulotdan oldin 5 daqiqa qizishish: [joyida yugurish](/uz/uprazhnenie/beg-na-meste-s-vysokim-podnimaniem-koleney/), qoʻl va chanoqni aylantirish, 10 ta yengil oʻtirib-turish.
+Har mashgʻulotdan oldin 5 daqiqa qizinib oling: [joyida yugurish](/uz/uprazhnenie/beg-na-meste-s-vysokim-podnimaniem-koleney/), qoʻl va chanoqni aylantirish, 10 ta yengil oʻtirib-turish.
 
 ## A mashgʻuloti
 
@@ -58,7 +58,7 @@ Har mashgʻulotdan oldin 5 daqiqa qizishish: [joyida yugurish](/uz/uprazhnenie/b
 | [Yon planka](/uz/uprazhnenie/bokovaya-planka/) | har tomonga 20–30 soniya | 20 soniya |
 | [Alpinist (skalolaz)](/uz/uprazhnenie/skalolaz/) | 30 soniya | aylanadan keyin 1,5–2 daq |
 
-Bu yerda «yondashuv × takror» — bir aylanadagi takrorlar. Necha aylana qilish haftaga bogʻliq.
+Bu yerda «yondashuv × takror» bir aylanadagi takrorlarni bildiradi. Necha aylana qilish haftaga bogʻliq.
 
 ## Haftalar boʻyicha reja
 
@@ -69,7 +69,7 @@ Bu yerda «yondashuv × takror» — bir aylanadagi takrorlar. Necha aylana qili
 | 3 | 3 | Qiyinlashtirilgan variantlar (pastdagi jadval), mashqlar orasida dam 15 soniya |
 | 4 | 4 | Qiyinlashtirilgan variantlar, aylanalar orasida dam 1,5 daq |
 
-Qaysidir hafta qiyin boʻlsa — uni yana bir marta takrorlang. Dasturni uchinchi haftada tashlab ketgandan koʻra, 5–6 haftada tugatgan yaxshi.
+Qaysidir hafta qiyin boʻlsa, uni yana bir marta takrorlang. Dasturni uchinchi haftada tashlab ketgandan koʻra, 5–6 haftada tugatgan yaxshi.
 
 ## Uchinchi haftadan qanday qiyinlashtirish
 
@@ -82,44 +82,34 @@ Qaysidir hafta qiyin boʻlsa — uni yana bir marta takrorlang. Dasturni uchinch
 | Jumping jack | [Berpi](/uz/uprazhnenie/berpi/), 6–10 takror |
 | Planka 30 soniya | Planka 45–60 soniya |
 
-Xuddi shu mashqni ogʻirlashtirishning yana uch usuli: sekin tushish (pastga 3–4 soniya), eng qiyin nuqtada pauza va dam vaqtini qisqartirish.
+Istalgan mashqni yana uch usulda ogʻirlashtirish mumkin. Pastga sekin tushing (3–4 soniya), eng qiyin nuqtada toʻxtang va dam vaqtini qisqartiring.
 
-## Mashq hozircha chiqmasa
+## Mashq hozircha chiqmasa nima qilish kerak
 
-Hamma ham birinchi kundan oddiy variantni ham bajara olmaydi. Bu normal, har bir mashqning yengillashtirilgan varianti bor:
+Hamma ham birinchi kundan oddiy variantni bajara olmaydi. Bu normal, har bir mashqning yengillashtirilgan varianti bor.
 
-- **Otjimaniya** — devordan yoki stol chetidan. Tayanch qancha baland boʻlsa, shuncha oson. Har hafta qoʻllarni pastroq tushiring: devor → stol → divan → tizza → pol.
-- **Oʻtirib-turish** — stulga: qoʻllar yordamisiz oʻtirib turasiz. 15 marta oson boʻlib qolsa, stulni olib qoʻying.
-- **Teskari otjimaniya** — oyoqlarni tizzadan buking va oyoq kaftlarini stulga yaqinroq qoʻying.
-- **Hamlalar** — muvozanat uchun qoʻl bilan devor yoki stul suyanchigʻini ushlang.
-- **Planka** — tizzadan yoki qoʻllarni divanga qoʻyib.
-- **Payk otjimaniya** — qoʻllar polda emas, divanda: burchak kichikroq, yelkaga osonroq.
+Otjimaniyani devordan yoki stol chetidan boshlang: tayanch qancha baland boʻlsa, shuncha oson. Har hafta qoʻllarni pastroq tushiring, devordan stolga, keyin divanga, tizzaga va oxirida polga. Oʻtirib-turishni stulga qilasiz, qoʻllar yordamisiz oʻtirib turing. 15 marta oson boʻlib qolsa, stulni olib qoʻying. Teskari otjimaniyada oyoqlarni tizzadan buking va oyoq kaftlarini stulga yaqinroq qoʻying. Hamlalarda muvozanat uchun qoʻl bilan devor yoki stul suyanchigʻini ushlang. Plankani tizzadan yoki qoʻllarni divanga qoʻyib bajaring, payk otjimaniyani ham qoʻllar divanda boʻlgan holda: burchak kichikroq, yelkaga osonroq.
 
 Biror mashq tizza, yelka yoki belda ogʻriq bersa, uni [dumba uchun mashqlar](/uz/uprazhneniya/yagoditsy/) yoki [oyoq uchun mashqlar](/uz/uprazhneniya/nogi/) boʻlimidagi, uyda bajarish mumkin deb belgilangan boshqa mashq bilan almashtiring.
 
-## Orqa-chi?
+## Turnik yoʻq: orqani qanday yuklash mumkin
 
-Jihozsiz orqani yuklash eng qiyini: tortish uchun nimanidir ushlash kerak. Variantlar:
-
-- **«Supermen»** — qorin bilan yotib, qoʻl va oyoqlarni bir vaqtda koʻtarib, 2–3 soniya ushlab turasiz. Istalgan mashgʻulot oxirida 3 × 10–12.
-- **Sochiq tortish**: oʻtirasiz, oyoq kaftini sochiqqa tiraysiz va uchlarini 10 soniya butun kuch bilan oʻzingizga tortasiz. Bu izometriya, u ham ishlaydi.
-- **Rezina sotib olish** — arzon, u bilan [rezinani belga tortish](/uz/uprazhnenie/tyaga-rezinki-k-poyasu-doma/) mashqi paydo boʻladi.
+Jihozsiz orqani yuklash eng qiyini, tortish uchun nimanidir ushlash kerak. Yoʻl bor. «Supermen» qorin bilan yotib bajariladi: qoʻl va oyoqlarni bir vaqtda koʻtarib, 2–3 soniya ushlab turasiz, istalgan mashgʻulot oxirida 3 × 10–12. Sochiq tortishda oʻtirasiz, oyoq kaftini sochiqqa tiraysiz va uchlarini 10 soniya butun kuch bilan oʻzingizga tortasiz. Bu izometriya, u ham ishlaydi. Rezina sotib olsangiz, arzon, [rezinani belga tortish](/uz/uprazhnenie/tyaga-rezinki-k-poyasu-doma/) mashqi ham paydo boʻladi.
 
 ## Uy mashgʻuloti qancha kaloriya yoqadi
 
-Aniq raqamni hech kim aytmaydi: vazn, temp va pulsga bogʻliq. 30–40 daqiqalik aylana mashgʻuloti uchun moʻljal — taxminan 150–300 kkal. Bu bitta somsa yoki bir boʻlak non atrofida. Shuning uchun maqsad ozish boʻlsa, asosiysi — ovqatdagi kaloriya tanqisligi, mashgʻulotlar esa mushak va shaklni saqlaydi. Meʼyoringizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang, [TVI (tana vazni indeksi)](/uz/kalkulyator/imt/) esa umuman ortiqcha vazn bor-yoʻqligini tushunishga yordam beradi.
+Aniq raqamni hech kim aytmaydi, u vazn, temp va pulsga bogʻliq. 30–40 daqiqalik aylana mashgʻuloti uchun moʻljal taxminan 150–300 kkal. Bu bitta somsa yoki bir boʻlak non atrofida. Shuning uchun maqsad ozish boʻlsa, asosiysi ovqatdagi kaloriya tanqisligi, mashgʻulotlar esa mushak va shaklni saqlaydi. Meʼyoringizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang, [TVI (tana vazni indeksi)](/uz/kalkulyator/imt/) esa umuman ortiqcha vazn bor-yoʻqligini tushunishga yordam beradi.
 
-## Amaliy maslahatlar
+## Natijani hal qiladigan oltita mayda gap
 
-- **Bir vaqtda shugʻullaning.** Ishdan oldin ertalab yoki kechki ovqatdan oldin — shunda oʻtkazib yubormaslik osonroq.
-- **Joyni oldindan boʻshating.** 2 × 2 metr, gilamcha, bir shisha suv. Tayyorgarlik qancha kam boʻlsa, bahona shuncha kam.
-- **Pastdagi qoʻshnilar.** Sakrashlarni ovozsiz variantlarga almashtiring: jumping jack oʻrniga yonga tez qadamlar, berpi oʻrniga sakrashsiz berpi.
-- **Yozda xonani shamollating** yoki mashgʻulotdan oldin konditsionerni yoqing: jaziramada yuklamasiz ham puls baland boʻladi.
-- **Ramazonda** iftordan keyin, ovqatdan 1,5–2 soat oʻtib shugʻullaning va aylanalar sonini kamaytiring. Iftor va saharlik orasida suv iching.
-- **Qancha qilganingizni yozing.** Bir oydan keyin solishtiring: tizzadan 5 ta otjimaniya edi — endi 12 ta oddiy.
+Har kuni bir vaqtda shugʻullaning, ishdan oldin ertalab yoki kechki ovqatdan oldin, shunda oʻtkazib yubormaslik osonroq. Joyni oldindan boʻshating: 2 × 2 metr, gilamcha, bir shisha suv. Tayyorgarlik qancha kam boʻlsa, bahona shuncha kam.
+
+Pastda qoʻshnilar yashasa, sakrashlarni ovozsiz variantlarga almashtiring. Jumping jack oʻrniga yonga tez qadamlar, berpi oʻrniga sakrashsiz berpi qiling. Yozda xonani shamollating yoki mashgʻulotdan oldin konditsionerni yoqing, jaziramada yuklamasiz ham puls baland boʻladi. Ramazonda iftordan keyin, ovqatdan 1,5–2 soat oʻtib shugʻullaning va aylanalar sonini kamaytiring. Iftor va saharlik orasida suv iching.
+
+Qancha qilganingizni yozib boring. Bir oydan keyin solishtiring: tizzadan 5 ta otjimaniya edi, endi 12 ta oddiy.
 
 ## Qachon shugʻullanmaslik va shifokorga borish kerak
 
-Boʻgʻim yoki beldagi oʻtkir ogʻriq, koʻkrakdagi ogʻriq, kuchli bosh aylanishi, yuqori qon bosimida — toʻxtang. Yurak, boʻgʻim, umurtqa bilan bogʻliq surunkali kasalliklar yoki homiladorlik boʻlsa, dasturni oldindan shifokor bilan muhokama qiling.
+Boʻgʻim yoki beldagi oʻtkir ogʻriq, koʻkrakdagi ogʻriq, kuchli bosh aylanishi yoki yuqori qon bosimida toʻxtang. Yurak, boʻgʻim, umurtqa bilan bogʻliq surunkali kasalliklar yoki homiladorlik boʻlsa, dasturni oldindan shifokor bilan muhokama qiling.
 
 Toʻrt haftadan keyin sizda odat, kuch va tanangizni tushunish paydo boʻladi. Keyin uyda gantellar bilan davom etish yoki [yangi boshlovchilar rejasi](/uz/zhurnal/trenirovki-v-zale-dlya-nachinayushchih/) boʻyicha zalga oʻtish mumkin.

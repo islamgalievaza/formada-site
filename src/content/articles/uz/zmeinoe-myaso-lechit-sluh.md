@@ -31,40 +31,38 @@ sources:
 draft: false
 ---
 
-7-dekabr kuni Sanitariya-epidemiologik osoyishtalik qoʻmitasi ogohlantirdi: Oʻzbekistonda baʼzi odamlar ilon goʻshtini yeyishmoqda. Odatda buning ortida ilon «davolaydi» — kuch beradi, kasalliklarga yordam beradi degan ishonch turadi. Biz bu ishonchning asosi bor-yoʻqligini tekshirdik.
+7-dekabr kuni Sanitariya-epidemiologik osoyishtalik qoʻmitasi ogohlantirdi, Oʻzbekistonda baʼzi odamlar ilon goʻshtini yeyishmoqda. Odatda buning ortida «ilon kuch beradi, kasalni davolaydi» degan ishonch turadi. Biz bu ishonchning asosi bor-yoʻqligini tekshirdik.
 
 Ushbu material shifokor maslahatining oʻrnini bosmaydi.
 
-## Nima deyishadi
+## Ilon shoʻrvasiga ishonch qayerdan chiqqan
 
-Bu ishonch eski va koʻp mamlakatlarda bor: ilon goʻshti, shoʻrvasi yoki oʻti boʻgʻim kasalliklari, yoʻtal, holsizlikka yordam beradi emish. Rasmda — Gonkongdagi ilon shoʻrva doʻkonidagi lavha: unda qaysi dori «nimadan»ligi yozib qoʻyilgan. Bizda ham shunday gaplar ogʻizdan-ogʻizga, baʼzan ijtimoiy tarmoqlardagi videolar orqali tarqaladi.
+Bu ishonch eski, koʻp mamlakatda bor. Ilon goʻshti, shoʻrvasi yoki oʻti boʻgʻim kasalliklari, yoʻtal va holsizlikka yordam beradi emish. Rasmda Gonkongdagi ilon shoʻrva doʻkonining lavhasi, unda qaysi dori nimadan ekani yozib qoʻyilgan. Bizda ham shunday gaplar ogʻizdan-ogʻizga, baʼzan ijtimoiy tarmoqlardagi videolar orqali tarqaladi.
 
-## Aniq maʼlum boʻlganlar
+## Qoʻmita nima dedi va bundan oldin nima boʻlgan
 
-- **Foydasi isbotlanmagan.** Sanepidqoʻmita ochiq yozadi: ilon goʻshtining inson uchun foydasi haqida ilmiy dalillar mavjud emas.
-- **Xavf — parazitlar.** Qoʻmita maʼlumotiga koʻra, yetarlicha pishirilmagan ilon goʻshti orqali organizmga parazitlar tushishi mumkin. Aynan qaysilari — qoʻmita aniqlashtirmadi.
-- **Xavf — salmonella.** Ilonlar salmonella bakteriyalarini tashishi mumkin, gigiyena buzilsa oʻtkir ichak infeksiyalari yuzaga keladi.
-- **Yovvoyi ilonni tekshirib boʻlmaydi.** Qoʻmita taʼkidlaydi: uning qaysi turdan ekani va xavfsizligini aniqlash qiyin. Bu goʻsht bozordagi mol yoki tovuq goʻshtidan farqli ravishda hech qanday veterinariya va sanitariya nazoratidan oʻtmaydi.
-- **Bu avval ham boʻlgan.** 2025-yil sentabrida Fargʻona viloyatida ekologlar tipratikan va ilonni saqlab, ulardan shoʻrva pishirib sotgan odamni aniqlagan. Hujjatlar sudga yuborilgan — bu haqda Ekologiya milliy qoʻmitasi xabar bergan.
+Sanepidqoʻmita ochiq yozadi, ilon goʻshtining inson uchun foydasi haqida ilmiy dalillar mavjud emas. Xavflarni u quyidagicha sanaydi. Yetarlicha pishirilmagan goʻsht orqali organizmga parazitlar tushishi mumkin, aynan qaysilari ekanini qoʻmita aytmadi. Ilonlar salmonella bakteriyalarini tashiydi, gigiyena buzilsa oʻtkir ichak infeksiyalari paydo boʻladi. Yovvoyi ilonni tekshirib boʻlmaydi, chunki uning qaysi turdan ekani va xavfsizligini aniqlash qiyin. Bu goʻsht bozordagi mol yoki tovuq goʻshtidan farqli ravishda veterinariya va sanitariya nazoratidan oʻtmaydi.
 
-## Shifokorlar nima yozadi
+Bunday holat avval ham boʻlgan. 2025-yil sentabrida Fargʻona viloyatida ekologlar tipratikan va ilonni saqlab, ulardan shoʻrva pishirib sotgan odamni aniqlagan. Hujjatlar sudga yuborilgan, bu haqda Ekologiya milliy qoʻmitasi xabar bergan.
 
-Ilon goʻshtining eng mashhur xavfi — **sparganoz**. Bu *Spirometra* tasmasimon chuvalchangining lichinkalari. Ilon va baqalar — ularning oraliq xoʻjayinlari. Odam ilon va baqaning xom yoki chala pishgan goʻshtini yeganda yoki suv havzalaridan xom suv ichganda yuqtiradi.
+## Xom goʻshtdan keyin parazitlar: shifokorlar nima yozgan
 
-Ilmiy jurnallarda bunday holatlar tasvirlangan. Tailandda shifokorlar sparganozli toʻqqiz bemorni tahlil qilgan; ularning bir qismi xom ilon goʻshtini yegan. Yana bir holat — tez-tez xom baqa va ilon yegan 53 yoshli erkak: lichinkalar miyaga yetib borgan. Bu maʼlumotlar asosan Osiyodan. Oʻzbekistonda sparganoz holatlarini ochiq manbalarda topmadik.
+Ilon goʻshtining eng mashhur xavfi sparganoz deyiladi. Uni *Spirometra* tasmasimon chuvalchangining lichinkalari keltirib chiqaradi, ilon va baqalar esa ularning oraliq xoʻjayini. Odam ilon va baqaning xom yoki chala pishgan goʻshtini yeganda yoki suv havzalaridan xom suv ichganda yuqtiradi.
 
-## Nima toʻgʻri kelmaydi
+Ilmiy jurnallarda bunday holatlar tasvirlangan. Tailandda shifokorlar sparganozli toʻqqiz bemorni tahlil qilgan, ularning bir qismi xom ilon goʻshtini yegan. Yana bir bemor, 53 yoshli erkak, tez-tez xom baqa va ilon yegan va lichinkalar uning miyasiga yetib borgan. Bu maʼlumotlar asosan Osiyodan. Oʻzbekistonda sparganoz holatlarini ochiq manbalarda topmadik.
 
-Bu ishonch tarafdorlari «kuch» va «davolash» haqida gapiradi, lekin birorta tadqiqot keltirmaydi. Xavflar esa tibbiy jurnallarda tasvirlangan. Agar odamga oqsil kerak boʻlsa, uni oddiy mahsulotlardan olish osonroq va xavfsizroq. Qancha oqsil kerakligi haqida — [bizning tahlilimizda](/uz/zhurnal/protein-chto-eto-i-kak-pit/), oziq-ovqat narxlari haqida — [bu yerda](/uz/zhurnal/ceny-na-edu-noyabr-2026/).
+## Oqsil kerak boʻlsa, ilonning oʻrniga nima
 
-Eng asosiysi nomaʼlum: Oʻzbekistonda qancha odam ilon yeydi va zaharlanish holatlari boʻlganmi. Sanepidqoʻmita raqamlarni aytmadi.
+Bu ishonch tarafdorlari «kuch» va «davolash» haqida gapiradi, lekin birorta tadqiqot keltirmaydi. Xavflar esa tibbiy jurnallarda tasvirlangan. Oqsilni oddiy mahsulotlardan olish osonroq va xavfsizroq. Qancha oqsil kerakligi [bizning tahlilimizda](/uz/zhurnal/protein-chto-eto-i-kak-pit/) yozilgan, oziq-ovqat narxlari haqida esa [bu yerda](/uz/zhurnal/ceny-na-edu-noyabr-2026/) oʻqing.
 
-## Bizning bahomiz
+Eng asosiysini bilmaymiz. Oʻzbekistonda qancha odam ilon yeyishini va zaharlanish holatlari boʻlgan-boʻlmaganini qoʻmita aytmadi.
 
-**«Ilon goʻshti davolaydi» — ehtimol yoʻq.** Foydasi isbotlanmagan, xavflari esa haqiqiy va shifokorlar tomonidan tasvirlangan. Bizningcha, dasturxondagi ilon — yomon almashuv: tasdiqlanmagan foyda evaziga parazitlar va ichak infeksiyasi.
+## Bizning xulosa: ehtimol yoʻq
 
-## Keyin nima boʻladi
+«Ilon goʻshti davolaydi» degani koʻpincha notoʻgʻri. Foydasi isbotlanmagan, xavflari esa haqiqiy va shifokorlar tomonidan tasvirlangan. Bizningcha, dasturxondagi ilon yomon almashuv, chunki tasdiqlangan foyda yoʻq, parazitlar va ichak infeksiyasi esa mumkin.
 
-Sanepidqoʻmita hozircha faqat ogohlantirdi — jarima va tekshiruvlar eʼlon qilinmagan. Yuqish holatlari haqida maʼlumot paydo boʻlsa, qoʻshib yozamiz. Agar «yovvoyi» goʻshtni yegandan keyin isitma, qorin ogʻrigʻi, ich ketishi saqlanib qolsa yoki teri ostida koʻchib yuruvchi qattiqlik paydo boʻlsa — shifokorga boring va nima yeganingizni ayting.
+## Qachon shifokorga borish kerak
 
-Bunday hikoyalarni qanday tekshirishimiz — [tahririyat ishi haqidagi sahifada](/uz/kak-my-rabotaem/).
+Sanepidqoʻmita hozircha faqat ogohlantirdi, jarima va tekshiruvlar eʼlon qilinmagan. Yuqish holatlari haqida maʼlumot paydo boʻlsa, qoʻshib yozamiz. «Yovvoyi» goʻshtni yegandan keyin isitma, qorin ogʻrigʻi, ich ketishi saqlanib qolsa yoki teri ostida koʻchib yuruvchi qattiqlik paydo boʻlsa, shifokorga boring va nima yeganingizni ayting.
+
+Bunday hikoyalarni qanday tekshirishimiz [tahririyat ishi haqidagi sahifada](/uz/kak-my-rabotaem/) bayon qilingan.
