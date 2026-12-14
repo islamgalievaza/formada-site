@@ -11,7 +11,7 @@ export type Gym = {
   slug: string; demo?: boolean; brand: string; name: L10n; district: string; types: string[];
   address: L10n; hours: { code?: string; days: L10n; open: string; close: string }[];
   phone: string | null; bookingUrl: string | null; instagram: string | null;
-  prices: { kind: string; amount: number; source?: string | null }[]; confidence?: string; source: { url: string | null; checked: string };
+  prices: { kind: string; amount: number; source?: string | null; note?: L10n | null; checked?: string; from?: boolean }[]; confidence?: string; source: { url: string | null; checked: string };
   geo?: { lat: number; lon: number; exact: boolean };
 };
 

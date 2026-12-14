@@ -189,7 +189,44 @@
   "phone": "+998 71 276 60 72",
   "bookingUrl": "https://nikasport.uz",
   "instagram": "https://www.instagram.com/club_nikasport",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "групповые, 12 занятий",
+     "uz": "guruh mashgʻulotlari, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 560000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "групповые, 8 занятий",
+     "uz": "guruh mashgʻulotlari, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 420000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "групповые, 6 занятий",
+     "uz": "guruh mashgʻulotlari, 6 mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14"
+   }
+  ],
   "source": {
    "url": "https://nikasport.uz",
    "checked": "2026-12-03"
@@ -323,11 +360,73 @@
    "ru": "Ташкент, улица Нукус, 83А, 2 этаж",
    "uz": "Ташкент, улица Нукус, 83А, 2 этаж"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sha"
+    },
+    "open": "06:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 91 164 04 40",
   "bookingUrl": "https://quick.ozone.uz/",
   "instagram": "https://www.instagram.com/ozonefc.uz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://maps.yango.com/org/ozonefc/188510641676/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "до 2 000 000 по Yango",
+     "uz": "2 000 000 gacha, Yango maʼlumoti"
+    },
+    "from": true
+   },
+   {
+    "kind": "single",
+    "amount": 250000,
+    "source": "https://maps.yango.com/org/ozonefc/188510641676/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "по Yango",
+     "uz": "Yango maʼlumoti"
+    },
+    "from": true
+   },
+   {
+    "kind": "year",
+    "amount": 7590000,
+    "source": "https://maps.yango.com/org/ozonefc/188510641676/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "до 16 790 000 по Yango",
+     "uz": "16 790 000 gacha, Yango maʼlumoti"
+    },
+    "from": true
+   }
+  ],
   "source": {
    "url": "https://quick.ozone.uz/",
    "checked": "2026-12-03"
@@ -641,7 +740,74 @@
   "phone": "+998 77 263 52 03",
   "bookingUrl": "https://nikasport.uz",
   "instagram": "https://www.instagram.com/club_nikasport",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 740000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "тренажёрный зал, 12 занятий",
+     "uz": "trenajyor zali, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 570000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "тренажёрный зал, 8 занятий",
+     "uz": "trenajyor zali, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 440000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "тренажёрный зал, 6 занятий",
+     "uz": "trenajyor zali, 6 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 630000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "групповые, 12 занятий",
+     "uz": "guruh mashgʻulotlari, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 520000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "групповые, 8 занятий",
+     "uz": "guruh mashgʻulotlari, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 420000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "групповые, 6 занятий",
+     "uz": "guruh mashgʻulotlari, 6 mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://nikasport.uz/Цены/",
+    "checked": "2026-12-14"
+   }
+  ],
   "source": {
    "url": "https://nikasport.uz",
    "checked": "2026-12-03"
@@ -672,11 +838,73 @@
    "ru": "Ташкент, проспект Мустакиллик, 88А, БЦ Дархан, 2 этаж",
    "uz": "Ташкент, проспект Мустакиллик, 88А, БЦ Дархан, 2 этаж"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sha"
+    },
+    "open": "06:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 91 164 04 48",
   "bookingUrl": "https://quick.ozone.uz/",
   "instagram": "https://www.instagram.com/ozonefc.uz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://maps.yango.com/org/ozonefc/220034402534/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "до 2 000 000 по Yango",
+     "uz": "2 000 000 gacha, Yango maʼlumoti"
+    },
+    "from": true
+   },
+   {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://maps.yango.com/org/ozonefc/220034402534/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "по Yango",
+     "uz": "Yango maʼlumoti"
+    },
+    "from": true
+   },
+   {
+    "kind": "year",
+    "amount": 7590000,
+    "source": "https://maps.yango.com/org/ozonefc/220034402534/",
+    "checked": "2026-12-14",
+    "note": {
+     "ru": "до 16 790 000 по Yango",
+     "uz": "16 790 000 gacha, Yango maʼlumoti"
+    },
+    "from": true
+   }
+  ],
   "source": {
    "url": "https://quick.ozone.uz/",
    "checked": "2026-12-03"
@@ -775,11 +1003,62 @@
    "ru": "Ташкент, Мирзо-Улугбекский район, ТТЗ-4, дом 4",
    "uz": "Ташкент, Мирзо-Улугбекский район, ТТЗ-4, дом 4"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 94 017 88 88",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 1100000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1400000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1600000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/en/tashkent/studios/2507-top-gym-ttz",
    "checked": "2026-12-03"
@@ -944,7 +1223,17 @@
    "ru": "Ташкент, Шайхантахурский район, ул. Укчи, 3",
    "uz": "Ташкент, Шайхантахурский район, ул. Укчи, 3"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 55 508 50 50",
   "bookingUrl": null,
   "instagram": null,
@@ -1261,7 +1550,104 @@
   "phone": "+998 55 510 29 29",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, 12 посещений",
+     "uz": "erkaklar, 12 tashrif"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 950000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 549000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 2249000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1290000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 4090000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2275000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 7499990,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4600000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.goldenpages.uz/company/?Id=116447",
    "checked": "2026-12-03"
@@ -1325,11 +1711,62 @@
    "ru": "Ташкент, Юнусабадский район, Юнусабад-11, 10, пересечение Амира Темура и Янгишахар, ТЦ Строй Центр",
    "uz": "Ташкент, Юнусабадский район, Юнусабад-11, 10, пересечение Амира Темура и Янгишахар, ТЦ Строй Центр"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 99 868 90 09",
   "bookingUrl": null,
   "instagram": "https://instagram.com/powerfitness__club",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 795000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, VIP 07:00–22:00",
+     "uz": "erkaklar, VIP 07:00–22:00"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 655000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, 07:00–16:00",
+     "uz": "erkaklar, 07:00–16:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 555000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP 07:00–22:00",
+     "uz": "VIP 07:00–22:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 460000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "07:00–16:00",
+     "uz": "07:00–16:00"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.1fit.app/en/tashkent/studios/1617-power-fitness-тц-stroy-center",
    "checked": "2026-12-03"
@@ -1379,7 +1816,48 @@
   "phone": "+998 78 113 23 24",
   "bookingUrl": null,
   "instagram": "https://instagram.com/proform_fitness",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "12 посещений",
+     "uz": "12 tashrif"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   }
+  ],
   "source": {
    "url": "https://maps.yango.com/org/proform/220210881646/",
    "checked": "2026-12-03"
@@ -1389,6 +1867,553 @@
    "lat": 41.311341,
    "lon": 69.274444,
    "exact": false
+  }
+ },
+ {
+  "slug": "proform-dinamo",
+  "brand": "Proform",
+  "name": {
+   "ru": "Proform, Динамо",
+   "uz": "Proform, Dinamo"
+  },
+  "district": "mirzo-ulugbek",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, массив Буз-1",
+   "uz": "Toshkent, Boʻz-1 massivi"
+  },
+  "hours": [],
+  "phone": "+998 94 045 54 48",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/proform_fitness",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "12 посещений",
+     "uz": "12 tashrif"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   }
+  ],
+  "source": {
+   "url": "https://1fit.app/ru/tashkent/studios/17-фитнес-клуб-proform-dinamo",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.332591,
+   "lon": 69.330439,
+   "exact": true
+  }
+ },
+ {
+  "slug": "top-gym-yunusobod",
+  "brand": "Top Gym",
+  "name": {
+   "ru": "Top Gym, Юнусабад",
+   "uz": "Top Gym, Yunusobod"
+  },
+  "district": "yunusobod",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, ул. Дехканабад, 51Б",
+   "uz": "Toshkent, Dehqonobod koʻchasi, 51B"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 93 000 80 00",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "student_month",
+    "amount": 250000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 1100000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1400000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1600000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP, можно в рассрочку",
+     "uz": "VIP, boʻlib toʻlash mumkin"
+    }
+   }
+  ],
+  "source": {
+   "url": "https://maps.yango.com/org/x/169582890607/",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.376584,
+   "lon": 69.311966,
+   "exact": true
+  }
+ },
+ {
+  "slug": "top-gym-qoraqamish",
+  "brand": "Top Gym",
+  "name": {
+   "ru": "Top Gym, Каракамыш",
+   "uz": "Top Gym, Qoraqamish"
+  },
+  "district": "olmazor",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, 4-я улица Каракамыш, 7Б",
+   "uz": "Toshkent, Qoraqamish 4-koʻchasi, 7B"
+  },
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": "+998 94 017 88 88",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/top_gym_uz",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 280000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "single",
+    "amount": 35000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "student_month",
+    "amount": 220000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 600000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 1000000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1300000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 1400000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   }
+  ],
+  "source": {
+   "url": "https://1fit.app/ru/tashkent/studios/146-top-gym-каракамыш",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.365829,
+   "lon": 69.204576,
+   "exact": true
+  }
+ },
+ {
+  "slug": "top-gym-lisunova",
+  "brand": "Top Gym",
+  "name": {
+   "ru": "Top Gym, Лисунова",
+   "uz": "Top Gym, Lisunova"
+  },
+  "district": "yashnobod",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Яшнабадский район, 2-й проезд Авиасозлар, 9",
+   "uz": "Toshkent, Yashnobod tumani, Aviasozlar 2-tor koʻchasi, 9"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": "+998 94 017 88 88",
+  "bookingUrl": null,
+  "instagram": null,
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "09:00–23:00",
+     "uz": "09:00–23:00"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 420000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "09:00–17:00",
+     "uz": "09:00–17:00"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "student_month",
+    "amount": 350000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 1350000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP, рассрочка по 700 000 в месяц",
+     "uz": "VIP, oyiga 700 000 dan boʻlib toʻlash"
+    }
+   }
+  ],
+  "source": {
+   "url": "https://1fit.app/ru/tashkent/studios/2489-top-gym-лисунова",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.296632,
+   "lon": 69.344789,
+   "exact": true
+  }
+ },
+ {
+  "slug": "power-fitness-chilonzor",
+  "brand": "Power Fitness",
+  "name": {
+   "ru": "Power Fitness, Катартал",
+   "uz": "Power Fitness, Qatortol"
+  },
+  "district": "chilonzor",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, ул. Катартал, 60А",
+   "uz": "Toshkent, Qatortol koʻchasi, 60A"
+  },
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": "+998 71 288 00 00",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/powerfitness__club",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, VIP 07:00–22:00",
+     "uz": "erkaklar, VIP 07:00–22:00"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 620000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "мужчины, 07:00–16:00",
+     "uz": "erkaklar, 07:00–16:00"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 160000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01"
+   },
+   {
+    "kind": "women_month",
+    "amount": 525000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "VIP 07:00–22:00",
+     "uz": "VIP 07:00–22:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 440000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "07:00–16:00",
+     "uz": "07:00–16:00"
+    }
+   }
+  ],
+  "source": {
+   "url": "https://1fit.app/ru/tashkent/studios/1616-power-fitness-на-катартал",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.292137,
+   "lon": 69.21133,
+   "exact": true
+  }
+ },
+ {
+  "slug": "tower-gym",
+  "brand": "Tower Gym",
+  "name": {
+   "ru": "Tower Gym",
+   "uz": "Tower Gym"
+  },
+  "district": "yashnobod",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Ташкент, Яшнабадский район, ул. Султанали Машхади, 79",
+   "uz": "Toshkent, Yashnobod tumani, Sultonali Mashhadiy koʻchasi, 79"
+  },
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sha"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 99 033 30 03",
+  "bookingUrl": null,
+  "instagram": "https://instagram.com/towergymuz",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "Platinum 07:00–23:00",
+     "uz": "Platinum 07:00–23:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "Gold 12:00–18:00",
+     "uz": "Gold 12:00–18:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "Silver 07:00–12:00",
+     "uz": "Silver 07:00–12:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1820000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "Platinum",
+     "uz": "Platinum"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3200000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "Platinum",
+     "uz": "Platinum"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "Platinum",
+     "uz": "Platinum"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
+    "checked": "2025-12-01",
+    "note": {
+     "ru": "Silver",
+     "uz": "Silver"
+    }
+   }
+  ],
+  "source": {
+   "url": "https://maps.yango.com/org/tower_gym/19811548387/",
+   "checked": "2026-12-14"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 41.311983,
+   "lon": 69.317458,
+   "exact": true
   }
  }
 ]

@@ -40,7 +40,7 @@ export const t = {
     related: 'Другие блюда',
     crumbs: { home: 'Formada', kcal: 'Калории блюд', gyms: 'Залы' },
     gymTypes: { gym: 'Тренажёрный зал', group: 'Групповые занятия', pool: 'Бассейн', yoga: 'Йога', pilates: 'Пилатес', boxing: 'Бокс', crossfit: 'Кроссфит' } as Record<string, string>,
-    priceKinds: { single: 'Разовое посещение', trial: 'Пробная тренировка', month: 'Абонемент на месяц', year: 'Абонемент на год' } as Record<string, string>,
+    priceKinds: { single: 'Разовое посещение', trial: 'Пробная тренировка', month: 'Абонемент на месяц', month_day: 'Месяц, дневной (до 16–17 ч)', student_month: 'Месяц, студенческий', women_month: 'Месяц, для женщин', '3m': 'Абонемент на 3 месяца', '6m': 'Абонемент на 6 месяцев', year: 'Абонемент на год' } as Record<string, string>,
   },
   uz: {
     langName: 'Oʻzbekcha',
@@ -61,7 +61,7 @@ export const t = {
     related: 'Boshqa taomlar',
     crumbs: { home: 'Formada', kcal: 'Taomlar kaloriyasi', gyms: 'Zallar' },
     gymTypes: { gym: 'Trenajyor zali', group: 'Guruh mashgʻulotlari', pool: 'Basseyn', yoga: 'Yoga', pilates: 'Pilates', boxing: 'Boks', crossfit: 'Krossfit' } as Record<string, string>,
-    priceKinds: { single: 'Bir martalik tashrif', trial: 'Sinov mashgʻuloti', month: 'Oylik abonement', year: 'Yillik abonement' } as Record<string, string>,
+    priceKinds: { single: 'Bir martalik tashrif', trial: 'Sinov mashgʻuloti', month: 'Oylik abonement', month_day: 'Oylik, kunduzgi (16–17 gacha)', student_month: 'Oylik, talabalar uchun', women_month: 'Oylik, ayollar uchun', '3m': '3 oylik abonement', '6m': '6 oylik abonement', year: 'Yillik abonement' } as Record<string, string>,
   },
 };
 

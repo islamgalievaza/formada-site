@@ -1,44 +1,269 @@
 ---
+// Хаб «Залы Ташкента» v2 (14.12.2026): ответ сверху, сравнительная таблица с фильтрами, цены по районам,
+// как сэкономить, частые вопросы. Всё считается из src/data/gyms.json — цифры только с источником и датой проверки.
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
-import { t, href, langPaths, type Lang } from '../../../i18n';
-import { districts, gymsIn, gyms, MIN_GYMS } from '../../../data';
 import NearMe from '../../../components/NearMe.astro';
+import { t, href, som, date, langPaths, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { districts, gymsIn, gyms, MIN_GYMS, type Gym } from '../../../data';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
+const ru = lang === 'ru';
 const s = t[lang];
+const real = gyms.filter((g) => !g.demo);
 const live = districts.filter((d) => gymsIn(d.slug).filter((g) => !g.demo).length >= MIN_GYMS);
-const c = {
-  ru: { title: 'Фитнес-залы Ташкента по районам: цены и адреса — Formada', desc: 'Тренажёрные залы и фитнес-клубы Ташкента по районам: цены абонементов, часы работы, адреса.', h1: 'Фитнес-залы Ташкента по районам', lead: 'Выберите район: покажем залы рядом, цены абонементов и часы работы.', soon: 'Каталог наполняется: мы проверяем каждый зал по официальному сайту или напрямую у клуба.', gyms: 'залов' },
-  uz: { title: 'Toshkent sport zallari tumanlar boʻyicha: narxlar va manzillar — Formada', desc: 'Toshkent tumanlaridagi trenajyor zallari va fitnes klublar: abonement narxlari, ish vaqti, manzillar.', h1: 'Toshkent sport zallari tumanlar boʻyicha', lead: 'Tumanni tanlang: yaqin zallar, abonement narxlari va ish vaqtini koʻrsatamiz.', soon: 'Katalog toʻldirilmoqda: har bir zalni rasmiy sayt yoki klubning oʻzi orqali tekshiramiz.', gyms: 'ta zal' },
-}[lang];
-const located = gyms.filter((g) => !g.demo && g.geo);
+const plural = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'зал' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'зала' : 'залов');
+const dd = (iso: string) => iso.split('-').reverse().join('.');
+const dname = (slug: string) => districts.find((d) => d.slug === slug)?.[lang] ?? slug;
+
+// ── цены ──
+const pobj = (g: Gym, kind: string) => g.prices.find((p) => p.kind === kind) ?? null;
+const price = (g: Gym, kind: string) => pobj(g, kind)?.amount ?? null;
+// дата цены: самая ранняя из цен зала; старше 180 дней — помечаем звёздочкой
+const pdate = (g: Gym) => g.prices.map((p) => p.checked).filter(Boolean).sort()[0] as string | undefined;
+const psrc = (g: Gym) => g.prices.find((p) => p.source)?.source ?? null;
+const OLD_DAYS = 180;
+const isOld = (iso?: string) => !!iso && (Date.parse('2026-12-14') - Date.parse(iso)) / 864e5 > OLD_DAYS;
+const oldPriced = gyms.filter((g) => !g.demo && isOld(pdate(g)));
+const fromTxt = (g: Gym, kind: string) => (pobj(g, kind)?.from ? (lang === 'ru' ? 'от ' : '') : '');
+const fromSfx = (g: Gym, kind: string) => (pobj(g, kind)?.from && lang === 'uz' ? ' dan' : '');
+const month = (g: Gym) => price(g, 'month');
+const single = (g: Gym) => price(g, 'single');
+const priced = real.filter((g) => month(g) != null);
+const months = priced.map((g) => month(g)!).sort((a, b) => a - b);
+const median = (a: number[]) => (a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : Math.round((a[a.length / 2 - 1] + a[a.length / 2]) / 2)) : null);
+const singles = real.map(single).filter((x): x is number => x != null).sort((a, b) => a - b);
+const checkedMax = real.map((g) => g.source.checked).sort().at(-1)!;
+const districtsWith = new Set(real.map((g) => g.district)).size;
+
+// строки таблицы: сначала с ценой (дешевле выше), потом без цены по районам
+const rows = [...real].sort((a, b) => {
+  const ma = month(a), mb = month(b);
+  if (ma != null && mb != null) return ma - mb;
+  if (ma != null) return -1;
+  if (mb != null) return 1;
+  return dname(a.district).localeCompare(dname(b.district)) || a.name[lang].localeCompare(b.name[lang]);
+});
+const hoursShort = (g: Gym) => (g.hours.length ? g.hours.map((h) => `${h.days[lang]} ${h.open}–${h.close}`).join('; ') : '');
+const WD = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
+const sunday = (g: Gym) => g.hours.some((h) => (h.code ?? '').split(',').some((part) => { const [a, b] = part.split('-'); if (!b) return a === 'Su'; const i = WD.indexOf(a), j = WD.indexOf(b); return i <= j ? j === 6 : true; }));
+const typesShown = ['pool', 'group', 'boxing', 'pilates', 'yoga', 'crossfit'];
+
+// цены по районам
+const byDistrict = districts
+  .map((d) => { const m = priced.filter((g) => g.district === d.slug).map((g) => month(g)!); return { d, n: real.filter((g) => g.district === d.slug).length, min: m.length ? Math.min(...m) : null, max: m.length ? Math.max(...m) : null, priced: m.length }; })
+  .filter((x) => x.n > 0)
+  .sort((a, b) => (a.min ?? 9e12) - (b.min ?? 9e12));
+
+// как сэкономить — только то, что видно в данных
+const dayPasses = real.filter((g) => price(g, 'month_day') != null && month(g) != null);
+const students = real.filter((g) => price(g, 'student_month') != null);
+const yearDeals = real.filter((g) => price(g, 'year') != null && month(g) != null).map((g) => ({ g, save: Math.round((1 - price(g, 'year')! / (month(g)! * 12)) * 100) })).filter((x) => x.save > 0).sort((a, b) => b.save - a.save);
+const breakeven = real.filter((g) => single(g) != null && month(g) != null).map((g) => ({ g, n: Math.ceil(month(g)! / single(g)!) }));
+const be = median(breakeven.map((x) => x.n));
+const pools = real.filter((g) => g.types.includes('pool'));
+const sundays = real.filter(sunday);
+
+const c = ru
+  ? {
+      title: `Тренажёрные залы Ташкента: цены абонементов, адреса, часы — ${real.length} залов`,
+      desc: `${real.length} фитнес-залов Ташкента в ${districtsWith} районах: цены абонемента на месяц и разового посещения, часы работы, бассейн, групповые. Дата проверки у каждого зала.`,
+      h1: 'Тренажёрные залы Ташкента: цены и адреса',
+    }
+  : {
+      title: `Toshkentdagi trenajyor zallari: abonement narxlari, manzillar — ${real.length} ta zal`,
+      desc: `Toshkentning ${districtsWith} tumanidagi ${real.length} ta fitnes zal: oylik abonement va bir martalik tashrif narxi, ish vaqti, basseyn, guruh mashgʻulotlari. Har bir zalda tekshirilgan sana.`,
+      h1: 'Toshkentdagi trenajyor zallari: narxlar va manzillar',
+    };
+const lead = ru
+  ? `${real.length} залов в ${districtsWith} районах Ташкента.` + (months.length ? ` Абонемент на месяц — от ${som(lang, months[0])} до ${som(lang, months.at(-1)!)}, в середине — ${som(lang, median(months)!)} (цены есть у ${months.length} залов).` : '') + (singles.length ? ` Разовое посещение — от ${som(lang, singles[0])}.` : '') + ` Последняя проверка — ${date(lang, checkedMax).replace(/\.$/, "")}.`
+  : `Toshkentning ${districtsWith} tumanida ${real.length} ta zal.` + (months.length ? ` Oylik abonement — ${som(lang, months[0])} dan ${som(lang, months.at(-1)!)} gacha, oʻrtachasi — ${som(lang, median(months)!)} (narx ${months.length} ta zalda bor).` : '') + (singles.length ? ` Bir martalik tashrif — ${som(lang, singles[0])} dan.` : '') + ` Oxirgi tekshiruv — ${date(lang, checkedMax).replace(/\.$/, "")}.`;
+
+const faq = [
+  ...(months.length ? [{
+    q: ru ? 'Сколько стоит абонемент в зал в Ташкенте?' : 'Toshkentda zalga abonement qancha turadi?',
+    a: ru ? `По ${months.length} залам с проверенными ценами: от ${som(lang, months[0])} до ${som(lang, months.at(-1)!)} в месяц, в середине — ${som(lang, median(months)!)}. Дешевле всего — ${[...priced].sort((a, b) => month(a)! - month(b)!)[0].name.ru}.`
+         : `Narxi tekshirilgan ${months.length} ta zal boʻyicha: oyiga ${som(lang, months[0])} dan ${som(lang, months.at(-1)!)} gacha, oʻrtachasi — ${som(lang, median(months)!)}. Eng arzoni — ${[...priced].sort((a, b) => month(a)! - month(b)!)[0].name.uz}.`,
+  }] : []),
+  ...(singles.length ? [{
+    q: ru ? 'Можно ли сходить в зал один раз и сколько это стоит?' : 'Zalga bir marta borish mumkinmi va qancha turadi?',
+    a: ru ? `Да, разовое посещение есть у ${singles.length} залов из нашего списка: от ${som(lang, singles[0])} до ${som(lang, singles.at(-1)!)}.${be ? ` Абонемент на месяц выгоднее, если ходите чаще ${be - 1} раз в месяц.` : ''}`
+         : `Ha, roʻyxatimizdagi ${singles.length} ta zalda bir martalik tashrif bor: ${som(lang, singles[0])} dan ${som(lang, singles.at(-1)!)} gacha.${be ? ` Oyiga ${be - 1} martadan koʻp borsangiz, oylik abonement foydaliroq.` : ''}`,
+  }] : []),
+  ...(pools.length ? [{
+    q: ru ? 'В каких залах Ташкента есть бассейн?' : 'Toshkentdagi qaysi zallarda basseyn bor?',
+    a: (ru ? 'Бассейн есть в залах: ' : 'Basseyn bor zallar: ') + pools.map((g) => `${g.name[lang]} (${dname(g.district)})`).join(', ') + '.',
+  }] : []),
+  ...(sundays.length ? [{
+    q: ru ? 'Какие залы работают в воскресенье?' : 'Qaysi zallar yakshanba kuni ishlaydi?',
+    a: (ru ? `По опубликованным часам работы — ${sundays.length} залов, например: ` : `Eʼlon qilingan ish vaqti boʻyicha — ${sundays.length} ta zal, masalan: `) + sundays.slice(0, 6).map((g) => g.name[lang]).join(', ') + '.',
+  }] : []),
+  {
+    q: ru ? 'Откуда цены и насколько они свежие?' : 'Narxlar qayerdan olingan va qanchalik yangi?',
+    a: ru ? 'Берём с сайта клуба, его страниц в соцсетях или из открытых справочников — источник и дата проверки указаны у каждого зала. Цены в клубах меняются, перед покупкой уточняйте у администратора.'
+         : 'Klub sayti, uning ijtimoiy tarmoqlari yoki ochiq maʼlumotnomalardan olamiz — manba va tekshirilgan sana har bir zalda koʻrsatilgan. Narxlar oʻzgaradi, sotib olishdan oldin administratordan aniqlang.',
+  },
+];
+
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms }];
+const here = href(lang, 'zallar');
+const ld = [
+  crumbsLd(Astro.site!, items, here),
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: c.h1, numberOfItems: rows.length,
+    itemListElement: rows.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(href(lang, 'zal', g.slug), Astro.site).href, name: g.name[lang] })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const located = real.filter((g) => g.geo);
+const L = ru
+  ? { all: 'Все районы', table: 'Сравнение залов', gym: 'Зал', area: 'Район', month: 'Месяц', one: 'Разово', hours: 'Часы', what: 'Что есть', chk: 'Проверено', ask: 'уточняйте', sort: 'Сортировка', byPrice: 'Сначала дешевле', byArea: 'По районам', byName: 'По названию', shown: 'Показано', of: 'из', none: 'Под эти условия залов нет — снимите один из фильтров.', sun: 'Работает в воскресенье', priceOnly: 'Только с ценой', areas: 'Цены по районам', from: 'от', to: 'до', noPrice: 'цен пока нет', save: 'Как сэкономить', near: 'Залы рядом с вами', districtsH: 'Залы по районам', faqH: 'Частые вопросы', gymsW: 'залов' }
+  : { all: 'Barcha tumanlar', table: 'Zallarni solishtirish', gym: 'Zal', area: 'Tuman', month: 'Oylik', one: 'Bir marta', hours: 'Ish vaqti', what: 'Nimalar bor', chk: 'Tekshirilgan', ask: 'aniqlang', sort: 'Saralash', byPrice: 'Avval arzonlari', byArea: 'Tumanlar boʻyicha', byName: 'Nomi boʻyicha', shown: 'Koʻrsatildi', of: 'dan', none: 'Bu shartlarga mos zal yoʻq — filtrlardan birini olib tashlang.', sun: 'Yakshanba ishlaydi', priceOnly: 'Faqat narxi borlar', areas: 'Tumanlar boʻyicha narxlar', from: 'dan', to: 'gacha', noPrice: 'narx hali yoʻq', save: 'Qanday tejash mumkin', near: 'Sizga yaqin zallar', districtsH: 'Tumanlar boʻyicha zallar', faqH: 'Koʻp soʻraladigan savollar', gymsW: 'ta zal' };
 ---
-<Base lang={lang} title={c.title} description={c.desc} route="zallar" noindex={live.length === 0}>
-  <section>
-    <Crumbs items={items} />
+<Base lang={lang} title={c.title} description={c.desc} route="zallar" noindex={live.length === 0} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
     <h1>{c.h1}</h1>
-    <p class="lead">{c.lead}</p>
+    <p class="lead">{lead}</p>
   </section>
-  <div class="grid">
-    {districts.map((d) => (
-      <a class="card" href={href(lang, 'zallar', d.slug)}>
-        <strong>{d[lang]}</strong>
-        <span class="s">{gymsIn(d.slug).length} {c.gyms}</span>
-      </a>
-    ))}
-  </div>
-  {live.length === 0 && <p class="note">{c.soon}</p>}
+
+  <section id="compare">
+    <h2>{L.table}</h2>
+    <form class="gf" aria-label={L.table} onsubmit="return false">
+      <label><span class="sr-only">{L.area}</span>
+        <select name="d"><option value="">{L.all}</option>{districts.filter((d) => real.some((g) => g.district === d.slug)).map((d) => <option value={d.slug}>{d[lang]}</option>)}</select>
+      </label>
+      <label><span class="sr-only">{L.sort}</span>
+        <select name="s"><option value="price">{L.byPrice}</option><option value="area">{L.byArea}</option><option value="name">{L.byName}</option></select>
+      </label>
+      <div class="gf-chips">
+        {typesShown.filter((x) => real.some((g) => g.types.includes(x))).map((x) => <label class="chip"><input type="checkbox" name="t" value={x} /> {s.gymTypes[x]}</label>)}
+        {sundays.length > 0 && <label class="chip"><input type="checkbox" name="sun" value="1" /> {L.sun}</label>}
+        {priced.length > 0 && <label class="chip"><input type="checkbox" name="p" value="1" /> {L.priceOnly}</label>}
+      </div>
+    </form>
+    <p class="note gf-count" aria-live="polite" data-total={rows.length} data-l={`${L.shown}|${L.of}`}>{L.shown} {rows.length} {L.of} {rows.length}</p>
+    <div class="tbl gt-wrap"><table class="gt">
+      <thead><tr><th>{L.gym}</th><th>{L.area}</th><th class="n">{L.month}</th><th class="n">{L.one}</th><th>{L.hours}</th><th>{L.what}</th><th>{L.chk}</th></tr></thead>
+      <tbody>
+        {rows.map((g, i) => (
+          <tr data-d={g.district} data-t={g.types.join(' ')} data-m={month(g) ?? ''} data-sun={sunday(g) ? '1' : ''} data-i={i} data-a={dname(g.district)} data-n={g.name[lang]}>
+            <td data-h={L.gym}><a href={href(lang, 'zal', g.slug)}><b>{g.name[lang]}</b></a><span class="gt-addr">{g.address[lang]}</span></td>
+            <td data-h={L.area}><a href={href(lang, 'zallar', g.district)}>{dname(g.district)}</a></td>
+            <td data-h={L.month} class="n">{month(g) != null ? <b>{fromTxt(g, 'month')}{som(lang, month(g)!)}{fromSfx(g, 'month')}{isOld(pdate(g)) && '*'}</b> : <span class="note">{L.ask}</span>}</td>
+            <td data-h={L.one} class="n">{single(g) != null ? `${fromTxt(g, 'single')}${som(lang, single(g)!)}${fromSfx(g, 'single')}` : <span class="note">—</span>}</td>
+            <td data-h={L.hours}>{hoursShort(g) || <span class="note">{L.ask}</span>}</td>
+            <td data-h={L.what}>{g.types.filter((x) => x !== 'gym').map((x) => s.gymTypes[x]).join(', ') || s.gymTypes.gym}</td>
+            <td data-h={L.chk} class="note">{pdate(g) ? <a href={psrc(g)!} rel="nofollow noopener">{dd(pdate(g)!)}</a> : g.source.url ? <a href={g.source.url} rel="nofollow noopener">{dd(g.source.checked)}</a> : dd(g.source.checked)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table></div>
+    <p class="note gf-none" hidden>{L.none}</p>
+    {oldPriced.length > 0 && <p class="note">* {ru ? `Цены у ${oldPriced.length} залов — по публикации afisha.uz от 1 декабря 2025 года: на сайтах клубов их нет. Перед покупкой уточняйте у администратора, мы обновляем по мере проверки.` : `${oldPriced.length} ta zal narxi — afisha.uz 2025-yil 1-dekabrdagi maqolasi boʻyicha: klublar saytida narx yoʻq. Sotib olishdan oldin administratordan aniqlang, tekshirgan sari yangilaymiz.`}</p>}
+  </section>
+
+  {byDistrict.length > 0 && (
+    <section>
+      <h2>{L.areas}</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>{L.area}</th><th class="n">{ru ? 'Залов' : 'Zallar'}</th><th class="n">{ru ? 'Месяц' : 'Oylik'}</th></tr></thead>
+        <tbody>{byDistrict.map((x) => <tr><td><a href={href(lang, 'zallar', x.d.slug)}>{x.d[lang]}</a></td><td class="n">{x.n}</td><td class="n">{x.min != null ? (x.min === x.max ? som(lang, x.min) : `${som(lang, x.min)} – ${som(lang, x.max!)}`) : <span class="note">{L.noPrice}</span>}</td></tr>)}</tbody>
+      </table></div>
+    </section>
+  )}
+
+  {(dayPasses.length || students.length || yearDeals.length || be) && (
+    <section>
+      <h2>{L.save}</h2>
+      <ul class="gsave">
+        {be && <li>{ru ? `Разовые визиты против абонемента: в середине по списку месячный абонемент окупается с ${be}-го посещения. Ходите реже — берите разовые.` : `Bir martalik tashrif va abonement: roʻyxat boʻyicha oʻrtacha oylik abonement ${be}-tashrifdan oʻzini oqlaydi. Kamroq borsangiz — bir martalik oling.`}</li>}
+        {dayPasses.length > 0 && <li>{ru ? 'Дневной абонемент (до 16–17 часов) дешевле полного: ' : 'Kunduzgi abonement (16–17 gacha) toʻliqdan arzon: '}{dayPasses.map((g) => ru ? `${g.name.ru} — ${som(lang, price(g, 'month_day')!)} вместо ${som(lang, month(g)!)}` : `${g.name.uz} — ${som(lang, month(g)!)} oʻrniga ${som(lang, price(g, 'month_day')!)}`).join('; ')}.</li>}
+        {students.length > 0 && <li>{ru ? 'Студенческий тариф есть: ' : 'Talabalar tarifi bor: '}{students.map((g) => `${g.name[lang]} — ${som(lang, price(g, 'student_month')!)}`).join('; ')}.</li>}
+        {yearDeals.length > 0 && <li>{ru ? 'Годовой абонемент против 12 месячных: ' : 'Yillik abonement 12 oylikka nisbatan: '}{yearDeals.slice(0, 5).map((x) => `${x.g.name[lang]} — ${ru ? 'экономия' : 'tejash'} ${x.save}%`).join('; ')}.</li>}
+      </ul>
+    </section>
+  )}
+
+  <section>
+    <h2>{L.districtsH}</h2>
+    <div class="grid">
+      {districts.filter((d) => gymsIn(d.slug).length > 0).map((d) => (
+        <a class="card" href={href(lang, 'zallar', d.slug)}>
+          <strong>{d[lang]}</strong>
+          <span class="s">{gymsIn(d.slug).length} {ru ? plural(gymsIn(d.slug).length) : L.gymsW}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
   {located.length > 0 && (
     <section>
-      <h2>{lang === 'ru' ? 'Залы рядом с вами' : 'Sizga yaqin zallar'}</h2>
+      <h2>{L.near}</h2>
       <NearMe target="#gym-near" lang={lang} />
       <div class="pl-list" id="gym-near">
         {located.map((g) => <a class="pl" href={href(lang, 'zal', g.slug)} data-lat={g.geo!.lat} data-lon={g.geo!.lon}><strong>{g.name[lang]}</strong><span>{g.address[lang]}</span></a>)}
       </div>
-      <p class="note">{lang === 'ru' ? `Пока с точками на карте ${located.length} из ${gyms.filter((g) => !g.demo).length} залов, остальные добавляем.` : `Hozircha xaritada ${located.length} ta zal bor, qolganlarini qoʻshyapmiz.`}</p>
     </section>
   )}
+
+  <section>
+    <h2>{L.faqH}</h2>
+    <div class="faq">{faq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+  </section>
+
+  <p class="note">{ru ? 'Каждый зал проверяем по сайту клуба, его соцсетям или открытым справочникам; источник и дата — в последней колонке и на странице зала. Нашли ошибку или ваш зал не в списке — напишите нам в Telegram.' : 'Har bir zalni klub sayti, ijtimoiy tarmoqlari yoki ochiq maʼlumotnomalar orqali tekshiramiz; manba va sana — oxirgi ustunda va zal sahifasida. Xato topsangiz yoki zalingiz roʻyxatda boʻlmasa — Telegramda yozing.'} <a href={href(lang, 'kak-my-rabotaem')}>{ru ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></p>
+
+  <style>
+    .gf{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+    .gf select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--fg);max-width:100%}
+    .gf-chips{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+    .gf-chips .chip{gap:6px;padding:6px 12px;font-size:14px}
+    .gf-chips input{accent-color:var(--accent);margin:0}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .gt td,.gt th{vertical-align:top;padding:10px 12px;text-align:left}
+    .gt .n{text-align:right;white-space:nowrap}
+    .gt td:last-child{white-space:nowrap}
+    .gt-addr{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+    .gt tbody tr+tr td{border-top:1px solid var(--line)}
+    .gsave{display:flex;flex-direction:column;gap:8px;padding-left:20px;margin:0}
+    @media (max-width:760px){
+      .gt-wrap{border:0;background:none;overflow:visible}
+      .gt thead{display:none}
+      .gt,.gt tbody,.gt tr,.gt td{display:block;width:100%}
+      .gt tr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px}
+      .gt tbody tr+tr td{border-top:0}
+      .gt td{padding:3px 0;display:flex;gap:10px;justify-content:space-between}
+      .gt td::before{content:attr(data-h);color:var(--muted);font-size:13px;flex:0 0 auto}
+      .gt td:first-child{display:block}
+      .gt td:first-child::before{content:none}
+      .gt .n{text-align:right}
+      .gt td>*:last-child{text-align:right}
+    }
+  </style>
+  <script>
+    const f = document.querySelector<HTMLFormElement>('.gf');
+    const tb = document.querySelector<HTMLTableSectionElement>('.gt tbody');
+    const cnt = document.querySelector<HTMLElement>('.gf-count');
+    const none = document.querySelector<HTMLElement>('.gf-none');
+    if (f && tb && cnt && none) {
+      const rows = [...tb.querySelectorAll<HTMLTableRowElement>('tr')];
+      const [shown, of] = cnt.dataset.l!.split('|');
+      const apply = () => {
+        const fd = new FormData(f);
+        const d = fd.get('d') as string, types = fd.getAll('t') as string[], sun = fd.get('sun'), p = fd.get('p'), s = fd.get('s') as string;
+        let n = 0;
+        for (const r of rows) {
+          const ok = (!d || r.dataset.d === d) && types.every((x) => r.dataset.t!.split(' ').includes(x)) && (!sun || r.dataset.sun) && (!p || r.dataset.m);
+          r.hidden = !ok; if (ok) n++;
+        }
+        const key = (r: HTMLTableRowElement) => s === 'area' ? r.dataset.a! + r.dataset.n : s === 'name' ? r.dataset.n! : '';
+        const sorted = [...rows].sort((a, b) => s === 'price' ? +a.dataset.i! - +b.dataset.i! : key(a).localeCompare(key(b)));
+        sorted.forEach((r) => tb.appendChild(r));
+        cnt.textContent = `${shown} ${n} ${of} ${rows.length}`;
+        none.hidden = n > 0;
+      };
+      f.addEventListener('change', apply);
+    }
+  </script>
 </Base>

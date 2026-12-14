@@ -67,7 +67,7 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
     <h2>{c.prices}</h2>
     {gym.prices.length ? (
       <div class="tbl"><table><tbody>
-        {gym.prices.map((p) => <tr><td>{s.priceKinds[p.kind] ?? p.kind}{p.source && <> · <a class="note" href={p.source} rel="nofollow noopener">{c.priceSrc}</a></>}</td><td class="n"><b>{som(lang, p.amount)}</b></td></tr>)}
+        {gym.prices.map((p) => <tr><td>{s.priceKinds[p.kind] ?? p.kind}{p.note?.[lang] && <span class="note"> · {p.note[lang]}</span>}{p.source && <> · <a class="note" href={p.source} rel="nofollow noopener">{c.priceSrc}</a></>}</td><td class="n"><b>{p.from ? (lang === 'ru' ? 'от ' : '') : ''}{som(lang, p.amount)}{p.from && lang === 'uz' ? ' dan' : ''}</b>{p.checked && <span class="note" style="display:block">{lang === 'ru' ? 'на' : ''} {date(lang, p.checked)}</span>}</td></tr>)}
       </tbody></table></div>
     ) : <p>{c.unknown}</p>}
     {(gym.bookingUrl || gym.instagram) && <p class="chips">{gym.bookingUrl && <a class="btn" href={gym.bookingUrl} rel="noopener nofollow">{c.book}</a>}{gym.instagram && <a class="btn" href={gym.instagram} rel="noopener nofollow">{c.ig}</a>}</p>}
