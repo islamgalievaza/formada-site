@@ -23,7 +23,7 @@ sources:
     url: https://www.afisha.uz/ru/sport/2026/11/24/octagon-94
   - title: "Sherdog: Octagon 83, Carriel vs. Mirzamatov, 19.12.2025, Humo Arena"
     url: https://www.sherdog.com/events/Octagon-Promotion-Octagon-83-Carriel-vs-Mirzamatov-110971
-draft: true
+draft: false
 ---
 
 Год назад, 19 декабря 2025 года, Джонибек Джабборов вышел в Humo Arena на Анварджона Гойибова и выиграл единогласным решением судей по итогам трёх раундов. Запись в протоколе Sherdog скромная: полулёгкий вес, строка номер восемь в карде вечера. В эту субботу, 19 декабря 2026 года, в том же зале им предстоит встретиться снова.

@@ -23,7 +23,7 @@ sources:
     url: https://www.afisha.uz/ru/sport/2026/11/24/octagon-94
   - title: "Sherdog: Octagon 83, Carriel vs. Mirzamatov, 19.12.2025, Humo Arena"
     url: https://www.sherdog.com/events/Octagon-Promotion-Octagon-83-Carriel-vs-Mirzamatov-110971
-draft: true
+draft: false
 ---
 
 2025-yil 19-dekabrda Humo Arenada Jonibek Jabborov Anvarjon Goyibovga qarshi chiqdi va uch raunddan soʻng sudyalarning bir ovozdan qarori bilan gʻalaba qozondi. Sherdog bayonnomasida bu jang tungi kartaning sakkizinchi qatori, yarim yengil vazn. Shu shanba, 2026-yil 19-dekabrda ular xuddi shu zalda yana uchrashadi.

@@ -22,7 +22,7 @@ sources:
     url: https://www.instagram.com/p/Dg5nttIAGCk/
   - title: "Oʻzbekiston Milliy olimpiya qoʻmitasi Instagramda (marosim videosi)"
     url: https://www.instagram.com/reel/Dg5u0A1ssFX/
-draft: true
+draft: false
 ---
 
 Shaxmat boʻyicha jahon chempioni Javohir Sindarov Oʻzbekistonga qaytdi. Bu haqda Oʻzbekiston Milliy olimpiya qoʻmitasi Instagramda xabar berdi. Sindarov Jenevada (Shveytsariya) jahon shaxmat toji uchun bellashuvda gʻolib boʻlgan edi, endi esa yurtiga qaytdi.
@@ -33,7 +33,7 @@ Toshkentda chempion uchun tantanali kutib olish marosimi oʻtkazildi. NOK surati
 
 ## Keyingi start qachon
 
-Sindarovning yaqin haftalardagi rejalarini rasmiy manbalar hozircha aytmagan. Sanalar maʼlum boʻlishi bilan bu yangilikni toʻldiramiz. U titulga qanday borgani haqida [birinchi turniri hikoyasi](/uz/zhurnal/0-8-sindarov-pervyy-turnir-do-chempiona/) va [biografiya](/uz/zhurnal/zhavohir-sindarov-biografiya/) sahifamizda oʻqing.
+Sindarovning yaqin haftalardagi rejalarini rasmiy manbalar hozircha aytmagan. Sanalar maʼlum boʻlishi bilan bu yangilikni toʻldiramiz. U titulga qanday borgani haqida [birinchi turniri hikoyasi](/uz/zhurnal/0-8-sindarov-pervyy-turnir-do-chempiona/) sahifamizda oʻqing.
 
 ## Bizning xulosa
 
