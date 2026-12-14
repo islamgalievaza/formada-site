@@ -1,7 +1,7 @@
 ---
 lang: uz
 slug: mnenie-supermatch-karlsen-sindarov-50-mln
-title: "Karlsen — Sindarov supermatchi: hozircha bu kolonka, shartnoma emas"
+title: "Karlsen bilan Sindarov supermatchi hozircha kolonka, shartnoma emas"
 description: "The Guardian Ar-Riyodda $50 mln mukofotli, Netflix orqali koʻrsatiladigan match taklif qildi. Bunda nima bor, nima yoʻq va biz nima deb oʻylaymiz."
 kicker: "Fikr"
 summary:
@@ -27,21 +27,21 @@ photo:
 draft: false
 ---
 
-**$50 mln.** Britaniyaning The Guardian gazetasi Magnus Karlsen va yangi jahon chempioni Javohir Sindarov oʻrtasidagi matchga shuncha mablagʻ yigʻishni taklif qilmoqda. Yangilikdek eshitiladi. Aslida esa — hozircha chaqiriq bilan yozilgan kolonka.
+**$50 mln.** Britaniyaning The Guardian gazetasi Magnus Karlsen va yangi jahon chempioni Javohir Sindarov oʻrtasidagi matchga shuncha mablagʻ yigʻishni taklif qilmoqda. Yangilikdek eshitiladi. Aslida esa hozircha chaqiriq bilan yozilgan kolonka.
 
 ## Nima taklif qilingan
 
 Daryo va TAFS yetkazishicha, Guardian shunday yozgan: match Ar-Riyodda oʻtishi, uch hafta davom etishi va Netflixda jonli efirda koʻrsatilishi mumkin. Mumkin boʻlgan homiylar sifatida Salesforce, Google va Deloitte hamda Saudiya Arabistonidagi investorlar atalgan. Sharhlovchilar sifatida Xikaru Nakamura, Levi Rozman, Botez opa-singillari va ChessBase India jamoasi taklif etilgan. Kolonka soʻnggi jumlasi: «Endi navbat sende, Magnus».
 
-Asosiy dalil: Karlsen 36 yoshda, Sindarov endigina 21 ga toʻldi — bu «tojning ramziy topshirilishi». Taqqoslash — 1972-yilgi Fisher va Spasskiy matchi bilan.
+Asosiy dalil: Karlsen 36 yoshda, Sindarov endigina 21 ga toʻldi, demak bu «tojning ramziy topshirilishi». Taqqoslash uchun 1972-yilgi Fisher va Spasskiy matchi keltirilgan.
 
 ## Biz nimani topmadik
 
-- Tashkilotchi, sana va imzolangan shartlarni.
-- Karlsen yoki Sindarovdan javobni. Karlsendan koʻrgan yagona narsamiz — [tabrik](https://www.aninews.in/news/sports/others/a-deserving-winner-carlsen-nakamura-hail-sindarov-after-world-championship-triumph20261211112757/): u Sindarovni munosib gʻolib deb atagan.
-- Nomi tilga olingan kompaniyalar bu gʻoyadan xabardorligini tasdiqlovchi maʼlumotni: bayonlarda ular ishtirokchi emas, mumkin boʻlgan homiy sifatida sanalgan.
+- Tashkilotchi, sana va imzolangan shartlar topilmadi.
+- Karlsen yoki Sindarovdan javob topilmadi. Karlsendan koʻrgan yagona narsamiz [tabrik](https://www.aninews.in/news/sports/others/a-deserving-winner-carlsen-nakamura-hail-sindarov-after-world-championship-triumph20261211112757/). U Sindarovni munosib gʻolib deb atagan.
+- Nomi tilga olingan kompaniyalar bu gʻoyadan xabardor ekani haqida maʼlumot topilmadi. Bayonlarda ular ishtirokchi emas, mumkin boʻlgan homiy sifatida sanalgan.
 
-Shuning uchun toʻgʻrisi shu: bu — **gazetaning taklifi**, match eʼloni emas.
+Demak, bu **gazetaning taklifi**, match eʼloni emas.
 
 ## Biz nima deb oʻylaymiz
 
@@ -49,6 +49,6 @@ Shuning uchun toʻgʻrisi shu: bu — **gazetaning taklifi**, match eʼloni emas
 2. **Match shaxmat uchun yaxshi boʻlardi.** Bunday match shaxmatga yangi tomoshabinlarni, [shaxmat toʻgaraklariga](/uz/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle/) esa yangi bolalarni olib kelardi. Oʻzbekiston uchun bu yana faxr sababi.
 3. **Lekin hal qiluvchi — sarlavha emas, shartlar.** Kim tashkil qiladi, qanday qoidalar va formatda, kim toʻlaydi, FIDE rasmiy sikli nima boʻladi — kolonkada bular aytilmagan. Ular boʻlmaguncha matchni «deyarli hal boʻlgan» deb hisoblash erta.
 
-Shunday deymiz: bu matchni xohlaymiz, lekin «boʻlishi mumkin» degan soʻzlarga emas, shartnoma ostidagi imzolarga ishonamiz.
+Biz bu matchni xohlaymiz, lekin «boʻlishi mumkin» degan soʻzlarga emas, shartnoma ostidagi imzolarga ishonamiz.
 
 Siz Netflixda bunday matchni koʻrarmidingiz — yoki u kim kuchliroq ekanini baribir hal qilmaydi deb oʻylaysizmi?

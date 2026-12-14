@@ -34,16 +34,16 @@ draft: false
 ## Aniq maʼlum boʻlganlari
 
 - Shaxmatni unga bobosi Komil Sindarov oʻrgatgan.
-- Birinchi turnir — barcha partiyalar yutqazilgan. Nashrlar mayda tafsilotlarda farq qiladi: Open va DT Next sakkizta magʻlubiyat haqida yozadi, ChessKid raqamni keltirmaydi. Biz raqamni ikki nashr sarlavhasidan oldik va uni taxminiy deb hisoblaymiz.
+- Birinchi turnirda barcha partiyalar yutqazilgan. Nashrlar mayda tafsilotlarda farq qiladi: Open va DT Next sakkizta magʻlubiyat haqida yozadi, ChessKid raqamni keltirmaydi. Biz raqamni ikki nashr sarlavhasidan oldik va uni taxminiy deb hisoblaymiz.
 - ChessKid maʼlumotiga koʻra, yarim yildan keyin u oilada eng kuchli oʻyinchi boʻlgan, olti yoshida esa 7 yoshgacha Osiyo maktab birinchiligini yutgan.
-- Keyin — 12 yoshda grossmeyster, 2025-yil Jahon kubogi va 2026-yil nomzodlar turniri gʻolibi.
+- Keyin 12 yoshda grossmeyster boʻldi, 2025-yil Jahon kubogi va 2026-yil nomzodlar turniri gʻolibi.
 
 ## Oddiy hisob
 
-Birinchi turnirdan Jenevadagi matchgacha taxminan **16,5 yil** oʻtdi (4,5 yosh → 21 yosh 2 kun). Gukesh bilan matchda Sindarov 13 partiyada 7,5 ochko yigʻdi — bu taxminan 58%. Birinchi turnirda — 0%. Ikki raqam orasidagi farq tayyorgarlik deb ataladigan narsadir: [jamoa ishlaydigan tizim](/uz/zhurnal/vidonyak-trener-sindarova-metod/) bir yilda qurilmaydi.
+Birinchi turnirdan Jenevadagi matchgacha taxminan **16,5 yil** oʻtdi (4,5 yosh → 21 yosh 2 kun). Gukesh bilan matchda Sindarov 13 partiyada 7,5 ochko yigʻdi, bu taxminan 58%. Birinchi turnirda esa 0%. Ikki raqam orasidagi farq tayyorgarlikdir. [Jamoa ishlaydigan tizim](/uz/zhurnal/vidonyak-trener-sindarova-metod/) bir yilda qurilmaydi.
 
 ## Biz bundan nimani xulosa qilamiz
 
-Bizningcha, bu raqamdagi asosiy gap «magʻlubiyat chempion yetishtiradi» emas, balki bola atrofidagi kattalar 8 dan 0 ni hukm deb qabul qilmagani. Bu bitta hikoya, birinchi turnirdan keyin shaxmatni tashlagan bolalar qanchaligini esa bilmaymiz. Shuning uchun ota-onalar uchun xulosa kamtarona: bolalar toʻgarogʻini birinchi natijaga qarab baholash — hali erta. Mamlakatda bunday toʻgaraklarni qayerdan izlash kerakligini [alohida muhokama qilganmiz](/uz/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle/).
+Bizningcha, bu raqamdagi asosiy gap «magʻlubiyat chempion yetishtiradi» emas, balki bola atrofidagi kattalar 8 dan 0 ni hukm deb qabul qilmagani. Bu bitta hikoya, birinchi turnirdan keyin shaxmatni tashlagan bolalar qanchaligini esa bilmaymiz. Ota-onalarga xulosamiz kamtarona: bolalar toʻgarogʻini birinchi natijaga qarab baholash — hali erta. Mamlakatda bunday toʻgaraklarni qayerdan izlash kerakligini [alohida muhokama qilganmiz](/uz/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle/).
 
 Sizning birinchi turnir, imtihon yoki yugurishingiz esingizdami? Oʻshanda nima yaxshi chiqmadi?
