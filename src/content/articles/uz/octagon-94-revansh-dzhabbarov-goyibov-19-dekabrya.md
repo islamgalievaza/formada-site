@@ -2,6 +2,7 @@
 lang: uz
 slug: octagon-94-revansh-dzhabbarov-goyibov-19-dekabrya
 title: "Toshkentda OCTAGON 94: Jabborov bilan Goyibov revansh oʻynaydi, birinchi jangdan roppa-rosa bir yil keyin"
+seo_title: "OCTAGON 94: Jabborov — Goyibov, 19-dekabr, chipta 50 000 soʻmdan"
 description: "19-dekabr kuni Humo Arenada OCTAGON ligasi mavsumining finali: titul jangi, Mamedov va Mirzamatov hamda birinchi jang bilan bir kunga tushgan revansh."
 kicker: "19-dekabr"
 summary:

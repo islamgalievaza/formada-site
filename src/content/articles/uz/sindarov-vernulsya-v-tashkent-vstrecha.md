@@ -2,6 +2,7 @@
 lang: uz
 slug: sindarov-vernulsya-v-tashkent-vstrecha
 title: "Jahon chempioni Javohir Sindarov Toshkentga qaytdi va tantanali kutib olindi"
+seo_title: "Sindarov Toshkentga qaytdi: jahon chempioni qanday kutib olindi"
 description: "Jenevada jahon shaxmat tojini qoʻlga kiritgan Javohir Sindarov Oʻzbekistonga qaytdi. Toshkentda uni kutib olish marosimi oʻtkazildi."
 kicker: "Shaxmat"
 summary:
