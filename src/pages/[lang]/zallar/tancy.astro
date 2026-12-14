@@ -1,0 +1,6 @@
+---
+import GymTopicPage from '../../../components/GymTopicPage.astro';
+import { langPaths, type Lang } from '../../../i18n';
+export const getStaticPaths = langPaths;
+---
+<GymTopicPage lang={Astro.params.lang as Lang} topic="tancy" />

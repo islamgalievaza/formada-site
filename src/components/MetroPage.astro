@@ -1,0 +1,59 @@
+---
+// 14.12.2026: «Залы у метро» — список станций (station не задан) или залы в радиусе 1 км от станции.
+import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
+import BotCta from './BotCta.astro';
+import GymCollection from './GymCollection.astro';
+import { t, href, type Lang } from '../i18n';
+import { crumbsLd } from '../crumbs';
+import { distM, MIN_GYMS, type Gym } from '../data';
+import { stations, nearStation as near, type Station } from '../data/metro';
+interface Props { lang: Lang; station?: Station }
+const { lang, station } = Astro.props;
+const ru = lang === 'ru'; const s = t[lang];
+const pl = (n: number, one: string, few: string, many: string) => (n % 10 === 1 && n % 100 !== 11 ? one : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? few : many);
+const base = { name: ru ? 'Залы у метро' : 'Metro yonidagi zallar', url: href(lang, 'zallar', 'metro') };
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, ...(station ? [base, { name: station[lang] }] : [{ name: base.name }])];
+const list: Gym[] = station ? near(station) : [];
+const lines = [...new Set(stations.map((x) => x.line))];
+const LN: Record<string, { ru: string; uz: string }> = { chilonzor: { ru: 'Чиланзарская линия', uz: 'Chilonzor yoʻli' }, uzbekistan: { ru: 'Узбекистанская линия', uz: 'Oʻzbekiston yoʻli' }, yunusobod: { ru: 'Юнусабадская линия', uz: 'Yunusobod yoʻli' }, circle: { ru: 'Кольцевая линия', uz: 'Halqa yoʻli' } };
+const title = station
+  ? (ru ? `Спортзалы у метро ${station.ru}: ${list.length} ${pl(list.length, 'зал', 'зала', 'залов')} рядом, цены и адреса` : `${station.uz} metrosi yonidagi sport zallari: ${list.length} ta`)
+  : (ru ? 'Спортзалы у станций метро Ташкента: залы рядом с каждой станцией' : 'Toshkent metro bekatlari yonidagi sport zallari');
+const h1 = station ? (ru ? `Залы у метро «${station.ru}»` : `«${station.uz}» metrosi yonidagi zallar`) : (ru ? 'Залы у метро Ташкента' : 'Toshkent metrosi yonidagi zallar');
+const desc = station
+  ? (ru ? `Фитнес-клубы, студии и бассейны в пределах километра от станции ${station.ru}: адреса, расстояние, часы и цены.` : `${station.uz} bekatidan 1 km ichidagi fitnes klublar, studiyalar va basseynlar.`)
+  : (ru ? 'Выберите станцию метро — покажем залы, студии и бассейны в пределах километра от неё.' : 'Metro bekatini tanlang — 1 km ichidagi zallarni koʻrsatamiz.');
+const here = station ? href(lang, 'zallar', 'metro', station.slug) : href(lang, 'zallar', 'metro');
+const ld = [crumbsLd(Astro.site!, items, here)];
+const total = station ? list.length : stations.length;
+---
+<Base lang={lang} title={title} description={desc} route={station ? `zallar/metro/${station.slug}` : 'zallar/metro'} noindex={total < MIN_GYMS} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{h1}</h1>
+    <p class="lead">{station
+      ? (ru ? `${list.length} ${pl(list.length, 'место', 'места', 'мест')} для тренировок в пределах 1 км от станции — это 10–12 минут пешком. Ближайшие сверху.` : `Bekatdan 1 km ichida ${list.length} ta joy — piyoda 10–12 daqiqa.`)
+      : desc}</p>
+  </section>
+  {station ? (
+    <section>
+      <GymCollection lang={lang} gyms={list} empty={ru ? 'Рядом с этой станцией залов в нашей базе пока нет.' : 'Bu bekat yonida hali zal yoʻq.'} from={station} />
+      <p class="note">{ru ? 'Расстояние — по прямой от станции до входа в зал.' : 'Masofa — bekatdan zalgacha toʻgʻri chiziq boʻyicha.'}</p>
+    </section>
+  ) : lines.map((ln) => (
+    <section>
+      <h2>{LN[ln]?.[lang] ?? ln}</h2>
+      <div class="grid">{stations.filter((x) => x.line === ln).map((st) => { const n = near(st).length; return (
+        <a class="card" href={href(lang, 'zallar', 'metro', st.slug)}><strong>{st[lang]}</strong><span class="s">{n ? (ru ? `${n} ${pl(n, 'зал', 'зала', 'залов')} рядом` : `${n} ta zal yaqinida`) : (ru ? 'рядом пока нет' : 'hozircha yoʻq')}</span></a>); })}</div>
+    </section>
+  ))}
+  {station && (
+    <nav class="chips-nav" aria-label={ru ? 'Соседние станции' : 'Qoʻshni bekatlar'}>
+      <a class="chip" href={href(lang, 'zallar', 'metro')}>{ru ? 'Все станции' : 'Barcha bekatlar'}</a>
+      {stations.filter((x) => x.slug !== station.slug).sort((a, b) => distM(a, station) - distM(b, station)).slice(0, 6).map((x) => <a class="chip" href={href(lang, 'zallar', 'metro', x.slug)}>{x[lang]}</a>)}
+    </nav>
+  )}
+  <BotCta lang={lang} tag={station ? `metro_${station.slug}` : 'metro'} text={s.cta.gym} />
+  <style>.chips-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}</style>
+</Base>

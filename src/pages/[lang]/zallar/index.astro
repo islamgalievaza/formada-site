@@ -1,4 +1,6 @@
 ---
+import { SPORTS } from '../../../data/topics';
+import { CITIES } from '../../../data';
 // Хаб «Залы Ташкента» v2 (14.12.2026): ответ сверху, сравнительная таблица с фильтрами, цены по районам,
 // как сэкономить, частые вопросы. Всё считается из src/data/gyms.json — цифры только с источником и датой проверки.
 import Base from '../../../layouts/Base.astro';
@@ -12,7 +14,9 @@ export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const ru = lang === 'ru';
 const s = t[lang];
-const real = gyms.filter((g) => !g.demo);
+// 14.12: в сравнении — только тренажёрные залы; студии, бассейны, секции — в подборках
+const real = gyms.filter((g) => !g.demo && g.types.includes('gym'));
+const studios = gyms.filter((g) => !g.demo && !g.types.includes('gym')).length;
 const live = districts.filter((d) => gymsIn(d.slug).filter((g) => !g.demo).length >= MIN_GYMS);
 const plural = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'зал' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'зала' : 'залов');
 const dd = (iso: string) => iso.split('-').reverse().join('.');
@@ -68,8 +72,8 @@ const sundays = real.filter(sunday);
 
 const c = ru
   ? {
-      title: `Тренажёрные залы Ташкента: цены абонементов, адреса, часы — ${real.length} залов`,
-      desc: `${real.length} фитнес-залов Ташкента в ${districtsWith} районах: цены абонемента на месяц и разового посещения, часы работы, бассейн, групповые. Дата проверки у каждого зала.`,
+      title: `Тренажёрные залы Ташкента: цены абонементов, адреса, часы — ${real.length} ${plural(real.length)}`,
+      desc: `${real.length} тренажёрных ${real.length % 10 === 1 && real.length % 100 !== 11 ? 'зал' : 'залов'} Ташкента в ${districtsWith} районах: цены абонемента на месяц и разового посещения, часы работы, бассейн, групповые. Дата проверки у каждого зала.`,
       h1: 'Тренажёрные залы Ташкента: цены и адреса',
     }
   : {
@@ -78,7 +82,7 @@ const c = ru
       h1: 'Toshkentdagi trenajyor zallari: narxlar va manzillar',
     };
 const lead = ru
-  ? `${real.length} залов в ${districtsWith} районах Ташкента.` + (months.length ? ` Абонемент на месяц — от ${som(lang, months[0])} до ${som(lang, months.at(-1)!)}, в середине — ${som(lang, median(months)!)} (цены есть у ${months.length} залов).` : '') + (singles.length ? ` Разовое посещение — от ${som(lang, singles[0])}.` : '') + ` Последняя проверка — ${date(lang, checkedMax).replace(/\.$/, "")}.`
+  ? `${real.length} ${plural(real.length)} в ${districtsWith} районах Ташкента. Студии, бассейны и секции (ещё ${studios}) — в подборках ниже.` + (months.length ? ` Абонемент на месяц — от ${som(lang, months[0])} до ${som(lang, months.at(-1)!)}, в середине — ${som(lang, median(months)!)} (цены есть у ${months.length} ${months.length % 10 === 1 && months.length % 100 !== 11 ? 'зала' : 'залов'}).` : '') + (singles.length ? ` Разовое посещение — от ${som(lang, singles[0])}.` : '') + ` Последняя проверка — ${date(lang, checkedMax).replace(/\.$/, "")}.`
   : `Toshkentning ${districtsWith} tumanida ${real.length} ta zal.` + (months.length ? ` Oylik abonement — ${som(lang, months[0])} dan ${som(lang, months.at(-1)!)} gacha, oʻrtachasi — ${som(lang, median(months)!)} (narx ${months.length} ta zalda bor).` : '') + (singles.length ? ` Bir martalik tashrif — ${som(lang, singles[0])} dan.` : '') + ` Oxirgi tekshiruv — ${date(lang, checkedMax).replace(/\.$/, "")}.`;
 
 const faq = [
@@ -129,8 +133,9 @@ const L = ru
       <a class="chip" href={href(lang, 'zallar', 'basseyn')}>{ru ? '🏊 С бассейном' : '🏊 Basseynli'}</a>
       <a class="chip" href={href(lang, 'zallar', 'zhenskie')}>{ru ? '👩 Женские' : '👩 Ayollar uchun'}</a>
       <a class="chip" href={href(lang, 'zallar', 'kruglosutochno')}>{ru ? '🌙 Круглосуточно' : '🌙 Kecha-kunduz'}</a>
-      <a class="chip" href={href(lang, 'zallar', 'samarkand')}>{ru ? 'Залы Самарканда' : 'Samarqand zallari'}</a>
-      <a class="chip" href={href(lang, 'zallar', 'bukhara')}>{ru ? 'Залы Бухары' : 'Buxoro zallari'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'metro')}>{ru ? '🚇 У метро' : '🚇 Metro yonida'}</a>
+      {Object.entries(SPORTS).map(([k, v]) => <a class="chip" href={href(lang, 'zallar', k)}>{v[lang]}</a>)}
+      {Object.values(CITIES).map((c) => <a class="chip" href={href(lang, 'zallar', c.topic)}>{ru ? c.ru : c.uz}</a>)}
     </nav>
   </section>
 
@@ -175,7 +180,7 @@ const L = ru
       <h2>{L.areas}</h2>
       <div class="tbl"><table>
         <thead><tr><th>{L.area}</th><th class="n">{ru ? 'Залов' : 'Zallar'}</th><th class="n">{ru ? 'Месяц' : 'Oylik'}</th></tr></thead>
-        <tbody>{byDistrict.map((x) => <tr><td><a href={href(lang, 'zallar', x.d.slug)}>{x.d[lang]}</a></td><td class="n">{x.n}</td><td class="n">{x.min != null ? (x.min === x.max ? som(lang, x.min) : `${som(lang, x.min)} – ${som(lang, x.max!)}`) : <span class="note">{L.noPrice}</span>}</td></tr>)}</tbody>
+        <tbody>{byDistrict.map((x) => <tr><td><a href={href(lang, 'zallar', x.d.slug)}>{x.d[lang]}</a></td><td class="n">{x.n}</td><td class="n">{x.min != null ? (x.min === x.max ? som(lang, x.min) : `${Math.round(x.min / 1000)}–${Math.round(x.max! / 1000)} ${ru ? 'тыс. сум' : 'ming soʻm'}`) : <span class="note">{L.noPrice}</span>}</td></tr>)}</tbody>
       </table></div>
     </section>
   )}
@@ -231,7 +236,7 @@ const L = ru
     .gt td,.gt th{vertical-align:top;padding:10px 12px;text-align:left}
     .gt .n{text-align:right;white-space:nowrap}
     .gt td:last-child{white-space:nowrap}
-    .gt-addr{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+    .gt-addr{display:block;font-size:13px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
     .gt tbody tr+tr td{border-top:1px solid var(--line)}
     .gtopics{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
     .gsave{display:flex;flex-direction:column;gap:8px;padding-left:20px;margin:0}

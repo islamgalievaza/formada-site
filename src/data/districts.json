@@ -12,5 +12,10 @@
   {"slug":"yashnobod","ru":"Яшнабад","uz":"Yashnobod"},
   {"slug":"yunusobod","ru":"Юнусабад","uz":"Yunusobod"},
   {"slug":"samarqand-sh","ru":"Самарканд","uz":"Samarqand","city":"samarkand"},
-  {"slug":"buxoro-sh","ru":"Бухара","uz":"Buxoro","city":"bukhara"}
+  {"slug":"buxoro-sh","ru":"Бухара","uz":"Buxoro","city":"bukhara"},
+  {"slug":"andijon-sh","ru":"Андижан","uz":"Andijon","city":"andijan"},
+  {"slug":"namangan-sh","ru":"Наманган","uz":"Namangan","city":"namangan"},
+  {"slug":"navoiy-sh","ru":"Навои","uz":"Navoiy","city":"navoi"},
+  {"slug":"fargona-sh","ru":"Фергана","uz":"Fargʻona","city":"fergana"},
+  {"slug":"toshkent-vil","ru":"Ташкентская область","uz":"Toshkent viloyati","city":"tashkent-region"}
 ]

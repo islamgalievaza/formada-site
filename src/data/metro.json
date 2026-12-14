@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "buyuk-ipak-yoli",
+  "ru": "Буюк Ипак Йули",
+  "uz": "Buyuk Ipak Yoʻli",
+  "line": "chilonzor",
+  "lat": 41.326105,
+  "lon": 69.32856
+ },
+ {
+  "slug": "pushkin",
+  "ru": "Пушкин",
+  "uz": "Pushkin",
+  "line": "chilonzor",
+  "lat": 41.321948,
+  "lon": 69.311102
+ },
+ {
+  "slug": "hamid-olimjon",
+  "ru": "Хамид Алимджан",
+  "uz": "Hamid Olimjon",
+  "line": "chilonzor",
+  "lat": 41.318164,
+  "lon": 69.295742
+ },
+ {
+  "slug": "paxtakor",
+  "ru": "Пахтакор",
+  "uz": "Paxtakor",
+  "line": "chilonzor",
+  "lat": 41.317791,
+  "lon": 69.255088
+ },
+ {
+  "slug": "mustaqillik-maydoni",
+  "ru": "Мустакиллик майдони",
+  "uz": "Mustaqillik maydoni",
+  "line": "chilonzor",
+  "lat": 41.314945,
+  "lon": 69.271065
+ },
+ {
+  "slug": "amir-temur-xiyoboni",
+  "ru": "Сквер Амира Тимура",
+  "uz": "Amir Temur xiyoboni",
+  "line": "chilonzor",
+  "lat": 41.312674,
+  "lon": 69.283269
+ },
+ {
+  "slug": "xalqlar-dostligi",
+  "ru": "Дружба Народов",
+  "uz": "Xalqlar doʻstligi",
+  "line": "chilonzor",
+  "lat": 41.311899,
+  "lon": 69.243096
+ },
+ {
+  "slug": "milliy-bog",
+  "ru": "Миллий Бог",
+  "uz": "Milliy bogʻ",
+  "line": "chilonzor",
+  "lat": 41.303394,
+  "lon": 69.235666
+ },
+ {
+  "slug": "novza",
+  "ru": "Новза",
+  "uz": "Novza",
+  "line": "chilonzor",
+  "lat": 41.291872,
+  "lon": 69.223617
+ },
+ {
+  "slug": "mirzo-ulugbek",
+  "ru": "Мирзо Улугбек",
+  "uz": "Mirzo Ulugʻbek",
+  "line": "chilonzor",
+  "lat": 41.282034,
+  "lon": 69.212583
+ },
+ {
+  "slug": "chilonzor",
+  "ru": "Чиланзар",
+  "uz": "Chilonzor",
+  "line": "chilonzor",
+  "lat": 41.274359,
+  "lon": 69.204973
+ },
+ {
+  "slug": "olmazor",
+  "ru": "Алмазар",
+  "uz": "Olmazor",
+  "line": "chilonzor",
+  "lat": 41.256672,
+  "lon": 69.196105
+ },
+ {
+  "slug": "choshtepa",
+  "ru": "Чаштепа",
+  "uz": "Choshtepa",
+  "line": "chilonzor",
+  "lat": 41.23825,
+  "lon": 69.196034
+ },
+ {
+  "slug": "ozgarish",
+  "ru": "Узгариш",
+  "uz": "Oʻzgarish",
+  "line": "chilonzor",
+  "lat": 41.227336,
+  "lon": 69.203971
+ },
+ {
+  "slug": "sergeli",
+  "ru": "Сергели",
+  "uz": "Sergeli",
+  "line": "chilonzor",
+  "lat": 41.22064,
+  "lon": 69.20885
+ },
+ {
+  "slug": "yangihayot",
+  "ru": "Янгихаёт",
+  "uz": "Yangihayot",
+  "line": "chilonzor",
+  "lat": 41.21351,
+  "lon": 69.214015
+ },
+ {
+  "slug": "chinor",
+  "ru": "Чинара",
+  "uz": "Chinor",
+  "line": "chilonzor",
+  "lat": 41.206696,
+  "lon": 69.218958
+ },
+ {
+  "slug": "beruniy",
+  "ru": "Беруни",
+  "uz": "Beruniy",
+  "line": "uzbekistan",
+  "lat": 41.344615,
+  "lon": 69.206205
+ },
+ {
+  "slug": "tinchlik",
+  "ru": "Тинчлик",
+  "uz": "Tinchlik",
+  "line": "uzbekistan",
+  "lat": 41.332301,
+  "lon": 69.219116
+ },
+ {
+  "slug": "gafur-gulom",
+  "ru": "Гафур Гулям",
+  "uz": "Gʻafur Gʻulom",
+  "line": "uzbekistan",
+  "lat": 41.327883,
+  "lon": 69.245834
+ },
+ {
+  "slug": "chorsu",
+  "ru": "Чорсу",
+  "uz": "Chorsu",
+  "line": "uzbekistan",
+  "lat": 41.325865,
+  "lon": 69.236815
+ },
+ {
+  "slug": "alisher-navoiy",
+  "ru": "Алишер Навои",
+  "uz": "Alisher Navoiy",
+  "line": "uzbekistan",
+  "lat": 41.318922,
+  "lon": 69.254297
+ },
+ {
+  "slug": "ozbekiston",
+  "ru": "Узбекистан",
+  "uz": "Oʻzbekiston",
+  "line": "uzbekistan",
+  "lat": 41.311944,
+  "lon": 69.253406
+ },
+ {
+  "slug": "kosmonavtlar",
+  "ru": "Космонавтов",
+  "uz": "Kosmonavtlar",
+  "line": "uzbekistan",
+  "lat": 41.305162,
+  "lon": 69.264721
+ },
+ {
+  "slug": "mashinosozlar",
+  "ru": "Машиносозлар",
+  "uz": "Mashinosozlar",
+  "line": "uzbekistan",
+  "lat": 41.298985,
+  "lon": 69.305128
+ },
+ {
+  "slug": "oybek",
+  "ru": "Айбек",
+  "uz": "Oybek",
+  "line": "uzbekistan",
+  "lat": 41.298013,
+  "lon": 69.27405
+ },
+ {
+  "slug": "dostlik",
+  "ru": "Дустлик",
+  "uz": "Doʻstlik",
+  "line": "uzbekistan",
+  "lat": 41.29364,
+  "lon": 69.322244
+ },
+ {
+  "slug": "toshkent",
+  "ru": "Ташкент",
+  "uz": "Toshkent",
+  "line": "uzbekistan",
+  "lat": 41.293289,
+  "lon": 69.287721
+ },
+ {
+  "slug": "turkiston",
+  "ru": "Туркистан",
+  "uz": "Turkiston",
+  "line": "yunusobod",
+  "lat": 41.377522,
+  "lon": 69.296015
+ },
+ {
+  "slug": "yunusobod",
+  "ru": "Юнусабад",
+  "uz": "Yunusobod",
+  "line": "yunusobod",
+  "lat": 41.366841,
+  "lon": 69.2923
+ },
+ {
+  "slug": "shahriston",
+  "ru": "Шахристан",
+  "uz": "Shahriston",
+  "line": "yunusobod",
+  "lat": 41.353119,
+  "lon": 69.288107
+ },
+ {
+  "slug": "bodomzor",
+  "ru": "Бадамзар",
+  "uz": "Bodomzor",
+  "line": "yunusobod",
+  "lat": 41.33717,
+  "lon": 69.28457
+ },
+ {
+  "slug": "minor",
+  "ru": "Минор",
+  "uz": "Minor",
+  "line": "yunusobod",
+  "lat": 41.326892,
+  "lon": 69.283416
+ },
+ {
+  "slug": "abdulla-qodiriy",
+  "ru": "Абдулла Кадыри",
+  "uz": "Abdulla Qodiriy",
+  "line": "yunusobod",
+  "lat": 41.320192,
+  "lon": 69.281759
+ },
+ {
+  "slug": "yunus-rajabiy",
+  "ru": "Юнус Раджаби",
+  "uz": "Yunus Rajabiy",
+  "line": "yunusobod",
+  "lat": 41.313887,
+  "lon": 69.283508
+ },
+ {
+  "slug": "mingorik",
+  "ru": "Минг Урик",
+  "uz": "Mingoʻrik",
+  "line": "yunusobod",
+  "lat": 41.299661,
+  "lon": 69.27441
+ },
+ {
+  "slug": "yashnobod",
+  "ru": "Яшнабад",
+  "uz": "Yashnobod",
+  "line": "circle",
+  "lat": 41.297586,
+  "lon": 69.349783
+ },
+ {
+  "slug": "texnopark",
+  "ru": "Технопарк",
+  "uz": "Texnopark",
+  "line": "circle",
+  "lat": 41.294628,
+  "lon": 69.323187
+ },
+ {
+  "slug": "tuzel",
+  "ru": "Тузель",
+  "uz": "Tuzel",
+  "line": "circle",
+  "lat": 41.292012,
+  "lon": 69.356184
+ },
+ {
+  "slug": "olmos",
+  "ru": "Алмас",
+  "uz": "Olmos",
+  "line": "circle",
+  "lat": 41.281705,
+  "lon": 69.360334
+ },
+ {
+  "slug": "rohat",
+  "ru": "Рахат",
+  "uz": "Rohat",
+  "line": "circle",
+  "lat": 41.265291,
+  "lon": 69.364752
+ },
+ {
+  "slug": "yangiobod",
+  "ru": "Янгиабад",
+  "uz": "Yangiobod",
+  "line": "circle",
+  "lat": 41.256507,
+  "lon": 69.358724
+ },
+ {
+  "slug": "tolarik",
+  "ru": "Таларык",
+  "uz": "Tolarik",
+  "line": "circle",
+  "lat": 41.244514,
+  "lon": 69.284957
+ },
+ {
+  "slug": "qiyot",
+  "ru": "Киёт",
+  "uz": "Qiyot",
+  "line": "circle",
+  "lat": 41.24448,
+  "lon": 69.299728
+ },
+ {
+  "slug": "matonat",
+  "ru": "Матонат",
+  "uz": "Matonat",
+  "line": "circle",
+  "lat": 41.244471,
+  "lon": 69.308323
+ },
+ {
+  "slug": "qoyliq",
+  "ru": "Куйлюк",
+  "uz": "Qoʻyliq",
+  "line": "circle",
+  "lat": 41.237458,
+  "lon": 69.327
+ },
+ {
+  "slug": "xonobod",
+  "ru": "Ханабад",
+  "uz": "Xonobod",
+  "line": "circle",
+  "lat": 41.23001,
+  "lon": 69.270435
+ },
+ {
+  "slug": "quruvchilar",
+  "ru": "Курувчилар",
+  "uz": "Quruvchilar",
+  "line": "circle",
+  "lat": 41.221637,
+  "lon": 69.260503
+ },
+ {
+  "slug": "turon",
+  "ru": "Туран",
+  "uz": "Turon",
+  "line": "circle",
+  "lat": 41.210681,
+  "lon": 69.234154
+ },
+ {
+  "slug": "qipchok",
+  "ru": "Кипчак",
+  "uz": "Qipchok",
+  "line": "circle",
+  "lat": 41.205423,
+  "lon": 69.221411
+ }
+]

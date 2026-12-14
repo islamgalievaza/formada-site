@@ -1,22 +1,24 @@
 ---
-// 14.12.2026: страницы-подборки залов: бассейн, для женщин, круглосуточно, Самарканд, Бухара. Всё считается из gyms.json (+ OSM для городов и бассейнов).
+// 14.12.2026: страницы-подборки: бассейн, для женщин, круглосуточно, города (Самарканд, Бухара, Андижан…, Ташкентская область), виды спорта (йога, единоборства…). Всё из gyms.json (+ OSM).
 import Base from '../layouts/Base.astro';
 import Crumbs from './Crumbs.astro';
 import BotCta from './BotCta.astro';
 import GymCollection from './GymCollection.astro';
 import { t, href, som, type Lang } from '../i18n';
 import { crumbsLd } from '../crumbs';
-import { gyms, cityOf, isH24, hasWomenOffer, MIN_GYMS, type Gym } from '../data';
+import { gyms, cityOf, isH24, hasWomenOffer, MIN_GYMS, CITIES, distM, type Gym } from '../data';
 import { places } from '../data/places';
-export const TOPICS = ['basseyn', 'zhenskie', 'kruglosutochno', 'samarkand', 'bukhara'] as const;
-interface Props { lang: Lang; topic: (typeof TOPICS)[number] }
+import { SPORTS } from '../data/topics';
+const CITY_TOPICS = Object.values(CITIES).map((c) => c.topic);
+const TOPICS = ['basseyn', 'zhenskie', 'kruglosutochno', ...CITY_TOPICS, ...Object.keys(SPORTS)] as const;
+interface Props { lang: Lang; topic: string }
 const { lang, topic } = Astro.props;
 const ru = lang === 'ru'; const s = t[lang];
 const real = gyms.filter((g) => !g.demo);
 const monthOf = (g: Gym) => g.prices.find((p) => p.kind === 'month' || p.kind === 'women_month')?.amount ?? null;
 type Cfg = { main: Gym[]; extra?: Gym[]; extraH?: string; osm?: typeof places; title: string; h1: string; desc: string; lead: string; faq: { q: string; a: string }[]; empty: string };
-const city = topic === 'samarkand' || topic === 'bukhara' ? topic : 'tashkent';
-const CN = { samarkand: { ru: 'Самарканда', in: 'в Самарканде', uz: 'Samarqand' }, bukhara: { ru: 'Бухары', in: 'в Бухаре', uz: 'Buxoro' }, tashkent: { ru: 'Ташкента', in: 'в Ташкенте', uz: 'Toshkent' } }[city];
+const city = Object.keys(CITIES).find((k) => CITIES[k].topic === topic) ?? 'tashkent';
+const CN = city === 'tashkent' ? { ru: 'Ташкента', in: 'в Ташкенте', uz: 'Toshkent' } : { ru: CITIES[city].gen, in: CITIES[city].in, uz: CITIES[city].uz };
 const inCityG = real.filter((g) => cityOf(g) === city);
 const range = (list: Gym[]) => { const m = list.map(monthOf).filter((x): x is number => x != null).sort((a, b) => a - b); return m.length ? (ru ? ` Абонемент на месяц — от ${som(lang, m[0])}${m.length > 1 ? ` до ${som(lang, m.at(-1)!)}` : ''}.` : ` Oylik abonement — ${som(lang, m[0])} dan${m.length > 1 ? ` ${som(lang, m.at(-1)!)} gacha` : ''}.`) : ''; };
 const pl = (n: number, one: string, few: string, many: string) => (n % 10 === 1 && n % 100 !== 11 ? one : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? few : many);
@@ -25,7 +27,7 @@ const names = (l: Gym[]) => l.slice(0, 8).map((g) => g.name[lang]).join(', ');
 let cfg: Cfg;
 if (topic === 'basseyn') {
   const main = inCityG.filter((g) => g.types.includes('pool'));
-  const osm = places.filter((p) => p.city === 'tashkent' && p.category === 'pool');
+  const osm = places.filter((p) => p.city === 'tashkent' && p.category === 'pool' && !main.some((g) => g.geo && distM(g.geo, p) < 150));
   cfg = { main, osm,
     title: ru ? `Фитнес-клубы с бассейном в Ташкенте: цены и адреса — ${main.length} залов` : `Toshkentda basseynli fitnes klublar: narxlar va manzillar`,
     h1: ru ? 'Залы с бассейном в Ташкенте' : 'Toshkentdagi basseynli zallar',
@@ -56,8 +58,18 @@ if (topic === 'basseyn') {
     lead: ru ? `Круглосуточно: ${main.length + osm.length}. До полуночи: ${late.length}.` : `Kecha-kunduz: ${main.length + osm.length}. Yarim tungacha: ${late.length}.`,
     faq: [{ q: ru ? 'Есть ли в Ташкенте зал, который работает 24/7?' : 'Toshkentda 24/7 ishlaydigan zal bormi?', a: (main.length + osm.length) ? (ru ? 'Да: ' : 'Ha: ') + [...main.map((g) => g.name[lang]), ...osm.map((p) => p.name[lang])].slice(0, 8).join(', ') + (ru ? '. Часы иногда меняются — перед ночной тренировкой позвоните.' : '. Ish vaqti oʻzgarishi mumkin — kechasi borishdan oldin qoʻngʻiroq qiling.') : (ru ? 'Проверенных круглосуточных пока нет — ниже залы, открытые до полуночи.' : 'Tekshirilgan 24/7 zal hali yoʻq.') }],
     empty: ru ? 'Проверенных круглосуточных залов в нашей базе пока нет — смотрите залы, открытые до полуночи.' : 'Tekshirilgan 24/7 zal hali yoʻq — yarim tungacha ishlaydiganlarini koʻring.' };
+} else if (SPORTS[topic]) {
+  const sp = SPORTS[topic];
+  const main = inCityG.filter((g) => g.types.some((x) => sp.types.includes(x)));
+  cfg = { main,
+    title: ru ? `${sp.h1ru}: адреса, телефоны, цены — ${main.length}` : `${sp.h1uz}: manzil, telefon, narxlar`,
+    h1: ru ? sp.h1ru : sp.h1uz,
+    desc: ru ? `${sp.h1ru}: адреса, телефоны, Instagram, удобства и цены, где они опубликованы. Можно сразу позвонить или построить маршрут.` : `${sp.h1uz}: manzil, telefon, Instagram va narxlar.`,
+    lead: (ru ? `${main.length} ${pl(main.length, 'место', 'места', 'мест')} в Ташкенте, где можно заниматься ${sp.what}.` : `Toshkentda ${main.length} ta joy.`) + range(main),
+    faq: [{ q: ru ? `Где в Ташкенте заняться ${sp.what}?` : `Toshkentda qayerda ${sp.uz.toLowerCase()} bilan shugʻullanish mumkin?`, a: main.length ? names(main) + '.' : '—' }],
+    empty: ru ? 'Собираем список.' : 'Roʻyxat tayyorlanmoqda.' };
 } else {
-  const osm = places.filter((p) => p.city === city && p.category === 'gym' && !inCityG.some((g) => g.name.ru === p.name.ru));
+  const osm = places.filter((p) => (city === 'tashkent-region' ? ['angren', 'chirchiq', 'almalyk', 'yangiyul', 'ohangaron', 'nurafshon'].includes(p.city) : p.city === city) && p.category === 'gym' && !inCityG.some((g) => g.name.ru === p.name.ru || (g.geo && distM(g.geo, p) < 150)));
   cfg = { main: inCityG, osm,
     title: ru ? `Тренажёрные залы ${CN.ru}: цены абонементов и адреса` : `${CN.uz}dagi trenajyor zallari: abonement narxlari va manzillar`,
     h1: ru ? `Тренажёрные залы ${CN.ru}` : `${CN.uz}dagi trenajyor zallari`,
@@ -72,7 +84,8 @@ const total = cfg.main.length + (cfg.extra?.length ?? 0) + (cfg.osm?.length ?? 0
 const ld = [crumbsLd(Astro.site!, items, here),
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: cfg.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 const others = TOPICS.filter((x) => x !== topic);
-const TN: Record<string, { ru: string; uz: string }> = { basseyn: { ru: 'С бассейном', uz: 'Basseynli' }, zhenskie: { ru: 'Женские', uz: 'Ayollar uchun' }, kruglosutochno: { ru: 'Круглосуточно', uz: '24/7' }, samarkand: { ru: 'Самарканд', uz: 'Samarqand' }, bukhara: { ru: 'Бухара', uz: 'Buxoro' } };
+const TN: Record<string, { ru: string; uz: string }> = { basseyn: { ru: 'С бассейном', uz: 'Basseynli' }, zhenskie: { ru: 'Женские', uz: 'Ayollar uchun' }, kruglosutochno: { ru: 'Круглосуточно', uz: '24/7' },
+  ...Object.fromEntries(Object.values(CITIES).map((c) => [c.topic, { ru: c.ru, uz: c.uz }])), ...Object.fromEntries(Object.entries(SPORTS).map(([k, v]) => [k, { ru: v.ru, uz: v.uz }])) };
 ---
 <Base lang={lang} title={cfg.title} description={cfg.desc} route={`zallar/${topic}`} noindex={total < MIN_GYMS} jsonld={ld}>
   <section class="page-head">
@@ -95,6 +108,7 @@ const TN: Record<string, { ru: string; uz: string }> = { basseyn: { ru: 'С ба
   </section>
   <nav class="chips-nav" aria-label={ru ? 'Другие подборки' : 'Boshqa toʻplamlar'}>
     <a class="chip" href={href(lang, 'zallar')}>{ru ? 'Все залы Ташкента' : 'Toshkentning barcha zallari'}</a>
+    <a class="chip" href={href(lang, 'zallar', 'metro')}>{ru ? 'У метро' : 'Metro yonida'}</a>
     {others.map((x) => <a class="chip" href={href(lang, 'zallar', x)}>{TN[x][lang]}</a>)}
   </nav>
   <BotCta lang={lang} tag={`gyms_${topic}`} text={s.cta.gym} />

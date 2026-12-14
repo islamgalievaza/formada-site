@@ -1,0 +1,6 @@
+---
+import MetroPage from '../../../../components/MetroPage.astro';
+import { langPaths, type Lang } from '../../../../i18n';
+export const getStaticPaths = langPaths;
+---
+<MetroPage lang={Astro.params.lang as Lang} />

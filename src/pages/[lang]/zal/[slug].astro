@@ -7,7 +7,7 @@ import StaticMap from '../../../components/StaticMap.astro';
 import PriceReport from '../../../components/PriceReport.astro';
 import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { gyms, allAreas as districts, cityOf, type Gym } from '../../../data';
+import { CITIES, gyms, allAreas as districts, cityOf, type Gym } from '../../../data';
 import gymPhotos from '../../../data/gym-photos.json';
 
 export function getStaticPaths() {
@@ -21,7 +21,7 @@ const c = lang === 'ru'
   ? { addr: 'Адрес', area: 'Район', hours: 'Часы работы', phone: 'Телефон', prices: 'Цены', what: 'Что есть', book: 'Сайт клуба', ig: 'Instagram клуба', priceSrc: 'источник цены', src: 'Источник', checked: 'Проверено', unknown: 'уточняйте у клуба', demo: 'Это пример шаблона. На сайт он не попадает.' }
   : { addr: 'Manzil', area: 'Tuman', hours: 'Ish vaqti', phone: 'Telefon', prices: 'Narxlar', what: 'Nimalar bor', book: 'Klub sayti', ig: 'Klub Instagrami', priceSrc: 'narx manbasi', src: 'Manba', checked: 'Tekshirilgan', unknown: 'klubdan aniqlang', demo: 'Bu shablon namunasi. Saytga chiqmaydi.' };
 const name = gym.name[lang];
-const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name: d[lang], url: href(lang, 'zallar', d.city ?? d.slug) }, { name }];
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.crumbs.gyms, url: href(lang, 'zallar') }, { name: d[lang], url: href(lang, 'zallar', d.city ? (CITIES[d.city]?.topic ?? d.city) : d.slug) }, { name }];
 const here = href(lang, 'zal', gym.slug);
 // Разметка — только из подтверждённых полей, которые видны на странице.
 const ld: Record<string, unknown> = {
@@ -59,7 +59,7 @@ const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов
 
   <dl class="facts">
     <dt>{c.addr}</dt><dd>{gym.address[lang]}</dd>
-    <dt>{c.area}</dt><dd><a href={href(lang, 'zallar', d.city ?? d.slug)}>{d[lang]}</a></dd>
+    <dt>{c.area}</dt><dd><a href={href(lang, 'zallar', d.city ? (CITIES[d.city]?.topic ?? d.city) : d.slug)}>{d[lang]}</a></dd>
     <dt>{c.hours}</dt><dd>{gym.hours.length ? gym.hours.map((h) => <div>{h.days[lang]}: {h.open}–{h.close}</div>) : c.unknown}</dd>
     <dt>{c.phone}</dt><dd>{gym.phone ?? c.unknown}</dd>
   </dl>
