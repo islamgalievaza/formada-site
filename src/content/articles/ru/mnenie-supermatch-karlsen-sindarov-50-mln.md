@@ -24,7 +24,7 @@ photo:
   caption: "Синдаров и Карлсен перед партией на Freestyle Chess Grand Slam 2025 (по баннеру на фото). Фото: TAFS"
   author: "TAFS"
   url: https://tafs.uz/en/2026/12/14/the-guardian-proposes-a-carlsen-sindarov-match-with-a-50-million-prize-fund
-draft: true
+draft: false
 ---
 
 **$50 млн.** Столько предлагает собрать британская газета The Guardian на матч Магнуса Карлсена и нового чемпиона мира Жавохира Синдарова. Звучит как новость. На деле — пока колонка с призывом.

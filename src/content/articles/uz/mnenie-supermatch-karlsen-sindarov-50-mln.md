@@ -24,7 +24,7 @@ photo:
   caption: "Sindarov va Karlsen Freestyle Chess Grand Slam 2025 partiyasi oldidan (fotodagi bannerga koʻra). Foto: TAFS"
   author: "TAFS"
   url: https://tafs.uz/en/2026/12/14/the-guardian-proposes-a-carlsen-sindarov-match-with-a-50-million-prize-fund
-draft: true
+draft: false
 ---
 
 **$50 mln.** Britaniyaning The Guardian gazetasi Magnus Karlsen va yangi jahon chempioni Javohir Sindarov oʻrtasidagi matchga shuncha mablagʻ yigʻishni taklif qilmoqda. Yangilikdek eshitiladi. Aslida esa — hozircha chaqiriq bilan yozilgan kolonka.
