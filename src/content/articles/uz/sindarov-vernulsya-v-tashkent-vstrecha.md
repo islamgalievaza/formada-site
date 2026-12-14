@@ -28,7 +28,7 @@ Shaxmat boʻyicha jahon chempioni Javohir Sindarov Oʻzbekistonga qaytdi. Bu haq
 
 ## Uni qanday kutib olishdi
 
-Toshkentda chempion uchun tantanali kutib olish marosimi oʻtkazildi. NOK suratida Sindarov milliy chopon va doʻppida, qoʻlida oq atirgul guldastasi bilan koʻrinadi. Qoʻmita marosim videosini ham eʼlon qildi. Suratga 7000 ga yaqin odam “yoqdi” bosdi. Dastur tafsilotlari, kim soʻzga chiqqani va marosim qayerda boʻlgani NOK xabarlarida yoʻq, shuning uchun biz ularni oʻylab topmaymiz.
+Toshkentda chempion uchun tantanali kutib olish marosimi oʻtkazildi. NOK suratida Sindarov milliy chopon va doʻppida, qoʻlida oq atirgul guldastasi bilan koʻrinadi. Qoʻmita marosim videosini ham eʼlon qildi. Dastur tafsilotlari, kim soʻzga chiqqani va marosim qayerda boʻlgani NOK xabarlarida yoʻq, shuning uchun biz ularni oʻylab topmaymiz.
 
 ## Keyingi start qachon
 
