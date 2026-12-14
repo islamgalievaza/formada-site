@@ -2720,7 +2720,8 @@
    "lat": 39.654057,
    "lon": 66.94733,
    "exact": true
-  }
+  },
+  "h24": true
  },
  {
   "slug": "gigante-gym-samarkand",
