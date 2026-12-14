@@ -6,7 +6,7 @@ import Light from '../../../../components/Light.astro';
 import AdSlot from '../../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../../crumbs';
 import { light, lightName } from '../../../../data';
-import { uzFoods, groupUz, stateUz, portionUz, kcalPortion, proteinPer100kcal, usdaUrl, type Food } from '../../../../data/foods';
+import { uzFoods, groupUz, stateUz, portionUz, kcalPortion, proteinPer100kcal, usdaUrl, r1, sizePortions, sizeName, gramsFor, DATA_CHECKED, type Food } from '../../../../data/foods';
 
 export function getStaticPaths() {
   return uzFoods.map((x) => ({ params: { slug: x.slug }, props: { x } }));
@@ -19,6 +19,15 @@ const n = (v: number) => String(v).replace('.', ',');
 const similar = [...same].sort((a, b) => Math.abs(a.kcal - x.kcal) - Math.abs(b.kcal - x.kcal)).slice(0, 6);
 const portions = x.portions.map((p) => ({ ...p, uz: portionUz(p.ru) })).filter((p) => p.uz);
 const p1 = portions[0];
+const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
+const SZ: Record<string, string> = { 'мелкий': 'kichik', 'средний': 'oʻrtacha', 'крупный': 'katta', 'очень крупный': 'juda katta' };
+const sizes = sizePortions(x).map((p) => ({ ...p, uzSize: SZ[sizeName(p.ru)] })).filter((p) => p.uzSize);
+const rows = [
+  ...[...portions].sort((a, b) => a.g - b.g).map((p) => ({ label: `${cap(p.uz!)} (${p.g} g)`, g: p.g })),
+  ...[50, 100, 150, 200, 300].map((g) => ({ label: `${g} g`, g })),
+];
+const g100 = gramsFor(x, 100), g200 = gramsFor(x, 200);
+const diet = x.kcal >= 15;
 const zone = lightName.uz[light(x.kcal)];
 const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
 const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
@@ -31,6 +40,8 @@ const faq = [
   ...(p1 ? [{ q: `${p1.uz}: necha kaloriya?`, a: `Taxminan ${kcalPortion(x, p1.g)} kkal, agar ${p1.uz} ${p1.g} g boʻlsa.` }] : []),
   { q: `${name} — oqsil, yogʻ va uglevod qancha?`, a: `100 g da: oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g, jami ${Math.round(x.kcal)} kkal.` },
   { q: `${name}: 50, 150 va 200 g da necha kaloriya?`, a: `50 g — ${Math.round(x.kcal * 0.5)} kkal, 150 g — ${Math.round(x.kcal * 1.5)} kkal, 200 g — ${Math.round(x.kcal * 2)} kkal.` },
+  ...(sizes.length >= 2 ? [{ q: `${name}: bitta donasida necha kaloriya bor?`, a: sizes.map((p) => `${cap(p.uzSize)} (${p.g} g) — ${kcalPortion(x, p.g)} kkal`).join(', ') + '.' }] : []),
+  ...(diet ? [{ q: `100 kkal ga qancha ${name.toLowerCase()} toʻgʻri keladi?`, a: `Taxminan ${g100} g. 200 kkal ga — taxminan ${g200} g.` }] : []),
   { q: 'Bu koʻpmi yoki ozmi?', a: `Bizning svetoforda bu — ${zone}: 100 g da 120 kkal dan kam — yashil, 120–250 — sariq, 250 dan koʻp — qizil zona. Svetofor kaloriya zichligini koʻrsatadi, «foydali — zararli»ni emas.` },
 ];
 const ld = [
@@ -43,6 +54,7 @@ const ld = [
     <Crumbs items={items.slice(0, -1)} />
     <span class="eyebrow">{groupUz[x.group] ?? x.group}{x.state && stateUz[x.state] ? ` · ${stateUz[x.state]}` : ''}</span>
     <h1>{name} kaloriyasi va OYU</h1>
+    <p class="lead">100 g da — {Math.round(x.kcal)} kkal.{sizes.length >= 2 ? ` Bitta dona: ${sizes.map((p) => `${p.uzSize} — ${kcalPortion(x, p.g)} kkal`).join(', ')}.` : p1 ? ` ${cap(p1.uz!)} (${p1.g} g) — ${kcalPortion(x, p1.g)} kkal.` : ''} 100 g da oqsil {n(x.p)} g, yogʻ {n(x.f)} g, uglevod {n(x.c)} g.</p>
   </section>
 
   <section class="fd">
@@ -70,6 +82,22 @@ const ld = [
     )}
   </section>
 
+  <section>
+    <h2>Vazn va porsiya boʻyicha kaloriya</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Qancha</th><th>Kkal</th><th>Oqsil, g</th><th>Yogʻ, g</th><th>Uglevod, g</th></tr></thead>
+      <tbody>{rows.map((r) => <tr><td>{r.label}</td><td><b>{kcalPortion(x, r.g)}</b></td><td>{n(r1((x.p * r.g) / 100))}</td><td>{n(r1((x.f * r.g) / 100))}</td><td>{n(r1((x.c * r.g) / 100))}</td></tr>)}</tbody>
+    </table></div>
+  </section>
+
+  {diet && (
+    <section>
+      <h2>Agar kaloriya hisoblasangiz</h2>
+      <p>100 kkal ga taxminan {g100} g, 200 kkal ga taxminan {g200} g toʻgʻri keladi. Har 100 kkal ga oqsil — {n(proteinPer100kcal(x))} g{x.fiber != null ? `, 100 g da kletchatka — ${n(x.fiber!)} g` : ''}: har bir kaloriyaga oqsil va kletchatka qancha koʻp boʻlsa, toʻqlik shuncha uzoq saqlanadi.</p>
+      <p>Vazn bitta mahsulotdan emas, kunlik kaloriya tanqisligidan kamayadi. Kunlik meʼyoringizni <a href="/uz/kalkulyator/deficit-kalorii/">kaloriya tanqisligi kalkulyatorida</a>, oqsil va yogʻni <a href="/uz/kalkulyator/bzhu/">OYU kalkulyatorida</a> hisoblang.</p>
+    </section>
+  )}
+
   {lighter.length > 0 && (
     <section>
       <h2>Kaloriyani kamaytirish uchun nima bilan almashtirish mumkin</h2>
@@ -90,5 +118,5 @@ const ld = [
   </section>
 
   <AdSlot slot="article" />
-  <p class="note">Manba: USDA FoodData Central — «<a href={usdaUrl(x.usda_id)} rel="nofollow noopener">{x.usda_name}</a>». Raqamlar 100 g isteʼmol qilinadigan qism uchun; aniq mahsulot va retseptda farq qilishi mumkin. <a href="/uz/kak-my-rabotaem/">Qanday ishlaymiz</a></p>
+  <p class="note">Manba: USDA FoodData Central — «<a href={usdaUrl(x.usda_id)} rel="nofollow noopener">{x.usda_name}</a>». Raqamlar 100 g isteʼmol qilinadigan qism uchun, baza bilan {DATA_CHECKED} da solishtirilgan; aniq mahsulot va retseptda farq qilishi mumkin. <a href="/uz/kak-my-rabotaem/">Qanday ishlaymiz</a></p>
 </Base>

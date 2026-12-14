@@ -12,6 +12,13 @@ export const r1 = (n: number) => Math.round(n * 10) / 10;
 export const kcalPortion = (x: Food, g: number) => Math.round((x.kcal * g) / 100);
 export const proteinPer100kcal = (x: Food) => (x.kcal > 0 ? r1((x.p / x.kcal) * 100) : 0);
 /** Родительный падеж для заголовков: «Калорийность хурмы» — простое правило, где не уверены, оставляем «Калорийность: Хурма». */
+/** Дата сверки базы с USDA (импорт 03.12.2026) — показываем на странице. */
+export const DATA_CHECKED = '03.12.2026';
+/** Порции «мелкий / средний / крупный» по возрастанию веса — для ответа «сколько калорий в одном …» по размеру. */
+export const sizePortions = (x: Food) => { const s = x.portions.filter((p) => /мелк|средн|крупн/.test(p.ru)); return s.length >= 2 ? [...s].sort((a, b) => a.g - b.g) : []; };
+export const sizeName = (ru: string) => (ru.match(/очень крупный|мелкий|средний|крупный/) || [''])[0];
+/** Сколько граммов помещается в заданные калории. */
+export const gramsFor = (x: Food, kcal: number) => (x.kcal > 0 ? Math.round((kcal * 100) / x.kcal) : 0);
 export const usdaUrl = (id: number) => `https://fdc.nal.usda.gov/food-details/${id}/nutrients`;
 
 // ── Узбекская версия: страницы /uz/kaloriya/produkt/<slug>/ есть только у продуктов с name_uz ──

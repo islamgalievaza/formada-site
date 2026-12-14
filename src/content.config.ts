@@ -10,6 +10,8 @@ const articles = defineCollection({
     lang: z.enum(['ru', 'uz']),
     slug: z.string().regex(/^[a-z0-9-]+$/),
     title: z.string(),
+    /** заголовок для поиска (<title>): как люди ищут — имя, событие, что случилось; до 65 знаков. Нет — берётся title */
+    seo_title: z.string().max(70).optional(),
     description: z.string().max(200),
     /** 2–4 пункта для блока «Коротко» в начале статьи */
     summary: z.array(z.string()).max(5).optional(),

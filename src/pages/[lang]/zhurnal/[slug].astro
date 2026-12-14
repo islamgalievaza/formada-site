@@ -44,7 +44,7 @@ const L = lang === 'ru'
   : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Shuningdek oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Formada — Toshkentdagi ovqat, mashgʻulot va zallar haqidagi media. Haqiqiy narxlar va birlamchi manbalar asosida hisoblaymiz.', note: 'Material shifokor maslahatini almashtirmaydi.' };
 const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(d.title)}`;
 ---
-<Base lang={lang} title={`${d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} image={cover} ogType="article" jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
+<Base lang={lang} title={`${d.seo_title ?? d.title} — Formada`} description={d.description} route={`zhurnal/${d.slug}`} alts={alts} noindex={d.draft} image={cover} ogType="article" jsonld={[crumbsLd(Astro.site!, crumbs, here), ld]}>
   <div class="read-bar" aria-hidden="true"><span></span></div>
   {d.draft && <p class="demo">{L.draft}</p>}
   <article class="article" style={`--rc:${rubricColor[d.rubric]}`}>

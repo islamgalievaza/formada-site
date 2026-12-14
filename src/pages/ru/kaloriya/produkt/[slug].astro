@@ -6,7 +6,7 @@ import Light from '../../../../components/Light.astro';
 import AdSlot from '../../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../../crumbs';
 import { light, lightName } from '../../../../data';
-import { foods, kcalPortion, proteinPer100kcal, usdaUrl, r1, type Food } from '../../../../data/foods';
+import { foods, kcalPortion, proteinPer100kcal, usdaUrl, r1, sizePortions, sizeName, gramsFor, DATA_CHECKED, type Food } from '../../../../data/foods';
 
 export function getStaticPaths() {
   return foods.map((x) => ({ params: { slug: x.slug }, props: { x } }));
@@ -17,6 +17,14 @@ const lighter = same.filter((y) => y.kcal < x.kcal * 0.85 && y.kcal > x.kcal * 0
 const n = (v: number) => String(v).replace('.', ',');
 const similar = same.sort((a, b) => Math.abs(a.kcal - x.kcal) - Math.abs(b.kcal - x.kcal)).slice(0, 6);
 const p1 = x.portions[0];
+const sizes = sizePortions(x);
+const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
+const rows = [
+  ...[...x.portions].sort((a, b) => a.g - b.g).map((p) => ({ label: `${cap(p.ru)} (${p.g} г)`, g: p.g })),
+  ...[50, 100, 150, 200, 300].map((g) => ({ label: `${g} г`, g })),
+];
+const g100 = gramsFor(x, 100), g200 = gramsFor(x, 200);
+const diet = x.kcal >= 15;
 const zone = lightName.ru[light(x.kcal)];
 const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
 const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
@@ -28,6 +36,8 @@ const faq = [
   ...(p1 ? [{ q: `Сколько калорий в ${p1.ru.replace(/^1 /, 'одной ').replace(/^стакан/, 'стакане')}?`, a: `Около ${kcalPortion(x, p1.g)} ккал, если ${p1.ru} весит примерно ${p1.g} г.` }] : []),
   { q: `${x.name_ru} БЖУ — сколько белков, жиров и углеводов?`, a: `На 100 г: белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г, всего ${Math.round(x.kcal)} ккал.` },
   { q: `Сколько калорий в 50, 150 и 200 г — ${x.name_ru.toLowerCase()}?`, a: `50 г — ${Math.round(x.kcal * 0.5)} ккал, 150 г — ${Math.round(x.kcal * 1.5)} ккал, 200 г — ${Math.round(x.kcal * 2)} ккал.` },
+  ...(sizes.length ? [{ q: `${x.name_ru} разного размера: сколько калорий в одной штуке?`, a: sizes.map((p) => `${cap(sizeName(p.ru))} (${p.g} г) — ${kcalPortion(x, p.g)} ккал`).join(', ') + '.' }] : []),
+  ...(diet ? [{ q: `Сколько можно съесть на 100 ккал — ${x.name_ru.toLowerCase()}?`, a: `Около ${g100} г. На 200 ккал — около ${g200} г.` }] : []),
   { q: 'Это много или мало?', a: `По нашему светофору это ${zone.toLowerCase()}: меньше 120 ккал на 100 г — зелёная зона, 120–250 — жёлтая, больше 250 — красная. Светофор показывает плотность калорий, а не «полезно — вредно».` },
 ];
 const ld = [
@@ -40,6 +50,7 @@ const ld = [
     <Crumbs items={items.slice(0, -1)} />
     <span class="eyebrow">{x.group}{x.state ? ` · ${x.state}` : ''}</span>
     <h1>{x.name_ru}: калорийность и БЖУ</h1>
+    <p class="lead">В 100 г — {Math.round(x.kcal)} ккал.{sizes.length ? ` Одна штука: ${sizes.map((p) => `${sizeName(p.ru)} — ${kcalPortion(x, p.g)} ккал`).join(', ')}.` : p1 ? ` ${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Белки {n(x.p)} г, жиры {n(x.f)} г, углеводы {n(x.c)} г на 100 г.</p>
   </section>
 
   <section class="fd">
@@ -69,6 +80,22 @@ const ld = [
     )}
   </section>
 
+  <section>
+    <h2>Калории по весу и в порции</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Сколько</th><th>Ккал</th><th>Белки, г</th><th>Жиры, г</th><th>Углеводы, г</th></tr></thead>
+      <tbody>{rows.map((r) => <tr><td>{r.label}</td><td><b>{kcalPortion(x, r.g)}</b></td><td>{n(r1((x.p * r.g) / 100))}</td><td>{n(r1((x.f * r.g) / 100))}</td><td>{n(r1((x.c * r.g) / 100))}</td></tr>)}</tbody>
+    </table></div>
+  </section>
+
+  {diet && (
+    <section>
+      <h2>Если вы считаете калории</h2>
+      <p>В 100 ккал помещается около {g100} г, в 200 ккал — около {g200} г{p1 && p1.g > 0 && g200 / p1.g >= 0.5 && g200 / p1.g <= 20 ? (p1.ru.startsWith('1 шт') ? ` (это примерно ${n(r1(g200 / p1.g))} шт.)` : ` (это примерно ${n(r1(g200 / p1.g))} × «${p1.ru}»)`) : ''}. Белка на 100 ккал — {n(proteinPer100kcal(x))} г{x.fiber != null ? `, клетчатки в 100 г — ${n(x.fiber!)} г` : ''}: чем больше белка и клетчатки на каждую калорию, тем дольше сытость.</p>
+      <p>Вес уходит от дефицита калорий за день, а не от одного продукта. Свою дневную норму посчитайте в <a href="/ru/kalkulyator/deficit-kalorii/">калькуляторе дефицита калорий</a>, белки и жиры — в <a href="/ru/kalkulyator/bzhu/">калькуляторе БЖУ</a>.</p>
+    </section>
+  )}
+
   {lighter.length > 0 && (
     <section>
       <h2>Чем заменить, если нужно меньше калорий</h2>
@@ -88,5 +115,5 @@ const ld = [
 
   {x.analog && x.note && <p class="note"><b>Важно:</b> {x.note[0].toUpperCase() + x.note.slice(1)}. Это ближайший аналог из базы USDA.</p>}
   <AdSlot slot="article" />
-  <p class="note">Источник: USDA FoodData Central — «<a href={usdaUrl(x.usda_id)} rel="nofollow noopener">{x.usda_name}</a>». Цифры на 100 г съедобной части; у конкретного продукта и рецепта они могут отличаться. <a href="/ru/kak-my-rabotaem/">Как мы работаем</a></p>
+  <p class="note">Источник: USDA FoodData Central — «<a href={usdaUrl(x.usda_id)} rel="nofollow noopener">{x.usda_name}</a>». Цифры на 100 г съедобной части, сверены с базой {DATA_CHECKED}; у конкретного продукта и рецепта они могут отличаться. <a href="/ru/kak-my-rabotaem/">Как мы работаем</a></p>
 </Base>
