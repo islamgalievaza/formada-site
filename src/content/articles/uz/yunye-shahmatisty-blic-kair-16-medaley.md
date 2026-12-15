@@ -40,6 +40,6 @@ Rapidda terma jamoa 15 ta, blitsda 16 ta medal oldi. Jami **31 medal: 9 oltin, 1
 
 <i>* BLITS — eng tez partiyalar: har bir oʻyinchida butun partiyaga taxminan 3–5 daqiqa beriladi.</i>
 
-## Bu nimani anglatadi
+## Uchinchi marta ketma-ket: tasodif emas, tizim
 
 Bizningcha, bu endi tasodifiy yutuqlar qatori emas: ketma-ket uchinchi jamoaviy gʻalaba tizim borligini koʻrsatadi. Medallar turli yoshlarda, oʻgʻil va qizlarda olingan. Keyingi savol — bu bolalarni kattalar yoshiga oʻtganda ham shaxmatda saqlab qolish.
