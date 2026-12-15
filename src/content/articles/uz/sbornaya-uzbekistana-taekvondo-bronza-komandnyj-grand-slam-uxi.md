@@ -28,6 +28,6 @@ Tarkibda Madina Mirabzalova, Ozoda Sobirjonova, Mironshohmirzo Muzaffarov va Yod
 
 Shu turnirning shaxsiy dasturida Jasurbek Jaysunov 80 kg gacha vazn toifasida [kumush medal oldi](/uz/zhurnal/jaysunov-serebro-grand-slam-wuxi/). UzA maʼlumotiga koʻra, Usidagi muvaffaqiyat sportchilarga 2028-yilgi Los-Anjeles Olimpiya oʻyinlari yoʻlida muhim reyting ochkolarini keltirdi. Jamoa aynan qancha ochko olgani agentlik xabarida koʻrsatilmagan.
 
-## Bu nimani anglatadi
+## Reytingda nima kutmoqda
 
 Jamoaviy bronza va Jaysunovning shaxsiy kumushi Usi safarining yaxshi yakuni: Oʻzbekiston dunyoning kuchli terma jamoalari qatorida qolmoqda. Bizningcha, endi asosiy savol medallarda emas, reytingda: 2028-yil Oʻyinlariga saralashga kim borishi aynan shunga bogʻliq.
