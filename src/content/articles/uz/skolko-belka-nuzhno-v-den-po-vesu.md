@@ -23,7 +23,7 @@ sources:
 draft: false
 ---
 
-Vazni 70 kg boʻlgan odamni olaylik. Unga bugun qancha oqsil kerak? Javob uning stol yonida oʻtirishiga yoki haftada beshinchi marta zalga borishiga bogʻliq: 58 grammdan 140 grammgacha. Quyida oʻz vazningizga hisoblaymiz.
+Vazni 70 kg boʻlgan odamni olaylik. Unga bugun qancha oqsil kerak? Javob uning kun boʻyi stol yonida oʻtirishiga yoki haftada beshinchi marta zalga borishiga bogʻliq: 58 grammdan 140 grammgacha. Quyida oʻz vazningizga hisoblaymiz.
 
 ## Kattalar uchun minimum: kilogrammiga 0,83 g
 
@@ -33,9 +33,9 @@ FAO, JSST va BMT Universiteti mutaxassislari 2007-yil hisobotida xavfsiz daraja 
 
 ## Mashq qilsangiz: kilogrammiga 1,4–2,0 g
 
-Xalqaro sport ovqatlanishi jamiyati 2017-yilgi pozitsiyasida mashq qiladiganlarning koʻpchiligiga kg ga 1,4–2,0 g yetarli deb yozadi. Yuklama mushakni shikastlaydi, tiklash uchun oqsil ketadi.
+Xalqaro sport ovqatlanishi jamiyati 2017-yilgi pozitsiyasida mashq qiladiganlarning koʻpchiligiga kg ga 1,4–2,0 g yetarli deb yozadi. Mashq mushak tolalarini shikastlaydi, tiklanish uchun esa oqsil sarflanadi.
 
-| Kimsiz | kg ga g | 70 kg uchun |
+| Kim uchun | kg ga g | 70 kg uchun |
 |---|---|---|
 | Mashq qilmaysiz | 0,83 | 58 g |
 | Haftasiga 2–3 marta zal | 1,4 | 98 g |
@@ -47,10 +47,10 @@ Bizning [oqsil kalkulyatori](/uz/kalkulyator/belok/) raqamlarni JSSTdan biroz sa
 
 100 g qaynatilgan tovuq koʻkragida taxminan 29 g oqsil bor, 100 g tuxumda (ikkita tuxum) 12,6 g, 100 g 4% li tvorogda 11 g atrofida (USDA maʼlumotlari bizning [kaloriya jadvalimizda](/uz/kaloriya/)).
 
-Mashq qiladigan 70 kg odam kuni mana bunday boʻlishi mumkin. Nonushtada ikkita tuxum (12,6 g), tushlikda 150 g qaynatilgan koʻkrak (43,5 g), kechqurun 200 g tvorog (22 g). Jami taxminan 78 g. 112 gacha yana 34 g kerak, uni bir porsiya yasmiq yoki moshx, pishloq boʻlagi yoki baliq beradi. Protein kokteyli ham boʻladi, lekin majburiy emas, batafsil [protein haqida maqolada](/ru/zhurnal/protein-chto-eto-i-kak-pit/) (rus tilida).
+Mashq qiladigan 70 kg odam kuni mana bunday boʻlishi mumkin. Nonushtada ikkita tuxum (12,6 g), tushlikda 150 g qaynatilgan koʻkrak (43,5 g), kechqurun 200 g tvorog (22 g). Jami taxminan 78 g. 112 gacha yana 34 g kerak, uni bir porsiya yasmiq yoki mosh, pishloq boʻlagi yoki baliq beradi. Protein kokteyli ham boʻladi, lekin majburiy emas, batafsil [protein haqida maqolada](/ru/zhurnal/protein-chto-eto-i-kak-pit/) (rus tilida).
 
 ## Qachon oqsilni koʻpaytirmagan yaxshi
 
-Sogʻlom odam uchun kg ga 2 g xavfsiz hisoblanadi, tadqiqotlarda mashq qiluvchilarda hatto 2,5–3,3 g bir yilgacha qon tahlilini yomonlashtirmagan. Biroq buyrak kasalliklarida, homiladorlikda, diabetda va 65 yoshdan keyin meʼyorni shifokor tanlaydi. Ochiq aytamiz: material mutaxassis maslahatining oʻrnini bosmaydi.
+Sogʻlom odam uchun kg ga 2 g xavfsiz deb topilgan, tadqiqotlarda mashq qiluvchilarda hatto 2,5–3,3 g bir yilgacha qon tahlilini yomonlashtirmagan. Biroq buyrak kasalliklarida, homiladorlikda, diabetda va 65 yoshdan keyin meʼyorni shifokor tanlaydi. Ochiq aytamiz: material mutaxassis maslahatining oʻrnini bosmaydi.
 
 Oʻz raqamingizni grammda va bir ovqatlanishga oqsilni [kalkulyator](/uz/kalkulyator/belok/) hisoblab beradi, oqsil, yogʻ va uglevodlarning toʻliq balansini esa [BJU kalkulyatori](/uz/kalkulyator/bzhu/) koʻrsatadi.

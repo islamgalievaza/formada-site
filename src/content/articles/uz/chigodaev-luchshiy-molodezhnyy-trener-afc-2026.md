@@ -1,7 +1,7 @@
 ---
 lang: uz
 slug: chigodaev-luchshiy-molodezhnyy-trener-afc-2026
-seo_title: "Chigodayev — AFC tanlovida 2026-yilning eng yaxshi yoshlar murabbiyi"
+seo_title: "Chigodayev — AFCning 2026-yil eng yaxshi yoshlar murabbiyi"
 title: "Sergey Chigodayev AFC tomonidan yilning eng yaxshi yoshlar murabbiyi deb topildi"
 description: "Oʻzbekiston U-17 yoshlar terma jamoasi murabbiyi Sergey Chigodayev Osiyo futbol konfederatsiyasining 2026-yildagi yoshlar futboliga qoʻshgan hissasi uchun mukofotini oldi."
 kicker: "Futbol"
