@@ -15,7 +15,7 @@ date: 2026-12-15
 sources:
   - title: "УзА: Наши таэквондисты завоевали бронзовую медаль (15.12)"
     url: https://uza.uz/ru/posts/nashi-taekvondisty-zavoevali-bronzovuyu-medal_959459
-draft: true
+draft: false
 ---
 
 Сборная Узбекистана по таэквондо завоевала бронзовые медали в командных соревнованиях турнира World Taekwondo Grand Slam Champions Series, который прошёл в китайском городе Уси. Об этом сообщает УзА.

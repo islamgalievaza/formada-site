@@ -15,7 +15,7 @@ date: 2026-12-15
 sources:
   - title: "UzA: Bizning taekvondochilar bronza medalini qoʻlga kiritdi (15.12)"
     url: https://uza.uz/ru/posts/nashi-taekvondisty-zavoevali-bronzovuyu-medal_959459
-draft: true
+draft: false
 ---
 
 Oʻzbekiston taekvondo terma jamoasi Xitoyning Usi shahrida oʻtgan World Taekwondo Grand Slam Champions Series turnirining jamoaviy musobaqalarida bronza medalini qoʻlga kiritdi. Bu haqda UzA xabar berdi.
