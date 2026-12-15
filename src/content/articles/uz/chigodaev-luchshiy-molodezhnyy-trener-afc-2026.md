@@ -1,7 +1,7 @@
 ---
 lang: uz
 slug: chigodaev-luchshiy-molodezhnyy-trener-afc-2026
-seo_title: "Chigodayev — AFC versiyasida 2026-yilning eng yaxshi yoshlar murabbiyi"
+seo_title: "Chigodayev — AFC tanlovida 2026-yilning eng yaxshi yoshlar murabbiyi"
 title: "Sergey Chigodayev AFC tomonidan yilning eng yaxshi yoshlar murabbiyi deb topildi"
 description: "Oʻzbekiston U-17 yoshlar terma jamoasi murabbiyi Sergey Chigodayev Osiyo futbol konfederatsiyasining 2026-yildagi yoshlar futboliga qoʻshgan hissasi uchun mukofotini oldi."
 kicker: "Futbol"
@@ -25,6 +25,6 @@ Chigodayev oʻz mintaqasida «Yilning eng yaxshi yoshlar murabbiyi» deb topildi
 
 Murabbiy ishidagi qaysi natijalar mukofotga sabab boʻlgani xabarda aytilmagan: mezonlar va boshqa nomzodlar roʻyxati manbada keltirilmagan.
 
-## Bu nimani anglatadi
+## Mukofot nega muhim
 
-Oʻzbek futboli uchun bu yoshlarga qilingan sarmoya mamlakat tashqarisida ham seziladigan belgi. Murabbiyga berilgan mukofot — uning shaxsiy muvaffaqiyati, shu bilan birga yoshlar jamoalari bilan ishlash tizimiga berilgan baho. Bizningcha, asosiy sinov oldinda: bu avlod futbolchilari klublarga va asosiy terma jamoaga yetib keladimi.
+Yoshlarga tikilgan sarmoya mamlakat tashqarisida ham seziladi. Murabbiyga berilgan mukofot uning shaxsiy muvaffaqiyati va yoshlar jamoalari bilan ishlash tizimiga berilgan baho. Asosiy sinov oldinda: bu avlod futbolchilari klublarga va asosiy terma jamoaga yetib keladimi. Osiyo kvotalari qanday ishlashi haqida [AFC kvotalari maqolamizda](/uz/zhurnal/kvoty-afk-pravila-do-sezona/), klublarning Elita ligasidagi oʻyini haqida [«Paxtakor» — «Traktor» hisobotida](/uz/zhurnal/paxtakor-traktor-3-2-elitnaya-liga-chempionov/) yozganmiz.
