@@ -17,7 +17,7 @@ sources:
     url: https://upl.uz/sport/69075-news.html
   - title: "Stadion.uz (Telegram): Oʻzbekiston jamoasi blitsda ham birinchi"
     url: https://t.me/stadionuz/161547
-draft: true
+draft: false
 ---
 
 Qohirada 7 yoshdan 17 yoshgacha oʻgʻil va qizlar oʻrtasida rapid va blits* boʻyicha shaxmat jahon chempionati yakunlandi. Oʻzbekiston terma jamoasi blitsni **16 medal** bilan tugatdi: 5 oltin, 6 kumush va 5 bronza. Jamoaviy hisobda Oʻzbekiston birinchi oʻrinda. Bu haqda Sport vazirligi matbuot xizmati xabar bergan, UPL.UZ unga tayanib yozgan.

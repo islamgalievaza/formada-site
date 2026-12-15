@@ -20,7 +20,7 @@ sources:
     url: https://www.efsa.europa.eu/en/press/news/120209
   - title: "Xalqaro sport ovqatlanishi jamiyati: oqsil va jismoniy yuklama boʻyicha pozitsiya (J Int Soc Sports Nutr, 2017)"
     url: https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8
-draft: true
+draft: false
 ---
 
 Vazni 70 kg boʻlgan odamni olaylik. Unga bugun qancha oqsil kerak? Javob uning stol yonida oʻtirishiga yoki haftada beshinchi marta zalga borishiga bogʻliq: 58 grammdan 140 grammgacha. Quyida oʻz vazningizga hisoblaymiz.
