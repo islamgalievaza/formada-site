@@ -3,11 +3,11 @@ lang: uz
 slug: yunye-shahmatisty-blic-kair-16-medaley
 title: "Oʻzbekistonlik yosh shaxmatchilar Qohiradagi jahon chempionatida blitsda 16 medal oldi — beshta oltin"
 seo_title: "Qohira JCh blits: Oʻzbekiston — 16 medal, jamoaviy 1-oʻrin"
-description: "Qohiradagi yoshlar jahon chempionatida Oʻzbekiston blitsda 5 oltin, 6 kumush va 6 bronza yutdi hamda jamoaviy hisobda birinchi boʻldi."
+description: "Qohiradagi yoshlar jahon chempionatida Oʻzbekiston blitsda 5 oltin, 6 kumush va 5 bronza yutdi hamda jamoaviy hisobda birinchi boʻldi."
 kicker: "Shaxmat"
 summary:
   - "Qohirada yoshlar oʻrtasida rapid va blits boʻyicha jahon chempionati yakunlandi"
-  - "Blitsda Oʻzbekistonda 16 medal: 5 oltin, 6 kumush, 6 bronza"
+  - "Blitsda Oʻzbekistonda 16 medal: 5 oltin, 6 kumush, 5 bronza"
   - "Rapid va blits birga — 31 medal va jamoaviy hisobda 1-oʻrin"
   - "Sport vazirligi bu gʻalabani ketma-ket uchinchi deb taʼkidlaydi"
 rubric: sport
@@ -20,7 +20,7 @@ sources:
 draft: true
 ---
 
-Qohirada 7 yoshdan 17 yoshgacha oʻgʻil va qizlar oʻrtasida rapid va blits* boʻyicha shaxmat jahon chempionati yakunlandi. Oʻzbekiston terma jamoasi blitsni **16 medal** bilan tugatdi: 5 oltin, 6 kumush va 6 bronza. Jamoaviy hisobda Oʻzbekiston birinchi oʻrinda. Bu haqda Sport vazirligi matbuot xizmati xabar bergan, UPL.UZ unga tayanib yozgan.
+Qohirada 7 yoshdan 17 yoshgacha oʻgʻil va qizlar oʻrtasida rapid va blits* boʻyicha shaxmat jahon chempionati yakunlandi. Oʻzbekiston terma jamoasi blitsni **16 medal** bilan tugatdi: 5 oltin, 6 kumush va 5 bronza. Jamoaviy hisobda Oʻzbekiston birinchi oʻrinda. Bu haqda Sport vazirligi matbuot xizmati xabar bergan, UPL.UZ unga tayanib yozgan.
 
 ## Blitsda oltin olganlar
 
