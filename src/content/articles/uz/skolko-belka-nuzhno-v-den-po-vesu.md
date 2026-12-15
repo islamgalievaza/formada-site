@@ -51,6 +51,6 @@ Mashq qiladigan 70 kg odam kuni mana bunday boʻlishi mumkin. Nonushtada ikkita 
 
 ## Qachon oqsilni koʻpaytirmagan yaxshi
 
-Sogʻlom odam uchun kg ga 2 g xavfsiz hisoblanadi, tadqiqotlarda mashq qiluvchilarda hatto 2,5–3,3 g yillar davomida qon tahlilini yomonlashtirmagan. Biroq buyrak kasalliklarida, homiladorlikda, diabetda va 65 yoshdan keyin meʼyorni shifokor tanlaydi. Ochiq aytamiz: material mutaxassis maslahatining oʻrnini bosmaydi.
+Sogʻlom odam uchun kg ga 2 g xavfsiz hisoblanadi, tadqiqotlarda mashq qiluvchilarda hatto 2,5–3,3 g bir yilgacha qon tahlilini yomonlashtirmagan. Biroq buyrak kasalliklarida, homiladorlikda, diabetda va 65 yoshdan keyin meʼyorni shifokor tanlaydi. Ochiq aytamiz: material mutaxassis maslahatining oʻrnini bosmaydi.
 
 Oʻz raqamingizni grammda va bir ovqatlanishga oqsilni [kalkulyator](/uz/kalkulyator/belok/) hisoblab beradi, oqsil, yogʻ va uglevodlarning toʻliq balansini esa [BJU kalkulyatori](/uz/kalkulyator/bzhu/) koʻrsatadi.
