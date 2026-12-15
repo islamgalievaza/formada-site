@@ -1,7 +1,7 @@
 ---
 lang: uz
 slug: dzyudo-masters-dushanbe-sostav-sbornoj-uzbekistana
-title: "Dzyudo: Oʻzbekiston terma jamoasi Dushanbedagi “Masters”da"
+title: "Dzyudo: Oʻzbekiston terma jamoasi 18–20-dekabr kunlari Dushanbedagi “Masters”da chiqadi"
 seo_title: "Dzyudo “Masters” Dushanbe 18–20-dekabr: Oʻzbekiston terma jamoasi"
 description: "Milliy Olimpiya qoʻmitasi dzyudo boʻyicha “Masters” turniriga Oʻzbekiston terma jamoasi tarkibini eʼlon qildi. Musobaqa 18–20-dekabr kunlari Dushanbeda."
 kicker: "Dzyudo"

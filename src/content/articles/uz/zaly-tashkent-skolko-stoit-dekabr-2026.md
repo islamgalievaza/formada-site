@@ -8,7 +8,7 @@ kicker: "Zal narxlari"
 summary:
   - "Gantel Fitness: oylik cheksiz abonement 230 000 soʻmdan (Sergeli) 690 000 gacha (Toshkent Siti), 14.12.2026 da tekshirilgan"
   - "Nika Sport: trenajyor zalida oyiga 12 mashgʻulot 740 000 soʻm, bir martalik kirish 100 000"
-  - "Proform, Nero Fit, Power Fitness va Tower Gym narxlari Afisha.uz ning bir yil oldingi prayslaridan olingan, toʻlashdan oldin aniqlang"
+  - "Proform, Nero Fit, Power Fitness va Tower Gym narxlari Afisha.uz ning bir yil oldingi narxnomalaridan olingan, toʻlashdan oldin aniqlang"
   - "Bir martalik kirish 5–7 tashrifdan keyin oylik abonementdan qimmatga tushadi"
 rubric: guide
 date: 2026-12-15
@@ -31,13 +31,13 @@ sources:
 draft: true
 ---
 
-Jadvalimizdagi eng arzon cheksiz oy 230 000 soʻm: bu Sergelidagi Gantel Fitness. Oddiy zallar ichida eng qimmati 800 000 soʻm soʻraydi (12 tashrif uchun, Nero Fit, erkaklar tarifi, 2025-yil prayslari boʻyicha). Farq uch baravardan ortiq, lekin narxni faqat tuman belgilamaydi.
+Jadvalimizdagi eng arzon cheksiz oy 230 000 soʻm: bu Sergelidagi Gantel Fitness. Oddiy zallar ichida eng qimmati 800 000 soʻm soʻraydi (12 tashrif uchun, Nero Fit, erkaklar tarifi, 2025-yil narxnomalari boʻyicha). Farq uch baravardan ortiq, lekin narxni faqat tuman belgilamaydi.
 
-Quyida biz yigʻgan va tekshirgan narxlar. Har bir qatorda sana bor: baʼzi klublar prayslarini bir yil yangilamagan, buni alohida belgilaymiz.
+Quyida biz yigʻgan va tekshirgan narxlar. Har bir qatorda sana bor: baʼzi klublar narxnomalarini bir yil yangilamagan, buni alohida belgilaymiz.
 
 ## Zalda bir oy: tarmoq va tumanlar boʻyicha jadval
 
-Jadvalga manbasi va sanasi bor narxlar kirdi. Boshqa klublar narxni yashiradi yoki faqat telefonda aytadi, prays olishimiz bilan qoʻshamiz. Solishtirganda ehtiyot boʻling: «12 tashrif» va «cheksiz» turli mahsulotlar.
+Jadvalga manbasi va sanasi bor narxlar kirdi. Boshqa klublar narxni yashiradi yoki faqat telefonda aytadi, narxnoma olishimiz bilan qoʻshamiz. Solishtirganda ehtiyot boʻling: «12 tashrif» va «cheksiz» turli mahsulotlar.
 
 | Zal | Tuman | Tarif | Oylik narx, soʻm | Tekshirilgan |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@ Jadvalga manbasi va sanasi bor narxlar kirdi. Boshqa klublar narxni yashiradi yo
 
 Istisno: IBC (Yunusobod) dagi Gantel Fitness, u yerda bir oy 2 500 000 soʻm (yangi mijozga 50% chegirma). Bu alohida format, uni taqqoslashga qoʻshmadik.
 
-Gantel narxlarini klubning oʻzi direktda tasdiqladi, Nika Sport narxlari uning saytidan olindi. 01.12.2025 sanali qatorlar Afisha.uz prayslaridan: bir yilda narx oshgan boʻlishi mumkin, shuning uchun ularni quyi chegara deb hisoblang.
+Gantel narxlarini klubning oʻzi direktda tasdiqladi, Nika Sport narxlari uning saytidan olindi. 01.12.2025 sanali qatorlar Afisha.uz narxnomalaridan: bir yilda narx oshgan boʻlishi mumkin, shuning uchun ularni quyi chegara deb hisoblang.
 
 ## Bir tashrif qancha turadi
 
