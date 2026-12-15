@@ -9,7 +9,7 @@ summary:
   - "Oʻzbekiston terma jamoasi Xitoyning Usi shahridagi World Taekwondo Grand Slam Champions Series jamoaviy musobaqalarida bronza sohibi boʻldi"
   - "Tarkibda — Madina Mirabzalova, Ozoda Sobirjonova, Mironshohmirzo Muzaffarov va Yodgorbek Juraboyev"
   - "Yarim finalda jamoa Eronga yutqazdi, uchinchi oʻrin uchun uchrashuvda Rossiyani magʻlub etdi"
-  - "Shaxsiy dasturda Jasurbek Jaysunov (80 kg gacha) kumush olgan edi"
+  - "Shaxsiy dasturda Jasurbek Jaysunov (80 kg gacha) kumush oldi"
 rubric: sport
 date: 2026-12-15
 sources:
