@@ -60,6 +60,15 @@ const ui = {
     <p class="note">{lang === 'ru' ? 'Это ориентир для здоровых взрослых. При болезнях, беременности и в подростковом возрасте норму подбирает врач.' : 'Bu sogʻlom kattalar uchun taxminiy hisob. Kasallik, homiladorlik va oʻsmirlik davrida meʼyorni shifokor belgilaydi.'}</p>
   </section>
 
+  {c.table && (
+    <section>
+      <h2>{c.table[lang].h2}</h2>
+      <p>{c.table[lang].intro}</p>
+      <div class="tw"><table class="ct"><thead><tr>{c.table[lang].head.map((h) => <th>{h}</th>)}</tr></thead>
+        <tbody>{c.table[lang].rows.map((r) => <tr>{r.map((cell) => <td>{cell}</td>)}</tr>)}</tbody></table></div>
+    </section>
+  )}
+
   <section class="faq">
     <h2>{lang === 'ru' ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>
     {x.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
@@ -203,6 +212,7 @@ const ui = {
   .calc-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
   .calc-grid .card{flex-direction:row;align-items:center;gap:10px}
   .calc-grid .card .ico{color:var(--accent);flex:none}
+  .tw{overflow-x:auto}.ct{border-collapse:collapse;width:100%;font-size:.95rem}.ct th,.ct td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;white-space:nowrap}
   .faq details{border-bottom:1px solid var(--line);padding:12px 0}
   .faq summary{cursor:pointer;font-weight:600}
   .faq p{margin:8px 0 0}

@@ -14,6 +14,8 @@ export interface Calc {
   ru: { name: string; title: string; desc: string; h1: string; lead: string; how: string; howText: string; faq: { q: string; a: string }[] };
   uz: { name: string; title: string; desc: string; h1: string; lead: string; how: string; howText: string; faq: { q: string; a: string }[] };
   cta: Record<Lang, string>;
+  /** своя таблица, посчитанная по той же формуле, что и калькулятор */
+  table?: Record<Lang, { h2: string; intro: string; head: string[]; rows: string[][] }>;
 }
 
 const sex: Field = { id: 'sex', kind: 'sel', value: 'w', label: { ru: 'Пол', uz: 'Jinsi' }, options: [{ v: 'w', t: { ru: 'Женщина', uz: 'Ayol' } }, { v: 'm', t: { ru: 'Мужчина', uz: 'Erkak' } }] };
@@ -27,6 +29,20 @@ const goal: Field = {
     { v: 'gain', t: { ru: 'Набрать мышцы', uz: 'Mushak yigʻish' } },
   ],
 };
+
+
+const n0 = (x: number) => String(Math.round(x));
+const n1 = (x: number) => (Math.round(x * 10) / 10).toString().replace('.', ',');
+const bzhuRow = (w: number, kcal: number, k: number) => {
+  const p = Math.round(w * k), f = Math.round(Math.max(w * 0.8, (kcal * 0.25) / 9)), c = Math.max(0, Math.round((kcal - p * 4 - f * 9) / 4));
+  return [`${p}`, `${f}`, `${c}`];
+};
+const bzhuRows = (goalName: Record<Lang, string>, kcal: number, k: number, lang: Lang) =>
+  [60, 70, 80, 90].map((w) => [goalName[lang], `${w} ${lang === 'ru' ? 'кг' : 'kg'}`, `${kcal}`, ...bzhuRow(w, kcal, k)]);
+const proteinRows = (lang: Lang) => [60, 70, 80, 90].map((w) => [
+  `${w} ${lang === 'ru' ? 'кг' : 'kg'}`, n0(w * 1.2), n0(w * 1.6), n0(w * 1.8), n0(w * 2.0)]);
+const waterRows = (lang: Lang) => [50, 60, 70, 80, 90].map((w) => [
+  `${w} ${lang === 'ru' ? 'кг' : 'kg'}`, n1(w * 0.03), n1(w * 0.03 + 0.5), n1(w * 0.03 + 1), n1(w * 0.03 + 1)]);
 
 export const CALCS: Calc[] = [
   {
@@ -100,6 +116,12 @@ export const CALCS: Calc[] = [
       ],
     },
     cta: { ru: 'Тренер Formada соберёт меню под ваши граммы из еды, которая есть в Korzinka', uz: 'Formada murabbiyi grammlaringizga mos menyuni Korzinkadagi mahsulotlardan tuzadi' },
+    table: {
+      ru: { h2: 'Таблица БЖУ: цель × вес', intro: 'Свой подсчёт по формуле калькулятора (белок 1,8 г/кг при похудении и наборе, 1,6 г/кг при поддержании; жиры — 25% калорий, не меньше 0,8 г/кг). Калории — типичные ориентиры, свою норму узнайте в калькуляторе дефицита.', head: ['Цель', 'Вес', 'Ккал', 'Белки, г', 'Жиры, г', 'Углеводы, г'],
+        rows: [...bzhuRows({ ru: 'Похудеть', uz: 'Ozish' }, 1800, 1.8, 'ru'), ...bzhuRows({ ru: 'Держать вес', uz: 'Saqlash' }, 2200, 1.6, 'ru'), ...bzhuRows({ ru: 'Набрать мышцы', uz: 'Mushak' }, 2800, 1.8, 'ru')] },
+      uz: { h2: 'OYU jadvali: maqsad × vazn', intro: 'Kalkulyator formulasi boʻyicha oʻz hisobimiz (ozish va mushak yigʻishda oqsil har kg ga 1,8 g, saqlashda 1,6 g; yogʻ — kaloriyaning 25%, lekin har kg ga 0,8 g dan kam emas). Kaloriyalar — oddiy moʻljal, oʻz meʼyoringizni kamomad kalkulyatorida bilib oling.', head: ['Maqsad', 'Vazn', 'Kkal', 'Oqsil, g', 'Yogʻ, g', 'Uglevod, g'],
+        rows: [...bzhuRows({ ru: 'Похудеть', uz: 'Ozish' }, 1800, 1.8, 'uz'), ...bzhuRows({ ru: 'Держать вес', uz: 'Saqlash' }, 2200, 1.6, 'uz'), ...bzhuRows({ ru: 'Набрать мышцы', uz: 'Mushak' }, 2800, 1.8, 'uz')] },
+    },
   },
   {
     slug: 'protsent-zhira', icon: 'ruler',
@@ -209,6 +231,10 @@ export const CALCS: Calc[] = [
       ],
     },
     cta: { ru: 'Тренер Formada напомнит выпить воды и проследит за питанием', uz: 'Formada murabbiyi suv ichishni eslatadi va ovqatlanishni kuzatadi' },
+    table: {
+      ru: { h2: 'Норма воды по весу: таблица', intro: 'Свой подсчёт по формуле калькулятора: 30 мл на кг, плюс 0,5 л за каждый час тренировки (и ещё 0,5 л в жару).', head: ['Вес', 'Обычный день, л', '1 час тренировки, л', '2 часа тренировки, л', '1 час в жару, л'], rows: waterRows('ru') },
+      uz: { h2: 'Vazn boʻyicha suv meʼyori: jadval', intro: 'Kalkulyator formulasi boʻyicha oʻz hisobimiz: har kg ga 30 ml, har mashgʻulot soatiga 0,5 l (issiqda yana 0,5 l).', head: ['Vazn', 'Oddiy kun, l', '1 soat mashgʻulot, l', '2 soat mashgʻulot, l', 'Issiqda 1 soat, l'], rows: waterRows('uz') },
+    },
   },
   {
     slug: 'belok', icon: 'egg',
@@ -246,6 +272,10 @@ export const CALCS: Calc[] = [
       ],
     },
     cta: { ru: 'Тренер Formada посчитает белок по фото тарелки и скажет, сколько ещё добрать', uz: 'Formada murabbiyi likopcha suratidan oqsilni hisoblaydi va yana qancha kerakligini aytadi' },
+    table: {
+      ru: { h2: 'Сколько белка в день: таблица по весу', intro: 'Свой подсчёт: граммы белка в день при разных уровнях нагрузки (множители те же, что в калькуляторе; при похудении добавьте 0,2 г/кг).', head: ['Вес', 'Без тренировок (1,2 г/кг)', '2–3 тренировки (1,6 г/кг)', '4+ тренировки (1,8 г/кг)', 'Похудение + 4 тренировки (2,0 г/кг)'], rows: proteinRows('ru') },
+      uz: { h2: 'Kuniga qancha oqsil: vazn boʻyicha jadval', intro: 'Oʻz hisobimiz: turli yuklamada kunlik oqsil grammi (koʻpaytirgichlar kalkulyatordagi bilan bir xil; ozishda har kg ga 0,2 g qoʻshing).', head: ['Vazn', 'Mashgʻulotsiz (1,2 g/kg)', '2–3 mashgʻulot (1,6 g/kg)', '4+ mashgʻulot (1,8 g/kg)', 'Ozish + 4 mashgʻulot (2,0 g/kg)'], rows: proteinRows('uz') },
+    },
   },
   {
     slug: 'idealnyy-ves', icon: 'scale',
