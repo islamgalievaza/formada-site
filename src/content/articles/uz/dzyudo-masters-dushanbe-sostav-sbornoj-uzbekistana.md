@@ -1,32 +1,26 @@
 ---
 lang: uz
 slug: dzyudo-masters-dushanbe-sostav-sbornoj-uzbekistana
-title: "Dzyudo: Oʻzbekiston terma jamoasi 18–20-dekabr kunlari Dushanbedagi “Masters”da chiqadi"
+title: "Dzyudo: Oʻzbekiston terma jamoasi 18–20-dekabr kunlari Dushanbedagi “Masters”da qatnashadi"
 seo_title: "Dzyudo “Masters” Dushanbe 18–20-dekabr: Oʻzbekiston terma jamoasi"
-description: "Milliy Olimpiya qoʻmitasi dzyudo boʻyicha “Masters” turniriga Oʻzbekiston terma jamoasi tarkibini eʼlon qildi. Musobaqa 18–20-dekabr kunlari Dushanbeda."
+description: "Dzyudo boʻyicha “Masters” turniri 18–20-dekabr kunlari Dushanbeda oʻtadi. Milliy olimpiya qoʻmitasi terma jamoamiz qatnashishini maʼlum qildi."
 kicker: "Dzyudo"
 summary:
-  - "“Masters” dzyudo turniri 18–20-dekabr kunlari Dushanbeda oʻtadi"
-  - "Terma jamoa tarkibi Dzyudo federatsiyasi maʼlumoti asosida eʼlon qilindi"
-  - "“Neftchi”dan ikki futbolchi U-20 terma jamoasiga chaqirildi"
+  - "Dzyudo boʻyicha “Masters” turniri Dushanbeda 18–20-dekabr kunlari oʻtadi"
+  - "Milliy olimpiya qoʻmitasi Instagramda terma jamoamiz qatnashishini yozdi"
+  - "Tarkib va vazn toifalarini keltirmaymiz: postni toʻliq ocha olmadik"
 rubric: sport
 date: 2026-12-15
 sources:
-  - title: "Oʻzbekiston Milliy Olimpiya qoʻmitasi (Instagram): “Masters” tarkibi"
+  - title: "Oʻzbekiston Milliy Olimpiya qoʻmitasi (Instagram): “Masters”"
     url: https://www.instagram.com/p/Dg9ZMiwjBlY/
-  - title: "“Neftchi” (Instagram): U-20 terma jamoasi"
-    url: https://www.instagram.com/p/Dg9bK5tgJn_/
 draft: true
 ---
 
-Tojikiston poytaxti Dushanbeda 18–20-dekabr kunlari dzyudo boʻyicha “Masters” musobaqasi boʻladi. Bu haqda Oʻzbekiston Milliy Olimpiya qoʻmitasi Instagramda yozdi va mamlakat Dzyudo federatsiyasiga tayandi: terma jamoa tarkibi aniq. Sportchilar nomlari postning keyingi slaydlarida, havola manbalarda.
+Dzyudo boʻyicha “Masters” turniri 18–20-dekabr kunlari Dushanbeda boʻladi. Oʻzbekiston Milliy Olimpiya qoʻmitasi Instagramda terma jamoamiz bu turnirda qatnashishini yozdi.
 
-Qoʻmita turnirni jahon chempionatidan keyingi eng muhim musobaqa, deydi. Bu qoʻmitaning oʻz bahosi.
-
-## U-20 yigʻini
-
-“Neftchi” maʼlumotiga koʻra, darvozabon Ibrohim Shokirov va himoyachi Nurmuhammad Abdugʻaniyev Oʻzbekiston U-20 terma jamoasi safiga chaqirildi. Yigʻin Milliy futbol markazida 15–22-dekabr kunlari oʻtadi. Keyin, 22–29-dekabr kunlari, jamoa Yaponiyaning Ibaraki shahrida oʻrtoqlik uchrashuvlarini oʻtkazadi.
+Qoʻmitaning postini biz faqat yangiliklar lentasida koʻrdik, toʻliq ocha olmadik. Shu sababli terma jamoa tarkibi, vazn toifalari va boshqa tafsilotlarni koʻchirmaymiz. Postni manbalardagi havola orqali koʻring.
 
 ## Tahririyat fikri
 
-Dzyudochilar uchun yil oxiridagi turnir formani sinash imkoni boʻlishi mumkin. Biroq xabarda vazn toifalari va ochkolar haqida gap yoʻq, shuning uchun taxmin qilmaymiz. Federatsiya qurʼa tashlashni eʼlon qilgach, toifalar boʻyicha tahlil beramiz.
+Dzyudochilar uchun dekabr oxiridagi turnir formani sinash imkoni boʻlishi mumkin. Xabarda toifalar va ochkolar haqida gap yoʻq, taxmin qilmaymiz. Federatsiya tarkib va qurʼani eʼlon qilgach, vazn toifalari boʻyicha batafsil tahlil tayyorlaymiz.
