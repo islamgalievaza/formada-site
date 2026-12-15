@@ -1265,6 +1265,41 @@
     "open": "10:00",
     "close": "20:00"
    }
+  ],
+  "prices": [
+   {
+    "kind": "year",
+    "amount": 10000000,
+    "from": false,
+    "note": {
+     "ru": "Premium, 1 год (Telegram-канал Infinite Fitness)",
+     "uz": "Premium, 1 yil (Infinite Fitness Telegram kanali)"
+    },
+    "source": "https://t.me/infinite_fitness/6",
+    "checked": "2026-03-04"
+   },
+   {
+    "kind": "year",
+    "amount": 7500000,
+    "from": false,
+    "note": {
+     "ru": "VIP, 1 год",
+     "uz": "VIP, 1 yil"
+    },
+    "source": "https://t.me/infinite_fitness/6",
+    "checked": "2026-03-04"
+   },
+   {
+    "kind": "month_day",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "дневной 08:00–16:00, после снижения с 550 000",
+     "uz": "kunduzgi 08:00–16:00, 550 000 dan tushirilgan"
+    },
+    "source": "https://t.me/infinite_fitness/15",
+    "checked": "2026-04-07"
+   }
   ]
  },
  "astral": {
@@ -1583,6 +1618,41 @@
     },
     "open": "08:00",
     "close": "21:00"
+   }
+  ],
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 690000,
+    "from": false,
+    "note": {
+     "ru": "Абонемент на 4 занятия (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Абонемент на 4 занятия (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/smstretching/80268184664/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 66000,
+    "from": false,
+    "note": {
+     "ru": "Пробная тренировка (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Пробная тренировка (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/smstretching/80268184664/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 330000,
+    "from": false,
+    "note": {
+     "ru": "Пробная индивидуальная тренировка — Индивидуальное занятие для знакомства со студией и тренером. Подбор программы с учетом индивидуальной цели и уровня подг (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Пробная индивидуальная тренировка — Индивидуальное занятие для знакомства со студией и тренером. Подбор программы с учетом индивидуальной цели и уровня подг (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/smstretching/80268184664/prices/",
+    "checked": "2026-12-14"
    }
   ]
  },
@@ -2049,6 +2119,19 @@
     "open": "07:00",
     "close": "23:00"
    }
+  ],
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 300000,
+    "from": true,
+    "note": {
+     "ru": "Услуги профессионального тренера Имя Суроч (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Услуги профессионального тренера Имя Суроч (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/men_s_gym_999/11041493252/prices/",
+    "checked": "2026-12-14"
+   }
   ]
  },
  "strong-gym": {
@@ -2226,7 +2309,20 @@
     "close": "15:00"
    }
   ],
-  "website": "https://ladyfitstudio.uz/"
+  "website": "https://ladyfitstudio.uz/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "Тренажёрный зал для женщин (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Тренажёрный зал для женщин (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/lady_fit_studio_gym/75821648884/prices/",
+    "checked": "2026-12-14"
+   }
+  ]
  },
  "highfit": {
   "gmaps": {
@@ -2340,6 +2436,41 @@
     },
     "open": "07:00",
     "close": "23:00"
+   }
+  ],
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "Аэробика — 12 занятий на 1 месяц (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Аэробика — 12 занятий на 1 месяц (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/generation_iron/10768496064/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "С тренером — Индивидуальные занятия с тренером отдельно оплата за 12 занятий (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "С тренером — Индивидуальные занятия с тренером отдельно оплата за 12 занятий (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/generation_iron/10768496064/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "Женский — 12 занятий на 1 месяц (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Женский — 12 занятий на 1 месяц (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/generation_iron/10768496064/prices/",
+    "checked": "2026-12-14"
    }
   ]
  },
@@ -3053,7 +3184,42 @@
     "close": "21:00"
    }
   ],
-  "website": "https://dlux.uz/"
+  "website": "https://dlux.uz/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 14400000,
+    "from": false,
+    "note": {
+     "ru": "Безлимитный Абонемент (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Безлимитный Абонемент (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/dlux/44454485337/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 7200000,
+    "from": false,
+    "note": {
+     "ru": "Безлимитный Абонемент (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Безлимитный Абонемент (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/dlux/44454485337/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 3600000,
+    "from": false,
+    "note": {
+     "ru": "Безлимитный Абонемент (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Безлимитный Абонемент (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/dlux/44454485337/prices/",
+    "checked": "2026-12-14"
+   }
+  ]
  },
  "freedom-gym": {
   "gmaps": {
@@ -4850,6 +5016,50 @@
     },
     "source": "https://ladyfitstudio.uz/",
     "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "from": false,
+    "note": {
+     "ru": "Гимнастика для детей (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Гимнастика для детей (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/lady_fit_studio/80014106345/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "Фитнес для женщин (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Фитнес для женщин (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/lady_fit_studio/80014106345/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": true,
+    "note": {
+     "ru": "Стретчинг (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Стретчинг (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/lady_fit_studio/80014106345/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "Пилатес — Пилатес - мягкая тренировка для укрепления мышц, улучшения осанки и гибкости. Подходит для всех уровней подготовки. (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Пилатес — Пилатес - мягкая тренировка для укрепления мышц, улучшения осанки и гибкости. Подходит для всех уровней подготовки. (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/lady_fit_studio/80014106345/prices/",
+    "checked": "2026-12-14"
    }
   ]
  },
@@ -5045,7 +5255,42 @@
     "close": "22:00"
    }
   ],
-  "website": "https://legendafitness.uz/"
+  "website": "https://legendafitness.uz/",
+  "prices": [
+   {
+    "kind": "3m",
+    "amount": 3565000,
+    "from": false,
+    "note": {
+     "ru": "Абонемент на 3 месяца (безлимитный) — Получите клубную карту на 3 месяца и получите доступ ко всем удобствам и услугам фитнес клуба \"Legenda\". (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Абонемент на 3 месяца (безлимитный) — Получите клубную карту на 3 месяца и получите доступ ко всем удобствам и услугам фитнес клуба \"Legenda\". (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/legenda_fitness/126969166052/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 4620000,
+    "from": false,
+    "note": {
+     "ru": "Абонемент на 6 месяцев (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Абонемент на 6 месяцев (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/legenda_fitness/126969166052/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 7500000,
+    "from": false,
+    "note": {
+     "ru": "Абонемент на 12 месяцев (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Абонемент на 12 месяцев (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/legenda_fitness/126969166052/prices/",
+    "checked": "2026-12-14"
+   }
+  ]
  },
  "massa-gym": {
   "gmaps": {
@@ -5101,6 +5346,39 @@
     },
     "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
     "checked": "2025-12-01"
+   },
+   {
+    "kind": "3m",
+    "amount": 3795000,
+    "from": false,
+    "note": {
+     "ru": "3 месяца unlim (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "3 месяца unlim (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/proform/220210881646/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 1200000,
+    "from": false,
+    "note": {
+     "ru": "1 месяц unlim (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "1 месяц unlim (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/proform/220210881646/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "other",
+    "amount": 4290000,
+    "from": false,
+    "note": {
+     "ru": "4 месяца unlim (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "4 месяца unlim (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/proform/220210881646/prices/",
+    "checked": "2026-12-14"
    }
   ]
  },
@@ -6491,6 +6769,135 @@
     },
     "source": "https://t.me/ayub_team/197",
     "checked": "2026-09-03"
+   }
+  ]
+ },
+ "savage-sports-club": {
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 1250000,
+    "from": false,
+    "note": {
+     "ru": "МЕСЯЧНЫЙ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "МЕСЯЧНЫЙ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "single",
+    "amount": 400000,
+    "from": false,
+    "note": {
+     "ru": "РАЗОВОЕ ПОСЕЩЕНИЕ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "РАЗОВОЕ ПОСЕЩЕНИЕ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "from": false,
+    "note": {
+     "ru": "МЕСЯЧНЫЙ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "МЕСЯЧНЫЙ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "month",
+    "amount": 1650000,
+    "from": false,
+    "note": {
+     "ru": "МЕСЯЧНЫЙ АБОНЕМЕНТ VIP — Бесплатно в воскресенье бассейн и сквош (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "МЕСЯЧНЫЙ АБОНЕМЕНТ VIP — Бесплатно в воскресенье бассейн и сквош (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 1700000,
+    "from": false,
+    "note": {
+     "ru": "3 МЕСЯЦА АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "3 МЕСЯЦА АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 4200000,
+    "from": false,
+    "note": {
+     "ru": "3 МЕСЯЦА АБОНЕМЕНТ VIP — Бесплатно в воскресенье бассейн и сквош (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "3 МЕСЯЦА АБОНЕМЕНТ VIP — Бесплатно в воскресенье бассейн и сквош (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "year",
+    "amount": 11000000,
+    "from": false,
+    "note": {
+     "ru": "12 МЕСЯЦЕВ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "12 МЕСЯЦЕВ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 6000000,
+    "from": false,
+    "note": {
+     "ru": "6 МЕСЯЦЕВ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "6 МЕСЯЦЕВ АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "3m",
+    "amount": 3400000,
+    "from": false,
+    "note": {
+     "ru": "3 МЕСЯЦА АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "3 МЕСЯЦА АБОНЕМЕНТ — Пн-Сб 7:00-22:00 Вс 9:00-18:00 (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   },
+   {
+    "kind": "6m",
+    "amount": 7000000,
+    "from": false,
+    "note": {
+     "ru": "6 МЕСЯЦЕВ АБОНЕМЕНТ VIP — Бесплатно в воскресенье бассейн и сквош (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "6 МЕСЯЦЕВ АБОНЕМЕНТ VIP — Бесплатно в воскресенье бассейн и сквош (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/savage/72445469715/prices/",
+    "checked": "2026-12-14"
+   }
+  ]
+ },
+ "wellness-fitness": {
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 700000,
+    "from": false,
+    "note": {
+     "ru": "Wellness Fitness (прайс в карточке Яндекс Карт, дата не указана)",
+     "uz": "Wellness Fitness (Yandex Xaritalar narxnomasi, sana ko‘rsatilmagan)"
+    },
+    "source": "https://yandex.uz/maps/org/wellness_fitness/56360491922/prices/",
+    "checked": "2026-12-14"
    }
   ]
  }

@@ -1,0 +1,36 @@
+{
+ "top-gym-ttz": [
+  {
+   "src": "/images/zal/top-gym-ttz-1-800.jpg",
+   "big": "/images/zal/top-gym-ttz-1.jpg",
+   "source": "Яндекс Карты",
+   "url": "https://yandex.uz/maps/org/gantel_fitnes/181828384869/gallery/"
+  },
+  {
+   "src": "/images/zal/top-gym-ttz-2-800.jpg",
+   "big": "/images/zal/top-gym-ttz-2.jpg",
+   "source": "Яндекс Карты",
+   "url": "https://yandex.uz/maps/org/gantel_fitnes/181828384869/gallery/"
+  },
+  {
+   "src": "/images/zal/top-gym-ttz-3-800.jpg",
+   "big": "/images/zal/top-gym-ttz-3.jpg",
+   "source": "Яндекс Карты",
+   "url": "https://yandex.uz/maps/org/gantel_fitnes/181828384869/gallery/"
+  }
+ ],
+ "top-gym-qoraqamish": [
+  {
+   "src": "/images/zal/top-gym-qoraqamish-1-800.jpg",
+   "big": "/images/zal/top-gym-qoraqamish-1.jpg",
+   "source": "Яндекс Карты",
+   "url": "https://yandex.uz/maps/org/gantel_fitness/4679586588/gallery/"
+  },
+  {
+   "src": "/images/zal/top-gym-qoraqamish-2-800.jpg",
+   "big": "/images/zal/top-gym-qoraqamish-2.jpg",
+   "source": "Яндекс Карты",
+   "url": "https://yandex.uz/maps/org/gantel_fitness/4679586588/gallery/"
+  }
+ ]
+}

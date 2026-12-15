@@ -1,0 +1,28 @@
+---
+/** 14.12: карусель фото зала — листается пальцем (scroll-snap), счётчик «1 / N». Без библиотек. */
+type Pic = { src: string; big: string; source: string; url?: string | null; alt?: string };
+const { pics, name, lang } = Astro.props as { pics: Pic[]; name: string; lang: 'ru' | 'uz' };
+const ru = lang === 'ru';
+const src = (s: string) => (ru ? s : s.replace('Яндекс Карты', 'Yandex Xaritalar').replace('2ГИС', '2GIS').replace('фото клуба', 'klub fotosi').replace('сайт Chekhov Sport Club', 'Chekhov Sport Club sayti'));
+const sources = [...new Map(pics.map((p) => [p.source, p])).values()];
+---
+<figure class="gal" data-n={pics.length}>
+  <div class="gal-track" tabindex="0" aria-label={ru ? `Фото: ${name}` : `Foto: ${name}`}>
+    {pics.map((p, i) => <img src={p.src} srcset={`${p.src} 800w, ${p.big} 1600w`} sizes="(max-width: 760px) 100vw, 720px" alt={p.alt ?? (ru ? `${name}, фото ${i + 1}` : `${name}, foto ${i + 1}`)} width="800" height="600" loading={i ? 'lazy' : 'eager'} fetchpriority={i ? 'auto' : 'high'} />)}
+  </div>
+  {pics.length > 1 && <>
+    <button type="button" class="gal-btn gal-prev" aria-label={ru ? 'Предыдущее фото' : 'Oldingi foto'}>‹</button>
+    <button type="button" class="gal-btn gal-next" aria-label={ru ? 'Следующее фото' : 'Keyingi foto'}>›</button>
+    <span class="gal-count">1 / {pics.length}</span>
+  </>}
+  <figcaption>{ru ? 'Фото' : 'Foto'}: {sources.map((p, i) => <>{i ? ', ' : ''}{p.url ? <a href={p.url} rel="nofollow noopener">{src(p.source)}</a> : src(p.source)}</>)}</figcaption>
+</figure>
+<script>
+  document.querySelectorAll<HTMLElement>('.gal').forEach((g) => {
+    const t = g.querySelector<HTMLElement>('.gal-track')!; const c = g.querySelector('.gal-count'); const n = +g.dataset.n!;
+    const at = () => Math.round(t.scrollLeft / t.clientWidth);
+    t.addEventListener('scroll', () => { if (c) c.textContent = `${at() + 1} / ${n}`; }, { passive: true });
+    g.querySelector('.gal-prev')?.addEventListener('click', () => t.scrollTo({ left: (at() - 1) * t.clientWidth, behavior: 'smooth' }));
+    g.querySelector('.gal-next')?.addEventListener('click', () => t.scrollTo({ left: ((at() + 1) % n) * t.clientWidth, behavior: 'smooth' }));
+  });
+</script>
