@@ -25,12 +25,35 @@ ROOT = (lambda p: p if (p / "cloud").is_dir() or not pathlib.Path("/home/user/fo
 LOG = ROOT / "Соцсети" / "Опубликовано.json"
 
 
+USAGE = {}   # последний x-app-usage от Meta (% часового лимита приложения)
+LIMIT_CODES = ("(#4)", "(#17)", "(#32)", "(#613)", '"code":4,', '"code":17,', '"code":32,', '"code":613,')
+
+
+class MetaLimit(SystemExit):
+    """15.12: Meta (#4) Application request limit — дальше в этот запуск к Meta не ходим, контейнеры не плодим."""
+
+
 def req(url, data=None, headers=None, method=None):
     r = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
     try:
-        return json.load(urllib.request.urlopen(r, timeout=300))
+        resp = urllib.request.urlopen(r, timeout=300)
+        if resp.headers.get("x-app-usage"):
+            USAGE.update(json.loads(resp.headers["x-app-usage"]))
+        return json.load(resp)
     except urllib.error.HTTPError as e:
-        raise SystemExit(f"Ошибка Meta: {e.read().decode()[:500]}")
+        body = e.read().decode()[:500]
+        if any(c in body.replace(" ", "") or c in body for c in LIMIT_CODES) or "request limit" in body.lower():
+            raise MetaLimit(f"ЛИМИТ META: {body[:200]} — пропускаю Instagram до следующего запуска, заявку не трогать")
+        raise SystemExit(f"Ошибка Meta: {body}")
+
+
+def guard():
+    """15.12: перед выкладкой — один дешёвый запрос, смотрим расход часового лимита приложения (x-app-usage).
+    >= 75% — не начинаем: загрузка ролика с ожиданием съедает 20–40 запросов, а на остальное (радар, комментарии) не хватит."""
+    get("me", {"fields": "id"})
+    used = max(USAGE.get("call_count", 0), USAGE.get("total_time", 0), USAGE.get("total_cputime", 0))
+    if used >= 75:
+        raise MetaLimit(f"ЛИМИТ META: часовой лимит приложения израсходован на {used}% — пропускаю Instagram до следующего запуска")
 
 
 def post(path, fields, token=TOKEN):
@@ -57,13 +80,16 @@ def page_token():
 
 
 def ig_wait(cid):
-    for _ in range(90):
+    # 15.12: раньше опрос каждые 5 с до 90 раз (до 180 запросов на попытку с запасным путём) — это и съедало лимит Meta (#4).
+    # Теперь: 20 с первая пауза, потом каждые 20 с, максимум 30 опросов (10 мин).
+    time.sleep(20)
+    for _ in range(30):
         s = get(cid, {"fields": "status_code,status"})
         if s.get("status_code") == "FINISHED":
             return
         if s.get("status_code") in ("ERROR", "EXPIRED"):
             raise SystemExit(f"Instagram не принял файл: {s.get('status')}")
-        time.sleep(5)
+        time.sleep(20)
     raise SystemExit("Instagram слишком долго обрабатывает файл")
 
 
@@ -101,6 +127,15 @@ def media_url(video):
     return f"https://raw.githubusercontent.com/islamgalievaza/formada-site/media/{name}"
 
 
+def duration(video):
+    import subprocess
+    try:
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                                    capture_output=True, text=True).stdout.strip() or 0)
+    except Exception:
+        return 0
+
+
 def collab_args(argv):
     """--collab a,b,c → ["a","b","c"]: без @, только допустимые имена Instagram, не больше 3 (лимит API)."""
     if "--collab" not in argv:
@@ -128,6 +163,12 @@ def ig_reel(video, caption, cover=None, collab=None):
         f["collaborators"] = json.dumps(collab)
     if cover:  # Instagram берёт обложку только по ссылке: грузим её скрытым фото на страницу и отдаём ссылку
         f["cover_url"] = fb_photo(cover, "", published=False)[1]
+    guard()
+    if duration(video) > 40:
+        # 15.12: ролики с 12.12 — 1,5–3 мин; прямая загрузка на таких всегда падает (ProcessingFailedError, см. 08.12)
+        # и тратила лишний контейнер + опросы. Длинные сразу по ссылке.
+        f.pop("upload_type"); f["video_url"] = media_url(video)
+        return ig_finish(post(f"{IG}/media", f)["id"])
     c = post(f"{IG}/media", f)
     data = video.read_bytes()
     try:
@@ -138,6 +179,8 @@ def ig_reel(video, caption, cover=None, collab=None):
         print("instagram: загрузка ответила ProcessingFailedError — проверяю статус контейнера")
     try:
         return ig_finish(c["id"])
+    except MetaLimit:
+        raise
     except SystemExit as e:
         # 08.12: прямая загрузка обрабатывает видео синхронно и рвётся через ~30 с — ролики длиннее ~45 с не проходили.
         # По ссылке Instagram качает и обрабатывает сам, без этого лимита (проверено: оба ролика про Синдарова вышли).
