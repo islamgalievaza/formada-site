@@ -14,7 +14,7 @@ date: 2026-12-15
 sources:
   - title: "UPL.UZ, Oʻzbekiston futbol assotsiatsiyasi matbuot xizmatiga asoslanib"
     url: https://upl.uz/sport/69074-news.html
-draft: true
+draft: false
 ---
 
 Oʻzbekistonning 17 yoshgacha boʻlgan futbolchilar yoshlar terma jamoasi murabbiyi Sergey Chigodayev Osiyo futbol konfederatsiyasi (AFC) mukofotini oldi. Bu haqda UPL.UZ Oʻzbekiston futbol assotsiatsiyasi matbuot xizmatiga tayanib xabar berdi.
