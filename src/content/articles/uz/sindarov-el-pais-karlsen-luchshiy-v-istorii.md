@@ -25,6 +25,6 @@ Sindarov hozircha oʻzini dunyodagi eng kuchli shaxmatchi deb hisoblamasligini a
 
 U murabbiyi Roman Vidonyakning usullari, hind grossmeysteri Gukeshdan olgan saboqlari, martaba yoʻlidagi fidokorlik, maktab doʻstlari va shaxmatdan tashqari qiziqishlari haqida ham gapirdi.
 
-## Bu nimani anglatadi
+## Keyin nima boʻladi
 
-Bu tahririyat fikri. Yangi jahon chempioni uchun bunday yondashuv oqilona: har turnirda har qanday narxda gʻalaba qilish istagi charchoqqa olib kelishi mumkin. Matchdan keyingi birinchi turnirlarda bu qanday ishlashini kuzatamiz.
+Bu tahririyat fikri. Yangi jahon chempioni uchun bunday yondashuv oqilona: har turnirda har qanday narxda gʻalaba qilish istagi charchoqqa olib kelishi mumkin. Matchdan keyingi birinchi turnirlarda bu qanday ishlashini kuzatamiz: Sindarov allaqachon [Tata Steel Masters 2027dan voz kechdi](/uz/zhurnal/sindarov-snyalsya-s-tata-steel-masters-2027/). Gukesh Sindarov haqida nima degani — [alohida maqolada](/uz/zhurnal/gukesh-o-sindarove-ne-nosi-koronu/).
