@@ -96,7 +96,13 @@ def ig_wait(cid):
 def ig_finish(cid):
     ig_wait(cid)
     mid = post(f"{IG}/media_publish", {"creation_id": cid})["id"]
-    return get(mid, {"fields": "permalink"}).get("permalink")
+    # 15.12: ролик вышел, а запрос ссылки упал на лимите — запуск считал «не вышло» и выложил дубль (surxon-98).
+    # Теперь после media_publish ролик считается вышедшим при любой ошибке; id медиа печатаем для comments.py first.
+    print(f"ig_media_id: {mid}")
+    try:
+        return get(mid, {"fields": "permalink"}).get("permalink") or f"ig_media_id:{mid}"
+    except SystemExit:
+        return f"ig_media_id:{mid}"
 
 
 def media_url(video):
