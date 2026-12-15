@@ -399,6 +399,13 @@
   "instagram": "https://www.instagram.com/ozonefc.uz",
   "prices": [
    {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true
+   },
+   {
     "kind": "month",
     "amount": 900000,
     "source": "https://www.instagram.com/ozonefc.uz",
@@ -529,17 +536,6 @@
      "ru": "VIP, без ограничений по времени",
      "uz": "VIP, vaqt cheklovisiz"
     }
-   },
-   {
-    "kind": "single",
-    "amount": 250000,
-    "source": "https://maps.yango.com/org/ozonefc/188510641676/",
-    "checked": "2026-12-14",
-    "note": {
-     "ru": "по Yango",
-     "uz": "Yango maʼlumoti"
-    },
-    "from": true
    }
   ],
   "source": {
@@ -1027,6 +1023,13 @@
   "instagram": "https://www.instagram.com/ozonefc.uz",
   "prices": [
    {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true
+   },
+   {
     "kind": "month",
     "amount": 900000,
     "source": "https://www.instagram.com/ozonefc.uz",
@@ -1157,17 +1160,6 @@
      "ru": "VIP, без ограничений по времени",
      "uz": "VIP, vaqt cheklovisiz"
     }
-   },
-   {
-    "kind": "single",
-    "amount": 300000,
-    "source": "https://maps.yango.com/org/ozonefc/220034402534/",
-    "checked": "2026-12-14",
-    "note": {
-     "ru": "по Yango",
-     "uz": "Yango maʼlumoti"
-    },
-    "from": true
    }
   ],
   "source": {

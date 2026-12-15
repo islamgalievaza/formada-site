@@ -1,6 +1,6 @@
 """Цены Ozone из директа @formada.uz 15.12.2026 (прайс-картинка клуба, расшифровка — Соцсети/Директ залам/ответы — Ozone 15.12.md).
 Клуб не уточнил, одинаков ли прайс во всех филиалах: ставим на Нукус и Дархан (о них спрашивали), Паркент не трогаем.
-Разовое клуб не назвал — оставляем прежнее из Yango (без byClub)."""
+Разовое — 300 000 (ответ клуба 15.12 ~18:20)."""
 import json
 P = "src/data/gyms.json"
 IG = "https://www.instagram.com/ozonefc.uz"
@@ -18,8 +18,8 @@ NOTE = L("Цены указаны с НДС. Групповые занятия �
 gs = json.load(open(P)); done = []
 for g in gs:
     if g["slug"] in ("ozone-nukus", "ozone-darhan"):
-        old_single = [x for x in g.get("prices", []) if x["kind"] == "single"]
-        g["prices"] = [p(k, t, a) for k, m in PR.items() for t, a in m.items()] + old_single
+        single = {"kind": "single", "amount": 300000, "source": IG, "checked": D, "byClub": True}  # клуб, 15.12 ~18:20
+        g["prices"] = [single] + [p(k, t, a) for k, m in PR.items() for t, a in m.items()]
         g["priceNote"] = NOTE
         g["instagram"] = IG
         done.append(g["slug"])
