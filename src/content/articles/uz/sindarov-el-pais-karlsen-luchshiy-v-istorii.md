@@ -16,7 +16,7 @@ sources:
     url: https://t.me/gazetauz/66393
   - title: "Gazeta.uz: Sindarov Karlsen haqida"
     url: https://www.gazeta.uz/ru/2026/12/15/sindarov-carlsen/
-draft: true
+draft: false
 ---
 
 Shaxmat boʻyicha jahon chempioni Javohir Sindarov Ispaniyaning El País gazetasiga katta intervyu berdi. Gazeta.uz xabariga koʻra, intervyuning asl nusxasini biz ochmadik.
@@ -27,4 +27,4 @@ U murabbiyi Roman Vidonyakning usullari, hind grossmeysteri Gukeshdan olgan sabo
 
 ## Keyin nima boʻladi
 
-Bu tahririyat fikri. Yangi jahon chempioni uchun bunday yondashuv oqilona: har turnirda har qanday narxda gʻalaba qilish istagi charchoqqa olib kelishi mumkin. Matchdan keyingi birinchi turnirlarda bu qanday ishlashini kuzatamiz: Sindarov allaqachon [Tata Steel Masters 2027dan voz kechdi](/uz/zhurnal/sindarov-snyalsya-s-tata-steel-masters-2027/). Gukesh Sindarov haqida nima degani — [alohida maqolada](/uz/zhurnal/gukesh-o-sindarove-ne-nosi-koronu/).
+Bu tahririyat fikri. Yangi jahon chempioni uchun bunday yondashuv oqilona: har turnirda har qanday narxda gʻalaba qilish istagi charchoqqa olib kelishi mumkin. Matchdan keyingi birinchi turnirlarda bu qanday ishlashini kuzatamiz: Sindarov allaqachon Tata Steel Masters 2027dan voz kechdi. Gukesh Sindarov haqida nima degani — [alohida maqolada](/uz/zhurnal/gukesh-o-sindarove-ne-nosi-koronu/).
