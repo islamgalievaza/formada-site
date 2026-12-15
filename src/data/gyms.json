@@ -1127,7 +1127,7 @@
    "shower"
   ],
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
@@ -2154,7 +2154,7 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
@@ -2243,7 +2243,7 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
@@ -2376,7 +2376,7 @@
    "water"
   ],
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
@@ -9821,7 +9821,7 @@
    "music"
   ],
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   },
   "duplicateOf": "top-gym-yunusobod"
@@ -15303,7 +15303,7 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   }
  },
@@ -15545,7 +15545,7 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "Цены клуб указал без НДС. Годовые абонементы можно оплатить в рассрочку.",
+   "ru": "Цены указаны без НДС. Годовые абонементы можно оплатить в рассрочку.",
    "uz": "Narxlar QQSsiz. Yillik abonementni boʻlib toʻlash mumkin."
   }
  },
@@ -25273,7 +25273,7 @@
    }
   ],
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   },
   "source": {
@@ -25358,7 +25358,7 @@
    }
   ],
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   },
   "source": {
@@ -25437,7 +25437,7 @@
    }
   ],
   "priceNote": {
-   "ru": "Цены клуб указал без НДС.",
+   "ru": "Цены указаны без НДС.",
    "uz": "Narxlar QQSsiz koʻrsatilgan."
   },
   "source": {
