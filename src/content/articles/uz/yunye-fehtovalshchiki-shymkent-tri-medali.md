@@ -28,4 +28,4 @@ Turnir sanalari, qatnashgan davlatlar soni va final hisoblari OʻzA xabarida ko�
 
 ## Biz nima deb oʻylaymiz
 
-Uch medalning ikkitasi va yagona oltinni qizlar oldi, buning ustiga jamoaviy bellashuvda. Bu bitta yulduz emas, maktabning chuqurligini koʻrsatadi. Bizningcha, yosh qilichbozlarimiz uchun bunday safar mavsum oldidan yaxshi belgi. Katta yutuqlar bilan solishtirish hali erta, chunki raqiblar tarkibi nomaʼlum. Protokollar chiqsa, tafsilotlarni qoʻshamiz.
+Uch medalning ikkitasi va yagona oltinni qizlar oldi, buning ustiga jamoaviy bellashuvda. Bu bitta yulduz emas, maktabning chuqurligini koʻrsatadi. Bizningcha, yosh qilichbozlarimiz uchun bunday safar mavsum oldidan yaxshi belgi. Solishtirish uchun: yosh shaxmatchilar yaqinda Qohiradan [15 ta medal](/uz/zhurnal/yunye-shahmatisty-kair-15-medaley/) olib keldi. Katta yutuqlar bilan solishtirish hali erta, chunki raqiblar tarkibi nomaʼlum. Protokollar chiqsa, tafsilotlarni qoʻshamiz.
