@@ -2845,19 +2845,40 @@
   },
   "hours": [
    {
-    "code": "Mo-Su",
+    "code": "Mo-Fr",
     "days": {
-     "ru": "Пн–Вс",
-     "uz": "Du–Ya"
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
     },
     "open": "07:00",
     "close": "23:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс и праздники",
+     "uz": "Sha–Ya va bayramlar"
+    },
+    "open": "09:00",
+    "close": "22:00"
    }
   ],
   "phone": "+998 55 514 77 88",
   "bookingUrl": null,
   "instagram": "https://instagram.com/chekhovsportclubs_samarqand",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://instagram.com/chekhovsportclubs_samarqand",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "помесячная оплата; первый взнос 800 000",
+     "uz": "oylik toʻlov; birinchi toʻlov 800 000"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/chekhov/227139360632/",
    "checked": "2026-12-14"
@@ -2867,6 +2888,10 @@
    "lat": 39.650418,
    "lon": 66.94921,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Разовых посещений нет. Есть абонементы на 3, 6 и 12 месяцев, цена зависит от времени посещения — уточняйте в клубе.",
+   "uz": "Bir martalik tashrif yoʻq. 3, 6 va 12 oylik abonementlar bor, narx tashrif vaqtiga bogʻliq — klubdan soʻrang."
   }
  },
  {
