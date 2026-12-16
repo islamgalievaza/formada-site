@@ -14,7 +14,7 @@ date: 2026-12-16
 sources:
   - title: "Podrobno.uz: Юные дзюдоистки Узбекистана завоевали шесть медалей в Бишкеке"
     url: https://podrobno.uz/cat/sport/yunye-dzyudoistki-uzbekistana-zavoevali-shest-medaley-v-bishkeke/
-draft: true
+draft: false
 ---
 
 Юные дзюдоистки Узбекистана завоевали шесть медалей на международном турнире в Бишкеке: две золотые и четыре бронзовые. Об этом сообщает Podrobno.uz.

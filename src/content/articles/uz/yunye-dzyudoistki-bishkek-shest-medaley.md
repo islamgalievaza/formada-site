@@ -14,7 +14,7 @@ date: 2026-12-16
 sources:
   - title: "Podrobno.uz: Yunye dzyudoistki Uzbekistana zavoevali shest medaley v Bishkeke"
     url: https://podrobno.uz/cat/sport/yunye-dzyudoistki-uzbekistana-zavoevali-shest-medaley-v-bishkeke/
-draft: true
+draft: false
 ---
 
 Yosh dzyudochi qizlarimiz Bishkekdagi xalqaro turnirda oltita medal oldi: ikkita oltin va toʻrtta bronza. Bu haqda Podrobno.uz xabar berdi.

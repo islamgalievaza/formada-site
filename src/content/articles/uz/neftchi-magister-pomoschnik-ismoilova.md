@@ -14,7 +14,7 @@ date: 2026-12-16
 sources:
   - title: "«Neftchi» PFK (Instagram): Martin Magister shtabda"
     url: https://www.instagram.com/p/DhAKjAMAvmT/
-draft: true
+draft: false
 ---
 
 Fargʻonaning «Neftchi» futbol klubi 2027-yilgi mavsum oldidan murabbiylar shtabini kuchaytirdi. Klub Instagramda Martin Magister bilan rasmiy shartnoma imzolangani haqida xabar berdi. U bosh murabbiy Islombek Ismoilovga yordam beradi.
