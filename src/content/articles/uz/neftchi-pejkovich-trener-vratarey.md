@@ -25,4 +25,4 @@ Shartnoma muddati va summasini «Neftchi» aytmadi. Biz klub postini qayta aytib
 
 ## Bu nimani anglatadi
 
-«Neftchi» yangi mavsumga chempion sifatida kirmoqda va Ismoilov atrofiga terma jamoani ichkaridan bilgan mutaxassislarni yigʻmoqda. Darvozabonlar murabbiyi kamdan-kam sarlavhaga chiqadi, ammo oʻyinga taʼsiri bor. Bu kuchayish maydonda qanchalik sezilishini mavsumda koʻramiz.
+«Neftchi» yangi mavsumga chempion sifatida kirmoqda va Ismoilov atrofiga terma jamoani ichkaridan bilgan mutaxassislarni yigʻmoqda. Darvozabonlar murabbiyi kamdan-kam gap boʻladi, lekin oʻyinga taʼsiri katta. Bu kuchayish maydonda qanchalik seziladi — mavsumda koʻramiz.
