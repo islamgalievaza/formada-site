@@ -3052,8 +3052,8 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "Разовых посещений нет. Есть абонементы на 3, 6 и 12 месяцев, цена зависит от времени посещения — уточняйте в клубе.",
-   "uz": "Bir martalik tashrif yoʻq. 3, 6 va 12 oylik abonementlar bor, narx tashrif vaqtiga bogʻliq — klubdan soʻrang."
+   "ru": "Разовых посещений нет. Есть абонементы на 3, 6 и 12 месяцев; клуб часто проводит акции, поэтому актуальные цены лучше уточнить по телефону.",
+   "uz": "Bir martalik tashrif yoʻq. 3, 6 va 12 oylik abonementlar bor; klubda aksiyalar tez-tez boʻladi, shuning uchun amaldagi narxlarni telefon orqali aniqlang."
   }
  },
  {
@@ -3186,10 +3186,10 @@
   },
   "hours": [
    {
-    "code": "Mo-Su",
+    "code": "Mo-Sa",
     "days": {
-     "ru": "Пн–Вс",
-     "uz": "Du–Ya"
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
     },
     "open": "08:00",
     "close": "21:00"
@@ -3198,7 +3198,103 @@
   "phone": "+998 97 908 10 01",
   "bookingUrl": null,
   "instagram": "https://instagram.com/elitefitness.uz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 60000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "стандарт: через день, одно направление + зал",
+     "uz": "standart: kun ora, bitta yoʻnalish + zal"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "VIP: каждый день, все направления + зал",
+     "uz": "VIP: har kuni, barcha yoʻnalishlar + zal"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "стандарт: через день, одно направление + зал",
+     "uz": "standart: kun ora, bitta yoʻnalish + zal"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "VIP: каждый день, все направления + зал",
+     "uz": "VIP: har kuni, barcha yoʻnalishlar + zal"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2200000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "стандарт: через день, одно направление + зал",
+     "uz": "standart: kun ora, bitta yoʻnalish + zal"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "VIP: каждый день, все направления + зал",
+     "uz": "VIP: har kuni, barcha yoʻnalishlar + zal"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "стандарт: через день, одно направление + зал",
+     "uz": "standart: kun ora, bitta yoʻnalish + zal"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 6000000,
+    "source": "https://instagram.com/elitefitness.uz",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "VIP: каждый день, все направления + зал",
+     "uz": "VIP: har kuni, barcha yoʻnalishlar + zal"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/elite/70301257943/",
    "checked": "2026-12-14"
@@ -3209,7 +3305,11 @@
    "lon": 66.936266,
    "exact": true
   },
-  "women": true
+  "women": true,
+  "priceNote": {
+   "ru": "Воскресенье — выходной. Купленные абонементы возврату не подлежат.",
+   "uz": "Yakshanba — dam olish kuni. Sotib olingan abonementlar qaytarilmaydi."
+  }
  },
  {
   "slug": "oxygen-samarkand",
@@ -3288,7 +3388,59 @@
   "phone": "+998 95 500 32 22",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/bakayevsportclubs",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "дневной",
+     "uz": "kunlik"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 75000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "3 тренировки в течение месяца",
+     "uz": "oy davomida 3 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "через день: 12 тренировок за 2 месяца",
+     "uz": "kun ora: 2 oyda 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, каждый день",
+     "uz": "VIP, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/olympia/43508803984/",
    "checked": "2026-12-14"
@@ -3309,7 +3461,11 @@
    "shower",
    "water",
    "wifi"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены одинаковые во всех залах Bakayev в Самарканде.",
+   "uz": "Narxlar Samarqanddagi barcha Bakayev zallarida bir xil."
+  }
  },
  {
   "slug": "life-fitness-samarkand",
@@ -8856,11 +9012,73 @@
    "ru": "Самарканд, махаллинский сход граждан Хофиз Шерозий",
    "uz": "Samarqand, Xofiz Sheroziy MFY"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 97 914 11 92",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/bakayevsportclubs",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "дневной",
+     "uz": "kunlik"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 75000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "3 тренировки в течение месяца",
+     "uz": "oy davomida 3 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "через день: 12 тренировок за 2 месяца",
+     "uz": "kun ora: 2 oyda 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, каждый день",
+     "uz": "VIP, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/153-bakayev-sport-сарттепо",
    "checked": "2026-12-14"
@@ -8870,7 +9088,12 @@
    "lat": 39.633181,
    "lon": 66.917684,
    "exact": true
-  }
+  },
+  "priceNote": {
+   "ru": "Цены одинаковые во всех залах Bakayev в Самарканде.",
+   "uz": "Narxlar Samarqanddagi barcha Bakayev zallarida bir xil."
+  },
+  "h24": true
  },
  {
   "slug": "panda-gym",
@@ -9594,11 +9817,73 @@
    "ru": "Самарканд, улица Рудаки, 82А",
    "uz": "Samarqand, Rudaki koʻchasi, 82A"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 97 914 11 92",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/fitnessclubolympia/",
-  "prices": [],
+  "instagram": "https://www.instagram.com/bakayevsportclubs",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "дневной",
+     "uz": "kunlik"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 75000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "3 тренировки в течение месяца",
+     "uz": "oy davomida 3 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "через день: 12 тренировок за 2 месяца",
+     "uz": "kun ora: 2 oyda 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, каждый день",
+     "uz": "VIP, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/bakayevsportclubs",
+    "checked": "2026-12-16",
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/2025-bakayev-sport-рудаки",
    "checked": "2026-12-14"
@@ -9618,7 +9903,11 @@
    "hairdryer",
    "water",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены одинаковые во всех залах Bakayev в Самарканде.",
+   "uz": "Narxlar Samarqanddagi barcha Bakayev zallarida bir xil."
+  }
  },
  {
   "slug": "golds-gym",
