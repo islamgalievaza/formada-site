@@ -1194,19 +1194,177 @@
   },
   "hours": [
    {
-    "code": "Mo-Su",
+    "code": "Mo-Fr",
     "days": {
-     "ru": "Пн–Вс",
-     "uz": "Du–Ya"
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
     },
     "open": "06:00",
-    "close": "24:00"
+    "close": "23:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sha"
+    },
+    "open": "06:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "07:00",
+    "close": "22:00"
    }
   ],
   "phone": "+998 91 164 04 43",
   "bookingUrl": "https://quick.ozone.uz/",
   "instagram": "https://www.instagram.com/ozonefc.uz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Siesta, 12:00–17:00",
+     "uz": "Siesta, 12:00–17:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Sunrise, 06:00–12:00",
+     "uz": "Sunrise, 06:00–12:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Half-day, 06:00–17:00",
+     "uz": "Half-day, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Full-day, без ограничений по времени",
+     "uz": "Full-day, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, без ограничений по времени",
+     "uz": "VIP, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 4090000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Full-day, без ограничений по времени",
+     "uz": "Full-day, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 7190000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Full-day, без ограничений по времени",
+     "uz": "Full-day, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 7590000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Siesta, 12:00–17:00",
+     "uz": "Siesta, 12:00–17:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 9290000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Sunrise, 06:00–12:00",
+     "uz": "Sunrise, 06:00–12:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 10890000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Half-day, 06:00–17:00",
+     "uz": "Half-day, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 12590000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "Full-day, без ограничений по времени",
+     "uz": "Full-day, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 16790000,
+    "source": "https://www.instagram.com/ozonefc.uz",
+    "checked": "2026-12-15",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, без ограничений по времени",
+     "uz": "VIP, vaqt cheklovisiz"
+    }
+   }
+  ],
   "source": {
    "url": "https://ozonefc-newport.uz/",
    "checked": "2026-12-03"
@@ -1216,6 +1374,10 @@
    "lat": 41.312844,
    "lon": 69.330096,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены указаны с НДС. Групповые занятия входят во все тарифы, кроме Siesta. Цены на 3, 6 и 12 месяцев есть для всех тарифов — уточняйте в клубе.",
+   "uz": "Narxlar QQS bilan. Guruh mashgʻulotlari Siestadan tashqari barcha tariflarda bor. 3, 6 va 12 oylik narxlarni klubdan soʻrang."
   }
  },
  {
