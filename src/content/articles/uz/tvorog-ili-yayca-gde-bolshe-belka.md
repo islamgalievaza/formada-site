@@ -2,7 +2,7 @@
 lang: uz
 slug: tvorog-ili-yayca-gde-bolshe-belka
 title: "Tvorog yoki tuxum: porsiyada va 100 kkalda qaysi birida oqsil koʻp"
-seo_title: "Tvorog yoki tuxum: qaysi birida oqsil koʻp, porsiya va 100 kkal jadvali"
+seo_title: "Tvorog yoki tuxum: qaysi birida oqsil koʻp — porsiya jadvali"
 description: "Tvorog 0%, 5%, 9% va tovuq tuxumini solishtiramiz: 100 g, porsiya va 100 kkalga oqsil. Oqsil narxini oʻz chekingiz boʻyicha hisoblash formulasi."
 kicker: "17 g va 12,6 g"
 summary:
