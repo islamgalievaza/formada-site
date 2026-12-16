@@ -1,28 +1,30 @@
 ---
 lang: uz
 slug: sindarov-snyalsya-s-tata-steel-masters-2027
-title: "Sindarov Tata Steel Masters 2027 turnirida qatnashmaydi, oʻrniga Erigaysi oʻynaydi"
+title: "Sindarov Tata Steel Masters 2027da oʻynamaydi, oʻrniga Erigaysi keladi"
 seo_title: "Sindarov Tata Steel Masters 2027da oʻynamaydi: oʻrniga kim keladi"
-description: "Yangi jahon chempioni Javohir Sindarov Tata Steel Masters 2027dan voz kechdi. Uning oʻrnini hindistonlik Arjun Erigaysi egallaydi, deb xabar bermoqda Sportstar."
+description: "Jahon chempioni Javohir Sindarov Tata Steel Chess 2027 turnirida qatnashmaydi. Uning oʻrnini Arjun Erigaysi egallaydi, deb xabar berdi tashkilotchilar."
 kicker: "Shaxmat"
 summary:
-  - "Jahon chempioni Javohir Sindarov Tata Steel Masters 2027dan voz kechdi"
-  - "Uning oʻrniga hindistonlik Arjun Erigaysi taklif qilindi"
-  - "Voz kechish sababi bizga maʼlum boʻlgan sarlavhada koʻrsatilmagan"
+  - "Jahon chempioni Javohir Sindarov Tata Steel Chess 2027ni oʻtkazib yuboradi"
+  - "Uning oʻrniga Masters turnirida Uesli So va Arjun Erigaysi oʻynaydi"
+  - "Sindarov Gukesh bilan matchdan keyin qisqa tanaffus rejalashtirgan"
 rubric: news
-date: 2026-12-15
+date: 2026-12-16
 sources:
-  - title: "Sportstar: New World Champion Sindarov withdraws from Tata Steel Masters 2027, Arjun Erigaisi gets entry"
-    url: https://sportstar.thehindu.com/
+  - title: "Daryo: Жавохир Синдаров решил не участвовать в турнире Tata Steel Chess"
+    url: https://daryo.uz/ru/2026/12/16/javoxir-sindarov-reshil-ne-uchastvovat-v-turnire-tata-steel-chess/
 draft: true
 ---
 
-Yangi jahon chempioni Javohir Sindarov Tata Steel Masters 2027 turnirida qatnashmaydi. Buni hindistonlik Sportstar nashri xabar qilmoqda: ularning maʼlumotiga koʻra, oʻzbekistonlik shaxmatchining oʻrnini Arjun Erigaysi egallaydi.
+Klassik shaxmat boʻyicha yangi jahon chempioni Javohir Sindarov Tata Steel Chess 2027 superturnirini oʻtkazib yuboradi. Daryo yozishicha, bu haqda musobaqaning rasmiy sayti xabar bergan.
 
-Biz faqat maqolaning sarlavhasini koʻrdik, matnini ochib boʻlmadi. Shu sababli voz kechish sababini, turnirning aniq sanalarini va almashtirish shartlarini yozmaymiz: manbada ular bizga mavjud emas. Tashkilotchilar yoki Sindarovning oʻzidan tafsilotlar kelsa, yangilikni toʻldiramiz.
+Sindarovdan tashqari fransuz Alireza Firuja ham turnirga bormaydi. Tashkilotchilar oʻrinbosarlarni eʼlon qildi: asosiy Masters turnirida amerikalik Uesli So va hindistonlik Arjun Erigaysi oʻynaydi. 14-ishtirokchi sifatida eronlik Parham Maqsudlu roʻyxatga kiritildi.
 
-Maʼlumot uchun: Tata Steel Masters — yilning eng yirik superturnirlaridan biri, u yanvar oyida Niderlandiyada oʻtadi. 2026-yilda unda Sindarov ham, Abdusattorov ham oʻynagan, gʻolib esa Abdusattorov boʻldi.
+Turnir direktori Yerun van den Berg Sindarov va Firuja yoʻqligidan afsuslanishini bildirdi, ammo taklif etilgan shaxmatchilarning yuqori darajasini alohida taʼkidladi.
 
-## Bu nimani anglatadi
+Oʻtgan hafta Jenevada [jahon tojiga oʻtgan matchda](/uz/zhurnal/sindarov-gukesh-match/) Sindarov Gukeshni muddatidan oldin 7,5:5,5 hisobida yutdi. Gʻalabadan keyin u qisqa tanaffus qilib, dam olishni rejalashtirayotganini aytgan. Daryo xabarida turnirdan voz kechish sababi dam olish bilan toʻgʻridan-toʻgʻri bogʻlanmagan.
 
-Bu tahririyat fikri. Gukesh bilan matchdan keyin uyiga qaytgan jahon chempioni uchun yanvar turnirdan voz kechish, ehtimol, dam olish va jadval masalasidir, lekin bu bizning taxminimiz, fakt emas. Sindarov yoki uning jamoasidan tasdiq hozircha yoʻq, shuning uchun bu yangilikni yakuniy qaror emas, bitta nashrning xabari deb hisoblash kerak.
+## Bizning xulosa
+
+Bu tahririyat fikri. Jahon tojini yutgan odam uchun yanvar turnirini oʻtkazib yuborish tabiiy koʻrinadi: bunday yuklamadan keyin tanaffus kerak. Sababni Sindarovning oʻzi hali aytmagan, bu faqat bizning taxminimiz. Endi u [shu gʻalabadan](/uz/zhurnal/sindarov-chempion-mira-2026/) keyin keyin qayerda birinchi marta oʻynashini kuzatamiz.
