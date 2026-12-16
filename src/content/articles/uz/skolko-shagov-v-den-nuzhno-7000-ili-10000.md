@@ -26,7 +26,7 @@ sources:
     url: https://doi.org/10.1016/S2468-2667(25)00164-1
   - title: "Association of Step Volume and Intensity With All-Cause Mortality in Older Women, JAMA Internal Medicine, 2019"
     url: https://doi.org/10.1001/jamainternmed.2019.0899
-draft: true
+draft: false
 ---
 
 Tibbiyotda «10 000 qadam» degan norma yoʻq. 2025-yilda Lancet Public Healthda chop etilgan eng yangi yirik tadqiqotlar sharhi boshqacha koʻrsatadi: kuniga 2 000 qadamga nisbatan 7 000 qadam oʻlim xavfi 47% past bilan bogʻliq. Yurak-qon tomir kasalliklari xavfi 25%, demensiya 38%, yiqilish 28% past (yiqilish boʻyicha maʼlumot kam, ishonchlilik past).

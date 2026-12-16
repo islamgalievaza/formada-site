@@ -26,7 +26,7 @@ sources:
     url: https://doi.org/10.1016/S2468-2667(25)00164-1
   - title: "Association of Step Volume and Intensity With All-Cause Mortality in Older Women, JAMA Internal Medicine, 2019"
     url: https://doi.org/10.1001/jamainternmed.2019.0899
-draft: true
+draft: false
 ---
 
 Нормы «10 000 шагов» в медицине нет. Крупнейший свежий обзор исследований, опубликованный в Lancet Public Health в 2025 году, показывает другое. По сравнению с 2 000 шагов в день 7 000 шагов связаны с риском смерти на 47% ниже. Для сердечно-сосудистых болезней риск ниже на 25%, для деменции на 38%, для падений на 28% (по падениям данных мало, надёжность низкая).

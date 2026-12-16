@@ -14,7 +14,7 @@ date: 2026-12-16
 sources:
   - title: "Daryo: Жавохир Синдаров решил не участвовать в турнире Tata Steel Chess"
     url: https://daryo.uz/ru/2026/12/16/javoxir-sindarov-reshil-ne-uchastvovat-v-turnire-tata-steel-chess/
-draft: true
+draft: false
 ---
 
 Klassik shaxmat boʻyicha yangi jahon chempioni Javohir Sindarov Tata Steel Chess 2027 superturnirini oʻtkazib yuboradi. Daryo yozishicha, bu haqda musobaqaning rasmiy sayti xabar bergan.
@@ -23,7 +23,7 @@ Sindarovdan tashqari fransuz Alireza Firuja ham turnirga bormaydi. Tashkilotchil
 
 Turnir direktori Yerun van den Berg Sindarov va Firuja yoʻqligidan afsuslanishini bildirdi, ammo taklif etilgan shaxmatchilarning yuqori darajasini alohida taʼkidladi.
 
-Oʻtgan hafta Jenevada [jahon tojiga oʻtgan matchda](/uz/zhurnal/sindarov-gukesh-match/) Sindarov Gukeshni muddatidan oldin 7,5:5,5 hisobida yutdi. Gʻalabadan keyin u qisqa tanaffus qilib, dam olishni rejalashtirayotganini aytgan. Daryo xabarida turnirdan voz kechish sababi dam olish bilan toʻgʻridan-toʻgʻri bogʻlanmagan.
+Oʻtgan hafta Jenevada [jahon tojiga oʻtgan matchda](/ru/zhurnal/sindarov-gukesh-match/) Sindarov Gukeshni muddatidan oldin 7,5:5,5 hisobida yutdi. Gʻalabadan keyin u qisqa tanaffus qilib, dam olishni rejalashtirayotganini aytgan. Daryo xabarida turnirdan voz kechish sababi dam olish bilan toʻgʻridan-toʻgʻri bogʻlanmagan.
 
 ## Bizning xulosa
 

@@ -26,7 +26,7 @@ sources:
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients
   - title: "Formada maʼlumotlari: mahsulotlar jadvali (tvorog 0%, 5%, 9% odatiy qiymat va yorliq boʻyicha)"
     url: https://formada.uz/uz/kalkulyator/belok/
-draft: true
+draft: false
 ---
 
 Oqsilni 100 g mahsulotga hisoblasak, tvorog 5% oldinda: taxminan 17 g, tovuq tuxumida 12,6 g. 100 kkalga hisoblasak, tvorog 0% tuxumdan 2,6 baravar oldinda. Quyida mahsulotlar jadvali boʻyicha oʻzimiz hisobladik.

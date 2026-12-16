@@ -14,7 +14,7 @@ date: 2026-12-16
 sources:
   - title: "Daryo: Жавохир Синдаров решил не участвовать в турнире Tata Steel Chess"
     url: https://daryo.uz/ru/2026/12/16/javoxir-sindarov-reshil-ne-uchastvovat-v-turnire-tata-steel-chess/
-draft: true
+draft: false
 ---
 
 Новый чемпион мира по классическим шахматам Жавохир Синдаров пропустит супертурнир Tata Steel Chess 2027. Об этом, как пишет Daryo, сообщил официальный сайт соревнований.
