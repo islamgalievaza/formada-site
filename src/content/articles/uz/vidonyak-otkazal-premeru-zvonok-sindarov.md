@@ -2,7 +2,7 @@
 lang: uz
 slug: vidonyak-otkazal-premeru-zvonok-sindarov
 title: "Vidonyak 12-partiya oldidan Bosh vazirning Sindarovga qoʻngʻiroq qilishiga ruxsat bermadi"
-seo_title: "Vidonyak: Bosh vazirga Sindarovga qoʻngʻiroq qilishga ruxsat bermadi"
+seo_title: "Vidonyak Bosh vazirning Sindarovga qoʻngʻirogʻiga ruxsat bermadi"
 description: "Sindarovning murabbiyi Roman Vidonyak ChessBase'ga bergan intervyusida 12-partiya oldidan Bosh vazir qoʻngʻirogʻiga nega ruxsat bermagani va jamoa chempionni qanday tayyorlagani haqida gapirdi."
 kicker: "Chempion murabbiyi"
 summary:
