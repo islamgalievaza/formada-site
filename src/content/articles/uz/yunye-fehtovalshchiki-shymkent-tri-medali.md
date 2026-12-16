@@ -15,7 +15,7 @@ date: 2026-12-16
 sources:
   - title: "УзА: Юные фехтовальщики Узбекистана завоевали три медали"
     url: https://uza.uz/ru/posts/yunye-fextovalschiki-uzbekistana-zavoevali-tri-medali_960096
-draft: true
+draft: false
 ---
 
 Oʻzbekistonlik yosh qilichbozlar Shymkentda O. Felinskaya xotirasiga bagʻishlangan xalqaro turnirda uchta medal oldi: bitta oltin va ikkita bronza. Musobaqa oʻspirinlar va kadetlar (kadetlar — oʻsmirlarning kichik yosh guruhi) oʻrtasida oʻtdi, natijalar haqida OʻzA xabar berdi.
