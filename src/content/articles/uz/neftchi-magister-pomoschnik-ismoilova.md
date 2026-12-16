@@ -23,6 +23,6 @@ Klub maʼlumotiga koʻra, Magister — argentinalik-sloveniyalik mutaxassis, UEF
 
 Klub lavozimini «katta murabbiy» deb atadi. Shartnoma summasi va muddatini «Neftchi» aytmadi. Biz klub postini qayta aytib beryapmiz, oʻzimizdan qoʻshmaymiz.
 
-## Bu nimani anglatadi
+## Keyingi qadam
 
 «Neftchi» yangi mavsumga chempion sifatida kirmoqda. Besh yil terma jamoani ichkaridan koʻrgan mutaxassisning shtabga qoʻshilishi oqilona qadamga oʻxshaydi. Jamoa oʻyiniga qanchalik taʼsir qilishi hozircha nomaʼlum: qarorlarni baribir Ismoilov qabul qiladi. Birinchi oʻyinlarni koʻrgach baho beramiz.

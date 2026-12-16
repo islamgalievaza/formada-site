@@ -25,6 +25,6 @@ Oʻz vazn toifalarida Diana Oblokulova va Shirin Baxtiyorova gʻolib boʻldi. Br
 
 Manbada vazn toifalari va yoshi koʻrsatilmagan, shuning uchun ularni yozmaymiz.
 
-## Bu nimani anglatadi
+## Keyingi qadam
 
-450 dan ortiq ishtirokchili turnirda oltita medal — bitta tuman jamoasi uchun yaxshi natija. Bizningcha, bu dzyudo faqat Toshkentda emas, viloyatlarda ham rivojlanayotganini koʻrsatadi. Endi bu qizlardan kim Osiyo yoshlar birinchiligiga chiqishini kuzatamiz.
+450 dan ortiq ishtirokchili turnirda oltita medal — bitta tuman jamoasi uchun yaxshi natija. Manba oldingi yillar bilan solishtirmaydi, shuning uchun viloyatlarda dzyudo oʻsayotgani haqida hukm chiqarish erta. Endi bu qizlardan kim Osiyo yoshlar birinchiligiga chiqishini kuzatamiz.
