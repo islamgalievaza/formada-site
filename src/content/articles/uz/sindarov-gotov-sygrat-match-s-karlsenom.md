@@ -28,3 +28,5 @@ Karlsen jahon chempioni unvonini 2013-yilda qoʻlga kiritgan va keyin undan voz 
 ## Bu nimani anglatadi
 
 Bu tahririyat fikri. Sindarovning javobi chaqiriq ham, shartnoma ham emas, oʻrinli gap: u hech narsa xavf ostiga qoʻymaydi va dunyoning eng kuchli oʻyinchisidan qochmayotganini koʻrsatadi. Haqiqiy match pul va Karlsenning xohishiga bogʻliq, bu haqda hozircha hech narsa maʼlum emas. Bizningcha, 2027-yilda bunday match oʻtkazilmasligi ehtimoli kattaroq, lekin bu gap Oʻzbekistonda shaxmatga qiziqishni oshirishga allaqachon xizmat qilyapti.
+
+Supermatch haqida fikrimizni [shu yerda](/uz/zhurnal/mnenie-supermatch-karlsen-sindarov-50-mln/), Sindarovning intervyusini esa [El País haqidagi maqolada](/uz/zhurnal/sindarov-el-pais-karlsen-luchshiy-v-istorii/) oʻqing.

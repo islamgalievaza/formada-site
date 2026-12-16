@@ -59,7 +59,7 @@ Bitta katta tuxumda taxminan 6,3 g oqsil va 72 kkal bor.
 
 Bizning bahomizcha, tvorog «sof oqsil» sifatida yutadi. Bir xil porsiya va kaloriyaga koʻproq gramm beradi. Tuxum esa besh daqiqada tayyor boʻladi va sarigʻi bilan yogʻ beradi.
 
-Ozish va kaloriya taqchilligida tvorog 0–5% maʼqul. Maqsad vazn yigʻish boʻlsa yoki toʻq nonushtani yoqtirsangiz, tuxum yaxshiroq.
+Kuniga sarflagandan kamroq kaloriya yeb ozayotgan boʻlsangiz, tvorog 0–5% maʼqul. Maqsad vazn yigʻish boʻlsa yoki toʻq nonushtani yoqtirsangiz, tuxum yaxshiroq.
 
 ## Oqsil narxini oʻz chekingiz boʻyicha qanday hisoblash
 
@@ -74,4 +74,4 @@ Maqola shifokorni almashtirmaydi. Buyrak kasalliklarida va maxsus parhezlarda oq
 
 ## Sizga qancha oqsil kerak
 
-Oʻz normangizni [oqsil kalkulyatorida](/uz/kalkulyator/belok/) hisoblang. Umumiy raqamlarni [kuniga qancha oqsil kerak](/uz/zhurnal/skolko-belka-nuzhno-v-den-po-vesu/) maqolasida koʻrib chiqqanmiz. Mahsulot kartalari: [tvorog](/uz/kaloriya/produkt/tvorog/) va [tuxum](/uz/kaloriya/produkt/yayco/).
+Oʻz normangizni [oqsil kalkulyatorida](/uz/kalkulyator/belok/) hisoblang. Umumiy raqamlarni [kuniga qancha oqsil kerak](/uz/zhurnal/skolko-belka-nuzhno-v-den-po-vesu/) maqolasida koʻrib chiqdik. Mahsulot kartalari: [tvorog](/uz/kaloriya/produkt/tvorog/) va [tuxum](/uz/kaloriya/produkt/yayco/).

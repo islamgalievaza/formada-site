@@ -2,7 +2,7 @@
 lang: uz
 slug: skolko-shagov-v-den-nuzhno-7000-ili-10000
 title: "Kuniga necha qadam kerak: 10 000 oʻrniga 7 000 yetadimi"
-seo_title: "Kuniga necha qadam kerak: 7 000 yoki 10 000, maʼlumotlar nima deydi"
+seo_title: "Kuniga necha qadam kerak: 7 000 yoki 10 000, tadqiqotlar"
 description: "10 000 qadam qayerdan chiqqan, 2019 va 2025-yil tadqiqotlari nimani koʻrsatdi va xavfni kamaytirish uchun necha qadam yetadi. Boshlangʻich darajaga qarab jadval."
 kicker: "7 000 qadam"
 summary:
