@@ -29,9 +29,9 @@ sources:
 draft: true
 ---
 
-Tibbiyotda «10 000 qadam» degan norma yoʻq. 2025-yilda Lancet Public Healthda chop etilgan eng yangi yirik tadqiqotlar sharhi boshqacha koʻrsatadi: kuniga 2 000 qadamga nisbatan 7 000 qadam oʻlim xavfi 47% past bilan bogʻliq. Yurak-qon tomir kasalliklari xavfi 25%, demensiya 38%, yiqilish 28% past.
+Tibbiyotda «10 000 qadam» degan norma yoʻq. 2025-yilda Lancet Public Healthda chop etilgan eng yangi yirik tadqiqotlar sharhi boshqacha koʻrsatadi: kuniga 2 000 qadamga nisbatan 7 000 qadam oʻlim xavfi 47% past bilan bogʻliq. Yurak-qon tomir kasalliklari xavfi 25%, demensiya 38%, yiqilish 28% past (yiqilish boʻyicha maʼlumot kam, ishonchlilik past).
 
-Sharh 35 kogortadan 57 ta tadqiqotni birlashtirdi, bunda qadamlar odamlarning soʻziga koʻra emas, asbob bilan sanalgan. Egri chiziq toʻgʻri emas: xavf eng kuchli 5 000–7 000 qadamgacha tushadi, undan keyin foyda sekinroq oshadi.
+Sharh 35 kogortadan 57 ta tadqiqotni qamrab oldi (hisob-kitobga 31 tasi kirdi), bunda qadamlar odamlarning soʻziga koʻra emas, asbob bilan sanalgan. Egri chiziq toʻgʻri emas: xavf eng kuchli 5 000–7 000 qadamgacha tushadi, undan keyin foyda sekinroq oshadi.
 
 ## 10 000 qayerdan chiqqan
 

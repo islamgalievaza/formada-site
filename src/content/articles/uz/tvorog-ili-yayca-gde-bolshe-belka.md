@@ -29,7 +29,7 @@ sources:
 draft: true
 ---
 
-Oqsilni 100 g mahsulotga hisoblasak, tvorog 5% oldinda: taxminan 17 g, tovuq tuxumida 12,6 g. 100 kkalga hisoblasak, tvorog 0% tuxumdan deyarli uch baravar oldinda. Quyida mahsulotlar jadvali boʻyicha oʻzimiz hisobladik.
+Oqsilni 100 g mahsulotga hisoblasak, tvorog 5% oldinda: taxminan 17 g, tovuq tuxumida 12,6 g. 100 kkalga hisoblasak, tvorog 0% tuxumdan 2,6 baravar oldinda. Quyida mahsulotlar jadvali boʻyicha oʻzimiz hisobladik.
 
 ## 100 g uchun jadval
 
@@ -57,7 +57,7 @@ Bitta katta tuxumda taxminan 6,3 g oqsil va 72 kkal bor.
 
 ## Tvorog oqsil uchun, tuxum nonushta uchun
 
-Bizning bahomizcha, tvorog «sof oqsil» sifatida yutadi. Bir xil porsiya va kaloriyaga koʻproq gramm beradi. Tuxum esa besh daqiqada tayyor boʻladi, qaynatilgan holda ishda muzlatgichsiz ham boʻladi va sarigʻi bilan yogʻ beradi.
+Bizning bahomizcha, tvorog «sof oqsil» sifatida yutadi. Bir xil porsiya va kaloriyaga koʻproq gramm beradi. Tuxum esa besh daqiqada tayyor boʻladi va sarigʻi bilan yogʻ beradi.
 
 Ozish va kaloriya taqchilligida tvorog 0–5% maʼqul. Maqsad vazn yigʻish boʻlsa yoki toʻq nonushtani yoqtirsangiz, tuxum yaxshiroq.
 
@@ -69,6 +69,8 @@ Narxlarni aytmaymiz, ular oʻzgaradi va doʻkonga bogʻliq. Formula oddiy.
 - Tuxum. Bitta tuxum narxi ÷ 6,3 × 10 = 10 g oqsil narxi.
 
 Oʻz raqamlaringizni qoʻyib solishtiring. Koʻpincha chegirmadagi mahsulot yutadi.
+
+Maqola shifokorni almashtirmaydi. Buyrak kasalliklarida va maxsus parhezlarda oqsil me’yorini shifokor bilan kelishing.
 
 ## Sizga qancha oqsil kerak
 
