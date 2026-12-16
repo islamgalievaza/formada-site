@@ -15,7 +15,7 @@ sources:
     url: https://www.instagram.com/p/Dg92gUPDUbn/
   - title: "“Neftchi” PFK (Instagram): klub futbolchilari U-20 safida"
     url: https://www.instagram.com/p/Dg9bK5tgJn_/
-draft: true
+draft: false
 ---
 
 Osiyo kubogiga tayyorlanayotgan Oʻzbekiston yoshlar terma jamoasi (20 yoshgacha) navbatdagi oʻquv-mashgʻulot yigʻinini boshladi. Bu haqda Oʻzbekiston futbol assotsiatsiyasi Instagramda maʼlum qildi: jamoa Milliy futbol markazida toʻplandi.
