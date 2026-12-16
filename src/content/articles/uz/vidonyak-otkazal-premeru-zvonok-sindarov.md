@@ -15,7 +15,7 @@ date: 2026-12-16
 sources:
   - title: "Gazeta.uz: Как готовили чемпиона мира. Тренер Роман Видоняк — о таланте Синдарова, работе команды и звонке премьера, 16.12.2026"
     url: https://www.gazeta.uz/ru/2026/12/16/roman-vidonyak-sindarov/
-draft: true
+draft: false
 ---
 
 Jahon chempioni Javohir Sindarovning bosh murabbiyi Roman Vidonyak Gukesh bilan matchning 12-partiyasi oldidan Bosh vazir Abdulla Aripovning qoʻngʻirogʻiga ruxsat bermaganini aytdi. U buni ChessBase va ChessBase India'ga bergan intervyusida (13 va 16-dekabr) bildirdi; batafsil maʼlumotni Gazeta.uz keltirgan.
