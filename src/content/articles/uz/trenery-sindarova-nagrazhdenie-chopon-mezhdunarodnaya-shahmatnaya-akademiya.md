@@ -1,7 +1,7 @@
 ---
 lang: uz
 slug: trenery-sindarova-nagrazhdenie-chopon-mezhdunarodnaya-shahmatnaya-akademiya
-title: "Jahon chempioni Sindarovning murabbiylari Toshkentda taqdirlandi: ularga chopon kiydirildi"
+title: "Jahon chempioni Sindarovning murabbiylari taqdirlandi: ularga chopon kiydirildi"
 seo_title: "Sindarov murabbiylari Xalqaro shaxmat akademiyasida taqdirlandi"
 description: "17-dekabr kuni Xalqaro shaxmat akademiyasida jahon chempioni Javohir Sindarovning murabbiylari taqdirlandi. Marosimda sport vaziri va federatsiya rahbariyati qatnashdi."
 kicker: "Shaxmat"
