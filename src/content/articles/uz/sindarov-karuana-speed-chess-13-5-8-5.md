@@ -6,7 +6,7 @@ seo_title: "Sindarov — Karuana 13,5:8,5: Speed Chess, keyingisi Firuja"
 description: "Jahon chempioni Javohir Sindarov Speed Chess Championship 1/8 finalida Fabiano Karuanani 13,5:8,5 hisobida yengdi. Hisob nimani koʻrsatadi va keyingi raqib kim."
 kicker: "Speed Chess"
 summary:
-  - "Sindarov Speed Chess Championship 1/8 finalida Fabiano Karuanani 13,5:8,5 hisobida yutdi, oxirgi partiyani vaqt boʻyicha yutdi"
+  - "Sindarov Speed Chess Championship 1/8 finalida Fabiano Karuanani 13,5:8,5 hisobida yutdi"
   - "Chorak finalda uni fransiyalik Alireza Firuja kutmoqda, u Vladislav Artemyevni 11:7 hisobida yengdi"
   - "Bizning hisobimizcha, Sindarov match ochkolarining 61 foizini oldi; chorak final sanasi ochiq manbalarda koʻrsatilmagan"
 rubric: razbor
@@ -21,7 +21,7 @@ sources:
 draft: true
 ---
 
-Matchning oxirgi partiyasi soatda tugadi: Javohir Sindarov uni vaqt boʻyicha yutdi va hisob 13,5:8,5 boʻldi. Chess.com va Zamin.uz maʼlumotiga koʻra, yangi jahon chempioni shu tariqa Chess.com platformasining tezkor onlayn turniri Speed Chess Championship XI ning 1/8 finalida Fabiano Karuanani yengdi.
+Hisob 13,5:8,5 Javohir Sindarov foydasiga. Chess.com va Zamin.uz maʼlumotiga koʻra, yangi jahon chempioni shu tariqa Chess.com platformasining tezkor onlayn turniri Speed Chess Championship XI ning 1/8 finalida Fabiano Karuanani yengdi.
 
 ## Hisob nimadan iborat
 
@@ -43,6 +43,6 @@ Sindarovning chorak finaldagi raqibi Alireza Firuja. Fransiyalik Vladislav Artem
 
 Sindarov — Firuja juftligining gʻolibi yarim finalda Lazavik bilan uchrashadi, unga Pragnanandxa 7:14 hisobida yutqazgan.
 
-Karuana Sindarov uchun tasodifiy raqib emas: [Karlsen bilan match oʻynashga tayyorligi](/uz/zhurnal/sindarov-gotov-sygrat-match-s-karlsenom/) haqidagi maqolada Financial Times Sindarovni hozir jahon reytingida Karlsen, Nakamura va Karuanadan keyin toʻrtinchi oʻrinda deb yozganini keltirgan edik. Toj qanday qoʻlga kiritilgani haqida [Jeneva reportajida](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/) oʻqing.
+Sindarovning Karlsen bilan match oʻynashga tayyorligi haqida [alohida yozgan edik](/uz/zhurnal/sindarov-gotov-sygrat-match-s-karlsenom/). Toj qanday qoʻlga kiritilgani haqida [Jeneva reportajida](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/) oʻqing.
 
 <i>* BLITS — har bir oʻyinchiga butun partiya uchun taxminan 3–5 daqiqa beriladigan partiya. PULYA — butun partiya uchun bir daqiqa va har yurish uchun qoʻshimcha bir soniya beriladigan partiya.</i>
