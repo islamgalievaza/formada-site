@@ -3,6 +3,7 @@ lang: uz
 slug: chto-sest-na-uzhin-pri-pohudenii
 title: "Ozish uchun kechki ovqatga nima yeyish kerak: oddiy mahsulotlar va oʻzbek sho‘rvalaridan 380 kkal gacha 9 ta variant"
 description: "Kaloriya va oqsil hisoblangan toʻqqizta kechki ovqat: mastava, shoʻrva, dimlama, tovuq bilan achchiq-chuchuk, sabzavotli tvorog, tunets, yasmiq. Va ular palov, somsa, lagʻmondan nega foydali."
+seo_title: "Ozish uchun kechki ovqat: 380 kkal gacha 9 ta variant"
 kicker: "380 kkal gacha"
 summary:
   - "Ozish uchun yaxshi kechki ovqat — 250–380 kkal va 15–50 g oqsil: sho‘rva, sabzavot va oqsil hisobiga toʻyimli, yogʻli yorma hisobiga emas"
@@ -29,6 +30,7 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
   - title: "JSST: semizlik va ortiqcha vazn (axborot varaqasi)"
     url: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
+updated: 2026-12-17
 draft: false
 ---
 
@@ -58,11 +60,7 @@ Unda nega kechki ovqat haqida oʻylash kerak? Chunki aynan kechqurun biz kaloriy
 | 8 | [Oʻz sharbatidagi tunets](/uz/kaloriya/produkt/tunec-v-sobstvennom-soku/) + bodring + pomidor | 150 + 150 + 150 g | 178 | 32 |
 | 9 | [Qaynatilgan tuxum](/uz/kaloriya/produkt/yayco-varenoe/) (2 dona) + [karam](/uz/kaloriya/produkt/kapusta/) + bodring | 100 + 150 + 100 g | 208 | 15 |
 
-Jadvaldan nima koʻrinadi.
-
-- **Sho‘rvalar — kaloriyaga sigʻishning eng toʻyimli yoʻli.** Bir likopcha mastava, shoʻrva yoki dimlama — 400 g ovqatda 300–380 kkal. Hajm oshqozonni toʻldiradi, shoʻrva va dimlamada oqsil 20 g dan.
-- **Oqsil + sabzavot kaloriyaga nisbatan eng koʻp oqsil beradi.** Achchiq-chuchukli tovuq koʻkragi — 264 kkalga 47 g oqsil, brokkolili kurka — 290 kkalga 50 g. Solishtirish uchun: bir porsiya uy palovi 23 g oqsil beradi, ammo 700 kkal.
-- **Eng yengillari — tunets va tvorog.** 178 va 211 kkal — kunduzi zich ovqatlangan yoki kechqurun mashq qilib, ortiqchasiz oqsil istaydiganlar uchun kechki ovqat.
+Jadvaldan nima koʻrinadi. Sho‘rva kaloriyaga sigʻishning eng toʻyimli yoʻli ekan: bir likopcha mastava, shoʻrva yoki dimlama 400 g keladi va 300–380 kkal beradi, hajm oshqozonni toʻldiradi, shoʻrva va dimlamada esa yana 20 g dan oqsil bor. Kaloriyaga nisbatan eng koʻp oqsilni goʻsht va sabzavot birga beradi. Achchiq-chuchukli tovuq koʻkragi 264 kkalga 47 g oqsil, brokkolili kurka 290 kkalga 50 g oqsil beradi. Solishtirish uchun, bir porsiya uy palovi 23 g oqsil beradi, ammo 700 kkal. Eng yengil variantlar, tunets va tvorog (178 va 211 kkal), kunduzi zich ovqatlangan yoki kechqurun mashq qilib, ortiqchasiz oqsil istaydiganlarga mos.
 
 ## Solishtirish: xuddi shu kechki ovqat, ammo «odatdagidek»
 
@@ -77,59 +75,63 @@ Raqamlar aniqroq boʻlishi uchun yuqoridagi toʻqqiz kechki ovqatni dasturxonda 
 | [Somsa](/uz/kaloriya/samsa/) | 120 g | 384 | 12 |
 | [Non](/uz/kaloriya/non/) choyga | 100 g | 280 | 9 |
 
-Bir likopcha palov — roʻyxatimizdagi deyarli ikkita kechki ovqat. Bu palov mumkin emas degani emas: shunchaki palov dasturxonda boʻlgan kunlarda qolgan ovqatlarni yengil qilish kerak. Palov haqida koʻproq — «[uyda va choyxonada palov](/uz/zhurnal/plov-doma-i-v-chayhane-kalorii/)» taqqoslashida.
+Bir likopcha palov roʻyxatimizdagi deyarli ikkita kechki ovqatga teng. Palov taqiqlangan degani emas: u dasturxonda boʻlgan kunlarda qolgan ovqatlarni yengil qilish kifoya. Palov haqida koʻproq «[uyda va choyxonada palov](/uz/zhurnal/plov-doma-i-v-chayhane-kalorii/)» taqqoslashida.
 
-## Oʻz kechki ovqatingizni 3 qadamda qanday yigʻish mumkin
+## Oʻz kechki ovqatingizni 3 qadamda yigʻish
 
-1. **Oqsil manbasini oling.** Tovuq, kurka, baliq, tuxum, tvorog, yasmiq yoki noʻxat. Mezon — bir ovqatda 25–40 g oqsil. Sutka uchun oqsil meʼyorini [oqsil kalkulyatori](/uz/kalkulyator/belok/) hisoblaydi.
-2. **Sabzavot qoʻshing — likopchaning kamida yarmi.** Bodring, pomidor, karam, brokkoli, sabzi. Ular kaloriyani deyarli oshirmaydi: 100 g bodring — 15 kkal, 100 g karam — 25 kkal, 100 g qaynatilgan brokkoli — 35 kkal.
-3. **Yogʻ va «shirin» qoʻshimchalarga eʼtibor bering.** Bir osh qoshiq makkajoʻxori yogʻi — taxminan 122 kkal (13,6 g × 100 g da 900 kkal). Salatda yoki skovorodada ikki qoshiq yogʻ bizning 380 kkal chegaramizning uchdan birini yeydi. Kechki ovqatda shirin choy va non yana 100–300 kkal qoʻshadi.
+Avval oqsil manbasini oling: tovuq, kurka, baliq, tuxum, tvorog, yasmiq yoki noʻxat. Mezon — bir ovqatda 25–40 g oqsil, sutkalik meʼyorni esa [oqsil kalkulyatori](/uz/kalkulyator/belok/) hisoblaydi.
 
-## Ketma-ket uch kechqurun: amaliyotda qanday koʻrinadi
+Keyin sabzavot qoʻshing, likopchaning kamida yarmi boʻlsin. Bodring, pomidor, karam, brokkoli va sabzi kaloriyani deyarli oshirmaydi: 100 g bodring 15 kkal, karam 25 kkal, qaynatilgan brokkoli 35 kkal beradi.
 
-Har kuni oʻylamaslik uchun uchta oddiy kombinatsiyani olib, almashtirib turish mumkin. Raqamlar — yuqoridagi jadvaldan.
+Uchinchi qadam, yogʻ va shirin qoʻshimchalarni kuzatish. Bir osh qoshiq makkajoʻxori yogʻi taxminan 122 kkal (13,6 g, 100 g da 900 kkal), shuning uchun salatda yoki skovorodada ikki qoshiq yogʻ bizning 380 kkal chegarasining uchdan birini yeb qoʻyadi. Shirin choy va non kechki ovqatga yana 100–300 kkal qoʻshadi.
 
-- **Dushanba — sho‘rva.** Bir likopcha mastava (320 kkal, 14 g oqsil) va 100 g achchiq-chuchuk (taxminan 25 kkal). Jami taxminan 345 kkal. Oqsil koʻproq kerak boʻlsa, 100 g grilda pishirilgan tovuq koʻkragi (taxminan 150 kkal) qoʻshing: taxminan 495 kkal chiqadi, bu meʼyori yuqoriroq odamlar uchun kechki ovqat.
-- **Chorshanba — oqsil va sabzavot.** 150 g grilda pishirilgan tovuq koʻkragi va 150 g achchiq-chuchuk — 264 kkal va 47 g oqsil. Kunlik oqsil meʼyorini yopishning kaloriya jihatidan eng arzon yoʻli.
-- **Juma — zich kundan keyin yengil variant.** Bodring va pomidorli tvorog 2% — 211 kkal va 23 g oqsil. Kunduzi palov boʻlgan boʻlsa, bu kechki ovqat kunni chegarada ushlab turadi.
+## Ketma-ket uch kechqurun amalda
 
-Bu parhez emas, shablon. Oqsilni (tovuq ↔ kurka ↔ tunets) va sabzavotni (bodring ↔ karam ↔ brokkoli) almashtiring — kaloriya deyarli oʻzgarmaydi.
+Har kuni oʻylamaslik uchun uchta oddiy kombinatsiyani olib, almashtirib turing. Raqamlar yuqoridagi jadvaldan.
+
+Dushanba kuni sho‘rva yeng: bir likopcha mastava (320 kkal, 14 g oqsil) va 100 g achchiq-chuchuk (taxminan 25 kkal) jami taxminan 345 kkal beradi. Oqsil koʻproq kerak boʻlsa, 100 g grilda pishirilgan tovuq koʻkragi (taxminan 150 kkal) qoʻshing, taxminan 495 kkal chiqadi, bu meʼyori yuqoriroq odamlar uchun kechki ovqat.
+
+Chorshanba kuni oqsil va sabzavot oling. 150 g grilda pishirilgan tovuq koʻkragi va 150 g achchiq-chuchuk 264 kkal va 47 g oqsil beradi, kunlik oqsil meʼyorini yopishning kaloriya jihatidan eng arzon yoʻli.
+
+Juma kuni, zich kundan keyin, bodring va pomidorli tvorog 2% mos keladi: 211 kkal va 23 g oqsil. Kunduzi palov boʻlgan boʻlsa, bu kechki ovqat kunni chegarada ushlab turadi.
+
+Bu parhez emas, shablon. Oqsilni (tovuq, kurka, tunets) va sabzavotni (bodring, karam, brokkoli) almashtiring, kaloriya deyarli oʻzgarmaydi.
 
 ## Kechki ovqatda besh doimiy xato
 
-1. **Kechki ovqatni butunlay tashlab yuborish.** Tunga kelib kuchli ochlik paydo boʻladi va choyli non bilan «uzilish» tejalgan hamma narsani osongina yeb qoʻyadi.
-2. **«Foydali»ni bepul deb hisoblash.** Yongʻoq, quritilgan meva, asal va avokado foydali, ammo kaloriyali: bir hovuch yongʻoq (30 g) — deyarli 200 kkal. Batafsil — «[Yongʻoq kaloriyasi: bir hovuchda qancha](/ru/zhurnal/kaloriynost-orehov-gorst/)» maqolasida.
-3. **Yogʻni unutish.** Tayyor taomlarda yogʻ koʻpincha koʻrinadiganidan koʻp: qovurilgan sabzavot va yogʻli «uy» salati jadvallarda yoʻq 100–200 kkal qoʻshadi.
-4. **Kaloriyani ichish.** Shirin choy, kompot va sharbat toʻyintirmaydi, ammo yuzlab kilokaloriya qoʻshadi. Ichimliklarda aynan nima borligi — [jadvalimizda](/ru/zhurnal/kaloriynost-napitkov-pivo-vino-kola/).
-5. **Porsiyani hisobga olmay yeyish.** 400 g mastava likopchasi — 320 kkal, 700 g da esa — 560. Bir marta likopchangizni tortib, hajmini eslab qoling.
+Birinchi xato, kechki ovqatni butunlay tashlab yuborish. Tunga kelib kuchli ochlik paydo boʻladi va choyli non bilan «uzilish» tejalgan hamma narsani osongina yeb qoʻyadi.
 
-## Kechki ovqatga 15 daqiqada nimalar tayyor boʻlishi uchun uyda nima saqlash kerak
+Ikkinchisi, «foydali»ni bepul deb hisoblash. Yongʻoq, quritilgan meva, asal va avokado foydali, ammo kaloriyali: bir hovuch yongʻoq (30 g) deyarli 200 kkal beradi. Batafsil «[Yongʻoq kaloriyasi: bir hovuchda qancha](/ru/zhurnal/kaloriynost-orehov-gorst/)» maqolasida.
 
-«Uzilish»larning asosiy sababi — muzlatgichda hech narsa yoʻq, yegingiz esa hozir kelganda. Jadvaldagi deyarli barcha variantlarni yopadigan qisqa roʻyxat:
+Uchinchisi, yogʻni unutish. Tayyor taomlarda yogʻ koʻpincha koʻrinadiganidan koʻp, qovurilgan sabzavot va yogʻli «uy» salati jadvallarda yoʻq 100–200 kkal qoʻshadi.
 
-- **Oqsil:** tovuq koʻkragi yoki kurka (150 g porsiyalab muzlatish), tuxum, tvorog 2%, oʻz sharbatidagi tunets bankasi, yasmiq yoki noʻxat.
-- **Sabzavot:** bodring, pomidor, karam, sabzi, muzlatilgan brokkoli. Karam va sabzi muzlatgichda bir hafta yoʻqotishsiz turadi.
-- **Sho‘rvalar uchun:** dam olish kuni uch kunga oldindan pishirish mumkin boʻlgan goʻsht va sabzavotli asos: mastava, shoʻrva va dimlama yaxshi qizdiriladi.
-- **Toʻyimli qoʻshimcha:** kefir 1% yoki grek yogurti 0%.
+Toʻrtinchisi, kaloriyani ichish. Shirin choy, kompot va sharbat toʻyintirmaydi, ammo yuzlab kilokaloriya qoʻshadi, ichimliklarda aynan nima borligini [jadvalimiz](/ru/zhurnal/kaloriynost-napitkov-pivo-vino-kola/) koʻrsatadi.
 
-Umuman pishirgingiz kelmasa, eng tez variant — karam va bodring bilan qaynatilgan tuxum (208 kkal, 15 g oqsil) yoki sabzavotli tvorog (211 kkal, 23 g oqsil): na plita, na yogʻ.
+Beshinchisi, porsiyani hisobga olmay yeyish. 400 g mastava likopchasi 320 kkal, 700 g da esa 560, shuning uchun bir marta likopchangizni tortib, hajmini eslab qoling.
+
+## Kechki ovqat 15 daqiqada tayyor boʻlishi uchun uyda nima saqlash kerak
+
+«Uzilish»larning asosiy sababi oddiy: muzlatgichda hech narsa yoʻq, yegingiz esa hozir kelgan. Jadvaldagi deyarli barcha variantlarni yopish uchun qisqa roʻyxat yetadi. Oqsildan tovuq koʻkragi yoki kurka (150 g porsiyalab muzlating), tuxum, tvorog 2%, oʻz sharbatidagi tunets bankasi, yasmiq yoki noʻxatni saqlang. Sabzavotdan bodring, pomidor, karam, sabzi va muzlatilgan brokkoli, karam bilan sabzi muzlatgichda bir hafta yoʻqotishsiz turadi.
+
+Sho‘rvalar uchun dam olish kuni uch kunga goʻsht va sabzavotli asos pishirib qoʻying, mastava, shoʻrva va dimlama yaxshi qizdiriladi. Toʻyimli qoʻshimcha sifatida kefir 1% yoki grek yogurti 0% mos.
+
+Umuman pishirgingiz kelmasa, eng tez yoʻl karam va bodring bilan qaynatilgan tuxum (208 kkal, 15 g oqsil) yoki sabzavotli tvorog (211 kkal, 23 g oqsil). Na plita, na yogʻ.
 
 ## Ortiqcha qoʻshib yubormaslik uchun qanday pishirish kerak
 
-- **Qovurish oʻrniga pechda pishirish yoki qaynatish.** Pechda pishirilgan tovuq koʻkragi — 100 g da 165 kkal, qovurilgani — 187; yogʻda qovursangiz, farq oshadi.
-- **Yogʻni qoshiqda oʻlchash.** Bir osh qoshiq makkajoʻxori yogʻi — taxminan 122 kkal: skovorodaga bir choy qoshiq yetadi.
-- **Tuzni oxirida solish.** Ham mazasi, ham qon bosimi uchun: JSST sutkada 5 grammdan koʻp tuz yemaslikni tavsiya qiladi — batafsil «[Kuniga 5 grammdan koʻp tuz yemang](/uz/zhurnal/5-gramm-soli-v-den-norma-voz/)» maqolasida.
-- **Ziravor va koʻkat qoʻshish.** Ular kaloriyani deyarli oʻzgartirmaydi, ammo yengil kechki ovqatni mazali qiladi.
+Qovurish oʻrniga pechda pishiring yoki qaynating. Pechda pishirilgan tovuq koʻkragi 100 g da 165 kkal, qovurilgani 187, yogʻda qovursangiz, farq oshadi. Yogʻni qoshiqda oʻlchang: skovorodaga bir choy qoshiq yetadi.
 
-## Kechqurun nima yeyish mumkin, nimadan ehtiyot boʻlish kerak
+Tuzni oxirida soling, ham mazasi, ham qon bosimi uchun. JSST sutkada 5 grammdan koʻp tuz yemaslikni tavsiya qiladi, batafsil «[Kuniga 5 grammdan koʻp tuz yemang](/uz/zhurnal/5-gramm-soli-v-den-norma-voz/)» maqolasida. Ziravor va koʻkat kaloriyani deyarli oʻzgartirmaydi, ammo yengil kechki ovqatni mazali qiladi.
 
-- **Mos keladi:** qovurilmagan sho‘rvalar, pechda pishirilgan va qaynatilgan goʻsht, baliq, tuxum, tvorog, sabzavot, dukkaklilar (yasmiq, noʻxat, loviya).
-- **Ehtiyot boʻling:** yogʻda qovurilgan (qovurilgan kartoshka — 100 g da 265 kkal, qaynatilgani — 86), kolbasa mahsulotlari, non va xamir ovqatlar, shirin choy va shirinliklar.
-- **Kechqurun shirin yegingiz kelsa:** bir stakan kefir 1% — 108 kkal va taxminan 10 g oqsil yoki grek yogurti 0% (170 g) — 100 kkal va taxminan 17 g oqsil. Bu kechki ovqatga normal qoʻshimcha, «uzilish» emas.
+## Kechqurun nima yeyish mumkin, nimadan saqlanish kerak
+
+Qovurilmagan sho‘rvalar, pechda pishirilgan va qaynatilgan goʻsht, baliq, tuxum, tvorog, sabzavot va dukkaklilar (yasmiq, noʻxat, loviya) mos keladi. Yogʻda qovurilgan taomlardan (qovurilgan kartoshka 100 g da 265 kkal, qaynatilgani 86), kolbasa mahsulotlari, non va xamir ovqatlar, shirin choy va shirinliklardan ehtiyot boʻling.
+
+Kechqurun shirin yegingiz kelsa, bir stakan kefir 1% (108 kkal va taxminan 10 g oqsil) yoki 170 g grek yogurti 0% (100 kkal va taxminan 17 g oqsil) oling. Bu kechki ovqatga normal qoʻshimcha, «uzilish» emas.
 
 ## Kechqurun mashq qilsangiz
 
-Mashqdan keyin organizmga oqsil va uglevod kerak, bu yerda kechki ovqat — tiklanishning bir qismi, ortiqcha emas. Xalqaro sport ovqatlanishi jamiyati (ISSN) bir qabulga 20–40 g oqsilni moʻljal qiladi. Jadvalimizdan bu 4-, 7- va 8-variantlar (47, 50 va 32 g) — uglevod qoʻshish uchun ularga 100–150 g qaynatilgan guruch yoki po‘stli kartoshka oling (kartoshka — 100 g da 87 kkal). Mashqdan oldin va keyin nima yeyish haqida koʻproq — «[Mashq oldidan nima yeyish kerak](/uz/zhurnal/chto-sest-pered-trenirovkoy/)» maqolasida.
+Mashqdan keyin organizmga oqsil va uglevod kerak, bu yerda kechki ovqat — tiklanishning bir qismi, ortiqcha emas. Xalqaro sport ovqatlanishi jamiyati (ISSN) bir qabulga 20–40 g oqsilni moʻljal qiladi. Jadvalimizdan bu 4-, 7- va 8-variantlar (47, 50 va 32 g), uglevod qoʻshish uchun ularga 100–150 g qaynatilgan guruch yoki po‘stli kartoshka oling (kartoshka — 100 g da 87 kkal). Mashqdan oldin va keyin nima yeyish haqida koʻproq — «[Mashq oldidan nima yeyish kerak](/uz/zhurnal/chto-sest-pered-trenirovkoy/)» maqolasida.
 
 ## Bu variantlar kimga mos kelmaydi
 
@@ -137,6 +139,4 @@ Roʻyxat sogʻlom kattalarga moʻljallangan. Diabet, buyrak kasalliklari, oshqoz
 
 ## Nimani va qanday hisobladik
 
-- Mahsulotlar — USDA FoodData Central bazasi boʻyicha, 100 g uchun qiymatlar; porsiyani kerakli gramm miqdoriga koʻpaytirdik.
-- Taomlar (mastava, shoʻrva, dimlama, achchiq-chuchuk, palov, lagʻmon, manti, somsa, non) — «Kaloriyalar» boʻlimidagi oddiy porsiya boʻyicha oʻz baholarimiz: uy retseptlari har xil, 10–20% farq normal.
-- 4–9-variantlardagi yogʻ, tuz va shakar hisobga olinmagan — ularni alohida qoʻshing.
+Mahsulotlarni USDA FoodData Central bazasi boʻyicha, 100 g uchun qiymatlar asosida hisobladik, porsiyani kerakli gramm miqdoriga koʻpaytirdik. Taomlarni (mastava, shoʻrva, dimlama, achchiq-chuchuk, palov, lagʻmon, manti, somsa, non) «Kaloriyalar» boʻlimidagi oddiy porsiya boʻyicha oʻzimiz baholadik: uy retseptlari har xil, 10–20% farq normal. 4–9-variantlardagi yogʻ, tuz va shakar hisobga olinmagan, ularni alohida qoʻshing.
