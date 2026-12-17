@@ -1,8 +1,8 @@
 ---
 lang: uz
 slug: chm-2030-48-sbornyh-fifa-kvoty-afk
-title: "Futbol boʻyicha JCh-2030: FIFA 48 jamoani qoldirdi, AFKga 8 oʻrin"
-seo_title: "JCh-2030 futbol: 48 jamoa, AFKga 8 ta yoʻllanma va pley-off"
+title: "Futbol boʻyicha jahon chempionati 2030: FIFA 48 jamoani qoldirdi, AFKga 8 oʻrin"
+seo_title: "Futbol jahon chempionati 2030: 48 jamoa, AFKga 8 yoʻllanma"
 description: "FIFA Dohadagi yigʻilishda JCh-2030 ni 64 jamoagacha kengaytirishni rad etdi. Osiyoga sakkiztasi toʻgʻridan-toʻgʻri, bittasi pley-off orqali beriladi."
 kicker: "Futbol"
 summary:

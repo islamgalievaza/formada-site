@@ -19,7 +19,7 @@ sources:
 draft: false
 ---
 
-XOQ Olimpiada–2032 uchun 38 ta yoʻnalishni tavsiya qildi, yana 18 tasining taqdiri keyin hal boʻladi. Xalqaro Olimpiya qoʻmitasi (XOQ) Ijroiya qoʻmitasi Brisbendagi oʻyinlar dasturiga 38 ta sport yoʻnalishini kiritishni sessiyaga tavsiya qildi, deb xabar bermoqda Oʻzbekiston Milliy Olimpiya qoʻmitasi Instagramda.
+XOQ Olimpiada–2032 uchun 38 ta yoʻnalishni tavsiya qildi, yana 18 tasining taqdiri keyin hal boʻladi. Xalqaro Olimpiya qoʻmitasi (XOQ) Ijroiya qoʻmitasi Brisbendagi oʻyinlar dasturiga 38 ta sport yoʻnalishini* kiritishni sessiyaga tavsiya qildi, deb xabar bermoqda Oʻzbekiston Milliy Olimpiya qoʻmitasi Instagramda.
 
 XXXV yozgi Olimpiya oʻyinlari Avstraliyaning Brisben shahrida 2032-yilning 23-iyulidan 8-avgustigacha oʻtkaziladi.
 
@@ -32,3 +32,5 @@ Yakuniy qarorni XOQning 147-sessiyasi 2027-yil aprelida qabul qiladi. MOQ eʼlon
 ## Aprelgacha federatsiyalar nima qiladi
 
 Oʻzbekiston federatsiyalari uchun (masalan, [Olimpiya terma jamoalari markazi](/uz/zhurnal/olimpiyskiy-centr-sbornyh-proekt/) va [ogʻir atletlarning 2028-yilgi saralashi](/uz/zhurnal/tyazheloatlety-doha-otbor-los-andzheles-2028/) allaqachon bor) yaqin oylar oʻz sport turlari hali baholanayotgan 18 ta yoʻnalish orasida emasligiga ishonch hosil qilish vaqti. Bizningcha, 2027-yil aprelgacha xulosa chiqarish erta: 38 ta yoʻnalish nomlari hali maʼlum emas.
+
+<i>* YOʻNALISH — sport turi ichidagi musobaqa turi, masalan, 100 metrga erkin usulda suzish.</i>
