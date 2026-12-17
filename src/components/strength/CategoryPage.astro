@@ -5,7 +5,7 @@ import Crumbs from '../Crumbs.astro';
 import AthleteForm from '../AthleteForm.astro';
 import { href, type Lang } from '../../i18n';
 import { crumbsLd } from '../../crumbs';
-import { categories, sportById, tr, host, categoryRulebook, categoryAthletes, athleteStats, SEC, ROOT, type Category } from '../../data/strength';
+import { categories, sportById, tr, host, categoryRulebook, categoryAthletes, athleteStats, SEC, ROOT, catPhoto, type Category } from '../../data/strength';
 import '../../styles/strength.css';
 const { c } = Astro.props as { lang: Lang; c: Category };
 const lang = Astro.props.lang as Lang; const ru = lang === 'ru';
@@ -30,6 +30,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'kategoriya', c.slug)), 
     <h1>{ru ? `Категория «${name}»` : `«${name}» toifasi`}</h1>
     <p class="lead">{tr(c.who, lang)}</p>
   </section>
+  {catPhoto(c.slug) && <figure class="st-cover"><img class="st-catimg" src={catPhoto(c.slug)!.src} alt={name} width="1200" height="675" /><figcaption>{ru ? 'Фото' : 'Surat'}: {catPhoto(c.slug)!.credit}{catPhoto(c.slug)!.license && catPhoto(c.slug)!.license !== 'источник' ? `, ${catPhoto(c.slug)!.license}` : ''} · <a href={catPhoto(c.slug)!.url} rel="nofollow noopener">{host(catPhoto(c.slug)!.url)}</a></figcaption></figure>}
   {(c.gender || c.federation) && <dl class="st-facts">
     {c.gender && G[c.gender] && <div><dt>{ru ? 'Кто' : 'Kim'}</dt><dd>{G[c.gender][ru ? 0 : 1]}</dd></div>}
     {c.federation && <div><dt>{ru ? 'Федерация правил' : 'Qoidalar federatsiyasi'}</dt><dd>{c.federation}</dd></div>}

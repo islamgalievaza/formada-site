@@ -1,0 +1,18 @@
+---
+// 17.12.2026 v1.3: журнальная обложка раздела/турнира — фото во весь блок, заголовок белым поверх, цифры-плашки.
+import type { Lang } from '../../i18n';
+import type { Photo } from '../../data/strength';
+interface Props { p?: Photo; lang: Lang; kicker?: string; title: string; lead?: string; stats?: { n: string | number; t: string }[] }
+const { p, lang, kicker, title, lead, stats = [] } = Astro.props;
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+---
+<header class:list={['sh', { 'sh-noimg': !p }]}>
+  {p && <img class="sh-img" src={p.src} alt="" width="1600" height="900" loading="eager" fetchpriority="high" />}
+  <div class="sh-body">
+    {kicker && <span class="sh-k">{kicker}</span>}
+    <h1>{title}</h1>
+    {lead && <p>{lead}</p>}
+    {stats.length > 0 && <ul class="sh-stats">{stats.map((x) => <li><b>{x.n}</b><span>{x.t}</span></li>)}</ul>}
+  </div>
+</header>
+{p && <p class="sh-cap">{lang === 'ru' ? 'Фото' : 'Surat'}: {p.credit}{p.license && p.license !== 'источник' ? `, ${p.license}` : ''} · <a href={p.url} rel="nofollow noopener">{host(p.url)}</a></p>}

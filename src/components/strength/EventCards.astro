@@ -1,0 +1,19 @@
+---
+// 17.12.2026 v1.3: турниры карточками с обложкой — дата на фото, уровень, медали Узбекистана.
+import { href, type Lang } from '../../i18n';
+import { tr, fmtDate, LEVEL, SEC, eventCover, medalsOf, type Event } from '../../data/strength';
+interface Props { list: Event[]; lang: Lang }
+const { list, lang } = Astro.props; const ru = lang === 'ru';
+---
+<div class="ec">
+  {list.map((e) => { const c = eventCover(e); const m = e.medal_table ?? medalsOf(e.winners); return (
+    <a class="ec-card" href={href(lang, SEC(e.sport), 'turnir', e.id)}>
+      <span class="ec-pic">{c && <img src={c.src} alt="" width="640" height="360" loading="lazy" />}<time datetime={e.date}>{fmtDate(e.date, lang, e.date_end)}</time></span>
+      <span class="ec-txt">
+        <small>{tr(LEVEL[e.level], lang)} · {tr(e.city, lang)}</small>
+        <strong>{tr(e.name, lang)}</strong>
+        {(m.g + m.s + m.b) > 0 ? <span class="cc-med">{m.g > 0 && <i class="g">{m.g}</i>}{m.s > 0 && <i class="s">{m.s}</i>}{m.b > 0 && <i class="b">{m.b}</i>}<em>{ru ? 'медали Узбекистана' : 'Oʻzbekiston medallari'}</em></span> : <span class="ec-none">{ru ? 'итоги и участники' : 'natijalar'}</span>}
+      </span>
+    </a>
+  ); })}
+</div>

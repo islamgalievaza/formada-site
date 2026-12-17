@@ -7882,67 +7882,6 @@
    ]
   },
   {
-   "id": "arm-uzbekistan-cup-2026",
-   "sport": "armwrestling",
-   "name": {
-    "ru": "Кубок Узбекистана по армрестлингу 2026",
-    "uz": "Armrestling boʻyicha Oʻzbekiston kubogi 2026"
-   },
-   "date": "2026-05",
-   "date_end": null,
-   "city": {
-    "ru": "Узбекистан",
-    "uz": "Oʻzbekiston"
-   },
-   "country": {
-    "ru": "Узбекистан",
-    "uz": "Oʻzbekiston"
-   },
-   "level": "national",
-   "para": false,
-   "winners": [
-    {
-     "name": "Фарзонахон Ашуралиева",
-     "slug": null,
-     "category": "категория не указана",
-     "category_uz": "toifa koʻrsatilmagan",
-     "place": 1,
-     "result": null,
-     "result_uz": null
-    },
-    {
-     "name": "Дилхиёхон Ураимжонова",
-     "slug": null,
-     "category": "категория не указана",
-     "category_uz": "toifa koʻrsatilmagan",
-     "place": 1,
-     "result": null,
-     "result_uz": null
-    },
-    {
-     "name": "Бехрузбек Расулжонов",
-     "slug": null,
-     "category": "категория не указана",
-     "category_uz": "toifa koʻrsatilmagan",
-     "place": 1,
-     "result": null,
-     "result_uz": null
-    },
-    {
-     "name": "Тохирбек Олимжонов",
-     "slug": null,
-     "category": "категория не указана",
-     "category_uz": "toifa koʻrsatilmagan",
-     "place": 3,
-     "result": null,
-     "result_uz": null
-    }
-   ],
-   "sources": [
-    "https://gov.uz/en/fargonatuman/news/view/171908"
-   ]
-  },
-  {
    "id": "arm-republic-tournament-2026-quyichirchiq",
    "sport": "armwrestling",
    "name": {

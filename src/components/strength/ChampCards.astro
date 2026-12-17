@@ -1,0 +1,20 @@
+---
+// 17.12.2026 v1.3: карточки атлетов как в спортивном журнале — портрет 3:4, имя поверх, медали.
+import { href, type Lang } from '../../i18n';
+import { athleteStats, tr, SEC, sportById, type Athlete } from '../../data/strength';
+interface Props { list: Athlete[]; lang: Lang; scroll?: boolean }
+const { list, lang, scroll = false } = Astro.props; const ru = lang === 'ru';
+const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
+---
+<div class:list={['cc', { 'cc-scroll': scroll }]}>
+  {list.map((a) => { const st = athleteStats(a); return (
+    <a class:list={['cc-card', { 'cc-noimg': !a.photo }]} href={href(lang, SEC(a.sport), 'atlet', a.slug)} data-sport={a.sport}>
+      {a.photo ? <img src={a.photo.src} alt={a.name} width="360" height="480" loading="lazy" /> : <span class="cc-ini" aria-hidden="true">{initials(a.name)}</span>}
+      <span class="cc-txt">
+        <small>{tr(sportById(a.sport).short, lang)}{a.para ? (ru ? ' · пара' : ' · para') : ''}</small>
+        <strong>{a.name}</strong>
+        {(st.g + st.s + st.b) > 0 && <span class="cc-med">{st.g > 0 && <i class="g">{st.g}</i>}{st.s > 0 && <i class="s">{st.s}</i>}{st.b > 0 && <i class="b">{st.b}</i>}</span>}
+      </span>
+    </a>
+  ); })}
+</div>

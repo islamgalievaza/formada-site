@@ -3,10 +3,12 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import AthleteForm from '../../../components/AthleteForm.astro';
-import StrengthPhoto from '../../../components/StrengthPhoto.astro';
+import Hero from '../../../components/strength/Hero.astro';
+import ChampCards from '../../../components/strength/ChampCards.astro';
+import EventCards from '../../../components/strength/EventCards.astro';
 import { href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { silSports as sports, silEvents as events, silPlanned as planned, silAthletes as athletes, categories, tr, fmtDate, LEVEL, CHECKED, sportPhoto, leaders, medalTable, medalsOf } from '../../../data/strength';
+import { silSports as sports, silEvents as events, silPlanned as planned, silAthletes as athletes, categories, tr, fmtDate, LEVEL, CHECKED, sportPhoto, leaders, medalTable, medalsOf, withPhotoFirst } from '../../../data/strength';
 import '../../../styles/strength.css';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
@@ -15,6 +17,8 @@ const soon = planned.filter((p) => p.date >= today.slice(0, 7)).slice(0, 6);
 const recent = events.slice(0, 6);
 const top = leaders().slice(0, 10);
 const mt = medalTable();
+const totalMed = mt.reduce((n, r) => n + r.m.g + r.m.s + r.m.b, 0);
+const champs = withPhotoFirst(leaders().map((x) => x.a)).filter((a) => a.photo).slice(0, 14);
 const sname = (id: string) => tr(sports.find((s) => s.id === id)?.short, lang);
 const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
 const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые виды спорта' : 'Kuch sport turlari' }];
@@ -32,12 +36,17 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
 <Base lang={lang} title={ru ? 'Бодибилдинг, фитнес и пауэрлифтинг в Узбекистане: турниры, итоги, атлеты | Formada' : 'Oʻzbekistonda bodibilding, fitnes va pauerlifting: musobaqalar, natijalar, sportchilar | Formada'}
   description={ru ? `Календарь турниров, итоги с местами, атлеты Узбекистана и объяснения категорий. ${athletes.length} атлетов, ${events.length} турниров с итогами. Проверено ${fmtDate(CHECKED, 'ru')}.` : `Musobaqalar taqvimi, natijalar, Oʻzbekiston sportchilari va toifalar tushuntirishi. ${athletes.length} sportchi, ${events.length} ta musobaqa natijasi.`}
   route="silovye" jsonld={ld} image={sportPhoto('hub')?.src}>
-  <section class="page-head">
-    <Crumbs items={items.slice(0, -1)} />
-    <h1>{ru ? 'Бодибилдинг, фитнес и пауэрлифтинг в Узбекистане' : 'Oʻzbekistonda bodibilding, fitnes va pauerlifting'}</h1>
-    <p class="lead">{ru ? 'Турниры и итоги, атлеты, правила и категории — в одном месте. Только факты из протоколов и официальных источников.' : 'Musobaqalar va natijalar, sportchilar, qoidalar va toifalar — bir joyda. Faqat bayonnomalar va rasmiy manbalardagi faktlar.'}</p>
-  </section>
-  <StrengthPhoto p={sportPhoto('hub')} lang={lang} alt={ru ? 'Силовые виды спорта в Узбекистане' : 'Oʻzbekistonda kuch sport turlari'} eager />
+  <Crumbs items={items.slice(0, -1)} />
+  <Hero p={sportPhoto('hub')} lang={lang} kicker={ru ? 'Силовые · Узбекистан' : 'Kuch sporti · Oʻzbekiston'}
+    title={ru ? 'Бодибилдинг, фитнес и пауэрлифтинг в Узбекистане' : 'Oʻzbekistonda bodibilding, fitnes va pauerlifting'}
+    lead={ru ? 'Турниры и итоги, атлеты, правила и категории — в одном месте. Только факты из протоколов и официальных источников.' : 'Musobaqalar va natijalar, sportchilar, qoidalar va toifalar — bir joyda. Faqat bayonnomalar va rasmiy manbalardan.'}
+    stats={[{ n: athletes.length, t: ru ? 'атлетов' : 'sportchi' }, { n: events.length, t: ru ? 'турниров с итогами' : 'natijali musobaqa' }, { n: totalMed, t: ru ? 'медалей Узбекистана' : 'Oʻzbekiston medali' }]} />
+  {champs.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Чемпионы и призёры' : 'Chempionlar va sovrindorlar'}</h2>
+      <ChampCards list={champs} lang={lang} scroll />
+    </section>
+  )}
 
   <div class="st-sports" style="margin-top:16px">
     {sports.map((s) => (
@@ -64,11 +73,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
 
   <section class="st-sec">
     <h2>{ru ? 'Последние итоги' : 'Soʻnggi natijalar'}</h2>
-    <ul class="st-ev">
-      {recent.map((e) => (
-        <li><a href={href(lang, 'silovye', 'turnir', e.id)}><time datetime={e.date}>{fmtDate(e.date, lang, e.date_end)}</time><span><b>{tr(e.name, lang)}</b><small>{sname(e.sport)} · {tr(LEVEL[e.level], lang)} · {tr(e.city, lang)} · {e.winners.length} {ru ? 'призёров из Узбекистана' : 'oʻzbekistonlik sovrindor'}</small></span></a></li>
-      ))}
-    </ul>
+    <EventCards list={recent} lang={lang} />
   </section>
 
   <section class="st-sec">
@@ -93,14 +98,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
 
   <section class="st-sec">
     <h2>{ru ? 'Атлеты' : 'Sportchilar'}</h2>
-    <div class="st-ath">
-      {athletes.slice(0, 12).map((a) => (
-        <a class="st-a" href={href(lang, 'silovye', 'atlet', a.slug)}>
-          <span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span>
-          <span><strong>{a.name}</strong><span>{sname(a.sport)} · {tr(a.category, lang)}</span></span>
-        </a>
-      ))}
-    </div>
+    <ChampCards list={withPhotoFirst(athletes).slice(0, 12)} lang={lang} />
     {athletes.length > 12 && <a class="more" href={href(lang, 'silovye', 'atlety')}>{ru ? `Все атлеты (${athletes.length})` : `Barcha sportchilar (${athletes.length})`} →</a>}
   </section>
 

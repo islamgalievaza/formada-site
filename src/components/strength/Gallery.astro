@@ -1,0 +1,17 @@
+---
+// 17.12.2026 v1.3: галерея турнира — кадры с подписью и источником.
+import type { Lang } from '../../i18n';
+import { tr, type GPhoto } from '../../data/strength';
+interface Props { list: GPhoto[]; lang: Lang; title?: string }
+const { list, lang, title } = Astro.props; const ru = lang === 'ru';
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+---
+{list.length > 0 && (
+  <section class="st-sec">
+    <h2>{title ?? (ru ? 'Фото' : 'Suratlar')}</h2>
+    <div class="gal">{list.map((p) => (
+      <figure><img src={p.src} alt={p.caption ? tr(p.caption, lang) : ''} width="800" height="600" loading="lazy" />
+        <figcaption>{p.caption && <>{tr(p.caption, lang)} </>}<span>{p.credit} · <a href={p.url} rel="nofollow noopener">{host(p.url)}</a></span></figcaption></figure>
+    ))}</div>
+  </section>
+)}

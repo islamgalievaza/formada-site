@@ -2,11 +2,13 @@
 // 17.12.2026: страница турнира: где, когда, призёры из Узбекистана, источники.
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
-import StrengthPhoto from '../../components/StrengthPhoto.astro';
+import Hero from './Hero.astro';
+import ChampCards from './ChampCards.astro';
+import Gallery from './Gallery.astro';
 import Lifts from '../Lifts.astro';
 import { href, type Lang } from '../../i18n';
 import { crumbsLd } from '../../crumbs';
-import { events, athletes, sportById, tr, fmtDate, LEVEL, medal, host, wcat, wres, eventPhoto, medalsOf, medalLine, seriesOf, SEC, ROOT, type Event } from '../../data/strength';
+import { events, athletes, sportById, tr, fmtDate, LEVEL, medal, host, wcat, wres, eventPhoto, medalsOf, medalLine, seriesOf, SEC, ROOT, eventCover, galleryOf, withPhotoFirst, type Event } from '../../data/strength';
 import '../../styles/strength.css';
 const { e } = Astro.props as { lang: Lang; e: Event };
 const lang = Astro.props.lang as Lang; const ru = lang === 'ru';
@@ -16,6 +18,7 @@ const wins = [...e.winners].sort((a, b) => (typeof a.place === 'number' ? a.plac
 const gold = wins.filter((w) => w.place === 1).length;
 const m = e.medal_table ? { ...e.medal_table, n: wins.length } : medalsOf(wins); const ml = medalLine(m, lang);
 const ser = seriesOf(e); const i = ser.findIndex((x) => x.id === e.id); const prev = ser[i - 1]; const next = ser[i + 1];
+const faces = withPhotoFirst([...new Set(wins.map((w) => w.slug).filter(Boolean))].map((x) => athletes.find((a) => a.slug === x)!).filter(Boolean)).slice(0, 16);
 const ourCount = new Set(wins.map((w) => w.name)).size;
 const items = [{ name: 'Formada', url: href(lang) }, ROOT(e.sport, lang), ...(isArmE ? [] : [{ name: tr(s.name, lang), url: href(lang, 'silovye', s.slug) }]), { name }];
 const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'turnir', e.id)), { '@context': 'https://schema.org', '@type': 'SportsEvent', name, startDate: e.date, ...(e.date_end ? { endDate: e.date_end } : {}), eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'Place', name: tr(e.city, 'ru'), address: `${tr(e.city, 'ru')}, ${tr(e.country, 'ru')}` }, sport: tr(s.name, 'ru'),
@@ -24,20 +27,24 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'turnir', e.id)), { '@co
 ---
 <Base lang={lang} title={ru ? `${name}: итоги и призёры из Узбекистана | Formada` : `${name}: natijalar va oʻzbekistonlik sovrindorlar | Formada`}
   description={ru ? `${name}, ${fmtDate(e.date, 'ru', e.date_end)}, ${tr(e.city, 'ru')}. Призёры из Узбекистана: ${wins.length}${gold ? `, из них ${gold} золото` : ''}. Источники — протоколы и федерация.` : `${name}, ${fmtDate(e.date, 'uz', e.date_end)}, ${tr(e.city, 'uz')}. Oʻzbekistonlik sovrindorlar: ${wins.length}.`}
-  route={`${SX}/turnir/${e.id}`} image={eventPhoto(e.id)?.src} jsonld={ld}>
-  <section class="page-head">
-    <Crumbs items={items.slice(0, -1)} />
-    <h1>{name}</h1>
-    <p class="lead">{fmtDate(e.date, lang, e.date_end)} · {tr(e.city, lang)}, {tr(e.country, lang)} · {tr(LEVEL[e.level], lang)} · {tr(s.name, lang)}</p>
-  </section>
-  {wins.length > 0 && <p class="st-answer"><b>{ru ? 'Узбекистан' : 'Oʻzbekiston'}:</b> {ml ? `${ml}.` : ''} {ru ? `В топе протокола — ${m.n} ${m.n % 10 === 1 && m.n % 100 !== 11 ? 'место' : m.n % 10 >= 2 && m.n % 10 <= 4 && (m.n % 100 < 10 || m.n % 100 >= 20) ? 'места' : 'мест'}.` : `Bayonnoma yuqorisida — ${m.n} ta oʻrin.`}</p>}
+  route={`${SX}/turnir/${e.id}`} image={eventCover(e)?.src} jsonld={ld}>
+  <Crumbs items={items.slice(0, -1)} />
+  <Hero p={eventCover(e)} lang={lang} kicker={`${tr(s.short, lang)} · ${tr(LEVEL[e.level], lang)}`} title={name}
+    lead={`${fmtDate(e.date, lang, e.date_end)} · ${tr(e.city, lang)}, ${tr(e.country, lang)}`}
+    stats={(m.g + m.s + m.b) > 0 ? [{ n: m.g, t: ru ? 'золото' : 'oltin' }, { n: m.s, t: ru ? 'серебро' : 'kumush' }, { n: m.b, t: ru ? 'бронза' : 'bronza' }] : []} />
+  {wins.length > 0 && <p class="st-answer"><b>{ru ? 'Узбекистан' : 'Oʻzbekiston'}:</b> {ml ? `${ml}.` : ''} {e.medal_table ? (ru ? `${e.medal_table.rank ? `${e.medal_table.rank}-е место в медальном зачёте` : 'Медальный зачёт'}${e.medal_table.countries ? ` среди ${e.medal_table.countries} стран` : ''}.` : `${e.medal_table.rank ? `Medallar hisobida ${e.medal_table.rank}-oʻrin` : ''}${e.medal_table.countries ? ` (${e.medal_table.countries} davlat)` : ''}.`) : <>{ru ? `В топе протокола — ${m.n} ${m.n % 10 === 1 && m.n % 100 !== 11 ? 'место' : m.n % 10 >= 2 && m.n % 10 <= 4 && (m.n % 100 < 10 || m.n % 100 >= 20) ? 'места' : 'мест'}.` : `Bayonnoma yuqorisida — ${m.n} ta oʻrin.`}</>}</p>}
   <dl class="st-facts">
     <div><dt>{ru ? 'Даты' : 'Sana'}</dt><dd>{fmtDate(e.date, lang, e.date_end)}</dd></div>
     <div><dt>{ru ? 'Город' : 'Shahar'}</dt><dd>{tr(e.city, lang)}, {tr(e.country, lang)}</dd></div>
     <div><dt>{ru ? 'Уровень' : 'Daraja'}</dt><dd>{tr(LEVEL[e.level], lang)}{e.para ? (ru ? ' · параспорт' : ' · parasport') : ''}</dd></div>
-    <div><dt>{ru ? 'Наших в призах' : 'Sovrindorlarimiz'}</dt><dd>{ourCount}</dd></div>
+    <div><dt>{e.protocol ? (ru ? 'Атлетов в сборной' : 'Terma jamoada') : (ru ? 'Наших в призах' : 'Sovrindorlarimiz')}</dt><dd>{e.protocol ? e.protocol.length : ourCount}</dd></div>
   </dl>
-  <StrengthPhoto p={eventPhoto(e.id)} lang={lang} alt={name} eager />
+  {faces.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Наши призёры' : 'Bizning sovrindorlar'}</h2>
+      <ChampCards list={faces} lang={lang} scroll />
+    </section>
+  )}
   {e.note && <div class="st-prose"><p>{tr(e.note, lang)}</p></div>}
   {wins.length > 0 && !e.protocol ? (
     <section class="st-sec">
@@ -73,6 +80,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'turnir', e.id)), { '@co
   )}
   <p class="note">{ru ? 'В таблице — только спортсмены Узбекистана. Судейских баллов в открытых протоколах нет, поэтому их не показываем.' : 'Jadvalda faqat Oʻzbekiston sportchilari. Ochiq bayonnomalarda hakamlar ballari yoʻq.'}</p>
   {(prev || next) && (
+  <Gallery list={galleryOf(e.id)} lang={lang} title={ru ? 'Фото с турнира' : 'Musobaqadan suratlar'} />
     <nav class="st-series" aria-label={ru ? 'Этот турнир в другие годы' : 'Bu musobaqa boshqa yillarda'}>
       {prev ? <a href={href(lang, SX, 'turnir', prev.id)}><small>← {prev.date.slice(0, 4)}</small><span>{tr(prev.name, lang)}</span></a> : <span></span>}
       {next && <a class="nx" href={href(lang, SX, 'turnir', next.id)}><small>{next.date.slice(0, 4)} →</small><span>{tr(next.name, lang)}</span></a>}

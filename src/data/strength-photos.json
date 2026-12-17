@@ -42,6 +42,55 @@
    "url": "https://uzfbf.pro/ru/athletes",
    "tier": "E"
   },
+  "mikhail-volinkin": {
+   "src": "/images/silovye/atlet/mikhail-volinkin.jpg",
+   "credit": "Mikhail Volinkin1, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mikhail_Volinkin_Arnold_Amateuer_Classics_USA_2018.jpg",
+   "tier": "A"
+  },
+  "pavel-umurzakov": {
+   "src": "/images/silovye/atlet/pavel-umurzakov.jpg",
+   "credit": "Mikhail Volinkin1, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pavel_Umurzakov_22.jpg",
+   "tier": "A"
+  },
+  "sergey-mandrik": {
+   "src": "/images/silovye/atlet/sergey-mandrik.jpg",
+   "credit": "PROFORM DINAMO (proformdinamo.com)",
+   "license": "источник",
+   "url": "https://proformdinamo.com/ru/blog/sergey-mandrik-trener-proform-dinamo",
+   "tier": "B"
+  },
+  "khurshid-khamraev": {
+   "src": "/images/silovye/atlet/khurshid-khamraev-2.jpg",
+   "credit": "WBPF / ABBF (wbpsf.org)",
+   "license": "источник",
+   "url": "https://www.wbpsf.org/",
+   "tier": "B"
+  },
+  "nasiba-tashpulatova": {
+   "src": "/images/silovye/atlet/nasiba-tashpulatova.jpg",
+   "credit": "Национальный паралимпийский комитет Узбекистана (Telegram @Paralympicuz)",
+   "license": "источник",
+   "url": "https://t.me/Paralympicuz/17513",
+   "tier": "B"
+  },
+  "orzugul-urolova": {
+   "src": "/images/silovye/atlet/orzugul-urolova.jpg",
+   "credit": "ЎзА (uza.uz), снимок с ЧМ Бахрейн 2026",
+   "license": "источник",
+   "url": "https://uza.uz/oz/posts/para-pauerlifting-boyicha-jahon-chempionatida-medallarimiz-soni-14-taga-yetdi_948263",
+   "tier": "B"
+  },
+  "khusniddin-usmanov": {
+   "src": "/images/silovye/atlet/khusniddin-usmanov.jpg",
+   "credit": "Национальный паралимпийский комитет Узбекистана (Telegram @Paralympicuz)",
+   "license": "источник",
+   "url": "https://t.me/Paralympicuz/17540",
+   "tier": "B"
+  },
   "ruza-kuzieva": {
    "src": "/images/silovye/atlet/ruza-kuzieva.jpg",
    "credit": "News of Bahrain",
@@ -128,13 +177,6 @@
    "url": "https://zamin.uz/en/sport/228802-uzbekistans-para-athletes-win-49-medals-and-set-4-records-at-the-world-championships.html",
    "tier": "E"
   },
-  "pl-para-worlds-2025-cairo": {
-   "src": "/images/silovye/turnir/pl-para-worlds-2025-cairo.jpg",
-   "credit": "World Para Powerlifting / paralympic.org",
-   "license": "источник",
-   "url": "https://www.paralympic.org/news/cairo-2025-china-shine-team-events-top-medals-11th-edition-concludes",
-   "tier": "E"
-  },
   "arm-waf-para-worlds-2026-delhi": {
    "src": "/images/silovye/turnir/arm-waf-para-worlds-2026-delhi.jpg",
    "credit": "WAF / PAFI (Asianet Newsable)",
@@ -185,6 +227,1276 @@
    "license": "CC BY-SA 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Alessio_Pavone_deadlift_European_Championship2022.jpg",
    "tier": "A"
+  }
+ },
+ "categories": {
+  "armrestling-muzhchiny": {
+   "src": "/images/silovye/kategoriya/armrestling-muzhchiny.jpg",
+   "credit": "Branko Radovanović / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:World_Cup_Sokol_Maric_20160507_DSC_4551.jpg",
+   "tier": "A"
+  },
+  "armrestling-zhenshchiny": {
+   "src": "/images/silovye/kategoriya/armrestling-zhenshchiny.jpg",
+   "credit": "Markuska / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Arm_Ma%C5%82gorzata_Ostrowska.jpg",
+   "tier": "A"
+  },
+  "paraarmrestling-sidya": {
+   "src": "/images/silovye/kategoriya/paraarmrestling-sidya.jpg",
+   "credit": "Australian Paralympic Committee (автор неизвестен) / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Australian_Paralympians_-_Giddy_and_Barrett_arm_wrestle_-_3b_-_scan.jpg",
+   "tier": "A"
+  },
+  "plyazhnyy-bodibilding": {
+   "src": "/images/silovye/kategoriya/plyazhnyy-bodibilding.jpg",
+   "credit": "Rikard Strömmer, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SBFF_SM_2019_Men%27s_Physique_Junior_Winners.jpg"
+  },
+  "fitnes-bikini": {
+   "src": "/images/silovye/kategoriya/fitnes-bikini.jpg",
+   "credit": "Rikard Strömmer, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SBFF_SM_2019_Bikini_Fitness_Veteran_Winners.jpg"
+  },
+  "velnes-fitnes": {
+   "src": "/images/silovye/kategoriya/velnes-fitnes.jpg",
+   "credit": "Rikard Strömmer, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SBFF_SM_2019_Wellness_Fitness_%2B163_cm_1-3.jpg"
+  },
+  "klassik-fizik": {
+   "src": "/images/silovye/kategoriya/klassik-fizik.jpg",
+   "credit": "Rikard Strömmer, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SBFF_SM_2019_Classic_Bodybuilding_%2B180_cm_Winners.jpg"
+  },
+  "zhenskiy-fizik": {
+   "src": "/images/silovye/kategoriya/zhenskiy-fizik.jpg",
+   "credit": "Rikard Strömmer, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SBFF_SM_2019_Women%27s_Physique_Veteran_Winners.jpg"
+  },
+  "bodibilding-muzhchiny": {
+   "src": "/images/silovye/kategoriya/bodibilding-muzhchiny.jpg",
+   "credit": "Rikard Strömmer, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SBFF_SM_2019_Bodybuilding_Veteran_40-49_y_Winners.jpg"
+  }
+ },
+ "gallery": {
+  "arm-aypg-2025-dubai": [
+   {
+    "src": "/images/silovye/galereya/arm-aypg-2025-dubai-1.jpg",
+    "caption": {
+     "ru": "Схватка в параармрестлинге на Юношеских Параазиатских играх, Дубай, 11 декабря 2025",
+     "uz": "Dubaydagi yoshlar Para Osiyo o‘yinlarida para armrestling bellashuvi, 2025-yil 11-dekabr"
+    },
+    "credit": "World Armwrestling Federation",
+    "url": "https://www.waf-armwrestling.com/dubai-2025-asian-youth-para-games/"
+   },
+   {
+    "src": "/images/silovye/galereya/arm-aypg-2025-dubai-2.jpg",
+    "caption": {
+     "ru": "Эмоции после победы в схватке, Дубай 2025",
+     "uz": "Bellashuvdagi g‘alabadan keyingi hayajon, Dubay 2025"
+    },
+    "credit": "World Armwrestling Federation",
+    "url": "https://www.waf-armwrestling.com/dubai-2025-asian-youth-para-games/"
+   }
+  ],
+  "arm-republic-tournament-2026-quyichirchiq": [
+   {
+    "src": "/images/silovye/galereya/arm-republic-tournament-2026-quyichirchiq-1.jpg",
+    "caption": {
+     "ru": "Награждение призёров турнира на приз клуба SHERZODARM, Куйичирчикский район",
+     "uz": "SHERZODARM klubi sovrini uchun turnir g‘oliblarini taqdirlash, Quyichirchiq tumani"
+    },
+    "credit": "ЎзА (uza.uz)",
+    "url": "https://uza.uz/uz/posts/armrestling-dolzarb-90-kundagi-musobaqalar-sport-bayramiga-aylanmoqda_885529"
+   }
+  ],
+  "arm-waf-worlds-2026-delhi": [
+   {
+    "src": "/images/silovye/galereya/arm-waf-worlds-2026-delhi-1.jpg",
+    "caption": {
+     "ru": "Схватка Россия — Индия у стола №4, чемпионат мира в Нью-Дели 2026",
+     "uz": "Rossiya — Hindiston bellashuvi, 4-stol, Nyu-Dehlidagi jahon chempionati 2026"
+    },
+    "credit": "DD India",
+    "url": "https://ddindia.co.in/2026/10/india-clinches-20-medals-at-world-armwrestling-championships-in-new-delhi/"
+   },
+   {
+    "src": "/images/silovye/galereya/arm-waf-worlds-2026-delhi-2.jpg",
+    "caption": {
+     "ru": "Судья проверяет захват перед стартом, Нью-Дели 2026",
+     "uz": "Hakam start oldidan qo‘l ushlashni tekshirmoqda, Nyu-Dehli 2026"
+    },
+    "credit": "PAFI / Deccan Chronicle",
+    "url": "https://www.deccanchronicle.com/sports/india-wins-20-medals-at-world-armwrestling-para-armwrestling-championships-2026-2000557"
+   },
+   {
+    "src": "/images/silovye/galereya/arm-waf-worlds-2026-delhi-3.jpg",
+    "caption": {
+     "ru": "Награждение: сборная — победитель командного зачёта с кубком, Нью-Дели 2026",
+     "uz": "Taqdirlash: jamoaviy hisob g‘olibi kubok bilan, Nyu-Dehli 2026"
+    },
+    "credit": "IANS / ap7am.com",
+    "url": "https://www.ap7am.com/en/138899/armwrestling-india-ends-first-ever-home-world-championship-with-59-medals"
+   }
+  ],
+  "arm-waf-para-worlds-2025-albena": [],
+  "arm-waf-para-worlds-2026-delhi": [],
+  "arm-uzbekistan-cup-2026": [],
+  "wbpf-world-2026-vientiane": [
+   {
+    "src": "/images/silovye/galereya/wbpf-world-2026-vientiane-1.jpg",
+    "caption": {
+     "ru": "Сборная Узбекистана с флагом после прибытия во Вьентьян, декабрь 2026",
+     "uz": "O‘zbekiston terma jamoasi bayroq bilan Vyentyanga yetib kelganidan keyin, 2026-yil dekabr"
+    },
+    "credit": "Бекназар Эралиев / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-sbornaya-uzfbf-gotova-k-startu-v-laose"
+   },
+   {
+    "src": "/images/silovye/galereya/wbpf-world-2026-vientiane-2.jpg",
+    "caption": {
+     "ru": "Сравнение на сцене 17-го чемпионата мира WBPF во Вьентьяне",
+     "uz": "Vyentyandagi 17-WBPF jahon chempionati sahnasida taqqoslash"
+    },
+    "credit": "Бекназар Эралиев / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-sbornaya-uzbekistana-na-chempionate-mira-wbpf-fotoreportazh"
+   },
+   {
+    "src": "/images/silovye/galereya/wbpf-world-2026-vientiane-3.jpg",
+    "caption": {
+     "ru": "Сборная Узбекистана идёт на взвешивание, чемпионат мира WBPF 2026",
+     "uz": "O‘zbekiston terma jamoasi tortishuvga ketmoqda, WBPF jahon chempionati 2026"
+    },
+    "credit": "Бекназар Эралиев / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-sbornaya-uzbekistana-na-chempionate-mira-wbpf-fotoreportazh"
+   },
+   {
+    "src": "/images/silovye/galereya/wbpf-world-2026-vientiane-4.jpg",
+    "caption": {
+     "ru": "Сборная Узбекистана с национальными флагами",
+     "uz": "O‘zbekiston terma jamoasi milliy bayroqlar bilan"
+    },
+    "credit": "Бекназар Эралиев / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-sbornaya-uzbekistana-na-chempionate-mira-wbpf-fotoreportazh-chast-2"
+   }
+  ],
+  "abbf-asia-58-2026-bangkok": [
+   {
+    "src": "/images/silovye/galereya/abbf-asia-58-2026-bangkok-1.jpg",
+    "caption": {
+     "ru": "Награждение на 58-м чемпионате Азии в Бангкоке: атлеты сборной Узбекистана в национальных флагах",
+     "uz": "Bangkokdagi 58-Osiyo chempionatida taqdirlash: O‘zbekiston terma jamoasi sportchilari milliy bayroqlarda"
+    },
+    "credit": "UzFBF (uzfbf.pro)",
+    "url": "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor"
+   },
+   {
+    "src": "/images/silovye/galereya/abbf-asia-58-2026-bangkok-2.jpg",
+    "caption": {
+     "ru": "Вручение медали чемпионата Азии 2026",
+     "uz": "2026-yilgi Osiyo chempionati medalini topshirish"
+    },
+    "credit": "UzFBF (uzfbf.pro)",
+    "url": "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor"
+   }
+  ],
+  "uz-cup-2026-termez": [
+   {
+    "src": "/images/silovye/galereya/uz-cup-2026-termez-1.jpg",
+    "caption": {
+     "ru": "Призёры с медалями на сцене Кубка Узбекистана в Термезе",
+     "uz": "Termizdagi O‘zbekiston kubogi sahnasida medal sohiblari"
+    },
+    "credit": "Фархад Маткаримов / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-v-termeze-blagodarnost-organizatoram"
+   },
+   {
+    "src": "/images/silovye/galereya/uz-cup-2026-termez-2.jpg",
+    "caption": {
+     "ru": "Награждение с дипломами, Кубок Узбекистана 2026",
+     "uz": "Diplomlar bilan taqdirlash, O‘zbekiston kubogi 2026"
+    },
+    "credit": "Фархад Маткаримов / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-v-termeze-blagodarnost-organizatoram"
+   },
+   {
+    "src": "/images/silovye/galereya/uz-cup-2026-termez-3.jpg",
+    "caption": {
+     "ru": "Тройка призёров позирует после награждения, Термез",
+     "uz": "Uchta sovrindor taqdirlashdan keyin poza ko‘rsatmoqda, Termiz"
+    },
+    "credit": "Фархад Маткаримов / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-v-termeze-fotoarkhiv-chast-2"
+   },
+   {
+    "src": "/images/silovye/galereya/uz-cup-2026-termez-4.jpg",
+    "caption": {
+     "ru": "Медаль надевают на шею призёру Кубка Узбекистана",
+     "uz": "O‘zbekiston kubogi sovrindoriga medal taqilmoqda"
+    },
+    "credit": "Фархад Маткаримов / UzFBF",
+    "url": "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-v-termeze-fotoarkhiv-chast-2"
+   }
+  ],
+  "abbf-asia-2025-bangkok": [
+   {
+    "src": "/images/silovye/galereya/abbf-asia-2025-bangkok-1.jpg",
+    "caption": {
+     "ru": "Призёры с медалями на сцене 57-го чемпионата Азии в Бангкоке, 2025",
+     "uz": "Bangkokdagi 57-Osiyo chempionati sahnasida medal sohiblari, 2025"
+    },
+    "credit": "Telegram-канал UzFBF (@bodybuildingfitnessuz)",
+    "url": "https://t.me/bodybuildingfitnessuz/2389"
+   }
+  ],
+  "pl-para-worlds-2026-bahrain": [
+   {
+    "src": "/images/silovye/galereya/pl-para-worlds-2026-bahrain-1.jpg",
+    "caption": {
+     "ru": "Сборная Узбекистана — чемпион мира в смешанном командном турнире, Манама 2026",
+     "uz": "O‘zbekiston terma jamoasi aralash jamoaviy bahsda jahon chempioni, Manama 2026"
+    },
+    "credit": "ЎзА (uza.uz)",
+    "url": "https://uza.uz/oz/posts/49-ta-medal-va-4-ta-jahon-rekordi-para-pauerliftingchilarimizning-muvaffaqiyati_949285"
+   },
+   {
+    "src": "/images/silovye/galereya/pl-para-worlds-2026-bahrain-2.jpg",
+    "caption": {
+     "ru": "Две женские команды Узбекистана на пьедестале ЧМ: золото и бронза",
+     "uz": "O‘zbekistonning ikki ayollar jamoasi JCh shohsupasida: oltin va bronza"
+    },
+    "credit": "НПК Узбекистана (Telegram @Paralympicuz)",
+    "url": "https://t.me/Paralympicuz/17544"
+   },
+   {
+    "src": "/images/silovye/galereya/pl-para-worlds-2026-bahrain-3.jpg",
+    "caption": {
+     "ru": "Акидахон Ахтамова после победы на чемпионате мира в Бахрейне",
+     "uz": "Aqidaxon Axtamova Bahrayndagi jahon chempionatida g‘alabadan so‘ng"
+    },
+    "credit": "НПК Узбекистана (Telegram @Paralympicuz)",
+    "url": "https://t.me/Paralympicuz/17519"
+   }
+  ],
+  "pl-para-nextgen-2025-cairo": [
+   {
+    "src": "/images/silovye/galereya/pl-para-nextgen-2025-cairo-2.jpg",
+    "caption": {
+     "ru": "Награждение на молодёжном чемпионате мира, Каир 2025",
+     "uz": "Yoshlar jahon chempionatida taqdirlash, Qohira 2025"
+    },
+    "credit": "ЎзА (uza.uz)",
+    "url": "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832"
+   }
+  ],
+  "pl-para-aypg-2025-dubai": [
+   {
+    "src": "/images/silovye/galereya/pl-para-aypg-2025-dubai-1.jpg",
+    "caption": {
+     "ru": "Подход в парапауэрлифтинге на Юношеских Параазиатских играх, Дубай 2025",
+     "uz": "Dubay 2025 yoshlar Para Osiyo o‘yinlarida para pauerlifting"
+    },
+    "credit": "Dubai 2025 AYPG Local Organising Committee / paralympic.org",
+    "url": "https://www.paralympic.org/feature/dubai-2025-asian-youth-para-games-new-benchmark"
+   }
+  ]
+ },
+ "facts": {
+  "saida-kuchieva": {
+   "ru": [
+    "В узбекских источниках — Saida Ko‘chiyeva",
+    "Чемпионка мира 2026 по параармрестлингу (WAF, Нью-Дели), нарушение зрения, до 50 кг",
+    "Серебро и бронза Юношеских Параазиатских игр 2025 в Дубае",
+    "В составе сборной на чемпионате мира 2025 в Албене"
+   ],
+   "uz": [
+    "O‘zbek manbalarida — Saida Ko‘chiyeva",
+    "2026-yilgi para armrestling bo‘yicha jahon chempioni (WAF, Nyu-Dehli), ko‘rish qobiliyati cheklanganlar, 50 kg gacha",
+    "Dubaydagi 2025-yilgi yoshlar Para Osiyo o‘yinlarida kumush va bronza",
+    "2025-yilgi Albena jahon chempionatida terma jamoa a’zosi"
+   ],
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/11/2026-Worlds-Para-Official-Results.pdf",
+    "https://t.me/Paralympicuz/13605",
+    "https://t.me/Paralympicuz/12595"
+   ]
+  },
+  "zokhid-turdialiev": {
+   "ru": [
+    "В узбекских источниках — Zohid Turdaliyev",
+    "Золото и серебро Юношеских Параазиатских игр 2025 в Дубае (нарушение зрения, 65 кг)",
+    "В составе сборной на чемпионате мира 2025 в Албене"
+   ],
+   "uz": [
+    "O‘zbek manbalarida — Zohid Turdaliyev",
+    "Dubaydagi 2025-yilgi yoshlar Para Osiyo o‘yinlarida oltin va kumush (ko‘rish qobiliyati cheklanganlar, 65 kg)",
+    "2025-yilgi Albena jahon chempionatida terma jamoa a’zosi"
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13605",
+    "https://t.me/Paralympicuz/12595",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf"
+   ]
+  },
+  "azizbek-salokhiddinov": {
+   "ru": [
+    "Золото Юношеских Параазиатских игр 2025 в Дубае (стоя, +65 кг)",
+    "Чемпион мира 2025 среди юниоров (стоя, +65 кг, правая рука)"
+   ],
+   "uz": [
+    "Dubaydagi 2025-yilgi yoshlar Para Osiyo o‘yinlarida oltin (tik turib, +65 kg)",
+    "2025-yilgi jahon chempionatida juniorlar o‘rtasida chempion (tik turib, +65 kg, o‘ng qo‘l)"
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13605",
+    "https://t.me/Paralympicuz/12595",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  "akmalkhon-khayrullakhonov": {
+   "ru": [
+    "Золото и серебро Юношеских Параазиатских игр 2025 в Дубае (нарушение зрения, 65 кг)",
+    "В составе сборной на чемпионате мира 2025 в Албене"
+   ],
+   "uz": [
+    "Dubaydagi 2025-yilgi yoshlar Para Osiyo o‘yinlarida oltin va kumush (ko‘rish qobiliyati cheklanganlar, 65 kg)",
+    "2025-yilgi Albena jahon chempionatida terma jamoa a’zosi"
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13605",
+    "https://t.me/Paralympicuz/12595",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf"
+   ]
+  },
+  "akbar-bozorov": {
+   "ru": [
+    "Серебро и бронза Юношеских Параазиатских игр 2025 в Дубае (стоя, 65 кг)",
+    "В составе сборной на чемпионате мира 2025 в Албене"
+   ],
+   "uz": [
+    "Dubaydagi 2025-yilgi yoshlar Para Osiyo o‘yinlarida kumush va bronza (tik turib, 65 kg)",
+    "2025-yilgi Albena jahon chempionatida terma jamoa a’zosi"
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13605",
+    "https://t.me/Paralympicuz/12595",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf"
+   ]
+  },
+  "shakhboz-abdunabiev": {
+   "ru": [
+    "Чемпион мира 2025 среди юниоров в параармрестлинге сидя (левая и правая рука), Албена"
+   ],
+   "uz": [
+    "2025-yilgi jahon chempionatida juniorlar o‘rtasida o‘tirib bellashish bo‘yicha chempion (chap va o‘ng qo‘l), Albena"
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/12595",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  "khumoyun-ulmasov": {
+   "ru": [
+    "В узбекских источниках — Humoyun O‘lmasov",
+    "Чемпион мира 2025 среди юниоров в параармрестлинге стоя, Албена"
+   ],
+   "uz": [
+    "O‘zbek manbalarida — Humoyun O‘lmasov",
+    "2025-yilgi jahon chempionatida juniorlar o‘rtasida tik turib bellashish bo‘yicha chempion, Albena"
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/12595",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  "farangiz-asatillaeva": {
+   "ru": [
+    "Джизакская область, воспитанница спортшколы Зааминского района",
+    "Серебро (левая рука) и бронза (правая рука) чемпионата мира 2026 в Нью-Дели среди молодёжи, до 80 кг"
+   ],
+   "uz": [
+    "Jizzax viloyati, Zomin tumani sport maktabi tarbiyalanuvchisi",
+    "2026-yilgi Nyu-Dehli jahon chempionatida yoshlar o‘rtasida 80 kg vaznda kumush (chap qo‘l) va bronza (o‘ng qo‘l)"
+   ],
+   "sources": [
+    "https://uza.uz/uz/posts/jizzaxlik-sportchi-armrestling-boyicha-zhahon-chempionatida-ikki-medal-oldi_936465"
+   ]
+  },
+  "sultonbek-nematullaev": {
+   "ru": [
+    "Чемпион Азии 2016 (Ташкент) в своей весовой категории",
+    "Серебро чемпионата мира 2025 в Албене, Grand Master (50+), 80 кг, левая рука"
+   ],
+   "uz": [
+    "2016-yilgi Osiyo chempioni (Toshkent) o‘z vazn toifasida",
+    "2025-yilgi Albena jahon chempionatida kumush, Grand Master (50+), 80 kg, chap qo‘l"
+   ],
+   "sources": [
+    "https://uza.uz/en/posts/the-xv-asian-armwrestling-championship-ended-in-tashkent-04-05-2016",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Official-Results.pdf"
+   ]
+  },
+  "dmitriy-dokuchaev": {
+   "ru": [
+    "Заведующий кафедрой физвоспитания и спорта Ташкентского государственного юридического университета",
+    "Абсолютный чемпион Узбекистана (правая и левая рука)",
+    "Чемпион Азии (Самарканд, до 85 кг) и двукратный победитель чемпионата Азии в Дубае",
+    "Три золота международного турнира в Калгари (Канада), включая армфайт"
+   ],
+   "uz": [
+    "Toshkent davlat yuridik universiteti jismoniy tarbiya va sport kafedrasi mudiri",
+    "O‘zbekistonning mutlaq chempioni (o‘ng va chap qo‘l)",
+    "Osiyo chempioni (Samarqand, 85 kg gacha) va Dubaydagi Osiyo chempionatida ikki oltin",
+    "Kanadaning Kalgari shahridagi xalqaro turnirda uchta oltin, armfayt ham"
+   ],
+   "sources": [
+    "https://tsul.uz/en/news/581/Events/dropdown",
+    "https://tsul.uz/en/news/384/Study/dropdown",
+    "https://tsul.uz/en/news/764/Events/dropdown",
+    "https://tsul.uz/en/news/1202/Study/dropdown"
+   ]
+  },
+  "umidjon-akhmedov": {
+   "ru": [
+    "11-кратный чемпион мира и 10-кратный чемпион Азии по параармрестлингу",
+    "Заслуженный мастер спорта Республики Узбекистан"
+   ],
+   "uz": [
+    "Para armrestling bo‘yicha 11 karra jahon va 10 karra Osiyo chempioni",
+    "O‘zbekiston Respublikasida xizmat ko‘rsatgan sport ustasi"
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/11960"
+   ]
+  },
+  "abduvakhob-boltaboev": {
+   "ru": [
+    "Чемпион Азии 2025 (Бангкок) в мужском атлетик-физике",
+    "Amateur Olympia 2026 (Лас-Вегас): 1-е место в Classic Physique, класс D, и 2-е среди новичков",
+    "Входил в сборную на чемпионат мира WBPF 2026 во Вьентьяне"
+   ],
+   "uz": [
+    "2025-yilgi Osiyo chempioni (Bangkok), erkaklar atletik-fizik",
+    "Amateur Olympia 2026 (Las-Vegas): Classic Physique D sinfida 1-o‘rin, yangi boshlovchilar orasida 2-o‘rin",
+    "2026-yilgi WBPF jahon chempionatida (Vyentyan) terma jamoa tarkibida"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2389",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23",
+    "https://t.me/bodybuildingfitnessuz/2955"
+   ]
+  },
+  "khurshid-khamraev": {
+   "ru": [
+    "Чемпион Азии 2026 в бодибилдинге свыше 100 кг — на первом же международном старте",
+    "5-е место на чемпионате мира WBPF 2026, свыше 100 кг",
+    "Чемпион Узбекистана 2026, свыше 100 кг",
+    "Подготовку поддержал клуб FIT CITY"
+   ],
+   "uz": [
+    "100 kg dan yuqori bodibilding bo‘yicha 2026-yilgi Osiyo chempioni — ilk xalqaro startidayoq",
+    "2026-yilgi WBPF jahon chempionatida 100 kg dan yuqori toifada 5-o‘rin",
+    "2026-yilgi O‘zbekiston chempioni, 100 kg dan yuqori",
+    "Tayyorgarligini FIT CITY klubi qo‘llab-quvvatlagan"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2828",
+    "https://t.me/bodybuildingfitnessuz/2799",
+    "https://uzfbf.pro/ru/events/2026-tretiy-den-chempionata-mira-wbpf-serebro-abbosa-tairova-i-dva-finalist",
+    "https://t.me/bodybuildingfitnessuz/2736"
+   ]
+  },
+  "rozibek-khakimov": {
+   "ru": [
+    "Серебро чемпионата Азии 2025, бодибилдинг до 90 кг",
+    "3-е место на Amateur Olympia 2026, Light Heavyweight",
+    "В списке лучших спортсменов UzFBF 2025"
+   ],
+   "uz": [
+    "2025-yilgi Osiyo chempionati kumushi, bodibilding 90 kg gacha",
+    "Amateur Olympia 2026: Light Heavyweight toifasida 3-o‘rin",
+    "UzFBFning 2025-yilgi eng yaxshi sportchilari ro‘yxatida"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2389",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  "abramjon-kurbonboev": {
+   "ru": [
+    "Из Джизака",
+    "Абсолютный чемпион Кубка Узбекистана 2026 (Термез) в атлетик-физике",
+    "Выступал за сборную на чемпионате мира WBPF 2026"
+   ],
+   "uz": [
+    "Jizzaxdan",
+    "O‘zbekiston kubogi 2026 (Termiz) atletik-fizik bo‘yicha mutlaq g‘olibi",
+    "2026-yilgi WBPF jahon chempionatida terma jamoa uchun chiqdi"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-2026-v-termeze-itogi-i-absolyutnye-pobediteli",
+    "https://t.me/bodybuildingfitnessuz/2955"
+   ]
+  },
+  "javlonbek-muradov": {
+   "ru": [
+    "Чемпион мира WBPF 2025 (Батам) в спорт-физике свыше 180 см",
+    "Международный тренер — Александр Мартынкин"
+   ],
+   "uz": [
+    "2025-yilgi WBPF jahon chempioni (Batam), sport-fizik 180 sm dan yuqori",
+    "Xalqaro murabbiyi — Aleksandr Martinkin"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2431",
+    "https://t.me/bodybuildingfitnessuz/2432"
+   ]
+  },
+  "jakhongir-juraev": {
+   "ru": [
+    "1-е место на Arnold Classic 2025 среди любителей, бодибилдинг",
+    "Отобран в национальную сборную UzFBF",
+    "В списке лучших спортсменов UzFBF 2025"
+   ],
+   "uz": [
+    "Arnold Classic 2025 havaskorlar bellashuvida bodibilding bo‘yicha 1-o‘rin",
+    "UzFBF milliy terma jamoasiga saralangan",
+    "UzFBFning 2025-yilgi eng yaxshi sportchilari ro‘yxatida"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2025-arnold-classic-sports-festival-usa-2025",
+    "https://uzfbf.pro/ru/athletes",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  "bakhshula-sayfulaev": {
+   "ru": [
+    "1-е место на Arnold Classic 2025 среди любителей, бодибилдинг мастера",
+    "6-е место на Amateur Olympia 2026, мастера 35+"
+   ],
+   "uz": [
+    "Arnold Classic 2025 havaskorlar bellashuvida bodibilding masterlar orasida 1-o‘rin",
+    "Amateur Olympia 2026: masterlar 35+ toifasida 6-o‘rin"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2025-arnold-classic-sports-festival-usa-2025",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23"
+   ]
+  },
+  "islom-ergashev": {
+   "ru": [
+    "3-е место на Arnold Classic 2025 среди любителей, классический бодибилдинг",
+    "5-е место на Amateur Olympia 2026, Classic Physique, класс B"
+   ],
+   "uz": [
+    "Arnold Classic 2025 havaskorlar bellashuvida klassik bodibilding bo‘yicha 3-o‘rin",
+    "Amateur Olympia 2026: Classic Physique B sinfida 5-o‘rin"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2025-arnold-classic-sports-festival-usa-2025",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23"
+   ]
+  },
+  "shokhrukhmirzo-ergashev": {
+   "ru": [
+    "1-е место на Amateur Olympia 2026 (Лас-Вегас), бодибилдинг Light Heavyweight"
+   ],
+   "uz": [
+    "Amateur Olympia 2026 (Las-Vegas): Light Heavyweight bodibilding toifasida 1-o‘rin"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23"
+   ]
+  },
+  "izzatullo-khasanov": {
+   "ru": [
+    "Абсолютный чемпион Узбекистана 2026 в мужском спорт-физике",
+    "Выступает за команду PROFORM DINAMO / Generation Iron Gym Uzbekistan"
+   ],
+   "uz": [
+    "Erkaklar sport-fizik bo‘yicha 2026-yilgi O‘zbekiston mutlaq chempioni",
+    "PROFORM DINAMO / Generation Iron Gym Uzbekistan jamoasi sportchisi"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2737",
+    "https://t.me/bodybuildingfitnessuz/2736"
+   ]
+  },
+  "zakhro-kamilova": {
+   "ru": [
+    "Абсолютная чемпионка Узбекистана 2026 в женском модель-физике",
+    "Победительница категории «модель-физик, женщины до 21 года» на чемпионате Узбекистана 2026"
+   ],
+   "uz": [
+    "Ayollar model-fizik bo‘yicha 2026-yilgi O‘zbekiston mutlaq chempioni",
+    "2026-yilgi O‘zbekiston chempionatida «model-fizik, 21 yoshgacha ayollar» toifasi g‘olibi"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2739",
+    "https://t.me/bodybuildingfitnessuz/2736"
+   ]
+  },
+  "mikhail-volinkin": {
+   "ru": [
+    "Родился в 1994 году, с четырёх лет живёт в Ташкенте",
+    "Абсолютный победитель Arnold Classic Amateur 2018 — первый атлет из Центральной Азии с про-картой IFBB Pro League",
+    "Дебют среди профессионалов — Arnold Classic 2019, в том же году Monsterzym Pro в Сеуле",
+    "Чемпион мира WBPF среди юниоров (по Википедии — 2013 и 2014)"
+   ],
+   "uz": [
+    "1994-yilda tug‘ilgan, to‘rt yoshidan Toshkentda yashaydi",
+    "Arnold Classic Amateur 2018 mutlaq g‘olibi — IFBB Pro League pro-kartasini olgan Markaziy Osiyodagi birinchi sportchi",
+    "Professionallar orasidagi debyuti — Arnold Classic 2019, o‘sha yili Seulda Monsterzym Pro",
+    "Yoshlar o‘rtasida WBPF jahon chempioni (Vikipediyaga ko‘ra 2013 va 2014)"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mikhail_Volinkin",
+    "https://uzfbf.pro/ru/athletes",
+    "https://uzfbf.pro/ru/events/2026-ifbb-pro-i-ifbb-pro-league-kakaya-liga-vedet-na-olimpiyu"
+   ]
+  },
+  "pavel-umurzakov": {
+   "ru": [
+    "Родился в 1976 году в Джалал-Абаде (Кыргызстан), с 1989 года живёт в Ташкенте",
+    "Четырёхкратный чемпион мира WBPF: 2016, 2018, 2019, 2021 — первый чемпион мира в истории узбекского бодибилдинга",
+    "Двукратный чемпион Азии (2015, 2018), абсолютный чемпион Узбекистана 2014 и 2016",
+    "Arnold Classic 2022: золото у мастеров и бронза до 90 кг"
+   ],
+   "uz": [
+    "1976-yilda Jalolobodda (Qirg‘iziston) tug‘ilgan, 1989-yildan Toshkentda yashaydi",
+    "To‘rt karra WBPF jahon chempioni: 2016, 2018, 2019, 2021 — o‘zbek bodibildingi tarixidagi birinchi jahon chempioni",
+    "Ikki karra Osiyo chempioni (2015, 2018), 2014 va 2016-yillarda O‘zbekiston mutlaq chempioni",
+    "Arnold Classic 2022: masterlar orasida oltin va 90 kg gacha bronza"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/athletes",
+    "https://en.wikipedia.org/wiki/Pavel_Umurzakov",
+    "https://uzfbf.pro/ru/events/2022-arnold-classic-sports-festival-2022",
+    "https://uzfbf.pro/ru/events/2016-chempionat-mira-bodibildingu-fitnesu-wbpf-2016"
+   ]
+  },
+  "sergey-mandrik": {
+   "ru": [
+    "Рост 190 см, один из самых крупных бодибилдеров Азии",
+    "С октября 2026 года — атлет сборной Узбекистана (UzFBF) и тренер клуба PROFORM DINAMO в Ташкенте",
+    "Siberian Power Show 2026 (Красноярск): 2-е место в IFBB Semi-Pro свыше 100 кг и 4-е среди профессионалов",
+    "До бодибилдинга выступал в жиме лёжа без экипировки: 230 кг в 2021 году (НАП)"
+   ],
+   "uz": [
+    "Bo‘yi 190 sm, Osiyodagi eng yirik bodibilderlardan biri",
+    "2026-yil oktabridan O‘zbekiston terma jamoasi (UzFBF) sportchisi va Toshkentdagi PROFORM DINAMO klubi murabbiyi",
+    "Siberian Power Show 2026 (Krasnoyarsk): IFBB Semi-Pro 100 kg dan yuqori toifada 2-o‘rin, professionallar orasida 4-o‘rin",
+    "Bodibildingdan oldin ekipirovkasiz shtanga ko‘tarib yotishda chiqqan: 2021-yilda 230 kg (NAP)"
+   ],
+   "sources": [
+    "https://proformdinamo.com/ru/blog/sergey-mandrik-trener-proform-dinamo",
+    "https://proformdinamo.com/ru/trainers",
+    "https://t.me/bodybuildingfitnessuz/2876",
+    "https://t.me/bodybuildingfitnessuz/2901"
+   ]
+  },
+  "abbos-tairov": {
+   "ru": [
+    "Серебро чемпионата мира WBPF 2026 (Вьентьян) в атлетик-физике",
+    "Чемпион Азии 2026 (58-й ЧА, Бангкок), атлетик-физик",
+    "Абсолютный чемпион Узбекистана 2026 в атлетик-физике",
+    "Абсолютный победитель регионального чемпионата в Джизаке 2026"
+   ],
+   "uz": [
+    "2026-yilgi WBPF jahon chempionati kumushi (Vyentyan), atletik-fizik",
+    "2026-yilgi Osiyo chempioni (58-chempionat, Bangkok), atletik-fizik",
+    "Atletik-fizik bo‘yicha 2026-yilgi O‘zbekiston mutlaq chempioni",
+    "2026-yilgi Jizzax viloyat chempionatining mutlaq g‘olibi"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-abbos-tairov-zavoeval-serebro-na-chempionate-mira-wbpf",
+    "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://t.me/bodybuildingfitnessuz/2718"
+   ]
+  },
+  "andrey-fedorov": {
+   "ru": [
+    "Чемпион Азии 2026 в бодибилдинге до 100 кг — после пяти лет международных стартов с серебром и бронзой",
+    "Боролся за абсолютный титул «Мистер Азия» 2026, уступил один балл",
+    "4-е место на чемпионате мира WBPF 2026, до 100 кг",
+    "Чемпион Узбекистана 2026, до 100 кг"
+   ],
+   "uz": [
+    "100 kg gacha bodibilding bo‘yicha 2026-yilgi Osiyo chempioni — besh yillik xalqaro startlar, kumush va bronzalardan keyin",
+    "2026-yilgi «Mister Osiyo» mutlaq unvoni uchun kurashdi, bir ballga yutqazdi",
+    "2026-yilgi WBPF jahon chempionatida 100 kg gacha 4-o‘rin",
+    "2026-yilgi O‘zbekiston chempioni, 100 kg gacha"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2827",
+    "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+    "https://uzfbf.pro/ru/events/2026-tretiy-den-chempionata-mira-wbpf-serebro-abbosa-tairova-i-dva-finalist",
+    "https://t.me/bodybuildingfitnessuz/2736"
+   ]
+  },
+  "regina-mengnorova": {
+   "ru": [
+    "Чемпионка Узбекистана 2026, атлетик-физик до 165 см",
+    "4-е место на чемпионате Азии 2026 в женском спорт-физике — прошла отбор в финальную пятёрку"
+   ],
+   "uz": [
+    "2026-yilgi O‘zbekiston chempioni, atletik-fizik 165 sm gacha",
+    "2026-yilgi Osiyo chempionatida ayollar sport-fizik bo‘yicha 4-o‘rin — finaldagi beshlikka saralandi"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor"
+   ]
+  },
+  "umarjon-khujanov": {
+   "ru": [
+    "Из Карши",
+    "Абсолютный чемпион Кубка Узбекистана 2026 (Термез) по бодибилдингу",
+    "Выступал за сборную на чемпионате мира WBPF 2026"
+   ],
+   "uz": [
+    "Qarshidan",
+    "O‘zbekiston kubogi 2026 (Termiz) bodibilding bo‘yicha mutlaq g‘olibi",
+    "2026-yilgi WBPF jahon chempionatida terma jamoa uchun chiqdi"
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-2026-v-termeze-itogi-i-absolyutnye-pobediteli",
+    "https://t.me/bodybuildingfitnessuz/2955"
+   ]
+  },
+  "valeriy-stoyanov": {
+   "ru": [
+    "Абсолютный чемпион Узбекистана 2026 по бодибилдингу и победитель среди мастеров 40–49",
+    "Бронза чемпионата Азии 2026, до 75 кг",
+    "4-е место на чемпионате мира WBPF 2026 среди мастеров",
+    "Поездки на чемпионаты Азии и мира оплатил генеральный спонсор PROFORM DINAMO"
+   ],
+   "uz": [
+    "Bodibilding bo‘yicha 2026-yilgi O‘zbekiston mutlaq chempioni va 40–49 yoshli masterlar g‘olibi",
+    "2026-yilgi Osiyo chempionati bronzasi, 75 kg gacha",
+    "2026-yilgi WBPF jahon chempionatida masterlar orasida 4-o‘rin",
+    "Osiyo va jahon chempionatlariga safarini bosh homiy PROFORM DINAMO to‘lagan"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2729",
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+    "https://uzfbf.pro/ru/events/2026-valeriy-stoyanov-zanyal-4-e-mesto-na-chempionate-mira-wbpf"
+   ]
+  },
+  "vitaliy-skripachev": {
+   "ru": [
+    "Серебро чемпионата Азии 2025, бодибилдинг до 100 кг",
+    "Arnold Classic 2022 — 4-е место свыше 100 кг (на странице атлетов UzFBF указано 3-е место до 90 кг, источники расходятся)",
+    "В списке лучших спортсменов UzFBF 2025"
+   ],
+   "uz": [
+    "2025-yilgi Osiyo chempionati kumushi, bodibilding 100 kg gacha",
+    "Arnold Classic 2022 — 100 kg dan yuqori toifada 4-o‘rin (UzFBF sportchilar sahifasida 90 kg gacha 3-o‘rin deyilgan, manbalar farq qiladi)",
+    "UzFBFning 2025-yilgi eng yaxshi sportchilari ro‘yxatida"
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2389",
+    "https://uzfbf.pro/ru/events/2022-arnold-classic-sports-festival-2022",
+    "https://uzfbf.pro/ru/athletes",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  "nasiba-tashpulatova": {
+   "ru": [
+    "Чемпионка мира 2026 (Манама) до 45 кг — 109 кг.",
+    "Две бронзы чемпионата мира 2025 в Каире до 45 кг: лучший подход 111 кг, сумма 325 кг.",
+    "Серебро Параазиатских игр 2026 до 50 кг — 123 кг.",
+    "Два золота открытого чемпионата Азии и Океании 2026 в Бангкоке (50 кг)."
+   ],
+   "uz": [
+    "2026-yilgi jahon chempioni (Manama), 45 kg — 109 kg.",
+    "Qohira-2025 jahon chempionatida 45 kg toifasida 2 ta bronza: eng yaxshi urinish 111 kg, umumiy 325 kg.",
+    "2026-yilgi Para Osiyo o‘yinlarida 50 kg toifasida kumush — 123 kg.",
+    "Bangkok-2026 Osiyo-Okeaniya ochiq chempionatida 2 ta oltin (50 kg)."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17513",
+    "https://t.me/Paralympicuz/12962",
+    "https://t.me/Paralympicuz/16543",
+    "https://t.me/Paralympicuz/14696"
+   ]
+  },
+  "orzugul-urolova": {
+   "ru": [
+    "Чемпионка мира 2026 (Манама) до 86 кг.",
+    "Серебро Параазиатских игр 2026 до 86 кг — 136 кг."
+   ],
+   "uz": [
+    "2026-yilgi jahon chempioni (Manama), 86 kg.",
+    "2026-yilgi Para Osiyo o‘yinlarida 86 kg toifasida kumush — 136 kg."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17536",
+    "https://uza.uz/oz/posts/para-pauerlifting-boyicha-jahon-chempionatida-medallarimiz-soni-14-taga-yetdi_948263",
+    "https://t.me/Paralympicuz/16797"
+   ]
+  },
+  "khusniddin-usmanov": {
+   "ru": [
+    "Серебро чемпионата мира 2026 до 107 кг — 229 кг.",
+    "Золото ЧМ 2026 в смешанном командном турнире."
+   ],
+   "uz": [
+    "2026-yilgi jahon chempionatida 107 kg toifasida kumush — 229 kg.",
+    "JCh-2026 aralash jamoaviy bahsida oltin."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17540",
+    "https://www.instagram.com/p/Dgc2ZPtgbs8/"
+   ]
+  },
+  "muslima-nuriddinova": {
+   "ru": [
+    "Чемпионка мира 2025 (Каир) до 61 кг — сумма 353 кг; первая узбекистанка — чемпионка мира по парапауэрлифтингу.",
+    "Чемпионка Параазиатских игр 2026 до 61 кг — 129 кг.",
+    "Серебро чемпионата мира 2026 до 61 кг — 125 кг."
+   ],
+   "uz": [
+    "2025-yilgi jahon chempioni (Qohira), 61 kg — umumiy 353 kg; para pauerlifting bo‘yicha ilk o‘zbekistonlik ayol jahon chempioni.",
+    "2026-yilgi Para Osiyo o‘yinlari chempioni, 61 kg — 129 kg.",
+    "2026-yilgi jahon chempionatida 61 kg toifasida kumush — 125 kg."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/12972",
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimiz-jahon-chempionatida-tarixiy-natija-qayd-etdi_773134",
+    "https://t.me/Paralympicuz/16562",
+    "https://t.me/Paralympicuz/17522"
+   ]
+  },
+  "ilkhom-khalimov": {
+   "ru": [
+    "Серебро чемпионата мира 2026 в категории св. 107 кг — 230 кг.",
+    "Бронза Параазиатских игр 2026 (св. 107 кг) — 223 кг.",
+    "Серебро ЧМ 2026 в мужском командном турнире."
+   ],
+   "uz": [
+    "2026-yilgi jahon chempionatida +107 kg toifasida kumush — 230 kg.",
+    "2026-yilgi Para Osiyo o‘yinlarida bronza (+107 kg) — 223 kg.",
+    "JCh-2026 erkaklar jamoaviy bahsida kumush."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17542",
+    "https://t.me/Paralympicuz/16788",
+    "https://t.me/Paralympicuz/17549"
+   ]
+  },
+  "sherali-akhmedov": {
+   "ru": [
+    "Серебро чемпионата мира 2026 до 80 кг — 210 кг.",
+    "Серебро ЧМ 2026 в мужском командном турнире."
+   ],
+   "uz": [
+    "2026-yilgi jahon chempionatida 80 kg toifasida kumush — 210 kg.",
+    "JCh-2026 erkaklar jamoaviy bahsida kumush."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17522",
+    "https://t.me/Paralympicuz/17549"
+   ]
+  },
+  "durdona-turaeva": {
+   "ru": [
+    "Бронза чемпионата мира 2026 до 61 кг — 122 кг.",
+    "Бронза ЧМ 2026 в женском командном турнире."
+   ],
+   "uz": [
+    "2026-yilgi jahon chempionatida 61 kg toifasida bronza — 122 kg.",
+    "JCh-2026 ayollar jamoaviy bahsida bronza."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17522",
+    "https://t.me/Paralympicuz/17544"
+   ]
+  },
+  "mokhichekhra-fozilova": {
+   "ru": [
+    "Бронза чемпионата мира 2026 в категории св. 86 кг — 136 кг."
+   ],
+   "uz": [
+    "2026-yilgi jahon chempionatida +86 kg toifasida bronza — 136 kg."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17540"
+   ]
+  },
+  "umida-rajapova": {
+   "ru": [
+    "Бронза ЧМ 2026 в женском командном турнире."
+   ],
+   "uz": [
+    "JCh-2026 ayollar jamoaviy bahsida bronza."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17544"
+   ]
+  },
+  "toshgul-mukhammadieva": {
+   "ru": [
+    "Бронза ЧМ 2026 в женском командном турнире."
+   ],
+   "uz": [
+    "JCh-2026 ayollar jamoaviy bahsida bronza."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/17544"
+   ]
+  },
+  "abdullokh-abdulazizov": {
+   "ru": [
+    "Мировой рекорд на ЧМ 2026 в Манаме (до 54 кг, юниоры).",
+    "Бронза Юношеских Параазиатских игр 2025 до 49 кг — 120 кг.",
+    "Золото молодёжного ЧМ 2025 в Каире до 49 кг.",
+    "Два серебра чемпионата Азии и Океании 2026 до 49 кг."
+   ],
+   "uz": [
+    "Manama-2026 JChda jahon rekordi (54 kg, yoshlar).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 49 kg toifasida bronza — 120 kg.",
+    "Qohira-2025 yoshlar JChda 49 kg toifasida oltin.",
+    "Osiyo-Okeaniya chempionati-2026da 49 kg toifasida 2 ta kumush."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/49-ta-medal-va-4-ta-jahon-rekordi-para-pauerliftingchilarimizning-muvaffaqiyati_949285",
+    "https://t.me/Paralympicuz/13517",
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616",
+    "https://t.me/Paralympicuz/14693"
+   ]
+  },
+  "hayothon-salaeva": {
+   "ru": [
+    "Мировой рекорд среди юношей на ЧМ 2026 в Манаме, до 50 кг."
+   ],
+   "uz": [
+    "Manama-2026 JChda o‘smirlar o‘rtasida 50 kg toifasida jahon rekordi."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/49-ta-medal-va-4-ta-jahon-rekordi-para-pauerliftingchilarimizning-muvaffaqiyati_949285"
+   ]
+  },
+  "farrukh-amirkulov": {
+   "ru": [
+    "Мировой рекорд на ЧМ 2026 в Манаме, до 59 кг."
+   ],
+   "uz": [
+    "Manama-2026 JChda 59 kg toifasida jahon rekordi."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/49-ta-medal-va-4-ta-jahon-rekordi-para-pauerliftingchilarimizning-muvaffaqiyati_949285"
+   ]
+  },
+  "gulyuz-nematullaeva": {
+   "ru": [
+    "Чемпионка молодёжного ЧМ 2025 в Каире до 73 кг: дважды побила мировой рекорд Next Gen, итог 110 кг (в 19 лет).",
+    "Золото Юношеских Параазиатских игр 2025 до 73 кг — 105 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JCh chempioni, 73 kg: Next Gen jahon rekordini ikki marta yangiladi, natija 110 kg (19 yoshda).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 73 kg toifasida oltin — 105 kg."
+   ],
+   "sources": [
+    "https://www.paralympic.org/news/cairo-2025-world-records-galore-iran-get-first-ever-women-world-champion",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "zuhra-yuldasheva": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (55 кг).",
+    "Золото Юношеских Параазиатских игр 2025 до 61 кг — 95 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (55 kg).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 61 kg toifasida oltin — 95 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616",
+    "https://t.me/Paralympicuz/13591"
+   ]
+  },
+  "nurillo-inobiddinov": {
+   "ru": [
+    "Золото Юношеских Параазиатских игр 2025 среди юношей до 49 кг — 111 кг."
+   ],
+   "uz": [
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida o‘smirlar o‘rtasida 49 kg toifasida oltin — 111 kg."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13515"
+   ]
+  },
+  "khojiakbar-khomidov": {
+   "ru": [
+    "Золото Юношеских Параазиатских игр 2025 до 65 кг — 145 кг.",
+    "Золото и бронза молодёжного ЧМ 2025 в Каире (65 кг).",
+    "Два золота чемпионата Азии и Океании 2026 (65 кг, юниоры)."
+   ],
+   "uz": [
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 65 kg toifasida oltin — 145 kg.",
+    "Qohira-2025 yoshlar JChda oltin va bronza (65 kg).",
+    "Osiyo-Okeaniya chempionati-2026da 2 ta oltin (65 kg, yoshlar)."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13567",
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616",
+    "https://t.me/Paralympicuz/14696"
+   ]
+  },
+  "azizbek-yakhyoev": {
+   "ru": [
+    "Золото Юношеских Параазиатских игр 2025 среди юношей — 138 кг.",
+    "Серебро и бронза молодёжного ЧМ 2025 в Каире (97 кг, U-18)."
+   ],
+   "uz": [
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida o‘smirlar o‘rtasida oltin — 138 kg.",
+    "Qohira-2025 yoshlar JChda kumush va bronza (97 kg, U-18)."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13685",
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832"
+   ]
+  },
+  "elbek-farkhodov": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (80 кг, U-18).",
+    "Золото Юношеских Параазиатских игр 2025 до 80 кг — 170 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (80 kg, U-18).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 80 kg toifasida oltin — 170 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "muhammadaziz-abdurashidov": {
+   "ru": [
+    "Золото и бронза молодёжного ЧМ 2025 в Каире (80 кг, U-21).",
+    "Золото Юношеских Параазиатских игр 2025 до 80 кг — 148 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda oltin va bronza (80 kg, U-21).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 80 kg toifasida oltin — 148 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "azizbek-perdebaev": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (88 кг, U-18).",
+    "Золото Юношеских Параазиатских игр 2025 до 88 кг — 155 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (88 kg, U-18).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 88 kg toifasida oltin — 155 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "umidjon-arzimatov": {
+   "ru": [
+    "Серебро молодёжного ЧМ 2025 в Каире (80 кг, U-21).",
+    "Золото Юношеских Параазиатских игр 2025 до 88 кг — 158 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda kumush (80 kg, U-21).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 88 kg toifasida oltin — 158 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "tursinoy-tursunboeva": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (79 кг, U-21).",
+    "Золото Юношеских Параазиатских игр 2025 до 79 кг — 90 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (79 kg, U-21).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 79 kg toifasida oltin — 90 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "feruzakhon-orifjonova": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (73 кг, U-18).",
+    "Серебро Юношеских Параазиатских игр 2025 до 73 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (73 kg, U-18).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 73 kg toifasida kumush."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "khojiakbar-urokov": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (107 кг, U-18).",
+    "Серебро Юношеских Параазиатских игр 2025 до 97 кг — 150 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (107 kg, U-18).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 97 kg toifasida kumush — 150 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "khusniddin-usmonjonov": {
+   "ru": [
+    "Серебро и бронза молодёжного ЧМ 2025 в Каире (88 кг, U-21).",
+    "Серебро Юношеских Параазиатских игр 2025 до 97 кг — 177 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda kumush va bronza (88 kg, U-21).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 97 kg toifasida kumush — 177 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "ozoda-boltaboeva": {
+   "ru": [
+    "Бронза молодёжного ЧМ 2025 в Каире (73 кг, U-21).",
+    "Серебро Юношеских Параазиатских игр 2025 до 73 кг — 90 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda bronza (73 kg, U-21).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida 73 kg toifasida kumush — 90 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerlifting-jahon-chempionati-qizgin-kechdi_769832",
+    "https://t.me/Paralympicuz/13619"
+   ]
+  },
+  "akbarali-rakhmonov": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (65 кг)."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (65 kg)."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616"
+   ]
+  },
+  "ziyodakhon-bokijonova": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (50 кг).",
+    "Золото Юношеских Параазиатских игр 2025 — 91 кг."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (50 kg).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida oltin — 91 kg."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616",
+    "https://t.me/Paralympicuz/13564"
+   ]
+  },
+  "oyshajon-karimberganova": {
+   "ru": [
+    "Два золота молодёжного ЧМ 2025 в Каире (55 кг).",
+    "Золото Юношеских Параазиатских игр 2025 среди юниорок до 55 кг — 65 кг.",
+    "Два золота чемпионата Азии и Океании 2026 (55 кг, юниоры)."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta oltin (55 kg).",
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida o‘smir qizlar o‘rtasida 55 kg toifasida oltin — 65 kg.",
+    "Osiyo-Okeaniya chempionati-2026da 2 ta oltin (55 kg, yoshlar)."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616",
+    "https://t.me/Paralympicuz/13559",
+    "https://t.me/Paralympicuz/14696"
+   ]
+  },
+  "sultonposhsha-bardieva": {
+   "ru": [
+    "Первая медаль Узбекистана на Юношеских Параазиатских играх 2025: золото среди юниорок до 41 кг — 55 кг.",
+    "Два серебра молодёжного ЧМ 2025 в Каире (41 кг)."
+   ],
+   "uz": [
+    "Dubay-2025 yoshlar Para Osiyo o‘yinlarida O‘zbekistonning ilk medali: o‘smirlar o‘rtasida 41 kg toifasida oltin — 55 kg.",
+    "Qohira-2025 yoshlar JChda 2 ta kumush (41 kg)."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/13485",
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616"
+   ]
+  },
+  "bahriddin-kholbutaev": {
+   "ru": [
+    "Золото чемпионата Азии и Океании 2026 в Бангкоке до 54 кг (юниоры) — 121 кг, рекорд Азии."
+   ],
+   "uz": [
+    "Bangkok-2026 Osiyo-Okeaniya chempionatida 54 kg (yoshlar) toifasida oltin — 121 kg, Osiyo rekordi."
+   ],
+   "sources": [
+    "https://uza.uz/kz/posts/uzbekistans-para-athletes-kicked-off-the-continental-championship-successfully_842001",
+    "https://t.me/Paralympicuz/14693"
+   ]
+  },
+  "gulsanam-sobirova": {
+   "ru": [
+    "Два серебра молодёжного ЧМ 2025 в Каире (45 кг)."
+   ],
+   "uz": [
+    "Qohira-2025 yoshlar JChda 2 ta kumush (45 kg)."
+   ],
+   "sources": [
+    "https://uza.uz/oz/posts/para-pauerliftingchilarimizning-muvaffaqiyati_769616"
+   ]
+  },
+  "umidjon-eshboev": {
+   "ru": [
+    "Два золота чемпионата Азии и Океании 2026 до 59 кг (юниоры)."
+   ],
+   "uz": [
+    "Osiyo-Okeaniya chempionati-2026da 59 kg (yoshlar) toifasida 2 ta oltin."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/14696"
+   ]
+  },
+  "dildorakhon-nurillaeva": {
+   "ru": [
+    "Серебро чемпионата Азии и Океании 2026 до 50 кг."
+   ],
+   "uz": [
+    "Osiyo-Okeaniya chempionati-2026da 50 kg toifasida kumush."
+   ],
+   "sources": [
+    "https://t.me/Paralympicuz/14696"
+   ]
   }
  }
 }
