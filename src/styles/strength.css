@@ -142,3 +142,22 @@
 .st-sport.has-img::after{background:linear-gradient(180deg,rgba(10,14,12,0) 35%,rgba(10,14,12,.82) 100%)}
 .st-sport.has-img em{margin-top:0}
 .st-warn{border-style:solid;border-color:#e9c98a;background:#fff8ea}.st-warn a{color:inherit}
+/* 17.12 вечер: фирменная обложка турнира без своего фото — цвет вида спорта, город крупно */
+.sh-poster,.ec-poster{background:linear-gradient(135deg,#1f3a2c 0%,var(--ink) 70%)}
+.sh-poster[data-sport="powerlifting"],.ec-poster[data-sport="powerlifting"]{background:linear-gradient(135deg,#4a3320 0%,var(--ink) 70%)}
+.sh-poster[data-sport="armwrestling"],.ec-poster[data-sport="armwrestling"]{background:linear-gradient(135deg,#1f2e45 0%,var(--ink) 70%)}
+.sh-poster{min-height:clamp(260px,34vw,380px)}
+.sh-pw,.ec-pw{position:absolute;z-index:-1;right:-.04em;top:-.12em;font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;line-height:.9;color:rgba(255,255,255,.07);white-space:nowrap;pointer-events:none;letter-spacing:-.01em}
+.sh-pw{font-size:clamp(84px,17vw,230px)}
+.ec-pw{z-index:0;font-size:clamp(46px,7vw,78px);top:auto;bottom:-.1em;color:rgba(255,255,255,.11)}
+.sh-poster::after,.ec-poster::after{content:"";position:absolute;inset:auto auto 0 0;z-index:0;width:38%;height:5px;background:var(--lime,#c8f169)}
+.ec-poster time{z-index:1}
+/* 17.12 вечер: вертикальный кадр (узкий, 600 px) — справа во всю высоту, без растягивания на всю ширину */
+.ec-pic img.ec-port{object-position:center 18%}
+.sh-port .sh-img{object-position:center 18%}
+@media (min-width:720px){
+ .sh-port{background:linear-gradient(120deg,#1f3a2c 0%,var(--ink) 60%)}
+ .sh-port .sh-img{left:auto;right:0;width:min(44%,460px);object-position:center 15%}
+ .sh-port::after{background:linear-gradient(90deg,var(--ink) 0%,rgba(8,12,10,.85) 50%,rgba(8,12,10,0) 62%),linear-gradient(180deg,rgba(8,12,10,0) 60%,rgba(8,12,10,.6) 100%)}
+ .sh-port .sh-body{max-width:56%}
+}

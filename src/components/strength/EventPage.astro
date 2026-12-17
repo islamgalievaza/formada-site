@@ -29,7 +29,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'turnir', e.id)), { '@co
   description={ru ? `${name}, ${fmtDate(e.date, 'ru', e.date_end)}, ${tr(e.city, 'ru')}. Призёры из Узбекистана: ${wins.length}${gold ? `, из них ${gold} золото` : ''}. Источники — протоколы и федерация.` : `${name}, ${fmtDate(e.date, 'uz', e.date_end)}, ${tr(e.city, 'uz')}. Oʻzbekistonlik sovrindorlar: ${wins.length}.`}
   route={`${SX}/turnir/${e.id}`} image={eventCover(e)?.src} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
-  <Hero p={eventCover(e)} lang={lang} kicker={`${tr(s.short, lang)} · ${tr(LEVEL[e.level], lang)}`} title={name}
+  <Hero p={eventCover(e)} poster={tr(e.city, lang)} sport={e.sport} lang={lang} kicker={`${tr(s.short, lang)} · ${tr(LEVEL[e.level], lang)}`} title={name}
     lead={`${fmtDate(e.date, lang, e.date_end)} · ${tr(e.city, lang)}, ${tr(e.country, lang)}`}
     stats={(m.g + m.s + m.b) > 0 ? [{ n: m.g, t: ru ? 'золото' : 'oltin' }, { n: m.s, t: ru ? 'серебро' : 'kumush' }, { n: m.b, t: ru ? 'бронза' : 'bronza' }] : []} />
   {wins.length > 0 && <p class="st-answer"><b>{ru ? 'Узбекистан' : 'Oʻzbekiston'}:</b> {ml ? `${ml}.` : ''} {e.medal_table ? (ru ? `${e.medal_table.rank ? `${e.medal_table.rank}-е место в медальном зачёте` : 'Медальный зачёт'}${e.medal_table.countries ? ` среди ${e.medal_table.countries} стран` : ''}.` : `${e.medal_table.rank ? `Medallar hisobida ${e.medal_table.rank}-oʻrin` : ''}${e.medal_table.countries ? ` (${e.medal_table.countries} davlat)` : ''}.`) : <>{ru ? `В топе протокола — ${m.n} ${m.n % 10 === 1 && m.n % 100 !== 11 ? 'место' : m.n % 10 >= 2 && m.n % 10 <= 4 && (m.n % 100 < 10 || m.n % 100 >= 20) ? 'места' : 'мест'}.` : `Bayonnoma yuqorisida — ${m.n} ta oʻrin.`}</>}</p>}

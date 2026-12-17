@@ -18,7 +18,7 @@ export type Category = { slug: string; sport: string; name: L; who: L; judged: L
 export type Rule = { sport: string; title: L; text: L; source: string };
 
 export const CHECKED: string = data.checked;
-export type Photo = { src: string; credit: string; license?: string; url: string; tier?: string };
+export type Photo = { src: string; credit: string; license?: string; url: string; tier?: string; fit?: string };
 export type GPhoto = Photo & { caption?: L };
 const PH = photos as { athletes: Record<string, Photo>; events: Record<string, Photo>; sports: Record<string, Photo>; gallery?: Record<string, GPhoto[]>; categories?: Record<string, Photo>; facts?: Record<string, { ru: string[]; uz: string[]; sources: string[] }> };
 export const galleryOf = (id: string): GPhoto[] => PH.gallery?.[id] ?? [];
@@ -119,5 +119,6 @@ export const silPlanned = planned.filter((x) => !isArm(x));
 export const silAthletes = athletes.filter((x) => !isArm(x));
 
 // v1.3 17.12: журнальный вид — обложка турнира с запасными вариантами, атлеты с фото вперёд
-export const eventCover = (e: { id: string; sport: string }): Photo | undefined => eventPhoto(e.id) ?? galleryOf(e.id)[0] ?? sportPhoto(e.sport);
+// 17.12 вечер: только свой кадр турнира; общий снимок вида спорта больше не подставляем (вводил в заблуждение) — вместо него фирменная обложка с городом
+export const eventCover = (e: { id: string; sport: string }): Photo | undefined => eventPhoto(e.id) ?? galleryOf(e.id)[0];
 export const withPhotoFirst = <T extends { photo?: unknown }>(xs: T[]) => [...xs.filter((x) => x.photo), ...xs.filter((x) => !x.photo)];

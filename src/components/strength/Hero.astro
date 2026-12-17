@@ -2,11 +2,12 @@
 // 17.12.2026 v1.3: журнальная обложка раздела/турнира — фото во весь блок, заголовок белым поверх, цифры-плашки.
 import type { Lang } from '../../i18n';
 import type { Photo } from '../../data/strength';
-interface Props { p?: Photo; lang: Lang; kicker?: string; title: string; lead?: string; stats?: { n: string | number; t: string }[] }
-const { p, lang, kicker, title, lead, stats = [] } = Astro.props;
+interface Props { p?: Photo; lang: Lang; kicker?: string; title: string; lead?: string; stats?: { n: string | number; t: string }[]; poster?: string; sport?: string }
+const { p, lang, kicker, title, lead, stats = [], poster, sport } = Astro.props;
 const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 ---
-<header class:list={['sh', { 'sh-noimg': !p }]}>
+<header class:list={['sh', { 'sh-noimg': !p, 'sh-poster': !p && !!poster, 'sh-port': p?.fit === 'portrait' }]} data-sport={sport} data-lint-ok={!p && poster ? '' : undefined}>
+  {!p && poster && <span class="sh-pw" aria-hidden="true">{poster}</span>}
   {p && <img class="sh-img" src={p.src} alt="" width="1600" height="900" loading="eager" fetchpriority="high" />}
   <div class="sh-body">
     {kicker && <span class="sh-k">{kicker}</span>}
