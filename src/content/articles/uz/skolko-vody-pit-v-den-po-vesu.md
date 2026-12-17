@@ -57,4 +57,6 @@ Stolga 500 ml li shisha qoʻying va necha marta toʻldirganingizni sanang. 70 kg
 
 Vazningiz va faolligingizga qarab oʻz hisobingizni [suv kalkulyatorida](/uz/kalkulyator/voda/) qiling. Mashq qilsangiz, [kaloriya meʼyori](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/) maqolasini ham koʻring: suv va ovqat birga hisoblanadi.
 
+Maqola shifokor maslahatini almashtirmaydi. Buyrak, yurak kasalliklarida va shifokor suyuqlikni cheklagan boʻlsa, uning tavsiyalariga amal qiling.
+
 EFSA yoki JSST tavsiyalarni yangilasa, shu yerda belgilaymiz.

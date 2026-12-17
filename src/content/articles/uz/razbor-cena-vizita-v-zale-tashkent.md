@@ -1,8 +1,8 @@
 ---
 lang: uz
 slug: razbor-cena-vizita-v-zale-tashkent
-title: "Toshkentda zalga bir borish: toʻrt klubda 38 000 dan 66 000 soʻmgacha"
-seo_title: "Toshkentda zalga bir tashrif narxi: 4 ta klub"
+title: "Toshkentda zalga bir borish: uch klubda 38 000 dan 62 000 soʻmgacha"
+seo_title: "Toshkentda zalga bir tashrif narxi: 3 ta klub"
 description: "Toshkentda yillik va oylik abonementlar boʻyicha bir tashrif narxini hisoblaymiz. Haftada bir borsangiz, bir martalik chiptalar oydan arzon."
 kicker: "38 000 soʻm"
 summary:

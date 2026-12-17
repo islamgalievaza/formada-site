@@ -3,7 +3,7 @@ lang: uz
 slug: zaly-tashkent-skolko-stoit-dekabr-2026
 title: "Toshkentda sport zal narxlari: 2026-yil dekabr"
 seo_title: "Toshkentda sport zal narxlari 2026: abonement qancha turadi"
-description: "Jadvaldagi yetti zalda bir oy 440 000 dan 800 000 soʻmgacha, Top Gymda 2025-yil narxnomasi boʻyicha 250 000 dan. Tarmoqlar va tumanlar boʻyicha narxlar jadvali, bir martalik va yillik abonement narxi."
+description: "Jadvalda bir oy 440 000 dan 800 000 soʻmgacha, Top Gymda 2025-yil narxnomasi boʻyicha 250 000 dan. Tarmoqlar va tumanlar boʻyicha narxlar jadvali, bir martalik va yillik abonement narxi."
 kicker: "Zal narxlari"
 summary:
   - "Nika Sport: trenajyor zalida oyiga 12 mashgʻulot 740 000 soʻm, bir martalik kirish 100 000"
@@ -42,9 +42,9 @@ Jadvalga manbasi va sanasi bor narxlar kirdi. Boshqa klublar narxni yashiradi yo
 | Proform, Dinamo | tuman aniqlansin | 12 tashrif | 700 000 | 01.12.2025 |
 | Tower Gym | tuman aniqlansin | Silver 7:00–12:00 | 550 000 | 01.12.2025 |
 | Tower Gym | tuman aniqlansin | Platinum 7:00–23:00 | 700 000 | 01.12.2025 |
-| Nero Fit | Yunusobod | erkaklar, 12 tashrif | 800 000 | 01.12.2025 |
-| Nero Fit | Yunusobod | ayollar | 549 000 | 01.12.2025 |
-| Power Fitness, Katartal | Chilonzor | ayollar, 7:00–16:00 | 440 000 | 01.12.2025 |
+| Nero Fit | tuman aniqlansin | erkaklar, 12 tashrif | 800 000 | 01.12.2025 |
+| Nero Fit | tuman aniqlansin | ayollar | 549 000 | 01.12.2025 |
+| Power Fitness | Chilonzor | ayollar, 7:00–16:00 | 440 000 | 01.12.2025 |
 | Top Gym | manbada tuman koʻrsatilmagan | oy | 250 000–350 000 | 01.12.2025 |
 
 
@@ -74,6 +74,6 @@ Afisha.uz ning 01.12.2025 dagi narxnomasiga koʻra Proformda yillik tarif 4 500 
 
 ## Toʻlashdan oldin nimani tekshirish kerak
 
-Toʻrt narsa narxni tumandan kuchliroq oʻzgartiradi. Ertalabki va kunduzgi tariflar kechkisidan 100–150 ming arzon (Tower Gymda Silver, Power Fitnessda 7:00–16:00). Nero Fit va Power Fitnessda ayollar va erkaklar narxi har xil. Yangi mijozlar va talabalar uchun chegirma borligini soʻrang — ochiq narxnomalarda ular yoʻq.
+Toʻrt narsa narxni tumandan kuchliroq oʻzgartiradi. Ertalabki va kunduzgi tariflar kechkisidan 85–150 ming arzon (Tower Gymda Silver, Power Fitnessda 7:00–16:00). Nero Fit va Power Fitnessda ayollar va erkaklar narxi har xil. Yangi mijozlar va talabalar uchun chegirma borligini soʻrang — ochiq narxnomalarda ular yoʻq.
 
 Zallarning hammasini tumanlar va manzillar bilan [Toshkent zallari katalogida](/uz/sport/tashkent/gym/) koʻring. Abonement olishga hali tayyor boʻlmasangiz, [4 haftalik uy mashqlaridan](/uz/zhurnal/trenirovki-doma-bez-inventarya-4-nedeli/) boshlang. Jadvaldagi narxlar oxirgi ustundagi sanalarda tekshirilgan.
