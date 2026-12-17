@@ -101,14 +101,42 @@ const faqLd = {
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: copy.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 };
+// Усиление (17.12.2026, по разведке): «30 минут бега сколько калорий» — точный запрос, цифры в первом абзаце, матрица вес × темп
+const isBeg = a.slug === 'beg';
+const begK = (m: number, w = 70) => burn(m, w, 30);
+const begAnswer = isBeg
+  ? (ru
+    ? `30 минут бега для человека весом 70 кг — это примерно ${a.variants.slice(1).map((v) => `${v.ru.replace('Бег ', '').replace(' км/ч', '')} км/ч ≈ <b>${begK(v.met)}</b>`).join(', ')} ккал; лёгкая трусца — около ${begK(a.variants[0].met)} ккал. Быстрая прикидка: примерно 1 ккал на килограмм веса на каждый километр пути.`
+    : `70 kg vaznli odam uchun 30 daqiqa yugurish taxminan: ${a.variants.slice(1).map((v) => `${v.uz.replace('Yugurish ', '').replace(' km/soat', '')} km/soat ≈ <b>${begK(v.met)}</b>`).join(', ')} kkal; yengil yugurish — taxminan ${begK(a.variants[0].met)} kkal. Tez hisob: har bir kilometr yoʻlga har bir kilogramm vazn uchun taxminan 1 kkal.`)
+  : '';
+const begH1 = ru ? '30 минут бега: сколько калорий сжигаете' : '30 daqiqa yugurish: necha kaloriya yoqasiz';
+const begMatrixH = ru ? '30 минут бега: калории по весу и темпу' : '30 daqiqa yugurish: vazn va tezlik boʻyicha kaloriya';
+const begMatrixSub = ru ? 'ккал за 30 минут; MET из Compendium, ккал = MET × вес × 0,5 ч' : 'kkal / 30 daqiqa; MET — Compendium, kkal = MET × vazn × 0,5 soat';
+const MW = [50, 60, 70, 80, 90];
 const calcData = JSON.stringify(a.variants.map((v) => v.met));
 ---
-<Base lang={lang} title={copy.title} description={copy.desc} route={`kaloriya/rashod/${a.slug}`} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
+<Base lang={lang} title={isBeg ? (ru ? '30 минут бега: сколько калорий сжигаете — таблица по весу и темпу — Formada' : '30 daqiqa yugurish: necha kaloriya yoqasiz — jadval — Formada') : copy.title} description={copy.desc} route={`kaloriya/rashod/${a.slug}`} jsonld={[crumbsLd(Astro.site!, items, here), faqLd]}>
   <section>
     <Crumbs items={items} />
-    <h1>{copy.h1}</h1>
-    <p class="answer" set:html={copy.answer} />
+    <h1>{isBeg ? begH1 : copy.h1}</h1>
+    <p class="answer" set:html={isBeg ? begAnswer : copy.answer} />
   </section>
+
+  {isBeg && (
+    <section>
+      <h2>{begMatrixH}</h2>
+      <p class="note">{begMatrixSub}</p>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>{copy.weight}</th>{a.variants.map((v) => <th class="n">{vName(v)}</th>)}</tr></thead>
+          <tbody>
+            {MW.map((w) => <tr><td>{w} {ru ? 'кг' : 'kg'}</td>{a.variants.map((v) => <td class="n">{begK(v.met, w)}</td>)}</tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p>{ru ? 'Формула для прикидки на ходу: ≈ 1 ккал на килограмм веса на километр. Пример: 70 кг пробежали 4 км — около 280 ккал. Подробнее про расход при ходьбе и других занятиях — на странице ' : 'Yurib hisoblash formulasi: har bir kilometrga har bir kilogramm vazn uchun ≈ 1 kkal. Misol: 70 kg, 4 km — taxminan 280 kkal. Boshqa mashgʻulotlar: '}<a href={href(lang, 'kaloriya', 'rashod')}>{copy.all}</a>.</p>
+    </section>
+  )}
 
   <section>
     <h2>{copy.tWeight}</h2>

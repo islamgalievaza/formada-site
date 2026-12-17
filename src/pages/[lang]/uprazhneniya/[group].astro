@@ -20,6 +20,9 @@ const gym = list.filter((e) => !e.home), home = list.filter((e) => e.home);
 const L = lang === 'ru'
   ? { hub: 'Упражнения', gym: 'В зале', home: 'Дома, без зала', other: 'Другие группы мышц', cta: 'Тренер Formada соберёт из этих упражнений программу под вас и будет вести каждую тренировку' }
   : { hub: 'Mashqlar', gym: 'Zalda', home: 'Uyda, zalsiz', other: 'Boshqa mushak guruhlari', cta: 'Formada murabbiyi shu mashqlardan sizga dastur tuzadi va har bir mashgʻulotni olib boradi' };
+// Усиление 17.12.2026: «yelka uchun mashqlar» — топ-10 с метками uy/zal из поля home
+const TOP10 = ['zhim-ganteley-sidya', 'zhim-ganteley-stoya', 'makhi-gantelyami-v-storony', 'podyom-ganteley-pered-soboy', 'makhi-gantelyami-v-naklone', 'zhim-arnolda', 'otzhimaniya-payk', 'armeyskiy-zhim-shtangi-stoya', 'zhim-v-trenazhere-na-plechi', 'tyaga-kanata-k-litsu'];
+const top = g.id === 'plechi' && lang === 'uz' ? TOP10.map((sl) => list.find((e) => e.slug === sl)).filter(Boolean) as typeof list : [];
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: L.hub, url: href(lang, 'uprazhneniya') }, { name: x.name }];
 const here = href(lang, 'uprazhneniya', g.id);
 const ld = [crumbsLd(Astro.site!, items, here), {
@@ -33,6 +36,20 @@ const ld = [crumbsLd(Astro.site!, items, here), {
     <h1>{x.h1}</h1>
     <p class="lead">{x.lead}</p>
   </section>
+  {top.length > 0 && (
+    <section>
+      <h2>Yelka uchun 10 ta eng yaxshi mashq</h2>
+      <p class="note">7 tasi uyda ham bajariladi (gantel yoki oʻz vazningiz bilan), qolganlari zalda. Tekshirilgan: 2026-yil 17-dekabr.</p>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>№</th><th>Mashq</th><th>Qayerda</th><th>Jihoz</th><th>Daraja</th></tr></thead>
+          <tbody>
+            {top.map((e, i) => <tr><td>{i + 1}</td><td><a href={href(lang, 'uprazhnenie', e.slug)}>{e.uz.name}</a></td><td><b>{e.home ? 'uy' : 'zal'}</b>{e.home && e.equipment !== 'ves-tela' ? ' (gantel bilan)' : ''}</td><td>{EQUIP[e.equipment]?.[lang] ?? e.equipment}</td><td>{LEVEL[lang][e.level]}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
   {[[L.gym, gym], [L.home, home]].map(([title, arr]) => (arr as typeof list).length > 0 && (
     <section>
       <h2>{title as string}</h2>
