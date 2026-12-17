@@ -9,7 +9,7 @@ summary:
   - "FIFA tasdiqladi: 2030-yilgi jahon chempionatida 48 terma jamoa oʻynaydi, xuddi 2026-yildagidek"
   - "KONMEBOL ilgari surgan 64 jamoa gʻoyasi qoʻllab-quvvatlanmadi"
   - "AFKga sakkizta toʻgʻridan-toʻgʻri va bitta qitʻalararo pley-off yoʻllanmasi berildi"
-  - "Xabarni Kun.uz va Daryo FIFA matbuot xizmatiga tayanib berdi"
+  - "Xabarni Kun.uz va Daryo berdi (Daryo Goal va FIFA matbuot xizmatiga tayanadi)"
 rubric: sport
 date: 2026-12-17
 sources:
@@ -22,7 +22,7 @@ draft: true
 
 Osiyo 2030-yilgi jahon chempionatiga sakkizta toʻgʻridan-toʻgʻri va yana bitta pley-off yoʻllanmasini oladi. FIFA Dohadagi yigʻilishda turnirda 64 emas, 48 jamoa oʻynashini qatʻiy hal qildi.
 
-Buni Kun.uz va Daryo FIFA matbuot xizmatiga tayanib yozdi. Format 2026-yilgi chempionatdagidek qoldi.
+Buni Kun.uz va Daryo yozdi; Daryo Goal nashri va FIFA matbuot xizmatiga tayanadi. Format 2026-yilgi chempionatdagidek qoldi.
 
 ## Oʻrinlar qanday boʻlindi
 
@@ -34,4 +34,4 @@ Turnirni 64 jamoagacha kengaytirish gʻoyasini KONMEBOL taklif qilgan edi. UEFA 
 
 Manbalarda Oʻzbekiston haqida soʻz yoʻq, shuning uchun quyidagisi bizning hisob-kitobimiz. Bizningcha, sakkizta toʻgʻridan-toʻgʻri oʻrin Oʻzbekiston terma jamoasiga jahon chempionatiga chiqish uchun real imkon beradi, lekin AFKda raqobat qattiq, pley-off esa ehtiyot yoʻli sifatida kerak boʻladi.
 
-FIFA va AFK Osiyo saralash taqvimini hali eʼlon qilmagan.
+Osiyo saralash taqvimi manbalarda yoʻq.

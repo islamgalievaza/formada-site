@@ -19,7 +19,7 @@ sources:
 draft: true
 ---
 
-Hozircha Olimpiada–2032 dasturida 38 ta yoʻnalish mustahkam oʻrin oldi, yana 18 tasining taqdiri keyin hal boʻladi. Xalqaro Olimpiya qoʻmitasi (XOQ) Ijroiya qoʻmitasi Brisbendagi oʻyinlar dasturiga 38 ta sport yoʻnalishini kiritishni sessiyaga tavsiya qildi, deb xabar bermoqda Oʻzbekiston Milliy Olimpiya qoʻmitasi Instagramda.
+XOQ Olimpiada–2032 uchun 38 ta yoʻnalishni tavsiya qildi, yana 18 tasining taqdiri keyin hal boʻladi. Xalqaro Olimpiya qoʻmitasi (XOQ) Ijroiya qoʻmitasi Brisbendagi oʻyinlar dasturiga 38 ta sport yoʻnalishini kiritishni sessiyaga tavsiya qildi, deb xabar bermoqda Oʻzbekiston Milliy Olimpiya qoʻmitasi Instagramda.
 
 XXXV yozgi Olimpiya oʻyinlari Avstraliyaning Brisben shahrida 2032-yilning 23-iyulidan 8-avgustigacha oʻtkaziladi.
 
