@@ -3,7 +3,7 @@ lang: uz
 slug: zaly-tashkent-skolko-stoit-dekabr-2026
 title: "Toshkentda sport zal narxlari: 2026-yil dekabr"
 seo_title: "Toshkentda sport zal narxlari 2026: abonement qancha turadi"
-description: "Toshkentda zalda bir oy 440 000 dan 800 000 soʻmgacha turadi. Tarmoqlar va tumanlar boʻyicha narxlar jadvali, bir martalik va yillik abonement narxi."
+description: "Jadvaldagi yetti zalda bir oy 440 000 dan 800 000 soʻmgacha, Top Gymda 2025-yil narxnomasi boʻyicha 250 000 dan. Tarmoqlar va tumanlar boʻyicha narxlar jadvali, bir martalik va yillik abonement narxi."
 kicker: "Zal narxlari"
 summary:
   - "Nika Sport: trenajyor zalida oyiga 12 mashgʻulot 740 000 soʻm, bir martalik kirish 100 000"
@@ -28,7 +28,7 @@ sources:
 draft: true
 ---
 
-Jadvalimizdagi eng arzon oy 440 000 soʻm (Power Fitness, ayollar uchun ertalabki tarif, 2025-yil narxnomasi). Eng qimmati 800 000 soʻm soʻraydi (12 tashrif uchun, Nero Fit, erkaklar tarifi, 2025-yil narxnomasi). Farq deyarli ikki baravar, lekin narxni faqat tuman belgilamaydi.
+Jadvalimizdagi eng arzon oy 250 000–350 000 soʻm (Top Gym, 2025-yil narxnomasi, bir martalik tashrif 35 000–50 000, yil 1,3–1,4 mln). Qolgan zallar ichida eng arzoni 440 000 soʻm (Power Fitness, ayollar uchun ertalabki tarif, 2025-yil narxnomasi). Eng qimmati 800 000 soʻm soʻraydi (12 tashrif uchun, Nero Fit, erkaklar tarifi, 2025-yil narxnomasi). Farq deyarli ikki baravar, lekin narxni faqat tuman belgilamaydi.
 
 Quyida biz yigʻgan va tekshirgan narxlar. Har bir qatorda sana bor — baʼzi klublar narxnomalarini bir yil yangilamagan, buni alohida belgilaymiz.
 
@@ -39,12 +39,13 @@ Jadvalga manbasi va sanasi bor narxlar kirdi. Boshqa klublar narxni yashiradi yo
 | Zal | Tuman | Tarif | Oylik narx, soʻm | Tekshirilgan |
 |---|---|---|---|---|
 | Nika Sport Chimgan | Mirzo Ulugʻbek | trenajyor zali, 12 mashgʻulot | 740 000 | 14.12.2026 |
-| Proform, Dinamo | Mirzo Ulugʻbek | 12 tashrif | 700 000 | 01.12.2025 |
-| Tower Gym | Yashnobod | Silver 7:00–12:00 | 550 000 | 01.12.2025 |
-| Tower Gym | Yashnobod | Platinum 7:00–23:00 | 700 000 | 01.12.2025 |
+| Proform, Dinamo | tuman aniqlansin | 12 tashrif | 700 000 | 01.12.2025 |
+| Tower Gym | tuman aniqlansin | Silver 7:00–12:00 | 550 000 | 01.12.2025 |
+| Tower Gym | tuman aniqlansin | Platinum 7:00–23:00 | 700 000 | 01.12.2025 |
 | Nero Fit | Yunusobod | erkaklar, 12 tashrif | 800 000 | 01.12.2025 |
 | Nero Fit | Yunusobod | ayollar | 549 000 | 01.12.2025 |
 | Power Fitness, Katartal | Chilonzor | ayollar, 7:00–16:00 | 440 000 | 01.12.2025 |
+| Top Gym | manbada tuman koʻrsatilmagan | oy | 250 000–350 000 | 01.12.2025 |
 
 
 Nika Sport narxlari uning saytidan olindi. Gantel Fitness tarmogʻi narxlarini olib tashladik — ularning yagona manbasi Instagramdagi yopiq profil, ochiq narxnoma yoʻq. 01.12.2025 sanali qatorlar Afisha.uz narxnomalaridan — bir yilda narx oshgan boʻlishi mumkin, shuning uchun ularni quyi chegara deb hisoblang.
