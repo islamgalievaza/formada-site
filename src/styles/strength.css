@@ -1,0 +1,38 @@
+/* 17.12.2026: раздел «Силовые» (бодибилдинг, пауэрлифтинг, армрестлинг) */
+.st-sports{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.st-sport{display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:16px;background:var(--ink);color:#fff;text-decoration:none;min-height:150px}
+.st-sport strong{font-family:var(--display);font-size:22px;line-height:1.15}
+.st-sport span{font-size:15px;opacity:.85}
+.st-sport em{margin-top:auto;font-style:normal;font-size:14px;font-weight:700;opacity:.95}
+.st-sec{display:flex;flex-direction:column;gap:14px;margin-top:36px}
+.st-sec>h2{margin:0}
+.st-ev{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.st-ev li a,.st-ev li>div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 14px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--fg)}
+.st-ev time{font-size:14px;color:var(--muted);font-weight:600}
+.st-ev b{display:block;font-size:16px;line-height:1.3}
+.st-ev small{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+@media(max-width:560px){.st-ev li a,.st-ev li>div{grid-template-columns:1fr}}
+.st-ath{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.st-a{display:flex;gap:12px;align-items:flex-start;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--fg)}
+.st-av{flex:none;width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:17px;overflow:hidden}
+.st-av img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.st-a strong{display:block;font-size:16px;line-height:1.25}
+.st-a span{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.st-cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.st-cat{padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--fg)}
+.st-cat strong{display:block;font-size:16px}
+.st-cat span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.st-win{width:100%;border-collapse:collapse;font-size:15px}
+.st-win th,.st-win td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.st-win th{font-size:13px;color:var(--muted);font-weight:600}
+.st-m{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:13px;font-size:13px;font-weight:700;background:var(--line);color:var(--fg)}
+.st-m.g{background:#e8b923;color:#241a00}.st-m.s{background:#c9ced6;color:#1d2228}.st-m.b{background:#c98a52;color:#2a1605}
+.st-fed{display:flex;flex-direction:column;gap:6px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.st-fed b{font-size:16px}
+.st-fed span{font-size:15px;color:var(--muted)}
+.st-fed .chips{margin-top:4px}
+.st-src{font-size:14px;color:var(--muted)}
+.st-src a{color:inherit;display:inline-block;padding:6px 0}
+.st-prose{max-width:70ch;display:flex;flex-direction:column;gap:12px;font-size:17px}
+.st-prose p{margin:0}
+.st-titles{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}

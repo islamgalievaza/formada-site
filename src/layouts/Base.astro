@@ -103,6 +103,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           <a href={href(lang, 'uprazhneniya')} class:list={[{ on: active('uprazhneniya') || active('uprazhnenie') }]}>{lang === 'ru' ? 'Упражнения' : 'Mashqlar'}</a>
           <a href={`/${lang}/sport/`} class:list={[{ on: path.startsWith(`/${lang}/sport`) || path.startsWith(`/${lang}/mesto`) || active('zallar') || active('zal') }]}>{lang === 'ru' ? 'Спорт' : 'Sport'}</a>
           <a href={`/${lang}/lyudi/`} class:list={[{ on: path.startsWith(`/${lang}/lyudi`) }]}>{lang === 'ru' ? 'Люди' : 'Odamlar'}</a>
+          <a href={href(lang, 'silovye')} class:list={[{ on: active('silovye') }]}>{lang === 'ru' ? 'Силовые' : 'Kuch sporti'}</a>
         </nav>
         <a class="srch-head" href={searchUrl} aria-label={lang === 'ru' ? 'Поиск по сайту' : 'Saytdan qidirish'}><Icon name="search" size={18} stroke={2.2} /></a>
         <a class="tg-head" href={CHANNEL} rel="noopener" aria-label={lang === 'ru' ? 'Telegram-канал Formada' : 'Formada Telegram kanali'}><Icon name="brand-telegram" size={16} stroke={2} /><span>Telegram</span></a>
@@ -131,6 +132,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           <li><a href={href(lang, 'kalkulyator')}>{lang === 'ru' ? 'Калькуляторы' : 'Kalkulyatorlar'}</a></li>
           <li><a href={href(lang, 'uprazhneniya')}>{lang === 'ru' ? 'Упражнения' : 'Mashqlar'}</a></li>
           <li><a href={href(lang, 'zallar')}>{s.nav.gyms}</a></li>
+          <li><a href={href(lang, 'silovye')}>{lang === 'ru' ? 'Бодибилдинг и силовые' : 'Bodibilding va kuch sporti'}</a></li>
         </ul>
         <ul class="foot-links">
           <li><a href="https://t.me/formada_uzb">Telegram · Formada.uz</a></li>

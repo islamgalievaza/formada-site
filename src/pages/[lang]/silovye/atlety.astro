@@ -1,0 +1,30 @@
+---
+// 17.12.2026: все атлеты раздела «Силовые».
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import AthleteForm from '../../../components/AthleteForm.astro';
+import { href, langPaths, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { athletes, sports, tr } from '../../../data/strength';
+import '../../../styles/strength.css';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
+const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
+const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые' : 'Kuch sporti', url: href(lang, 'silovye') }, { name: ru ? 'Атлеты' : 'Sportchilar' }];
+---
+<Base lang={lang} title={ru ? 'Атлеты Узбекистана: бодибилдинг, пауэрлифтинг, армрестлинг | Formada' : 'Oʻzbekiston sportchilari: bodibilding, pauerlifting, armrestling | Formada'}
+  description={ru ? `${athletes.length} атлетов Узбекистана: категории, титулы, результаты с источниками.` : `Oʻzbekistonning ${athletes.length} sportchisi: toifalar, unvonlar, natijalar.`}
+  route="silovye/atlety" jsonld={[crumbsLd(Astro.site!, items, href(lang, 'silovye', 'atlety'))]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{ru ? 'Атлеты' : 'Sportchilar'}</h1>
+    <p class="lead">{ru ? 'Титулы — только из протоколов и официальных источников.' : 'Unvonlar — faqat bayonnomalar va rasmiy manbalardan.'}</p>
+  </section>
+  {sports.map((s) => { const list = athletes.filter((a) => a.sport === s.id); return list.length > 0 && (
+    <section class="st-sec">
+      <h2>{tr(s.name, lang)}</h2>
+      <div class="st-ath">{list.map((a) => <a class="st-a" href={href(lang, 'silovye', 'atlet', a.slug)}><span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span><span><strong>{a.name}</strong><span>{tr(a.category, lang)}{a.para ? (ru ? ' · параспорт' : ' · parasport') : ''}</span></span></a>)}</div>
+    </section>
+  ); })}
+  <div class="st-sec"><AthleteForm lang={lang} /></div>
+</Base>

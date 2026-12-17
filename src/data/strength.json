@@ -1,0 +1,4288 @@
+{
+ "checked": "2026-12-17",
+ "sports": [
+  {
+   "id": "bodybuilding",
+   "slug": "bodibilding",
+   "name": {
+    "ru": "Бодибилдинг и фитнес",
+    "uz": "Bodibilding va fitnes"
+   },
+   "short": {
+    "ru": "Бодибилдинг",
+    "uz": "Bodibilding"
+   },
+   "lead": {
+    "ru": "Сборная Узбекистана выступает в WBPF и ABBF: в 2026 году — серебро чемпионата мира и три золота чемпионата Азии.",
+    "uz": "Oʻzbekiston terma jamoasi WBPF va ABBF musobaqalarida qatnashadi: 2026-yilda jahon chempionatida kumush va Osiyo chempionatida uchta oltin."
+   },
+   "about": [
+    {
+     "ru": "Соревнования в Узбекистане проводит Федерация бодибилдинга и фитнеса Республики Узбекистан (UzFBF). Она состоит во Всемирной федерации WBPF и Азиатской федерации ABBF — это не IFBB, поэтому часть категорий называется иначе: атлетик-физик, спорт-физик, модель-физик.",
+     "uz": "Oʻzbekistonda musobaqalarni Oʻzbekiston Respublikasi bodibilding va fitnes federatsiyasi (UzFBF) oʻtkazadi. U Jahon federatsiyasi WBPF va Osiyo federatsiyasi ABBF aʼzosi — bu IFBB emas, shuning uchun ayrim toifalar boshqacha nomlanadi: atletik-fizik, sport-fizik, model-fizik."
+    },
+    {
+     "ru": "Каждый год проходят чемпионат и Кубок Узбекистана, областные турниры, а сборная едет на чемпионаты Азии и мира. Часть атлетов выступает и на любительских турнирах в США — Arnold Classic и Amateur Olympia.",
+     "uz": "Har yili Oʻzbekiston chempionati va kubogi, viloyat turnirlari oʻtadi, terma jamoa esa Osiyo va jahon chempionatlariga boradi. Ayrim sportchilar AQShdagi havaskorlar turnirlarida ham chiqadi — Arnold Classic va Amateur Olympia."
+    },
+    {
+     "ru": "Первый атлет Центральной Азии с профессиональной картой IFBB — Михаил Волынкин из Ташкента: в 2018 году он стал абсолютным победителем Arnold Classic среди любителей.",
+     "uz": "Markaziy Osiyodan IFBB professional kartasini olgan birinchi sportchi — toshkentlik Mixail Volinkin: 2018-yilda u Arnold Classic havaskorlar turnirining mutlaq gʻolibi boʻlgan."
+    }
+   ],
+   "federations": [
+    {
+     "name": {
+      "ru": "Федерация бодибилдинга и фитнеса Республики Узбекистан",
+      "uz": "Oʻzbekiston Respublikasi bodibilding va fitnes federatsiyasi"
+     },
+     "short": "UzFBF",
+     "head": {
+      "ru": "Президент — Тимур Сабиров",
+      "uz": "Prezident — Temur Sabirov"
+     },
+     "member": "WBPF, ABBF",
+     "site": "https://uzfbf.pro/ru/",
+     "tg": "https://t.me/bodybuildingfitnessuz",
+     "ig": "https://www.instagram.com/uzfbf.official/",
+     "source": "https://uzfbf.pro/ru/federation"
+    }
+   ]
+  },
+  {
+   "id": "powerlifting",
+   "slug": "pauerlifting",
+   "name": {
+    "ru": "Пауэрлифтинг",
+    "uz": "Pauerlifting"
+   },
+   "short": {
+    "ru": "Пауэрлифтинг",
+    "uz": "Pauerlifting"
+   },
+   "lead": {
+    "ru": "Сильнее всего Узбекистан в парапауэрлифтинге: в 2026 году — пять золотых медалей Параазиатских игр и победы на чемпионате мира.",
+    "uz": "Oʻzbekiston eng kuchli boʻlgan yoʻnalish — parapauerlifting: 2026-yilda Osiyo para oʻyinlarida beshta oltin medal va jahon chempionatida gʻalabalar."
+   },
+   "about": [
+    {
+     "ru": "Пауэрлифтинг — это три движения: присед, жим лёжа и становая тяга. Побеждает тот, у кого больше сумма лучших попыток. Федерация пауэрлифтинга Узбекистана входит в Азиатскую федерацию (APF) и через неё — в Международную федерацию IPF.",
+     "uz": "Pauerlifting — uch harakat: oʻtirib turish, yotib siqish va oʻlik tortish. Eng yaxshi urinishlar yigʻindisi koʻp boʻlgan sportchi gʻolib boʻladi. Oʻzbekiston pauerlifting federatsiyasi Osiyo federatsiyasi (APF) aʼzosi va u orqali Xalqaro federatsiya IPF tarkibiga kiradi."
+    },
+    {
+     "ru": "В парапауэрлифтинге соревнуются только в жиме лёжа. Этот вид в Узбекистане развивают Национальный паралимпийский комитет и Федерация тяжёлой атлетики, и здесь у страны медали чемпионатов мира и Параазиатских игр.",
+     "uz": "Parapauerliftingda faqat yotib siqish boʻyicha bellashiladi. Oʻzbekistonda bu turni Milliy paralimpiya qoʻmitasi va Ogʻir atletika federatsiyasi rivojlantiradi, mamlakatning jahon chempionatlari va Osiyo para oʻyinlaridagi medallari aynan shu yerda."
+    },
+    {
+     "ru": "В декабре 2027 года Ташкент примет чемпионат Азии по пауэрлифтингу среди взрослых и мастеров — по календарю IPF.",
+     "uz": "2027-yil dekabrda Toshkent kattalar va veteranlar oʻrtasida pauerlifting boʻyicha Osiyo chempionatini qabul qiladi — IPF taqvimiga koʻra."
+    }
+   ],
+   "federations": [
+    {
+     "name": {
+      "ru": "Федерация пауэрлифтинга Узбекистана",
+      "uz": "Oʻzbekiston pauerlifting federatsiyasi"
+     },
+     "head": {
+      "ru": "Президент — Ислам Исламов (по списку APF)",
+      "uz": "Prezident — Islom Islomov (APF roʻyxati boʻyicha)"
+     },
+     "member": "APF, IPF",
+     "source": "https://www.asia-powerlifting.com/about-apf/member-federations"
+    },
+    {
+     "name": {
+      "ru": "Парапауэрлифтинг: Национальный паралимпийский комитет и Федерация тяжёлой атлетики",
+      "uz": "Parapauerlifting: Milliy paralimpiya qoʻmitasi va Ogʻir atletika federatsiyasi"
+     },
+     "member": "World Para Powerlifting (IPC)",
+     "source": "https://lex.uz/docs/6845429"
+    }
+   ]
+  },
+  {
+   "id": "armwrestling",
+   "slug": "armrestling",
+   "name": {
+    "ru": "Армрестлинг",
+    "uz": "Armrestling"
+   },
+   "short": {
+    "ru": "Армрестлинг",
+    "uz": "Armrestling"
+   },
+   "lead": {
+    "ru": "Самые громкие результаты — в параармрестлинге: Саида Кучиева — чемпионка мира 2026. За полгода в регионах открыли около 20 клубов.",
+    "uz": "Eng yorqin natijalar — paraarmrestlingda: Saida Kuchiyeva — 2026-yil jahon chempioni. Yarim yil ichida viloyatlarda 20 ga yaqin klub ochildi."
+   },
+   "about": [
+    {
+     "ru": "Армрестлинг — борьба на руках: отдельные турниры для правой и левой руки, весовые категории для мужчин и женщин, а ещё ветераны, юниоры и параармрестлинг. Федерация армрестлинга Узбекистана входит во Всемирную федерацию WAF.",
+     "uz": "Armrestling — qoʻl kurashi: oʻng va chap qoʻl uchun alohida turnirlar, erkaklar va ayollar uchun vazn toifalari, shuningdek veteranlar, yoshlar va paraarmrestling. Oʻzbekiston armrestling federatsiyasi Jahon federatsiyasi WAF aʼzosi."
+    },
+    {
+     "ru": "Узбекские спортсмены берут медали на чемпионатах мира среди ветеранов, молодёжи и в параармрестлинге. В 2026 году в регионах проходили массовые турниры в махаллях и парках, а Кубок мира по армрестлингу прошёл в Ташкенте.",
+     "uz": "Oʻzbek sportchilari jahon chempionatlarida veteranlar, yoshlar va paraarmrestlingda medallar olishmoqda. 2026-yilda viloyatlarda mahalla va bogʻlarda ommaviy turnirlar oʻtdi, armrestling boʻyicha Jahon kubogi esa Toshkentda boʻlib oʻtdi."
+    }
+   ],
+   "federations": [
+    {
+     "name": {
+      "ru": "Федерация армрестлинга Узбекистана",
+      "uz": "Oʻzbekiston armrestling federatsiyasi"
+     },
+     "head": {
+      "ru": "Руководитель: по данным WAF — Авазбек Асадов, по данным УзА (июль 2026) — Курбон Коношев; уточняем",
+      "uz": "Rahbar: WAF maʼlumotiga koʻra — Avazbek Asadov, UzA maʼlumotiga koʻra (2026-yil iyul) — Qurbon Qonoshev; aniqlashtirilmoqda"
+     },
+     "member": "WAF, AAF",
+     "source": "http://www.waf-armwrestling.com/"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "wbpf-world-2026-vientiane",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Чемпионат мира WBPF 2026",
+    "uz": "WBPF jahon chempionati 2026"
+   },
+   "date": "2026-12-03",
+   "date_end": "2026-12-09",
+   "city": {
+    "ru": "Вьентьян",
+    "uz": "Vyentyan"
+   },
+   "country": {
+    "ru": "Лаос",
+    "uz": "Laos"
+   },
+   "level": "world",
+   "para": false,
+   "winners": [
+    {
+     "name": "Аббос Таиров",
+     "slug": "abbos-tairov",
+     "category": "Athletic Physique",
+     "category_uz": "Athletic Physique",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Андрей Фёдоров",
+     "slug": "andrey-fedorov",
+     "category": "бодибилдинг до 100 кг (финал)",
+     "category_uz": "bodibilding 100 kg gacha (final)",
+     "place": 4,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Валерий Стоянов",
+     "slug": "valeriy-stoyanov",
+     "category": "Masters (финал)",
+     "category_uz": "Masters (final)",
+     "place": 4,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Хуршид Хамраев",
+     "slug": "khurshid-khamraev",
+     "category": "бодибилдинг свыше 100 кг (финал)",
+     "category_uz": "bodibilding 100 kg dan ortiq (final)",
+     "place": 5,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/3022",
+    "https://t.me/bodybuildingfitnessuz/2988",
+    "https://t.me/bodybuildingfitnessuz/2997",
+    "https://t.me/bodybuildingfitnessuz/2955",
+    "https://t.me/bodybuildingfitnessuz/2971",
+    "https://uzfbf.pro/ru/events/2026-tretiy-den-chempionata-mira-wbpf-serebro-abbosa-tairova-i-dva-finalist",
+    "https://uzfbf.pro/ru/events/2026-valeriy-stoyanov-zanyal-4-e-mesto-na-chempionate-mira-wbpf"
+   ]
+  },
+  {
+   "id": "uz-cup-2026-termez",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Кубок Узбекистана по бодибилдингу и фитнесу 2026",
+    "uz": "Bodibilding va fitnes boʻyicha Oʻzbekiston kubogi 2026"
+   },
+   "date": "2026-10-31",
+   "date_end": "2026-11-01",
+   "city": {
+    "ru": "Термез",
+    "uz": "Termiz"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "level": "national",
+   "para": false,
+   "winners": [
+    {
+     "name": "Хужанов Умаржон",
+     "slug": "umarjon-khujanov",
+     "category": "бодибилдинг, абсолютное первенство",
+     "category_uz": "bodibilding, mutlaq birinchilik",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Сайдазамов Саидкозимхужа",
+     "slug": null,
+     "category": "спорт-физик, абсолютное первенство",
+     "category_uz": "sport-fizik, mutlaq birinchilik",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Курбонбоев Абрамжон",
+     "slug": "abramjon-kurbonboev",
+     "category": "атлетик-физик, абсолютное первенство",
+     "category_uz": "atletik-fizik, mutlaq birinchilik",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Буттаходжаева Юлия",
+     "slug": null,
+     "category": "модель-физик женщины свыше 170 см",
+     "category_uz": "model-fizik ayollar 170 sm dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Мардонова Райхона",
+     "slug": null,
+     "category": "атлетик-физик женщины свыше 165 см",
+     "category_uz": "atletik-fizik ayollar 165 sm dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Азизов Камол",
+     "slug": null,
+     "category": "бодибилдинг мастера 40–49",
+     "category_uz": "bodibilding veteranlar 40–49",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Турдахунов Именжон",
+     "slug": null,
+     "category": "бодибилдинг мастера 50–59",
+     "category_uz": "bodibilding veteranlar 50–59",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Юнусов Миравоз",
+     "slug": null,
+     "category": "спорт-физик мастера 40–49",
+     "category_uz": "sport-fizik veteranlar 40–49",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-2026-v-termeze-itogi-i-absolyutnye-pobediteli",
+    "https://t.me/bodybuildingfitnessuz/2787",
+    "https://t.me/bodybuildingfitnessuz/2790",
+    "https://t.me/bodybuildingfitnessuz/2936"
+   ]
+  },
+  {
+   "id": "abbf-asia-58-2026-bangkok",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "58-й чемпионат Азии по бодибилдингу и фитнесу 2026",
+    "uz": "Bodibilding va fitnes boʻyicha 58-Osiyo chempionati 2026"
+   },
+   "date": "2026-09-22",
+   "date_end": "2026-09-28",
+   "city": {
+    "ru": "Бангкок",
+    "uz": "Bangkok"
+   },
+   "country": {
+    "ru": "Таиланд",
+    "uz": "Tailand"
+   },
+   "level": "asia",
+   "para": false,
+   "winners": [
+    {
+     "name": "Аббос Таиров",
+     "slug": "abbos-tairov",
+     "category": "мужской атлетик-физик",
+     "category_uz": "erkaklar atletik-fizik",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Андрей Федоров",
+     "slug": "andrey-fedorov",
+     "category": "бодибилдинг до 100 кг",
+     "category_uz": "bodibilding 100 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Хуршид Хамраев",
+     "slug": "khurshid-khamraev",
+     "category": "бодибилдинг свыше 100 кг",
+     "category_uz": "bodibilding 100 kg dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Абдували Хайдаров",
+     "slug": null,
+     "category": "мужской атлетик-физик",
+     "category_uz": "erkaklar atletik-fizik",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Валерий Стоянов",
+     "slug": "valeriy-stoyanov",
+     "category": "бодибилдинг до 75 кг",
+     "category_uz": "bodibilding 75 kg gacha",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Регина Менгнорова",
+     "slug": "regina-mengnorova",
+     "category": "женский спорт-физик",
+     "category_uz": "ayollar sport-fizik",
+     "place": 4,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+    "https://t.me/bodybuildingfitnessuz/2820",
+    "https://t.me/bodybuildingfitnessuz/2827",
+    "https://t.me/bodybuildingfitnessuz/2828",
+    "https://t.me/bodybuildingfitnessuz/2815",
+    "https://t.me/bodybuildingfitnessuz/2836"
+   ]
+  },
+  {
+   "id": "amateur-olympia-2026-las-vegas",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Amateur Olympia Las Vegas 2026",
+    "uz": "Amateur Olympia Las Vegas 2026"
+   },
+   "date": "2026-09-22",
+   "date_end": "2026-09-23",
+   "city": {
+    "ru": "Лас-Вегас",
+    "uz": "Las-Vegas"
+   },
+   "country": {
+    "ru": "США",
+    "uz": "AQSh"
+   },
+   "level": "intl",
+   "para": false,
+   "winners": [
+    {
+     "name": "Абдувахоб Болтабоев",
+     "slug": "abduvakhob-boltaboev",
+     "category": "Classic Physique, класс D",
+     "category_uz": "Classic Physique, sinf D",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Абдувахоб Болтабоев",
+     "slug": "abduvakhob-boltaboev",
+     "category": "Classic Physique Novice",
+     "category_uz": "Classic Physique Novice",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Шохрухмирзо Эргашев",
+     "slug": "shokhrukhmirzo-ergashev",
+     "category": "бодибилдинг, Light Heavyweight",
+     "category_uz": "bodibilding, Light Heavyweight",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Бахромжон Боймирзаев",
+     "slug": null,
+     "category": "Men's Physique, класс F",
+     "category_uz": "Men's Physique, sinf F",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Розибек Хакимов",
+     "slug": "rozibek-khakimov",
+     "category": "бодибилдинг, Light Heavyweight",
+     "category_uz": "bodibilding, Light Heavyweight",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Исломджон Эргашев",
+     "slug": "islom-ergashev",
+     "category": "Classic Physique, класс B",
+     "category_uz": "Classic Physique, sinf B",
+     "place": 5,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Бахшула Сайфулаев",
+     "slug": "bakhshula-sayfulaev",
+     "category": "бодибилдинг Masters 35+",
+     "category_uz": "bodibilding Masters 35+",
+     "place": 6,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23"
+   ]
+  },
+  {
+   "id": "uz-championship-2026",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Чемпионат Узбекистана по бодибилдингу и фитнесу 2026",
+    "uz": "Bodibilding va fitnes boʻyicha Oʻzbekiston chempionati 2026"
+   },
+   "date": "2026-05-16",
+   "date_end": "2026-05-17",
+   "city": {
+    "ru": "Чирчик",
+    "uz": "Chirchiq"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "level": "national",
+   "para": false,
+   "winners": [
+    {
+     "name": "Стоянов Валерий",
+     "slug": "valeriy-stoyanov",
+     "category": "бодибилдинг мужчины, абсолютное первенство; также до 75 кг и мастера 40–49",
+     "category_uz": "bodibilding erkaklar, mutlaq birinchilik; shuningdek 75 kg gacha va veteranlar 40–49",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Таиров Аббос",
+     "slug": "abbos-tairov",
+     "category": "атлетик-физик мужчины, абсолютное первенство; также +182 см",
+     "category_uz": "atletik-fizik erkaklar, mutlaq birinchilik; shuningdek 182 sm dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Хасанов Иззатулло",
+     "slug": "izzatullo-khasanov",
+     "category": "спорт-физик мужчины, абсолютное первенство; также до 175 см",
+     "category_uz": "sport-fizik erkaklar, mutlaq birinchilik; shuningdek 175 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Камилова Захро",
+     "slug": "zakhro-kamilova",
+     "category": "модель-физик женщины, абсолютное первенство; также до 170 см и до 21 года",
+     "category_uz": "model-fizik ayollar, mutlaq birinchilik; shuningdek 170 sm gacha va 21 yoshgacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Бахромов Шамсиддин",
+     "slug": null,
+     "category": "бодибилдинг юниоры",
+     "category_uz": "bodibilding juniorlar",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Турдахунов Именжон",
+     "slug": null,
+     "category": "бодибилдинг мастера 50–59",
+     "category_uz": "bodibilding veteranlar 50–59",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Юнусов Мираваз",
+     "slug": null,
+     "category": "спорт-физик мастера 40–49",
+     "category_uz": "sport-fizik veteranlar 40–49",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Рашидов Хасанбой",
+     "slug": null,
+     "category": "параолимпийский бодибилдинг",
+     "category_uz": "paralimpiya bodibildingi",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Худайбердиева Камила",
+     "slug": null,
+     "category": "модель-физик женщины до 160 см",
+     "category_uz": "model-fizik ayollar 160 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Менгнорова Регина",
+     "slug": "regina-mengnorova",
+     "category": "атлет-физик женщины до 165 см",
+     "category_uz": "atletik-fizik ayollar 165 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Шулгина Влада",
+     "slug": null,
+     "category": "атлет-физик женщины +165 см",
+     "category_uz": "atletik-fizik ayollar 165 sm dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Мансуралиев Хушнуд",
+     "slug": null,
+     "category": "бодибилдинг до 60 кг",
+     "category_uz": "bodibilding 60 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Худайберганов Оллаберган",
+     "slug": null,
+     "category": "бодибилдинг до 65 кг",
+     "category_uz": "bodibilding 65 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Бобокулов Бобуржон",
+     "slug": null,
+     "category": "бодибилдинг до 70 кг",
+     "category_uz": "bodibilding 70 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Махамадкаримов Бахтиёр",
+     "slug": null,
+     "category": "бодибилдинг до 80 кг",
+     "category_uz": "bodibilding 80 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Гулямов Амир",
+     "slug": null,
+     "category": "бодибилдинг до 85 кг",
+     "category_uz": "bodibilding 85 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Эргашев Умиджон",
+     "slug": null,
+     "category": "бодибилдинг до 90 кг",
+     "category_uz": "bodibilding 90 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Федоров Андрей",
+     "slug": "andrey-fedorov",
+     "category": "бодибилдинг до 100 кг",
+     "category_uz": "bodibilding 100 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Хамраев Хуршид",
+     "slug": "khurshid-khamraev",
+     "category": "бодибилдинг +100 кг",
+     "category_uz": "bodibilding 100 kg dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Артиков Фарход",
+     "slug": null,
+     "category": "атлет-физик до 167 см",
+     "category_uz": "atletik-fizik 167 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Курбонбоев Аврамжон",
+     "slug": "abramjon-kurbonboev",
+     "category": "атлет-физик до 175 см",
+     "category_uz": "atletik-fizik 175 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Абдураимов Жахонгир",
+     "slug": null,
+     "category": "атлет-физик до 182 см",
+     "category_uz": "atletik-fizik 182 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Усмоналиев Азимжон",
+     "slug": null,
+     "category": "спорт-физик до 170 см",
+     "category_uz": "sport-fizik 170 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Уктамов Шохрух",
+     "slug": null,
+     "category": "спорт-физик до 180 см",
+     "category_uz": "sport-fizik 180 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Якубов Асадбек",
+     "slug": null,
+     "category": "спорт-физик +180 см",
+     "category_uz": "sport-fizik 180 sm dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://t.me/bodybuildingfitnessuz/2729",
+    "https://t.me/bodybuildingfitnessuz/2737",
+    "https://t.me/bodybuildingfitnessuz/2738",
+    "https://t.me/bodybuildingfitnessuz/2739",
+    "https://t.me/bodybuildingfitnessuz/2588"
+   ]
+  },
+  {
+   "id": "jizzakh-regional-2026",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Региональный чемпионат в Джизаке 2026",
+    "uz": "Jizzaxdagi hududiy chempionat 2026"
+   },
+   "date": "2026-05-02",
+   "date_end": "2026-05-03",
+   "city": {
+    "ru": "Джизак",
+    "uz": "Jizzax"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "level": "local",
+   "para": false,
+   "winners": [
+    {
+     "name": "Таиров Аббос",
+     "slug": "abbos-tairov",
+     "category": "атлет-физик, абсолют",
+     "category_uz": "atletik-fizik, mutlaq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Зияев Жасур",
+     "slug": null,
+     "category": "спорт-физик, абсолют",
+     "category_uz": "sport-fizik, mutlaq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Стоянов Валерий",
+     "slug": null,
+     "category": "бодибилдинг, абсолют",
+     "category_uz": "bodibilding, mutlaq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2718",
+    "https://t.me/bodybuildingfitnessuz/2710"
+   ]
+  },
+  {
+   "id": "fergana-regional-2026",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Чемпионат Ферганской области по бодибилдингу 2026",
+    "uz": "Fargʻona viloyati bodibilding chempionati 2026"
+   },
+   "date": "2026-04-25",
+   "date_end": "2026-04-26",
+   "city": {
+    "ru": "Ферганская область",
+    "uz": "Fargʻona viloyati"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "level": "local",
+   "para": false,
+   "winners": [
+    {
+     "name": "Мухамадкаримов Бахтиер",
+     "slug": null,
+     "category": "бодибилдинг, абсолют; до 85 кг",
+     "category_uz": "bodibilding, mutlaq; 85 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Мансуралиев Хушнуд",
+     "slug": null,
+     "category": "до 60 кг",
+     "category_uz": "60 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Абдусаломов Саддам",
+     "slug": null,
+     "category": "до 80 кг",
+     "category_uz": "80 kg gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Амири Мустафо",
+     "slug": null,
+     "category": "атлет-физик до 182 см",
+     "category_uz": "atletik-fizik 182 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Махмудов Мунисон",
+     "slug": null,
+     "category": "спорт-физик до 180 см",
+     "category_uz": "sport-fizik 180 sm gacha",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Борзенко Валерия",
+     "slug": null,
+     "category": "модель-физик женщины",
+     "category_uz": "model-fizik ayollar",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2710",
+    "https://t.me/bodybuildingfitnessuz/2651"
+   ]
+  },
+  {
+   "id": "wbpf-world-2025-batam",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Чемпионат мира WBPF 2025",
+    "uz": "WBPF jahon chempionati 2025"
+   },
+   "date": "2025-11-11",
+   "date_end": "2025-11-17",
+   "city": {
+    "ru": "Батам",
+    "uz": "Batam"
+   },
+   "country": {
+    "ru": "Индонезия",
+    "uz": "Indoneziya"
+   },
+   "level": "world",
+   "para": false,
+   "winners": [
+    {
+     "name": "Мурадов Жавлонбек",
+     "slug": "javlonbek-muradov",
+     "category": "Men's Sports Physique over 180 cm",
+     "category_uz": "Men's Sports Physique over 180 cm",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Тулкунов Шерзод",
+     "slug": null,
+     "category": "Bodybuilding 70 kg",
+     "category_uz": "Bodybuilding 70 kg",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Валера",
+     "slug": null,
+     "category": "не указана",
+     "category_uz": "koʻrsatilmagan",
+     "place": 6,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2431",
+    "https://t.me/bodybuildingfitnessuz/2432",
+    "https://t.me/bodybuildingfitnessuz/2437",
+    "https://t.me/bodybuildingfitnessuz/2435",
+    "https://t.me/bodybuildingfitnessuz/2396"
+   ]
+  },
+  {
+   "id": "abbf-asia-2025-bangkok",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Чемпионат Азии по бодибилдингу и фитнесу 2025",
+    "uz": "Bodibilding va fitnes boʻyicha Osiyo chempionati 2025"
+   },
+   "date": "2025-08-18",
+   "date_end": "2025-08-25",
+   "city": {
+    "ru": "Бангкок",
+    "uz": "Bangkok"
+   },
+   "country": {
+    "ru": "Таиланд",
+    "uz": "Tailand"
+   },
+   "level": "asia",
+   "para": false,
+   "winners": [
+    {
+     "name": "Абдувахоб Болтабаев",
+     "slug": "abduvakhob-boltaboev",
+     "category": "Men's Athletic Physique",
+     "category_uz": "Men's Athletic Physique",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Розибек Хакимов",
+     "slug": "rozibek-khakimov",
+     "category": "Bodybuilding -90 кг",
+     "category_uz": "Bodybuilding -90 kg",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Виталий Скрипачев",
+     "slug": "vitaliy-skripachev",
+     "category": "Bodybuilding -100 кг",
+     "category_uz": "Bodybuilding -100 kg",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2389"
+   ]
+  },
+  {
+   "id": "arnold-classic-2025",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Arnold Classic 2025 (любители)",
+    "uz": "Arnold Classic 2025 (havaskorlar)"
+   },
+   "date": "2025-02-27",
+   "date_end": null,
+   "city": {
+    "ru": "Колумбус",
+    "uz": "Kolumbus"
+   },
+   "country": {
+    "ru": "США",
+    "uz": "AQSh"
+   },
+   "level": "intl",
+   "para": false,
+   "winners": [
+    {
+     "name": "Бахшула Сайфулаев",
+     "slug": "bakhshula-sayfulaev",
+     "category": "бодибилдинг мастера",
+     "category_uz": "bodibilding veteranlar",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Джураев Джахонгир",
+     "slug": "jakhongir-juraev",
+     "category": "бодибилдинг",
+     "category_uz": "bodibilding",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Ислом Эргашев",
+     "slug": "islom-ergashev",
+     "category": "классический бодибилдинг",
+     "category_uz": "klassik bodibilding",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://uzfbf.pro/ru/events/2025-arnold-classic-sports-festival-usa-2025",
+    "https://t.me/bodybuildingfitnessuz/2306"
+   ]
+  },
+  {
+   "id": "pl-apf-subregional-2026-tashkent",
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Чемпионат Южной и Центральной Азии по пауэрлифтингу 2026",
+    "uz": "Pauerlifting boʻyicha Janubiy va Markaziy Osiyo chempionati 2026"
+   },
+   "date": "2026-08-06",
+   "date_end": "2026-08-09",
+   "city": {
+    "ru": "Ташкент",
+    "uz": "Toshkent"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "level": "asia",
+   "para": false,
+   "winners": [
+    {
+     "name": "Санжар Бобомуратов",
+     "slug": "sanjar-bobomuratov",
+     "category": "М, классика, Open, 120 кг",
+     "category_uz": "Erk., klassik, Open, 120 kg",
+     "place": 1,
+     "result": "сумма 665 кг (220/170/275); единственный в категории",
+     "result_uz": "jami 665 kg (220/170/275); toifada yagona"
+    },
+    {
+     "name": "Шерзод Хусанбаев",
+     "slug": "sherzod-khusanbaev",
+     "category": "М, классика, Masters 1, 105 кг",
+     "category_uz": "Erk., klassik, Masters 1, 105 kg",
+     "place": 1,
+     "result": "сумма 670 кг (250/155/265); единственный в категории",
+     "result_uz": "jami 670 kg (250/155/265); toifada yagona"
+    },
+    {
+     "name": "Мухаммадали Джуракулов",
+     "slug": "muhammadali-jurakulov",
+     "category": "М, экипировка, Open, 83 кг",
+     "category_uz": "Erk., ekipirovka, Open, 83 kg",
+     "place": 1,
+     "result": "сумма 617,5 кг (235/150/232,5); единственный в категории",
+     "result_uz": "jami 617,5 kg (235/150/232,5); toifada yagona"
+    },
+    {
+     "name": "Абдурахмон Абдузохидов",
+     "slug": null,
+     "category": "М, экипировка, юниоры, 74 кг",
+     "category_uz": "Erk., ekipirovka, juniorlar, 74 kg",
+     "place": 1,
+     "result": "сумма 482,5 кг; единственный в категории",
+     "result_uz": "jami 482,5 kg; toifada yagona"
+    },
+    {
+     "name": "Михаил Вознюк",
+     "slug": null,
+     "category": "М, классика, Open, 83 кг",
+     "category_uz": "Erk., klassik, Open, 83 kg",
+     "place": 2,
+     "result": "сумма 560 кг (190/150/220); участников: 2",
+     "result_uz": "jami 560 kg (190/150/220); ishtirokchilar: 2"
+    },
+    {
+     "name": "Расулбек Юсупов",
+     "slug": null,
+     "category": "М, классика, Open, 105 кг",
+     "category_uz": "Erk., klassik, Open, 105 kg",
+     "place": 1,
+     "result": "сумма 380 кг; единственный в категории",
+     "result_uz": "jami 380 kg; toifada yagona"
+    },
+    {
+     "name": "Кемрон Ширинов",
+     "slug": "kemron-shirinov",
+     "category": "М, классика, Open, 74 кг — жим лёжа",
+     "category_uz": "Erk., klassik, Open, 74 kg — yotib siqish",
+     "place": 1,
+     "result": "жим 150 кг; единственный в категории",
+     "result_uz": "жим 150 kg; toifada yagona"
+    },
+    {
+     "name": "Элнур Сайфуллаев",
+     "slug": null,
+     "category": "М, классика, юниоры, 74 кг — жим лёжа",
+     "category_uz": "Erk., klassik, juniorlar, 74 kg — yotib siqish",
+     "place": 1,
+     "result": "жим 137,5 кг; единственный в категории",
+     "result_uz": "жим 137,5 kg; toifada yagona"
+    },
+    {
+     "name": "Надежда Малюгина",
+     "slug": "nadejda-malyugina",
+     "category": "Ж, экипировка, Open, 63 кг — жим лёжа",
+     "category_uz": "Ayol, ekipirovka, Open, 63 kg — yotib siqish",
+     "place": 1,
+     "result": "жим 112,5 кг; единственный в категории",
+     "result_uz": "жим 112,5 kg; toifada yagona"
+    },
+    {
+     "name": "Ильяс Хайруллин",
+     "slug": null,
+     "category": "М, классика, саб-юниоры, 59 кг",
+     "category_uz": "Erk., klassik, subjuniorlar, 59 kg",
+     "place": 1,
+     "result": "сумма 335 кг; единственный в категории",
+     "result_uz": "jami 335 kg; toifada yagona"
+    },
+    {
+     "name": "Пётр Биркин",
+     "slug": null,
+     "category": "М, классика, Masters 1, 93 кг",
+     "category_uz": "Erk., klassik, Masters 1, 93 kg",
+     "place": 1,
+     "result": "сумма 425 кг; единственный в категории",
+     "result_uz": "jami 425 kg; toifada yagona"
+    },
+    {
+     "name": "Джавахир Усманов",
+     "slug": null,
+     "category": "М, экипировка, Masters 1, 83 кг",
+     "category_uz": "Erk., ekipirovka, Masters 1, 83 kg",
+     "place": 1,
+     "result": "сумма 465 кг; единственный в категории",
+     "result_uz": "jami 465 kg; toifada yagona"
+    },
+    {
+     "name": "Хабибилло Кадиров",
+     "slug": null,
+     "category": "М, классика, Masters 4, 74 кг",
+     "category_uz": "Erk., klassik, Masters 4, 74 kg",
+     "place": 1,
+     "result": "сумма 415 кг; единственный в категории",
+     "result_uz": "jami 415 kg; toifada yagona"
+    },
+    {
+     "name": "Константин Хардин",
+     "slug": null,
+     "category": "М, экипировка, Masters 2, 93 кг",
+     "category_uz": "Erk., ekipirovka, Masters 2, 93 kg",
+     "place": 1,
+     "result": "сумма 375 кг; единственный в категории",
+     "result_uz": "jami 375 kg; toifada yagona"
+    },
+    {
+     "name": "Елена Хардина",
+     "slug": null,
+     "category": "Ж, экипировка, Masters 2, 76 кг — жим лёжа",
+     "category_uz": "Ayol, ekipirovka, Masters 2, 76 kg — yotib siqish",
+     "place": 1,
+     "result": "жим 30 кг; единственный в категории",
+     "result_uz": "жим 30 kg; toifada yagona"
+    }
+   ],
+   "sources": [
+    "https://www.openpowerlifting.org/m/asianpf/2606",
+    "https://www.openpowerlifting.org/api/meetcsv/asianpf/2606",
+    "https://www.asia-powerlifting.com/fileadmin/asian-powerlifting/data/Events/2026/south-central-subregional/_1_FINAL_INVITATION_2026_Subregional_powerlifting_and_bench_press.pdf"
+   ]
+  },
+  {
+   "id": "pl-para-worlds-2025-cairo",
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Чемпионат мира по парапауэрлифтингу 2025",
+    "uz": "Parapauerlifting boʻyicha jahon chempionati 2025"
+   },
+   "date": "2025-10-11",
+   "date_end": "2025-10-18",
+   "city": {
+    "ru": "Каир",
+    "uz": "Qohira"
+   },
+   "country": {
+    "ru": "Египет",
+    "uz": "Misr"
+   },
+   "level": "world",
+   "para": true,
+   "winners": [
+    {
+     "name": "Муслима Нуриддинова",
+     "slug": "muslima-nuriddinova",
+     "category": "Ж до 61 кг — сумма",
+     "category_uz": "Ayol 61 kg gacha — jami",
+     "place": 1,
+     "result": "353 кг (116+118+119)",
+     "result_uz": "353 kg (116+118+119)"
+    },
+    {
+     "name": "Бекзод Жамилов",
+     "slug": "bekzod-jamilov",
+     "category": "М до 80 кг — лучший подход",
+     "category_uz": "Erk. 80 kg gacha — eng yaxshi urinish",
+     "place": 2,
+     "result": "222 кг",
+     "result_uz": "222 kg"
+    },
+    {
+     "name": "Бекзод Жамилов",
+     "slug": "bekzod-jamilov",
+     "category": "М до 80 кг — сумма",
+     "category_uz": "Erk. 80 kg gacha — jami",
+     "place": 2,
+     "result": "656 кг",
+     "result_uz": "656 kg"
+    },
+    {
+     "name": "Кудратой Тошпулатова",
+     "slug": "kudratoy-toshpulatova",
+     "category": "Ж до 67 кг — сумма",
+     "category_uz": "Ayol 67 kg gacha — jami",
+     "place": 2,
+     "result": "392 кг (128+131+133)",
+     "result_uz": "392 kg (128+131+133)"
+    },
+    {
+     "name": "Рухшона Уктамова",
+     "slug": "rukhshona-uktamova",
+     "category": "Ж до 67 кг — сумма",
+     "category_uz": "Ayol 67 kg gacha — jami",
+     "place": 3,
+     "result": "363 кг",
+     "result_uz": "363 kg"
+    },
+    {
+     "name": "Насиба Ташпулатова",
+     "slug": "nasiba-tashpulatova",
+     "category": "Ж до 45 кг — лучший подход",
+     "category_uz": "Ayol 45 kg gacha — eng yaxshi urinish",
+     "place": 3,
+     "result": "111 кг",
+     "result_uz": "111 kg"
+    },
+    {
+     "name": "Насиба Ташпулатова",
+     "slug": "nasiba-tashpulatova",
+     "category": "Ж до 45 кг — сумма",
+     "category_uz": "Ayol 45 kg gacha — jami",
+     "place": 3,
+     "result": "325 кг",
+     "result_uz": "325 kg"
+    },
+    {
+     "name": "Сборная Узбекистана",
+     "slug": null,
+     "category": "командный турнир, женщины",
+     "category_uz": "jamoaviy turnir, ayollar",
+     "place": 2,
+     "result": "проиграли финал Бразилии",
+     "result_uz": "проиграли final Бразилии"
+    }
+   ],
+   "sources": [
+    "https://www.paralympic.org/sites/default/files/2026-07/Result-Book_Cairo2025-Elite-rev01_compressed.pdf",
+    "https://dunyo.info/en/undefined/Ўzbekiston-para-pauerliftingchilari-Қoҳiradagi-zhaҳon-chempionatida-tarihiy-natizha-қayd-etdi",
+    "https://qalampir.uz/en/news/uzbekistonlik-atlet-zha%D2%B3on-chempionati-sovrindori-buldi-125521",
+    "https://www.paralympic.org/news/cairo-2025-china-shine-team-events-top-medals-11th-edition-concludes"
+   ]
+  },
+  {
+   "id": "pl-para-nextgen-2025-cairo",
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Молодёжный чемпионат мира по парапауэрлифтингу 2025",
+    "uz": "Parapauerlifting boʻyicha yoshlar jahon chempionati 2025"
+   },
+   "date": "2025-10",
+   "date_end": null,
+   "city": {
+    "ru": "Каир",
+    "uz": "Qohira"
+   },
+   "country": {
+    "ru": "Египет",
+    "uz": "Misr"
+   },
+   "level": "world",
+   "para": true,
+   "winners": [
+    {
+     "name": "Рухшона Уктамова",
+     "slug": "rukhshona-uktamova",
+     "category": "Ж до 67 кг, Next Gen",
+     "category_uz": "Ayol 67 kg gacha, Next Gen",
+     "place": 1,
+     "result": "119 кг — мировой рекорд",
+     "result_uz": "119 kg — мировой рекорд"
+    },
+    {
+     "name": "Гулюз Нематуллаева",
+     "slug": "gulyuz-nematullaeva",
+     "category": "Ж до 73 кг, Next Gen",
+     "category_uz": "Ayol 73 kg gacha, Next Gen",
+     "place": 1,
+     "result": "110 кг (4-й подход) — мировой рекорд Next Gen",
+     "result_uz": "110 kg (4-й подход) — мировой рекорд Next Gen"
+    },
+    {
+     "name": "Жасурбек Юлдошов",
+     "slug": null,
+     "category": "категория в источнике не указана",
+     "category_uz": "toifa manbada koʻrsatilmagan",
+     "place": 1,
+     "result": "190 кг — рекорд",
+     "result_uz": "190 kg — рекорд"
+    }
+   ],
+   "sources": [
+    "https://www.paralympic.org/news/cairo-2025-world-records-galore-iran-get-first-ever-women-world-champion"
+   ]
+  },
+  {
+   "id": "pl-para-isg-2025-riyadh",
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Игры исламской солидарности 2025: парапауэрлифтинг",
+    "uz": "Islom birdamligi oʻyinlari 2025: parapauerlifting"
+   },
+   "date": "2025-11-08",
+   "date_end": "2025-11-12",
+   "city": {
+    "ru": "Эр-Рияд",
+    "uz": "Ar-Riyod"
+   },
+   "country": {
+    "ru": "Саудовская Аравия",
+    "uz": "Saudiya Arabistoni"
+   },
+   "level": "games",
+   "para": true,
+   "winners": [
+    {
+     "name": "Кудратой Тошпулатова",
+     "slug": "kudratoy-toshpulatova",
+     "category": "Ж тяжёлый вес (67–86+ кг)",
+     "category_uz": "Ayol ogʻir vazn (67–86+ kg)",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Бекзод Жамилов",
+     "slug": "bekzod-jamilov",
+     "category": "М тяжёлый вес (80–107+ кг)",
+     "category_uz": "Erk. ogʻir vazn (80–107+ kg)",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Weightlifting_at_the_2025_Islamic_Solidarity_Games",
+    "https://assets.grs-isg2025.com/reports/PWL-------------------------------B99.pdf?v=1?rev=0"
+   ]
+  },
+  {
+   "id": "pl-para-aypg-2025-dubai",
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Юношеские Параазиатские игры 2025: парапауэрлифтинг",
+    "uz": "Osiyo yoshlar para oʻyinlari 2025: parapauerlifting"
+   },
+   "date": "2025-12-10",
+   "date_end": "2025-12-12",
+   "city": {
+    "ru": "Дубай",
+    "uz": "Dubay"
+   },
+   "country": {
+    "ru": "ОАЭ",
+    "uz": "BAA"
+   },
+   "level": "games",
+   "para": true,
+   "winners": [
+    {
+     "name": "Мухаммадазиз Абдурашидов",
+     "slug": null,
+     "category": "Next Gen, юноши 80 кг",
+     "category_uz": "Next Gen, oʻsmirlar 80 kg",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Умиджон Арзиматов",
+     "slug": null,
+     "category": "Next Gen, юноши 88 кг",
+     "category_uz": "Next Gen, oʻsmirlar 88 kg",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Омадбек Мухаммаджонов",
+     "slug": null,
+     "category": "Next Gen, юноши +107 кг",
+     "category_uz": "Next Gen, oʻsmirlar 107 kg dan ortiq",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Зухра Юлдашева",
+     "slug": null,
+     "category": "Next Gen, девушки 61 кг",
+     "category_uz": "Next Gen, qizlar 61 kg",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Рухшона Уктамова",
+     "slug": "rukhshona-uktamova",
+     "category": "Next Gen, девушки 67 кг",
+     "category_uz": "Next Gen, qizlar 67 kg",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Гулюз Нематуллаева",
+     "slug": "gulyuz-nematullaeva",
+     "category": "Next Gen, девушки 73 кг",
+     "category_uz": "Next Gen, qizlar 73 kg",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Турсиной Турсунбаева",
+     "slug": null,
+     "category": "Next Gen, девушки 79 кг",
+     "category_uz": "Next Gen, qizlar 79 kg",
+     "place": 1,
+     "result": "единственный в категории",
+     "result_uz": "toifada yagona"
+    },
+    {
+     "name": "Бахриддин Холбутаев",
+     "slug": null,
+     "category": "Rookie, юноши 54 кг",
+     "category_uz": "Rookie, oʻsmirlar 54 kg",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Азизбек Яхёев",
+     "slug": null,
+     "category": "Rookie, юноши 107 кг",
+     "category_uz": "Rookie, oʻsmirlar 107 kg",
+     "place": 1,
+     "result": "единственный в категории",
+     "result_uz": "toifada yagona"
+    },
+    {
+     "name": "Султонпошша Бардиева",
+     "slug": null,
+     "category": "Rookie, девушки 41 кг",
+     "category_uz": "Rookie, qizlar 41 kg",
+     "place": 1,
+     "result": "единственный в категории",
+     "result_uz": "toifada yagona"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2025_Asian_Youth_Para_Games"
+   ]
+  },
+  {
+   "id": "pl-para-apg-2026-nagoya",
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Параазиатские игры 2026: парапауэрлифтинг",
+    "uz": "Osiyo para oʻyinlari 2026: parapauerlifting"
+   },
+   "date": "2026-10-19",
+   "date_end": "2026-10-24",
+   "city": {
+    "ru": "Нагоя",
+    "uz": "Nagoya"
+   },
+   "country": {
+    "ru": "Япония",
+    "uz": "Yaponiya"
+   },
+   "level": "games",
+   "para": true,
+   "winners": [
+    {
+     "name": "Руза Кузиева",
+     "slug": "ruza-kuzieva",
+     "category": "Ж до 73 кг",
+     "category_uz": "Ayol 73 kg gacha",
+     "place": 1,
+     "result": "152 кг — мировой рекорд",
+     "result_uz": "152 kg — мировой рекорд"
+    },
+    {
+     "name": "Бекзод Жамилов",
+     "slug": "bekzod-jamilov",
+     "category": "М до 80 кг",
+     "category_uz": "Erk. 80 kg gacha",
+     "place": 1,
+     "result": "229 кг",
+     "result_uz": "229 kg"
+    },
+    {
+     "name": "Акидахон Ахтамова",
+     "slug": "akidakhon-akhtamova",
+     "category": "Ж до 55 кг",
+     "category_uz": "Ayol 55 kg gacha",
+     "place": 1,
+     "result": "128 кг — рекорд Параазиатских игр",
+     "result_uz": "128 kg — рекорд Параазиатских игр"
+    },
+    {
+     "name": "Муслима Нуриддинова",
+     "slug": "muslima-nuriddinova",
+     "category": "Ж до 61 кг",
+     "category_uz": "Ayol 61 kg gacha",
+     "place": 1,
+     "result": "129 кг",
+     "result_uz": "129 kg"
+    },
+    {
+     "name": "Рухшона Уктамова",
+     "slug": "rukhshona-uktamova",
+     "category": "Ж до 67 кг",
+     "category_uz": "Ayol 67 kg gacha",
+     "place": 1,
+     "result": "127 кг",
+     "result_uz": "127 kg"
+    },
+    {
+     "name": "Насиба Ташпулатова",
+     "slug": "nasiba-tashpulatova",
+     "category": "Ж до 50 кг",
+     "category_uz": "Ayol 50 kg gacha",
+     "place": 2,
+     "result": "123 кг",
+     "result_uz": "123 kg"
+    },
+    {
+     "name": "Орзугул Уролова",
+     "slug": "orzugul-urolova",
+     "category": "Ж до 86 кг",
+     "category_uz": "Ayol 86 kg gacha",
+     "place": 2,
+     "result": "136 кг",
+     "result_uz": "136 kg"
+    },
+    {
+     "name": "Кудратой Тошпулатова",
+     "slug": "kudratoy-toshpulatova",
+     "category": "Ж до 73 кг",
+     "category_uz": "Ayol 73 kg gacha",
+     "place": 3,
+     "result": "130 кг",
+     "result_uz": "130 kg"
+    },
+    {
+     "name": "Илхом Халимов",
+     "slug": null,
+     "category": "М +107 кг",
+     "category_uz": "Erk. 107 kg dan ortiq",
+     "place": 3,
+     "result": "223 кг",
+     "result_uz": "223 kg"
+    },
+    {
+     "name": "Сборная Узбекистана",
+     "slug": null,
+     "category": "командный, женщины",
+     "category_uz": "jamoaviy, ayollar",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2026_Asian_Para_Games",
+    "https://www.paralympic.org/news/powerlifting-aichi-nagoya-2026-asian-para-games-world-records-fall",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-dozens-of-medals-at-aichi-nagoya-2026-asian-para-games/",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-three-golds-and-two-bronzes-at-asian-para-games/",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-more-medals-at-2026-asian-para-games/"
+   ]
+  },
+  {
+   "id": "pl-para-worlds-2026-bahrain",
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Чемпионат мира по парапауэрлифтингу 2026",
+    "uz": "Parapauerlifting boʻyicha jahon chempionati 2026"
+   },
+   "date": "2026-11-27",
+   "date_end": "2026-12-02",
+   "city": {
+    "ru": "Манама",
+    "uz": "Manama"
+   },
+   "country": {
+    "ru": "Бахрейн",
+    "uz": "Bahrayn"
+   },
+   "level": "world",
+   "para": true,
+   "winners": [
+    {
+     "name": "Акидахон Ахтамова",
+     "slug": "akidakhon-akhtamova",
+     "category": "Ж до 55 кг",
+     "category_uz": "Ayol 55 kg gacha",
+     "place": 1,
+     "result": "127 кг (28.11.2026)",
+     "result_uz": "127 kg (28.11.2026)"
+    },
+    {
+     "name": "Руза Кузиева",
+     "slug": "ruza-kuzieva",
+     "category": "Ж до 73 кг — лучший подход и сумма",
+     "category_uz": "Ayol 73 kg gacha — eng yaxshi urinish va jami",
+     "place": 1,
+     "result": "149 кг; сумма 420 кг",
+     "result_uz": "149 kg; jami 420 kg"
+    },
+    {
+     "name": "Кудратой Тошпулатова",
+     "slug": "kudratoy-toshpulatova",
+     "category": "Ж до 79 кг",
+     "category_uz": "Ayol 79 kg gacha",
+     "place": 1,
+     "result": "138 кг; сумма 403 кг",
+     "result_uz": "138 kg; jami 403 kg"
+    },
+    {
+     "name": "Бекзод Жамилов",
+     "slug": "bekzod-jamilov",
+     "category": "М до 88 кг (по News of Bahrain)",
+     "category_uz": "Erk. 88 kg gacha (News of Bahrain maʼlumoti)",
+     "place": 1,
+     "result": "222 кг; сумма 442 кг — 3-й по сумме, медаль за сумму в источнике не указана",
+     "result_uz": "222 kg; jami 442 kg — 3-й по сумме, медаль за сумму manbada koʻrsatilmagan"
+    },
+    {
+     "name": "Нуриддин Давлатов",
+     "slug": "nuriddin-davlatov",
+     "category": "М до 97 кг",
+     "category_uz": "Erk. 97 kg gacha",
+     "place": 3,
+     "result": "202 кг; сумма 596 кг — две бронзы",
+     "result_uz": "202 kg; jami 596 kg — две бронзы"
+    }
+   ],
+   "sources": [
+    "https://www.newsofbahrain.com/en/article/kuzieva-wins-first-world-title-as-uzbekistan-shine-in-bahrain.md",
+    "https://www.paralympic.org/news/bahrain-2026-day-two-review-four-maiden-world-champions-crowned-manama",
+    "https://zamin.uz/en/sport/228802-uzbekistans-para-athletes-win-49-medals-and-set-4-records-at-the-world-championships.html"
+   ]
+  },
+  {
+   "id": "arm-waf-worlds-2025-albena",
+   "sport": "armwrestling",
+   "name": {
+    "ru": "Чемпионат мира по армрестлингу 2025",
+    "uz": "Armrestling boʻyicha jahon chempionati 2025"
+   },
+   "date": "2025-09-07",
+   "date_end": "2025-09-24",
+   "city": {
+    "ru": "Албена",
+    "uz": "Albena"
+   },
+   "country": {
+    "ru": "Болгария",
+    "uz": "Bolgariya"
+   },
+   "level": "world",
+   "para": false,
+   "winners": [
+    {
+     "name": "Султонбек Нематуллаев",
+     "slug": "sultonbek-nematullaev",
+     "category": "Grand Master (50+), М 80 кг, левая рука",
+     "category_uz": "Grand Master (50+), Erk. 80 kg, chap qoʻl",
+     "place": 2,
+     "result": "участников: 16",
+     "result_uz": "ishtirokchilar: 16"
+    },
+    {
+     "name": "Султонбек Нематуллаев",
+     "slug": "sultonbek-nematullaev",
+     "category": "Grand Master, М 80 кг, правая рука",
+     "category_uz": "Grand Master, Erk. 80 kg, oʻng qoʻl",
+     "place": 4,
+     "result": "участников: 16",
+     "result_uz": "ishtirokchilar: 16"
+    },
+    {
+     "name": "Дмитрий Докучаев",
+     "slug": "dmitriy-dokuchaev",
+     "category": "Master (40+), М 80 кг, левая рука",
+     "category_uz": "Master (40+), Erk. 80 kg, chap qoʻl",
+     "place": 4,
+     "result": "участников: 21",
+     "result_uz": "ishtirokchilar: 21"
+    },
+    {
+     "name": "Комил Керимов",
+     "slug": "komil-kerimov",
+     "category": "Master, М 110 кг, левая и правая рука",
+     "category_uz": "Master, Erk. 110 kg, chap qoʻl va oʻng qoʻl",
+     "place": 5,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Official-Results.pdf",
+    "https://www.sportaran.com/en/post/chempionat-mira-po-armrestlingu-2025-itogi-i-uspehi-armyanskih-sportsmenov"
+   ]
+  },
+  {
+   "id": "arm-waf-para-worlds-2025-albena",
+   "sport": "armwrestling",
+   "name": {
+    "ru": "Чемпионат мира по параармрестлингу 2025",
+    "uz": "Paraarmrestling boʻyicha jahon chempionati 2025"
+   },
+   "date": "2025-09",
+   "date_end": null,
+   "city": {
+    "ru": "Албена",
+    "uz": "Albena"
+   },
+   "country": {
+    "ru": "Болгария",
+    "uz": "Bolgariya"
+   },
+   "level": "world",
+   "para": true,
+   "winners": [
+    {
+     "name": "Шахбоз Абдунабиев",
+     "slug": "shakhboz-abdunabiev",
+     "category": "Sitting Juniors, левая и правая рука",
+     "category_uz": "Sitting Juniors, chap qoʻl va oʻng qoʻl",
+     "place": 1,
+     "result": "единственный в категории",
+     "result_uz": "toifada yagona"
+    },
+    {
+     "name": "Азизбек Салохиддинов",
+     "slug": "azizbek-salokhiddinov",
+     "category": "Standing Junior Boys +65 кг, правая рука",
+     "category_uz": "Standing Junior Boys 65 kg dan ortiq, oʻng qoʻl",
+     "place": 1,
+     "result": "участников: 4",
+     "result_uz": "ishtirokchilar: 4"
+    },
+    {
+     "name": "Хумоюн Улмасов",
+     "slug": "khumoyun-ulmasov",
+     "category": "Standing Junior Boys Amp. 60 кг, правая рука",
+     "category_uz": "Standing Junior Boys Amp. 60 kg, oʻng qoʻl",
+     "place": 1,
+     "result": "единственный в категории",
+     "result_uz": "toifada yagona"
+    },
+    {
+     "name": "Фаррухбек Исматов",
+     "slug": null,
+     "category": "Visual Junior Boys +65 кг, левая рука",
+     "category_uz": "Visual Junior Boys 65 kg dan ortiq, chap qoʻl",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Кудрат Тошибоев",
+     "slug": "kudrat-toshiboev",
+     "category": "Sitting Men 75 кг, левая рука",
+     "category_uz": "Sitting Men 75 kg, chap qoʻl",
+     "place": 3,
+     "result": "участников: 10",
+     "result_uz": "ishtirokchilar: 10"
+    },
+    {
+     "name": "Умиджон Ахмедов",
+     "slug": "umidjon-akhmedov",
+     "category": "Standing Men 90 кг, правая рука",
+     "category_uz": "Standing Men 90 kg, oʻng qoʻl",
+     "place": 3,
+     "result": "участников: 7",
+     "result_uz": "ishtirokchilar: 7"
+    },
+    {
+     "name": "Зохид Турдиалиев",
+     "slug": "zokhid-turdialiev",
+     "category": "Visual Junior Boys +65 кг, обе руки",
+     "category_uz": "Visual Junior Boys 65 kg dan ortiq, ikkala qoʻl",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Саида Кучиева",
+     "slug": "saida-kuchieva",
+     "category": "Visual Junior Girls 50 кг, обе руки",
+     "category_uz": "Visual Junior Girls 50 kg, ikkala qoʻl",
+     "place": 3,
+     "result": "участников: 3",
+     "result_uz": "ishtirokchilar: 3"
+    }
+   ],
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "id": "arm-aypg-2025-dubai",
+   "sport": "armwrestling",
+   "name": {
+    "ru": "Юношеские Параазиатские игры 2025: параармрестлинг",
+    "uz": "Osiyo yoshlar para oʻyinlari 2025: paraarmrestling"
+   },
+   "date": "2025-12-11",
+   "date_end": null,
+   "city": {
+    "ru": "Дубай",
+    "uz": "Dubay"
+   },
+   "country": {
+    "ru": "ОАЭ",
+    "uz": "BAA"
+   },
+   "level": "games",
+   "para": true,
+   "winners": [
+    {
+     "name": "Акмалхон Хайруллахонов",
+     "slug": "akmalkhon-khayrullakhonov",
+     "category": "Visual Men 65 кг, левая рука",
+     "category_uz": "Visual Men 65 kg, chap qoʻl",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Зохид Турдиалиев",
+     "slug": "zokhid-turdialiev",
+     "category": "Visual Men 65 кг, правая рука",
+     "category_uz": "Visual Men 65 kg, oʻng qoʻl",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Азизбек Салохиддинов",
+     "slug": "azizbek-salokhiddinov",
+     "category": "Standing Men +65 кг, правая рука",
+     "category_uz": "Standing Men 65 kg dan ortiq, oʻng qoʻl",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Акбар Бозоров",
+     "slug": "akbar-bozorov",
+     "category": "Standing Men 65 кг, левая рука",
+     "category_uz": "Standing Men 65 kg, chap qoʻl",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Саида Кучиева",
+     "slug": "saida-kuchieva",
+     "category": "Visual Women 60 кг, правая рука",
+     "category_uz": "Visual Women 60 kg, oʻng qoʻl",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Зохид Турдиалиев",
+     "slug": "zokhid-turdialiev",
+     "category": "Visual Men 65 кг, левая рука",
+     "category_uz": "Visual Men 65 kg, chap qoʻl",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Акмалхон Хайруллахонов",
+     "slug": "akmalkhon-khayrullakhonov",
+     "category": "Visual Men 65 кг, правая рука",
+     "category_uz": "Visual Men 65 kg, oʻng qoʻl",
+     "place": 2,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Саида Кучиева",
+     "slug": "saida-kuchieva",
+     "category": "Visual Women 60 кг, левая рука",
+     "category_uz": "Visual Women 60 kg, chap qoʻl",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Акбар Бозоров",
+     "slug": "akbar-bozorov",
+     "category": "Standing Men 65 кг, правая рука",
+     "category_uz": "Standing Men 65 kg, oʻng qoʻl",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://www.waf-armwrestling.com/dubai-2025-asian-youth-para-games/",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf"
+   ]
+  },
+  {
+   "id": "arm-uzbekistan-cup-2026",
+   "sport": "armwrestling",
+   "name": {
+    "ru": "Кубок Узбекистана по армрестлингу 2026",
+    "uz": "Armrestling boʻyicha Oʻzbekiston kubogi 2026"
+   },
+   "date": "2026-05",
+   "date_end": null,
+   "city": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "level": "national",
+   "para": false,
+   "winners": [
+    {
+     "name": "Фарзонахон Ашуралиева",
+     "slug": null,
+     "category": "категория не указана",
+     "category_uz": "toifa koʻrsatilmagan",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Дилхиёхон Ураимжонова",
+     "slug": null,
+     "category": "категория не указана",
+     "category_uz": "toifa koʻrsatilmagan",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Бехрузбек Расулжонов",
+     "slug": null,
+     "category": "категория не указана",
+     "category_uz": "toifa koʻrsatilmagan",
+     "place": 1,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Тохирбек Олимжонов",
+     "slug": null,
+     "category": "категория не указана",
+     "category_uz": "toifa koʻrsatilmagan",
+     "place": 3,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://gov.uz/en/fargonatuman/news/view/171908"
+   ]
+  },
+  {
+   "id": "arm-republic-tournament-2026-quyichirchiq",
+   "sport": "armwrestling",
+   "name": {
+    "ru": "Республиканский турнир по армрестлингу в Куйичирчике 2026",
+    "uz": "Quyi Chirchiqdagi armrestling boʻyicha respublika turniri 2026"
+   },
+   "date": "2026-07",
+   "date_end": null,
+   "city": {
+    "ru": "Куйичирчикский район",
+    "uz": "Quyi Chirchiq tumani"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "level": "national",
+   "para": false,
+   "winners": [
+    {
+     "name": "Лазизбек Авазбеков",
+     "slug": null,
+     "category": "",
+     "category_uz": "",
+     "place": null,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Умид Жаксибоев",
+     "slug": null,
+     "category": "",
+     "category_uz": "",
+     "place": null,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Абдулла Абдумуминов",
+     "slug": null,
+     "category": "",
+     "category_uz": "",
+     "place": null,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Женгисбек Суяров",
+     "slug": null,
+     "category": "",
+     "category_uz": "",
+     "place": null,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Мухриддин Абдухоликов",
+     "slug": null,
+     "category": "",
+     "category_uz": "",
+     "place": null,
+     "result": null,
+     "result_uz": null
+    },
+    {
+     "name": "Асилбек Мирзахматов",
+     "slug": null,
+     "category": "",
+     "category_uz": "",
+     "place": null,
+     "result": null,
+     "result_uz": null
+    }
+   ],
+   "sources": [
+    "https://uza.uz/ar/posts/armrestling-dolzarb-90-kundagi-musobaqalar-sport-bayramiga-aylanmoqda_885529"
+   ]
+  },
+  {
+   "id": "arm-waf-worlds-2026-delhi",
+   "sport": "armwrestling",
+   "name": {
+    "ru": "Чемпионат мира по армрестлингу 2026",
+    "uz": "Armrestling boʻyicha jahon chempionati 2026"
+   },
+   "date": "2026-10-26",
+   "date_end": "2026-11-07",
+   "city": {
+    "ru": "Нью-Дели",
+    "uz": "Nyu-Dehli"
+   },
+   "country": {
+    "ru": "Индия",
+    "uz": "Hindiston"
+   },
+   "level": "world",
+   "para": false,
+   "winners": [
+    {
+     "name": "Фарангиз Асатиллаева",
+     "slug": "farangiz-asatillaeva",
+     "category": "Youth (до 23 лет), Ж 80 кг, левая рука",
+     "category_uz": "Youth (23 yoshgacha), Ayol 80 kg, chap qoʻl",
+     "place": 2,
+     "result": "участников: 4",
+     "result_uz": "ishtirokchilar: 4"
+    },
+    {
+     "name": "Фарангиз Асатиллаева",
+     "slug": "farangiz-asatillaeva",
+     "category": "Youth, Ж 80 кг, правая рука",
+     "category_uz": "Youth, Ayol 80 kg, oʻng qoʻl",
+     "place": 3,
+     "result": "участников: 4",
+     "result_uz": "ishtirokchilar: 4"
+    }
+   ],
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/11/2026-Worlds-Official-Results.pdf",
+    "https://www.waf-armwrestling.com/welcome-to-the-2026-world-championships/"
+   ]
+  },
+  {
+   "id": "arm-waf-para-worlds-2026-delhi",
+   "sport": "armwrestling",
+   "name": {
+    "ru": "Чемпионат мира по параармрестлингу 2026",
+    "uz": "Paraarmrestling boʻyicha jahon chempionati 2026"
+   },
+   "date": "2026-10-26",
+   "date_end": "2026-11-07",
+   "city": {
+    "ru": "Нью-Дели",
+    "uz": "Nyu-Dehli"
+   },
+   "country": {
+    "ru": "Индия",
+    "uz": "Hindiston"
+   },
+   "level": "world",
+   "para": true,
+   "winners": [
+    {
+     "name": "Саида Кучиева",
+     "slug": "saida-kuchieva",
+     "category": "Visual Women −50 кг, левая рука",
+     "category_uz": "Visual Women 50 kg gacha, chap qoʻl",
+     "place": 1,
+     "result": "участников: 2",
+     "result_uz": "ishtirokchilar: 2"
+    },
+    {
+     "name": "Саида Кучиева",
+     "slug": "saida-kuchieva",
+     "category": "Visual Women −50 кг, правая рука",
+     "category_uz": "Visual Women 50 kg gacha, oʻng qoʻl",
+     "place": 1,
+     "result": "единственный в категории",
+     "result_uz": "toifada yagona"
+    },
+    {
+     "name": "Саида Кучиева",
+     "slug": "saida-kuchieva",
+     "category": "Visual Junior Girls −50 кг, левая рука",
+     "category_uz": "Visual Junior Girls 50 kg gacha, chap qoʻl",
+     "place": 1,
+     "result": "единственный в категории",
+     "result_uz": "toifada yagona"
+    },
+    {
+     "name": "Саида Кучиева",
+     "slug": "saida-kuchieva",
+     "category": "Visual Junior Girls −50 кг, правая рука",
+     "category_uz": "Visual Junior Girls 50 kg gacha, oʻng qoʻl",
+     "place": 1,
+     "result": "участников: 2",
+     "result_uz": "ishtirokchilar: 2"
+    },
+    {
+     "name": "Зохид Турдиалиев",
+     "slug": "zokhid-turdialiev",
+     "category": "Visual Junior Boys 65 кг, обе руки",
+     "category_uz": "Visual Junior Boys 65 kg, ikkala qoʻl",
+     "place": 2,
+     "result": "участников: 3",
+     "result_uz": "ishtirokchilar: 3"
+    },
+    {
+     "name": "Алишер Тургунов",
+     "slug": null,
+     "category": "Standing Men 90 кг, левая рука",
+     "category_uz": "Standing Men 90 kg, chap qoʻl",
+     "place": 4,
+     "result": "участников: 13",
+     "result_uz": "ishtirokchilar: 13"
+    }
+   ],
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/11/2026-Worlds-Para-Official-Results.pdf",
+    "https://www.waf-armwrestling.com/welcome-to-the-2026-world-championships/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "16-й чемпионат Европы WBPF",
+    "uz": "16- Yevropa chempionati WBPF"
+   },
+   "date": "2027-05-14",
+   "when": null,
+   "city": {
+    "ru": "Роджено",
+    "uz": "Роджено"
+   },
+   "country": {
+    "ru": "Италия",
+    "uz": "Italiya"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Открытый чемпионат Центральной Азии (WBPF/ABBF)",
+    "uz": "Markaziy Osiyo ochiq chempionati (WBPF/ABBF)"
+   },
+   "date": "2027-05-15",
+   "when": null,
+   "city": {
+    "ru": "Узбекистан (город не назван)",
+    "uz": "Узбекистан (город не назван)"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "18-й международный чемпионат Австрии",
+    "uz": "18- Avstriya xalqaro chempionati"
+   },
+   "date": "2027-05-15",
+   "when": {
+    "ru": "15 мая или 5 июня 2027",
+    "uz": "2027-yil 15-may yoki 5-iyun"
+   },
+   "city": {
+    "ru": "Вена",
+    "uz": "Вена"
+   },
+   "country": {
+    "ru": "Австрия",
+    "uz": "Avstriya"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "4-й открытый международный Гран-при Италии",
+    "uz": "4- Italiya ochiq xalqaro Gran-prisi"
+   },
+   "date": "2027-06-12",
+   "when": null,
+   "city": {
+    "ru": "Роджено",
+    "uz": "Роджено"
+   },
+   "country": {
+    "ru": "Италия",
+    "uz": "Italiya"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "21-й чемпионат Юго-Восточной Азии",
+    "uz": "21- Janubi-Sharqiy Osiyo chempionati"
+   },
+   "date": "2027-06-16",
+   "when": null,
+   "city": {
+    "ru": "Путраджая",
+    "uz": "Путраджая"
+   },
+   "country": {
+    "ru": "Малайзия",
+    "uz": "Malayziya"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Mr. Global Georgia",
+    "uz": "Mr. Global Georgia"
+   },
+   "date": "2027-08-07",
+   "when": null,
+   "city": {
+    "ru": "Тбилиси",
+    "uz": "Тбилиси"
+   },
+   "country": {
+    "ru": "Грузия",
+    "uz": "Gruziya"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "59-й чемпионат Азии ABBF",
+    "uz": "59- Osiyo chempionati ABBF"
+   },
+   "date": "2027-09-06",
+   "when": null,
+   "city": {
+    "ru": "бухта Халонг",
+    "uz": "бухта Халонг"
+   },
+   "country": {
+    "ru": "Вьетнам",
+    "uz": "Vyetnam"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "5-й международный турнир King of Kings",
+    "uz": "5- xalqaro turnir King of Kings"
+   },
+   "date": "2027-09-06",
+   "when": null,
+   "city": {
+    "ru": "Лекко",
+    "uz": "Лекко"
+   },
+   "country": {
+    "ru": "Италия",
+    "uz": "Italiya"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "18-й международный Кубок Австрии",
+    "uz": "18- Avstriya xalqaro kubogi"
+   },
+   "date": "2027-10-23",
+   "when": null,
+   "city": {
+    "ru": "Вена",
+    "uz": "Вена"
+   },
+   "country": {
+    "ru": "Австрия",
+    "uz": "Avstriya"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "18-й чемпионат мира и конгресс WBPF",
+    "uz": "18- jahon chempionati va kongressi WBPF"
+   },
+   "date": "2027-11-30",
+   "when": null,
+   "city": {
+    "ru": "Тхимпху",
+    "uz": "Тхимпху"
+   },
+   "country": {
+    "ru": "Бутан",
+    "uz": "Butan"
+   },
+   "source": "https://uzfbf.pro/ru/events/2026-ofitsialnyy-mezhdunarodnyy-kalendar-abbf-i-wbpf-na-2027-god"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Asian Open and Masters Classic and Equipped Powerlifting Championships",
+    "uz": "Asian Open and Masters Classic and Equipped Powerlifting Championships"
+   },
+   "date": "2027-12-01",
+   "when": null,
+   "city": {
+    "ru": "Ташкент",
+    "uz": "Toshkent"
+   },
+   "country": {
+    "ru": "Узбекистан",
+    "uz": "Oʻzbekiston"
+   },
+   "source": "https://www.powerlifting.sport/championships/calendar"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "World Classic & Equipped Bench Press Championships",
+    "uz": "World Classic & Equipped Bench Press Championships"
+   },
+   "date": "2027-05-13",
+   "when": null,
+   "city": {
+    "ru": "Стамбул",
+    "uz": "Стамбул"
+   },
+   "country": {
+    "ru": "Турция",
+    "uz": "Turkiya"
+   },
+   "source": "https://www.powerlifting.sport/championships/calendar"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "World Classic Open Powerlifting Championships",
+    "uz": "World Classic Open Powerlifting Championships"
+   },
+   "date": "2027-06-04",
+   "when": null,
+   "city": {
+    "ru": "Сан-Сити",
+    "uz": "Сан-Сити"
+   },
+   "country": {
+    "ru": "ЮАР",
+    "uz": "JAR"
+   },
+   "source": "https://www.powerlifting.sport/championships/calendar"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Asian African Pacific Powerlifting & Bench Press Championships (Classic & Equipped)",
+    "uz": "Asian African Pacific Powerlifting & Bench Press Championships (Classic & Equipped)"
+   },
+   "date": "2027-07-05",
+   "when": null,
+   "city": {
+    "ru": "Астана",
+    "uz": "Астана"
+   },
+   "country": {
+    "ru": "Казахстан",
+    "uz": "Qozogʻiston"
+   },
+   "source": "https://www.powerlifting.sport/championships/calendar"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Asian Classic and Equipped Bench Press Championships",
+    "uz": "Asian Classic and Equipped Bench Press Championships"
+   },
+   "date": "2027-09-21",
+   "when": null,
+   "city": {
+    "ru": "Улан-Батор",
+    "uz": "Улан-Батор"
+   },
+   "country": {
+    "ru": "Монголия",
+    "uz": "Mongoliya"
+   },
+   "source": "https://www.powerlifting.sport/championships/calendar"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "Asian Sub-Juniors & Juniors Classic and Equipped Powerlifting Championships",
+    "uz": "Asian Sub-Juniors & Juniors Classic and Equipped Powerlifting Championships"
+   },
+   "date": "2027-05-05",
+   "when": null,
+   "city": {
+    "ru": "Гонконг",
+    "uz": "Гонконг"
+   },
+   "country": {
+    "ru": "Гонконг",
+    "uz": "Gonkong"
+   },
+   "source": "https://www.powerlifting.sport/championships/calendar"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "World Para Powerlifting World Cups 2027",
+    "uz": "World Para Powerlifting World Cups 2027"
+   },
+   "date": "2027-02-02",
+   "when": {
+    "ru": "февраль — октябрь 2027",
+    "uz": "2027-yil fevral — oktabr"
+   },
+   "city": {
+    "ru": "Дубай, Тбилиси, Астана, Египет",
+    "uz": "Dubay, Tbilisi, Astana, Misr"
+   },
+   "country": {
+    "ru": "",
+    "uz": ""
+   },
+   "source": "https://www.paralympic.org/news/powerlifting-four-cities-host-wppo-world-cups-2027"
+  },
+  {
+   "sport": "powerlifting",
+   "name": {
+    "ru": "World Para Powerlifting Championships 2027",
+    "uz": "World Para Powerlifting Championships 2027"
+   },
+   "date": "2027-12",
+   "when": {
+    "ru": "декабрь 2027",
+    "uz": "2027-yil dekabr"
+   },
+   "city": {
+    "ru": "город не объявлен",
+    "uz": "shahar eʼlon qilinmagan"
+   },
+   "country": {
+    "ru": "Мексика",
+    "uz": "Meksika"
+   },
+   "source": "https://www.paralympic.org/news/powerlifting-four-cities-host-wppo-world-cups-2027"
+  },
+  {
+   "sport": "armwrestling",
+   "name": {
+    "ru": "50th World Armwrestling & Para-Armwrestling Championships",
+    "uz": "50th World Armwrestling & Para-Armwrestling Championships"
+   },
+   "date": "2027-08-19",
+   "when": null,
+   "city": {
+    "ru": "Садбери",
+    "uz": "Sadberi"
+   },
+   "country": {
+    "ru": "Канада",
+    "uz": "Kanada"
+   },
+   "source": "https://teamcanadaarmwrestling.ca/2027-world-championships"
+  }
+ ],
+ "athletes": [
+  {
+   "slug": "mikhail-volinkin",
+   "sport": "bodybuilding",
+   "name": "Михаил Волынкин",
+   "name_lat": "Mikhail Volinkin",
+   "category": {
+    "ru": "бодибилдинг (тяжёлый вес); IFBB Pro",
+    "uz": "bodibilding (ogʻir vazn); IFBB Pro"
+   },
+   "city": {
+    "ru": "Ташкент",
+    "uz": "Toshkent"
+   },
+   "titles": [
+    {
+     "ru": "Абсолютный победитель Arnold Classic Amateur 2018 — первый атлет из Центральной Азии с IFBB Pro Card",
+     "uz": ""
+    },
+    {
+     "ru": "Arnold Classic Pro 2019 — 12-е место",
+     "uz": ""
+    },
+    {
+     "ru": "Monsterzym Pro 2019 (Корея) — 7-е место",
+     "uz": ""
+    },
+    {
+     "ru": "чемпион мира WBPF 2013 и 2014 (по таблице Википедии; в тексте статьи годы другие)",
+     "uz": ""
+    },
+    {
+     "ru": "абсолютный чемпион Азии 2015, 2016 (по Википедии)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": {
+    "src": "/images/people/mikhail-volinkin.jpg",
+    "author": "Mikhail Volinkin1",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mikhail_Volinkin_Arnold_Amateuer_Classics_USA_2018.jpg"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mikhail_Volinkin",
+    "https://uzfbf.pro/ru/athletes",
+    "https://fitnessvolt.com/bodybuilding/athletes/mikhail-volinkin/"
+   ]
+  },
+  {
+   "slug": "abbos-tairov",
+   "sport": "bodybuilding",
+   "name": "Аббос Таиров",
+   "name_lat": "Abbos Tairov",
+   "category": {
+    "ru": "атлетик-физик (WBPF)",
+    "uz": "atletik-fizik (WBPF)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "серебро чемпионата мира WBPF 2026 (Вьентьян), Athletic Physique",
+     "uz": ""
+    },
+    {
+     "ru": "чемпион Азии 2026 (58-й ЧА, Бангкок), атлетик-физик",
+     "uz": ""
+    },
+    {
+     "ru": "абсолютный чемпион Узбекистана 2026, атлетик-физик",
+     "uz": ""
+    },
+    {
+     "ru": "абсолютный победитель регионального чемпионата в Джизаке 2026",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/3022",
+    "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://t.me/bodybuildingfitnessuz/2718"
+   ]
+  },
+  {
+   "slug": "andrey-fedorov",
+   "sport": "bodybuilding",
+   "name": "Андрей Фёдоров",
+   "name_lat": "Andrey Fyodorov",
+   "category": {
+    "ru": "бодибилдинг до 100 кг",
+    "uz": "bodibilding 100 kg gacha"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "чемпион Азии 2026, бодибилдинг до 100 кг",
+     "uz": ""
+    },
+    {
+     "ru": "4-е место на ЧМ WBPF 2026, до 100 кг",
+     "uz": ""
+    },
+    {
+     "ru": "чемпион Узбекистана 2026, до 100 кг",
+     "uz": ""
+    },
+    {
+     "ru": "5 лет на международных стартах, ранее серебро и бронза (по посту Т. Сабирова)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2827",
+    "https://uzfbf.pro/ru/events/2026-tretiy-den-chempionata-mira-wbpf-serebro-abbosa-tairova-i-dva-finalist",
+    "https://t.me/bodybuildingfitnessuz/2736"
+   ]
+  },
+  {
+   "slug": "khurshid-khamraev",
+   "sport": "bodybuilding",
+   "name": "Хуршид Хамраев",
+   "name_lat": "Khurshid Khamraev",
+   "category": {
+    "ru": "бодибилдинг свыше 100 кг",
+    "uz": "bodibilding 100 kg dan ortiq"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "чемпион Азии 2026, свыше 100 кг (первый международный старт)",
+     "uz": ""
+    },
+    {
+     "ru": "5-е место на ЧМ WBPF 2026, свыше 100 кг",
+     "uz": ""
+    },
+    {
+     "ru": "чемпион Узбекистана 2026, +100 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2828",
+    "https://t.me/bodybuildingfitnessuz/2799",
+    "https://uzfbf.pro/ru/events/2026-tretiy-den-chempionata-mira-wbpf-serebro-abbosa-tairova-i-dva-finalist",
+    "https://t.me/bodybuildingfitnessuz/2736"
+   ]
+  },
+  {
+   "slug": "valeriy-stoyanov",
+   "sport": "bodybuilding",
+   "name": "Валерий Стоянов",
+   "name_lat": "Valeriy Stoyanov",
+   "category": {
+    "ru": "бодибилдинг до 75 кг; мастера 40–49",
+    "uz": "bodibilding 75 kg gacha; veteranlar 40–49"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "абсолютный чемпион Узбекистана 2026 по бодибилдингу",
+     "uz": ""
+    },
+    {
+     "ru": "бронза чемпионата Азии 2026, до 75 кг",
+     "uz": ""
+    },
+    {
+     "ru": "4-е место на ЧМ WBPF 2026, Masters",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2729",
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://t.me/bodybuildingfitnessuz/2815",
+    "https://t.me/bodybuildingfitnessuz/2988"
+   ]
+  },
+  {
+   "slug": "abduvakhob-boltaboev",
+   "sport": "bodybuilding",
+   "name": "Абдувахоб Болтабоев",
+   "name_lat": "Abduvahob Boltabayev",
+   "category": {
+    "ru": "атлетик-физик (WBPF); Classic Physique (NPC)",
+    "uz": "atletik-fizik (WBPF); Classic Physique (NPC)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "чемпион Азии 2025 (Бангкок), Men's Athletic Physique",
+     "uz": ""
+    },
+    {
+     "ru": "Amateur Olympia 2026 — 1-е место Classic Physique класс D, 2-е Novice",
+     "uz": ""
+    },
+    {
+     "ru": "в составе сборной на ЧМ WBPF 2026",
+     "uz": ""
+    }
+   ],
+   "instagram": "_abduvakhob_",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2389",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23",
+    "https://t.me/bodybuildingfitnessuz/2526",
+    "https://t.me/bodybuildingfitnessuz/2955"
+   ]
+  },
+  {
+   "slug": "rozibek-khakimov",
+   "sport": "bodybuilding",
+   "name": "Розибек Хакимов",
+   "name_lat": "Rozibek Hakimov",
+   "category": {
+    "ru": "бодибилдинг (-90 кг / Light Heavyweight)",
+    "uz": "bodibilding (-90 kg / Light Heavyweight)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "серебро чемпионата Азии 2025, бодибилдинг -90 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Amateur Olympia 2026 — 3-е место, Light Heavyweight",
+     "uz": ""
+    }
+   ],
+   "instagram": "rozibek_x",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2389",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  {
+   "slug": "vitaliy-skripachev",
+   "sport": "bodybuilding",
+   "name": "Виталий Скрипачёв",
+   "name_lat": "Vitaliy Skripachev",
+   "category": {
+    "ru": "бодибилдинг (-100 кг / свыше 100 кг)",
+    "uz": "bodibilding (-100 kg / 100 kg dan ortiq)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "серебро чемпионата Азии 2025, бодибилдинг -100 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Arnold Classic 2022 — по каналу 4-е место свыше 100 кг; по странице атлетов uzfbf.pro — 3-е место до 90 кг (источники расходятся)",
+     "uz": ""
+    }
+   ],
+   "instagram": "mr._vitaly_borisovich",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2389",
+    "https://t.me/bodybuildingfitnessuz/2546",
+    "https://uzfbf.pro/ru/athletes",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  {
+   "slug": "javlonbek-muradov",
+   "sport": "bodybuilding",
+   "name": "Жавлонбек Мурадов",
+   "name_lat": "Muradov Javlonbek",
+   "category": {
+    "ru": "спорт-физик свыше 180 см",
+    "uz": "sport-fizik 180 sm dan ortiq"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "чемпион мира WBPF 2025 (Батам), Men's Sports Physique over 180 cm",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2431",
+    "https://t.me/bodybuildingfitnessuz/2432"
+   ]
+  },
+  {
+   "slug": "jakhongir-juraev",
+   "sport": "bodybuilding",
+   "name": "Джахонгир Джураев",
+   "name_lat": "Juraev Jahongir",
+   "category": {
+    "ru": "бодибилдинг",
+    "uz": "bodibilding"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Arnold Classic 2025 (любители) — 1-е место, бодибилдинг",
+     "uz": ""
+    },
+    {
+     "ru": "отобран в национальную сборную (uzfbf.pro)",
+     "uz": ""
+    }
+   ],
+   "instagram": "joraev__j",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://uzfbf.pro/ru/events/2025-arnold-classic-sports-festival-usa-2025",
+    "https://uzfbf.pro/ru/athletes",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  {
+   "slug": "bakhshula-sayfulaev",
+   "sport": "bodybuilding",
+   "name": "Бахшула Сайфулаев",
+   "name_lat": "Baxshula Sayfulayev",
+   "category": {
+    "ru": "бодибилдинг мастера",
+    "uz": "bodibilding veteranlar"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Arnold Classic 2025 (любители) — 1-е место, бодибилдинг мастера",
+     "uz": ""
+    },
+    {
+     "ru": "Amateur Olympia 2026 — 6-е место, Masters 35+",
+     "uz": ""
+    }
+   ],
+   "instagram": "bakha.sayfullaev",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://uzfbf.pro/ru/events/2025-arnold-classic-sports-festival-usa-2025",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  {
+   "slug": "islom-ergashev",
+   "sport": "bodybuilding",
+   "name": "Ислом Эргашев",
+   "name_lat": "Islom Ergashov",
+   "category": {
+    "ru": "классический бодибилдинг / Classic Physique",
+    "uz": "klassik bodibilding / Classic Physique"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Arnold Classic 2025 (любители) — 3-е место, классический бодибилдинг",
+     "uz": ""
+    },
+    {
+     "ru": "Amateur Olympia 2026 — 5-е место, Classic Physique класс B",
+     "uz": ""
+    }
+   ],
+   "instagram": "iso_universe",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://uzfbf.pro/ru/events/2025-arnold-classic-sports-festival-usa-2025",
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  {
+   "slug": "shokhrukhmirzo-ergashev",
+   "sport": "bodybuilding",
+   "name": "Шохрухмирзо Эргашев",
+   "name_lat": "Shokhrukhmirzo Ergashev",
+   "category": {
+    "ru": "бодибилдинг Light Heavyweight",
+    "uz": "bodibilding Light Heavyweight"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Amateur Olympia 2026 — 1-е место, бодибилдинг Light Heavyweight",
+     "uz": ""
+    }
+   ],
+   "instagram": "shoxrux_athlete",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-amateur-olympia-las-vegas-2026-september-22-23",
+    "https://t.me/bodybuildingfitnessuz/2526"
+   ]
+  },
+  {
+   "slug": "regina-mengnorova",
+   "sport": "bodybuilding",
+   "name": "Регина Менгнорова",
+   "name_lat": "Regina Mengnorova",
+   "category": {
+    "ru": "атлетик-физик женщины до 165 см; спорт-физик",
+    "uz": "atletik-fizik ayollar 165 sm gacha; sport-fizik"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "чемпионка Узбекистана 2026, атлет-физик до 165 см",
+     "uz": ""
+    },
+    {
+     "ru": "4-е место на чемпионате Азии 2026, женский спорт-физик",
+     "uz": ""
+    }
+   ],
+   "instagram": "reginator1988",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+    "https://t.me/bodybuildingfitnessuz/2526",
+    "https://t.me/bodybuildingfitnessuz/2751"
+   ]
+  },
+  {
+   "slug": "izzatullo-khasanov",
+   "sport": "bodybuilding",
+   "name": "Иззатулло Хасанов",
+   "name_lat": "Izzatullo Khasanov",
+   "category": {
+    "ru": "спорт-физик",
+    "uz": "sport-fizik"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "абсолютный чемпион Узбекистана 2026, Men's Sport Physique",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://t.me/bodybuildingfitnessuz/2737"
+   ]
+  },
+  {
+   "slug": "zakhro-kamilova",
+   "sport": "bodybuilding",
+   "name": "Захро Камилова",
+   "name_lat": "Zakhro Kamilova",
+   "category": {
+    "ru": "модель-физик женщины",
+    "uz": "model-fizik ayollar"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "абсолютная чемпионка Узбекистана 2026, Women's Model Physique",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://t.me/bodybuildingfitnessuz/2739"
+   ]
+  },
+  {
+   "slug": "umarjon-khujanov",
+   "sport": "bodybuilding",
+   "name": "Умаржон Хужанов",
+   "name_lat": "Xoʻjanov Umarjon",
+   "category": {
+    "ru": "бодибилдинг",
+    "uz": "bodibilding"
+   },
+   "city": {
+    "ru": "Карши",
+    "uz": "Карши"
+   },
+   "titles": [
+    {
+     "ru": "абсолютный победитель Кубка Узбекистана 2026 (Термез), бодибилдинг",
+     "uz": ""
+    },
+    {
+     "ru": "в составе сборной на ЧМ WBPF 2026",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-2026-v-termeze-itogi-i-absolyutnye-pobediteli",
+    "https://t.me/bodybuildingfitnessuz/2955"
+   ]
+  },
+  {
+   "slug": "abramjon-kurbonboev",
+   "sport": "bodybuilding",
+   "name": "Абрамжон Курбонбоев",
+   "name_lat": "Qurbonboyev Abramjon",
+   "category": {
+    "ru": "атлетик-физик",
+    "uz": "atletik-fizik"
+   },
+   "city": {
+    "ru": "Джизак",
+    "uz": "Jizzax"
+   },
+   "titles": [
+    {
+     "ru": "абсолютный победитель Кубка Узбекистана 2026 (Термез), атлетик-физик",
+     "uz": ""
+    },
+    {
+     "ru": "чемпион Узбекистана 2026, атлет-физик до 175 см",
+     "uz": ""
+    },
+    {
+     "ru": "в составе сборной на ЧМ WBPF 2026",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-2026-v-termeze-itogi-i-absolyutnye-pobediteli",
+    "https://t.me/bodybuildingfitnessuz/2736",
+    "https://t.me/bodybuildingfitnessuz/2955"
+   ]
+  },
+  {
+   "slug": "pavel-umurzakov",
+   "sport": "bodybuilding",
+   "name": "Павел Умурзаков",
+   "name_lat": "Pavel Umurzakov",
+   "category": {
+    "ru": "бодибилдинг",
+    "uz": "bodibilding"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "4-кратный чемпион мира WBPF: 2016, 2018, 2019, 2021",
+     "uz": ""
+    },
+    {
+     "ru": "2-кратный чемпион Азии (ABBF/WBPF): 2015, 2018",
+     "uz": ""
+    },
+    {
+     "ru": "абсолютный чемпион Узбекистана: 2014, 2016",
+     "uz": ""
+    },
+    {
+     "ru": "Arnold Classic 2022 — бронза до 90 кг, золото у мастеров (по каналу)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://uzfbf.pro/ru/athletes",
+    "https://t.me/bodybuildingfitnessuz/2546"
+   ]
+  },
+  {
+   "slug": "sergey-mandrik",
+   "sport": "bodybuilding",
+   "name": "Сергей Мандрик",
+   "name_lat": "Sergey Mandryuk",
+   "category": {
+    "ru": "бодибилдинг, тяжёлый вес",
+    "uz": "bodibilding, ogʻir vazn"
+   },
+   "city": {
+    "ru": "Ташкент",
+    "uz": "Toshkent"
+   },
+   "titles": [
+    {
+     "ru": "абсолютный чемпион Siberian Power Show 2026 среди любителей (по каналу)",
+     "uz": ""
+    },
+    {
+     "ru": "с октября 2026 — атлет сборной Узбекистана UZFBF",
+     "uz": ""
+    }
+   ],
+   "instagram": "mandriksergei",
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://t.me/bodybuildingfitnessuz/2876",
+    "https://t.me/bodybuildingfitnessuz/2901",
+    "https://t.me/bodybuildingfitnessuz/2962",
+    "https://t.me/bodybuildingfitnessuz/3025"
+   ]
+  },
+  {
+   "slug": "ruza-kuzieva",
+   "sport": "powerlifting",
+   "name": "Руза Кузиева",
+   "name_lat": "Ruza Kuzieva",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 73 кг",
+    "uz": "parapauerlifting, Ayol 73 kg gacha"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка мира 2026 (Бахрейн), до 73 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Чемпионка Параазиатских игр 2026, до 73 кг, мировой рекорд 152 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Серебро Паралимпиады 2024 (Париж), до 73 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Серебро Паралимпиады 2020 (Токио), до 61 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Золото Параазиатских игр 2018, до 55 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ruza_Kuzieva",
+    "https://www.paralympic.org/news/powerlifting-aichi-nagoya-2026-asian-para-games-world-records-fall",
+    "https://www.newsofbahrain.com/en/article/kuzieva-wins-first-world-title-as-uzbekistan-shine-in-bahrain.md"
+   ]
+  },
+  {
+   "slug": "bekzod-jamilov",
+   "sport": "powerlifting",
+   "name": "Бекзод Жамилов",
+   "name_lat": "Bekzod Jamilov",
+   "category": {
+    "ru": "парапауэрлифтинг, М до 80 кг (в 2026 на ЧМ — до 88 кг)",
+    "uz": "parapauerlifting, Erk. 80 kg gacha (в 2026 на ЧМ — 88 kg gacha)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпион мира 2026 (Бахрейн) — по News of Bahrain",
+     "uz": ""
+    },
+    {
+     "ru": "Чемпион Параазиатских игр 2026, до 80 кг, 229 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Двойное серебро ЧМ-2025 (Каир), до 80 кг: 222 кг и сумма 656 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Бронза Игр исламской солидарности 2025",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://www.paralympic.org/sites/default/files/2026-07/Result-Book_Cairo2025-Elite-rev01_compressed.pdf",
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2026_Asian_Para_Games",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-dozens-of-medals-at-aichi-nagoya-2026-asian-para-games/",
+    "https://www.newsofbahrain.com/en/article/kuzieva-wins-first-world-title-as-uzbekistan-shine-in-bahrain.md",
+    "https://en.wikipedia.org/wiki/Weightlifting_at_the_2025_Islamic_Solidarity_Games"
+   ]
+  },
+  {
+   "slug": "muslima-nuriddinova",
+   "sport": "powerlifting",
+   "name": "Муслима Нуриддинова",
+   "name_lat": "Muslima Nuriddinova",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 61 кг",
+    "uz": "parapauerlifting, Ayol 61 kg gacha"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка мира 2025 (Каир) по сумме, до 61 кг, 353 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Чемпионка Параазиатских игр 2026, до 61 кг, 129 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://www.paralympic.org/sites/default/files/2026-07/Result-Book_Cairo2025-Elite-rev01_compressed.pdf",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-three-golds-and-two-bronzes-at-asian-para-games/",
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2026_Asian_Para_Games"
+   ]
+  },
+  {
+   "slug": "akidakhon-akhtamova",
+   "sport": "powerlifting",
+   "name": "Акидахон Ахтамова",
+   "name_lat": "Akidakhon Akhtamova",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 55 кг",
+    "uz": "parapauerlifting, Ayol 55 kg gacha"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка мира 2026 (Бахрейн), до 55 кг, 127 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Чемпионка Параазиатских игр 2026, до 55 кг, 128 кг — рекорд Игр",
+     "uz": ""
+    },
+    {
+     "ru": "Чемпионка Азии и Океании 2026 (Бангкок) — по IPC",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://www.paralympic.org/news/bahrain-2026-day-two-review-four-maiden-world-champions-crowned-manama",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-more-medals-at-2026-asian-para-games/",
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2026_Asian_Para_Games"
+   ]
+  },
+  {
+   "slug": "rukhshona-uktamova",
+   "sport": "powerlifting",
+   "name": "Рухшона Уктамова",
+   "name_lat": "Rukhshona Uktamova",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 67 кг (2007 г. р.)",
+    "uz": "parapauerlifting, Ayol 67 kg gacha (2007 г. р.)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка Параазиатских игр 2026, до 67 кг, 127 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Бронза ЧМ-2025 (Каир, взрослые) по сумме, 363 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Чемпионка мира Next Gen 2025 с мировым рекордом 119 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Мировой рекорд среди молодёжи на ЧМ-2026 (Бахрейн)",
+     "uz": ""
+    },
+    {
+     "ru": "Золото юношеских Параазиатских игр 2025",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://www.paralympic.org/sites/default/files/2026-07/Result-Book_Cairo2025-Elite-rev01_compressed.pdf",
+    "https://www.paralympic.org/news/cairo-2025-world-records-galore-iran-get-first-ever-women-world-champion",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-dozens-of-medals-at-aichi-nagoya-2026-asian-para-games/",
+    "https://zamin.uz/en/sport/228802-uzbekistans-para-athletes-win-49-medals-and-set-4-records-at-the-world-championships.html",
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2025_Asian_Youth_Para_Games"
+   ]
+  },
+  {
+   "slug": "kudratoy-toshpulatova",
+   "sport": "powerlifting",
+   "name": "Кудратой Тошпулатова",
+   "name_lat": "Kudratoy Toshpulatova",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 67–79 кг",
+    "uz": "parapauerlifting, Ayol до 67–79 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка мира 2026 (Бахрейн), до 79 кг, 138 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Серебро ЧМ-2025 (Каир) по сумме, до 67 кг, 392 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Бронза Параазиатских игр 2026, до 73 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Серебро Игр исламской солидарности 2025",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://www.newsofbahrain.com/en/article/kuzieva-wins-first-world-title-as-uzbekistan-shine-in-bahrain.md",
+    "https://www.paralympic.org/sites/default/files/2026-07/Result-Book_Cairo2025-Elite-rev01_compressed.pdf",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-dozens-of-medals-at-aichi-nagoya-2026-asian-para-games/",
+    "https://en.wikipedia.org/wiki/Weightlifting_at_the_2025_Islamic_Solidarity_Games"
+   ]
+  },
+  {
+   "slug": "nasiba-tashpulatova",
+   "sport": "powerlifting",
+   "name": "Насиба Ташпулатова",
+   "name_lat": "Nasiba Tashpulatova",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 45–50 кг",
+    "uz": "parapauerlifting, Ayol до 45–50 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Две бронзы ЧМ-2025 (Каир), до 45 кг: 111 кг и сумма 325 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Серебро Параазиатских игр 2026, до 50 кг, 123 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://qalampir.uz/en/news/uzbekistonlik-atlet-zha%D2%B3on-chempionati-sovrindori-buldi-125521",
+    "https://www.paralympic.org/sites/default/files/2026-07/Result-Book_Cairo2025-Elite-rev01_compressed.pdf",
+    "https://www.uzdaily.uz/en/uzbekistan-wins-more-medals-at-2026-asian-para-games/"
+   ]
+  },
+  {
+   "slug": "orzugul-urolova",
+   "sport": "powerlifting",
+   "name": "Орзугул Уролова",
+   "name_lat": "Orzugul Urolova",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 86 кг",
+    "uz": "parapauerlifting, Ayol 86 kg gacha"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Серебро Параазиатских игр 2026, до 86 кг, 136 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2026_Asian_Para_Games"
+   ]
+  },
+  {
+   "slug": "nuriddin-davlatov",
+   "sport": "powerlifting",
+   "name": "Нуриддин Давлатов",
+   "name_lat": "Nuriddin Davlatov",
+   "category": {
+    "ru": "парапауэрлифтинг, М до 97–107 кг",
+    "uz": "parapauerlifting, Erk. до 97–107 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Две бронзы ЧМ-2026 (Бахрейн), до 97 кг: 202 кг, сумма 596 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://www.newsofbahrain.com/en/article/kuzieva-wins-first-world-title-as-uzbekistan-shine-in-bahrain.md"
+   ]
+  },
+  {
+   "slug": "gulyuz-nematullaeva",
+   "sport": "powerlifting",
+   "name": "Гулюз Нематуллаева",
+   "name_lat": "Gulyuz Nematullaeva",
+   "category": {
+    "ru": "парапауэрлифтинг, Ж до 73 кг (молодёжь)",
+    "uz": "parapauerlifting, Ayol 73 kg gacha (yoshlar)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка мира Next Gen 2025 (Каир), мировой рекорд Next Gen 110 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Золото юношеских Параазиатских игр 2025, до 73 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "https://www.paralympic.org/news/cairo-2025-world-records-galore-iran-get-first-ever-women-world-champion",
+    "https://en.wikipedia.org/wiki/Powerlifting_at_the_2025_Asian_Youth_Para_Games"
+   ]
+  },
+  {
+   "slug": "sanjar-bobomuratov",
+   "sport": "powerlifting",
+   "name": "Санжар Бобомуратов",
+   "name_lat": "Sanjar Bobomuratov",
+   "category": {
+    "ru": "пауэрлифтинг, классика, М 120 кг",
+    "uz": "pauerlifting, klassik, Erk. 120 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "1-е место субрегионального чемпионата Азии 2026 (Ташкент), сумма 665 кг — единственный в категории",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://www.openpowerlifting.org/m/asianpf/2606"
+   ]
+  },
+  {
+   "slug": "sherzod-khusanbaev",
+   "sport": "powerlifting",
+   "name": "Шерзод Хусанбаев",
+   "name_lat": "Sherzod Khusanbaev",
+   "category": {
+    "ru": "пауэрлифтинг, классика, М 105 кг, Masters 1",
+    "uz": "pauerlifting, klassik, Erk. 105 kg, Masters 1"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "1-е место субрегионального чемпионата Азии 2026 (Ташкент), Masters 1, сумма 670 кг — единственный в категории",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://www.openpowerlifting.org/m/asianpf/2606"
+   ]
+  },
+  {
+   "slug": "muhammadali-jurakulov",
+   "sport": "powerlifting",
+   "name": "Мухаммадали Джуракулов",
+   "name_lat": "Muhammadali Jurakulov",
+   "category": {
+    "ru": "пауэрлифтинг, экипировка, М 83 кг",
+    "uz": "pauerlifting, ekipirovka, Erk. 83 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "1-е место субрегионального чемпионата Азии 2026 (Ташкент), экипировка, сумма 617,5 кг — единственный в категории",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://www.openpowerlifting.org/m/asianpf/2606"
+   ]
+  },
+  {
+   "slug": "metin-gafurov",
+   "sport": "powerlifting",
+   "name": "Метин Гафуров",
+   "name_lat": "Metin Gafurov",
+   "category": {
+    "ru": "пауэрлифтинг, классика, М 105 кг (юниор)",
+    "uz": "pauerlifting, klassik, Erk. 105 kg (юниор)"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Бронза чемпионата Азии по классике 2024 (Ташкент), юниоры 105 кг, сумма 742,5 кг (190 кг жим)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://www.openpowerlifting.org/m/asianpf/2405"
+   ]
+  },
+  {
+   "slug": "kemron-shirinov",
+   "sport": "powerlifting",
+   "name": "Кемрон Ширинов",
+   "name_lat": "Kemron Shirinov",
+   "category": {
+    "ru": "пауэрлифтинг, классика, М 74 кг",
+    "uz": "pauerlifting, klassik, Erk. 74 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "7-е место чемпионата Азии по классике 2024 (Ташкент), сумма 660 кг — 2-й результат UZB по очкам Dots в OpenPowerlifting",
+     "uz": ""
+    },
+    {
+     "ru": "1-е место в жиме на субрегиональном чемпионате 2026 (150 кг, единственный)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://www.openpowerlifting.org/m/asianpf/2405",
+    "https://www.openpowerlifting.org/m/asianpf/2606"
+   ]
+  },
+  {
+   "slug": "nadejda-malyugina",
+   "sport": "powerlifting",
+   "name": "Надежда Малюгина",
+   "name_lat": "Nadejda Malyugina",
+   "category": {
+    "ru": "пауэрлифтинг, Ж 63 кг",
+    "uz": "pauerlifting, Ayol 63 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка Азии по классике 2024 (Ташкент), Masters 1, 63 кг, сумма 377,5 кг",
+     "uz": ""
+    },
+    {
+     "ru": "1-е место в жиме (экипировка) на субрегиональном чемпионате 2026 — единственная",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "https://www.openpowerlifting.org/m/asianpf/2405",
+    "https://www.openpowerlifting.org/m/asianpf/2606"
+   ]
+  },
+  {
+   "slug": "saida-kuchieva",
+   "sport": "armwrestling",
+   "name": "Саида Кучиева",
+   "name_lat": "Saida Kuchieva",
+   "category": {
+    "ru": "параармрестлинг, нарушение зрения (VI), Ж −50/60 кг",
+    "uz": "paraarmrestling, koʻrish nuqsoni (VI), Ayol −50/60 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпионка мира 2026 (Нью-Дели): Visual Women −50 кг, обе руки, и юниорки −50 кг, обе руки (в части категорий — одна участница)",
+     "uz": ""
+    },
+    {
+     "ru": "Серебро (правая) и бронза (левая) юношеских Параазиатских игр 2025, 60 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Две бронзы ЧМ-2025 среди юниорок, 50 кг (3 участницы)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/11/2026-Worlds-Para-Official-Results.pdf",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "zokhid-turdialiev",
+   "sport": "armwrestling",
+   "name": "Зохид Турдиалиев",
+   "name_lat": "Zokhid Turdialiev",
+   "category": {
+    "ru": "параармрестлинг, VI, М 65 кг",
+    "uz": "paraarmrestling, VI, Erk. 65 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Золото (правая) и серебро (левая) юношеских Параазиатских игр 2025, 65 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Два серебра ЧМ-2026 среди юниоров, 65 кг",
+     "uz": ""
+    },
+    {
+     "ru": "Две бронзы ЧМ-2025 среди юниоров, +65 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/11/2026-Worlds-Para-Official-Results.pdf",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "azizbek-salokhiddinov",
+   "sport": "armwrestling",
+   "name": "Азизбек Салохиддинов",
+   "name_lat": "Azizbek Salokhiddinov",
+   "category": {
+    "ru": "параармрестлинг, стоя (PID), М +65 кг",
+    "uz": "paraarmrestling, tik turib (PID), Erk. 65 kg dan ortiq"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпион мира 2025 среди юниоров, +65 кг, правая рука",
+     "uz": ""
+    },
+    {
+     "ru": "Золото юношеских Параазиатских игр 2025, +65 кг, правая рука",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf"
+   ]
+  },
+  {
+   "slug": "akmalkhon-khayrullakhonov",
+   "sport": "armwrestling",
+   "name": "Акмалхон Хайруллахонов",
+   "name_lat": "Akmalkhon Khayrullakhonov",
+   "category": {
+    "ru": "параармрестлинг, VI, М 65 кг",
+    "uz": "paraarmrestling, VI, Erk. 65 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Золото (левая) и серебро (правая) юношеских Параазиатских игр 2025, 65 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf"
+   ]
+  },
+  {
+   "slug": "akbar-bozorov",
+   "sport": "armwrestling",
+   "name": "Акбар Бозоров",
+   "name_lat": "Akbar Bozorov",
+   "category": {
+    "ru": "параармрестлинг, стоя, М 65 кг",
+    "uz": "paraarmrestling, tik turib, Erk. 65 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Серебро (левая) и бронза (правая) юношеских Параазиатских игр 2025",
+     "uz": ""
+    },
+    {
+     "ru": "4-е место ЧМ-2025 среди юниоров, 65 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/04/OFFICIAL-RESULTS-PARA-ARMWRESTLING.pdf",
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "shakhboz-abdunabiev",
+   "sport": "armwrestling",
+   "name": "Шахбоз Абдунабиев",
+   "name_lat": "Shakhboz Abdunabiev",
+   "category": {
+    "ru": "параармрестлинг, сидя, М 65 кг",
+    "uz": "paraarmrestling, oʻtirib, Erk. 65 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпион мира 2025 среди юниоров сидя, обе руки (единственный участник)",
+     "uz": ""
+    },
+    {
+     "ru": "5-е (правая) и 7-е (левая) место ЧМ-2025 среди взрослых, сидя, 65 кг",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "khumoyun-ulmasov",
+   "sport": "armwrestling",
+   "name": "Хумоюн Улмасов",
+   "name_lat": "Khumoyun Ulmasov",
+   "category": {
+    "ru": "параармрестлинг, стоя, ампутация, 60 кг",
+    "uz": "paraarmrestling, tik turib, amputatsiya, 60 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Чемпион мира 2025 среди юниоров, Amp. 60 кг, правая рука (единственный участник)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "kudrat-toshiboev",
+   "sport": "armwrestling",
+   "name": "Кудрат Тошибоев",
+   "name_lat": "Kudrat Toshiboev",
+   "category": {
+    "ru": "параармрестлинг, сидя, М 75 кг",
+    "uz": "paraarmrestling, oʻtirib, Erk. 75 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Бронза ЧМ-2025, сидя, 75 кг, левая рука (10 участников)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "umidjon-akhmedov",
+   "sport": "armwrestling",
+   "name": "Умиджон Ахмедов",
+   "name_lat": "Umidjon Akhmedov",
+   "category": {
+    "ru": "параармрестлинг, стоя, М 90 кг",
+    "uz": "paraarmrestling, tik turib, Erk. 90 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Бронза ЧМ-2025, стоя, 90 кг, правая рука",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": true,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Para-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "sultonbek-nematullaev",
+   "sport": "armwrestling",
+   "name": "Султонбек Нематуллаев",
+   "name_lat": "Sultonbek Nematullaev",
+   "category": {
+    "ru": "армрестлинг, Grand Master (50+), М 80 кг",
+    "uz": "armrestling, Grand Master (50+), Erk. 80 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Серебро ЧМ-2025 (Албена), Grand Master 80 кг, левая рука (16 участников); 4-е место правой",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "farangiz-asatillaeva",
+   "sport": "armwrestling",
+   "name": "Фарангиз Асатиллаева",
+   "name_lat": "Farangiz Asatillaeva",
+   "category": {
+    "ru": "армрестлинг, Youth (до 23 лет), Ж 80 кг",
+    "uz": "armrestling, Youth (23 yoshgacha), Ayol 80 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "Серебро (левая) и бронза (правая) ЧМ-2026 (Нью-Дели), Youth Ж 80 кг (4 участницы)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2026/11/2026-Worlds-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "dmitriy-dokuchaev",
+   "sport": "armwrestling",
+   "name": "Дмитрий Докучаев",
+   "name_lat": "Dmitriy Dokuchaev",
+   "category": {
+    "ru": "армрестлинг, Master (40+), М 80 кг",
+    "uz": "armrestling, Master (40+), Erk. 80 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "4-е место ЧМ-2025, Master 80 кг, левая рука (21 участник)",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Official-Results.pdf"
+   ]
+  },
+  {
+   "slug": "komil-kerimov",
+   "sport": "armwrestling",
+   "name": "Комил Керимов",
+   "name_lat": "Komil Kerimov",
+   "category": {
+    "ru": "армрестлинг, Master, М 110 кг",
+    "uz": "armrestling, Master, Erk. 110 kg"
+   },
+   "city": null,
+   "titles": [
+    {
+     "ru": "5-е место ЧМ-2025, Master 110 кг, обе руки",
+     "uz": ""
+    }
+   ],
+   "instagram": null,
+   "para": false,
+   "photo": null,
+   "sources": [
+    "http://www.waf-armwrestling.com/wp-content/uploads/2025/09/2025-Worlds-Official-Results.pdf"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "slug": "bodibilding-muzhchiny",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Бодибилдинг (мужчины)",
+    "uz": "Bodibilding (erkaklar)"
+   },
+   "who": {
+    "ru": "Мужчины в весовых категориях. По правилам IFBB их девять: до 65, 70, 75, 80, 85, 90, 95, 100 и свыше 100 кг. На турнирах UzFBF своя сетка: от 60 до 100 кг и свыше 100 кг, отдельно юноши и мастера.",
+    "uz": "Vazn toifalaridagi erkaklar. IFBB qoidalariga koʻra ular toʻqqizta: 65, 70, 75, 80, 85, 90, 95, 100 kg gacha va 100 kg dan ortiq. UzFBF turnirlarida oʻz toʻri bor: 60 dan 100 kg gacha va 100 kg dan ortiq, oʻsmirlar va veteranlar alohida."
+   },
+   "judged": {
+    "ru": "Фигуру в целом: пропорции, симметрию, размер мышц и их качество — плотность, разделение, рельеф, а также тон кожи.",
+    "uz": "Qomat umuman: proporsiyalar, simmetriya, mushaklar hajmi va sifati — zichligi, ajralishi, relyefi, shuningdek teri rangi."
+   },
+   "limits": {
+    "ru": "Ограничения только по весу. На некоторых турнирах IFBB делит ещё и по росту.",
+    "uz": "Cheklov faqat vazn boʻyicha. Ayrim IFBB turnirlarida boʻy boʻyicha ham ajratiladi."
+   },
+   "source": "https://ifbb.com/wp-content/uploads/2025/07/Mens-Bodybuilding-Rules-2026-1.pdf",
+   "rulebook": "IFBB"
+  },
+  {
+   "slug": "klassicheskiy-bodibilding",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Классический бодибилдинг",
+    "uz": "Klassik bodibilding"
+   },
+   "who": {
+    "ru": "Мужчины, которые строят атлетичную и эстетичную фигуру, но не такую массивную, как в бодибилдинге.",
+    "uz": "Bodibildingdagidek katta emas, lekin atletik va chiroyli qomat quradigan erkaklar."
+   },
+   "judged": {
+    "ru": "То же, что в бодибилдинге: пропорции, симметрия, размер и качество мышц, тон кожи. Разница — вес ограничен по росту.",
+    "uz": "Bodibildingdagi kabi: proporsiyalar, simmetriya, mushaklar hajmi va sifati, teri rangi. Farqi — vazn boʻyga qarab cheklangan."
+   },
+   "limits": {
+    "ru": "Максимальный вес = рост в сантиметрах минус 100 плюс надбавка: до 168 см — 0 кг, до 171 см — 2 кг, до 175 см — 4 кг, до 180 см — 7 кг, до 188 см — 9 кг, до 196 см — 11 кг, выше 196 см — 13 кг. Пример: при росте 178 см можно весить не больше 85 кг.",
+    "uz": "Eng koʻp vazn = boʻy (santimetrda) minus 100 plyus qoʻshimcha: 168 sm gacha — 0 kg, 171 sm gacha — 2 kg, 175 sm gacha — 4 kg, 180 sm gacha — 7 kg, 188 sm gacha — 9 kg, 196 sm gacha — 11 kg, 196 sm dan baland — 13 kg. Misol: boʻyi 178 sm boʻlsa, vazn 85 kg dan oshmasligi kerak."
+   },
+   "source": "https://ifbb.com/wp-content/uploads/2026/03/Mens-Classic-Bodybuilding-Rules-2026-2.pdf",
+   "rulebook": "IFBB"
+  },
+  {
+   "slug": "klassik-fizik",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Классик физик (Classic Physique)",
+    "uz": "Klassik fizik (Classic Physique)"
+   },
+   "who": {
+    "ru": "Мужчины; категория IFBB с 2018 года. В ней выступает Абдувахоб Болтабоев — победитель своего класса на Amateur Olympia 2026.",
+    "uz": "Erkaklar; 2018-yildan beri IFBB toifasi. Unda Abduvahob Boltaboyev chiqadi — Amateur Olympia 2026 da oʻz sinfi gʻolibi."
+   },
+   "judged": {
+    "ru": "Пропорции, симметрия, размер и качество мышц — плотность, разделение, рельеф — и тон кожи.",
+    "uz": "Proporsiyalar, simmetriya, mushaklar hajmi va sifati — zichligi, ajralishi, relyefi — va teri rangi."
+   },
+   "limits": {
+    "ru": "Максимальный вес = рост в сантиметрах минус 100 плюс надбавка: до 168 см — 4 кг, до 171 см — 6 кг, до 175 см — 8 кг, до 180 см — 11 кг, до 188 см — 13 кг, до 196 см — 15 кг, выше 196 см — 17 кг. Это правила IFBB 2019 года — более новых мы не нашли, перед стартом сверьтесь с положением.",
+    "uz": "Eng koʻp vazn = boʻy (santimetrda) minus 100 plyus qoʻshimcha: 168 sm gacha — 4 kg, 171 sm gacha — 6 kg, 175 sm gacha — 8 kg, 180 sm gacha — 11 kg, 188 sm gacha — 13 kg, 196 sm gacha — 15 kg, 196 sm dan baland — 17 kg. Bu IFBB ning 2019-yilgi qoidalari — yangisini topmadik, chiqishdan oldin nizomni tekshiring."
+   },
+   "source": "https://ifbb.com/wp-content/uploads/RULES/Mens-Classic-Physique-2019.pdf",
+   "rulebook": "IFBB"
+  },
+  {
+   "slug": "zhenskiy-fizik",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Женский физик",
+    "uz": "Ayollar fizigi"
+   },
+   "who": {
+    "ru": "Женщины; категория IFBB с 2012 года.",
+    "uz": "Ayollar; 2012-yildan beri IFBB toifasi."
+   },
+   "judged": {
+    "ru": "Атлетичное развитие мышц, пропорции, симметрия, баланс, форма и тон кожи.",
+    "uz": "Mushaklarning atletik rivojlanishi, proporsiyalar, simmetriya, muvozanat, shakl va teri rangi."
+   },
+   "limits": null,
+   "source": "https://ifbb.com/wp-content/uploads/2026/03/Womens-Physique-Rules-2026.pdf",
+   "rulebook": "IFBB"
+  },
+  {
+   "slug": "atletik-fizik",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Атлетик-физик (WBPF)",
+    "uz": "Atletik-fizik (WBPF)"
+   },
+   "who": {
+    "ru": "Мужчины и женщины в категории WBPF. В ней выступает Аббос Таиров — серебряный призёр чемпионата мира 2026 и чемпион Азии.",
+    "uz": "WBPF toifasidagi erkaklar va ayollar. Unda Abbos Tairov chiqadi — 2026-yil jahon chempionati kumush sovrindori va Osiyo chempioni."
+   },
+   "judged": {
+    "ru": "Подробные критерии в найденных положениях не расписаны. На турнирах UzFBF категорию делят по росту.",
+    "uz": "Topilgan nizomlarda batafsil mezonlar yozilmagan. UzFBF turnirlarida toifa boʻy boʻyicha boʻlinadi."
+   },
+   "limits": {
+    "ru": "Кубок Узбекистана 2026, мужчины: до 160, 167, 175, 182 см и свыше 182 см. Женщины: до 165 см и свыше 165 см.",
+    "uz": "Oʻzbekiston kubogi 2026, erkaklar: 160, 167, 175, 182 sm gacha va 182 sm dan ortiq. Ayollar: 165 sm gacha va 165 sm dan ortiq."
+   },
+   "source": "https://t.me/bodybuildingfitnessuz/2790",
+   "rulebook": "UzFBF"
+  },
+  {
+   "slug": "sport-fizik",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Спорт-физик (WBPF)",
+    "uz": "Sport-fizik (WBPF)"
+   },
+   "who": {
+    "ru": "Мужчины в категории WBPF. Жавлонбек Мурадов стал в ней чемпионом мира 2025.",
+    "uz": "WBPF toifasidagi erkaklar. Javlonbek Muradov unda 2025-yil jahon chempioni boʻlgan."
+   },
+   "judged": {
+    "ru": "Подробные критерии в найденных положениях не расписаны. На турнирах UzFBF категорию делят по росту.",
+    "uz": "Topilgan nizomlarda batafsil mezonlar yozilmagan. UzFBF turnirlarida toifa boʻy boʻyicha boʻlinadi."
+   },
+   "limits": {
+    "ru": "Кубок Узбекистана 2026: до 170, 175, 180 см и свыше 180 см.",
+    "uz": "Oʻzbekiston kubogi 2026: 170, 175, 180 sm gacha va 180 sm dan ortiq."
+   },
+   "source": "https://t.me/bodybuildingfitnessuz/2790",
+   "rulebook": "UzFBF"
+  },
+  {
+   "slug": "model-fizik",
+   "sport": "bodybuilding",
+   "name": {
+    "ru": "Модель-физик (WBPF)",
+    "uz": "Model-fizik (WBPF)"
+   },
+   "who": {
+    "ru": "Женщины и девушки до 21 года в категории WBPF.",
+    "uz": "WBPF toifasidagi ayollar va 21 yoshgacha qizlar."
+   },
+   "judged": {
+    "ru": "Подробные критерии в найденных положениях не расписаны. На турнирах UzFBF категорию делят по росту.",
+    "uz": "Topilgan nizomlarda batafsil mezonlar yozilmagan. UzFBF turnirlarida toifa boʻy boʻyicha boʻlinadi."
+   },
+   "limits": {
+    "ru": "Кубок Узбекистана 2026: до 160, 170 см и свыше 170 см, отдельно девушки до 21 года.",
+    "uz": "Oʻzbekiston kubogi 2026: 160, 170 sm gacha va 170 sm dan ortiq, 21 yoshgacha qizlar alohida."
+   },
+   "source": "https://t.me/bodybuildingfitnessuz/2790",
+   "rulebook": "UzFBF"
+  }
+ ],
+ "rules": [
+  {
+   "sport": "powerlifting",
+   "title": {
+    "ru": "Три движения",
+    "uz": "Uch harakat"
+   },
+   "text": {
+    "ru": "Присед, жим лёжа и становая тяга — в этом порядке, на каждое по три попытки. В сумму идёт лучшая засчитанная попытка в каждом движении. Побеждает большая сумма, при равенстве — более лёгкий атлет. Отдельно проводят турниры только по жиму лёжа.",
+    "uz": "Oʻtirib turish, yotib siqish va oʻlik tortish — shu tartibda, har biriga uchtadan urinish. Har bir harakatdagi eng yaxshi qabul qilingan urinish yigʻindiga kiradi. Yigʻindisi koʻp sportchi gʻolib, teng boʻlsa — yengilrogʻi. Faqat yotib siqish boʻyicha alohida turnirlar ham oʻtkaziladi."
+   },
+   "source": "https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf"
+  },
+  {
+   "sport": "powerlifting",
+   "title": {
+    "ru": "Классика и экипировка",
+    "uz": "Klassik va ekipirovka"
+   },
+   "text": {
+    "ru": "IPF проводит отдельные чемпионаты в классике — без жимовых рубашек и комбинезонов — и в экипировке.",
+    "uz": "IPF klassikada — siqish koʻylaklari va kombinezonlarsiz — va ekipirovkada alohida chempionatlar oʻtkazadi."
+   },
+   "source": "https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf"
+  },
+  {
+   "sport": "powerlifting",
+   "title": {
+    "ru": "Весовые категории IPF",
+    "uz": "IPF vazn toifalari"
+   },
+   "text": {
+    "ru": "Мужчины: 59, 66, 74, 83, 93, 105, 120 и свыше 120 кг. Женщины: 47, 52, 57, 63, 69, 76, 84 и свыше 84 кг. Для юниоров есть ещё 53 кг у мужчин и 43 кг у женщин.",
+    "uz": "Erkaklar: 59, 66, 74, 83, 93, 105, 120 va 120 kg dan ortiq. Ayollar: 47, 52, 57, 63, 69, 76, 84 va 84 kg dan ortiq. Juniorlar uchun erkaklarda 53 kg, ayollarda 43 kg ham bor."
+   },
+   "source": "https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf"
+  },
+  {
+   "sport": "powerlifting",
+   "title": {
+    "ru": "Возрастные группы",
+    "uz": "Yosh guruhlari"
+   },
+   "text": {
+    "ru": "Саб-юниоры 14–18 лет, юниоры 19–23, взрослые (Open) с 19 лет, мастера: 40–49, 50–59, 60–69 и 70+.",
+    "uz": "Subjuniorlar 14–18 yosh, juniorlar 19–23, kattalar (Open) 19 yoshdan, veteranlar: 40–49, 50–59, 60–69 va 70+."
+   },
+   "source": "https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf"
+  },
+  {
+   "sport": "powerlifting",
+   "title": {
+    "ru": "Парапауэрлифтинг",
+    "uz": "Parapauerlifting"
+   },
+   "text": {
+    "ru": "Только жим лёжа. Десять весовых категорий у мужчин (от 49 до свыше 107 кг) и у женщин (от 41 до свыше 86 кг). Три попытки, судят три судьи. На чемпионатах мира медали дают и за лучший подход, и за сумму трёх подходов.",
+    "uz": "Faqat yotib siqish. Erkaklarda (49 dan 107 kg dan ortiqqacha) va ayollarda (41 dan 86 kg dan ortiqqacha) oʻntadan vazn toifasi. Uchta urinish, uchta hakam baholaydi. Jahon chempionatlarida medal eng yaxshi urinish uchun ham, uch urinish yigʻindisi uchun ham beriladi."
+   },
+   "source": "https://www.paralympic.org/powerlifting/about"
+  },
+  {
+   "sport": "armwrestling",
+   "title": {
+    "ru": "Формат схватки",
+    "uz": "Bellashuv formati"
+   },
+   "text": {
+    "ru": "Турниры для правой и левой руки — отдельные. На чемпионатах WAF выбывают после двух поражений. Победа — когда рука соперника от запястья до кончиков пальцев касается подушки.",
+    "uz": "Oʻng va chap qoʻl uchun turnirlar alohida. WAF chempionatlarida ikki marta yutqazgan sportchi chiqib ketadi. Gʻalaba — raqibning qoʻli bilakdan barmoq uchigacha yostiqchaga tekkanda."
+   },
+   "source": "http://www.waf-armwrestling.com/wp-content/uploads/2026/10/2026-WAF-Rules.pdf"
+  },
+  {
+   "sport": "armwrestling",
+   "title": {
+    "ru": "Фолы",
+    "uz": "Qoidabuzarliklar"
+   },
+   "text": {
+    "ru": "Два предупреждения — фол, два фола — поражение. Фол — это, например, отрыв локтя от подушки, фальстарт, плечо за центральной линией. Нельзя бинты, ремни, налокотники и кольца.",
+    "uz": "Ikki ogohlantirish — bitta qoidabuzarlik, ikkita qoidabuzarlik — magʻlubiyat. Masalan, tirsakni yostiqchadan uzish, erta start, yelkaning markaziy chiziqdan oʻtishi. Bint, kamar, tirsakbogʻich va uzuk taqish mumkin emas."
+   },
+   "source": "http://www.waf-armwrestling.com/wp-content/uploads/2026/10/2026-WAF-Rules.pdf"
+  },
+  {
+   "sport": "armwrestling",
+   "title": {
+    "ru": "Весовые категории WAF",
+    "uz": "WAF vazn toifalari"
+   },
+   "text": {
+    "ru": "Мужчины: до 55, 60, 65, 70, 75, 80, 85, 90, 100, 110 и свыше 110 кг. Женщины: до 50, 55, 60, 65, 70, 80, 90 и свыше 90 кг. Есть мастера (40+), гранд-мастера (50+), ветераны 60+ и 70+, юниоры и молодёжь до 23 лет.",
+    "uz": "Erkaklar: 55, 60, 65, 70, 75, 80, 85, 90, 100, 110 kg gacha va 110 kg dan ortiq. Ayollar: 50, 55, 60, 65, 70, 80, 90 kg gacha va 90 kg dan ortiq. Masterlar (40+), grand-masterlar (50+), 60+ va 70+ veteranlar, juniorlar va 23 yoshgacha yoshlar ham bor."
+   },
+   "source": "http://www.waf-armwrestling.com/wp-content/uploads/2026/10/2026-WAF-Rules.pdf"
+  },
+  {
+   "sport": "armwrestling",
+   "title": {
+    "ru": "Параармрестлинг",
+    "uz": "Paraarmrestling"
+   },
+   "text": {
+    "ru": "Спортсмены с нарушениями опорно-двигательного аппарата борются сидя или стоя, с нарушением зрения или слуха — стоя. Весовых категорий меньше, чем у остальных.",
+    "uz": "Tayanch-harakat apparati nuqsoni boʻlgan sportchilar oʻtirib yoki tik turib, koʻrish yoki eshitish nuqsoni boʻlganlar — tik turib bellashadi. Vazn toifalari boshqalarnikidan kamroq."
+   },
+   "source": "http://www.waf-armwrestling.com/wp-content/uploads/2026/10/2026-WAF-Rules.pdf"
+  }
+ ]
+}

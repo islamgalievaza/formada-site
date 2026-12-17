@@ -1,0 +1,63 @@
+---
+// 17.12.2026: анкета «Я выступаю» — атлет сам присылает данные и согласие на публикацию. Supabase formada-athlete-report → @check_formada_bot.
+// На сайт попадает только после «✅ Добавить» редакции и сверки титулов по протоколам.
+import type { Lang } from '../i18n';
+interface Props { lang: Lang; sport?: string }
+const { lang, sport = 'bodybuilding' } = Astro.props;
+const ru = lang === 'ru';
+const L = ru
+  ? { h: 'Выступаете? Попадите на Formada', p: 'Бодибилдинг, фитнес-бикини, пауэрлифтинг, армрестлинг — заполните анкету. Редакция сверит результаты с протоколами и сделает вашу страницу атлета.', open: 'Заполнить анкету атлета', name: 'Имя и фамилия', sport: 'Вид спорта', cat: 'Категория или весовая', catPh: 'классик физик / до 93 кг / правая рука 80 кг', city: 'Город', titles: 'Главные результаты', titlesPh: 'турнир, год, место — каждый с новой строки', coach: 'Тренер или команда (необязательно)', ig: 'Instagram (необязательно)', contact: 'Как с вами связаться', contactPh: '@telegram или +998', consent: 'Согласен(на), чтобы Formada опубликовала моё имя, результаты, категорию и фото из моего открытого Instagram', send: 'Отправить анкету', ok: 'Спасибо! Редакция проверит результаты и напишет вам.', err: 'Не отправилось. Попробуйте ещё раз.', s: { bodybuilding: 'Бодибилдинг и фитнес', powerlifting: 'Пауэрлифтинг', armwrestling: 'Армрестлинг', other: 'Другое силовое' } }
+  : { h: 'Musobaqalarda qatnashasizmi? Formadaga chiqing', p: 'Bodibilding, fitnes-bikini, pauerlifting, armrestling — anketani toʻldiring. Tahririyat natijalarni bayonnomalar bilan solishtirib, sportchi sahifangizni tayyorlaydi.', open: 'Sportchi anketasini toʻldirish', name: 'Ism va familiya', sport: 'Sport turi', cat: 'Toifa yoki vazn', catPh: 'klassik fizik / 93 kg gacha / oʻng qoʻl 80 kg', city: 'Shahar', titles: 'Asosiy natijalar', titlesPh: 'musobaqa, yil, oʻrin — har biri yangi qatordan', coach: 'Murabbiy yoki jamoa (ixtiyoriy)', ig: 'Instagram (ixtiyoriy)', contact: 'Siz bilan qanday bogʻlanamiz', contactPh: '@telegram yoki +998', consent: 'Formada mening ismim, natijalarim, toifam va ochiq Instagramimdagi suratlarni eʼlon qilishiga roziman', send: 'Anketani yuborish', ok: 'Rahmat! Tahririyat natijalarni tekshirib, sizga yozadi.', err: 'Yuborilmadi. Qayta urinib koʻring.', s: { bodybuilding: 'Bodibilding va fitnes', powerlifting: 'Pauerlifting', armwrestling: 'Armrestling', other: 'Boshqa kuch sporti' } };
+---
+<aside class="cta af" id="anketa">
+  <h2>{L.h}</h2>
+  <p>{L.p}</p>
+  <details class="pr">
+    <summary>{L.open}</summary>
+    <form class="pr-f af-f" data-lang={lang} data-ok={L.ok} data-err={L.err}>
+      <label>{L.name}<input id="af-name" name="name" required minlength="3" maxlength="120" autocomplete="name" /></label>
+      <label>{L.sport}<select id="af-sport" name="sport">{Object.entries(L.s).map(([k, v]) => <option value={k} selected={k === sport}>{v}</option>)}</select></label>
+      <label>{L.cat}<input id="af-cat" name="category" maxlength="120" placeholder={L.catPh} /></label>
+      <label>{L.city}<input id="af-city" name="city" maxlength="80" /></label>
+      <label>{L.titles}<textarea id="af-titles" name="titles" rows="4" maxlength="800" placeholder={L.titlesPh}></textarea></label>
+      <label>{L.coach}<input id="af-coach" name="coach" maxlength="120" /></label>
+      <label>{L.ig}<input id="af-ig" name="instagram" maxlength="80" placeholder="@" /></label>
+      <label>{L.contact}<input id="af-contact" name="contact" maxlength="120" required placeholder={L.contactPh} /></label>
+      <label class="af-c"><input id="af-consent" type="checkbox" name="consent" required /> <span>{L.consent}</span></label>
+      <input class="pr-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <button class="btn" type="submit">{L.send}</button>
+      <p class="note pr-msg" aria-live="polite"></p>
+    </form>
+  </details>
+</aside>
+<style>
+  .af{flex-direction:column;align-items:stretch}
+  .af h2{margin:0}
+  .af .pr{margin-top:6px;text-align:left}
+  .pr{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:12px 16px}
+  .pr summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}
+  .pr-f{display:grid;gap:12px;margin-top:12px}
+  .pr-f label{display:grid;gap:4px;font-size:14px;color:var(--muted)}
+  .pr-f input:not([type=checkbox]),.pr-f select,.pr-f textarea{font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);width:100%;box-sizing:border-box}
+  .pr-f .af-c{display:flex;gap:10px;align-items:flex-start;color:var(--fg);font-size:15px}
+  .pr-f .af-c input{width:20px;height:20px;flex:none;margin-top:2px}
+  .pr-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .pr-f .btn{justify-self:start}
+</style>
+<script>
+  document.querySelectorAll<HTMLFormElement>('.af-f').forEach((f) => f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const msg = f.querySelector<HTMLElement>('.pr-msg')!, btn = f.querySelector<HTMLButtonElement>('button')!;
+    const fd = Object.fromEntries(new FormData(f)) as Record<string, string>;
+    btn.disabled = true; msg.textContent = '';
+    try {
+      const r = await fetch('https://pfdiblftrpeqjabuppcw.supabase.co/functions/v1/formada-athlete-report', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ ...fd, lang: f.dataset.lang }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || f.dataset.err);
+      f.reset(); msg.textContent = f.dataset.ok!;
+      (window as any).fmGoal?.('athlete_form');
+    } catch (err) { msg.textContent = (err as Error).message || f.dataset.err!; }
+    btn.disabled = false;
+  }));
+</script>

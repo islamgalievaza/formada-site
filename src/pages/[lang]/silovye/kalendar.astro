@@ -1,0 +1,28 @@
+---
+// 17.12.2026: календарь турниров по силовым видам на 2027 год (только объявленные, с источником).
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { href, langPaths, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { planned, sports, tr, fmtDate, host } from '../../../data/strength';
+import '../../../styles/strength.css';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
+const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые' : 'Kuch sporti', url: href(lang, 'silovye') }, { name: ru ? 'Календарь' : 'Taqvim' }];
+---
+<Base lang={lang} title={ru ? 'Календарь соревнований по бодибилдингу, пауэрлифтингу и армрестлингу 2027 | Formada' : '2027-yil bodibilding, pauerlifting va armrestling musobaqalari taqvimi | Formada'}
+  description={ru ? 'Турниры 2027 года с участием атлетов Узбекистана: чемпионаты Узбекистана, Азии и мира. Даты, города, ссылки на положения.' : '2027-yilgi musobaqalar: Oʻzbekiston, Osiyo va jahon chempionatlari. Sanalar, shaharlar, nizomlarga havolalar.'}
+  route="silovye/kalendar" jsonld={[crumbsLd(Astro.site!, items, href(lang, 'silovye', 'kalendar'))]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{ru ? 'Календарь турниров' : 'Musobaqalar taqvimi'}</h1>
+    <p class="lead">{ru ? 'Только объявленные турниры, у каждого — ссылка на источник. Даты иногда переносят: перед поездкой проверьте положение.' : 'Faqat eʼlon qilingan musobaqalar, har birida manba havolasi bor. Sanalar oʻzgarishi mumkin.'}</p>
+  </section>
+  {sports.map((s) => { const list = planned.filter((p) => p.sport === s.id); return list.length > 0 && (
+    <section class="st-sec">
+      <h2>{tr(s.name, lang)}</h2>
+      <ul class="st-ev">{list.map((p) => <li><div><time datetime={p.date}>{p.when ? tr(p.when, lang) : fmtDate(p.date, lang)}</time><span><b>{tr(p.name, lang)}</b><small>{tr(p.city, lang)}, {tr(p.country, lang)} · <a href={p.source} rel="nofollow noopener">{host(p.source)}</a></small></span></div></li>)}</ul>
+    </section>
+  ); })}
+  {planned.length === 0 && <p class="note">{ru ? 'Календарь 2027 года федерации ещё не объявили. Добавим, как только появится.' : 'Federatsiyalar 2027-yil taqvimini hali eʼlon qilmagan.'}</p>}
+</Base>

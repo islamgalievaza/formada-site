@@ -1,0 +1,42 @@
+---
+// 17.12.2026: страница турнира: где, когда, призёры из Узбекистана, источники.
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import { href, LANGS, type Lang } from '../../../../i18n';
+import { crumbsLd } from '../../../../crumbs';
+import { events, athletes, sportById, tr, fmtDate, LEVEL, medal, host, wcat, wres, type Event } from '../../../../data/strength';
+import '../../../../styles/strength.css';
+export function getStaticPaths() { return LANGS.flatMap((lang) => events.map((e) => ({ params: { lang, id: e.id }, props: { e } }))); }
+const { e } = Astro.props as { e: Event };
+const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
+const s = sportById(e.sport); const name = tr(e.name, lang);
+const known = new Set(athletes.map((a) => a.slug));
+const wins = [...e.winners].sort((a, b) => (typeof a.place === 'number' ? a.place : 99) - (typeof b.place === 'number' ? b.place : 99));
+const gold = wins.filter((w) => w.place === 1).length;
+const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые' : 'Kuch sporti', url: href(lang, 'silovye') }, { name: tr(s.name, lang), url: href(lang, 'silovye', s.slug) }, { name }];
+const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye', 'turnir', e.id)), { '@context': 'https://schema.org', '@type': 'SportsEvent', name, startDate: e.date, ...(e.date_end ? { endDate: e.date_end } : {}), eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'Place', name: tr(e.city, 'ru'), address: `${tr(e.city, 'ru')}, ${tr(e.country, 'ru')}` }, sport: tr(s.name, 'ru') }];
+---
+<Base lang={lang} title={ru ? `${name}: итоги и призёры из Узбекистана | Formada` : `${name}: natijalar va oʻzbekistonlik sovrindorlar | Formada`}
+  description={ru ? `${name}, ${fmtDate(e.date, 'ru', e.date_end)}, ${tr(e.city, 'ru')}. Призёры из Узбекистана: ${wins.length}${gold ? `, из них ${gold} золото` : ''}. Источники — протоколы и федерация.` : `${name}, ${fmtDate(e.date, 'uz', e.date_end)}, ${tr(e.city, 'uz')}. Oʻzbekistonlik sovrindorlar: ${wins.length}.`}
+  route={`silovye/turnir/${e.id}`} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{name}</h1>
+    <p class="lead">{fmtDate(e.date, lang, e.date_end)} · {tr(e.city, lang)}, {tr(e.country, lang)} · {tr(LEVEL[e.level], lang)} · {tr(s.name, lang)}</p>
+  </section>
+  {e.note && <div class="st-prose"><p>{tr(e.note, lang)}</p></div>}
+  {wins.length > 0 ? (
+    <section class="st-sec">
+      <h2>{ru ? 'Призёры из Узбекистана' : 'Oʻzbekistonlik sovrindorlar'}</h2>
+      <div class="tbl"><table class="st-win">
+        <thead><tr><th>{ru ? 'Место' : 'Oʻrin'}</th><th>{ru ? 'Атлет' : 'Sportchi'}</th><th>{ru ? 'Категория' : 'Toifa'}</th>{wins.some((w) => w.result) && <th>{ru ? 'Результат' : 'Natija'}</th>}</tr></thead>
+        <tbody>{wins.map((w) => (
+          <tr><td><span class:list={['st-m', medal(w.place)]}>{typeof w.place === 'number' ? w.place : w.place}</span></td>
+          <td>{w.slug && known.has(w.slug) ? <a href={href(lang, 'silovye', 'atlet', w.slug)}>{w.name}</a> : w.name}</td><td>{wcat(w, lang)}</td>{wins.some((x) => x.result) && <td>{wres(w, lang)}</td>}</tr>
+        ))}</tbody>
+      </table></div>
+    </section>
+  ) : <p class="note">{ru ? 'Призёров из Узбекистана в открытых протоколах не нашли.' : 'Ochiq bayonnomalarda oʻzbekistonlik sovrindorlar topilmadi.'}</p>}
+  <p class="st-src">{ru ? 'Источники' : 'Manbalar'}: {e.sources.map((u, i) => <>{i > 0 && ', '}<a href={u} rel="nofollow noopener">{host(u)}</a></>)}</p>
+  <a class="more" href={href(lang, 'silovye', s.slug)}>← {tr(s.name, lang)}</a>
+</Base>

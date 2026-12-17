@@ -1,0 +1,98 @@
+---
+// 17.12.2026: хаб «Силовые»: бодибилдинг и фитнес, пауэрлифтинг, армрестлинг в Узбекистане.
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import AthleteForm from '../../../components/AthleteForm.astro';
+import { href, langPaths, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { sports, events, planned, athletes, categories, tr, fmtDate, LEVEL, CHECKED } from '../../../data/strength';
+import '../../../styles/strength.css';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
+const today = new Date().toISOString().slice(0, 10);
+const soon = planned.filter((p) => p.date >= today.slice(0, 7)).slice(0, 6);
+const recent = events.slice(0, 6);
+const sname = (id: string) => tr(sports.find((s) => s.id === id)?.short, lang);
+const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
+const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые виды спорта' : 'Kuch sport turlari' }];
+const faq = ru ? [
+  { q: 'Где проходят соревнования по бодибилдингу в Узбекистане?', a: 'Главные старты — чемпионат и Кубок Узбекистана, которые проводит Федерация бодибилдинга и фитнеса Узбекистана (UzFBF, член WBPF и ABBF). Даты и города — в календаре ниже.' },
+  { q: 'Как выступить на первом турнире?', a: 'Нужно выбрать категорию, зарегистрироваться через федерацию или областное отделение и оплатить взнос. Подробности — на страницах видов спорта.' },
+  { q: 'Как попасть на Formada?', a: 'Заполните анкету атлета внизу страницы. Редакция сверит результаты с протоколами и сделает вашу страницу.' },
+] : [
+  { q: 'Oʻzbekistonda bodibilding boʻyicha musobaqalar qayerda oʻtadi?', a: 'Asosiy musobaqalar — Oʻzbekiston chempionati va kubogi, ularni Oʻzbekiston bodibilding va fitnes federatsiyasi (UzFBF, WBPF va ABBF aʼzosi) oʻtkazadi. Sana va shaharlar quyidagi taqvimda.' },
+  { q: 'Birinchi musobaqaga qanday chiqiladi?', a: 'Toifani tanlash, federatsiya yoki viloyat boʻlimi orqali roʻyxatdan oʻtish va badal toʻlash kerak. Batafsil — sport turlari sahifalarida.' },
+  { q: 'Formadaga qanday chiqish mumkin?', a: 'Sahifa pastidagi sportchi anketasini toʻldiring. Tahririyat natijalarni bayonnomalar bilan solishtirib, sahifangizni tayyorlaydi.' },
+];
+const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<Base lang={lang} title={ru ? 'Бодибилдинг, пауэрлифтинг и армрестлинг в Узбекистане: турниры, итоги, атлеты | Formada' : 'Oʻzbekistonda bodibilding, pauerlifting va armrestling: musobaqalar, natijalar, sportchilar | Formada'}
+  description={ru ? `Календарь турниров, итоги с местами, атлеты Узбекистана и объяснения категорий. ${athletes.length} атлетов, ${events.length} турниров с итогами. Проверено ${fmtDate(CHECKED, 'ru')}.` : `Musobaqalar taqvimi, natijalar, Oʻzbekiston sportchilari va toifalar tushuntirishi. ${athletes.length} sportchi, ${events.length} ta musobaqa natijasi.`}
+  route="silovye" jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{ru ? 'Бодибилдинг, пауэрлифтинг и армрестлинг в Узбекистане' : 'Oʻzbekistonda bodibilding, pauerlifting va armrestling'}</h1>
+    <p class="lead">{ru ? 'Турниры и итоги, атлеты, правила и категории — в одном месте. Только факты из протоколов и официальных источников.' : 'Musobaqalar va natijalar, sportchilar, qoidalar va toifalar — bir joyda. Faqat bayonnomalar va rasmiy manbalardagi faktlar.'}</p>
+  </section>
+
+  <div class="st-sports">
+    {sports.map((s) => (
+      <a class="st-sport" href={href(lang, 'silovye', s.slug)}>
+        <strong>{tr(s.name, lang)}</strong>
+        <span>{tr(s.lead, lang)}</span>
+        <em>{athletes.filter((a) => a.sport === s.id).length} {ru ? 'атлетов' : 'sportchi'} · {events.filter((e) => e.sport === s.id).length} {ru ? 'турниров' : 'musobaqa'} →</em>
+      </a>
+    ))}
+  </div>
+
+  {soon.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Ближайшие турниры' : 'Yaqin musobaqalar'}</h2>
+      <ul class="st-ev">
+        {soon.map((p) => (
+          <li><div><time datetime={p.date}>{p.when ? tr(p.when, lang) : fmtDate(p.date, lang)}</time><span><b>{tr(p.name, lang)}</b><small>{sname(p.sport)} · {tr(p.city, lang)}, {tr(p.country, lang)}</small></span></div></li>
+        ))}
+      </ul>
+      <a class="more" href={href(lang, 'silovye', 'kalendar')}>{ru ? 'Весь календарь' : 'Butun taqvim'} →</a>
+    </section>
+  )}
+
+  <section class="st-sec">
+    <h2>{ru ? 'Последние итоги' : 'Soʻnggi natijalar'}</h2>
+    <ul class="st-ev">
+      {recent.map((e) => (
+        <li><a href={href(lang, 'silovye', 'turnir', e.id)}><time datetime={e.date}>{fmtDate(e.date, lang, e.date_end)}</time><span><b>{tr(e.name, lang)}</b><small>{sname(e.sport)} · {tr(LEVEL[e.level], lang)} · {tr(e.city, lang)} · {e.winners.length} {ru ? 'призёров из Узбекистана' : 'oʻzbekistonlik sovrindor'}</small></span></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="st-sec">
+    <h2>{ru ? 'Атлеты' : 'Sportchilar'}</h2>
+    <div class="st-ath">
+      {athletes.slice(0, 12).map((a) => (
+        <a class="st-a" href={href(lang, 'silovye', 'atlet', a.slug)}>
+          <span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span>
+          <span><strong>{a.name}</strong><span>{sname(a.sport)} · {tr(a.category, lang)}</span></span>
+        </a>
+      ))}
+    </div>
+    {athletes.length > 12 && <a class="more" href={href(lang, 'silovye', 'atlety')}>{ru ? `Все атлеты (${athletes.length})` : `Barcha sportchilar (${athletes.length})`} →</a>}
+  </section>
+
+  <section class="st-sec">
+    <h2>{ru ? 'Категории бодибилдинга и фитнеса' : 'Bodibilding va fitnes toifalari'}</h2>
+    <div class="st-cats">
+      {categories.map((c) => (
+        <a class="st-cat" href={href(lang, 'silovye', 'kategoriya', c.slug)}><strong>{tr(c.name, lang)}</strong><span>{tr(c.who, lang)}</span></a>
+      ))}
+    </div>
+  </section>
+
+  <section class="st-sec faq">
+    <h2>{ru ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>
+    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <div class="st-sec"><AthleteForm lang={lang} /></div>
+  <p class="st-src">{ru ? 'Проверено' : 'Tekshirilgan'}: {fmtDate(CHECKED, lang)}. {ru ? 'Нашли ошибку в итогах — напишите в анкете или в Telegram-канал.' : 'Natijalarda xato topdingizmi — anketada yoki Telegram kanalda yozing.'}</p>
+</Base>
