@@ -43,4 +43,4 @@ Xorijiy raqiblarning ismlari federatsiya matnidagi yozuvdan olindi, IJFning rasm
 
 ## Bizning xulosa
 
-Bu faqat birinchi davra qurʼasi, butun setka emas: kuchli raqiblar keyinroq chiqishi mumkin. Lekin bir necha dzyudochimiz startda uy egalari — tojikistonliklar va amerikaliklar bilan uchrashishi koʻrinib turibdi. Tarkib haqida avvalgi xabarimizda yozgan edik; natijalarni kuzatamiz va maqolani yangilaymiz.
+Bu faqat birinchi davra qurʼasi, butun setka emas: kuchli raqiblar keyinroq chiqishi mumkin. Lekin bir necha dzyudochimiz startda uy egalari — tojikistonliklar va amerikaliklar bilan uchrashishi koʻrinib turibdi. Tarkib haqida avvalgi xabarimizda yozgan edik; natijalarni kuzatamiz va maqolani yangilaymiz. Yana dzyudo haqida: [Bishkekda yosh dzyudochilarning olti medali](/uz/zhurnal/yunye-dzyudoistki-bishkek-shest-medaley/), [Buxorodagi Oʻzbekiston chempionati](/uz/zhurnal/dzyudo-yunoshi-chempionat-uzbekistana-buhara-pervyy-den/).
