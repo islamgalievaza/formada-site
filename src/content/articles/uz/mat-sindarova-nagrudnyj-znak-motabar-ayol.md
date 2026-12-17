@@ -13,7 +13,7 @@ date: 2026-12-17
 sources:
   - title: "Kun.uz: Мать Жавохира Синдарова награждена нагрудным знаком «Мўътабар аёл»"
     url: https://kun.uz/ru/news/2026/12/17/mat-zhavokhira-sindarova-nagrazhdena-nagrudnym-znakom-motabar-ayol-65201
-draft: true
+draft: false
 ---
 
 «Yilning ayoli — 2026» respublika tanlovi gʻoliblarini taqdirlash marosimida «Moʻtabar ayol» koʻkrak nishoni yetti ayolga topshirildi. Ular orasida shaxmat boʻyicha jahon chempioni Javohir Sindarovning onasi Xafiza Sindarova va olimpiya chempioni, dzyudochi Diyora Keldiyorovaning qaynonasi Umida Botirova bor. Bu haqida Oila va xotin-qizlar qoʻmitasiga tayanib Kun.uz xabar berdi.
