@@ -5,7 +5,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import AthleteForm from '../../../components/AthleteForm.astro';
 import { href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { athletes, sports, tr } from '../../../data/strength';
+import { athletes, sports, tr, gender, athleteStats } from '../../../data/strength';
 import '../../../styles/strength.css';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
@@ -20,11 +20,32 @@ const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовы�
     <h1>{ru ? 'Атлеты' : 'Sportchilar'}</h1>
     <p class="lead">{ru ? 'Титулы — только из протоколов и официальных источников.' : 'Unvonlar — faqat bayonnomalar va rasmiy manbalardan.'}</p>
   </section>
+  <div class="st-filter" role="group" aria-label={ru ? 'Фильтр атлетов' : 'Sportchilar filtri'}>
+    <button type="button" data-f="all" aria-pressed="true">{ru ? 'Все' : 'Hammasi'} ({athletes.length})</button>
+    {sports.map((s) => <button type="button" data-f={`s:${s.id}`} aria-pressed="false">{tr(s.short, lang)}</button>)}
+    <button type="button" data-f="g:m" aria-pressed="false">{ru ? 'Мужчины' : 'Erkaklar'}</button>
+    <button type="button" data-f="g:f" aria-pressed="false">{ru ? 'Женщины' : 'Ayollar'}</button>
+    <button type="button" data-f="p:1" aria-pressed="false">{ru ? 'Параспорт' : 'Parasport'}</button>
+    <button type="button" data-f="m:1" aria-pressed="false">{ru ? 'С золотом' : 'Oltin bilan'}</button>
+  </div>
   {sports.map((s) => { const list = athletes.filter((a) => a.sport === s.id); return list.length > 0 && (
-    <section class="st-sec">
+    <section class="st-sec" data-sec={s.id}>
       <h2>{tr(s.name, lang)}</h2>
-      <div class="st-ath">{list.map((a) => <a class="st-a" href={href(lang, 'silovye', 'atlet', a.slug)}><span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span><span><strong>{a.name}</strong><span>{tr(a.category, lang)}{a.para ? (ru ? ' · параспорт' : ' · parasport') : ''}</span></span></a>)}</div>
+      <div class="st-ath">{list.map((a) => { const st = athleteStats(a); return (
+        <a class="st-a" href={href(lang, 'silovye', 'atlet', a.slug)} data-s={a.sport} data-g={gender(a)} data-p={a.para ? '1' : '0'} data-m={st.g > 0 ? '1' : '0'}>
+          <span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span>
+          <span><strong>{a.name}</strong><span>{tr(a.category, lang)}{a.para ? (ru ? ' · параспорт' : ' · parasport') : ''}</span>{st.starts > 0 && <span class="st-mini">{st.g > 0 && <i class="g">{st.g}</i>}{st.s > 0 && <i class="s">{st.s}</i>}{st.b > 0 && <i class="b">{st.b}</i>}</span>}</span>
+        </a>); })}</div>
     </section>
   ); })}
+  <script>
+    const bs = document.querySelectorAll<HTMLButtonElement>('.st-filter button');
+    bs.forEach((b) => b.addEventListener('click', () => {
+      bs.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const [k, v] = (b.dataset.f || 'all').split(':');
+      document.querySelectorAll<HTMLElement>('.st-a[data-s]').forEach((a) => { a.hidden = k !== 'all' && a.dataset[k] !== v; });
+      document.querySelectorAll<HTMLElement>('[data-sec]').forEach((sec) => { sec.hidden = !sec.querySelector('.st-a:not([hidden])'); });
+    }));
+  </script>
   <div class="st-sec"><AthleteForm lang={lang} /></div>
 </Base>

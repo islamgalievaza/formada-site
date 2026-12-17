@@ -46,3 +46,31 @@
 .st-sport.has-img::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,14,12,.15) 0%,rgba(10,14,12,.88) 70%)}
 .st-ev .st-th{grid-row:span 2}
 .st-sport .st-bg{object-position:center 35%}
+
+/* v1.1 17.12: по разбору конкурентов */
+.st-answer{font-size:19px;line-height:1.4;margin:0 0 4px}
+.st-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;margin:0 0 16px}
+.st-facts div{padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.st-facts dt{font-size:13px;color:var(--muted)}
+.st-facts dd{margin:2px 0 0;font-weight:700;font-size:16px}
+.st-medals,.st-stats{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.st-medals li,.st-stats li{display:flex;flex-direction:column;min-width:96px;padding:10px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-size:14px;color:var(--muted)}
+.st-medals b,.st-stats b{font-family:var(--display);font-size:26px;line-height:1.1;color:var(--fg)}
+.st-medals .g,.st-stats .g{border-color:#e8b923}.st-medals .s,.st-stats .s{border-color:#c9ced6}.st-medals .b,.st-stats .b{border-color:#c98a52}
+.st-stats{margin:12px 0}
+.st-stats .wide{min-width:180px}
+.st-series{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.st-series a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--fg)}
+.st-series a.nx{text-align:right;grid-column:2}
+.st-series small{color:var(--muted);font-size:13px}
+.st-year{display:flex;flex-direction:column;gap:8px}
+.st-year h3{margin:6px 0 0;font-size:18px}
+.st-gap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:20px;padding:14px 16px;border:1px dashed var(--line);border-radius:12px;font-size:15px}
+.st-gap p{margin:0;flex:1 1 280px}
+.st-filter{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.st-filter button{font:inherit;font-size:15px;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;min-height:44px}
+.st-filter button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.st-mini{display:flex!important;gap:4px;margin-top:6px!important}
+.st-mini i{font-style:normal;font-size:12px;font-weight:700;min-width:22px;height:22px;display:inline-grid;place-items:center;border-radius:11px;padding:0 6px}
+.st-mini .g{background:#e8b923;color:#241a00}.st-mini .s{background:#c9ced6;color:#1d2228}.st-mini .b{background:#c98a52;color:#2a1605}
+.st-mt td,.st-mt th{text-align:center}.st-mt td:nth-child(-n+2),.st-mt th:nth-child(-n+2){text-align:left}

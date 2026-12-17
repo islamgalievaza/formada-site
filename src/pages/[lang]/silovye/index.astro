@@ -6,13 +6,15 @@ import AthleteForm from '../../../components/AthleteForm.astro';
 import StrengthPhoto from '../../../components/StrengthPhoto.astro';
 import { href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { sports, events, planned, athletes, categories, tr, fmtDate, LEVEL, CHECKED, sportPhoto } from '../../../data/strength';
+import { sports, events, planned, athletes, categories, tr, fmtDate, LEVEL, CHECKED, sportPhoto, leaders, medalTable, medalsOf } from '../../../data/strength';
 import '../../../styles/strength.css';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
 const today = new Date().toISOString().slice(0, 10);
 const soon = planned.filter((p) => p.date >= today.slice(0, 7)).slice(0, 6);
 const recent = events.slice(0, 6);
+const top = leaders().slice(0, 10);
+const mt = medalTable();
 const sname = (id: string) => tr(sports.find((s) => s.id === id)?.short, lang);
 const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
 const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые виды спорта' : 'Kuch sport turlari' }];
@@ -70,6 +72,26 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
   </section>
 
   <section class="st-sec">
+    <h2>{ru ? 'Медальный зачёт Узбекистана' : 'Oʻzbekiston medallar hisobi'}</h2>
+    <div class="tbl"><table class="st-win st-mt">
+      <thead><tr><th>{ru ? 'Год' : 'Yil'}</th><th>{ru ? 'Вид' : 'Sport turi'}</th><th><span class="st-m g">1</span></th><th><span class="st-m s">2</span></th><th><span class="st-m b">3</span></th><th>{ru ? 'Всего' : 'Jami'}</th></tr></thead>
+      <tbody>{mt.map((r) => <tr><td>{r.year}</td><td><a href={href(lang, 'silovye', sports.find((x) => x.id === r.sport)!.slug)}>{sname(r.sport)}</a></td><td>{r.m.g}</td><td>{r.m.s}</td><td>{r.m.b}</td><td><b>{r.m.g + r.m.s + r.m.b}</b></td></tr>)}</tbody>
+    </table></div>
+    <p class="note">{ru ? `Считаем медали атлетов Узбекистана на ${events.length} турнирах, итоги которых есть у нас: чемпионаты мира и Азии, международные и национальные старты. Источник каждого места — на странице турнира.` : `Bizda natijasi bor ${events.length} ta musobaqadagi Oʻzbekiston sportchilari medallari hisoblangan. Har bir oʻrin manbasi — musobaqa sahifasida.`}</p>
+  </section>
+
+  {top.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Лидеры по медалям' : 'Medallar boʻyicha yetakchilar'}</h2>
+      <div class="tbl"><table class="st-win">
+        <thead><tr><th>#</th><th>{ru ? 'Атлет' : 'Sportchi'}</th><th>{ru ? 'Вид' : 'Sport turi'}</th><th><span class="st-m g">1</span></th><th><span class="st-m s">2</span></th><th><span class="st-m b">3</span></th></tr></thead>
+        <tbody>{top.map((x, i) => <tr><td>{i + 1}</td><td><a href={href(lang, 'silovye', 'atlet', x.a.slug)}>{x.a.name}</a></td><td>{sname(x.a.sport)}</td><td>{x.st.g}</td><td>{x.st.s}</td><td>{x.st.b}</td></tr>)}</tbody>
+      </table></div>
+      <p class="note">{ru ? 'Формула открытая, как в медальном зачёте Олимпиады: сначала золото, при равенстве — серебро, затем бронза. Учитываем только турниры из нашей базы.' : 'Formula ochiq: avval oltin, teng boʻlsa — kumush, keyin bronza. Faqat bazamizdagi musobaqalar hisobga olinadi.'}</p>
+    </section>
+  )}
+
+  <section class="st-sec">
     <h2>{ru ? 'Атлеты' : 'Sportchilar'}</h2>
     <div class="st-ath">
       {athletes.slice(0, 12).map((a) => (
@@ -83,7 +105,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
   </section>
 
   <section class="st-sec">
-    <h2>{ru ? 'Категории бодибилдинга и фитнеса' : 'Bodibilding va fitnes toifalari'}</h2>
+    <h2>{ru ? 'Категории: кто где выступает' : 'Toifalar: kim qayerda chiqadi'}</h2>
     <div class="st-cats">
       {categories.map((c) => (
         <a class="st-cat" href={href(lang, 'silovye', 'kategoriya', c.slug)}><strong>{tr(c.name, lang)}</strong><span>{tr(c.who, lang)}</span></a>

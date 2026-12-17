@@ -5,12 +5,14 @@ import Crumbs from '../../../../components/Crumbs.astro';
 import AthleteForm from '../../../../components/AthleteForm.astro';
 import { href, LANGS, type Lang } from '../../../../i18n';
 import { crumbsLd } from '../../../../crumbs';
-import { categories, sportById, tr, host, categoryRulebook, type Category } from '../../../../data/strength';
+import { categories, sportById, tr, host, categoryRulebook, categoryAthletes, athleteStats, type Category } from '../../../../data/strength';
 import '../../../../styles/strength.css';
 export function getStaticPaths() { return LANGS.flatMap((lang) => categories.map((c) => ({ params: { lang, slug: c.slug }, props: { c } }))); }
 const { c } = Astro.props as { c: Category };
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
 const s = sportById(c.sport); const name = tr(c.name, lang);
+const ours = categoryAthletes(c);
+const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
 const others = categories.filter((x) => x.sport === c.sport && x.slug !== c.slug);
 const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые' : 'Kuch sporti', url: href(lang, 'silovye') }, { name: tr(s.name, lang), url: href(lang, 'silovye', s.slug) }, { name }];
 const faq = [
@@ -33,6 +35,12 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye', 'kategoriya', c.s
     {c.limits && <><h2>{ru ? 'Ограничения' : 'Cheklovlar'}</h2><p>{tr(c.limits, lang)}</p></>}
     <p class="st-src">{ru ? `Источник (${categoryRulebook(c)})` : `Manba (${categoryRulebook(c)})`}: <a href={c.source} rel="nofollow noopener">{host(c.source)}</a>. {ru ? 'Перед стартом сверяйтесь с положением конкретного турнира.' : 'Musobaqadan oldin aniq turnir nizomini tekshiring.'}</p>
   </div>
+  {ours.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Атлеты Узбекистана в этой категории' : 'Bu toifadagi Oʻzbekiston sportchilari'}</h2>
+      <div class="st-ath">{ours.map((a) => { const st = athleteStats(a); return <a class="st-a" href={href(lang, 'silovye', 'atlet', a.slug)}><span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span><span><strong>{a.name}</strong><span>{tr(a.category, lang)}</span>{st.starts > 0 && <span class="st-mini">{st.g > 0 && <i class="g">{st.g}</i>}{st.s > 0 && <i class="s">{st.s}</i>}{st.b > 0 && <i class="b">{st.b}</i>}</span>}</span></a>; })}</div>
+    </section>
+  )}
   {others.length > 0 && (
     <section class="st-sec">
       <h2>{ru ? 'Другие категории' : 'Boshqa toifalar'}</h2>
