@@ -47,6 +47,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'atlet', a.slug)), { '@c
           {st.best && <li class="wide"><b>{typeof st.best.place === 'number' ? (ru ? `${st.best.place} место` : `${st.best.place}-oʻrin`) : st.best.place}</b><span>{ru ? 'лучшее' : 'eng yaxshi'}: {tr(LEVEL[st.best.level], lang).toLowerCase()} {st.best.e.date.slice(0, 4)}</span></li>}
         </ul>
       )}
+      {a.note && <div class="st-gap st-warn"><p><b>{ru ? 'Важно знать' : 'Bilish muhim'}:</b> {a.note[lang] || a.note.ru} <a href={a.note.source} rel="nofollow noopener">{host(a.note.source)}</a></p></div>}
       {fx && fx[lang].length > 0 && (<><h2>{ru ? 'Коротко об атлете' : 'Sportchi haqida qisqacha'}</h2><ul class="who-facts2">{fx[lang].map((f) => <li>{f}</li>)}</ul><p class="st-src">{ru ? 'Источники' : 'Manbalar'}: {fx.sources.map((u, i) => <>{i > 0 && ', '}<a href={u} rel="nofollow noopener">{host(u)}</a></>)}</p></>)}
       {ru && a.titles.length > 0 && (<><h2>{ru ? 'Главное' : 'Asosiysi'}</h2><ul class="st-titles">{a.titles.map((t) => <li>{tr(t, lang)}</li>)}</ul></>)}
       {a.instagram && <p><a class="chip" href={`https://www.instagram.com/${a.instagram}/`} rel="nofollow noopener">Instagram @{a.instagram}</a></p>}

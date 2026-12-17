@@ -5,7 +5,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import AthleteForm from '../../../components/AthleteForm.astro';
 import { href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { silAthletes as athletes, silSports as sports, tr, gender, athleteStats } from '../../../data/strength';
+import { silAthletes as athletes, silSports as sports, tr, gender, athleteStats, withPhotoFirst } from '../../../data/strength';
 import '../../../styles/strength.css';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
@@ -28,7 +28,7 @@ const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовы�
     <button type="button" data-f="p:1" aria-pressed="false">{ru ? 'Параспорт' : 'Parasport'}</button>
     <button type="button" data-f="m:1" aria-pressed="false">{ru ? 'С золотом' : 'Oltin bilan'}</button>
   </div>
-  {sports.map((s) => { const list = athletes.filter((a) => a.sport === s.id); return list.length > 0 && (
+  {sports.map((s) => { const list = withPhotoFirst(athletes.filter((a) => a.sport === s.id)); return list.length > 0 && (
     <section class="st-sec" data-sec={s.id}>
       <h2>{tr(s.name, lang)}</h2>
       <div class="st-ath">{list.map((a) => { const st = athleteStats(a); return (

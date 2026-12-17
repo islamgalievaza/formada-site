@@ -39,7 +39,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
   <Crumbs items={items.slice(0, -1)} />
   <Hero p={sportPhoto('hub')} lang={lang} kicker={ru ? 'Силовые · Узбекистан' : 'Kuch sporti · Oʻzbekiston'}
     title={ru ? 'Бодибилдинг, фитнес и пауэрлифтинг в Узбекистане' : 'Oʻzbekistonda bodibilding, fitnes va pauerlifting'}
-    lead={ru ? 'Турниры и итоги, атлеты, правила и категории — в одном месте. Только факты из протоколов и официальных источников.' : 'Musobaqalar va natijalar, sportchilar, qoidalar va toifalar — bir joyda. Faqat bayonnomalar va rasmiy manbalardan.'}
+    lead={ru ? 'Итоги, атлеты и правила — по протоколам.' : 'Natijalar, sportchilar va qoidalar — bayonnomalar asosida.'}
     stats={[{ n: athletes.length, t: ru ? 'атлетов' : 'sportchi' }, { n: events.length, t: ru ? 'турниров с итогами' : 'natijali musobaqa' }, { n: totalMed, t: ru ? 'медалей Узбекистана' : 'Oʻzbekiston medali' }]} />
   {champs.length > 0 && (
     <section class="st-sec">
