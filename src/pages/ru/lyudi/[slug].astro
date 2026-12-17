@@ -7,6 +7,7 @@ import Icon from '../../../components/Icon.astro';
 import sport from '../../../data/sport.json';
 import live from '../../../data/live.json';
 import peopleUz from '../../../data/people-uz.json';
+import { athletes as strengthAthletes } from '../../../data/strength';
 
 export function getStaticPaths() {
   return (sport.people as any[]).map((p) => ({ params: { slug: p.slug }, props: { p } }));
@@ -48,6 +49,7 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта'
         <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `p:${p.slug}`, t: p.name, u: `/ru/lyudi/${p.slug}/`, k: 'Люди' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>В избранное</span></button>
         <button type="button" class="btn-o" data-share={p.name}><Icon name="share" size={18} stroke={2} /><span>Поделиться</span></button>
       </div>
+      {strengthAthletes.some((a) => a.slug === p.slug) && <p><a class="chip" href={`/ru/silovye/atlet/${p.slug}/`}>Титулы и турниры — в разделе «Силовые» →</a></p>}
       <a class="evp-src" href={p.source_url} rel="nofollow noopener">Источник</a>
     </div>
   </article>

@@ -1,0 +1,190 @@
+{
+ "athletes": {
+  "abbos-tairov": {
+   "src": "/images/silovye/atlet/abbos-tairov.jpg",
+   "credit": "UzFBF (uzfbf.pro)",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+   "tier": "B"
+  },
+  "andrey-fedorov": {
+   "src": "/images/silovye/atlet/andrey-fedorov.jpg",
+   "credit": "UzFBF (uzfbf.pro)",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+   "tier": "B"
+  },
+  "valeriy-stoyanov": {
+   "src": "/images/silovye/atlet/valeriy-stoyanov.jpg",
+   "credit": "Бекназар Эралиев / UzFBF",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-sbornaya-uzbekistana-na-chempionate-mira-wbpf-fotoreportazh",
+   "tier": "B"
+  },
+  "regina-mengnorova": {
+   "src": "/images/silovye/atlet/regina-mengnorova.jpg",
+   "credit": "UzFBF (uzfbf.pro)",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+   "tier": "B"
+  },
+  "umarjon-khujanov": {
+   "src": "/images/silovye/atlet/umarjon-khujanov.jpg",
+   "credit": "Фархад Маткаримов / UzFBF",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-v-termeze-blagodarnost-organizatoram",
+   "tier": "B"
+  },
+  "vitaliy-skripachev": {
+   "src": "/images/silovye/atlet/vitaliy-skripachev.jpg",
+   "credit": "UzFBF (uzfbf.pro), кадр с Olympia Amateur",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/athletes",
+   "tier": "E"
+  },
+  "ruza-kuzieva": {
+   "src": "/images/silovye/atlet/ruza-kuzieva.jpg",
+   "credit": "News of Bahrain",
+   "license": "источник",
+   "url": "https://www.newsofbahrain.com/en/article/kuzieva-wins-first-world-title-as-uzbekistan-shine-in-bahrain",
+   "tier": "E"
+  },
+  "bekzod-jamilov": {
+   "src": "/images/silovye/atlet/bekzod-jamilov.jpg",
+   "credit": "World Para Powerlifting / paralympic.org",
+   "license": "источник",
+   "url": "https://www.paralympic.org/sites/default/files/2026-12/Jamilov%20gestures%20in%20Bahrain.jpeg",
+   "tier": "E"
+  },
+  "rukhshona-uktamova": {
+   "src": "/images/silovye/atlet/rukhshona-uktamova.jpg",
+   "credit": "World Para Powerlifting / paralympic.org",
+   "license": "источник",
+   "url": "https://www.paralympic.org/news/cairo-2025-world-records-galore-iran-get-first-ever-women-world-champion",
+   "tier": "E"
+  },
+  "kudratoy-toshpulatova": {
+   "src": "/images/silovye/atlet/kudratoy-toshpulatova.jpg",
+   "credit": "Hiroki Nishioka / WPPO (Flickr IPC)",
+   "license": "источник",
+   "url": "https://www.flickr.com/photos/paralympic/53976593928",
+   "tier": "E"
+  },
+  "akidakhon-akhtamova": {
+   "src": "/images/silovye/atlet/akidakhon-akhtamova.jpg",
+   "credit": "Hiroki Nishioka / WPPO (Flickr IPC)",
+   "license": "источник",
+   "url": "https://www.flickr.com/photos/paralympic/53974187464",
+   "tier": "E"
+  },
+  "nuriddin-davlatov": {
+   "src": "/images/silovye/atlet/nuriddin-davlatov.jpg",
+   "credit": "Hiroki Nishioka / WPPO (Flickr IPC)",
+   "license": "источник",
+   "url": "https://www.flickr.com/photos/paralympic/51414590726",
+   "tier": "E"
+  }
+ },
+ "events": {
+  "wbpf-world-2026-vientiane": {
+   "src": "/images/silovye/turnir/wbpf-world-2026-vientiane.jpg",
+   "credit": "Бекназар Эралиев / UzFBF",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-sbornaya-uzbekistana-na-chempionate-mira-wbpf-fotoreportazh-chast-2",
+   "tier": "B"
+  },
+  "uz-cup-2026-termez": {
+   "src": "/images/silovye/turnir/uz-cup-2026-termez.jpg",
+   "credit": "Фархад Маткаримов / UzFBF",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-kubok-uzbekistana-v-termeze-blagodarnost-organizatoram",
+   "tier": "B"
+  },
+  "abbf-asia-58-2026-bangkok": {
+   "src": "/images/silovye/turnir/abbf-asia-58-2026-bangkok.jpg",
+   "credit": "UzFBF (uzfbf.pro)",
+   "license": "источник",
+   "url": "https://uzfbf.pro/ru/events/2026-58-y-chempionat-azii-po-bodibildingu-i-fitnesu-itogi-vystupleniya-sbor",
+   "tier": "B"
+  },
+  "abbf-asia-2025-bangkok": {
+   "src": "/images/silovye/turnir/abbf-asia-2025-bangkok.jpg",
+   "credit": "Telegram-канал UzFBF (@bodybuildingfitnessuz)",
+   "license": "источник",
+   "url": "https://t.me/bodybuildingfitnessuz/2389",
+   "tier": "B"
+  },
+  "pl-para-apg-2026-nagoya": {
+   "src": "/images/silovye/turnir/pl-para-apg-2026-nagoya.jpg",
+   "credit": "Kun.uz",
+   "license": "источник",
+   "url": "https://kun.uz/en/news/2026/10/26/uzbekistan-wins-145-medals-to-finish-third-at-asian-para-games-in-japan",
+   "tier": "E"
+  },
+  "pl-para-worlds-2026-bahrain": {
+   "src": "/images/silovye/turnir/pl-para-worlds-2026-bahrain.jpg",
+   "credit": "Zamin.uz",
+   "license": "источник",
+   "url": "https://zamin.uz/en/sport/228802-uzbekistans-para-athletes-win-49-medals-and-set-4-records-at-the-world-championships.html",
+   "tier": "E"
+  },
+  "pl-para-worlds-2025-cairo": {
+   "src": "/images/silovye/turnir/pl-para-worlds-2025-cairo.jpg",
+   "credit": "World Para Powerlifting / paralympic.org",
+   "license": "источник",
+   "url": "https://www.paralympic.org/news/cairo-2025-china-shine-team-events-top-medals-11th-edition-concludes",
+   "tier": "E"
+  },
+  "arm-waf-para-worlds-2026-delhi": {
+   "src": "/images/silovye/turnir/arm-waf-para-worlds-2026-delhi.jpg",
+   "credit": "WAF / PAFI (Asianet Newsable)",
+   "license": "источник",
+   "url": "https://newsable.asianetnews.com/sports/deepa-malik-inaugurates-28th-world-para-armwrestling-championship-articleshow-7ykll47",
+   "tier": "E"
+  },
+  "arm-aypg-2025-dubai": {
+   "src": "/images/silovye/turnir/arm-aypg-2025-dubai.jpg",
+   "credit": "World Armwrestling Federation",
+   "license": "источник",
+   "url": "https://www.waf-armwrestling.com/dubai-2025-asian-youth-para-games/",
+   "tier": "E"
+  },
+  "arm-republic-tournament-2026-quyichirchiq": {
+   "src": "/images/silovye/turnir/arm-republic-tournament-2026-quyichirchiq.jpg",
+   "credit": "ЎзА (uza.uz)",
+   "license": "источник",
+   "url": "https://uza.uz/ar/posts/armrestling-dolzarb-90-kundagi-musobaqalar-sport-bayramiga-aylanmoqda_885529",
+   "tier": "E"
+  }
+ },
+ "sports": {
+  "bodybuilding": {
+   "src": "/images/silovye/sport/bodybuilding.jpg",
+   "credit": "Danny mgl, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bodybuilding.JPG",
+   "tier": "A"
+  },
+  "powerlifting": {
+   "src": "/images/silovye/sport/powerlifting.jpg",
+   "credit": "Sport the Library / Jeff Crow, Australian Paralympic Committee",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg",
+   "tier": "A"
+  },
+  "armwrestling": {
+   "src": "/images/silovye/sport/armwrestling.jpg",
+   "credit": "Jnadler1 / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Armwrestling_Championships.jpg",
+   "tier": "A"
+  },
+  "hub": {
+   "src": "/images/silovye/sport/hub.jpg",
+   "credit": "FactNoter / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alessio_Pavone_deadlift_European_Championship2022.jpg",
+   "tier": "A"
+  }
+ }
+}

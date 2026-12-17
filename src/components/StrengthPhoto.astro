@@ -1,0 +1,14 @@
+---
+// 17.12.2026: фото-обложка раздела «Силовые» с подписью и ссылкой на источник (правило Formada: всегда источник).
+import type { Lang } from '../i18n';
+import type { Photo } from '../data/strength';
+interface Props { p?: Photo; lang: Lang; alt: string; eager?: boolean }
+const { p, lang, alt, eager = false } = Astro.props;
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+---
+{p && (
+  <figure class="st-cover">
+    <img src={p.src} alt={alt} width="1200" height="675" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} />
+    <figcaption>{lang === 'ru' ? 'Фото' : 'Surat'}: {p.credit}{p.license && p.license !== 'источник' ? `, ${p.license}` : ''} · <a href={p.url} rel="nofollow noopener">{host(p.url)}</a></figcaption>
+  </figure>
+)}

@@ -36,3 +36,13 @@
 .st-prose{max-width:70ch;display:flex;flex-direction:column;gap:12px;font-size:17px}
 .st-prose p{margin:0}
 .st-titles{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.st-cover{margin:0;display:flex;flex-direction:column;gap:6px}
+.st-cover img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:var(--line)}
+.st-cover figcaption{font-size:13px;color:var(--muted)}
+.st-cover figcaption a{color:inherit;display:inline-block;padding:6px 0}
+.st-sport{position:relative;overflow:hidden;isolation:isolate}
+.st-sport.has-img{min-height:220px;justify-content:flex-end}
+.st-sport .st-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.st-sport.has-img::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,14,12,.15) 0%,rgba(10,14,12,.88) 70%)}
+.st-ev .st-th{grid-row:span 2}
+.st-sport .st-bg{object-position:center 35%}

@@ -2,9 +2,10 @@
 // 17.12.2026: страница турнира: где, когда, призёры из Узбекистана, источники.
 import Base from '../../../../layouts/Base.astro';
 import Crumbs from '../../../../components/Crumbs.astro';
+import StrengthPhoto from '../../../../components/StrengthPhoto.astro';
 import { href, LANGS, type Lang } from '../../../../i18n';
 import { crumbsLd } from '../../../../crumbs';
-import { events, athletes, sportById, tr, fmtDate, LEVEL, medal, host, wcat, wres, type Event } from '../../../../data/strength';
+import { events, athletes, sportById, tr, fmtDate, LEVEL, medal, host, wcat, wres, eventPhoto, type Event } from '../../../../data/strength';
 import '../../../../styles/strength.css';
 export function getStaticPaths() { return LANGS.flatMap((lang) => events.map((e) => ({ params: { lang, id: e.id }, props: { e } }))); }
 const { e } = Astro.props as { e: Event };
@@ -18,12 +19,13 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye', 'turnir', e.id)),
 ---
 <Base lang={lang} title={ru ? `${name}: итоги и призёры из Узбекистана | Formada` : `${name}: natijalar va oʻzbekistonlik sovrindorlar | Formada`}
   description={ru ? `${name}, ${fmtDate(e.date, 'ru', e.date_end)}, ${tr(e.city, 'ru')}. Призёры из Узбекистана: ${wins.length}${gold ? `, из них ${gold} золото` : ''}. Источники — протоколы и федерация.` : `${name}, ${fmtDate(e.date, 'uz', e.date_end)}, ${tr(e.city, 'uz')}. Oʻzbekistonlik sovrindorlar: ${wins.length}.`}
-  route={`silovye/turnir/${e.id}`} jsonld={ld}>
+  route={`silovye/turnir/${e.id}`} image={eventPhoto(e.id)?.src} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>{name}</h1>
     <p class="lead">{fmtDate(e.date, lang, e.date_end)} · {tr(e.city, lang)}, {tr(e.country, lang)} · {tr(LEVEL[e.level], lang)} · {tr(s.name, lang)}</p>
   </section>
+  <StrengthPhoto p={eventPhoto(e.id)} lang={lang} alt={name} eager />
   {e.note && <div class="st-prose"><p>{tr(e.note, lang)}</p></div>}
   {wins.length > 0 ? (
     <section class="st-sec">

@@ -3,9 +3,10 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import AthleteForm from '../../../components/AthleteForm.astro';
+import StrengthPhoto from '../../../components/StrengthPhoto.astro';
 import { href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { sports, events, planned, athletes, categories, tr, fmtDate, LEVEL, CHECKED } from '../../../data/strength';
+import { sports, events, planned, athletes, categories, tr, fmtDate, LEVEL, CHECKED, sportPhoto } from '../../../data/strength';
 import '../../../styles/strength.css';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
@@ -28,16 +29,18 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
 ---
 <Base lang={lang} title={ru ? 'Бодибилдинг, пауэрлифтинг и армрестлинг в Узбекистане: турниры, итоги, атлеты | Formada' : 'Oʻzbekistonda bodibilding, pauerlifting va armrestling: musobaqalar, natijalar, sportchilar | Formada'}
   description={ru ? `Календарь турниров, итоги с местами, атлеты Узбекистана и объяснения категорий. ${athletes.length} атлетов, ${events.length} турниров с итогами. Проверено ${fmtDate(CHECKED, 'ru')}.` : `Musobaqalar taqvimi, natijalar, Oʻzbekiston sportchilari va toifalar tushuntirishi. ${athletes.length} sportchi, ${events.length} ta musobaqa natijasi.`}
-  route="silovye" jsonld={ld}>
+  route="silovye" jsonld={ld} image={sportPhoto('hub')?.src}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>{ru ? 'Бодибилдинг, пауэрлифтинг и армрестлинг в Узбекистане' : 'Oʻzbekistonda bodibilding, pauerlifting va armrestling'}</h1>
     <p class="lead">{ru ? 'Турниры и итоги, атлеты, правила и категории — в одном месте. Только факты из протоколов и официальных источников.' : 'Musobaqalar va natijalar, sportchilar, qoidalar va toifalar — bir joyda. Faqat bayonnomalar va rasmiy manbalardagi faktlar.'}</p>
   </section>
+  <StrengthPhoto p={sportPhoto('hub')} lang={lang} alt={ru ? 'Силовые виды спорта в Узбекистане' : 'Oʻzbekistonda kuch sport turlari'} eager />
 
-  <div class="st-sports">
+  <div class="st-sports" style="margin-top:16px">
     {sports.map((s) => (
-      <a class="st-sport" href={href(lang, 'silovye', s.slug)}>
+      <a class:list={['st-sport', { 'has-img': !!sportPhoto(s.id) }]} href={href(lang, 'silovye', s.slug)}>
+        {sportPhoto(s.id) && <img class="st-bg" src={sportPhoto(s.id)!.src} alt="" width="1200" height="675" loading="lazy" />}
         <strong>{tr(s.name, lang)}</strong>
         <span>{tr(s.lead, lang)}</span>
         <em>{athletes.filter((a) => a.sport === s.id).length} {ru ? 'атлетов' : 'sportchi'} · {events.filter((e) => e.sport === s.id).length} {ru ? 'турниров' : 'musobaqa'} →</em>

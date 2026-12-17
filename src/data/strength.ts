@@ -1,5 +1,6 @@
 // 17.12.2026: раздел «Силовые» — бодибилдинг и фитнес, пауэрлифтинг, армрестлинг. Данные в strength.json (факты только с источниками).
 import data from './strength.json';
+import photos from './strength-photos.json';
 import type { Lang } from '../i18n';
 
 export type L = { ru: string; uz: string };
@@ -14,10 +15,15 @@ export type Category = { slug: string; sport: string; name: L; who: L; judged: L
 export type Rule = { sport: string; title: L; text: L; source: string };
 
 export const CHECKED: string = data.checked;
+export type Photo = { src: string; credit: string; license?: string; url: string; tier?: string };
+const PH = photos as { athletes: Record<string, Photo>; events: Record<string, Photo>; sports: Record<string, Photo> };
+export const sportPhoto = (id: string): Photo | undefined => PH.sports[id];
+export const eventPhoto = (id: string): Photo | undefined => PH.events[id];
 export const sports = data.sports as Sport[];
 export const events = (data.events as Event[]).sort((a, b) => b.date.localeCompare(a.date));
 export const planned = (data.calendar as Planned[]).sort((a, b) => a.date.localeCompare(b.date));
-export const athletes = data.athletes as Athlete[];
+export const athletes = (data.athletes as Athlete[]).map((a) => { const p = PH.athletes[a.slug]; return p && !a.photo ? { ...a, photo: { src: p.src, author: p.credit, license: p.license && p.license !== 'источник' ? p.license : '', url: p.url } } : a; })
+  .sort((a, b) => Number(!!b.photo) - Number(!!a.photo));
 export const categories = data.categories as Category[];
 export const rules = data.rules as Rule[];
 export const categoryRulebook = (c: any) => (c.rulebook as string) || 'IFBB';

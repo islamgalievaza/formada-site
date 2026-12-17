@@ -3,9 +3,10 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import AthleteForm from '../../../components/AthleteForm.astro';
+import StrengthPhoto from '../../../components/StrengthPhoto.astro';
 import { href, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { sports, events, planned, athletes, categories, rules, tr, fmtDate, LEVEL, host, type Sport } from '../../../data/strength';
+import { sports, events, planned, athletes, categories, rules, tr, fmtDate, LEVEL, host, sportPhoto, type Sport } from '../../../data/strength';
 import '../../../styles/strength.css';
 export function getStaticPaths() { return LANGS.flatMap((lang) => sports.map((s) => ({ params: { lang, sport: s.slug }, props: { s } }))); }
 const { s } = Astro.props as { s: Sport };
@@ -21,13 +22,14 @@ const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовы�
 ---
 <Base lang={lang} title={ru ? `${name} в Узбекистане: турниры, итоги, атлеты и правила | Formada` : `Oʻzbekistonda ${name.toLowerCase()}: musobaqalar, natijalar, sportchilar | Formada`}
   description={tr(s.lead, lang) + (ru ? ` Федерация, календарь, итоги ${ev.length} турниров, ${at.length} атлетов.` : ` Federatsiya, taqvim, ${ev.length} ta musobaqa natijalari, ${at.length} sportchi.`)}
-  route={`silovye/${s.slug}`} jsonld={[crumbsLd(Astro.site!, items, href(lang, 'silovye', s.slug))]}>
+  route={`silovye/${s.slug}`} image={sportPhoto(s.id)?.src} jsonld={[crumbsLd(Astro.site!, items, href(lang, 'silovye', s.slug))]}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>{ru ? `${name} в Узбекистане` : `Oʻzbekistonda ${name.toLowerCase()}`}</h1>
     <p class="lead">{tr(s.lead, lang)}</p>
   </section>
-  <div class="st-prose">{s.about.map((p) => <p>{tr(p, lang)}</p>)}</div>
+  <StrengthPhoto p={sportPhoto(s.id)} lang={lang} alt={name} eager />
+  <div class="st-prose" style="margin-top:16px">{s.about.map((p) => <p>{tr(p, lang)}</p>)}</div>
 
   {s.federations.length > 0 && (
     <section class="st-sec">
