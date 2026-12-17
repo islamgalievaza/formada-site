@@ -7,9 +7,9 @@
     "home": false,
     "ru": {
       "name": "Подъём штанги на бицепс стоя",
-      "title": "Подъём штанги на бицепс стоя: техника, ошибки, мышцы",
+      "title": "Подъём штанги на бицепс стоя: техника, подходы, ошибки",
       "desc": "Как правильно делать подъём штанги на бицепс стоя: техника по шагам, частые ошибки, какие мышцы работают и сколько подходов делать новичку.",
-      "intro": "Базовое упражнение на бицепс со штангой. Позволяет взять больший вес, чем с гантелями, поэтому хорошо подходит для силы и объёма рук.",
+      "intro": "Базовое упражнение на бицепс со штангой. Позволяет взять больший вес, чем с гантелями, поэтому хорошо подходит для силы и объёма рук. Ориентир: 3–5 подходов по 8–12 повторений; узкий хват сильнее грузит длинную головку бицепса, широкий — короткую. Это ориентир, а не норма: вес подбирайте так, чтобы последние повторения шли без раскачки.",
       "main": [
         "Бицепс"
       ],
@@ -43,11 +43,11 @@
       "variants": [
         {
           "name": "Подъём EZ-штанги",
-          "note": "Изогнутый гриф снимает нагрузку с запястий."
+          "note": "чем заменить, если болят запястья: изогнутый гриф снимает с них нагрузку (отдельная страница — подъём EZ-штанги)."
         },
         {
           "name": "Подъём гантелей на бицепс",
-          "note": "Каждая рука работает отдельно, видно разницу в силе."
+          "note": "чем заменить, если нет штанги: каждая рука работает отдельно, видно разницу в силе."
         }
       ],
       "faq": [
@@ -58,6 +58,10 @@
         {
           "q": "Можно ли делать подъём штанги стоя, если болит поясница?",
           "a": "Лучше выбрать вариант сидя или на скамье Скотта, где нет раскачки. При постоянной боли сначала посоветуйтесь с врачом."
+        },
+        {
+          "q": "Подъём штанги обратным хватом — это бицепс?",
+          "a": "Обратным хватом (ладони вниз) нагрузка уходит с бицепса на плечелучевую мышцу и предплечья, веса приходится брать меньше. Для бицепса поднимайте штангу хватом снизу, ладонями вверх."
         }
       ]
     },
@@ -65,7 +69,7 @@
       "name": "Bitseps uchun shtangani tik turib koʻtarish",
       "title": "Bitseps uchun shtangani tik turib koʻtarish: texnika, xatolar",
       "desc": "Bitseps uchun shtangani tik turib qanday toʻgʻri koʻtarish kerak: bosqichma-bosqich texnika, xatolar, qaysi mushaklar ishlaydi va nechta yondashuv.",
-      "intro": "Shtanga bilan bitseps uchun asosiy mashq. Gantellarga qaraganda ogʻirroq vazn olish mumkin, shuning uchun qoʻl kuchi va hajmi uchun yaxshi.",
+      "intro": "Shtanga bilan bitseps uchun asosiy mashq. Gantellarga qaraganda ogʻirroq vazn olish mumkin, shuning uchun qoʻl kuchi va hajmi uchun yaxshi. Moʻljal: 3–5 yondashuv, har birida 8–12 takror; tor ushlash bitsepsning uzun boshini, keng ushlash qisqa boshini koʻproq yuklaydi. Bu moʻljal, qatʼiy meʼyor emas: vaznni oxirgi takrorlar silkitmasdan chiqadigan qilib tanlang.",
       "main": [
         "Bitseps"
       ],
@@ -99,11 +103,11 @@
       "variants": [
         {
           "name": "EZ-shtangani koʻtarish",
-          "note": "Egri grif bilak boʻgʻimidan yukni oladi."
+          "note": "almashtirish varianti, bilak ogʻrisa: egri grif bilak boʻgʻimidan yukni oladi."
         },
         {
           "name": "Bitseps uchun gantellarni koʻtarish",
-          "note": "Har bir qoʻl alohida ishlaydi, kuchdagi farq koʻrinadi."
+          "note": "shtanga boʻlmasa almashtirish varianti: har bir qoʻl alohida ishlaydi, kuchdagi farq koʻrinadi."
         }
       ],
       "faq": [
@@ -114,6 +118,10 @@
         {
           "q": "Bel ogʻrisa, shtangani tik turib koʻtarish mumkinmi?",
           "a": "Silkitish boʻlmaydigan variantni tanlang: oʻtirib yoki Skott skameykasida. Ogʻriq doimiy boʻlsa, avval shifokor bilan maslahatlashing."
+        },
+        {
+          "q": "Shtangani teskari ushlab koʻtarish — bu bitsepsmi?",
+          "a": "Teskari ushlashda (kaftlar pastga) yuk bitsepsdan bilak-yelka mushagi va bilaklarga oʻtadi, vaznni kamroq olish kerak. Bitseps uchun shtangani pastdan, kaftlar tepaga qaragan holda koʻtaring."
         }
       ]
     },

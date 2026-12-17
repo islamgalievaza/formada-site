@@ -5,7 +5,8 @@ import Crumbs from '../../../../components/Crumbs.astro';
 import AdSlot from '../../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../../crumbs';
 import { CITIES, CATS, CATS_UZ, places, MIN_LIST, placeNameUz } from '../../../../data/places';
-import { districts } from '../../../../data';
+import { districts, tashkentGyms } from '../../../../data';
+import { fmt } from '../../../../i18n';
 export function getStaticPaths() {
   const keys = new Set(places.filter((p) => p.city !== 'other').map((p) => `${p.city}|${p.category}`));
   return [...keys].map((k) => { const [city, cat] = k.split('|'); return { params: { city, cat } }; });
@@ -14,15 +15,37 @@ const { city, cat } = Astro.params as { city: string; cat: string };
 const C = CITIES[city]; const K = CATS[cat]; const KU = CATS_UZ[cat];
 const list = places.filter((p) => p.city === city && p.category === cat).map((p) => ({ ...p, nm: placeNameUz(p) })).sort((a, b) => Number(!!b.address) - Number(!!a.address) || a.nm.localeCompare(b.nm, 'uz'));
 const byDist = city === 'tashkent' ? districts.map((d) => ({ d, n: list.filter((p) => (p as any).district === d.slug).length })).filter((x) => x.n) : [];
+// Усиление 17.12.2026: цены залов Ташкента — только месячные цены с датой проверки не старше 90 дней
+const PRICE_TODAY = new Date('2026-12-17T00:00:00Z').getTime();
+const priceRows = city === 'tashkent' && cat === 'gym'
+  ? tashkentGyms.map((g: any) => {
+      const ps = (g.prices ?? []).filter((p: any) => p.kind === 'month' && p.checked && (PRICE_TODAY - new Date(p.checked).getTime()) / 864e5 <= 90);
+      if (!ps.length) return null;
+      const am = ps.map((p: any) => p.amount as number);
+      const src = String(ps[0].source ?? g.source?.url ?? '');
+      let host = ''; try { host = new URL(src).hostname.replace(/^www\./, ''); } catch {}
+      return { slug: g.slug, name: g.name.uz as string, d: districts.find((x) => x.slug === g.district)?.uz ?? '', lo: Math.min(...am), hi: Math.max(...am), checked: ps.map((p: any) => p.checked).sort().pop() as string, host };
+    }).filter(Boolean).sort((a: any, b: any) => a.lo - b.lo) as { slug: string; name: string; d: string; lo: number; hi: number; checked: string; host: string }[]
+  : [];
+const priceLo = priceRows.length ? Math.min(...priceRows.map((r) => r.lo)) : 0;
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport', url: '/uz/sport/' }, { name: C.uz, url: `/uz/sport/${city}/` }, { name: KU.many }];
 const ld = [crumbsLd(Astro.site!, items, `/uz/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/uz/mesto/${p.slug}/`, name: p.nm })) }];
 ---
-<Base lang="uz" title={`${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={`${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
+<Base lang="uz" title={priceRows.length ? `Toshkentda fitnes-klublar: 2026-yil narxlari — ${priceRows.length} ta zalning oylik abonementi | Formada` : `${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={`${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
-    <h1>{C.uz}da {KU.many.toLowerCase()}</h1>
+    <h1>{priceRows.length ? 'Toshkentda fitnes-klublar: 2026-yil narxlari' : `${C.uz}da ${KU.many.toLowerCase()}`}</h1>
+    {priceRows.length > 0 && <p class="lead"><b>Toshkentda xaritada {list.length} ta zal.</b> Narxi ochiq manbada koʻrsatilgan {priceRows.length} ta klubda oylik abonement {fmt('uz', priceLo)} soʻmdan boshlanadi (eng arzoni — {priceRows[0].name}), eng qimmat tarif {fmt('uz', Math.max(...priceRows.map((r) => r.hi)))} soʻmgacha.</p>}
     <p class="lead">OpenStreetMap maʼlumotlari boʻyicha {list.length} ta joy. Manzil, ish vaqti va qanday borishni koʻrish uchun bosing.</p>
   </section>
+  {priceRows.length > 0 && <section>
+    <h2>Toshkent zallari: oylik abonement narxi</h2>
+    <p class="note">Faqat oxirgi 90 kunda tekshirilgan narxlar. Narx tarifga (mashgʻulotlar soni, vaqt, VIP) qarab oraliq sifatida berilgan; 2026-yil 17-dekabr holatida.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Zal</th><th>Tuman</th><th>Oylik narx, soʻm</th><th>Sana</th><th>Manba</th></tr></thead>
+      <tbody>{priceRows.map((r) => <tr><td><a href={`/uz/zal/${r.slug}/`}>{r.name}</a></td><td>{r.d}</td><td>{r.lo === r.hi ? fmt('uz', r.lo) : `${fmt('uz', r.lo)} – ${fmt('uz', r.hi)}`}</td><td>{r.checked}</td><td>{r.host}</td></tr>)}</tbody>
+    </table></div>
+  </section>}
   {list.length > 2 && <NearMe target="#pl-list" lang="uz" />}
   <div class="pl-list" id="pl-list">
     {list.map((p) => (
