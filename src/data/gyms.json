@@ -4457,7 +4457,30 @@
   "phone": "+998 90 414 99 22",
   "bookingUrl": null,
   "instagram": "https://instagram.com/chekhovsportclubs_bukhara",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://instagram.com/chekhovsportclubs_bukhara",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "подписка с автоплатежом с карты",
+     "uz": "kartadan avtoto‘lovli obuna"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 250000,
+    "source": "https://instagram.com/chekhovsportclubs_bukhara",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "вступительный взнос, единоразово",
+     "uz": "a’zolik badali, bir martalik"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/chekhov_sport_clubs_buxoro/113363627133/",
    "checked": "2026-12-14"
@@ -4467,6 +4490,10 @@
    "lat": 39.783985,
    "lon": 64.428637,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Клубное членство по подписке: годовой абонемент сразу покупать не нужно, платёж 450 000 списывается ежемесячно.",
+   "uz": "Obuna asosidagi klub a’zoligi: yillik abonementni birdaniga olish shart emas, 450 000 har oy yechiladi."
   }
  },
  {
@@ -26471,5 +26498,60 @@
    "checked": "2026-12-14"
   },
   "confidence": "medium"
+ },
+ {
+  "slug": "proform-bukhara",
+  "brand": "Proform",
+  "name": {
+   "ru": "Proform, Бухара",
+   "uz": "Proform, Buxoro"
+  },
+  "district": "buxoro-sh",
+  "city": "bukhara",
+  "types": [
+   "gym"
+  ],
+  "address": {
+   "ru": "Бухара, ул. Турди Фароги, 80, 6-й микрорайон",
+   "uz": "Buxoro, Turdi Farogʻiy koʻchasi, 80, 6-kichik tuman"
+  },
+  "hours": [],
+  "phone": null,
+  "bookingUrl": null,
+  "instagram": "https://www.instagram.com/proform.plus",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 200000,
+    "source": "https://www.instagram.com/proform.plus",
+    "checked": "2026-12-17",
+    "byClub": true
+   },
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/proform.plus",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "дневное посещение",
+     "uz": "kunlik tashrif"
+    }
+   }
+  ],
+  "priceNote": {
+   "ru": "Работает без выходных: с 7:00 и до последнего клиента вечером.",
+   "uz": "Dam olish kunisiz ishlaydi: 7:00 dan oxirgi mijoz ketguncha."
+  },
+  "source": {
+   "url": "https://www.instagram.com/proform.plus",
+   "checked": "2026-12-17"
+  },
+  "confidence": "medium",
+  "geo": {
+   "lat": 39.73697,
+   "lon": 64.42685,
+   "exact": false
+  }
  }
 ]
