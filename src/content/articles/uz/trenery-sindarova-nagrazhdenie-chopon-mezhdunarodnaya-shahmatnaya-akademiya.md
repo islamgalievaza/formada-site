@@ -29,6 +29,6 @@ Federatsiya xabaridagi yana bir tafsilot — marosimda 2028-yilda boʻladigan sh
 
 Eslatib oʻtamiz, Sindarov Gukeshni [yutib jahon chempioni boʻldi](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/), soʻng Speed Chess Championshipda Fabiano Karuanani magʻlub etib chorak finalga chiqdi ([tahlil](/uz/zhurnal/sindarov-karuana-speed-chess-13-5-8-5/)).
 
-## Bu nimani anglatadi
+## Nega 2028-yil muhim
 
 Gap chopon haqida emas, 2028-yil haqida: federatsiya murabbiylar jamoasi qolishini va unvonni himoya qilish uchun ishlashini ochiq aytmoqda. Bizningcha, bu oqilona: jahon chempionida shakllangan jamoa bor, ommaviy eʼtirof esa uni saqlab qolishga yordam beradi. Jamoa tarkibi va rollari oʻzgarmasmi — bu haqda hozircha bir soʻz yoʻq, federatsiyadan aniqlash kerak.
