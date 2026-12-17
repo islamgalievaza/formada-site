@@ -4479,6 +4479,17 @@
      "ru": "вступительный взнос, единоразово",
      "uz": "a’zolik badali, bir martalik"
     }
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://instagram.com/chekhovsportclubs_bukhara",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "только для гостей",
+     "uz": "faqat mehmonlar uchun"
+    }
    }
   ],
   "source": {
@@ -26513,7 +26524,7 @@
   ],
   "address": {
    "ru": "Бухара, ул. Турди Фароги, 80, 6-й микрорайон",
-   "uz": "Buxoro, Turdi Farogʻiy koʻchasi, 80, 6-kichik tuman"
+   "uz": "Buxoro, Turdi Farogʻiy koʻchasi, 80, 6-mikrorayon"
   },
   "hours": [],
   "phone": null,
