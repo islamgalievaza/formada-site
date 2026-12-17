@@ -1,0 +1,8 @@
+---
+// 17.12.2026: попытки как у OpenPowerlifting: зелёная — засчитана, зачёркнутая красная — нет.
+import type { Lift } from '../data/strength';
+interface Props { l: Lift }
+const { l } = Astro.props;
+const f = (n: number) => String(n).replace('.', ',');
+---
+{l ? <span class="lf">{l.map(([w, ok]) => <i class:list={[ok ? 'ok' : 'no']} title={ok ? 'засчитано' : 'не засчитано'}>{f(w)}</i>)}</span> : <span class="lf">—</span>}

@@ -36,6 +36,9 @@ const todayTash = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
 const pastEvents = new Set(read('events.json').filter((e) => !e.repeat && (e.end_date ?? e.date) < todayTash).map((e) => e.id));
 // Каталог спорта (OSM): в sitemap только страницы с данными
 const placesRaw = read('places.json');
+// 17.12: армрестлинг переехал из /silovye/ в /armrestling/ — старые адреса только переадресуют, в sitemap не идут
+const strengthD = read('strength.json');
+const armMoved = new Set([...strengthD.events.filter((e) => e.sport === 'armwrestling').map((e) => 'turnir/' + e.id), ...strengthD.athletes.filter((a) => a.sport === 'armwrestling').map((a) => 'atlet/' + a.slug), 'armrestling']);
 const richPlace = new Set(placesRaw.filter((p) => [p.address, p.phone, p.website, p.opening_hours, p.instagram, p.telegram].filter(Boolean).length >= 1).map((p) => p.slug));
 const cityCount = {}; const cityCat = {};
 for (const p of placesRaw) { cityCount[p.city] = (cityCount[p.city] || 0) + 1; const k = p.city + '|' + p.category; cityCat[k] = (cityCat[k] || 0) + 1; }
@@ -128,6 +131,8 @@ export default defineConfig({
       filter: (page) => {
         const p = new URL(page).pathname;
         if (p === '/' || p.includes('/404') || p.includes('/poisk/') || p.includes('/izbrannoe/') || p.includes('/trenirovka/')) return false;
+        const sv = p.match(/^\/(?:ru|uz)\/silovye\/(.+)\/$/);
+        if (sv && armMoved.has(sv[1])) return false;
         const zg = p.match(/^\/(?:ru|uz)\/zal\/([^/]+)\/$/);
         if (zg && dupGyms.has(zg[1])) return false;
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);

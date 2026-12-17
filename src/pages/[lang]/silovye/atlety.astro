@@ -5,14 +5,14 @@ import Crumbs from '../../../components/Crumbs.astro';
 import AthleteForm from '../../../components/AthleteForm.astro';
 import { href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { athletes, sports, tr, gender, athleteStats } from '../../../data/strength';
+import { silAthletes as athletes, silSports as sports, tr, gender, athleteStats } from '../../../data/strength';
 import '../../../styles/strength.css';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
 const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
 const items = [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые' : 'Kuch sporti', url: href(lang, 'silovye') }, { name: ru ? 'Атлеты' : 'Sportchilar' }];
 ---
-<Base lang={lang} title={ru ? 'Атлеты Узбекистана: бодибилдинг, пауэрлифтинг, армрестлинг | Formada' : 'Oʻzbekiston sportchilari: bodibilding, pauerlifting, armrestling | Formada'}
+<Base lang={lang} title={ru ? 'Атлеты Узбекистана: бодибилдинг, фитнес, пауэрлифтинг | Formada' : 'Oʻzbekiston sportchilari: bodibilding, fitnes, pauerlifting | Formada'}
   description={ru ? `${athletes.length} атлетов Узбекистана: категории, титулы, результаты с источниками.` : `Oʻzbekistonning ${athletes.length} sportchisi: toifalar, unvonlar, natijalar.`}
   route="silovye/atlety" jsonld={[crumbsLd(Astro.site!, items, href(lang, 'silovye', 'atlety'))]}>
   <section class="page-head">

@@ -1,0 +1,9 @@
+---
+// 17.12.2026: турнир по армрестлингу.
+import EventPage from '../../../../components/strength/EventPage.astro';
+import { LANGS, type Lang } from '../../../../i18n';
+import { events, type Event } from '../../../../data/strength';
+export function getStaticPaths() { return LANGS.flatMap((lang) => events.filter((e) => e.sport === 'armwrestling').map((e) => ({ params: { lang, id: e.id }, props: { e } }))); }
+const { e } = Astro.props as { e: Event };
+---
+<EventPage lang={Astro.params.lang as Lang} e={e} />

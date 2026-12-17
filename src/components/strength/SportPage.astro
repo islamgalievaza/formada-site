@@ -1,0 +1,93 @@
+---
+// 17.12.2026: страница вида спорта: бодибилдинг и фитнес / пауэрлифтинг / армрестлинг.
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AthleteForm from '../../components/AthleteForm.astro';
+import StrengthPhoto from '../../components/StrengthPhoto.astro';
+import { href, type Lang } from '../../i18n';
+import { crumbsLd } from '../../crumbs';
+import { sports, events, planned, athletes, categories, rules, tr, fmtDate, LEVEL, host, sportPhoto, SEC, type Sport } from '../../data/strength';
+import '../../styles/strength.css';
+const { s } = Astro.props as { lang: Lang; s: Sport };
+const lang = Astro.props.lang as Lang; const ru = lang === 'ru';
+const ev = events.filter((e) => e.sport === s.id);
+const pl = planned.filter((p) => p.sport === s.id);
+const atAll = athletes.filter((a) => a.sport === s.id); const at = atAll.slice(0, 24);
+const cats = categories.filter((c) => c.sport === s.id);
+const rl = rules.filter((r) => r.sport === s.id);
+const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
+const name = tr(s.name, lang); const isArmS = s.id === 'armwrestling'; const SX = SEC(s.id); const selfUrl = isArmS ? href(lang, 'armrestling') : href(lang, 'silovye', s.slug);
+const items = isArmS ? [{ name: 'Formada', url: href(lang) }, { name }] : [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые' : 'Kuch sporti', url: href(lang, 'silovye') }, { name }];
+---
+<Base lang={lang} title={ru ? `${name} в Узбекистане: турниры, итоги, атлеты и правила | Formada` : `Oʻzbekistonda ${name.toLowerCase()}: musobaqalar, natijalar, sportchilar | Formada`}
+  description={tr(s.lead, lang) + (ru ? ` Федерация, календарь, итоги ${ev.length} турниров, ${atAll.length} атлетов.` : ` Federatsiya, taqvim, ${ev.length} ta musobaqa natijalari, ${atAll.length} sportchi.`)}
+  route={isArmS ? 'armrestling' : `silovye/${s.slug}`} image={sportPhoto(s.id)?.src} jsonld={[crumbsLd(Astro.site!, items, selfUrl)]}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{ru ? `${name} в Узбекистане` : `Oʻzbekistonda ${name.toLowerCase()}`}</h1>
+    <p class="lead">{tr(s.lead, lang)}</p>
+  </section>
+  <StrengthPhoto p={sportPhoto(s.id)} lang={lang} alt={name} eager />
+  <div class="st-prose" style="margin-top:16px">{s.about.map((p) => <p>{tr(p, lang)}</p>)}</div>
+
+  {s.federations.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Федерации' : 'Federatsiyalar'}</h2>
+      {s.federations.map((f) => (
+        <div class="st-fed">
+          <b>{tr(f.name, lang)}{f.short && ` (${f.short})`}</b>
+          {f.member && <span>{ru ? 'Член' : 'Aʼzo'}: {f.member}</span>}
+          {f.head && <span>{tr(f.head, lang)}</span>}
+          <ul class="chips">
+            {f.site && <li><a class="chip" href={f.site} rel="nofollow noopener">{ru ? 'Сайт' : 'Sayt'}</a></li>}
+            {f.tg && <li><a class="chip" href={f.tg} rel="nofollow noopener">Telegram</a></li>}
+            {f.ig && <li><a class="chip" href={f.ig} rel="nofollow noopener">Instagram</a></li>}
+          </ul>
+          <span class="st-src">{ru ? 'Источник' : 'Manba'}: <a href={f.source} rel="nofollow noopener">{host(f.source)}</a></span>
+        </div>
+      ))}
+    </section>
+  )}
+
+  {cats.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Категории' : 'Toifalar'}</h2>
+      <div class="st-cats">{cats.map((c) => <a class="st-cat" href={href(lang, SX, 'kategoriya', c.slug)}><strong>{tr(c.name, lang)}</strong><span>{tr(c.who, lang)}</span></a>)}</div>
+    </section>
+  )}
+
+  {rl.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Правила коротко' : 'Qoidalar qisqacha'}</h2>
+      <div class="st-prose">{rl.map((r) => <p><b>{tr(r.title, lang)}.</b> {tr(r.text, lang)} <a class="st-src" href={r.source} rel="nofollow noopener">{host(r.source)}</a></p>)}</div>
+    </section>
+  )}
+
+  {pl.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Календарь' : 'Taqvim'}</h2>
+      <ul class="st-ev">{pl.map((p) => <li><div><time datetime={p.date}>{p.when ? tr(p.when, lang) : fmtDate(p.date, lang)}</time><span><b>{tr(p.name, lang)}</b><small>{tr(p.city, lang)}, {tr(p.country, lang)} · <a href={p.source} rel="nofollow noopener">{host(p.source)}</a></small></span></div></li>)}</ul>
+    </section>
+  )}
+
+  {ev.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Итоги турниров' : 'Musobaqalar natijalari'}</h2>
+      <ul class="st-ev">{ev.map((e) => <li><a href={href(lang, SX, 'turnir', e.id)}><time datetime={e.date}>{fmtDate(e.date, lang, e.date_end)}</time><span><b>{tr(e.name, lang)}</b><small>{tr(LEVEL[e.level], lang)} · {tr(e.city, lang)} · {e.winners.length} {ru ? 'призёров из Узбекистана' : 'oʻzbekistonlik sovrindor'}</small></span></a></li>)}</ul>
+    </section>
+  )}
+
+  {at.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? `Атлеты (${atAll.length})` : `Sportchilar (${atAll.length})`}</h2>
+      <div class="st-ath">{at.map((a) => (
+        <a class="st-a" href={href(lang, SX, 'atlet', a.slug)}>
+          <span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span>
+          <span><strong>{a.name}</strong><span>{tr(a.category, lang)}{a.para ? (ru ? ' · параспорт' : ' · parasport') : ''}</span></span>
+        </a>
+      ))}</div>
+    </section>
+  )}
+
+  <div class="st-sec"><AthleteForm lang={lang} sport={s.id} /></div>
+</Base>

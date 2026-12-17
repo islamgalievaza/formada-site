@@ -1,0 +1,106 @@
+---
+// 17.12.2026: страница атлета: категория, титулы, результаты из наших итогов, источники.
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AthleteForm from '../../components/AthleteForm.astro';
+import Lifts from '../Lifts.astro';
+import { href, type Lang } from '../../i18n';
+import { crumbsLd } from '../../crumbs';
+import { athletes, athleteEvents, sportById, tr, fmtDate, place, medal, host, wcat, wres, athleteStats, sameCategory, LEVEL, SEC, ROOT, performances, bests, type Athlete } from '../../data/strength';
+import '../../styles/strength.css';
+const { a } = Astro.props as { lang: Lang; a: Athlete };
+const lang = Astro.props.lang as Lang; const ru = lang === 'ru';
+const s = sportById(a.sport); const isArmA = a.sport === 'armwrestling'; const SX = SEC(a.sport); const evs = athleteEvents(a);
+const others = sameCategory(a).slice(0, 6);
+const st = athleteStats(a);
+const perf = performances(a); const pb = bests(perf);
+const num = (n?: number | null) => (n == null ? '—' : String(n).replace('.', ','));
+const years = [...new Set(evs.map((e) => e.date.slice(0, 4)))];
+const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
+const items = [{ name: 'Formada', url: href(lang) }, ROOT(a.sport, lang), ...(isArmA ? [] : [{ name: tr(s.name, lang), url: href(lang, 'silovye', s.slug) }]), { name: a.name }];
+const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'atlet', a.slug)), { '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@type': 'Person', name: a.name, ...(a.name_lat ? { alternateName: a.name_lat } : {}), jobTitle: ru ? 'Спортсмен' : 'Sportchi', nationality: { '@type': 'Country', name: 'Uzbekistan' }, ...(a.photo ? { image: `https://formada.uz${a.photo.src}` } : {}), url: `https://formada.uz${href(lang, SX, 'atlet', a.slug)}`, ...(st.g ? { award: evs.filter((e) => e.winners.some((w) => w.slug === a.slug && w.place === 1)).map((e) => `${tr(e.name, 'ru')} — 1 место`) } : {}), ...(a.instagram ? { sameAs: [`https://www.instagram.com/${a.instagram}/`] } : {}) } }];
+---
+<Base lang={lang} title={ru ? `${a.name}: ${tr(s.short, 'ru').toLowerCase()}, титулы и результаты | Formada` : `${a.name}: ${tr(s.short, 'uz').toLowerCase()}, unvonlar va natijalar | Formada`}
+  description={`${a.name}${a.name_lat && a.name_lat !== a.name ? ` (${a.name_lat})` : ''} — ${tr(s.short, lang).toLowerCase()}, ${tr(a.category, lang)}. ${a.titles.slice(0, 2).map((t) => tr(t, lang)).join('; ')}`.slice(0, 200)}
+  route={`${SX}/atlet/${a.slug}`} image={a.photo?.src} jsonld={ld}>
+  <Crumbs items={items.slice(0, -1)} />
+  <article class="who">
+    {a.photo ? (
+      <figure class="who-pic"><img src={a.photo.src} alt={a.name} width="500" height="600" /><figcaption>{ru ? 'Фото' : 'Surat'}: <a href={a.photo.url} rel="nofollow noopener">{a.photo.author}</a>, {a.photo.license}</figcaption></figure>
+    ) : null}
+    <div class="who-text">
+      <span class="pp-k">{tr(s.short, lang)}{a.para ? (ru ? ' · параспорт' : ' · parasport') : ''}</span>
+      <h1>{a.name}</h1>
+      {a.name_lat && a.name_lat !== a.name && <p class="note">{a.name_lat}</p>}
+      <ul class="who-facts">
+        <li><b>{tr(a.category, lang)}</b><span>{ru ? 'категория' : 'toifa'}</span></li>
+        {a.city && <li><b>{tr(a.city, lang)}</b><span>{ru ? 'город' : 'shahar'}</span></li>}
+      </ul>
+      {st.starts > 0 && (
+        <ul class="st-stats">
+          <li><b>{st.starts}</b><span>{ru ? 'призовых стартов' : 'sovrinli start'}</span></li>
+          <li class="g"><b>{st.g}</b><span>{ru ? 'золото' : 'oltin'}</span></li>
+          <li class="s"><b>{st.s}</b><span>{ru ? 'серебро' : 'kumush'}</span></li>
+          <li class="b"><b>{st.b}</b><span>{ru ? 'бронза' : 'bronza'}</span></li>
+          {st.best && <li class="wide"><b>{typeof st.best.place === 'number' ? (ru ? `${st.best.place} место` : `${st.best.place}-oʻrin`) : st.best.place}</b><span>{ru ? 'лучшее' : 'eng yaxshi'}: {tr(LEVEL[st.best.level], lang).toLowerCase()} {st.best.e.date.slice(0, 4)}</span></li>}
+        </ul>
+      )}
+      {ru && a.titles.length > 0 && (<><h2>{ru ? 'Главное' : 'Asosiysi'}</h2><ul class="st-titles">{a.titles.map((t) => <li>{tr(t, lang)}</li>)}</ul></>)}
+      {a.instagram && <p><a class="chip" href={`https://www.instagram.com/${a.instagram}/`} rel="nofollow noopener">Instagram @{a.instagram}</a></p>}
+    </div>
+  </article>
+  {perf.length > 0 && (
+    <section class="st-sec" id="sila">
+      <h2>{ru ? 'Паспорт силы' : 'Kuch pasporti'}</h2>
+      <ul class="st-stats">
+        {pb.squat && <li><b>{num(pb.squat)}</b><span>{ru ? 'присед, кг' : 'oʻtirib turish, kg'}</span></li>}
+        {pb.bench && <li><b>{num(pb.bench)}</b><span>{ru ? 'жим лёжа, кг' : 'yotib siqish, kg'}</span></li>}
+        {pb.deadlift && <li><b>{num(pb.deadlift)}</b><span>{ru ? 'становая тяга, кг' : 'shtanga tortish, kg'}</span></li>}
+        {pb.total && <li><b>{num(pb.total)}</b><span>{ru ? 'лучшая сумма троеборья' : 'uchkurash eng yaxshi jami'}</span></li>}
+        {pb.gl && <li><b>{num(pb.gl)}</b><span>{ru ? 'очки IPF GL' : 'IPF GL ochkolari'}</span></li>}
+        <li><b>{perf.length}</b><span>{ru ? 'стартов в протоколах' : 'bayonnomadagi start'}</span></li>
+      </ul>
+      <div class="tbl"><table class="st-win st-prot">
+        <thead><tr><th>{ru ? 'Дата' : 'Sana'}</th><th>{ru ? 'Турнир' : 'Musobaqa'}</th><th>{ru ? 'Весовая / собст.' : 'Vazn / oʻz'}</th>{perf.some((p) => p.squat) && <th>{ru ? 'Присед' : 'Oʻtirib'}</th>}<th>{ru ? 'Жим' : 'Siqish'}</th>{perf.some((p) => p.deadlift) && <th>{ru ? 'Тяга' : 'Tortish'}</th>}<th>{ru ? 'Сумма' : 'Jami'}</th><th>{ru ? 'Место' : 'Oʻrin'}</th></tr></thead>
+        <tbody>{perf.map((p) => (
+          <tr>
+            <td>{fmtDate(p.date, lang)}</td>
+            <td>{p.eventId ? <a href={`${href(lang, SX, 'turnir', p.eventId)}#p-${a.slug}`}>{p.meet}</a> : p.meet}<small class="st-div">{[p.fed, p.eq === 'Raw' ? (ru ? 'классика' : 'klassik') : p.eq, p.div].filter(Boolean).join(' · ')}</small>{p.record && <small class="st-rec">{p.record}</small>}</td>
+            <td>{p.cls ?? '—'}{p.bw ? ` / ${num(p.bw)}` : ''}</td>
+            {perf.some((x) => x.squat) && <td><Lifts l={p.squat} /></td>}
+            <td><Lifts l={p.bench} /></td>
+            {perf.some((x) => x.deadlift) && <td><Lifts l={p.deadlift} /></td>}
+            <td><b>{num(p.total)}</b></td>
+            <td>{p.place != null ? <span class:list={['st-m', medal(Number(p.place))]}>{p.place}</span> : '—'}{p.place_total ? <small class="st-div">{ru ? `сумма: ${p.place_total}` : `jami: ${p.place_total}`}</small> : ''}</td>
+          </tr>
+        ))}</tbody>
+      </table></div>
+      <p class="note">{ru ? 'Зелёный вес — подход засчитан, зачёркнутый — нет.' : 'Yashil — urinish hisoblangan, chizilgan — yoʻq.'}{a.opl_url && <> {ru ? 'Часть стартов — из открытой базы' : 'Startlarning bir qismi ochiq bazadan'} <a href={a.opl_url} rel="nofollow noopener">OpenPowerlifting</a>.</>}</p>
+    </section>
+  )}
+  {evs.length > 0 && !perf.some((p) => p.src === 'formada') && (
+    <section class="st-sec">
+      <h2>{ru ? 'Выступления по годам' : 'Yillar boʻyicha chiqishlar'}</h2>
+      {years.map((y) => (
+        <div class="st-year">
+          <h3>{y}</h3>
+          <ul class="st-ev">{evs.filter((e) => e.date.startsWith(y)).map((e) => { const w = e.winners.find((x) => x.slug === a.slug)!; return (
+            <li><a href={`${href(lang, SX, 'turnir', e.id)}#${a.slug}`}><time datetime={e.date}>{fmtDate(e.date, lang, e.date_end)}</time><span><b><span class:list={['st-m', medal(w.place)]}>{w.place}</span> {tr(e.name, lang)}</b><small>{wcat(w, lang)}{w.result ? ` · ${wres(w, lang)}` : ''} · {place(w.place, lang)} · {tr(e.city, lang)}</small></span></a></li>
+          ); })}</ul>
+        </div>
+      ))}
+    </section>
+  )}
+  <aside class="st-gap">
+    <p>{ru ? `Нет данных о росте, весе, тренере и клубе ${a.name.split(' ')[0]}. Это вы или ваш спортсмен? Дополните — редакция сверит и добавит.` : `${a.name.split(' ')[0]} boʻyi, vazni, murabbiyi va klubi haqida maʼlumot yoʻq. Bu sizmisiz? Toʻldiring — tahririyat tekshirib qoʻshadi.`}</p>
+    <a class="chip" href="#anketa">{ru ? 'Дополнить профиль' : 'Profilni toʻldirish'}</a>
+  </aside>
+  <p class="st-src">{ru ? 'Источники' : 'Manbalar'}: {a.sources.map((u, i) => <>{i > 0 && ', '}<a href={u} rel="nofollow noopener">{host(u)}</a></>)}</p>
+  {others.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Соперники и коллеги по категории' : 'Toifadoshlar'}</h2>
+      <div class="st-ath">{others.map((x) => <a class="st-a" href={href(lang, SX, 'atlet', x.slug)}><span class="st-av">{x.photo ? <img src={x.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(x.name)}</span><span><strong>{x.name}</strong><span>{tr(x.category, lang)}</span></span></a>)}</div>
+    </section>
+  )}
+  <div class="st-sec"><AthleteForm lang={lang} sport={a.sport} /></div>
+</Base>

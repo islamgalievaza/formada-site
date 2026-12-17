@@ -1,12 +1,12 @@
 ---
-// 17.12.2026: хаб «Силовые»: бодибилдинг и фитнес, пауэрлифтинг, армрестлинг в Узбекистане.
+// 17.12.2026: хаб «Силовые»: бодибилдинг и фитнес, пауэрлифтинг в Узбекистане.
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import AthleteForm from '../../../components/AthleteForm.astro';
 import StrengthPhoto from '../../../components/StrengthPhoto.astro';
 import { href, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
-import { sports, events, planned, athletes, categories, tr, fmtDate, LEVEL, CHECKED, sportPhoto, leaders, medalTable, medalsOf } from '../../../data/strength';
+import { silSports as sports, silEvents as events, silPlanned as planned, silAthletes as athletes, categories, tr, fmtDate, LEVEL, CHECKED, sportPhoto, leaders, medalTable, medalsOf } from '../../../data/strength';
 import '../../../styles/strength.css';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const ru = lang === 'ru';
@@ -29,12 +29,12 @@ const faq = ru ? [
 ];
 const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<Base lang={lang} title={ru ? 'Бодибилдинг, пауэрлифтинг и армрестлинг в Узбекистане: турниры, итоги, атлеты | Formada' : 'Oʻzbekistonda bodibilding, pauerlifting va armrestling: musobaqalar, natijalar, sportchilar | Formada'}
+<Base lang={lang} title={ru ? 'Бодибилдинг, фитнес и пауэрлифтинг в Узбекистане: турниры, итоги, атлеты | Formada' : 'Oʻzbekistonda bodibilding, fitnes va pauerlifting: musobaqalar, natijalar, sportchilar | Formada'}
   description={ru ? `Календарь турниров, итоги с местами, атлеты Узбекистана и объяснения категорий. ${athletes.length} атлетов, ${events.length} турниров с итогами. Проверено ${fmtDate(CHECKED, 'ru')}.` : `Musobaqalar taqvimi, natijalar, Oʻzbekiston sportchilari va toifalar tushuntirishi. ${athletes.length} sportchi, ${events.length} ta musobaqa natijasi.`}
   route="silovye" jsonld={ld} image={sportPhoto('hub')?.src}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
-    <h1>{ru ? 'Бодибилдинг, пауэрлифтинг и армрестлинг в Узбекистане' : 'Oʻzbekistonda bodibilding, pauerlifting va armrestling'}</h1>
+    <h1>{ru ? 'Бодибилдинг, фитнес и пауэрлифтинг в Узбекистане' : 'Oʻzbekistonda bodibilding, fitnes va pauerlifting'}</h1>
     <p class="lead">{ru ? 'Турниры и итоги, атлеты, правила и категории — в одном месте. Только факты из протоколов и официальных источников.' : 'Musobaqalar va natijalar, sportchilar, qoidalar va toifalar — bir joyda. Faqat bayonnomalar va rasmiy manbalardagi faktlar.'}</p>
   </section>
   <StrengthPhoto p={sportPhoto('hub')} lang={lang} alt={ru ? 'Силовые виды спорта в Узбекистане' : 'Oʻzbekistonda kuch sport turlari'} eager />
@@ -107,7 +107,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, 'silovye')), { '@context': '
   <section class="st-sec">
     <h2>{ru ? 'Категории: кто где выступает' : 'Toifalar: kim qayerda chiqadi'}</h2>
     <div class="st-cats">
-      {categories.map((c) => (
+      {categories.filter((c) => c.sport !== 'armwrestling').map((c) => (
         <a class="st-cat" href={href(lang, 'silovye', 'kategoriya', c.slug)}><strong>{tr(c.name, lang)}</strong><span>{tr(c.who, lang)}</span></a>
       ))}
     </div>

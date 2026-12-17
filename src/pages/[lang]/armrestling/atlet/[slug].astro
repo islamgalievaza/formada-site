@@ -1,0 +1,9 @@
+---
+// 17.12.2026: армрестлер.
+import AthletePage from '../../../../components/strength/AthletePage.astro';
+import { LANGS, type Lang } from '../../../../i18n';
+import { athletes, type Athlete } from '../../../../data/strength';
+export function getStaticPaths() { return LANGS.flatMap((lang) => athletes.filter((a) => a.sport === 'armwrestling').map((a) => ({ params: { lang, slug: a.slug }, props: { a } }))); }
+const { a } = Astro.props as { a: Athlete };
+---
+<AthletePage lang={Astro.params.lang as Lang} a={a} />

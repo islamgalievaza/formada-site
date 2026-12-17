@@ -1,0 +1,59 @@
+---
+// 17.12.2026 (v1.2 — общая для /silovye/ и /armrestling/): объяснение категории (классик физик, бикини, велнес…): кто выступает, что оценивают, ограничения.
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../Crumbs.astro';
+import AthleteForm from '../AthleteForm.astro';
+import { href, type Lang } from '../../i18n';
+import { crumbsLd } from '../../crumbs';
+import { categories, sportById, tr, host, categoryRulebook, categoryAthletes, athleteStats, SEC, ROOT, type Category } from '../../data/strength';
+import '../../styles/strength.css';
+const { c } = Astro.props as { lang: Lang; c: Category };
+const lang = Astro.props.lang as Lang; const ru = lang === 'ru';
+const s = sportById(c.sport); const arm = c.sport === 'armwrestling'; const SX = SEC(c.sport); const name = tr(c.name, lang);
+const ours = categoryAthletes(c);
+const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
+const others = categories.filter((x) => x.sport === c.sport && x.slug !== c.slug);
+const items = [{ name: 'Formada', url: href(lang) }, ROOT(c.sport, lang), ...(arm ? [] : [{ name: tr(s.name, lang), url: href(lang, 'silovye', s.slug) }]), { name }];
+const G: Record<string, [string, string]> = { m: ['мужчины', 'erkaklar'], f: ['женщины', 'ayollar'], mixed: ['мужчины и женщины', 'erkaklar va ayollar'] };
+const faq = [
+  { q: ru ? `Кто выступает в категории «${name}»?` : `«${name}» toifasida kimlar chiqadi?`, a: tr(c.who, lang) },
+  { q: ru ? 'Что оценивают судьи?' : 'Hakamlar nimani baholaydi?', a: tr(c.judged, lang) },
+  ...(c.outfit ? [{ q: ru ? 'В чём выступают?' : 'Nimada chiqishadi?', a: tr(c.outfit, lang) }] : []),
+  ...(c.limits ? [{ q: ru ? 'Есть ли ограничения по росту и весу?' : 'Boʻy va vazn boʻyicha cheklovlar bormi?', a: tr(c.limits, lang) }] : []),
+];
+const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'kategoriya', c.slug)), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<Base lang={lang} title={ru ? `${name}: что это за категория, кто выступает и как судят | Formada` : `${name}: bu qanday toifa, kimlar chiqadi va qanday baholanadi | Formada`}
+  description={`${name}. ${tr(c.who, lang)}`.slice(0, 200)} route={`${SX}/kategoriya/${c.slug}`} jsonld={ld}>
+  <section class="page-head">
+    <Crumbs items={items.slice(0, -1)} />
+    <h1>{ru ? `Категория «${name}»` : `«${name}» toifasi`}</h1>
+    <p class="lead">{tr(c.who, lang)}</p>
+  </section>
+  {(c.gender || c.federation) && <dl class="st-facts">
+    {c.gender && G[c.gender] && <div><dt>{ru ? 'Кто' : 'Kim'}</dt><dd>{G[c.gender][ru ? 0 : 1]}</dd></div>}
+    {c.federation && <div><dt>{ru ? 'Федерация правил' : 'Qoidalar federatsiyasi'}</dt><dd>{c.federation}</dd></div>}
+    <div><dt>{ru ? 'Вид спорта' : 'Sport turi'}</dt><dd>{tr(s.name, lang)}</dd></div>
+  </dl>}
+  <div class="st-prose">
+    <h2>{ru ? 'Что оценивают судьи' : 'Hakamlar nimani baholaydi'}</h2>
+    <p>{tr(c.judged, lang)}</p>
+    {c.poses && <><h2>{ru ? 'Позы и раунды' : 'Pozalar va raundlar'}</h2><p>{tr(c.poses, lang)}</p></>}
+    {c.outfit && <><h2>{ru ? 'Форма и внешний вид' : 'Kiyim va tashqi koʻrinish'}</h2><p>{tr(c.outfit, lang)}</p></>}
+    {c.limits && <><h2>{ru ? 'Классы по росту, весу и возрасту' : 'Boʻy, vazn va yosh boʻyicha sinflar'}</h2><p>{tr(c.limits, lang)}</p></>}
+    <p class="st-src">{ru ? `Источник (${categoryRulebook(c)})` : `Manba (${categoryRulebook(c)})`}: <a href={c.source} rel="nofollow noopener">{host(c.source)}</a>. {c.source_note && <>({typeof c.source_note === 'string' ? c.source_note : tr(c.source_note, lang)}) </>}{c.source_extra?.length ? <>{ru ? 'Ещё: ' : 'Yana: '}{c.source_extra.map((u, i) => <>{i > 0 && ', '}<a href={u} rel="nofollow noopener">{host(u)}</a></>)}. </> : ''}{ru ? 'Перед стартом сверяйтесь с положением конкретного турнира.' : 'Musobaqadan oldin aniq turnir nizomini tekshiring.'}</p>
+  </div>
+  {ours.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Атлеты Узбекистана в этой категории' : 'Bu toifadagi Oʻzbekiston sportchilari'}</h2>
+      <div class="st-ath">{ours.map((a) => { const st = athleteStats(a); return <a class="st-a" href={href(lang, SX, 'atlet', a.slug)}><span class="st-av">{a.photo ? <img src={a.photo.src} alt="" width="48" height="48" loading="lazy" /> : initials(a.name)}</span><span><strong>{a.name}</strong><span>{tr(a.category, lang)}</span>{st.starts > 0 && <span class="st-mini">{st.g > 0 && <i class="g">{st.g}</i>}{st.s > 0 && <i class="s">{st.s}</i>}{st.b > 0 && <i class="b">{st.b}</i>}</span>}</span></a>; })}</div>
+    </section>
+  )}
+  {others.length > 0 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Другие категории' : 'Boshqa toifalar'}</h2>
+      <div class="st-cats">{others.map((x) => <a class="st-cat" href={href(lang, SX, 'kategoriya', x.slug)}><strong>{tr(x.name, lang)}</strong><span>{tr(x.who, lang)}</span></a>)}</div>
+    </section>
+  )}
+  <div class="st-sec"><AthleteForm lang={lang} sport={c.sport} /></div>
+</Base>

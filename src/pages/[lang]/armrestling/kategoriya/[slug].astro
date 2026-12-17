@@ -1,0 +1,9 @@
+---
+// 17.12.2026: категория армрестлинга / параармрестлинга (правила WAF).
+import CategoryPage from '../../../../components/strength/CategoryPage.astro';
+import { LANGS, type Lang } from '../../../../i18n';
+import { categories, type Category } from '../../../../data/strength';
+export function getStaticPaths() { return LANGS.flatMap((lang) => categories.filter((c) => c.sport === 'armwrestling').map((c) => ({ params: { lang, slug: c.slug }, props: { c } }))); }
+const { c } = Astro.props as { c: Category };
+---
+<CategoryPage lang={Astro.params.lang as Lang} c={c} />

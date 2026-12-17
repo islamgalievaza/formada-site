@@ -1,0 +1,9 @@
+---
+// 17.12.2026: отдельный раздел «Армрестлинг» (решение Азамата: не смешивать с бодибилдингом).
+import SportPage from '../../../components/strength/SportPage.astro';
+import { langPaths, type Lang } from '../../../i18n';
+import { sportById } from '../../../data/strength';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+---
+<SportPage lang={lang} s={sportById('armwrestling')} />
