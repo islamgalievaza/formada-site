@@ -15,7 +15,7 @@ date: 2026-12-17
 sources:
   - title: "Oʻzbekiston dzyudo federatsiyasi (Telegram): qurʼa natijalari"
     url: https://t.me/judouz/57311
-draft: true
+draft: false
 ---
 
 Dushanbeda Xalqaro dzyudo federatsiyasining (IJF) bu yilgi soʻnggi turniri — “Masters” uchun qurʼa tashlandi. Musobaqa ertaga, 18-dekabrda boshlanadi. 62 davlat dzyudochilari qatnashadi, Oʻzbekistondan 15 nafar sportchi tatamiga chiqadi. Buni Oʻzbekiston dzyudo federatsiyasi matbuot xizmati xabar qildi.
@@ -43,4 +43,4 @@ Xorijiy raqiblarning ismlari federatsiya matnidagi yozuvdan olindi, IJFning rasm
 
 ## Bizning xulosa
 
-Bu faqat birinchi davra qurʼasi, butun setka emas: kuchli raqiblar keyinroq chiqishi mumkin. Lekin bir necha dzyudochimiz startda uy egalari — tojikistonliklar va amerikaliklar bilan uchrashishi koʻrinib turibdi. Tarkib haqida [avvalgi xabarimizda](/uz/zhurnal/dzyudo-masters-dushanbe-sostav-sbornoj-uzbekistana/) yozgan edik; natijalarni kuzatamiz va maqolani yangilaymiz.
+Bu faqat birinchi davra qurʼasi, butun setka emas: kuchli raqiblar keyinroq chiqishi mumkin. Lekin bir necha dzyudochimiz startda uy egalari — tojikistonliklar va amerikaliklar bilan uchrashishi koʻrinib turibdi. Tarkib haqida avvalgi xabarimizda yozgan edik; natijalarni kuzatamiz va maqolani yangilaymiz.
