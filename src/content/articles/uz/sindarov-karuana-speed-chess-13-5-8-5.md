@@ -20,7 +20,7 @@ sources:
     url: https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa
   - title: "Chess.com: Speed Chess: Firouzja Demolishes Artemiev in 5-Minute, Then Sets Unusual Bullet Record"
     url: https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev
-draft: true
+draft: false
 ---
 
 Hisob 13,5:8,5 Javohir Sindarov foydasiga. ChessBase India va Gazeta.uz maʼlumotiga koʻra, yangi jahon chempioni shu tariqa Chess.com platformasining tezkor onlayn turniri Speed Chess Championship XI ning 1/8 finalida Fabiano Karuanani yengdi.
@@ -45,6 +45,6 @@ Sindarovning chorak finaldagi raqibi Alireza Firuja. Fransiya vakili boʻlgan gr
 
 Sindarov — Firuja juftligining gʻolibi yarim finalda Lazavik bilan uchrashadi, unga Pragnanandxa 7:14 hisobida yutqazgan.
 
-Sindarovning Karlsen bilan match oʻynashga tayyorligi haqida [alohida yozgan edik](/uz/zhurnal/sindarov-gotov-sygrat-match-s-karlsenom/). Toj qanday qoʻlga kiritilgani haqida [Jeneva reportajida](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/) oʻqing.
+Toj qanday qoʻlga kiritilgani haqida [Jeneva reportajida](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/) oʻqing.
 
 <i>* BLITS — har bir oʻyinchiga butun partiya uchun taxminan 3–5 daqiqa beriladigan partiya. PULYA — butun partiya uchun bir daqiqa va har yurish uchun qoʻshimcha bir soniya beriladigan partiya.</i>

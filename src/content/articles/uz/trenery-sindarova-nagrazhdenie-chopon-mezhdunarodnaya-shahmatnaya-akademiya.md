@@ -18,7 +18,7 @@ sources:
     url: https://www.instagram.com/p/DhDM4S5jciS/
   - title: "Stadion.uz: Sindarovning tarixiy gʻalabasiga hissa qoʻshgan murabbiylar eʼtirof etildi, 17.12.2026"
     url: https://stadion.uz/n/594900/t
-draft: true
+draft: false
 ---
 
 Jahon chempioni Javohir Sindarovning murabbiylari 17-dekabr kuni Xalqaro shaxmat akademiyasida tantanali taqdirlandi. Bu haqda Oʻzbekiston shaxmat federatsiyasi Instagramda xabar berdi; xuddi shu faktni Stadion.uz ham tasdiqlaydi.

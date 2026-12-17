@@ -20,7 +20,7 @@ sources:
     url: https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa
   - title: "Chess.com: Speed Chess: Firouzja Demolishes Artemiev in 5-Minute, Then Sets Unusual Bullet Record"
     url: https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev
-draft: true
+draft: false
 ---
 
 Счёт 13,5:8,5 в пользу Жавохира Синдарова. Так, по данным ChessBase India и Gazeta.uz, новый чемпион мира прошёл Фабиано Каруану в 1/8 финала Speed Chess Championship XI, быстрого онлайн-турнира площадки Chess.com.
@@ -45,6 +45,6 @@ draft: true
 
 Победитель пары Синдаров — Фируджа встретится в полуфинале с Лазавиком, которому Праггнанандха проиграл 7:14.
 
-Про готовность Синдарова сыграть с Карлсеном мы писали [отдельно](/ru/zhurnal/sindarov-gotov-sygrat-match-s-karlsenom/). Как он получил корону, читайте в [отчёте из Женевы](/ru/zhurnal/sindarov-poluchil-koronu-v-zheneve/).
+Как он получил корону, читайте в [отчёте из Женевы](/ru/zhurnal/sindarov-poluchil-koronu-v-zheneve/).
 
 <i>* БЛИЦ — партия, где у каждого игрока на всё около 3–5 минут. ПУЛЯ — партия, где на всё одна минута плюс секунда за ход.</i>
