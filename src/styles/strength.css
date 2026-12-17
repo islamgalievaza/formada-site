@@ -137,3 +137,7 @@
 /* атлет: на телефоне портрет первым, как в журнале */
 @media (max-width:760px){.st-who .who-text{order:0}.st-who .who-pic img{aspect-ratio:4/5;max-height:72vh}}
 @media (min-width:761px) and (max-width:1000px){.st-who .who-pic img{max-height:560px}}
+/* 17.12: карточки видов — только название и цифры, фото видно (Азамат: «зачем столько текста») */
+.st-sport.has-img{min-height:clamp(200px,24vw,260px)}
+.st-sport.has-img::after{background:linear-gradient(180deg,rgba(10,14,12,0) 35%,rgba(10,14,12,.82) 100%)}
+.st-sport.has-img em{margin-top:0}
