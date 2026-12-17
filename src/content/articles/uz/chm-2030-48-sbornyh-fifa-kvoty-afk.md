@@ -17,7 +17,7 @@ sources:
     url: https://kun.uz/ru/news/2026/12/17/na-chempionate-mira-po-futbolu-2030-goda-sygrayut-48-sbornykh-65254
   - title: "Daryo: В чемпионате мира 2030 года примут участие 48 сборных"
     url: https://daryo.uz/ru/2026/12/17/v-chempionate-mira-2030-goda-primut-uchastie-48-sbornix/
-draft: true
+draft: false
 ---
 
 Osiyo 2030-yilgi jahon chempionatiga sakkizta toʻgʻridan-toʻgʻri va yana bitta pley-off yoʻllanmasini oladi. FIFA Dohadagi yigʻilishda turnirda 64 emas, 48 jamoa oʻynashini qatʻiy hal qildi.

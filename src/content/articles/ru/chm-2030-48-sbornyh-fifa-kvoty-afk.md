@@ -17,7 +17,7 @@ sources:
     url: https://kun.uz/ru/news/2026/12/17/na-chempionate-mira-po-futbolu-2030-goda-sygrayut-48-sbornykh-65254
   - title: "Daryo: В чемпионате мира 2030 года примут участие 48 сборных"
     url: https://daryo.uz/ru/2026/12/17/v-chempionate-mira-2030-goda-primut-uchastie-48-sbornix/
-draft: true
+draft: false
 ---
 
 Восемь прямых путёвок и ещё одна через плей-офф: столько получит Азия на чемпионат мира 2030 года. На заседании в Дохе ФИФА окончательно решила, что в турнире сыграют 48 сборных, а не 64.

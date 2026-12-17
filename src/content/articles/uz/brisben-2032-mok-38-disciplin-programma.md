@@ -16,7 +16,7 @@ author: "Formada tahririyati"
 sources:
   - title: "Oʻzbekiston MOQ Instagramda: Brisben–2032 — 38 ta yoʻnalish tavsiya etildi"
     url: https://www.instagram.com/p/DhC2IIrDMwA/
-draft: true
+draft: false
 ---
 
 XOQ Olimpiada–2032 uchun 38 ta yoʻnalishni tavsiya qildi, yana 18 tasining taqdiri keyin hal boʻladi. Xalqaro Olimpiya qoʻmitasi (XOQ) Ijroiya qoʻmitasi Brisbendagi oʻyinlar dasturiga 38 ta sport yoʻnalishini kiritishni sessiyaga tavsiya qildi, deb xabar bermoqda Oʻzbekiston Milliy Olimpiya qoʻmitasi Instagramda.
