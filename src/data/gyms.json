@@ -891,69 +891,197 @@
   "prices": [
    {
     "kind": "month",
-    "amount": 740000,
-    "source": "https://nikasport.uz/Цены/",
-    "checked": "2026-12-14",
+    "amount": 800000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
     "note": {
-     "ru": "тренажёрный зал, 12 занятий",
-     "uz": "trenajyor zali, 12 mashgʻulot"
+     "ru": "тренажёрный зал с тренером, 12 занятий",
+     "uz": "trener bilan trenajyor zali, 12 ta mashgʻulot"
     }
    },
    {
     "kind": "month",
-    "amount": 570000,
-    "source": "https://nikasport.uz/Цены/",
-    "checked": "2026-12-14",
+    "amount": 615000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
     "note": {
-     "ru": "тренажёрный зал, 8 занятий",
-     "uz": "trenajyor zali, 8 mashgʻulot"
+     "ru": "тренажёрный зал с тренером, 8 занятий",
+     "uz": "trener bilan trenajyor zali, 8 ta mashgʻulot"
     }
    },
    {
     "kind": "month",
-    "amount": 440000,
-    "source": "https://nikasport.uz/Цены/",
-    "checked": "2026-12-14",
+    "amount": 475000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
     "note": {
-     "ru": "тренажёрный зал, 6 занятий",
-     "uz": "trenajyor zali, 6 mashgʻulot"
+     "ru": "тренажёрный зал с тренером, 6 занятий",
+     "uz": "trener bilan trenajyor zali, 6 ta mashgʻulot"
     }
    },
    {
     "kind": "month",
-    "amount": 630000,
-    "source": "https://nikasport.uz/Цены/",
-    "checked": "2026-12-14",
+    "amount": 680000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
     "note": {
      "ru": "групповые, 12 занятий",
-     "uz": "guruh mashgʻulotlari, 12 mashgʻulot"
+     "uz": "guruh mashgʻulotlari, 12 ta mashgʻulot"
     }
    },
    {
     "kind": "month",
-    "amount": 520000,
-    "source": "https://nikasport.uz/Цены/",
-    "checked": "2026-12-14",
+    "amount": 560000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
     "note": {
      "ru": "групповые, 8 занятий",
-     "uz": "guruh mashgʻulotlari, 8 mashgʻulot"
+     "uz": "guruh mashgʻulotlari, 8 ta mashgʻulot"
     }
    },
    {
     "kind": "month",
-    "amount": 420000,
-    "source": "https://nikasport.uz/Цены/",
-    "checked": "2026-12-14",
+    "amount": 450000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
     "note": {
      "ru": "групповые, 6 занятий",
-     "uz": "guruh mashgʻulotlari, 6 mashgʻulot"
+     "uz": "guruh mashgʻulotlari, 6 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 820000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "UNIVERSAL: зал + группы, 12 занятий",
+     "uz": "UNIVERSAL: zal + guruhlar, 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 625000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "UNIVERSAL: зал + группы, 8 занятий",
+     "uz": "UNIVERSAL: zal + guruhlar, 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 510000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "UNIVERSAL: зал + группы, 6 занятий",
+     "uz": "UNIVERSAL: zal + guruhlar, 6 ta mashgʻulot"
     }
    },
    {
     "kind": "single",
     "amount": 100000,
-    "source": "https://nikasport.uz/Цены/",
-    "checked": "2026-12-14"
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true
+   },
+   {
+    "kind": "pack",
+    "amount": 200000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "3 пробных занятия",
+     "uz": "3 ta sinov mashgʻuloti"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3200000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "75 занятий",
+     "uz": "75 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 5300000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "150 занятий",
+     "uz": "150 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "100 занятий",
+     "uz": "100 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 8400000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "300 занятий",
+     "uz": "300 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 10600000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
    }
   ],
   "source": {
@@ -968,7 +1096,11 @@
   },
   "amenities": [
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Скидки: «Утро» −10% (до 12:00), семейная −10%, 55+ −15%. Группы на 12:00–15:00 — 510 000 за 12 занятий. Детские абонементы — от 260 000.",
+   "uz": "Chegirmalar: «Ertalab» −10% (12:00 gacha), oilaviy −10%, 55+ −15%. 12:00–15:00 guruhlari — 12 mashgʻulot 510 000. Bolalar abonementi — 260 000 dan."
+  }
  },
  {
   "slug": "ozone-darhan",
@@ -2143,11 +2275,205 @@
    "ru": "Ташкент, ул. Ахмада Дониша, 4/80, рядом с рестораном «Shohsaroy»",
    "uz": "Toshkent, Ahmad Donish koʻchasi, 4/80, «Shohsaroy» restorani yonida"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 95 118 03 52",
   "bookingUrl": "https://nikasport.uz",
   "instagram": "https://www.instagram.com/club_nikasport",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "тренажёрный зал с тренером, 12 занятий",
+     "uz": "trener bilan trenajyor zali, 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "тренажёрный зал с тренером, 8 занятий",
+     "uz": "trener bilan trenajyor zali, 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "тренажёрный зал с тренером, 6 занятий",
+     "uz": "trener bilan trenajyor zali, 6 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "групповые, 12 занятий",
+     "uz": "guruh mashgʻulotlari, 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "групповые, 8 занятий",
+     "uz": "guruh mashgʻulotlari, 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "групповые, 6 занятий",
+     "uz": "guruh mashgʻulotlari, 6 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 920000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "UNIVERSAL: зал + группы, 12 занятий",
+     "uz": "UNIVERSAL: zal + guruhlar, 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 720000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "UNIVERSAL: зал + группы, 8 занятий",
+     "uz": "UNIVERSAL: zal + guruhlar, 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true
+   },
+   {
+    "kind": "pack",
+    "amount": 150000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "3 пробных занятия",
+     "uz": "3 ta sinov mashgʻuloti"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "клубная карта, безлимит",
+     "uz": "klub kartasi, cheksiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3200000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "75 занятий",
+     "uz": "75 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 5300000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "150 занятий",
+     "uz": "150 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "100 занятий",
+     "uz": "100 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 8400000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "300 занятий",
+     "uz": "300 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 10600000,
+    "source": "https://www.instagram.com/club_nikasport",
+    "checked": "2026-12-17",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   }
+  ],
   "source": {
    "url": "https://nikasport.uz",
    "checked": "2026-12-03"
@@ -2157,6 +2483,10 @@
    "lat": 41.368677,
    "lon": 69.293221,
    "exact": false
+  },
+  "priceNote": {
+   "ru": "Тренажёрный зал женский, с 16 лет. Днём (13:00–17:00) дешевле: зал — от 560 000 за 8 занятий. Детские групповые — от 330 000.",
+   "uz": "Trenajyor zali ayollar uchun, 16 yoshdan. Kunduzi (13:00–17:00) arzonroq: zal — 8 mashgʻulot 560 000 dan. Bolalar guruhlari — 330 000 dan."
   }
  },
  {
