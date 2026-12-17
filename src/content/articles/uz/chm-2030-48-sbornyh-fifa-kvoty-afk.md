@@ -34,4 +34,4 @@ Turnirni 64 jamoagacha kengaytirish gʻoyasini KONMEBOL taklif qilgan edi. UEFA 
 
 Manbalarda Oʻzbekiston haqida soʻz yoʻq, shuning uchun quyidagisi bizning hisob-kitobimiz. Bizningcha, sakkizta toʻgʻridan-toʻgʻri oʻrin Oʻzbekiston terma jamoasiga jahon chempionatiga chiqish uchun real imkon beradi, lekin AFKda raqobat qattiq, pley-off esa ehtiyot yoʻli sifatida kerak boʻladi.
 
-Osiyo saralash taqvimi manbalarda yoʻq.
+Osiyo saralash taqvimi manbalarda yoʻq. Terma jamoaning 2027-yilgi Osiyo kubogigacha holati haqida [bu yerda](/uz/zhurnal/kannavaro-sbornaya-uzbekistana-do-kubka-azii-2027-sluh/), ayollar jamoasining jahon chempionatiga chiqmagani haqida [bu yerda](/uz/zhurnal/zhenskaya-sbornaya-ne-vyshla-na-chm-2027/) yozganmiz.

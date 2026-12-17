@@ -29,6 +29,6 @@ Hozirgi dasturdagi yana 9 ta yoʻnalish va kiritilishga daʼvogar 9 ta yoʻnalis
 
 Yakuniy qarorni XOQning 147-sessiyasi 2027-yil aprelida qabul qiladi. MOQ eʼlonida 38 ta yoʻnalish nomlari keltirilmagan.
 
-## Bu nimani anglatadi
+## Aprelgacha federatsiyalar nima qiladi
 
-Oʻzbekiston federatsiyalari uchun yaqin oylar oʻz sport turlari hali baholanayotgan 18 ta yoʻnalish orasida emasligiga ishonch hosil qilish vaqti. Bizningcha, 2027-yil aprelgacha xulosa chiqarish erta: 38 ta yoʻnalish nomlari hali maʼlum emas.
+Oʻzbekiston federatsiyalari uchun (masalan, [Olimpiya terma jamoalari markazi](/uz/zhurnal/olimpiyskiy-centr-sbornyh-proekt/) va [ogʻir atletlarning 2028-yilgi saralashi](/uz/zhurnal/tyazheloatlety-doha-otbor-los-andzheles-2028/) allaqachon bor) yaqin oylar oʻz sport turlari hali baholanayotgan 18 ta yoʻnalish orasida emasligiga ishonch hosil qilish vaqti. Bizningcha, 2027-yil aprelgacha xulosa chiqarish erta: 38 ta yoʻnalish nomlari hali maʼlum emas.
