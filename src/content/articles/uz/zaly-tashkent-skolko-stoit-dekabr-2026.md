@@ -25,7 +25,7 @@ sources:
     url: https://nikasport.uz/Цены/
   - title: "Afisha.uz: Toshkent trenajyor zallari narxlari, 01.12.2025"
     url: https://www.afisha.uz/uz/sport/2025/12/01/gym
-draft: true
+draft: false
 ---
 
 Jadvalimizdagi eng arzon oy 250 000–350 000 soʻm (Top Gym, 2025-yil narxnomasi, bir martalik tashrif 35 000–50 000, yil 1,3–1,4 mln). Qolgan zallar ichida eng arzoni 440 000 soʻm (Power Fitness, ayollar uchun ertalabki tarif, 2025-yil narxnomasi). Eng qimmati 800 000 soʻm soʻraydi (12 tashrif uchun, Nero Fit, erkaklar tarifi, 2025-yil narxnomasi). Farq deyarli ikki baravar, lekin narxni faqat tuman belgilamaydi.

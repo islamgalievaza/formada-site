@@ -17,7 +17,7 @@ sources:
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5409722
   - title: "EFSA Journal 2010;8(3):1459, Dietary reference values for water"
     url: https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2010.1459
-draft: true
+draft: false
 ---
 
 Два литра в день: это цифра для женщины, три литра по весу выйдет у человека в 100 кг. Откуда берутся эти числа и какое из них ваше?

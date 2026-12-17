@@ -15,7 +15,7 @@ author: "Formada tahririyati"
 sources:
   - title: "Compendium of Physical Activities, yugurish (12030, 12050, 12080 kodlari)"
     url: https://pacompendium.com/running/
-draft: true
+draft: false
 ---
 
 Soatingiz yarim soatlik yugurish uchun 400 kkal koʻrsatdi, siz esa shoshilmay yugurdingiz. Raqamga ishonsa boʻladimi? Tadqiqotchilar foydalanadigan jadval boʻyicha tekshiramiz.

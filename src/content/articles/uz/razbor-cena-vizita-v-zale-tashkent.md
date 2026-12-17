@@ -25,7 +25,7 @@ sources:
     url: https://nikasport.uz/Цены/
   - title: "Afisha.uz: Toshkent trenajyor zallari narxlari, 01.12.2025"
     url: https://www.afisha.uz/uz/sport/2025/12/01/gym
-draft: true
+draft: false
 ---
 
 Yil boʻyi haftada uch marta zalga borasiz deb tasavvur qiling. Oyiga 12 dan hisoblasak, bu 144 tashrif. Endi yillik narxni 144 ga boʻlamiz.

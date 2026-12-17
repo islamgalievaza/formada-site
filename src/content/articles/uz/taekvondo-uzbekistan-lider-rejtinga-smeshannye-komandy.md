@@ -15,7 +15,7 @@ date: 2026-12-16
 sources:
   - title: "Oʻzbekiston Milliy olimpiya qoʻmitasi Instagramda (16.12)"
     url: https://www.instagram.com/p/DhAx0k-jM_9/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston taekvondo terma jamoasi yilni aralash jamoaviy hisobda jahon reytingining birinchi qatorida yakunlamoqda. Bu haqda Oʻzbekiston Milliy olimpiya qoʻmitasi Instagramda Jahon taekvondo federatsiyasi (World Taekwondo) dekabr yangilanishiga tayanib xabar berdi.

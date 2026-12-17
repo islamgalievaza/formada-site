@@ -15,7 +15,7 @@ author: "Редакция Formada"
 sources:
   - title: "Compendium of Physical Activities, бег (коды 12030, 12050, 12080)"
     url: https://pacompendium.com/running/
-draft: true
+draft: false
 ---
 
 Часы показывают 400 ккал за получасовую пробежку, а вы бежали не быстро. Верить ли цифре? Проверим по таблице, которой пользуются исследователи.

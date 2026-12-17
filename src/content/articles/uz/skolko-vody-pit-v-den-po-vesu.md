@@ -17,7 +17,7 @@ sources:
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5409722
   - title: "EFSA Journal 2010;8(3):1459, Dietary reference values for water"
     url: https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2010.1459
-draft: true
+draft: false
 ---
 
 Kuniga ikki litr deymiz, lekin 100 kg odamga vazn boʻyicha uch litr chiqadi. Bu raqamlar qayerdan va qaysi biri sizniki?
