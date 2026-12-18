@@ -3,7 +3,7 @@ lang: uz
 slug: sindarov-reklama-bez-soglasiya-shtraf
 title: "Avtosalon Sindarov suratini roziliksiz reklamada ishlatdi — ish sudga yuborildi"
 description: "Raqobatni rivojlantirish qoʻmitasi jahon chempioni Javohir Sindarov ishtirokidagi reklamani tekshirdi: avtosalon sahifasi javobgarlikka tortildi, reklama oʻchirildi."
-kicker: "Rozilik olinmagan reklama"
+kicker: "Roziliksiz reklama"
 summary:
   - "16-dekabr kuni ijtimoiy tarmoqlarda Sindarovning surati va ismi avtosalon reklamasida ishlatilayotgani maʼlum boʻldi"
   - "Raqobatni rivojlantirish va isteʼmolchilar huquqlarini himoya qilish qoʻmitasi tekshiruv oʻtkazib, qoidabuzarlikni tasdiqladi"

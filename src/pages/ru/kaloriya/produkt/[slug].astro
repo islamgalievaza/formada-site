@@ -21,6 +21,7 @@ const sizes = sizePortions(x);
 const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
 const rows = [
   ...[...x.portions].sort((a, b) => a.g - b.g).map((p) => ({ label: `${cap(p.ru)} (${p.g} г)`, g: p.g })),
+  ...(p1 && p1.ru.startsWith('1 шт') && p1.g >= 20 ? [2, 3, 5].map((k) => ({ label: `${k} шт. (${Math.round(p1.g * k)} г)`, g: p1.g * k })) : []),
   ...[50, 100, 150, 200, 300].map((g) => ({ label: `${g} г`, g })),
 ];
 const g100 = gramsFor(x, 100), g200 = gramsFor(x, 200);
@@ -35,6 +36,7 @@ const faq = [
   { q: `Сколько калорий в 100 г — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(x.kcal)} ккал. Белки — ${n(x.p)} г, жиры — ${n(x.f)} г, углеводы — ${n(x.c)} г.` },
   ...(p1 ? [{ q: `Сколько калорий в ${p1.ru.replace(/^1 /, 'одной ').replace(/^стакан/, 'стакане')}?`, a: `Около ${kcalPortion(x, p1.g)} ккал, если ${p1.ru} весит примерно ${p1.g} г.` }] : []),
   { q: `${x.name_ru} БЖУ — сколько белков, жиров и углеводов?`, a: `На 100 г: белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г, всего ${Math.round(x.kcal)} ккал.` },
+  ...(p1 && p1.ru.startsWith('1 шт') && p1.g >= 20 ? [{ q: `Сколько калорий в 2, 3 и 5 штуках — ${x.name_ru.toLowerCase()}?`, a: [2, 3, 5].map((k) => `${k} шт. (${Math.round(p1.g * k)} г) — ${kcalPortion(x, p1.g * k)} ккал`).join(', ') + `, считая одну штуку за ${p1.g} г.` }] : []),
   { q: `Сколько калорий в 50, 150 и 200 г — ${x.name_ru.toLowerCase()}?`, a: `50 г — ${Math.round(x.kcal * 0.5)} ккал, 150 г — ${Math.round(x.kcal * 1.5)} ккал, 200 г — ${Math.round(x.kcal * 2)} ккал.` },
   ...(sizes.length ? [{ q: `${x.name_ru} разного размера: сколько калорий в одной штуке?`, a: sizes.map((p) => `${cap(sizeName(p.ru))} (${p.g} г) — ${kcalPortion(x, p.g)} ккал`).join(', ') + '.' }] : []),
   ...(diet ? [{ q: `Сколько можно съесть на 100 ккал — ${x.name_ru.toLowerCase()}?`, a: `Около ${g100} г. На 200 ккал — около ${g200} г.` }] : []),
