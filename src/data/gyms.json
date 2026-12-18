@@ -12154,14 +12154,21 @@
   "instagram": "https://www.instagram.com/gofituz/",
   "prices": [
    {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://instagram.com/gofituz",
+    "checked": "2026-12-18",
+    "byClub": true
+   },
+   {
     "kind": "month",
     "amount": 850000,
     "source": "https://instagram.com/gofituz",
     "checked": "2026-12-18",
     "byClub": true,
     "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "стандартный VIP, единственный месячный тариф",
+     "uz": "standart VIP, yagona oylik tarif"
     }
    },
    {
@@ -12196,8 +12203,8 @@
    "sauna"
   ],
   "priceNote": {
-   "ru": "Файт-зона входит в абонемент. Разового посещения в прайсе клуба нет.",
-   "uz": "Fayt-zona abonementga kiradi. Klub narxnomasida bir martalik tashrif yoʻq."
+   "ru": "Файт-зона входит в абонемент. Утренний и дневной тарифы — только при абонементе от 6 месяцев.",
+   "uz": "Fayt-zona abonementga kiradi. Ertalabki va kunduzgi tariflar — faqat 6 oylik va undan uzoq abonementda."
   }
  },
  {
