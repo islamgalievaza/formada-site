@@ -30,7 +30,7 @@ photo:
   author: "Podrobno.uz"
   url: https://podrobno.uz/cat/sport/sbornaya-uzbekistana-stala-vtoroy-po-kolichestvu-reytingovykh-ochkov-na-olimpiyskom-turnire-v-dokhe/
   source: "Podrobno.uz"
-draft: true
+draft: false
 ---
 
 Dohadagi taxta ustida Amir Abdullayevning yulqishdagi* ikkinchi urinishi, tablo 190 kg. U shtangani ushlab qoldi va 110 kg dan ogʻir toifada oltinchi boʻldi. Ikki kurash yigʻindisi* 416 kg: yulqishda 190, tashlashda* 226. Bu IWF Qualifier I turnirida, 16-dekabrda tugagan musobaqada, oʻzbek jamoasining eng yaxshi natijasi.

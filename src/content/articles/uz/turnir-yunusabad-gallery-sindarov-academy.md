@@ -22,7 +22,7 @@ photo:
   author: "Afisha.uz"
   url: https://www.afisha.uz/ru/sport/2026/12/17/chess2012
   source: "Afisha.uz"
-draft: true
+draft: false
 ---
 
 Ikki kundan keyin, yakshanba 20-dekabr kuni Toshkentda shaxmat turniri boʻladi. Yunusabad Gallery (Yunusobod-4, 84) Sindarov Chess Academy bilan birga ochiq turnir oʻtkazadi, bu haqda [Afisha.uz](https://www.afisha.uz/ru/sport/2026/12/17/chess2012) xabar berdi.

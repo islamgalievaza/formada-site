@@ -22,7 +22,7 @@ photo:
   author: "Afisha.uz"
   url: https://www.afisha.uz/ru/sport/2026/12/17/chess2012
   source: "Afisha.uz"
-draft: true
+draft: false
 ---
 
 Через два дня, в воскресенье 20 декабря, в Ташкенте сыграют в шахматы по-соседски. Площадка Yunusabad Gallery (Юнусабад-4, 84) вместе с Sindarov Chess Academy проводит открытый турнир, об этом сообщает [Afisha.uz](https://www.afisha.uz/ru/sport/2026/12/17/chess2012).

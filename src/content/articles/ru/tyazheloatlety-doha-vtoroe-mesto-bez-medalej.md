@@ -30,7 +30,7 @@ photo:
   author: "Podrobno.uz"
   url: https://podrobno.uz/cat/sport/sbornaya-uzbekistana-stala-vtoroy-po-kolichestvu-reytingovykh-ochkov-na-olimpiyskom-turnire-v-dokhe/
   source: "Podrobno.uz"
-draft: true
+draft: false
 ---
 
 Амир Абдуллаев вышел на помост в Дохе, и на табло зажглось: вторая попытка в рывке*, 190 кг. Штангу он удержал и в итоге стал шестым в категории свыше 110 кг. Сумма двоеборья* 416 кг: 190 в рывке и 226 в толчке*. Этот результат стал лучшим у узбекской команды на турнире IWF Qualifier I, который закончился 16 декабря.
