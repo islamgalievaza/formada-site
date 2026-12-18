@@ -8,7 +8,7 @@ summary:
   - "Dohadagi WF Qualifier I saralash turniri 16-dekabrgacha davom etadi, Oʻzbekistondan 12 ogʻir atletikachi qatnashmoqda"
   - "7-dekabr kuni 53 kg gacha vazn toifasida Marjona Abdumutalova maydonga chiqdi"
   - "2028-yilgi Oʻyinlarda 120 oʻrin oʻynaladi (60 ayol va 60 erkak), Dohada esa deyarli 500 ishtirokchi bor"
-  - "Ikkinchi bosqich — WF Qualifier II — 2027-yil 15–27-mart kunlari Toshkentda boʻladi"
+  - "Ikkinchi bosqich — WF Qualifier II — 2027-yil 15–24-mart kunlari Toshkentda boʻladi"
 photo:
   src: /images/zhurnal/tyazheloatlety-doha-otbor-los-andzheles-2028.jpg
   caption: "Akbar Juraev Parij Olimpiadasida, 2024-yil. Arxiv surati"
@@ -31,7 +31,7 @@ Dohada 2028-yil Los-Anjeles Olimpiya oʻyinlariga ogʻir atletika boʻyicha biri
 
 UzA maʼlumotiga koʻra, birinchi bosqichda 100 dan ortiq mamlakatdan deyarli 500 ogʻir atletikachi reyting ochkolari uchun kurashmoqda — bu ochkolar olimpiya saralashiga qoʻshiladi. Dushanba, 7-dekabr kuni 53 kg gacha vazn toifasida Marjona Abdumutalova chiqish qildi. Natija agentlik xabarida koʻrsatilmagan.
 
-Ikkinchi bosqich — WF Qualifier II — 2027-yil 15-martdan 27-martgacha Toshkentda oʻtadi: dushanbadan shanbagacha, deyarli ikki hafta. Saralash bir necha bosqichdan iborat; ochkolar olimpiya oʻrinlariga aynan qanday aylanishini UzA yozmagan.
+Ikkinchi bosqich — WF Qualifier II — 2027-yil 15-martdan 24-martgacha Toshkentda oʻtadi: dushanbadan chorshanbagacha. Saralash bir necha bosqichdan iborat; ochkolar olimpiya oʻrinlariga aynan qanday aylanishini UzA yozmagan.
 
 ## Hisob: nechta oʻrin va nechta daʼvogar
 
