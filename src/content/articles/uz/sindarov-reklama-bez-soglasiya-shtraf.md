@@ -31,6 +31,8 @@ Qoʻmita maʼlumotiga koʻra, 16-dekabr kuni ijtimoiy tarmoqlarda Sindarovning s
 
 Qoʻmita eslatishicha, «Reklama toʻgʻrisida»gi qonunning 16-moddasi jismoniy shaxsning ismi yoki tasvirini uning roziligisiz reklamada ishlatishni taqiqlaydi. Sahifa egasi maʼmuriy javobgarlikka tortildi, reklama ijtimoiy tarmoqlardan oʻchirildi, ish sudga yuborildi.
 
-## Nega bu muhim
+## Jarima va sud: hozircha nomaʼlum
 
-Jahon chempioni uchun uning ismi endi ish kapitali: Jenevadagi gʻalabadan keyin (tojni topshirish haqida [alohida yozgandik](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/)) uning yuzi tanilgan boʻldi, lekin undan foydalanmoqchi boʻlganlarning hammasi shartnoma tuzishga tayyor emas. Fikrimizcha, idoraning tezkor munosabati boshqa avtosalonlar, doʻkonlar va blogerlar uchun ham foydali signal: chempion suratini shartnomasiz ishlatish reklama byudjetidan qimmatroqqa tushadi. Jazo miqdori xabarda koʻrsatilmagan, sudda ish qanday tugashi hozircha nomaʼlum — kuzatamiz.
+Jenevadagi gʻalabadan keyin (tojni topshirish haqida [alohida yozgandik](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/)) [jahon chempioni](/uz/zhurnal/sindarov-chempion-mira-2026/)ni hamma taniydi, uning ismi reklama uchun qimmatli boʻlib qoldi. Fikrimizcha, idoraning tezkor munosabati avtosalonlar, doʻkonlar va blogerlarga eslatma: odam bilan shartnoma eʼlondan oldin kerak, shikoyatdan keyin emas.
+
+Jazo miqdori xabarda koʻrsatilmagan, sudda ish qanday tugashi nomaʼlum. Kuzatamiz, qaror chiqqach yangilaymiz.
