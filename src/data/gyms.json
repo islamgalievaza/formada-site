@@ -13577,8 +13577,8 @@
   "slug": "barq-gym",
   "brand": "BARQ GYM",
   "name": {
-   "ru": "BARQ GYM",
-   "uz": "BARQ GYM"
+   "ru": "Barq Gym",
+   "uz": "Barq Gym"
   },
   "district": "sergeli",
   "types": [
@@ -13588,11 +13588,176 @@
    "ru": "Ташкент, массив Сергели-V, 50/1",
    "uz": "Toshkent, massiv Sergeli-V, 50/1"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 90 105 81 91",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/barq_gym/",
-  "prices": [],
+  "instagram": "https://instagram.com/barq_gym",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 260000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "до 16:00, мужчины",
+     "uz": "16:00 gacha, erkaklar"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 200000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "до 16:00, женщины",
+     "uz": "16:00 gacha, ayollar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 360000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "через день, мужчины",
+     "uz": "kun ora, erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "через день, женщины",
+     "uz": "kun ora, ayollar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 460000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "каждый день, мужчины",
+     "uz": "har kuni, erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 360000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "каждый день, женщины",
+     "uz": "har kuni, ayollar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 990000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 860000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1790000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1590000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2990000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2590000,
+    "source": "https://instagram.com/barq_gym",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/144-barq-gym",
    "checked": "2026-12-14"
@@ -13611,7 +13776,11 @@
    "ac",
    "hairdryer",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Отдельные цены для мужчин и женщин. Воскресенье — выходной.",
+   "uz": "Erkaklar va ayollar uchun alohida narxlar. Yakshanba — dam olish kuni."
+  }
  },
  {
   "slug": "bilol-fit",
