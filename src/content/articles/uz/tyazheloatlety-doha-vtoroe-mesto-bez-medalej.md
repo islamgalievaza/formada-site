@@ -33,9 +33,9 @@ photo:
 draft: false
 ---
 
-Dohadagi taxta ustida Amir Abdullayevning yulqishdagi* ikkinchi urinishi, tablo 190 kg. U shtangani ushlab qoldi va 110 kg dan ogʻir toifada oltinchi boʻldi. Ikki kurash yigʻindisi* 416 kg: yulqishda 190, tashlashda* 226. Bu IWF Qualifier I turnirida, 16-dekabrda tugagan musobaqada, oʻzbek jamoasining eng yaxshi natijasi.
+Amir Abdullayev Dohada pomostga chiqdi, yulqishdagi* ikkinchi urinishida tabloda 190 kg yonib turardi. U shtangani ushlab qoldi va 110 kg dan ogʻir toifada oltinchi boʻldi. Ikki kurash yigʻindisi* 416 kg: yulqishda 190, tashlashda* 226. Bu IWF Qualifier I turnirida, 16-dekabrda tugagan musobaqada, oʻzbek jamoasining eng yaxshi natijasi.
 
-Qiziq tomoni shuki, erkaklar terma jamoamiz reyting ochkosi* boʻyicha baribir ikkinchi. 18-dekabr kuni buni [Podrobno.uz](https://podrobno.uz/cat/sport/sbornaya-uzbekistana-stala-vtoroy-po-kolichestvu-reytingovykh-ochkov-na-olimpiyskom-turnire-v-dokhe/) va [UPL.UZ](https://upl.uz/sport/69152-news.html) yozdi: birinchi oʻrin KXDRda. [OWLstats](https://olympicliftingstats.com/competition/549/iwf-qualifier-i) medal jadvalida esa mukofot olgan 23 davlat orasida Oʻzbekiston yoʻq. Oltinlar KXDR (5), Xitoy (3) va yana bir necha davlat orasida boʻlindi.
+Qizigʻi shundaki, erkaklar terma jamoamiz reyting ochkosi* boʻyicha baribir ikkinchi. 18-dekabr kuni buni [Podrobno.uz](https://podrobno.uz/cat/sport/sbornaya-uzbekistana-stala-vtoroy-po-kolichestvu-reytingovykh-ochkov-na-olimpiyskom-turnire-v-dokhe/) va [UPL.UZ](https://upl.uz/sport/69152-news.html) yozdi: birinchi oʻrin KXDRda. [OWLstats](https://olympicliftingstats.com/competition/549/iwf-qualifier-i) medal jadvalida esa mukofot olgan 23 davlat orasida Oʻzbekiston yoʻq. Oltinlar KXDR (5), Xitoy (3) va yana bir necha davlat orasida boʻlindi.
 
 ## Kim qancha koʻtardi
 

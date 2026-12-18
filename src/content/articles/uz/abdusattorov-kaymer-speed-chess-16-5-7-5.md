@@ -35,11 +35,11 @@ Biz hisobladik: 24 ochkodan Abdusattorov 16,5 tasini oldi, bu taxminan 69%. Sind
 
 ## Keyingi raqib va vaqt
 
-Chorak finalda Abdusattorov Magnus Karlsen bilan oʻynaydi. Chess.com maʼlumotiga koʻra, Karlsen Sina Movahedni 14:7 hisobida yutgan. Chess.com xabariga koʻra, oʻyin juma, 18-dekabr kuni Markaziy Yevropa vaqti bilan 18:30 da, ya’ni Toshkent vaqti bilan 22:30 da boʻlishi belgilangan. Chorak final gʻoliblari fevral oyida Londondagi final uchun kurashni davom ettiradi.
+Chorak finalda Abdusattorov Magnus Karlsen bilan oʻynaydi. Chess.com maʼlumotiga koʻra, Karlsen Sina Movahedni 14:7 hisobida yutgan. Chess.com xabariga koʻra, oʻyin juma, 18-dekabr kuni Markaziy Yevropa vaqti bilan 18:30 da, yaʼni Toshkent vaqti bilan 22:30 da boʻlishi belgilangan. Chorak final gʻoliblari fevral oyida Londondagi final uchun kurashni davom ettiradi.
 
 ## Bizning xulosa
 
-Karlsenga qarshi zaxirani qaytadan isbotlash kerak. Norvegiyalik bu bosqichda ochkolar boʻyicha ikki barobar yutgan. Bizningcha, imkoniyatlar deyarli teng, oʻqda Karlsen biroz ustun. Bu bizning fikrimiz, manbalarning bashorati emas.
+Karlsenga qarshi bu ustunlikni yangidan isbotlashga toʻgʻri keladi. Norvegiyalik bu bosqichda ochkolar boʻyicha ikki barobar yutgan. Bizningcha, imkoniyatlar deyarli teng, oʻqda Karlsen biroz ustun. Bu bizning fikrimiz, manbalarning bashorati emas.
 
 <i>* BLITZ — har bir oʻyinchiga butun partiya uchun taxminan 3–5 daqiqa beriladigan partiya. OʻQ — butun partiyaga bir daqiqa va har yurishga bir soniya beriladigan partiya.</i>
 
