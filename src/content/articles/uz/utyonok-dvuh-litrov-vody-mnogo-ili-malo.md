@@ -42,7 +42,7 @@ Siydik toʻq sariq boʻlsa, suv kam. Och somon rangida boʻlsa, yetarli. Bu har 
 
 ## Oʻzim shubha qiladigan joy
 
-Issiq. Mashq. Isitmali shamollash. Bu kunlari suv tezroq ketadi va moʻtadil iqlim hamda moʻtadil faollik uchun EFSA meʼyori sizga tegishli emas. Hamma uchun aniq raqamni bilmayman va oʻylab topmayman. Mashqdan oldin va keyin tortiling. Yarim kilodan koʻp ketgan boʻlsa, keyingi mashqda har 10–15 daqiqada bir qultumdan iching.
+Issiq. Mashq. Isitmali shamollash. Bu kunlari suv tezroq ketadi va moʻtadil iqlim hamda moʻtadil faollik uchun EFSA meʼyori sizga tegishli emas. Hamma uchun aniq raqamni bilmayman va oʻylab topmayman. Bunday kunlari chanqoq va siydik rangiga qarang, mashq paytida ichish rejasini esa shifokor yoki murabbiy bilan kelishing.
 
 Kam ichishga chaqirmayman. Sogʻ boʻlsangiz, shoʻrva ichsangiz va choy desangiz, oʻzingizni litrlar bilan qiynamang, demoqchiman. Buyrak, yurak kasalligi borlarga va suyuqlik cheklangan odamlarga bu kolonkadagi raqamlar mos emas, shifokor tavsiyasiga amal qiling.
 
