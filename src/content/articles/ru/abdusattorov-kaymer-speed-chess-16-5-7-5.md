@@ -16,7 +16,7 @@ sources:
     url: https://tafs.uz/ru/2026/12/18/nodirbek-abdusattorov-pobedil-vinsenta-kaymera-i-vyshel-v-chetvertfinal-speed-chess-championship
   - title: "Chess.com: 2026 Speed Chess Championship Round of 16"
     url: https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer
-draft: true
+draft: false
 ---
 
 Счёт 16,5:7,5. Так, по данным Tafs.uz и Chess.com, Нодирбек Абдусатторов прошёл Винсента Каймера в 1/8 финала Speed Chess Championship XI, быстрого онлайн-турнира Chess.com.

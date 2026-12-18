@@ -16,7 +16,7 @@ sources:
     url: https://tafs.uz/ru/2026/12/18/nodirbek-abdusattorov-pobedil-vinsenta-kaymera-i-vyshel-v-chetvertfinal-speed-chess-championship
   - title: "Chess.com: 2026 Speed Chess Championship Round of 16"
     url: https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer
-draft: true
+draft: false
 ---
 
 Hisob 16,5:7,5. Tafs.uz va Chess.com maʼlumotlariga koʻra, Nodirbek Abdusattorov Chess.com saytining tezkor onlayn turniri, Speed Chess Championship XI 1/8 finalida Vinsent Kaymerni yengdi.

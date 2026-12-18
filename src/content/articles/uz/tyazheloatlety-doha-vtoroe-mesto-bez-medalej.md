@@ -4,7 +4,7 @@ slug: tyazheloatlety-doha-vtoroe-mesto-bez-medalej
 title: "Ogʻir atletika, Doha: Oʻzbekiston ochko boʻyicha 2-oʻrinda, medal yoʻq"
 seo_title: "Ogʻir atletika Doha 2026: Oʻzbekiston ochkoda 2-oʻrin, natijalar"
 description: "Dohadagi saralashda erkaklar terma jamoamiz reyting ochkosi boʻyicha KXDRdan keyin ikkinchi boʻldi, ammo medal yoʻq. Eng yaxshi natija: Amir Abdullayev, 6-oʻrin."
-kicker: "Doha: ochko bor, medal yoʻq"
+kicker: "Doha: ochko, medal yoʻq"
 summary:
   - "Dohadagi IWF Qualifier I saralashida Oʻzbekiston erkaklar jamoasi reyting ochkosi boʻyicha 2-oʻrinni egalladi, birinchi — KXDR"
   - "Turnirning medal jadvalida Oʻzbekiston yoʻq: 12 sportchidan eng yaxshisi Amir Abdullayev, 110 kg dan ogʻir toifada 6-oʻrin, yigʻindi 416 kg"
