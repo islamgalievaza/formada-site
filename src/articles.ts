@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import type { Lang } from './i18n';
 import popular from './data/popular.json';
+import { existsSync } from 'node:fs';
 
 export type Article = CollectionEntry<'articles'>;
 export const RUBRICS = ['news', 'sport', 'menu', 'engineer', 'story', 'compare', 'guide', 'opinion', 'razbor'] as const;
@@ -47,8 +48,10 @@ export const minLabel = (lang: Lang, n: number) => (lang === 'uz' ? `${n} daqiqa
 export const ogPath = (a: Article) => `/og/${a.data.lang}-${a.data.slug}.png`;
 export const tilePath = (a: Article) => `/og/tile-${a.data.lang}-${a.data.slug}.png`;
 /** Картинка для карточки: фото 800px, если есть, иначе плитка рубрики. */
-export const cardImage = (a: Article) => (a.data.photo ? a.data.photo.src.replace(/\.jpg$/, '-800.jpg') : tilePath(a));
-export const heroSrcset = (a: Article) => (a.data.photo ? `${a.data.photo.src.replace(/\.jpg$/, '-800.jpg')} 800w, ${a.data.photo.src} 1600w` : undefined);
+// копия -800 могла не появиться (статью добавили без photo.py) — тогда исходное фото, а не пустая рамка (18.12)
+const small = (src: string) => { const s = src.replace(/\.jpg$/, '-800.jpg'); return s !== src && existsSync(`public${s}`) ? s : src; };
+export const cardImage = (a: Article) => (a.data.photo ? small(a.data.photo.src) : tilePath(a));
+export const heroSrcset = (a: Article) => (a.data.photo && small(a.data.photo.src) !== a.data.photo.src ? `${small(a.data.photo.src)} 800w, ${a.data.photo.src} 1600w` : undefined);
 
 /** «Читают сейчас» на главной: 5 статей.
  *  1) самые читаемые по Яндекс Метрике — src/data/popular.json (пишет tools/popular.py; берём, если файлу ≤ 14 дней);

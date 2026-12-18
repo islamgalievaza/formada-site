@@ -4,6 +4,7 @@ set -e
 cd "$(dirname "$0")/.."
 ROOT=$(pwd)
 export PATH="$HOME/.local/bin:$PATH"
+python3 tools/thumbs.py || true  # недостающие копии фото -800 (иначе пустые карточки), 18.12
 npx astro build >/dev/null
 K=$(cat ~/.github_key)
 GHU() { if [ -d /home/user/formada-site/.git ]; then echo "https://github.com/islamgalievaza/$1.git"; else echo "https://x-access-token:$(cat ~/.github_key)@github.com/islamgalievaza/$1.git"; fi; }  # в облаке ключ подставляет прокси GitHub

@@ -18,6 +18,7 @@ import KcalDuel from '../../components/KcalDuel.astro';
 import People from '../../components/People.astro';
 import PhotoStory from '../../components/PhotoStory.astro';
 import Icon from '../../components/Icon.astro';
+import CalBanner from '../../components/CalBanner.astro';
 import dishPhotos from '../../data/dish-photos.json';
 const soon = upcoming().slice(0, 4);
 
@@ -97,6 +98,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
     <>
       <h1 class="sr-only">Formada — спортивная жизнь Узбекистана: афиша, результаты, калории и залы</h1>
       <SportHome lead={lead} pool={pool}><Reading slot="reading" lang={lang} items={reading} /></SportHome>
+      <CalBanner lang="ru" />
       {(news.length > 0 || more.length > 0) && (
         <section class="feed">
           <h2>Коротко</h2>
@@ -134,6 +136,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
       <nav class="kinds" aria-label={c.tools}>
         {uzKinds.map((k) => <a href={k.u} style={`--kc:${k.c}`}><span class="kinds-i"><Icon name={k.i} size={30} /></span><span>{k.t}</span></a>)}
       </nav>
+      <CalBanner lang="uz" />
       {uzMosaic.length >= 2 && (
         <section class="mosaic mosaic-long">
           <h2>{c.read}</h2>

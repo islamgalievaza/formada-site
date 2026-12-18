@@ -1,0 +1,40 @@
+---
+// Баннер «Календарь спорта 2027» на главной (ru и uz) → /ru/kalendar-2027/. Азамат 18.12.2026.
+import cal from '../data/calendar-2027.json';
+const { lang = 'ru' } = Astro.props;
+const ev = cal.events;
+const home = ev.filter((e) => e.home).length;
+const kinds = new Set(ev.map((e) => e.sport)).size;
+const next = [...ev].sort((a, b) => a.start.localeCompare(b.start))[0];
+const t = lang === 'ru'
+  ? { kick: 'Календарь', h: 'Весь спорт Узбекистана на год вперёд', p: 'Кубок Азии, чемпионаты мира, турниры в Ташкенте — даты, где смотреть и за кого болеть.', b: 'Открыть календарь', s: ['стартов', 'дома', 'видов'] }
+  : { kick: 'Taqvim', h: 'Oʻzbekiston sporti bir yil oldinga', p: 'Osiyo kubogi, jahon chempionatlari, Toshkentdagi turnirlar — sanalar va qayerda koʻrish.', b: 'Taqvimni ochish', s: ['start', 'uyda', 'sport turi'] };
+---
+<a class="calb" href="/ru/kalendar-2027/" data-next={next?.start}>
+  <span class="calb-year">2027</span>
+  <span class="calb-text">
+    <span class="calb-kick">{t.kick}</span>
+    <strong>{t.h}</strong>
+    <span class="calb-p">{t.p}</span>
+  </span>
+  <span class="calb-nums">
+    <span><b>{ev.length}</b>{t.s[0]}</span><span><b>{home}</b>{t.s[1]}</span><span><b>{kinds}</b>{t.s[2]}</span>
+  </span>
+  <span class="calb-btn">{t.b} →</span>
+</a>
+<style>
+  .calb{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;gap:28px;margin:var(--sp-4,32px) 0;padding:26px 30px;background:radial-gradient(120% 140% at 100% 0,#1f7a54 0,#0b2a1f 60%);color:#fff;text-decoration:none;width:100%;min-width:0;box-sizing:border-box}
+  .calb *{min-width:0}
+  .calb-year{font-family:var(--sport);font-style:italic;font-weight:900;font-size:clamp(54px,7vw,88px);line-height:.85;color:var(--lime);letter-spacing:-.02em}
+  .calb-text{display:flex;flex-direction:column;gap:6px}
+  .calb-kick{align-self:flex-start;background:var(--lime);color:#0b2a1f;font:700 12px/1 var(--sport);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;clip-path:var(--para)}
+  .calb strong{font-family:var(--head);font-style:normal;font-weight:700;letter-spacing:-.012em;font-size:clamp(20px,2.3vw,26px);line-height:1.15}
+  .calb-p{font-size:15px;line-height:1.4;color:rgba(255,255,255,.78)}
+  .calb-nums{display:flex;gap:18px}
+  .calb-nums span{display:flex;flex-direction:column;font:700 11px/1.2 var(--sport);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+  .calb-nums b{font-family:var(--sport);font-style:italic;font-weight:900;font-size:34px;line-height:1;color:#fff}
+  .calb-btn{background:var(--lime);color:#0b2a1f;font:700 14px/1 var(--sport);letter-spacing:.06em;text-transform:uppercase;padding:15px 18px;clip-path:var(--para);white-space:nowrap}
+  .calb:hover .calb-btn{filter:brightness(1.06)}
+  @media (max-width:900px){.calb{grid-template-columns:auto minmax(0,1fr);gap:16px 20px;padding:22px 20px}.calb-nums{grid-column:1/-1}.calb-btn{grid-column:1/-1;text-align:center}}
+  @media (max-width:480px){.calb{grid-template-columns:minmax(0,1fr)}.calb-year{font-size:56px}}
+</style>
