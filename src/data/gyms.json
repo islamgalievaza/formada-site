@@ -1944,7 +1944,64 @@
   "phone": "+998 99 867 01 04",
   "bookingUrl": null,
   "instagram": "https://instagram.com/fitmaxfc",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/fitmaxfc/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 400000,
+    "source": "https://www.instagram.com/fitmaxfc/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 12 посещений в месяц",
+     "uz": "erkaklar, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 470000,
+    "source": "https://www.instagram.com/fitmaxfc/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, безлимит",
+     "uz": "erkaklar, cheksiz"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 300000,
+    "source": "https://www.instagram.com/fitmaxfc/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, 12 посещений в месяц",
+     "uz": "ayollar, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 370000,
+    "source": "https://www.instagram.com/fitmaxfc/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, безлимит",
+     "uz": "ayollar, cheksiz"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 800000,
+    "source": "https://www.instagram.com/fitmaxfc/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 тренировок",
+     "uz": "12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://maps.yango.com/org/fitmax/199393180880/",
    "checked": "2026-12-03"
@@ -1954,6 +2011,10 @@
    "lat": 41.286619,
    "lon": 69.366213,
    "exact": false
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
   }
  },
  {
@@ -2528,42 +2589,102 @@
   "prices": [
    {
     "kind": "month",
+    "amount": 695000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
     "amount": 795000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
     "note": {
-     "ru": "мужчины, VIP 07:00–22:00",
-     "uz": "erkaklar, VIP 07:00–22:00"
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
     }
    },
    {
-    "kind": "month_day",
-    "amount": 655000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "kind": "month",
+    "amount": 495000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
     "note": {
-     "ru": "мужчины, 07:00–16:00",
-     "uz": "erkaklar, 07:00–16:00"
+     "ru": "женщины",
+     "uz": "ayollar"
     }
    },
    {
-    "kind": "women_month",
-    "amount": 555000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "kind": "month",
+    "amount": 595000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
     "note": {
-     "ru": "VIP 07:00–22:00",
-     "uz": "VIP 07:00–22:00"
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
     }
    },
    {
-    "kind": "women_month",
-    "amount": 460000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "kind": "3m",
+    "amount": 1670000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
     "note": {
-     "ru": "07:00–16:00",
-     "uz": "07:00–16:00"
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1190000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2710000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1930000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4590000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3270000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
     }
    }
   ],
@@ -2584,7 +2705,11 @@
    "parking",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "proform-yunusobod",
@@ -3129,49 +3254,49 @@
   "instagram": "https://instagram.com/powerfitness__club",
   "prices": [
    {
-    "kind": "month",
-    "amount": 750000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "month_day",
+    "amount": 680000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
     "note": {
-     "ru": "мужчины, VIP 07:00–22:00",
-     "uz": "erkaklar, VIP 07:00–22:00"
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 820000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
     }
    },
    {
     "kind": "month_day",
-    "amount": 620000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "amount": 490000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
     "note": {
-     "ru": "мужчины, 07:00–16:00",
-     "uz": "erkaklar, 07:00–16:00"
+     "ru": "женщины",
+     "uz": "ayollar"
     }
    },
    {
-    "kind": "single",
-    "amount": 160000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01"
-   },
-   {
-    "kind": "women_month",
-    "amount": 525000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
+    "kind": "month",
+    "amount": 580000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
     "note": {
-     "ru": "VIP 07:00–22:00",
-     "uz": "VIP 07:00–22:00"
-    }
-   },
-   {
-    "kind": "women_month",
-    "amount": 440000,
-    "source": "https://www.afisha.uz/uz/sport/2025/12/01/gym",
-    "checked": "2025-12-01",
-    "note": {
-     "ru": "07:00–16:00",
-     "uz": "07:00–16:00"
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
     }
    }
   ],
@@ -3191,7 +3316,11 @@
    "music",
    "parking",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "tower-gym",
@@ -3987,7 +4116,58 @@
   "phone": "+998 50 979 08 80",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/arya_fitness_sam",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 60000,
+    "source": "https://www.instagram.com/arya_fitness_sam/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "тренажёрный зал",
+     "uz": "trenajyor zali"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 350000,
+    "source": "https://www.instagram.com/arya_fitness_sam/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 посещений",
+     "uz": "8 tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/arya_fitness_sam/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 посещений",
+     "uz": "12 tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 700000,
+    "source": "https://www.instagram.com/arya_fitness_sam/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "26 посещений",
+     "uz": "26 tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 600000,
+    "source": "https://www.instagram.com/arya_fitness_sam/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "групповые, 12 занятий",
+     "uz": "guruh, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/arya/152301892041/",
    "checked": "2026-12-14"
@@ -3997,6 +4177,10 @@
    "lat": 39.647536,
    "lon": 66.926284,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около декабря 2026) — могли измениться, уточняйте у клуба. Женский клуб.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil dekabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Ayollar klubi."
   }
  },
  {
@@ -4067,7 +4251,98 @@
   "phone": "+998 90 270 98 70",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/alpha_sport_gym_samarkand",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, через день",
+     "uz": "erkaklar, kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, через день",
+     "uz": "ayollar, kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, каждый день",
+     "uz": "ayollar, har kuni"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, через день",
+     "uz": "erkaklar, kunora"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, через день",
+     "uz": "erkaklar, kunora"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, через день",
+     "uz": "erkaklar, kunora"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, через день",
+     "uz": "ayollar, kunora"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 600000,
+    "source": "https://www.instagram.com/alpha_sport_gym_samarkand/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 тренировок",
+     "uz": "12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/alfa_sport/66264875632/",
    "checked": "2026-12-14"
@@ -4085,7 +4360,11 @@
    "music",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около августа 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil avgust atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "parliament-bukhara",
@@ -4256,7 +4535,78 @@
   "phone": "+998 97 643 55 55",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/lifefitness_sharqclub/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/sharkclub/216182286417/",
    "checked": "2026-12-14"
@@ -4266,6 +4616,10 @@
    "lat": 39.763502,
    "lon": 64.453906,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
   }
  },
  {
@@ -4406,7 +4760,50 @@
   "phone": "+998 90 710 57 57",
   "bookingUrl": null,
   "instagram": "https://instagram.com/fitness_club_newlife_",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/fitness_club_newlife_/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "тренажёрный зал",
+     "uz": "trenajyor zali"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1250000,
+    "source": "https://www.instagram.com/fitness_club_newlife_/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "6m",
+    "amount": 2550000,
+    "source": "https://www.instagram.com/fitness_club_newlife_/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "other",
+    "amount": 400000,
+    "source": "https://www.instagram.com/fitness_club_newlife_/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "групповой фитнес, месяц",
+     "uz": "guruh fitnes, oylik"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 350000,
+    "source": "https://www.instagram.com/fitness_club_newlife_/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "зумба, месяц",
+     "uz": "zumba, oylik"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/new_life/122465349841/",
    "checked": "2026-12-14"
@@ -4416,6 +4813,10 @@
    "lat": 39.783856,
    "lon": 64.436986,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около марта 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil mart atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
   }
  },
  {
@@ -6061,7 +6462,78 @@
   "phone": "+998 97 643 55 55",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/lifefitness_sharqclub/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/lifefitness_sharqclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/bukhara/studios/2163-life-fitness",
    "checked": "2026-12-14"
@@ -6076,7 +6548,11 @@
    "ac",
    "music",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "sahid-zarafshon",
@@ -7335,7 +7811,46 @@
   "phone": "+998 99 828 38 39",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/alpomish_fitness/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/alpomish_fitness/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 тренировок",
+     "uz": "12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/alpomish_fitness/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 950000,
+    "source": "https://www.instagram.com/alpomish_fitness/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "6m",
+    "amount": 1700000,
+    "source": "https://www.instagram.com/alpomish_fitness/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/alpomish_fitness/",
+    "checked": "2026-12-18"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/namangan/studios/105-alpomish-fitness",
    "checked": "2026-12-14"
@@ -7350,7 +7865,11 @@
    "parking",
    "fitobar",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около июля 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil iyul atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "status-gym",
@@ -7415,7 +7934,94 @@
   "phone": "+998 50 202 00 20",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/infinitefitness_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "стандарт",
+     "uz": "standart"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 400000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "07:00–16:00",
+     "uz": "07:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "стандарт, через день",
+     "uz": "standart, kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 650000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "стандарт, каждый день",
+     "uz": "standart, har kuni"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "премиум, каждый день",
+     "uz": "premium, har kuni"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1850000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "стандарт, каждый день",
+     "uz": "standart, har kuni"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3400000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "стандарт, каждый день",
+     "uz": "standart, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 6500000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "стандарт, каждый день",
+     "uz": "standart, har kuni"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/infinitefitness_uz/",
+    "checked": "2026-12-18"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/namangan/studios/139-infinite-fitness",
    "checked": "2026-12-14"
@@ -7434,7 +8040,11 @@
    "ac",
    "hairdryer",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около декабря 2026) — могли измениться, уточняйте у клуба. Студентам скидка 10%.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil dekabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Talabalarga 10% chegirma."
+  }
  },
  {
   "slug": "gym-prime-fit",
@@ -8535,7 +9145,44 @@
   "phone": "+998 91 309 04 05",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/mono_studio.nav/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/mono_studio.nav/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 350000,
+    "source": "https://www.instagram.com/mono_studio.nav/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий, одно направление",
+     "uz": "12 mashgʻulot, bitta yoʻnalish"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 600000,
+    "source": "https://www.instagram.com/mono_studio.nav/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "24 занятия, два направления",
+     "uz": "24 mashgʻulot, ikki yoʻnalish"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/mono_studio.nav/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/navoi/studios/273-mono-studio",
    "checked": "2026-12-14"
@@ -8545,6 +9192,10 @@
    "lat": 40.10348,
    "lon": 65.3757,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около апреля 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil aprel atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
   }
  },
  {
@@ -10624,7 +11275,54 @@
   "phone": "+998 50 719 19 00",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/family_cf_club/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/family_cf_club/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/family_cf_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "3 раза в неделю, 60 мин",
+     "uz": "haftasiga 3 marta, 60 daq"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/family_cf_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "PRO, 90 мин",
+     "uz": "PRO, 90 daq"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/family_cf_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "open gym",
+     "uz": "open gym"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "source": "https://www.instagram.com/family_cf_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "детский, месяц",
+     "uz": "bolalar, oylik"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/6-familycf",
    "checked": "2026-12-14"
@@ -10639,7 +11337,11 @@
   "amenities": [
    "shower",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "champion-horses",
@@ -10954,7 +11656,94 @@
   "phone": "+998 77 481 06 06",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/fitcity_jurjoniy/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2200000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3800000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2800000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5700000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4300000,
+    "source": "https://www.instagram.com/fitcity_jurjoniy/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/18-fitcity-журжоний",
    "checked": "2026-12-14"
@@ -10971,7 +11760,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около августа 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil avgust atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "imperia-gym",
@@ -11319,11 +12112,122 @@
    "ru": "Ташкент, г. Ташкент, Юнусабадский район, махалля Адолат, 4-й квартал, дом 4",
    "uz": "Toshkent sh., Yunusobod tumani, \"Adolat\" mahallasi, 4-kvartal, 4-uy"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "ежедневно",
+     "uz": "har kuni"
+    },
+    "open": "06:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 50 103 00 44",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/unfitnessclub/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month_day",
+    "amount": 550000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 06:00–16:00",
+     "uz": "erkaklar, 06:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 350000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, 06:00–16:00",
+     "uz": "ayollar, 06:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 490000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1250000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3100000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5400000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/unfitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/31-un-fitness-club",
    "checked": "2026-12-14"
@@ -11340,7 +12244,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "ping-pong-dev",
@@ -11802,7 +12710,118 @@
   "phone": "+998 97 217 72 27",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/infit.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 15 посещений",
+     "uz": "erkaklar, 15 tashrif"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1400000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3600000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2750000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4200000,
+    "source": "https://www.instagram.com/infit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/59-infit",
    "checked": "2026-12-14"
@@ -11819,7 +12838,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "mens-fit-lady-fit",
@@ -12606,7 +13629,94 @@
   "phone": "+998 97 071 00 21",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/champs_gym_club/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 12 тренировок",
+     "uz": "erkaklar, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 400000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, 12 тренировок",
+     "uz": "ayollar, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3600000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/champs_gym_club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/93-champs-gym",
    "checked": "2026-12-14"
@@ -12623,7 +13733,11 @@
    "ac",
    "shower",
    "wifi"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около марта 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil mart atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "fitness-diyor",
@@ -12845,7 +13959,44 @@
   "phone": "+998 90 619 40 07",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/foryou.women.studio/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/foryou.women.studio/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://www.instagram.com/foryou.women.studio/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 занятий",
+     "uz": "8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/foryou.women.studio/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/foryou.women.studio/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/102-foryou",
    "checked": "2026-12-14"
@@ -12862,7 +14013,11 @@
    "ac",
    "music",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около февраля 2026) — могли измениться, уточняйте у клуба. Женская студия.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil fevral atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Ayollar studiyasi."
+  }
  },
  {
   "slug": "nigora-studio",
@@ -14863,7 +16018,38 @@
   "phone": "+998 95 099 99 99",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/sofpadel.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 400000,
+    "source": "https://www.instagram.com/sofpadel.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "аренда корта, 1 час",
+     "uz": "kort ijarasi, 1 soat"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://www.instagram.com/sofpadel.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "аренда от 2 часов, за час",
+     "uz": "2 soatdan ijara, soatiga"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 280000,
+    "source": "https://www.instagram.com/sofpadel.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "утро 06:00–12:00, 1 час",
+     "uz": "ertalab 06:00–12:00, 1 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/238-sof-padel",
    "checked": "2026-12-14"
@@ -14874,7 +16060,11 @@
    "lon": 69.285751,
    "exact": true
   },
-  "metro_near": true
+  "metro_near": true,
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около июля 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil iyul atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "ping-pong-community",
@@ -15318,7 +16508,28 @@
   "phone": "+998 91 234 38 34",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/padelgalleryclub/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://www.instagram.com/padelgalleryclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "корт за час, 08:00–18:00",
+     "uz": "kort soatiga, 08:00–18:00"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 350000,
+    "source": "https://www.instagram.com/padelgalleryclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "корт за час, 18:00–23:00",
+     "uz": "kort soatiga, 18:00–23:00"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/276-yunusobod-gallery-padel",
    "checked": "2026-12-14"
@@ -15328,6 +16539,10 @@
    "lat": 41.36999,
    "lon": 69.27847,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около июля 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil iyul atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
   }
  },
  {
@@ -17290,7 +18505,118 @@
   "phone": "+998 99 888 13 33",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/mftashkent/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month_day",
+    "amount": 750000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 12 занятий, 08:00–16:00",
+     "uz": "erkaklar, 12 mashgʻulot, 08:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 850000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 12 занятий",
+     "uz": "erkaklar, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 950000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 650000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, 12 занятий",
+     "uz": "ayollar, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2295000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1560000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 4080000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2925000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 7140000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5850000,
+    "source": "https://www.instagram.com/mftashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1526-my-fitness",
    "checked": "2026-12-14"
@@ -17305,7 +18631,11 @@
    "towels",
    "wifi",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около февраля 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil fevral atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "fitness-club-movegoldgym",
@@ -17721,7 +19051,38 @@
   "phone": "+998 98 301 50 55",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/crocus.fit/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/crocus.fit/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/crocus.fit/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "3m",
+    "amount": 1900000,
+    "source": "https://www.instagram.com/crocus.fit/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "6m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/crocus.fit/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/crocus.fit/",
+    "checked": "2026-12-18"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1610-crocus-fitness",
    "checked": "2026-12-14"
@@ -17740,7 +19101,11 @@
    "ac",
    "hairdryer",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около апреля 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil aprel atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "land-fitness",
@@ -17761,7 +19126,148 @@
   "phone": "+998 71 276 60 72",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/landfitnes.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, безлимит",
+     "uz": "erkaklar, cheksiz"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 650000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, безлимит",
+     "uz": "ayollar, cheksiz"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 650000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 00:00–15:00",
+     "uz": "erkaklar, 00:00–15:00"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 550000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, 00:00–15:00",
+     "uz": "ayollar, 00:00–15:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2800000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4200000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3700000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 700000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "Сергели",
+     "uz": "Sergeli"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 600000,
+    "source": "https://www.instagram.com/landfitnes.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "Чиланзар",
+     "uz": "Chilonzor"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1611-land-fitness",
    "checked": "2026-12-14"
@@ -17781,7 +19287,11 @@
    "hairdryer",
    "water",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около мая 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil may atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "power-fitness-na-sadika-azimova",
@@ -17806,7 +19316,64 @@
   "phone": "+998 71 207 99 99",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/powerfitness__club/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "month_day",
+    "amount": 1270000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1650000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 1150000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1650000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/powerfitness__club/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "групповые, 12 занятий",
+     "uz": "guruh, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1615-power-fitness-на-садыка-азимова",
    "checked": "2026-12-14"
@@ -17823,7 +19390,11 @@
    "parking",
    "music",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2026) — могли измениться, уточняйте у клуба. Цены филиала у Ц-1.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. C-1 filiali narxlari."
+  }
  },
  {
   "slug": "golden-valley",
@@ -18037,7 +19608,58 @@
   "phone": "+998 90 097 80 10",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/levistudio.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 650000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "балет 3+, 8 занятий",
+     "uz": "balet 3+, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "балет 4+, 8 занятий",
+     "uz": "balet 4+, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "балет 4+, 12 занятий",
+     "uz": "balet 4+, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 700000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "взрослые направления 16+, 8 занятий",
+     "uz": "kattalar 16+, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "взрослые направления 16+, 12 занятий",
+     "uz": "kattalar 16+, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1644-студия-балета-и-современного-танца-марии-левитской",
    "checked": "2026-12-14"
@@ -18055,7 +19677,11 @@
    "parking",
    "music",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2026) — могли измениться, уточняйте у клуба. Первое пробное занятие бесплатно.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Birinchi sinov darsi bepul."
+  }
  },
  {
   "slug": "trenajerniy-zal-tytan-gym",
@@ -18252,7 +19878,128 @@
   "phone": "+998 90 345 00 54",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/wellness_fitness_gym/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 600000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 12 посещений, 07:00–19:00",
+     "uz": "erkaklar, 12 tashrif, 07:00–19:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 400000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, 12 посещений, 07:00–19:00",
+     "uz": "ayollar, 12 tashrif, 07:00–19:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1900000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3360000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5760000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3600000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 400000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 350000,
+    "source": "https://www.instagram.com/wellness_fitness_gym/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1709-wellness-fitness",
    "checked": "2026-12-14"
@@ -18266,7 +20013,11 @@
   "amenities": [
    "music",
    "fitobar"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около августа 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil avgust atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "trenajerniy-zal-cutler",
@@ -18959,7 +20710,98 @@
   "phone": "+998 97 110 00 09",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/wpfitness.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 650000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, через день, 06:00–23:00",
+     "uz": "erkaklar, kunora, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 450000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, через день, 06:00–13:00",
+     "uz": "erkaklar, kunora, 06:00–13:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, через день",
+     "uz": "ayollar, kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, каждый день",
+     "uz": "ayollar, har kuni"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3150000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/wpfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины, каждый день",
+     "uz": "ayollar, har kuni"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1781-тренажерный-зал-will-power",
    "checked": "2026-12-14"
@@ -18975,7 +20817,11 @@
    "ac",
    "shower",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "challenge",
@@ -19003,7 +20849,58 @@
   "phone": "+998 90 707 07 62",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/challenge.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 1450000,
+    "source": "https://www.instagram.com/challenge.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "FULL 07:00–23:00",
+     "uz": "FULL 07:00–23:00"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/challenge.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "SLOT 07:00–12:00 или 12:00–17:00",
+     "uz": "SLOT 07:00–12:00 yoki 12:00–17:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/challenge.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "FULL, зимняя скидка",
+     "uz": "FULL, qishki chegirma"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 4800000,
+    "source": "https://www.instagram.com/challenge.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "FULL, зимняя скидка",
+     "uz": "FULL, qishki chegirma"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 6600000,
+    "source": "https://www.instagram.com/challenge.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "FULL, зимняя скидка (без скидки 9 600 000)",
+     "uz": "FULL, qishki chegirma (chegirmasiz 9 600 000)"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1782-challenge",
    "checked": "2026-12-14"
@@ -19018,7 +20915,11 @@
    "ac",
    "music",
    "hairdryer"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около декабря 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil dekabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "terra-fitness",
@@ -19122,7 +21023,34 @@
   "phone": "+998 97 411 33 30",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/sevora_centre_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 100000,
+    "source": "https://www.instagram.com/sevora_centre_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/sevora_centre_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 занятий, любое направление",
+     "uz": "8 mashgʻulot, istalgan yoʻnalish"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/sevora_centre_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1792-sevora-centre",
    "checked": "2026-12-14"
@@ -19138,7 +21066,11 @@
    "ac",
    "hairdryer",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "women-kids-fit",
@@ -19166,7 +21098,68 @@
   "phone": "+998 55 500 00 63",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/womenkids_premium/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 250000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "тренажёрный зал без тренера",
+     "uz": "murabbiysiz trenajyor zali"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "тренажёрный зал, 12 занятий",
+     "uz": "trenajyor zali, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 950000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "бассейн + зал, 8 занятий",
+     "uz": "basseyn + zal, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1050000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "бассейн + зал, 12 занятий",
+     "uz": "basseyn + zal, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "MIX: бассейн, зал, группы, 12 занятий в месяц",
+     "uz": "MIX: basseyn, zal, guruhlar, oyiga 12"
+    }
+   },
+   {
+    "kind": "trial",
+    "amount": 120000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "детские направления",
+     "uz": "bolalar yoʻnalishlari"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1794-women-kids-fit",
    "checked": "2026-12-14"
@@ -19183,7 +21176,11 @@
    "ac",
    "shower",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около мая 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil may atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "onalar-bolalar-markazi",
@@ -19211,7 +21208,68 @@
   "phone": "+998 55 500 00 63",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/womenkids_premium/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 250000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "тренажёрный зал без тренера",
+     "uz": "murabbiysiz trenajyor zali"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "тренажёрный зал, 12 занятий",
+     "uz": "trenajyor zali, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 950000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "бассейн + зал, 8 занятий",
+     "uz": "basseyn + zal, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1050000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "бассейн + зал, 12 занятий",
+     "uz": "basseyn + zal, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "MIX: бассейн, зал, группы, 12 занятий в месяц",
+     "uz": "MIX: basseyn, zal, guruhlar, oyiga 12"
+    }
+   },
+   {
+    "kind": "trial",
+    "amount": 120000,
+    "source": "https://www.instagram.com/womenkids_premium/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "детские направления",
+     "uz": "bolalar yoʻnalishlari"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1795-onalar-bolalar-markazi",
    "checked": "2026-12-14"
@@ -19227,7 +21285,11 @@
    "ac",
    "shower",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около мая 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil may atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "lacus-basseyn",
@@ -19511,7 +21573,58 @@
   "phone": "+998 90 321 04 66",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/greenfit.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/greenfit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "тренажёрный зал без тренера, 12 занятий",
+     "uz": "murabbiysiz zal, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 700000,
+    "source": "https://www.instagram.com/greenfit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "зал с тренером, 12 занятий",
+     "uz": "murabbiy bilan zal, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 450000,
+    "source": "https://www.instagram.com/greenfit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "микс-фитнес / йога / ЛФК, 12 занятий",
+     "uz": "miks-fitnes / yoga / LFK, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1350000,
+    "source": "https://www.instagram.com/greenfit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "зал без тренера, −10%",
+     "uz": "murabbiysiz zal, −10%"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/greenfit.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "зал без тренера, −20%",
+     "uz": "murabbiysiz zal, −20%"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1826-greenfit",
    "checked": "2026-12-14"
@@ -19524,7 +21637,11 @@
   },
   "amenities": [
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около июля 2026) — могли измениться, уточняйте у клуба. Женский клуб.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil iyul atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Ayollar klubi."
+  }
  },
  {
   "slug": "divine-fitness-spa",
@@ -19630,7 +21747,28 @@
   "phone": "+998 71 227 16 33",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/beruniy_suvhavzasi/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 600000,
+    "source": "https://www.instagram.com/beruniy_suvhavzasi/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "взрослые, 12 посещений в месяц",
+     "uz": "kattalar, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 450000,
+    "source": "https://www.instagram.com/beruniy_suvhavzasi/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "дети 7–17 лет, 12 посещений",
+     "uz": "7–17 yosh, 12 marta"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1845-беруний-сув-спорт-саройи",
    "checked": "2026-12-14"
@@ -19643,7 +21781,11 @@
   },
   "amenities": [
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около апреля 2026) — могли измениться, уточняйте у клуба. Разовых посещений нет.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil aprel atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Bir martalik kirish yoʻq."
+  }
  },
  {
   "slug": "lumen",
@@ -20118,7 +22260,46 @@
   "phone": "+998 95 199 08 00",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/reforma_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/reforma_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP, ежедневно, все направления",
+     "uz": "VIP, har kuni, barcha yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3600000,
+    "source": "https://www.instagram.com/reforma_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "6m",
+    "amount": 5970000,
+    "source": "https://www.instagram.com/reforma_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "year",
+    "amount": 9900000,
+    "source": "https://www.instagram.com/reforma_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 395000,
+    "source": "https://www.instagram.com/reforma_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "«Субботний», 4 занятия",
+     "uz": "«Shanbalik», 4 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1896-reforma",
    "checked": "2026-12-14"
@@ -20137,7 +22318,11 @@
    "hairdryer",
    "tea",
    "ac"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около ноября 2026) — могли измениться, уточняйте у клуба. Женский клуб, только групповые программы.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil noyabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Ayollar klubi, faqat guruh dasturlari."
+  }
  },
  {
   "slug": "alim-fitness-drujba",
@@ -20473,7 +22658,58 @@
   "phone": "+998 95 215 15 15",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/monaco.aquapark/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 200000,
+    "source": "https://www.instagram.com/monaco.aquapark/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "будни, от 12 лет",
+     "uz": "ish kunlari, 12 yoshdan"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 250000,
+    "source": "https://www.instagram.com/monaco.aquapark/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "сб–вс, от 12 лет",
+     "uz": "sha–yak, 12 yoshdan"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/monaco.aquapark/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "будни, дети 3–12 лет",
+     "uz": "ish kunlari, 3–12 yosh"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/monaco.aquapark/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "абонемент взрослый",
+     "uz": "kattalar abonementi"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 700000,
+    "source": "https://www.instagram.com/monaco.aquapark/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "абонемент детский",
+     "uz": "bolalar abonementi"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1929-monaco-pool",
    "checked": "2026-12-14"
@@ -20493,7 +22729,11 @@
    "kids_ok",
    "ac",
    "prayer_room"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2026) — могли измениться, уточняйте у клуба. Дети до 3 лет — бесплатно.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. 3 yoshgacha — bepul."
+  }
  },
  {
   "slug": "jacksoft-basseyn",
@@ -20740,7 +22980,58 @@
   "phone": "+998 90 063 66 36",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/blessed_to_be_shaped/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/blessed_to_be_shaped/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий, 1 месяц",
+     "uz": "12 mashgʻulot, 1 oy"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/blessed_to_be_shaped/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "18 занятий, до 2 месяцев",
+     "uz": "18 mashgʻulot, 2 oygacha"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/blessed_to_be_shaped/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "24 занятия, до 2 месяцев",
+     "uz": "24 mashgʻulot, 2 oygacha"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2300000,
+    "source": "https://www.instagram.com/blessed_to_be_shaped/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "36 занятий, до 3 месяцев",
+     "uz": "36 mashgʻulot, 3 oygacha"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://www.instagram.com/blessed_to_be_shaped/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "персональная тренировка",
+     "uz": "shaxsiy mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1956-blessed-fitnessstretching-studio",
    "checked": "2026-12-14"
@@ -20755,7 +23046,11 @@
    "prayer_room",
    "tea",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около декабря 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil dekabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "body-fit",
@@ -20859,7 +23154,64 @@
   "phone": "+998 90 807 57 96",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/balance.tashkent/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/balance.tashkent/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "trial",
+    "amount": 50000,
+    "source": "https://www.instagram.com/balance.tashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "взрослые; детям бесплатно",
+     "uz": "kattalar; bolalarga bepul"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/balance.tashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "2 раза в неделю",
+     "uz": "haftasiga 2 marta"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/balance.tashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "3 раза в неделю",
+     "uz": "haftasiga 3 marta"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/balance.tashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий с заморозкой",
+     "uz": "12 mashgʻulot, muzlatish bilan"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://www.instagram.com/balance.tashkent/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "индивидуальное занятие",
+     "uz": "individual mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1961-balance",
    "checked": "2026-12-14"
@@ -20873,7 +23225,11 @@
   "metro_near": true,
   "amenities": [
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "federatsiya-fextovaniya",
@@ -21088,7 +23444,58 @@
   "phone": "+998 90 133 80 10",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/levistudio.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 650000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "балет 3+, 8 занятий",
+     "uz": "balet 3+, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "балет 4+, 8 занятий",
+     "uz": "balet 4+, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "балет 4+, 12 занятий",
+     "uz": "balet 4+, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 700000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "взрослые направления 16+, 8 занятий",
+     "uz": "kattalar 16+, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/levistudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "взрослые направления 16+, 12 занятий",
+     "uz": "kattalar 16+, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1970-levistudiouz",
    "checked": "2026-12-14"
@@ -21104,7 +23511,11 @@
    "parking",
    "wifi",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2026) — могли измениться, уточняйте у клуба. Первое пробное занятие бесплатно.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Birinchi sinov darsi bepul."
+  }
  },
  {
   "slug": "rich-way",
@@ -21237,7 +23648,72 @@
   "phone": "+998 94 008 85 58",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/wellme_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 100000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "single",
+    "amount": 180000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 1050000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 занятий",
+     "uz": "8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий в месяц",
+     "uz": "oyiga 12"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 4900000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "year",
+    "amount": 7200000,
+    "source": "https://www.instagram.com/wellme_uz/",
+    "checked": "2026-12-18"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1976-wellme",
    "checked": "2026-12-14"
@@ -21253,7 +23729,11 @@
    "shower",
    "hairdryer",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около августа 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil avgust atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "fazish-fitness-woman",
@@ -21316,11 +23796,98 @@
    "ru": "Ташкент, массив Учувчилар Шахарчаси",
    "uz": "Toshkent, Uchuvchilar shaharchasi massivi"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "ежедневно",
+     "uz": "har kuni"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 97 735 05 30",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/alligatorsportzal/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 450000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 тренировок, 09:00–23:00",
+     "uz": "12 mashgʻulot, 09:00–23:00"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 350000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 тренировок",
+     "uz": "8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP, 12 тренировок",
+     "uz": "VIP, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/alligatorsportzal/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 тренировок с тренером",
+     "uz": "murabbiy bilan 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1983-alligator",
    "checked": "2026-12-14"
@@ -21341,7 +23908,11 @@
    "kids_ok",
    "ac",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около мая 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil may atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "ping-pong-doppi",
@@ -21437,11 +24008,102 @@
    "ru": "Ташкент, улица Тараса Шевченко, 8",
    "uz": "Toshkent, Taras Shevchenko koʻchasi, 8"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "пн–сб",
+     "uz": "du–sha"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 71 231 95 92",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/slimfit_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 45000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "до 17:00",
+     "uz": "17:00 gacha"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "после 17:00",
+     "uz": "17:00 dan keyin"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2200000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/slimfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1988-slim-fit",
    "checked": "2026-12-14"
@@ -21460,7 +24122,11 @@
    "ac",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около января 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil yanvar atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "broz-gym",
@@ -21696,7 +24362,58 @@
   "phone": "+998 94 990 83 33",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/fight__factory/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/fight__factory/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "групповая, взрослые",
+     "uz": "guruh, kattalar"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/fight__factory/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "групповые, 12 тренировок",
+     "uz": "guruh, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 600000,
+    "source": "https://www.instagram.com/fight__factory/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "детские, 12 тренировок",
+     "uz": "bolalar, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/fight__factory/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "самостоятельные, 12 тренировок",
+     "uz": "mustaqil, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/fight__factory/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "персональные, 12 тренировок",
+     "uz": "shaxsiy, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2001-fight-factory",
    "checked": "2026-12-14"
@@ -21712,7 +24429,11 @@
    "music",
    "fitobar",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около ноября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil noyabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "airfit",
@@ -21737,7 +24458,38 @@
   "phone": "+998 94 673 94 99",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/airfit_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 500000,
+    "source": "https://www.instagram.com/airfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "гимнастика, месяц",
+     "uz": "gimnastika, oylik"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 700000,
+    "source": "https://www.instagram.com/airfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "арабские танцы, месяц",
+     "uz": "arab raqsi, oylik"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 700000,
+    "source": "https://www.instagram.com/airfit_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "аэробика каждый день, месяц",
+     "uz": "aerobika har kuni, oylik"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2002-airfit",
    "checked": "2026-12-14"
@@ -21747,6 +24499,10 @@
    "lat": 41.327487,
    "lon": 69.195808,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2025) — могли измениться, уточняйте у клуба. Женский фитнес-зал.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Ayollar fitnes zali."
   }
  },
  {
@@ -21993,7 +24749,34 @@
   "phone": "+998 90 133 37 77",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/run_lab_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/run_lab_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://www.instagram.com/run_lab_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 занятий, месяц",
+     "uz": "8 mashgʻulot, oy"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/run_lab_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий, месяц",
+     "uz": "12 mashgʻulot, oy"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2033-runlab-дархан",
    "checked": "2026-12-14"
@@ -22008,7 +24791,11 @@
   "amenities": [
    "parking",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около июля 2026) — могли измениться, уточняйте у клуба. Стадион оплачивается отдельно.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil iyul atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Stadion alohida toʻlanadi."
+  }
  },
  {
   "slug": "residence-fitness-club",
@@ -22106,7 +24893,34 @@
   "phone": "+998 90 133 37 77",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/run_lab_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/run_lab_uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://www.instagram.com/run_lab_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 занятий, месяц",
+     "uz": "8 mashgʻulot, oy"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/run_lab_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий, месяц",
+     "uz": "12 mashgʻulot, oy"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2043-runlab-урда",
    "checked": "2026-12-14"
@@ -22121,7 +24935,11 @@
   "amenities": [
    "parking",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около июля 2026) — могли измениться, уточняйте у клуба. Стадион оплачивается отдельно.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil iyul atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Stadion alohida toʻlanadi."
+  }
  },
  {
   "slug": "savage-sports-club",
@@ -22182,7 +25000,28 @@
   "phone": "+998 97 157 70 27",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/regina.dance_school/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/regina.dance_school/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "детские группы, месяц (от)",
+     "uz": "bolalar guruhi, oylik (dan)"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 700000,
+    "source": "https://www.instagram.com/regina.dance_school/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "танцы / K-pop / гимнастика, месяц",
+     "uz": "raqs / K-pop / gimnastika, oylik"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2067-regidance",
    "checked": "2026-12-14"
@@ -22192,6 +25031,10 @@
    "lat": 41.288809,
    "lon": 69.272048,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
   }
  },
  {
@@ -22286,7 +25129,50 @@
   "phone": "+998 95 980 00 88",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/love_todancestudio/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 120000,
+    "source": "https://www.instagram.com/love_todancestudio/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "single",
+    "amount": 170000,
+    "source": "https://www.instagram.com/love_todancestudio/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://www.instagram.com/love_todancestudio/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 занятий",
+     "uz": "8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/love_todancestudio/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://www.instagram.com/love_todancestudio/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "персональное занятие, от",
+     "uz": "shaxsiy mashgʻulot, dan"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2080-love-to-dance-studio",
    "checked": "2026-12-14"
@@ -22305,7 +25191,11 @@
    "ac",
    "hairdryer",
    "tea"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около ноября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil noyabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "shayxontohur-tumani-sport-maktabi",
@@ -22544,7 +25434,58 @@
   "phone": "+998 99 768 21 12",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/dancegroup_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/dancegroup_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "фитнес",
+     "uz": "fitnes"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 650000,
+    "source": "https://www.instagram.com/dancegroup_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "фитнес / ЛФК, 8 занятий",
+     "uz": "fitnes / LFK, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/dancegroup_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "фитнес / ЛФК, 12 занятий",
+     "uz": "fitnes / LFK, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/dancegroup_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "арабские танцы, 12 занятий",
+     "uz": "arab raqsi, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 400000,
+    "source": "https://www.instagram.com/dancegroup_uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "детские танцы, 8 занятий",
+     "uz": "bolalar raqsi, 8 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2102-dancegroup-gulnaz",
    "checked": "2026-12-14"
@@ -22554,6 +25495,10 @@
    "lat": 41.271824,
    "lon": 69.307533,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около июля 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil iyul atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
   }
  },
  {
@@ -22643,7 +25588,64 @@
   "phone": "+998 95 575 02 01",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/energyfitness.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 60000,
+    "source": "https://www.instagram.com/energyfitness.uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/energyfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 посещений, месяц",
+     "uz": "12 tashrif, oy"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/energyfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/energyfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "36 посещений",
+     "uz": "36 tashrif"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/energyfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "72 посещения",
+     "uz": "72 tashrif"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 500000,
+    "source": "https://www.instagram.com/energyfitness.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 посещений",
+     "uz": "12 tashrif"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2107-energy-fitness",
    "checked": "2026-12-14"
@@ -22660,7 +25662,11 @@
    "ac",
    "shower",
    "wifi"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около сентября 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil sentabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "cozy-nest-grinvich",
@@ -22685,7 +25691,48 @@
   "phone": "+998 90 000 21 46",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/cozynest_fit/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/cozynest_fit/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "фитнес / йога / стретчинг / пилатес, 8 занятий",
+     "uz": "fitnes / yoga / stretching / pilates, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/cozynest_fit/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "фитнес / йога / стретчинг / пилатес, 12 занятий",
+     "uz": "fitnes / yoga / stretching / pilates, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 650000,
+    "source": "https://www.instagram.com/cozynest_fit/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "танцы, 8 занятий",
+     "uz": "raqs, 8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/cozynest_fit/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "танцы, 12 занятий",
+     "uz": "raqs, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2115-cozy-nest-гринвич",
    "checked": "2026-12-14"
@@ -22705,7 +25752,11 @@
    "hairdryer",
    "water",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около мая 2026) — могли измениться, уточняйте у клуба. Фитнес-студия с тренером, стоимость тренера включена.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil may atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Murabbiyli fitnes-studiya, murabbiy narxi kiritilgan."
+  }
  },
  {
   "slug": "the-elements-hotel-tashkent",
@@ -22861,7 +25912,108 @@
   "phone": "+998 95 110 00 09",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/troya.sport.complex/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, до 16:00",
+     "uz": "erkaklar, 16:00 gacha"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 16:00–22:00",
+     "uz": "erkaklar, 16:00–22:00"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 25000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 250000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 посещений, 08:00–16:00",
+     "uz": "12 tashrif, 08:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, 12 посещений, 08:00–22:00",
+     "uz": "erkaklar, 12 tashrif, 08:00–22:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "Silver: бассейн или зал",
+     "uz": "Silver: basseyn yoki zal"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "Elite: тренер, сауна, бассейн",
+     "uz": "Elite: murabbiy, sauna, basseyn"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, Standart Active",
+     "uz": "erkaklar, Standart Active"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3200000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "мужчины, Standart Active",
+     "uz": "erkaklar, Standart Active"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 50000,
+    "source": "https://www.instagram.com/troya.sport.complex/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "бассейн, 1 час",
+     "uz": "basseyn, 1 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2190-troya",
    "checked": "2026-12-14"
@@ -22871,6 +26023,10 @@
    "lat": 41.460831,
    "lon": 69.554902,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около февраля 2026) — могли измениться, уточняйте у клуба. Мужской зал 08:00–23:00, женский 08:00–21:00.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil fevral atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Erkaklar zali 08:00–23:00, ayollar 08:00–21:00."
   }
  },
  {
@@ -24597,7 +27753,36 @@
   "phone": "+998 93 533 33 15",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/everest_fitnessclub/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/everest_fitnessclub/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/everest_fitnessclub/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/everest_fitnessclub/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 400000,
+    "source": "https://www.instagram.com/everest_fitnessclub/",
+    "checked": "2026-12-18"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2375-everest-fitness-club",
    "checked": "2026-12-14"
@@ -24612,7 +27797,11 @@
    "parking",
    "fitobar",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около апреля 2025) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2025-yil aprel atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "monster-gym",
@@ -25053,7 +28242,70 @@
   "phone": "+998 90 823 99 21",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/bodybalance.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 75000,
+    "source": "https://www.instagram.com/bodybalance.uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/bodybalance.uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://www.instagram.com/bodybalance.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 посещений",
+     "uz": "8 tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/bodybalance.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 посещений",
+     "uz": "12 tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/bodybalance.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "Mix 12, все направления",
+     "uz": "Mix 12, barcha yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/bodybalance.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "Mix 30",
+     "uz": "Mix 30"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 400000,
+    "source": "https://www.instagram.com/bodybalance.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "персональная тренировка",
+     "uz": "shaxsiy mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2401-body-balance",
    "checked": "2026-12-14"
@@ -25075,7 +28327,11 @@
    "ac",
    "parking",
    "wifi"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около декабря 2026) — могли измениться, уточняйте у клуба. Женская студия.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil dekabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Ayollar studiyasi."
+  }
  },
  {
   "slug": "woman-fitness",
@@ -25437,7 +28693,60 @@
   "phone": "+998 94 977 33 34",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/ladyfitstudio.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 50000,
+    "source": "https://www.instagram.com/ladyfitstudio.uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/ladyfitstudio.uz/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/ladyfitstudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "8 занятий, месяц",
+     "uz": "8 mashgʻulot, oy"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 600000,
+    "source": "https://www.instagram.com/ladyfitstudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий, месяц",
+     "uz": "12 mashgʻulot, oy"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/ladyfitstudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "36 занятий",
+     "uz": "36 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/ladyfitstudio.uz/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "72 занятия",
+     "uz": "72 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2444-lady-fit-studio",
    "checked": "2026-12-14"
@@ -25454,7 +28763,11 @@
    "ac",
    "hairdryer",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около ноября 2026) — могли измениться, уточняйте у клуба. Женская фитнес-студия.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil noyabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Ayollar fitnes-studiyasi."
+  }
  },
  {
   "slug": "yoga-v-eko-parke-s-lazizoy",
@@ -26090,7 +29403,48 @@
   "phone": "+998 95 888 33 99",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/avant_swimming/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 600000,
+    "source": "https://www.instagram.com/avant_swimming/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "бассейн, 9 посещений",
+     "uz": "basseyn, 9 tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/avant_swimming/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "бассейн, 12 посещений",
+     "uz": "basseyn, 12 tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 700000,
+    "source": "https://www.instagram.com/avant_swimming/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "зал, 12 посещений",
+     "uz": "zal, 12 tashrif"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/avant_swimming/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "зал + бассейн, 12 посещений",
+     "uz": "zal + basseyn, 12 tashrif"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2494-avant-wellness-hotel",
    "checked": "2026-12-14"
@@ -26109,7 +29463,11 @@
    "ac",
    "hairdryer",
    "sauna"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "pahtakor-fight-club",
