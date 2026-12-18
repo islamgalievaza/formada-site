@@ -11867,22 +11867,73 @@
   "slug": "xonsaroy-fitness",
   "brand": "XONSAROY FITNESS",
   "name": {
-   "ru": "XONSAROY FITNESS",
-   "uz": "XONSAROY FITNESS"
+   "ru": "Xonsaroy Fitness",
+   "uz": "Xonsaroy Fitness"
   },
   "district": "yunusobod",
   "types": [
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, 13-й квартал, 72",
-   "uz": "Toshkent, 13-chi kvartal, 72"
+   "ru": "Ташкент, Юнусабад, 13-й квартал, 72 (Mega Tower)",
+   "uz": "Toshkent, Yunusobod, 13-kvartal, 72 (Mega Tower)"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 91 400 24 15",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/xonsaroy.fitness/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://instagram.com/xonsaroy.fitness",
+    "checked": "2026-12-18",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 1500000,
+    "source": "https://instagram.com/xonsaroy.fitness",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, без ограничения по времени",
+     "uz": "VIP, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 4000000,
+    "source": "https://instagram.com/xonsaroy.fitness",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, без ограничения по времени",
+     "uz": "VIP, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 10000000,
+    "source": "https://instagram.com/xonsaroy.fitness",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, без ограничения по времени",
+     "uz": "VIP, vaqt cheklovisiz"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/62-xonsaroy-fitness",
    "checked": "2026-12-14"
@@ -11894,12 +11945,18 @@
    "exact": true
   },
   "amenities": [
-   "hairdryer",
-   "shower",
    "ac",
+   "hairdryer",
    "music",
-   "parking"
-  ]
+   "parking",
+   "sauna",
+   "shower",
+   "towels"
+  ],
+  "priceNote": {
+   "ru": "Сауна и полотенца включены в абонемент. Воскресенье — выходной.",
+   "uz": "Sauna va sochiqlar abonementga kiritilgan. Yakshanba — dam olish kuni."
+  }
  },
  {
   "slug": "gt-club",
