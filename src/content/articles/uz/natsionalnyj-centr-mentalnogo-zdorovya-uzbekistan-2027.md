@@ -15,7 +15,7 @@ author: "Formada tahririyati"
 sources:
   - title: "Daryo: В Узбекистане создадут Национальный медицинский центр ментального здоровья (17.12.2026)"
     url: https://daryo.uz/ru/2026/12/17/v-uzbekistane-sozdadut-natsionalniy-meditsinskiy-tsentr-mentalnogo-zdorovya/
-draft: true
+draft: false
 ---
 
 Oʻzbekistonda hozir 235 ming nafar ruhiy buzilishli va 61,5 ming nafar narkologik hisobdagi odam shifokorlar nazoratida. Shu raqamlar fonida prezident butun xizmatni qayta qurish haqida qaror imzoladi. Tafsilotlarni Daryo yetkazdi.

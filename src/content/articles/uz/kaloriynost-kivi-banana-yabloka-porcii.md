@@ -19,7 +19,7 @@ sources:
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients
   - title: "USDA FoodData Central: Apples, raw, with skin (171688)"
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171688/nutrients
-draft: true
+draft: false
 ---
 
 Bozorda mevani kilogrammlab olamiz, kaloriyani esa donaga hisoblaymiz. Ertalab bitta banan, tushdan keyin ikkita kivi, zaldan chiqayotib bitta olma. Hammasi necha kaloriya? Biz sahifalarimiz asosidagi Amerika USDA bazasi maʼlumotini donaga aylantirib chiqdik.

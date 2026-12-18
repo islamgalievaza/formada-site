@@ -17,7 +17,7 @@ sources:
     url: https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2010.1459
   - title: "EFSA (2010), suv meʼyori; 2,0 va 2,5 l raqamlari Nutrients sharhi orqali"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5409722
-draft: true
+draft: false
 ---
 
 Men oʻrdakchaman, suvni sizdan koʻp koʻrganman. Shuning uchun bahslashaman. Bolaligingizdan «kuniga ikki litr ich, aks holda yomon» deyishadi. Juma kuni, dam olish kunlari boshlanmasidan, shu raqamni tekshiramiz.

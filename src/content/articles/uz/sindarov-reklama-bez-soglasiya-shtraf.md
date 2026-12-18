@@ -22,7 +22,7 @@ photo:
   author: "Raqobatni rivojlantirish va isteʼmolchilar huquqlarini himoya qilish qoʻmitasi"
   url: https://upl.uz/obshestvo/69153-news.html
   source: "UPL.UZ"
-draft: true
+draft: false
 ---
 
 Jahon shaxmat chempioni Javohir Sindarovning ismi va suratini roziligisiz reklamada ishlatib boʻlmaydi — buni endi tekshiruv ham tasdiqladi. Bu haqda UPL.UZ Raqobatni rivojlantirish va isteʼmolchilar huquqlarini himoya qilish qoʻmitasi matbuot xizmatiga tayanib xabar berdi.

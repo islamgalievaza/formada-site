@@ -17,7 +17,7 @@ sources:
     url: https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2010.1459
   - title: "EFSA, научное заключение о норме воды (2010), цифры 2,0 и 2,5 л по обзору в Nutrients"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5409722
-draft: true
+draft: false
 ---
 
 Я утёнок, и воды я видел побольше вашего. Поэтому спорю. Вам с детства говорят «выпей два литра в день, иначе плохо». В пятницу, пока дело не дошло до выходных, проверим эту цифру.

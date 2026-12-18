@@ -19,7 +19,7 @@ sources:
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients
   - title: "USDA FoodData Central: Apples, raw, with skin (171688)"
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171688/nutrients
-draft: true
+draft: false
 ---
 
 На базаре фрукты берут на килограммы, а в голове калории считают на штуки. Один банан с утра, пара киви после обеда, яблоко по дороге из зала: сколько это в сумме? Мы взяли данные американской базы USDA, которая лежит в основе наших страниц продуктов, и пересчитали их в штуки.
