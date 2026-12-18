@@ -17446,8 +17446,8 @@
   "slug": "sten-bridge",
   "brand": "STEN BRIDGE",
   "name": {
-   "ru": "STEN BRIDGE",
-   "uz": "STEN BRIDGE"
+   "ru": "Sten Bridge",
+   "uz": "Sten Bridge"
   },
   "district": "shayxontohur",
   "types": [
@@ -17461,11 +17461,58 @@
    "ru": "Ташкент, улица Абдуллы Кадыри, 1А",
    "uz": "Toshkent, Abdulla Qodiriy koʻchasi, 1A"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 90 356 65 85",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/stenbridge_tashkent/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/stories/highlights/18176570047197383/",
+    "checked": "2026-12-18"
+   },
+   {
+    "kind": "pack",
+    "amount": 250000,
+    "source": "https://www.instagram.com/stories/highlights/18176570047197383/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий, днём 10:00–17:00",
+     "uz": "12 mashgʻulot, kunduzi 10:00–17:00"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 350000,
+    "source": "https://www.instagram.com/stories/highlights/18176570047197383/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "12 занятий, вечером 17:00–22:00",
+     "uz": "12 mashgʻulot, kechqurun 17:00–22:00"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 450000,
+    "source": "https://www.instagram.com/stories/highlights/18176570047197383/",
+    "checked": "2026-12-18",
+    "note": {
+     "ru": "каждый день в течение месяца, 10:00–17:00, 1 л воды на тренировку",
+     "uz": "oy davomida har kuni, 10:00–17:00, har mashgʻulotga 1 l suv"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1602-sten-bridge",
    "checked": "2026-12-14"
@@ -17480,7 +17527,11 @@
    "shower",
    "parking",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (хайлайт «Прайс», опубликован около 2023 года) — могли измениться, уточняйте по телефону.",
+   "uz": "Narxlar klubning Instagramdagi narxnomasidan (2023-yil atrofida eʼlon qilingan) — oʻzgargan boʻlishi mumkin, telefon orqali aniqlang."
+  }
  },
  {
   "slug": "crocus-fitness",
