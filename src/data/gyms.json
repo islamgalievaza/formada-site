@@ -12115,8 +12115,8 @@
   "slug": "gofit",
   "brand": "GOFIT",
   "name": {
-   "ru": "GOFIT",
-   "uz": "GOFIT"
+   "ru": "GoFit",
+   "uz": "GoFit"
   },
   "district": "olmazor",
   "types": [
@@ -12126,14 +12126,56 @@
    "stretching"
   ],
   "address": {
-   "ru": "Ташкент, Малая кольцевая дорога",
-   "uz": "Toshkent, Kichik halqa yoʻli"
+   "ru": "Ташкент, Северный Алмазар, Park City TJM (рядом с Asia Alliance Bank)",
+   "uz": "Toshkent, Shimoliy Olmazor, Park City TJM (Asia Alliance Bank yonida)"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 50 744 66 77",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/gofituz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 850000,
+    "source": "https://instagram.com/gofituz",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 700000,
+    "source": "https://instagram.com/gofituz",
+    "checked": "2026-12-18",
+    "byClub": true,
+    "note": {
+     "ru": "бокс для взрослых, 10 занятий",
+     "uz": "kattalar uchun boks, 10 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/71-gofit",
    "checked": "2026-12-14"
@@ -12152,7 +12194,11 @@
    "ac",
    "hairdryer",
    "sauna"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Файт-зона входит в абонемент. Разового посещения в прайсе клуба нет.",
+   "uz": "Fayt-zona abonementga kiradi. Klub narxnomasida bir martalik tashrif yoʻq."
+  }
  },
  {
   "slug": "fitness-planet",
@@ -13111,7 +13157,26 @@
    "ru": "Ташкент, квартал Сергели-7, на территории бассейна Атлантис",
    "uz": "Toshkent, Sergeli-7 kvartali, Atlantis basseyni hududida"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 77 152 11 22",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/atlantisfit_uz/",
