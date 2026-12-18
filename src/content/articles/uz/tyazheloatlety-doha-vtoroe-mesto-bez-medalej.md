@@ -41,7 +41,7 @@ Qiziq tomoni shuki, erkaklar terma jamoamiz reyting ochkosi* boʻyicha baribir i
 
 Abdullayev — oltinchi. Diyorbek Ruzmetov 75 kg gacha toifada yettinchi (337 kg). Xasanboy Bardiyev oʻninchi (85 kg gacha, 354 kg). Yana toʻrt kishi 11- va 12-oʻrinlarda tugatdi: Xusinboy Matrasulov (75 kg), Hikmatillo Haydarov (85 kg), Bekzod Gʻofirjonov (95 kg), Omadillo Olimov (110 kg dan ogʻir). Jami yetti erkak, va hech biri oʻz toifasida dastlabki beshlikka kirmadi.
 
-Beshta ayol 15-oʻrindan 24-oʻringacha boʻlgan oʻrinlarni oldi: Marjona Abdumutalova 16-chi (53 kg gacha, 185 kg), Ziyoda Xudoyqulova 16-chi (61 kg gacha, 212 kg), Shahnoza Haydarova 15-chi (69 kg gacha, 218 kg), Dilnura Holdorova 24-chi (77 kg gacha, 221 kg). Dilnoza Fayzullayeva (69 kg gacha) natijasiz qoldi: yulqishda uch urinishi ham muvaffaqiyatsiz.
+Beshta ayoldan toʻrttasi 15-oʻrindan 24-oʻringacha boʻlgan oʻrinlarni oldi: Marjona Abdumutalova 16-chi (53 kg gacha, 185 kg), Ziyoda Xudoyqulova 16-chi (61 kg gacha, 212 kg), Shahnoza Haydarova 15-chi (69 kg gacha, 218 kg), Dilnura Holdorova 24-chi (77 kg gacha, 221 kg). Dilnoza Fayzullayeva (69 kg gacha) natijasiz qoldi: yulqishda uch urinishi ham muvaffaqiyatsiz.
 
 Oʻn ikki nafardan oʻnlikka uch kishi kirdi, hammasi erkak. Bu oʻrinlar protokolda reyting ochkosiga aynan qanday aylanishini ochiq manbalardan tiklay olmadik. Shuning uchun «ikkinchi oʻrin» quyida ikki nashrning xabari sifatida yozilgan, bizning hisobimiz emas.
 

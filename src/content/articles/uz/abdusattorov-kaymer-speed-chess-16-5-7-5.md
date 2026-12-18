@@ -31,11 +31,11 @@ Oʻyin uch blokka boʻlinadi: blitz* 5+1, blitz 3+1 va oʻq* 1+1. Tafs.uz maʼlu
 | Blitz 3+1 | 6,5:2,5 |
 | Oʻq 1+1 | 5:3 |
 
-Biz hisobladik: 24 ochkodan Abdusattorov 16,5 tasini oldi, bu taxminan 69%. Sindarov kecha Karuanani 13,5:8,5 hisobida yutdi, bu taxminan 61%. [Batafsil](/uz/zhurnal/sindarov-karuana-speed-chess-13-5-8-5/) yozgan edik.
+Biz hisobladik: 24 ochkodan Abdusattorov 16,5 tasini oldi, bu taxminan 69%. Sindarov shu davrada Karuanani 13,5:8,5 hisobida yutdi, bu taxminan 61%. [Batafsil](/uz/zhurnal/sindarov-karuana-speed-chess-13-5-8-5/) yozgan edik.
 
 ## Keyingi raqib va vaqt
 
-Chorak finalda Abdusattorov Magnus Karlsen bilan oʻynaydi. Chess.com maʼlumotiga koʻra, Karlsen Sina Movahedni 14:7 hisobida yutgan. Chess.com xabariga koʻra, oʻyin juma, 18-dekabr kuni Markaziy Yevropa vaqti bilan 18:30 da, ya’ni Toshkent vaqti bilan 22:30 da boʻlishi belgilangan. Chorak final gʻoliblari 5-fevral kuni Londondagi finalga chiqadi, u yerda ularni Denis Lazavik kutadi.
+Chorak finalda Abdusattorov Magnus Karlsen bilan oʻynaydi. Chess.com maʼlumotiga koʻra, Karlsen Sina Movahedni 14:7 hisobida yutgan. Chess.com xabariga koʻra, oʻyin juma, 18-dekabr kuni Markaziy Yevropa vaqti bilan 18:30 da, ya’ni Toshkent vaqti bilan 22:30 da boʻlishi belgilangan. Chorak final gʻoliblari fevral oyida Londondagi final uchun kurashni davom ettiradi.
 
 ## Bizning xulosa
 
