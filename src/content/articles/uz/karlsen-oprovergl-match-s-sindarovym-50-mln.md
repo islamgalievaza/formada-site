@@ -16,7 +16,7 @@ sources:
     url: https://podrobno.uz/cat/sport/karlsen-razveyal-slukhi-o-matche-s-zhavokhirom-sindarovym/
   - title: "Kun.uz: Karlsen yaqin kelajakda Sindarov bilan oʻynamoqchi emasligini aytdi"
     url: https://kun.uz/news/2026/12/18/karlsen-yaqin-kelajakda-sindarov-bilan-oynamoqchi-emasligini-aytdi-65490
-draft: true
+draft: false
 ---
 
 «Yaqin orada klassik shaxmat boʻyicha uzoq davom etadigan yakkama-yakka match oʻtkazish rejam ham, niyatim ham yoʻq». Podrobno.uz va Kun.uz maʼlumotlariga koʻra, Magnus Karlsen amaldagi jahon chempioni Javohir Sindarov bilan mumkin boʻlgan bellashuv haqidagi savolga shunday javob berdi.
@@ -27,7 +27,7 @@ Jahon reytingi yetakchisi match haqidagi maʼlumotni uydirma deb atadi. Shu bila
 
 ## Gaplar qayerdan chiqdi
 
-Sababchi — The Guardian sharhlovchisi Brayan Armen Gremning maqolasi. U Karlsen — Sindarov matchini FIDE rasmiy musobaqalaridan tashqarida, masalan Ar-Riyozda, 50 mln dollarlik sovrin jamgʻarmasi bilan oʻtkazishni va Karlsenga yirik gonorar taklif qila oladigan homiylarni jalb etishni taklif qilgan. Bu maqola muallifining taklifi edi, tashkilotchilar eʼloni emas. Sindarov esa [avval ham](/uz/zhurnal/sindarov-gotov-sygrat-match-s-karlsenom/) oʻzi eng buyuk deb bilgan norvegiyalikka qarshi oʻynashga tayyorligini aytgan edi.
+Sababchi — The Guardian sharhlovchisi Brayan Armen Gremning maqolasi. U Karlsen — Sindarov matchini FIDE rasmiy musobaqalaridan tashqarida, masalan Ar-Riyozda, 50 mln dollarlik sovrin jamgʻarmasi bilan oʻtkazishni va Karlsenga yirik gonorar taklif qila oladigan homiylarni jalb etishni taklif qilgan. Bu maqola muallifining taklifi edi, tashkilotchilar eʼloni emas. Sindarov esa avval ham oʻzi eng buyuk deb bilgan norvegiyalikka qarshi oʻynashga tayyorligini aytgan edi.
 
 ## Karlsen Abdusattorov bilan qachon oʻynaydi
 
