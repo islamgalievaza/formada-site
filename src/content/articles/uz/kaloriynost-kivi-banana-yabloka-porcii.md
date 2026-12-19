@@ -75,7 +75,7 @@ Dona kkal ni ikkiga boʻling. Oʻrtacha bananning yarmi taxminan 52 kkal, olmani
 
 ## Bananingiz qancha tortadi
 
-Doʻkon tarozisi bananni poʻsti bilan tortadi. Maʼlumotnomada esa faqat yeyiladigan qismi hisoblanadi. Shuning uchun xaltadagi bir yarim kilo bananda magʻiz koʻrinishidan kam, va kaloriyani xalta vazniga qarab hisoblab boʻlmaydi.
+Doʻkon tarozisi bananni poʻsti bilan birga tortadi. Maʼlumotnomada esa faqat yeyiladigan qismi hisoblanadi. Shuning uchun xaltadagi bir yarim kilo bananda magʻiz koʻrinishidan kam, shuning uchun kaloriyani xalta vazniga qarab hisoblab boʻlmaydi.
 
 Jadvaldan chiqadigan amaliy qoida (bizniki): bitta oʻrtacha banan, bitta oʻrtacha olma yoki ikkita kivi 84–105 kkal ichiga sigʻadi. Tez hisoblash uchun shu yetadi. Aniq hisob faqat ovqat kundaligi yuritadiganlarga kerak.
 

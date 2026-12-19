@@ -23,7 +23,7 @@ sources:
 draft: false
 ---
 
-Besh yoshli oʻgʻil bola, boʻyi 110 sm, vazni 22 kg. 22 ni 1,1 ning kvadratiga boʻlsak, 18,2 chiqadi. Kattada bunday koʻrsatkichga hech kim eʼtibor bermaydi: 18,5 dan pasti vazn yetishmasligi hisoblanadi, 18,2 undan ham past. JSST jadvalida esa besh yoshli oʻgʻil bola uchun aynan shu son semizlik chegarasi.
+Besh yoshli oʻgʻil bola, boʻyi 110 sm, vazni 22 kg. 22 ni 1,1 ning kvadratiga boʻlsak, 18,2 chiqadi. Kattada bunday koʻrsatkichga hech kim eʼtibor bermaydi: 18,5 dan past boʻlsa, vazn yetishmaydi deyiladi, 18,2 esa undan ham past. JSST jadvalida esa besh yoshli oʻgʻil bola uchun aynan shu son semizlik chegarasi.
 
 Misol hisob uchun oʻylab topildi, chegaraning oʻzi haqiqiy. JSST jadvalida 5 yoshli oʻgʻillar uchun 18,2 +2 SD* belgisi yonida turadi.
 
