@@ -14809,8 +14809,8 @@
     "checked": "2026-12-18",
     "byClub": true,
     "note": {
-     "ru": "через день, мужчины",
-     "uz": "kun ora, erkaklar"
+     "ru": "12 посещений в любое время, мужчины",
+     "uz": "istalgan vaqtda 12 marta, erkaklar"
     }
    },
    {
@@ -14820,8 +14820,8 @@
     "checked": "2026-12-18",
     "byClub": true,
     "note": {
-     "ru": "через день, женщины",
-     "uz": "kun ora, ayollar"
+     "ru": "12 посещений в любое время, женщины",
+     "uz": "istalgan vaqtda 12 marta, ayollar"
     }
    },
    {
@@ -14831,8 +14831,8 @@
     "checked": "2026-12-18",
     "byClub": true,
     "note": {
-     "ru": "каждый день, мужчины",
-     "uz": "har kuni, erkaklar"
+     "ru": "безлимит, мужчины",
+     "uz": "cheksiz, erkaklar"
     }
    },
    {
@@ -14842,8 +14842,8 @@
     "checked": "2026-12-18",
     "byClub": true,
     "note": {
-     "ru": "каждый день, женщины",
-     "uz": "har kuni, ayollar"
+     "ru": "безлимит, женщины",
+     "uz": "cheksiz, ayollar"
     }
    },
    {
@@ -18507,114 +18507,132 @@
   "instagram": "https://www.instagram.com/mftashkent/",
   "prices": [
    {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://instagram.com/mftashkent",
+    "checked": "2026-12-18",
+    "byClub": true
+   },
+   {
     "kind": "month_day",
     "amount": 750000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "мужчины, 12 занятий, 08:00–16:00",
      "uz": "erkaklar, 12 mashgʻulot, 08:00–16:00"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "month",
     "amount": 850000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "мужчины, 12 занятий",
      "uz": "erkaklar, 12 mashgʻulot"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "month",
     "amount": 950000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "мужчины, VIP",
      "uz": "erkaklar, VIP"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "month",
     "amount": 650000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "женщины, 12 занятий",
      "uz": "ayollar, 12 mashgʻulot"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "month",
     "amount": 800000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "женщины, VIP",
      "uz": "ayollar, VIP"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "3m",
     "amount": 2295000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "мужчины",
      "uz": "erkaklar"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "3m",
     "amount": 1560000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "женщины",
      "uz": "ayollar"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "6m",
     "amount": 4080000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "мужчины",
      "uz": "erkaklar"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "6m",
     "amount": 2925000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "женщины",
      "uz": "ayollar"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "year",
     "amount": 7140000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "мужчины",
      "uz": "erkaklar"
-    }
+    },
+    "byClub": true
    },
    {
     "kind": "year",
     "amount": 5850000,
-    "source": "https://www.instagram.com/mftashkent/",
+    "source": "https://instagram.com/mftashkent",
     "checked": "2026-12-18",
     "note": {
      "ru": "женщины",
      "uz": "ayollar"
-    }
+    },
+    "byClub": true
    }
   ],
   "source": {
@@ -18633,8 +18651,8 @@
    "music"
   ],
   "priceNote": {
-   "ru": "Цены из прайса клуба в Instagram (опубликован около февраля 2026) — могли измениться, уточняйте у клуба.",
-   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil fevral atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+   "ru": "Обычные цены, без новогодней скидки (скидки клуба действуют до 21 декабря).",
+   "uz": "Oddiy narxlar, yangi yil chegirmasisiz (klub chegirmalari 21-dekabrgacha amal qiladi)."
   }
  },
  {
