@@ -19,7 +19,7 @@ sources:
   - title: "de Onis va boshq., Bulletin of the WHO, 2007: bolalar va oʻsmirlar oʻsish jadvali (1-jadval va matn)"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2636412
   - title: "Formada: BMI kalkulyatori"
-    url: https://formada.uz/ru/kalkulyator/imt/
+    url: https://formada.uz/uz/kalkulyator/imt/
 draft: true
 ---
 
@@ -56,7 +56,7 @@ Beshdan oʻn toʻqqizgacha boʻlgan yoshlar shu silliq egri chiziqda yotadi. Oʻ
 
 Bolaning boʻyi va vaznini oʻlchab, sanasi bilan yozib boring. Bitta son hech nima demaydi, yoʻnalish muhim. BMI boʻydan tez oshsa va bu ikki-uch oʻlchovda ketma-ket takrorlansa, pediatrga boring. Kutmang. Shifokor raqamlarni JSST jadvali bilan solishtiradi, yoshi, jinsi, tana tuzilishi va balogʻatga yetish bosqichini hisobga oladi. BMI skrining koʻrsatkichi*, u bilan tashxis qoʻyilmaydi.
 
-Bizning [BMI kalkulyatorimiz](/ru/kalkulyator/imt/) kattalar uchun moʻljallangan. Bolaga u son chiqaradi, lekin ostidagi «norma» yoki «ortiqcha» degan yozuv bolalarga tegishli emas. Kattalar oʻz sonini shu yerda tekshirib, oziq-ovqatni oʻzgartirmoqchi boʻlsa, [kaloriya jadvali](/uz/kaloriya/) bilan solishtirsin.
+Bizning [BMI kalkulyatorimiz](/uz/kalkulyator/imt/) kattalar uchun moʻljallangan. Bolaga u son chiqaradi, lekin ostidagi «norma» yoki «ortiqcha» degan yozuv bolalarga tegishli emas. Kattalar oʻz sonini shu yerda tekshirib, oziq-ovqatni oʻzgartirmoqchi boʻlsa, [kaloriya jadvali](/uz/kaloriya/) bilan solishtirsin.
 
 Material shifokor maslahatining oʻrnini bosmaydi.
 
