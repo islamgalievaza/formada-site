@@ -19,7 +19,7 @@ sources:
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171009/nutrients
   - title: "USDA FoodData Central: сельдь маринованная (ID 175118)"
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/175118/nutrients
-draft: true
+draft: false
 ---
 
 Четырнадцать с половиной столовых ложек. Столько майонеза уходит в обычный салатник оливье на 1,35 кг, если брать наш домашний рецепт с 200 г заправки. Это 1360 ккал, ещё до того, как кто-то положил себе первую порцию.

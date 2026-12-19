@@ -19,7 +19,7 @@ sources:
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171009/nutrients
   - title: "USDA FoodData Central: marinadlangan seld (ID 175118)"
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/175118/nutrients
-draft: true
+draft: false
 ---
 
 Oʻn toʻrt yarim osh qoshiq. Biz hisoblagan uy retseptidagi 1,35 kg olivye salatiga shuncha mayonez ketadi, yaʼni 200 g. Bu 1360 kkal, hali hech kim oʻz likopchasiga birinchi porsiyani solmasdan turib.
