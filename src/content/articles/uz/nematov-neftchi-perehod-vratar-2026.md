@@ -7,7 +7,7 @@ description: "Oʻzbekiston terma jamoasi darvozaboni Abduvohid Neʼmatov «Neftc
 kicker: "Transfer"
 summary:
   - "«Neftchi» terma jamoa darvozaboni Abduvohid Neʼmatov bilan kelishuvni eʼlon qildi"
-  - "Futbolchi 26 yoshda, «Nasaf»da 209 ta oʻyin oʻtkazgan"
+  - "Futbolchi 25 yoshda, «Nasaf»da 209 ta oʻyin oʻtkazgan"
   - "89 ta bahsda Neʼmatov darvozasini daxlsiz saqlagan"
   - "Kelishuv shartlari ochiqlanmadi"
 rubric: sport
@@ -22,11 +22,11 @@ Mamlakat chempioni darvozabon chizigʻini kuchaytirdi: Fargʻonaning «Neftchi»
 
 ## Klub nima dedi
 
-«Neftchi»ning rasmiy Instagram sahifasida yozilishicha, Oʻzbekiston milliy terma jamoasi darvozaboni Abduvohid Neʼmatov klub futbolchisiga aylandi. U 26 yoshda. Ilgari «Nasaf» safida 209 ta uchrashuvda maydonga tushgan va 89 tasida darvozasini daxlsiz* saqlagan. Transfer summasi va shartnoma muddatini klub aytmadi.
+«Neftchi»ning rasmiy Instagram sahifasida yozilishicha, Oʻzbekiston milliy terma jamoasi darvozaboni Abduvohid Neʼmatov klub futbolchisiga aylandi. U 25 yoshda. Ilgari «Nasaf» safida 209 ta uchrashuvda maydonga tushgan va 89 tasida darvozasini daxlsiz* saqlagan. Transfer summasi va shartnoma muddatini klub aytmadi.
 
 ## Kontekst
 
-«Neftchi» Superliga-2026 gʻolibi boʻldi: jamoa 30 ta oʻyinda 69 ta gol urdi. Klub yangi mavsumga tayyorlanmoqda va yaqinda Anvarjon Gʻofurov bilan shartnomani uzaytirdi, yaʼni yetakchilarini saqlab qolmoqda.
+«Neftchi» Superliga-2026 gʻolibi boʻldi va yangi mavsumga tayyorlanmoqda.
 
 ## Bu nimani anglatadi
 

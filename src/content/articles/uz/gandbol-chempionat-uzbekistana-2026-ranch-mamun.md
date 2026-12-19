@@ -40,4 +40,4 @@ Vazirlik xabarida alohida oʻyinlar hisobi va barcha jamoalarning yakuniy jadval
 
 ## Xorazm ikkala oltinni oldi
 
-Xorazm ham ayollarda, ham erkaklarda oltinni oldi, yakuniy turni esa oʻz uyida, Urganchda oʻtkazdi. «OKMK» ikkala ligada ham kumush sovrindor boʻldi, bu tasodif emas, klubdagi tizimli ishdan darak beradi. Bizningcha, gandbolga eʼtibor yetishmayapti: yakuniy xabarda hatto oʻyinlar hisobi ham yoʻq, muxlisga turnirni kuzatish qiyin. Batafsil natijalar chiqsa, qoʻshib boramiz.
+Xorazm ham ayollarda, ham erkaklarda oltinni oldi, yakuniy turni esa oʻz uyida, Urganchda oʻtkazdi. «OKMK» ikkala ligada ham kumush sovrindor boʻldi, yaʼni jamoa ikkala ligada ham podiumga chiqdi. Bizningcha, gandbolga eʼtibor yetishmayapti: yakuniy xabarda hatto oʻyinlar hisobi ham yoʻq, muxlisga turnirni kuzatish qiyin. Batafsil natijalar chiqsa, qoʻshib boramiz.
