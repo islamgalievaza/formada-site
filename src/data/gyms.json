@@ -18501,7 +18501,26 @@
    "ru": "Ташкент, улица Узбекистон Овози, 21",
    "uz": "Toshkent, Oʻzbekiston Ovozi koʻchasi, 21"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Yak"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 99 888 13 33",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/mftashkent/",
