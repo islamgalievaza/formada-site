@@ -20,7 +20,7 @@ sources:
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2636412
   - title: "Formada: BMI kalkulyatori"
     url: https://formada.uz/uz/kalkulyator/imt/
-draft: true
+draft: false
 ---
 
 Besh yoshli oʻgʻil bola, boʻyi 110 sm, vazni 22 kg. 22 ni 1,1 ning kvadratiga boʻlsak, 18,2 chiqadi. Kattada bunday koʻrsatkichga hech kim eʼtibor bermaydi: 18,5 dan pasti vazn yetishmasligi hisoblanadi, 18,2 undan ham past. JSST jadvalida esa besh yoshli oʻgʻil bola uchun aynan shu son semizlik chegarasi.
