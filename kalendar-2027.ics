@@ -1,0 +1,264 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Formada//Kalendar 2027//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Спорт Узбекистана 2027 · Formada
+X-WR-TIMEZONE:Asia/Tashkent
+X-WR-CALDESC:Главные старты года для болельщик
+ ов Узбекистана. Обновляем по мере новост
+ ей: formada.uz/ru/kalendar-2027/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Asia/Tashkent
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0500
+TZOFFSETTO:+0500
+TZNAME:+05
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:acl-pakhtakor-esteghlal-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Asia/Tashkent:20270208T184500
+DTEND;TZID=Asia/Tashkent:20270208T204500
+SUMMARY:🇺🇿 «Пахтакор» — «Эстегляль»
+LOCATION:Ташкент\, стадион «Пахтакор»
+DESCRIPTION:Лига чемпионов АФК Элит\, 7-й тур\nДа
+ ты могут сдвинуться — следим.\nПодробнее
+ : https://formada.uz/ru/kalendar-2027/\nНовости: https://t.me/forma
+ da_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:«Пахтакор» — «Эстегляль»
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acl-neftchi-alahli-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Asia/Tashkent:20270209T184500
+DTEND;TZID=Asia/Tashkent:20270209T204500
+SUMMARY:🇺🇿 «Нефтчи» — «Аль-Ахли»
+LOCATION:Фергана\, стадион «Истиклол»
+DESCRIPTION:Лига чемпионов АФК Элит\, 7-й тур\nДа
+ ты могут сдвинуться — следим.\nПодробнее
+ : https://formada.uz/ru/kalendar-2027/\nНовости: https://t.me/forma
+ da_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:«Нефтчи» — «Аль-Ахли»
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:judo-gs-tashkent-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:🇺🇿 Большой шлем по дзюдо в Ташкент
+ е
+LOCATION:Ташкент
+DESCRIPTION:Турнир IJF Grand Slam\, «Хумо Арена»\nДаты
+  могут сдвинуться — следим.\nПодробнее: ht
+ tps://formada.uz/ru/kalendar-2027/\nНовости: https://t.me/formada_u
+ zb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u20-asian-cup-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270411
+SUMMARY:Кубок Азии U-20
+LOCATION:Ханчжоу\, Китай
+DESCRIPTION:Молодёжная сборная в группе с Сауд
+ овской Аравией\, Индонезией и Ливаном\nПо
+ дробнее: https://formada.uz/ru/kalendar-2027/\nНовости: http
+ s://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aimag-riyadh-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270409
+SUMMARY:Азиатские игры в залах и по боевым ис
+ кусствам
+LOCATION:Эр-Рияд\, Саудовская Аравия
+DESCRIPTION:6-е игры AIMAG\, 18 видов спорта\; дата о
+ кончания уточняется\nДаты могут сдвинут
+ ься — следим.\nПодробнее: https://formada.uz/ru/kalend
+ ar-2027/\nНовости: https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270427
+SUMMARY:Чемпионат мира по боксу
+LOCATION:Астана\, Казахстан
+DESCRIPTION:World Boxing\, мужчины и женщины. Первый 
+ отбор на Олимпиаду-2028\nПодробнее: https://forma
+ da.uz/ru/kalendar-2027/\nНовости: https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u17-asian-cup-home-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270530
+SUMMARY:🇺🇿 Кубок Азии U-17 в Узбекистане
+LOCATION:Ташкент и другие города
+DESCRIPTION:16 сборных\, Узбекистан — хозяин. Ст
+ арт 12 или 13 мая — уточняется\nПодробнее: h
+ ttps://formada.uz/ru/kalendar-2027/\nНовости: https://t.me/formada_
+ uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:judo-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270615
+SUMMARY:Чемпионат мира по дзюдо
+LOCATION:Астана\, Казахстан
+DESCRIPTION:Личный и командный турниры\nДаты м
+ огут сдвинуться — следим.\nПодробнее: https
+ ://formada.uz/ru/kalendar-2027/\nНовости: https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:para-athletics-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270628
+SUMMARY:🇺🇿 Чемпионат мира по пара-атлетике
+  в Ташкенте
+LOCATION:Ташкент
+DESCRIPTION:Стадион «Олимпийский городок»\nПо
+ дробнее: https://formada.uz/ru/kalendar-2027/\nНовости: http
+ s://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taekwondo-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270714
+SUMMARY:Чемпионат мира по тхэквондо
+LOCATION:Астана\, Казахстан
+DESCRIPTION:World Taekwondo\nДаты могут сдвинуться — 
+ следим.\nПодробнее: https://formada.uz/ru/kalendar-2027/\n
+ Новости: https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fencing-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270729
+SUMMARY:🇺🇿 Чемпионат мира по фехтованию в 
+ Ташкенте
+LOCATION:Ташкент
+DESCRIPTION:Отбор на Олимпиаду-2028\nПодробнее: ht
+ tps://formada.uz/ru/kalendar-2027/\nНовости: https://t.me/formada_u
+ zb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270920
+SUMMARY:Чемпионат мира по лёгкой атлетике
+LOCATION:Пекин\, Китай
+DESCRIPTION:World Athletics\nПодробнее: https://formada.uz/ru/kale
+ ndar-2027/\nНовости: https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270920
+SUMMARY:Чемпионат мира по борьбе
+LOCATION:Лас-Вегас\, США
+DESCRIPTION:Вольная\, греко-римская и женская. 
+ Первый отбор на Олимпиаду-2028\nПодробнее: 
+ https://formada.uz/ru/kalendar-2027/\nНовости: https://t.me/formada
+ _uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u20-world-cup-home-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20271011
+SUMMARY:🇺🇿 Чемпионат мира U-20 в Узбекистане
+LOCATION:Узбекистан и Азербайджан
+DESCRIPTION:ФИФА\, хозяева — Узбекистан и Азер
+ байджан. Финал перенесён на 10 октября\nПо
+ дробнее: https://formada.uz/ru/kalendar-2027/\nНовости: http
+ s://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:weightlifting-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20271004
+SUMMARY:Чемпионат мира по тяжёлой атлетике
+LOCATION:Ереван\, Армения
+DESCRIPTION:IWF\nДаты могут сдвинуться — следим.
+ \nПодробнее: https://formada.uz/ru/kalendar-2027/\nНовости
+ : https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-u23-worlds-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+SUMMARY:Чемпионат мира по борьбе U-23
+LOCATION:Брашов\, Румыния
+DESCRIPTION:UWW\nПодробнее: https://formada.uz/ru/kalendar-2027/\n
+ Новости: https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-cup-2027@formada.uz
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20280122
+SUMMARY:Кубок Азии по футболу
+LOCATION:Саудовская Аравия
+DESCRIPTION:Сборная Узбекистана в группе B: Иор
+ дания\, КНДР\, Бахрейн. Даты матчей уточня
+ ются\nПодробнее: https://formada.uz/ru/kalendar-2027/\nНов
+ ости: https://t.me/formada_uzb
+URL:https://formada.uz/ru/kalendar-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
