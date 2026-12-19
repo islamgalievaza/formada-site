@@ -23,7 +23,7 @@ draft: true
 
 Beshta viloyatdagi 13 ta sport maktab-interneti olimpiya mahorati maktabiga aylantiriladi. Bu Vazirlar Mahkamasining 2026-yil 16-dekabrdagi 683-sonli qarorida yozilgan, qaror 17-dekabrdan kuchga kirgan. 18-dekabr kuni buni [Nuz.uz](https://nuz.uz/2026/12/18/v-uzbekistane-13-sportivnyh-shkol-internatov-preobrazuyut-v-shkoly-olimpijskogo-masterstva-kakie-usloviya-sozdadut-dlya-uchashhihsya/) Norma manbasiga tayanib yozdi.
 
-Oʻzgarish Andijon, Buxoro, Namangan, Qashqadaryo va Xorazm viloyatlaridagi maktablarga tegadi. Roʻyxatda Toshkent yoʻq.
+Oʻzgarish Andijon, Buxoro, Namangan, Qashqadaryo va Xorazm viloyatlaridagi maktablarga tegadi. Roʻyxatda Toshkent yoʻq. Vazirlikning yana bir yirik loyihasi — yagona terma jamoalar markazi haqida [alohida yozgandik](/uz/zhurnal/olimpiyskiy-centr-sbornyh-proekt/).
 
 ## Oʻquvchilar nima oladi
 
@@ -39,7 +39,7 @@ Sport maktablari murabbiylari tarbiyalanuvchilarining keyingi yutuqlari uchun 10
 
 <i>* Adaptiv sport turlari — nogironligi bor odamlar uchun sport.</i>
 
-## Bu sizga nimani anglatadi
+## Ota-onalar nima qilishi kerak
 
 - 11–15 yoshli bolangiz sport seksiyasiga qatnaydi va shu beshta viloyatdan birida yashaydi: murabbiydan hozir maktabi roʻyxatda bor-yoʻqligini soʻrang. Hujjatlar iyulda kerak, lekin tanlovga oldindan tayyorlanish yaxshi.
 - Boshqa viloyatda yoki Toshkentda yashasangiz, bu qaror hozircha sizga tegishli emas: maktablar beshta viloyat bilan cheklangan.

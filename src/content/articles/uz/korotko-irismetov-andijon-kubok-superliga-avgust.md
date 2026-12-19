@@ -30,7 +30,7 @@ Professional futbol ligasi (PFL) bir kunda ikkita qisqa xabar berdi. Ikkalasi ha
 
 PFL Instagramda yozdi: Oʻzbekiston kubogi kelasi bahordan, Superliga esa avgustdan start oladi. Batafsil maʼlumot pfl.uz saytida, postning oʻzida sanalar yoʻq. Alohida postda liga transfer oynasi muddatlarini kuz-bahor taqvimiga* moslab oʻzgartirgani aytilgan. Oynaning aniq sanalari bu yerda ham koʻrsatilmagan.
 
-Klublar uchun xulosa oddiy: 2027-yil tarkibini yangi tartibda tuzishga toʻgʻri keladi.
+Klublar 2027-yil tarkibini yangi tartibda tuzishga majbur. Liga haqidagi boshqa yangiliklarni [Osiyo turnirlaridagi Oʻzbekiston kvotalari](/uz/zhurnal/pfl-kvoty-afk-kubok-lokomotiv/) va [Superliga hamda «Surxon» haqidagi xabarda](/uz/zhurnal/korotko-superliga-surxon-ostalsya-abduganiev-yil-javohiri/) oʻqing.
 
 ## Irismetov «Andijon»da
 
@@ -42,7 +42,7 @@ Klub maʼlumotiga koʻra, Irismetov 1976-yilda Toshkentda tugʻilgan, ikki marta
 
 Superliga chempioni Anvarjon Gʻofurov bilan shartnomani uzaytirdi. Klub yangi mavsumga tayyorgarlik koʻrayotganini va jamoa yetakchilarini saqlab qolishda davom etishini yozgan. Shartnoma muddati postda koʻrsatilmagan.
 
-## Bizning fikrimiz
+## Klublar uchun oqibati
 
 Yangi taqvim qogʻozda chiroyli, ammo birinchi yili qiyin boʻlishi mumkin: oʻtish davrida mavsum odatdagidan qisqa yoki uzun chiqadi, liga buni hali tushuntirmadi. Sanalarni pfl.uz saytida kutamiz. Irismetov «Andijon» uchun katta ism, lekin texnik direktor murabbiy emas, uning ishini bahorga tuzilgan tarkibga qarab baholaymiz.
 
