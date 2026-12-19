@@ -21464,11 +21464,196 @@
    "ru": "Ташкент, улица Абдуллы Кадыри, 39/1",
    "uz": "Toshkent, Abdulla Qodiriy koʻchasi, 39/1"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Yak"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 99 180 00 04",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/medionsport/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 120000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "зал, CrossFit или Fight самостоятельно",
+     "uz": "zal, CrossFit yoki Fight mustaqil"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 150000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "разовое групповое занятие",
+     "uz": "bir martalik guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 800000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Standard 7:00–16:00",
+     "uz": "Standard 7:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Night 16:00–22:00",
+     "uz": "Night 16:00–22:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1200000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Full Day 7:00–22:00",
+     "uz": "Full Day 7:00–22:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 700000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Lady's Gym, Standard 7:00–16:00",
+     "uz": "Lady's Gym, Standard 7:00–16:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 1100000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Lady's Gym, Full Day 7:00–22:00",
+     "uz": "Lady's Gym, Full Day 7:00–22:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3240000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Full Day 7:00–22:00",
+     "uz": "Full Day 7:00–22:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 6120000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Full Day 7:00–22:00",
+     "uz": "Full Day 7:00–22:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 7200000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Standard 7:00–16:00",
+     "uz": "Standard 7:00–16:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 10800000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Full Day 7:00–22:00",
+     "uz": "Full Day 7:00–22:00"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1000000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "групповые бокс, MMA или CrossFit — 12 тренировок в месяц",
+     "uz": "guruh: boks, MMA yoki CrossFit — oyiga 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 1500000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "Gym Family на двоих, месяц Full Day",
+     "uz": "Gym Family ikki kishiga, bir oy Full Day"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 1200000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "персональные, 12 занятий, в группе до 3 человек",
+     "uz": "shaxsiy, 12 mashgʻulot, 3 kishigacha"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 2040000,
+    "source": "https://instagram.com/medionsport",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "индивидуальные, 12 занятий, один на один",
+     "uz": "individual, 12 mashgʻulot, yakkama-yakka"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1810-medion-sport",
    "checked": "2026-12-14"
@@ -21484,7 +21669,11 @@
    "shower",
    "ac",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены одинаковы для тренажёрного зала, Fight Zone и CrossFit. Абонементы на 3, 6 и 12 месяцев — со скидкой 10, 15 и 25%.",
+   "uz": "Narxlar trenajyor zali, Fight Zone va CrossFit uchun bir xil. 3, 6 va 12 oylik abonementlarga 10, 15 va 25% chegirma."
+  }
  },
  {
   "slug": "oxygen-gym",
@@ -29993,11 +30182,181 @@
    "ru": "Ташкент, Большая кольцевая дорога, 21, Женский зал расположен на 2 этаже",
    "uz": "Toshkent, Katta halqa yoʻli, 21, Ayollar zali 2-qavatda joylashgan"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Yak"
+    },
+    "open": "09:00",
+    "close": "18:00"
+   }
+  ],
   "phone": "+998 95 884 09 09",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/embassywoman/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 880000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "новогодняя акция до 30 декабря",
+     "uz": "yangi yil aksiyasi 30-dekabrgacha"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1560000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений в месяц",
+     "uz": "oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1540000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "новогодняя акция до 30 декабря",
+     "uz": "yangi yil aksiyasi 30-dekabrgacha"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3150000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2730000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений в месяц",
+     "uz": "oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2200000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "новогодняя акция до 30 декабря",
+     "uz": "yangi yil aksiyasi 30-dekabrgacha"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "безлимит",
+     "uz": "cheksiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3900000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений в месяц",
+     "uz": "oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 800000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "стретчинг, йогалатес, арабские танцы, стрип-пластика или фит-микс — 12 занятий",
+     "uz": "stretching, yogalates, arab raqslari, strip-plastika yoki fit-miks — 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "зумба — 12 занятий",
+     "uz": "zumba — 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 650000,
+    "source": "https://instagram.com/embassywoman",
+    "checked": "2026-12-19",
+    "byClub": true,
+    "note": {
+     "ru": "12 занятий в месяц, оплачивается отдельно от абонемента",
+     "uz": "oyiga 12 mashgʻulot, abonementdan alohida"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2524-embassy-woman-yunusobod",
    "checked": "2026-12-14"
@@ -30015,7 +30374,11 @@
    "ac",
    "music",
    "hairdryer"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Новогодняя акция действует до 30 декабря. Тренер оплачивается отдельно от абонемента.",
+   "uz": "Yangi yil aksiyasi 30-dekabrgacha. Murabbiy abonementdan alohida toʻlanadi."
+  }
  },
  {
   "slug": "gantel-fitness-ibc",
