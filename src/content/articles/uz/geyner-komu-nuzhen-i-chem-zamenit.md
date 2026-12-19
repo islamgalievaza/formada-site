@@ -22,7 +22,7 @@ draft: false
 
 Ovqatlanish haqidagi maqolalarning koʻpi — qanday ozish haqida. Lekin teskari muammosi bor odamlar ham bor: yeyishadi, vazn esa joyida. Sportpitda ularga birinchi navbatda gayner taklif qilishadi. Bu nima, kimga haqiqatan yordam beradi va xuddi shuni yaqin bozor yoki Korzinkadagi mahsulotlardan qanday qilish mumkin — koʻrib chiqamiz.
 
-## Gayner nima
+## Gayner nimadan iborat
 
 Gayner (inglizcha gain — «yigʻmoq» soʻzidan) — asosan uglevod va bir qism oqsildan iborat kukun. Odatda uglevod va oqsil nisbati 2:1 dan 4:1 gacha. Koʻpincha yogʻ, vitaminlar, baʼzan kreatin (mushak kuchi uchun qoʻshimcha) qoʻshilgan.
 
@@ -38,41 +38,25 @@ Gaynerning asosiy vazifasi — kichik hajmda koʻp kaloriya berish. Turli gayner
 
 Gaynerlardagi uglevod koʻpincha maltodekstrin va shakar. Bular tez uglevodlar, aslida kukun holidagi shirin un.
 
-## Vazn qanday yigʻiladi
+## Vazn qanday oʻsadi
 
-Sarflaganingdan koʻproq kaloriya olsang, vazn oshadi — bu profitsit. Qorin emas, asosan mushak oʻsishi uchun uch narsa kerak:
+Sarflaganingdan koʻproq kaloriya olsang, vazn oshadi. Bunga profitsit deyiladi. Qorin emas, mushak oʻsishi uchun uch shart kerak. Birinchisi, kichik profitsit, odatda kuniga meʼyordan 300–500 kkal ortiq; oʻz meʼyoringni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) bilib ol. Ikkinchisi, yetarli oqsil, kuniga har kg vaznga 1,6–2 g, buni [oqsil kalkulyatori](/uz/kalkulyator/belok/) hisoblaydi. Uchinchisi, yuklamasi oshib boradigan kuch mashqlari, chunki yuklamasiz ortiqcha kaloriya yogʻga ketadi. Asosdan boshla (oʻtirib-turish, jim, tortish), masalan [yotib shtanga koʻtarish](/uz/uprazhnenie/zhim-shtangi-lezha/) bilan.
 
-1. **Kichik profitsit.** Odatda kuniga meʼyordan 300–500 kkal ortiq. Oʻz meʼyoringni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) bil.
-2. **Yetarli oqsil.** Kuniga har kg vaznga 1,6–2 g — [oqsil kalkulyatorida](/uz/kalkulyator/belok/) hisobla.
-3. **Yuklamani oshirib boriladigan kuch mashqlari.** Yuklamasiz ortiqcha kaloriya yogʻga ketadi. Asosdan boshla: oʻtirib-turish, jim, tortish — masalan, [yotib shtanga koʻtarish](/uz/uprazhnenie/zhim-shtangi-lezha/).
+Vazn yigʻishning normal surʼati haftasiga tana vaznining taxminan 0,25–0,5%. 60 kg vaznli odam uchun bu haftasiga 150–300 g, oyiga taxminan 1 kg. Bundan tez oʻssa, asosan yogʻ oʻsyapti.
 
-Vazn yigʻishning normal surʼati — haftasiga tana vaznining taxminan 0,25–0,5%. 60 kg vaznli odam uchun bu haftasiga 150–300 g, yaʼni oyiga taxminan 1 kg. Tezroq boʻlsa — asosan yogʻ oʻsyapti.
+## Gayner kimga yordam beradi
 
-## Gayner kimga yordam berishi mumkin
+Maʼnosi toʻrt holatda bor. Tabiatan ozgʻinsan, tez toʻyasan va yana bir likopcha osh jismonan sigʻmaydi. Yoki ishtahang kam, vazn esa yigʻish kerak. Yoki koʻp mashq qilasan (masalan, yana futbol ham oʻynaysan) va kaloriya juda koʻp ketadi. Yoki qoʻshimcha ovqatga vaqt yoʻq, kaloriyani ichish esa yeyishdan osonroq.
 
-Gaynerning maʼnosi bor, agar:
+## Kimga koʻproq zarar
 
-- tabiatan ozgʻin boʻlsang, tez toʻysang va yana bir likopcha osh yeyish jismonan qiyin boʻlsa;
-- ishtahang kam, lekin vazn yigʻish kerak boʻlsa;
-- koʻp mashq qilsang (masalan, yana futbol ham oʻynasang) va kaloriya juda koʻp sarflansa;
-- qoʻshimcha ovqatga vaqt yoʻq, suyuq kaloriyani ichish esa yeyishdan osonroq boʻlsa.
-
-## Gayner kimga koʻproq zarar qiladi
-
-- **Allaqachon ortiqcha yogʻi borlarga.** Maqsad «koʻproq mushak», qorin esa allaqachon bor boʻlsa, gayner asosan yogʻ qoʻshadi. Yaxshisi — rekompozitsiya: meʼyorga yaqin ovqatlanish, koʻp oqsil, kuch mashqlari.
-- **Ozayotganlarga.** Bu yerda biror narsa kerak boʻlsa, gayner emas, protein.
-- **Diabet va prediabetda.** Bir martada koʻp tez uglevod — qonda qandning keskin oshishi. Ovqatlanishni shifokor bilan gaplash.
-- **Vaznni oson yigʻadiganlarga.** Bunday odamlarga odatda oddiy ovqatdan biroz koʻprogʻi yetadi.
+Yogʻ allaqachon bor, maqsad esa «koʻproq mushak» boʻlsa, gayner asosan yogʻ qoʻshadi; rekompozitsiya yaxshiroq, yaʼni meʼyorga yaqin ovqat, koʻp oqsil va kuch mashqlari. Ozayotganlarga biror narsa kerak boʻlsa, gayner emas, protein kerak. Diabet va prediabetda bir martada koʻp tez uglevod qonda qandni keskin oshiradi, ovqatni shifokor bilan kelishgan maʼqul. Vaznni oson yigʻadiganlarga esa odatda oddiy ovqatdan biroz koʻprogʻi yetadi.
 
 ## Nega gaynerdan qorin oʻsadi
 
-Koʻp uchraydigan shikoyat: «Bir oy gayner ichdim, 4 kg yigʻdim, lekin hammasi qoringa». Sabablari odatda shunday:
+Koʻp uchraydigan shikoyat: «Bir oy gayner ichdim, 4 kg yigʻdim, lekin hammasi qoringa». Sabab odatda uchta. Profitsit juda katta: gayner odatdagi ovqatga qoʻshilgan va kuniga +1000 kkal chiqqan. Mashqlar muntazam emas yoki yuklama oshmaydi. Kukunning oʻzida esa shakar koʻp, oqsil kam.
 
-- profitsit juda katta — gayner odatdagi ovqatga qoʻshilgan va kuniga +1000 kkal chiqqan;
-- mashqlar muntazam emas yoki yuklama oshirilmaydi;
-- gaynerda shakar koʻp, oqsil kam.
-
-Gayner — shunchaki kaloriya. U qayerga borishni bilmaydi: mushakkami yoki yogʻgami. Buni mashqlar va profitsit hajmi hal qiladi.
+Gayner shunchaki kaloriya. U mushakka borishni ham, yogʻga borishni ham bilmaydi. Buni mashqlar va profitsit hajmi hal qiladi.
 
 ## Uy gayneri: retsept
 
@@ -93,24 +77,14 @@ Almashtirish variantlari: yeryongʻoq pastasi oʻrniga bir hovuch yongʻoq (30 g
 
 ## Oddiy ovqat bilan kaloriyani qanday yigʻish
 
-Kokteyl ichging kelmasa, mana nima ishlaydi:
+Kokteyl yoqmasa, oddiy usullar bor. Kuniga 2–3 emas, 4–5 marta ovqatlan: oshqozonga bitta ulkan porsiyadan koʻra bir necha oʻrtacha porsiya osonroq. Hajmsiz kaloriya qoʻsh, masalan boʻtqaga bir qoshiq yogʻ, choyga bir hovuch yongʻoq, quruq meva, pishloq, qaymoq. Sut, qatiq, ayron va smuzi yeyishdan osonroq ichiladi. Ovqat oldidan suv va choy bilan toʻyib olma: osh oldidan non bilan choy bir porsiya kam degani.
 
-- **Kuniga 2–3 emas, 4–5 marta ovqatlan.** Oshqozonga bitta ulkan porsiyadan koʻra bir necha oʻrtacha porsiya bilan uddalash osonroq.
-- **Hajmsiz kaloriyali mahsulotlar qoʻsh.** Boʻtqaga bir qoshiq yogʻ, choyga bir hovuch yongʻoq, quruq mevalar, pishloq, qaymoq. Ular koʻp kaloriya va kam hajm beradi.
-- **Mahalliy taomlar vazn yigʻishga ishlaydi.** Osh, lagʻmon, manti, somsa — kaloriyali taomlar. Ularni doim yeyish shart emas, lekin vazn yigʻishda ular dushman emas.
-- **Kaloriyani ich.** Sut, qatiq, ayron, smuzi — ichish yeyishdan osonroq.
-- **Ovqat oldidan suv va choy bilan toʻyib olma.** Osh oldidan non bilan choy — bir porsiya kam degani.
-- **Oqsilni kuzat.** Usiz mushak emas, yogʻ yigʻiladi.
+Mahalliy taomlar ham vazn yigʻishga ishlaydi. Osh, lagʻmon, manti va somsa kaloriyali, vazn yigʻishda ular dushman emas, garchi har kuni yeyish shart boʻlmasa ham. Raqamlarni [taomlar kaloriyasi](/uz/kaloriya/) sahifasida koʻr. Oqsilni ham kuzat: usiz mushak emas, yogʻ yigʻiladi.
 
-## Baribir gayner sotib olsang
+## Baribir sotib olsang
 
-Gaynerlar Toshkentdagi sportpit doʻkonlarida va Uzum Market kabi marketpleyslarda sotiladi. Nimaga qarash kerak:
+Gaynerlar Toshkentdagi sportpit doʻkonlarida va Uzum Market kabi marketpleyslarda sotiladi. Oqsilga qara: porsiyada kamida 20–30 g boʻlsin. Porsiyada 600 kkal va 10 g oqsil boʻlsa, bu shunchaki shirin kukun. Tarkibda sof shakar qancha kam boʻlsa, shuncha yaxshi. Toʻliq porsiyani ichish shart emas, yarmini olib, ovqat bilan toʻldirsa boʻladi. Qalbakisiga tushmaslik uchun ishonchli sotuvchidan ol.
 
-- **Porsiyadagi oqsil** — kamida 20–30 g. Porsiyada 600 kkal va 10 g oqsil boʻlsa, bu shunchaki shirin kukun.
-- **Shakar.** Tarkibda sof shakar qancha kam boʻlsa, shuncha yaxshi.
-- **Porsiya hajmi.** Toʻliq porsiyani ichish shart emas. Yarmini olib, ovqat bilan toʻldirsa boʻladi.
-- **Sotuvchi.** Qalbakisiga tushmaslik uchun ishonchli sotuvchidan ol.
+## Qisqasi
 
-## Xulosa
-
-Gayner — kukun holidagi kaloriya, mushak yigʻish uchun sehr emas. U ozgʻin va yetarli yeya olmaydiganlarga yordam berishi mumkin, lekin xuddi shuni uyda qilish oson: sut, banan, suli va yeryongʻoq pastasi taxminan 850 kkal beradi. 300–500 kkal profitsit, yetarli oqsil va kuch mashqlari — bularsiz hech qanday gayner ishlamaydi.
+Gayner kukun holidagi kaloriya, mushak yigʻish uchun sehr emas. U ozgʻin va yetarli yeya olmaydiganlarga yordam beradi, lekin xuddi shuni uyda qilish oson: sut, banan, suli va yeryongʻoq pastasi taxminan 850 kkal beradi. 300–500 kkal profitsit, yetarli oqsil va kuch mashqlari — bularsiz hech qanday gayner ishlamaydi.
