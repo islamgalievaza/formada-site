@@ -17,7 +17,7 @@ sources:
     url: https://t.me/gazetauz/66500
   - title: "Formada: Абдусатторов обыграл Каймера 16,5:7,5"
     url: https://formada.uz/ru/zhurnal/abdusattorov-kaymer-speed-chess-16-5-7-5/
-draft: true
+draft: false
 ---
 
 Счёт 10,5:12,5. По данным Gazeta.uz, Нодирбек Абдусатторов проиграл лидеру мирового рейтинга Магнусу Карлсену в четвертьфинале Speed Chess Championship, быстрого онлайн-турнира Chess.com, и завершил выступление.

@@ -17,7 +17,7 @@ sources:
     url: https://t.me/gazetauz/66500
   - title: "Formada: Абдусатторов обыграл Каймера 16,5:7,5"
     url: https://formada.uz/ru/zhurnal/abdusattorov-kaymer-speed-chess-16-5-7-5/
-draft: true
+draft: false
 ---
 
 Hisob 10,5:12,5. Gazeta.uz maʼlumotiga koʻra, Nodirbek Abdusattorov jahon reytingi yetakchisi Magnus Karlsenga Chess.com saytining tezkor onlayn turniri — Speed Chess Championship chorak finalida yutqazdi va turnirdagi chiqishini yakunladi.
