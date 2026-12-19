@@ -18,7 +18,7 @@ sources:
     url: https://nuz.uz/2026/12/18/v-uzbekistane-13-sportivnyh-shkol-internatov-preobrazuyut-v-shkoly-olimpijskogo-masterstva-kakie-usloviya-sozdadut-dlya-uchashhihsya/
   - title: "Norma.uz: Спортивные школы-интернаты станут школами мастерства по олимпийским видам спорта, 18.12.2026"
     url: https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlFRVXl5U0hTeXFYMWdzdElJbW5OVVR0TlM0cVdGVHZlQWVZN2Vxb2pCTGZzdm1uU0VmbUxoLXhNR2ZQWmJDSzlGVmRfeEVXN3NzYUkwRDRhS3BwelJhX1ZmMGdkUnMwSGhGNE5vYjIxeGZsXzUyRFVmdVZia2taZnZTQXQ2MG90QTk4eFdJMFlZYWVkUnltM0RqMTdqUjhyYkpyWVJOTFNMeDNhR3c3czVZa2VXdmJocFRCeGlBWQ?oc=5
-draft: true
+draft: false
 ---
 
 Beshta viloyatdagi 13 ta sport maktab-interneti olimpiya mahorati maktabiga aylantiriladi. Bu Vazirlar Mahkamasining 2026-yil 16-dekabrdagi 683-sonli qarorida yozilgan, qaror 17-dekabrdan kuchga kirgan. 18-dekabr kuni buni [Nuz.uz](https://nuz.uz/2026/12/18/v-uzbekistane-13-sportivnyh-shkol-internatov-preobrazuyut-v-shkoly-olimpijskogo-masterstva-kakie-usloviya-sozdadut-dlya-uchashhihsya/) Norma manbasiga tayanib yozdi.

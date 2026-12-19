@@ -18,7 +18,7 @@ sources:
     url: https://nuz.uz/2026/12/18/v-uzbekistane-13-sportivnyh-shkol-internatov-preobrazuyut-v-shkoly-olimpijskogo-masterstva-kakie-usloviya-sozdadut-dlya-uchashhihsya/
   - title: "Norma.uz: Спортивные школы-интернаты станут школами мастерства по олимпийским видам спорта, 18.12.2026"
     url: https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlFRVXl5U0hTeXFYMWdzdElJbW5OVVR0TlM0cVdGVHZlQWVZN2Vxb2pCTGZzdm1uU0VmbUxoLXhNR2ZQWmJDSzlGVmRfeEVXN3NzYUkwRDRhS3BwelJhX1ZmMGdkUnMwSGhGNE5vYjIxeGZsXzUyRFVmdVZia2taZnZTQXQ2MG90QTk4eFdJMFlZYWVkUnltM0RqMTdqUjhyYkpyWVJOTFNMeDNhR3c3czVZa2VXdmJocFRCeGlBWQ?oc=5
-draft: true
+draft: false
 ---
 
 Тринадцать спортивных школ-интернатов в пяти областях переделают в школы олимпийского мастерства. Это записано в постановлении Кабинета министров № 683 от 16 декабря 2026 года, оно действует с 17 декабря. Об этом 18 декабря написали [Nuz.uz](https://nuz.uz/2026/12/18/v-uzbekistane-13-sportivnyh-shkol-internatov-preobrazuyut-v-shkoly-olimpijskogo-masterstva-kakie-usloviya-sozdadut-dlya-uchashhihsya/) со ссылкой на Norma.

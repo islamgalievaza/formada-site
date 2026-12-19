@@ -21,7 +21,7 @@ sources:
     url: https://www.instagram.com/p/DhF5mA0Cx4a/
   - title: "«Neftchi» Fargʻona (Instagram): Gʻofurov bilan shartnoma"
     url: https://www.instagram.com/reel/DhFRNSzA9rl/
-draft: true
+draft: false
 ---
 
 Professional futbol ligasi (PFL) bir kunda ikkita qisqa xabar berdi. Ikkalasi ham bitta narsani koʻrsatadi: oʻzbek futboli yangi taqvimga oʻtmoqda.

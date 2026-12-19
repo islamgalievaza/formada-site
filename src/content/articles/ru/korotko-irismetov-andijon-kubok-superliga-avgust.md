@@ -21,7 +21,7 @@ sources:
     url: https://www.instagram.com/p/DhF5mA0Cx4a/
   - title: "«Нефтчи» Фергана (Instagram): контракт с Гофуровым"
     url: https://www.instagram.com/reel/DhFRNSzA9rl/
-draft: true
+draft: false
 ---
 
 Два коротких поста Профессиональной футбольной лиги (ПФЛ) за один день говорят о том, что узбекский футбол переходит на другой календарь.
