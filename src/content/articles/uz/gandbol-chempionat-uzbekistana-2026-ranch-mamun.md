@@ -15,7 +15,7 @@ date: 2026-12-19
 sources:
   - title: "Oʻzbekiston Sport vazirligi (Telegram): gandbol chempionati yakunlari"
     url: https://t.me/Minsportuz/99731
-draft: true
+draft: false
 ---
 
 Gandbol boʻyicha Oʻzbekiston chempionati Urganchda yakunlandi, ikkala oltin ham Xorazm viloyatida qoldi.

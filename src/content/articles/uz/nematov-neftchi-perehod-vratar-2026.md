@@ -15,7 +15,7 @@ date: 2026-12-19
 sources:
   - title: "«Neftchi» (Instagram): Abduvohid Neʼmatov — «Neftchi»da"
     url: https://www.instagram.com/reel/DhIdkwiACJ-/
-draft: true
+draft: false
 ---
 
 Mamlakat chempioni darvozabon chizigʻini kuchaytirdi: Fargʻonaning «Neftchi» klubi Abduvohid Neʼmatov bilan kelishuvga erishganini maʼlum qildi.
@@ -26,6 +26,6 @@ Mamlakat chempioni darvozabon chizigʻini kuchaytirdi: Fargʻonaning «Neftchi»
 
 ## «Neftchi»da nima oʻzgaradi
 
-«Neftchi» Superliga-2026 gʻolibi boʻldi va yangi mavsumga tayyorlanmoqda. Shuncha daxlsiz oʻyin bilan terma jamoa darvozaboni — liga ichida kamdan-kam topiladigan oʻzgarish: «Neftchi» asosiy oʻrinda raqobatga ega boʻladi, «Nasaf» esa asosiy oʻyinchisini yoʻqotadi. Klub shtabi ham kuchaymoqda: [Pejkovich darvozabonlar boʻyicha murabbiy boʻldi](/uz/zhurnal/neftchi-pejkovich-trener-vratarey/), [Magister esa Ismoilovning yordamchisi](/uz/zhurnal/neftchi-magister-pomoschnik-ismoilova/). Klublar shartlarni ochiqlasa, maqolani toʻldiramiz.
+«Neftchi» Superliga-2026 gʻolibi boʻldi va yangi mavsumga tayyorlanmoqda. Shuncha daxlsiz oʻyin bilan terma jamoa darvozaboni — liga ichida kamdan-kam topiladigan oʻzgarish: «Neftchi» asosiy oʻrinda raqobatga ega boʻladi, «Nasaf» esa asosiy oʻyinchisini yoʻqotadi. Klub shtabi ham kuchaymoqda: Pejkovich darvozabonlar boʻyicha murabbiy boʻldi, [Magister esa Ismoilovning yordamchisi](/uz/zhurnal/neftchi-magister-pomoschnik-ismoilova/). Klublar shartlarni ochiqlasa, maqolani toʻldiramiz.
 
 <i>* Daxlsiz oʻyin — darvozabon bitta ham gol oʻtkazmagan uchrashuv.</i>
