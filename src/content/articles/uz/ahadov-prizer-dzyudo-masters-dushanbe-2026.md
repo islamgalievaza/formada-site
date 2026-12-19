@@ -23,8 +23,8 @@ Federatsiya maʼlumotiga koʻra, Ahadov jazoirlik Messud Drisni 56 soniyada ippo
 
 Medal rangi post matnidan koʻrinmaydi, shuning uchun biz «sovrindor» deb yozamiz. Terma jamoaning boshqa dzyudochilari oʻrinlari xabarda keltirilmagan.
 
-## Bu nimani anglatadi
+## Keyingi qadam
 
-Mavsum oxirida 900 reyting ochkosi — yangi yil oldidan yaxshi zaxira. Bizningcha, Ahadov 2027-yilda alohida eʼtiborga loyiq; turnir oʻrni va raqiblari haqida rasmiy protokollar chiqqach yozamiz.
+Mavsum oxirida 900 reyting ochkosi — yangi yil oldidan yaxshi zaxira. Turnir oʻrni va raqiblari haqida rasmiy protokollar chiqqach yozamiz. Dushanbega yana kimlar bordi: [Oʻzbekiston terma jamoasi tarkibi](/uz/zhurnal/dzyudo-masters-dushanbe-sostav-sbornoj-uzbekistana/) va [15 dzyudochining qurʼa tashlashi](/uz/zhurnal/dzyudo-masters-dushanbe-zherebyevka-15-dzyudoistov/).
 
 <i>* IPPON — dzyudoda sof gʻalaba: tashlash yoki ushlab turishdan keyin jang darhol tugaydi.</i>

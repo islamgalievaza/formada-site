@@ -18,7 +18,7 @@ sources:
 draft: true
 ---
 
-Gandbol boʻyicha Oʻzbekiston chempionati Urganchda yakunlandi: ikkala oltin ham Xorazm viloyatida qoldi.
+Gandbol boʻyicha Oʻzbekiston chempionati Urganchda yakunlandi, ikkala oltin ham Xorazm viloyatida qoldi.
 
 ## Qayerda va qachon oʻynaldi
 
@@ -26,18 +26,14 @@ Sport vazirligi maʼlum qilishicha, 14–19-dekabr kunlari Urganchdagi «Yoshlik
 
 ## Podiumda kimlar
 
-Ayollar orasida:
-- 1-oʻrin: GK «Ranch» (Xorazm viloyati), 51 ochko;
-- 2-oʻrin: GK «OKMK» (Toshkent viloyati), 49 ochko;
-- 3-oʻrin: Toshkent shahar terma jamoasi, 44 ochko.
-
-Erkaklar orasida:
-- 1-oʻrin: GK «Maʼmun» (Xorazm viloyati), 36 ochko;
-- 2-oʻrin: GK «OKMK» (Toshkent viloyati), 32 ochko;
-- 3-oʻrin: GK «Ter DU» (Surxondaryo viloyati), 28 ochko.
+| Oʻrin | Ayollar | Erkaklar |
+|---|---|---|
+| 1 | «Ranch» (Xorazm viloyati), 51 ochko | «Maʼmun» (Xorazm viloyati), 36 ochko |
+| 2 | «OKMK» (Toshkent viloyati), 49 ochko | «OKMK» (Toshkent viloyati), 32 ochko |
+| 3 | Toshkent shahar terma jamoasi, 44 ochko | «Ter DU» (Surxondaryo viloyati), 28 ochko |
 
 Vazirlik xabarida alohida oʻyinlar hisobi va barcha jamoalarning yakuniy jadvali keltirilmagan.
 
 ## Xorazm ikkala oltinni oldi
 
-Xorazm ham ayollarda, ham erkaklarda oltinni oldi, yakuniy turni esa oʻz uyida, Urganchda oʻtkazdi. «OKMK» ikkala ligada ham kumush sovrindor boʻldi, yaʼni jamoa ikkala ligada ham podiumga chiqdi. Bizningcha, gandbolga eʼtibor yetishmayapti: yakuniy xabarda hatto oʻyinlar hisobi ham yoʻq, muxlisga turnirni kuzatish qiyin. Batafsil natijalar chiqsa, qoʻshib boramiz.
+Xorazm ham ayollarda, ham erkaklarda oltinni oldi, yakuniy turni esa oʻz uyida, Urganchda oʻtkazdi. «OKMK» ham ayollarda, ham erkaklarda kumush oldi. Gandbolga eʼtibor yetishmayapti: yakuniy xabarda hatto oʻyinlar hisobi ham yoʻq, muxlisga turnirni kuzatish qiyin. Batafsil natijalar chiqsa, qoʻshib boramiz. Hafta davomidagi boshqa sport yangiliklari — [Bishkekda yosh dzyudochi qizlar oltita medal olib keldi](/uz/zhurnal/yunye-dzyudoistki-bishkek-shest-medaley/) va [Buxoroda yigitlar oʻrtasida dzyudo chempionati](/uz/zhurnal/dzyudo-yunoshi-chempionat-uzbekistana-buhara-pervyy-den/) haqida ham oʻqing.

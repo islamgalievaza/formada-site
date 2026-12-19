@@ -2,7 +2,7 @@
 lang: uz
 slug: nematov-neftchi-perehod-vratar-2026
 title: "Neʼmatov «Nasaf»dan «Neftchi»ga oʻtdi"
-seo_title: "Neʼmatov «Neftchi»da: terma darvozaboni klubni almashtirdi"
+seo_title: "Abduvohid Neʼmatov «Neftchi»da: terma darvozaboni klubni almashtirdi"
 description: "Oʻzbekiston terma jamoasi darvozaboni Abduvohid Neʼmatov «Neftchi» futbolchisiga aylandi. «Nasaf»da 209 oʻyin oʻtkazib, 89 tasida darvozasini daxlsiz saqlagan."
 kicker: "Transfer"
 summary:
@@ -24,12 +24,8 @@ Mamlakat chempioni darvozabon chizigʻini kuchaytirdi: Fargʻonaning «Neftchi»
 
 «Neftchi»ning rasmiy Instagram sahifasida yozilishicha, Oʻzbekiston milliy terma jamoasi darvozaboni Abduvohid Neʼmatov klub futbolchisiga aylandi. U 25 yoshda. Ilgari «Nasaf» safida 209 ta uchrashuvda maydonga tushgan va 89 tasida darvozasini daxlsiz* saqlagan. Transfer summasi va shartnoma muddatini klub aytmadi.
 
-## Kontekst
+## «Neftchi»da nima oʻzgaradi
 
-«Neftchi» Superliga-2026 gʻolibi boʻldi va yangi mavsumga tayyorlanmoqda.
-
-## Bu nimani anglatadi
-
-Biz buni kuchli qadam deb hisoblaymiz: terma jamoa darvozaboni, shuncha daxlsiz oʻyin bilan — liga ichida kamdan-kam topiladigan oʻzgarish. «Nasaf» uchun yoʻqotish jiddiy, «Neftchi» esa yangi mavsum oldidan asosiy oʻrinda raqobatga ega boʻladi. Klublar shartlarni ochiqlasa, maqolani toʻldiramiz.
+«Neftchi» Superliga-2026 gʻolibi boʻldi va yangi mavsumga tayyorlanmoqda. Shuncha daxlsiz oʻyin bilan terma jamoa darvozaboni — liga ichida kamdan-kam topiladigan oʻzgarish: «Neftchi» asosiy oʻrinda raqobatga ega boʻladi, «Nasaf» esa asosiy oʻyinchisini yoʻqotadi. Klub shtabi ham kuchaymoqda: [Pejkovich darvozabonlar boʻyicha murabbiy boʻldi](/uz/zhurnal/neftchi-pejkovich-trener-vratarey/), [Magister esa Ismoilovning yordamchisi](/uz/zhurnal/neftchi-magister-pomoschnik-ismoilova/). Klublar shartlarni ochiqlasa, maqolani toʻldiramiz.
 
 <i>* Daxlsiz oʻyin — darvozabon bitta ham gol oʻtkazmagan uchrashuv.</i>
