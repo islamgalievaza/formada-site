@@ -22,7 +22,7 @@ sources:
 draft: true
 ---
 
-Bu yangilik emas, tahririyat fikri.
+Bu yangilik emas, tahririyat fikri. Sanalar va manbalar — [mezbon turnirlar tahlilimizda](/uz/zhurnal/2027-uzbekistan-hozyain-chempionaty-kalendar/).
 
 2027-yilda Oʻzbekiston beshta yirik turnirga mezbonlik qiladi: U-17 futbol Osiyo kubogi (12–29-may), IBSA oʻyinlari (26-may – 6-iyun), para-atletika jahon chempionati (19–27-iyun), qilichbozlik jahon chempionati (20–28-iyul) va U-20 futbol JCh (17-sentabrdan). Bizningcha, asosiy savol «uddalaymizmi» emas, «odamlar keladimi».
 
@@ -42,6 +42,6 @@ Biz uchun eng qimmat natija mehmonlarning medallari emas, turnirdan keyin nechta
 
 Biz yanglishishimiz mumkin: tashkilotchilar allaqachon yagona taqvim va chiptalar savdosini tayyorlayotgan boʻlishi mumkin, biz shunchaki bilmaymiz. Unda bu matn tanbeh emas, eslatma.
 
-## Xulosa
+## Nimani soʻraymiz
 
-Uchta narsani soʻraymiz: beshta turnirning yagona ochiq taqvimi, haftalar emas, oylar oldin chiptalar va seksiyalardagi bolalar uchun bepul oʻrinlar. Qolgani tashkilotchilarga bogʻliq. Biz sanalarni [2027-yil taqvimimizda](/uz/kalendar-2027/) kuzatib boramiz va yangi maʼlumot chiqqanda yangilaymiz.
+Uchta narsani soʻraymiz: beshta turnirning yagona ochiq taqvimi, haftalar emas, oylar oldin chiptalar va seksiyalardagi bolalar uchun bepul oʻrinlar. Qolgani tashkilotchilarga bogʻliq. Biz sanalarni [2027-yil taqvimimizda](/ru/kalendar-2027/) kuzatib boramiz va yangi maʼlumot chiqqanda yangilaymiz.

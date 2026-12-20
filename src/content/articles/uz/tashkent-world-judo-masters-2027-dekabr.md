@@ -2,7 +2,7 @@
 lang: uz
 slug: tashkent-world-judo-masters-2027-dekabr
 title: "Toshkent 2027-yil dekabrida World Judo Masters oʻtkazadi, ochkolar OI-2028 reytingiga ketadi"
-seo_title: "Toshkent World Judo Masters 2027: sana va 2028 Olimpiadasi ochkolari"
+seo_title: "Toshkent World Judo Masters 2027: dekabr va olimpiya ochkolari"
 description: "Toshkent 2027-yil dekabrida World Judo Masters seriyasidagi turnirni birinchi marta oʻtkazadi. Hujjatni Dushanbeda Marius Vizer va Azizjon Kamilov imzoladi."
 kicker: "Dzyudo"
 summary:
@@ -23,6 +23,6 @@ Federatsiya maʼlumotiga koʻra, 19-dekabr kuni Dushanbeda Xalqaro dzyudo federa
 
 Asosiy jihat — olimpiya saralashi: Toshkentda dzyudochilar toʻplagan barcha reyting ochkolari 2028-yil Los-Anjeles Olimpiya oʻyinlari saralash reytingiga toʻliq hisoblanadi. Aniq sana va oʻtkazilish joyini federatsiya hali aytmadi.
 
-## Bu nimani anglatadi
+## Dzyudochilar nima oladi
 
-Oʻzbek dzyudochilari uchun bu olimpiya ochkolari uchun uyda, uzoq safarsiz kurashish imkoni. Bizningcha, ochkolar toʻliq hisoblanadigan uy turniri terma jamoaga sezilarli ustunlik beradi. Federatsiya sana va arenani eʼlon qilganda yozamiz. Reyting kurashining yangi misoli — [Dushanbedagi «Masters» sovrindori Shahram Ahadov](/uz/zhurnal/ahadov-prizer-dzyudo-masters-dushanbe-2026/).
+Oʻzbek dzyudochilari uchun bu olimpiya ochkolari uchun uyda, uzoq safarsiz kurashish imkoni. Bizningcha, ochkolar toʻliq hisoblanadigan uy turniri terma jamoaga sezilarli ustunlik beradi. Federatsiya sana va arenani eʼlon qilganda yozamiz va turnirni [2027-yil taqvimiga](/ru/kalendar-2027/) qoʻshamiz. Reyting kurashining yangi misoli — [Dushanbedagi «Masters» sovrindori Shahram Ahadov](/uz/zhurnal/ahadov-prizer-dzyudo-masters-dushanbe-2026/).

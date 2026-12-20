@@ -2,7 +2,7 @@
 lang: uz
 slug: 2027-uzbekistan-hozyain-chempionaty-kalendar
 title: "2027-yilda Oʻzbekiston uchta jahon birinchiligiga mezbon boʻladi: U-20, qilichbozlik, para-atletika"
-seo_title: "2027 U-20 jahon chempionati Oʻzbekistonda: sanalar va yana 3 turnir"
+seo_title: "U-20 JCh 2027 Oʻzbekistonda: sanalar va yana 3 turnir"
 description: "Mayda U-17 Osiyo kubogi, iyunda para-atletika, iyulda qilichbozlik, kuzda U-20 JCh: mezbon sifatida oʻtkazadigan turnirlar taqvimi va noaniq sanalar."
 kicker: "4 ta turnir"
 summary:
