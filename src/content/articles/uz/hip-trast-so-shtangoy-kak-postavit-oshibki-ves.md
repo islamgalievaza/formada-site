@@ -20,7 +20,7 @@ sources:
 draft: true
 ---
 
-Xip-trast* dumba uchun boshqa mashqlardan koʻproq qidiriladi va boshqalaridan koʻproq xato bajariladi. Odatiy holat shunday: grifga vazn osildi, chanoq koʻtarildi, bel egildi, ertasi kuni dumba emas, bel ogʻriydi. Bunga yoʻl qoʻymaslikni koʻrib chiqamiz.
+Xip-trast* — dumba uchun asosiy mashqlardan biri, unda xato qilish oson. Odatiy holat shunday: grifga vazn osildi, chanoq koʻtarildi, bel egildi, ertasi kuni dumba emas, bel ogʻriydi. Bunga yoʻl qoʻymaslikni koʻrib chiqamiz.
 
 ## Bu nima va nega kerak
 

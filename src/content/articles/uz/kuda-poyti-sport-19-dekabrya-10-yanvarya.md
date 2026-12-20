@@ -38,7 +38,7 @@ Kechqurun «Meridian» (Beshqoʻrgʻon) va Smash Tennis Academy'da tennis havask
 
 Sindarov Chess Academy shaxmat turniri Yunusobod gallereyasida (Yunusobod-4, 84) boʻladi. U Jovohir Sindarovning jahon chempionatidagi gʻalabasi sharafiga oʻtkaziladi, bolalar ham, kattalar ham oʻynaydi, sovrin jamgʻarmasi 5 mln soʻm. Qatnashish roʻyxatdan oʻtish orqali, tashkilotchi aloqasi [afisha sahifasida](/uz/afisha/chess-sindarov-academy-yunusabad-20dec/). Boshlanish vaqtini tashkilotchilar aytmagan.
 
-RTShOR'da (Yalangach massivi) tennis: 11:00 da havaskor erkaklar yakkalik turniri, 12:00 da aralash juftliklar uchun yangi yil mikst-amerikanosi*. Badal 400 000 va 350 000 soʻm, tashkilotchining oʻziga toʻlanadi, qatnashishni ham u tasdiqlaydi. [Yakkalik](/uz/afisha/tennis-men-singles-rtshor-20dec/), [mikst](/uz/afisha/tennis-americano-mix-rtshor-20dec/).
+RTShOR'da (Yalangach massivi) tennis: 17:00 da havaskor erkaklar yakkalik turniri, 12:00 da aralash juftliklar uchun yangi yil mikst-amerikanosi*. Badal 400 000 va 350 000 soʻm, tashkilotchining oʻziga toʻlanadi, qatnashishni ham u tasdiqlaydi. [Yakkalik](/uz/afisha/tennis-men-singles-rtshor-20dec/), [mikst](/uz/afisha/tennis-americano-mix-rtshor-20dec/).
 
 ## Bayramlar oraligʻida
 
@@ -50,9 +50,9 @@ RTShOR'da (Yalangach massivi) tennis: 11:00 da havaskor erkaklar yakkalik turnir
 
 1-yanvar, juma kuni ikki variant bor.
 
-Yangi yil ploggingi* bepul. Yigʻilish 14:30 da, start 15:00 da Taras Shevchenko koʻchasi, 21-uydagi KFC yonidan. Masofa 3 yoki 5 km, yugurib yoki yurib, qop va qoʻlqop beriladi. Marraga qayta ishlangan plastikdan medal, choy va mandarin tayyor. Oʻrinlar kam, roʻyxatdan oʻtish [begaem.uz](https://begaem.uz/events/plogging012027/2027-01-01-tashkent) saytida. [Tadbir sahifasi](/uz/afisha/new-year-plogging-2027/).
+Yangi yil ploggingi* bepul. Yigʻilish 14:30 da, start 15:00 da Taras Shevchenko koʻchasi, 21-uydagi KFC yonidan. Masofa 3 yoki 5 km, yugurib yoki yurib, qop va qoʻlqop beriladi. Marraga qayta ishlangan plastikdan medal, choy va mandarin tayyor. Qatnashish roʻyxatdan oʻtish bilan: [begaem.uz](https://begaem.uz/events/plogging012027/2027-01-01-tashkent) saytida. [Tadbir sahifasi](/uz/afisha/new-year-plogging-2027/).
 
-Yangi yil yugurishi 2027 boshqacha tuzilgan. Maʼlumotni Tashkent Runners Telegram kanalidan oldik, ikkinchi manba hozircha yoʻq: shartlarni tashkilotchilardan tekshirib oling. Masofalar 2027 m, 7, 21 yoki 42 km, siz ularni xohlagan joyda 00:00 dan 23:59 gacha yugurasiz va natijani ilovada tasdiqlaysiz. Oflayn marra Toshkent markazida, u yerda choy, mandarin va bolalar maydoni bor. Roʻyxatdan oʻtish 25-dekabrgacha yoki 270 ishtirokchi yigʻilguncha davom etadi. Narx va marra joyini tashkilotchilar hali eʼlon qilmagan. [Tadbir sahifasi](/uz/afisha/ng-run-tashkent-2027/).
+Yangi yil yugurishi 2027 boshqacha tuzilgan. Maʼlumotni Tashkent Runners Telegram kanali va ngruntashkent.uz saytidan oldik. Masofalar 2027 m, 7, 21 yoki 42 km, siz ularni xohlagan joyda 00:00 dan 23:59 gacha yugurasiz va tashkilotchilarga yugurish trekini yuborasiz. Toshkentdagi oflayn marra Taras Shevchenko koʻchasi, 21 uyda, 12:00 dan 16:00 gacha: u yerda choy, mandarin va bolalar maydoni bor. Roʻyxatdan oʻtish 25-dekabrgacha yoki 270 ishtirokchi yigʻilguncha davom etgan; 20-dekabr holatiga sayt «roʻyxatdan oʻtish yopilgan» deb koʻrsatadi. Narxni tashkilotchilar koʻrsatmagan. [Tadbir sahifasi](/uz/afisha/ng-run-tashkent-2027/).
 
 ## Bayramdan keyin
 
