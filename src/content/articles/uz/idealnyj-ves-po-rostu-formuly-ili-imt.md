@@ -7,7 +7,7 @@ description: "Boʻyi 170 sm erkak uchun ideal vazn: Devin formulasi 66,2 kg, Xam
 kicker: "Ideal vazn"
 summary:
   - "Boʻy 170 sm: Devin formulasi erkakka 66,2 kg, Xamvi 67,8 kg beradi, BMI boʻyicha norma 53,5–72 kg"
-  - "Formulalarni dori dozasini hisoblash uchun oʻylab topishgan, goʻzallik uchun emas"
+  - "Devin formulasi dori dozasini hisoblash uchun oʻylab topilgan, goʻzallik uchun emas"
   - "JSST yagona raqam bermaydi: kattalar uchun BMI 18,5–24,9 normadir"
   - "Formula mushak va yogʻni koʻrmaydi. Bu maqola shifokor oʻrnini bosmaydi"
 rubric: razbor
@@ -55,7 +55,7 @@ Ikkala formulani va BMI 18,5–24,9 oraligʻini hisobladik.
 
 Vazn kilogrammda. Hisob 152 sm dan boshlandi.
 
-Ayollarda ikkala formula deyarli mos tushadi, erkaklarda 190 sm da Xamvi Devindan 5,6 kg yuqori. Ikkalasi ham BMI koridori ichida, uning pastki va oʻrta qismida.
+Ayollarda ikkala formula deyarli mos tushadi, erkaklarda 190 sm da Xamvi Devindan 5,6 kg yuqori. Ikkalasi ham BMI koridori ichida: ayollarda pastki va oʻrta qismida, baland boʻyli erkaklarda Xamvi yuqori chegaraga deyarli taqalgan.
 
 ## Nega koridor formuladan keng
 
