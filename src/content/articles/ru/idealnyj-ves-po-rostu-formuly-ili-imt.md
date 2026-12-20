@@ -20,7 +20,7 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
   - title: "Formada: калькулятор ИМТ"
     url: https://formada.uz/ru/kalkulyator/imt/
-draft: true
+draft: false
 ---
 
 Мужчина, рост 170 см. Спрашиваем у трёх способов, сколько ему весить. Формула Девина отвечает 66,2 кг. Формула Хамви 67,8 кг. Индекс массы тела* говорит, что нормой считается всё от 53,5 до 72 кг. Разброс почти в 19 кг, и ни один ответ не «неправильный».

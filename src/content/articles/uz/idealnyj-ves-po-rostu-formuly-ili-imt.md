@@ -20,7 +20,7 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
   - title: "Formada: BMI kalkulyatori"
     url: https://formada.uz/ru/kalkulyator/imt/
-draft: true
+draft: false
 ---
 
 Boʻyi 170 sm erkak qancha vazn tortishi kerak? Uch usulga savol beramiz. Devin formulasi 66,2 kg deydi. Xamvi formulasi 67,8 kg. Tana massasi indeksi* esa 53,5 dan 72 kg gacha hammasini norma deb hisoblaydi. Farq deyarli 19 kg, lekin birortasi xato emas.
