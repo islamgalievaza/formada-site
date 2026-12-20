@@ -23,7 +23,7 @@ draft: true
 
 Futbol boʻyicha oxirgi sutkadagi yangiliklar. Hammasi klublar va liganing Instagramdagi xabarlariga asoslangan.
 
-**Neʼmatov, «Neftchi»da.** Fargʻona klubi Oʻzbekiston terma jamoasi darvozaboni Abduvohid Neʼmatov rasman «Neftchi» futbolchisiga aylanganini eʼlon qildi. Klub maʼlumotiga koʻra, 26 yoshli darvozabon «Nasaf» safida 209 uchrashuvda maydonga tushgan va 89 tasida darvozasini daxlsiz saqlagan. Bitim shartlari va shartnoma muddati postda keltirilmagan.
+**Neʼmatov, «Neftchi»da.** Fargʻona klubi Oʻzbekiston terma jamoasi darvozaboni Abduvohid Neʼmatov rasman «Neftchi» futbolchisiga aylanganini eʼlon qildi. Klub maʼlumotiga koʻra, 25 yoshli darvozabon «Nasaf» safida 209 uchrashuvda maydonga tushgan va 89 tasida darvozasini daxlsiz saqlagan. Bitim shartlari va shartnoma muddati postda keltirilmagan.
 
 **Choriyev, yil gʻoli muallifi.** Professional futbol ligasi Azizbek Choriyev Superliga-2026 yil gʻoli muallifi boʻlganini xabar qildi. Post — video; gol qaysi klub uchun va qaysi oʻyinda urilgani izohdan koʻrinmaydi.
 
