@@ -3,10 +3,10 @@ lang: uz
 slug: kuda-poyti-sport-19-dekabrya-10-yanvarya
 title: "Toshkentda 19-dekabrdan 10-yanvargacha sportga qayerga borish mumkin: janglar, shaxmat, tennis, yugurish"
 seo_title: "Toshkent sport afishasi: 19-dekabr – 10-yanvar, narx va joylar"
-description: "Bugun OCTAGON 94, 20-dekabrda Sindarov Chess Academy shaxmat turniri, havaskor tennis va 1-yanvardagi ikki yugurish: sana, joy, narx, roʻyxatdan oʻtish."
+description: "Afisha.uz maʼlumotiga koʻra 19-dekabrda OCTAGON 94, 20-dekabrda Sindarov Chess Academy shaxmat turniri, havaskor tennis va 1-yanvardagi ikki yugurish: sana, joy, narx, roʻyxatdan oʻtish."
 kicker: "19.12 – 10.01"
 summary:
-  - "Bugun, 19-dekabrda Humo Arenada OCTAGON mavsumining finali: chiptalar 50 000 dan 700 000 soʻmgacha, 12 yoshdan"
+  - "Afisha.uz maʼlumotiga koʻra, 19-dekabrda Humo Arenada OCTAGON mavsumining finali: chiptalar 50 000 dan 700 000 soʻmgacha, 12 yoshdan"
   - "20-dekabr, yakshanba kuni Yunusobodda Sindarov Chess Academy shaxmat turniri, sovrin jamgʻarmasi 5 mln soʻm"
   - "1-yanvarda ikki yugurishga chiqish mumkin: bepul plogging* va 2027-yilgi Yangi yil yugurishi, istalgan joyda yugurish mumkin"
 rubric: sport
@@ -28,9 +28,9 @@ draft: true
 
 Afisha'dan 10-yanvargacha tomosha qilish yoki qatnashish mumkin boʻlgan narsalarni yigʻdik. Maʼlumotlar tashkilotchilardan olingan, shuning uchun uydan chiqishdan oldin tadbir sahifasida vaqt va joyni tekshirib oling: ular oʻzgargan boʻlishi mumkin. Filtrli toʻliq roʻyxat — [sport afishasida](/uz/afisha/).
 
-## Bugun, shanba, 19-dekabr
+## Shanba, 19-dekabr
 
-Soat 17:00 da Humo Arenada OCTAGON 94: Final Chapter boshlanadi. Bu OCTAGON ligasi mavsumining finali: unvon uchun jang va Mamedov bilan Mirzamatovning uchinchi jangi. Chiptalar 50 000 dan 700 000 soʻmgacha, 12 yoshdan kiritiladi. [Tadbir sahifasi](/uz/afisha/octagon-94/).
+Afisha.uz maʼlumotiga koʻra, soat 17:00 da Humo Arenada OCTAGON 94: Final Chapter boshlanadi (sanani faqat afisha boʻyicha tekshirdik). Bu OCTAGON ligasi mavsumining finali: unvon uchun jang va Mamedov bilan Mirzamatovning uchinchi jangi. Chiptalar 50 000 dan 700 000 soʻmgacha, 12 yoshdan kiritiladi. [Tadbir sahifasi](/uz/afisha/octagon-94/).
 
 Kechqurun «Meridian» (Beshqoʻrgʻon) va Smash Tennis Academy'da tennis havaskorlari oʻynaydi. Bu arizalar boʻyicha yopiq turnirlar: oldindan yozilganlargina qatnasha oladi.
 
@@ -52,7 +52,7 @@ RTShOR'da (Yalangach massivi) tennis: 11:00 da havaskor erkaklar yakkalik turnir
 
 Yangi yil ploggingi* bepul. Yigʻilish 14:30 da, start 15:00 da Taras Shevchenko koʻchasi, 21-uydagi KFC yonidan. Masofa 3 yoki 5 km, yugurib yoki yurib, qop va qoʻlqop beriladi. Marraga qayta ishlangan plastikdan medal, choy va mandarin tayyor. Oʻrinlar kam, roʻyxatdan oʻtish [begaem.uz](https://begaem.uz/events/plogging012027/2027-01-01-tashkent) saytida. [Tadbir sahifasi](/uz/afisha/new-year-plogging-2027/).
 
-Yangi yil yugurishi 2027 boshqacha tuzilgan. Masofalar 2027 m, 7, 21 yoki 42 km, siz ularni xohlagan joyda 00:00 dan 23:59 gacha yugurasiz va natijani ilovada tasdiqlaysiz. Oflayn marra Toshkent markazida, u yerda choy, mandarin va bolalar maydoni bor. Roʻyxatdan oʻtish 25-dekabrgacha yoki 270 ishtirokchi yigʻilguncha davom etadi. Narx va marra joyini tashkilotchilar hali eʼlon qilmagan. [Tadbir sahifasi](/uz/afisha/ng-run-tashkent-2027/).
+Yangi yil yugurishi 2027 boshqacha tuzilgan. Maʼlumotni Tashkent Runners Telegram kanalidan oldik, ikkinchi manba hozircha yoʻq: shartlarni tashkilotchilardan tekshirib oling. Masofalar 2027 m, 7, 21 yoki 42 km, siz ularni xohlagan joyda 00:00 dan 23:59 gacha yugurasiz va natijani ilovada tasdiqlaysiz. Oflayn marra Toshkent markazida, u yerda choy, mandarin va bolalar maydoni bor. Roʻyxatdan oʻtish 25-dekabrgacha yoki 270 ishtirokchi yigʻilguncha davom etadi. Narx va marra joyini tashkilotchilar hali eʼlon qilmagan. [Tadbir sahifasi](/uz/afisha/ng-run-tashkent-2027/).
 
 ## Bayramdan keyin
 
