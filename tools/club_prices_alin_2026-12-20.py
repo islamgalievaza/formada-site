@@ -9,6 +9,7 @@ def p(kind, amount, note=None):
     if note: r["note"] = L(*note)
     return r
 PRICES = [
+    p("single", 200000, ("разовое занятие", "bir martalik mashgʻulot")),
     p("pack", 1200000, ("8 занятий в месяц, все направления", "oyiga 8 mashgʻulot, barcha yoʻnalishlar")),
     p("pack", 1400000, ("12 занятий в месяц, все направления", "oyiga 12 mashgʻulot, barcha yoʻnalishlar")),
     p("3m", 2700000, ("акция до февраля: 3 месяца по 8 занятий", "fevralgacha aksiya: 3 oy, oyiga 8 mashgʻulot")),

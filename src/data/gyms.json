@@ -14304,6 +14304,17 @@
   "instagram": "https://www.instagram.com/a_lin_alpha_gravity2025/",
   "prices": [
    {
+    "kind": "single",
+    "amount": 200000,
+    "source": "https://instagram.com/a_lin_alpha_gravity2025",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "разовое занятие",
+     "uz": "bir martalik mashgʻulot"
+    }
+   },
+   {
     "kind": "pack",
     "amount": 1200000,
     "source": "https://instagram.com/a_lin_alpha_gravity2025",
