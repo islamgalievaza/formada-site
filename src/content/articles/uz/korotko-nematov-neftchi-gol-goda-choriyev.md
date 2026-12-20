@@ -29,7 +29,7 @@ Futbol boʻyicha oxirgi sutkadagi yangiliklar. Hammasi klublar va liganing Insta
 
 **Yil murabbiyi.** Bundan oldin liga Superliga-2026 eng yaxshi murabbiyi nomzodlarining yakuniy uchligini koʻrsatdi. Ismlar izohda yoʻq, faqat videoda.
 
-## Bizning bahomiz
+## Nega bu muhim
 
 «Neftchi» uchun terma jamoa darvozaboni, mavsumga daʼvo. «Nasaf» esa tajribali darvozabonni yoʻqotdi; klub darvozaga kimni qoʻyishi keyingi mavsumga taʼsir qiladi. Biz uchta mavzu ichida buni eng muhim deb hisoblaymiz, ammo bitim summasi nomaʼlum, shuning uchun baholarimiz cheklangan.
 

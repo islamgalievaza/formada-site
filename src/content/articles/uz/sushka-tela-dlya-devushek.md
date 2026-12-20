@@ -5,10 +5,10 @@ title: "Qizlar uchun tanani quritish: menyu va zararsiz mashqlar"
 description: "Qizlar uchun quritish nima, kimga kerak, qancha kaloriya va oqsil yeyish, kunlik namunaviy menyu, haftalik mashq rejasi va quritishni qachon toʻxtatish kerak."
 kicker: "2 g oqsil/kg"
 summary:
-  - "Quritish — mushakni saqlab ozish: kichik defitsit, koʻp oqsil va kuch mashqlari"
+  - "Quritish deganda mushakni saqlab ozish tushuniladi. Kichik defitsit, koʻp oqsil, kuch mashqlari"
   - "Defitsit 10–20%, oqsil kilosiga 1,6–2,2 g, yogʻ kilosiga kamida 0,8 g"
   - "Mashqlar: haftasiga 3–4 kuch mashqi va 8–10 ming qadam"
-  - "Hayz yoʻqolsa, bosh aylansa yoki kuch qolmasa — quritishni toʻxtating va shifokorga boring"
+  - "Hayz yoʻqolsa, bosh aylansa yoki kuch qolmasa, quritishni toʻxtating va shifokorga boring"
 rubric: guide
 date: 2026-12-05
 author: "Formada tahririyati"
@@ -20,7 +20,7 @@ sources:
 draft: false
 ---
 
-Zalda quritish (sushka) deb yogʻ ketib, mushak qoladigan ozishni aytishadi. Vazn juda oz kamaysa ham, tana relyefliroq boʻladi. Allaqachon zalga qatnaydigan va vazni meʼyorda boʻlgan qiz uchun bu mantiqiy keyingi qadam. Ortiqcha 15 kg boʻlgan qiz uchun «quritish» — oddiy ozish, va uni [asosiy rejadan](/uz/zhurnal/kak-pohudet-bez-golodovok-plan/) boshlagan maʼqul.
+Zalda quritish (sushka) deb yogʻ ketib, mushak qoladigan ozishni aytishadi. Vazn juda oz kamaysa ham, tana relyefliroq boʻladi. Zalga allaqachon qatnaydigan, vazni meʼyorda qiz uchun bu mantiqiy keyingi qadam. Ortiqcha 15 kg boʻlsa, «quritish» oddiy ozishning oʻzi, uni [asosiy rejadan](/uz/zhurnal/kak-pohudet-bez-golodovok-plan/) boshlagan maʼqul.
 
 ## Quritish kimga kerak
 
@@ -49,9 +49,9 @@ Nega defitsit oddiy ozishdagidan kichik: yogʻ qancha kam boʻlsa, u bilan birga
 
 ## Uglevodsiz quritish kerakmi
 
-Yoʻq. Uglevoddan butunlay voz kechish suv hisobiga tarozida tez minus beradi, mashqlar esa sust boʻlib qoladi. Uglevod — kuch mashqlari uchun yoqilgʻi. Ularni mashq atrofida (zaldan 1,5–2 soat oldin boʻtqa, keyin garnir) saqlab, dam olish kunlari kamroq yegan oqilona.
+Yoʻq. Uglevoddan butunlay voz kechish suv hisobiga tarozida tez minus beradi, mashqlar esa sust boʻlib qoladi. Uglevod kuch mashqlari uchun yoqilgʻi vazifasini oʻtaydi. Uni mashq atrofida (zaldan 1,5–2 soat oldin boʻtqa, keyin garnir) yeb, dam olish kunlari kamroq yegan maʼqul.
 
-«Uglevod almashinuvi», keto va boshqa sxemalar kaloriyani shunday ushlash qulay boʻlsa, mumkin. Yogʻ yoqish uchun alohida afzalligi yoʻq — kaloriya va oqsil hal qiladi.
+«Uglevod almashinuvi», keto va boshqa sxemalar kaloriyani shunday ushlash qulay boʻlsa, mumkin. Yogʻ yoqishda ularning alohida afzalligi yoʻq. Kaloriya va oqsil hal qiladi.
 
 ## Quritish kuni menyusi (taxminan 1500 kkal, 140 g oqsil)
 
@@ -85,11 +85,11 @@ Asosiy xato — quritishda «kardio (yugurish, velosiped, uzoq yurish) va yengil
 
 Yondashuvlar: 8–12 takrordan 3–4 ta, oxirgi 1–2 takror ogʻir boʻlishi kerak. Dumba va oyoq uchun koʻproq mashqlar — [dumba mashqlari](/uz/uprazhneniya/yagoditsy/) boʻlimida.
 
-Qadamlar — quritishda asosiy «yogʻ yoquvchi». Har kungi intensiv kardiodan farqli oʻlaroq, kuniga 8–10 ming qadam tiklanishga deyarli xalaqit bermaydi.
+Quritishda asosiy «yogʻ yoquvchi» qadamlar. Har kungi intensiv kardiodan farqli oʻlaroq, kuniga 8–10 ming qadam tiklanishga deyarli xalaqit bermaydi.
 
 ## Quritishda vazn nega oʻzgarmasligi mumkin
 
-Quritishda tarozi oddiy ozishdagidan koʻproq aldaydi. Yogʻ oz ketadi — haftasiga 200–400 g, sikl, tuz va mashqlar tufayli suv tebranishi esa 1–2 kg boʻladi. Shuning uchun faqat vaznga qaramang:
+Quritishda tarozi oddiy ozishdagidan koʻproq aldaydi. Yogʻ oz ketadi, haftasiga 200–400 g. Sikl, tuz va mashqlar tufayli suv tebranishi esa 1–2 kg boʻladi. Shuning uchun faqat vaznga qaramang:
 
 | Nimani kuzatish | Qanchalik tez-tez |
 |---|---|
@@ -102,7 +102,7 @@ Bel kichraysa va ishchi ogʻirliklar saqlansa — tarozi tursa ham, quritish to�
 
 ## Quritishdan qanday chiqish
 
-Eng koʻp uchraydigan xato — quritishdan keyin «xursandchilikdan» darhol eski ovqatlanishga qaytish. Ikki oyda ketgan hamma narsa bir-ikki haftada qaytadi. Asta-sekin chiqing: saqlash meʼyoriga yetguncha har hafta asosan uglevod hisobiga 100–150 kkal qoʻshing. Oqsil va mashqlarni oʻzgartirmang.
+Eng koʻp uchraydigan xato — quritishdan keyin «xursandchilikdan» darhol eski ovqatlanishga qaytish. Ikki oyda ketganning hammasi bir-ikki haftada qaytadi. Asta-sekin chiqing: saqlash meʼyoriga yetguncha har hafta asosan uglevod hisobiga 100–150 kkal qoʻshing. Oqsil va mashqlarni oʻzgartirmang.
 
 ## Quritish qancha davom etadi
 
@@ -118,10 +118,10 @@ Quritishni toʻxtating va shifokorga boring, agar:
 - kuch koʻrsatkichlari bir necha hafta ketma-ket tushsa;
 - kun boʻyi ovqat haqida oʻylasangiz, koʻp yeyish bilan buzilishlar boshlansa.
 
-Bu defitsit juda katta yoki juda uzoq davom etayotganining belgilari. Ovqat yetishmasligi tufayli hayz yoʻqolishi shifokor eʼtiborini talab qiladigan holat.
+Bu defitsit juda katta yoki juda uzoq davom etayotganini koʻrsatadi. Ovqat yetishmagani uchun hayz yoʻqolsa, shifokorga koʻrinish kerak.
 
 ## Quritishda nima kerak emas
 
-- Siydik haydovchi va «yogʻ yoquvchilar» — batafsil [choy, kapsula va yogʻ yoquvchilar tahlilimizda](/uz/zhurnal/chay-kapsuly-zhiroszhigateli-dlya-pohudeniya/).
-- Suratdan oldin suvni keskin kamaytirish — xavfli va deyarli hech narsa bermaydi.
+- Siydik haydovchi va «yogʻ yoquvchilar» kerak emas. Batafsil [choy, kapsula va yogʻ yoquvchilar tahlilimizda](/uz/zhurnal/chay-kapsuly-zhiroszhigateli-dlya-pohudeniya/).
+- Suratdan oldin suvni keskin kamaytirmang, bu xavfli va deyarli hech narsa bermaydi.
 - Dugona yoki blogerning menyusi boʻyicha quritish: kaloriya sizning vazn va faolligingizga qarab hisoblanadi.

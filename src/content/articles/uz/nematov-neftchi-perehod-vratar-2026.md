@@ -2,7 +2,7 @@
 lang: uz
 slug: nematov-neftchi-perehod-vratar-2026
 title: "Neʼmatov «Nasaf»dan «Neftchi»ga oʻtdi"
-seo_title: "Abduvohid Neʼmatov «Neftchi»da: terma darvozaboni klubni almashtirdi"
+seo_title: "Neʼmatov «Neftchi»da: terma darvozaboni klubni almashtirdi"
 description: "Oʻzbekiston terma jamoasi darvozaboni Abduvohid Neʼmatov «Neftchi» futbolchisiga aylandi. «Nasaf»da 209 oʻyin oʻtkazib, 89 tasida darvozasini daxlsiz saqlagan."
 kicker: "Transfer"
 summary:
