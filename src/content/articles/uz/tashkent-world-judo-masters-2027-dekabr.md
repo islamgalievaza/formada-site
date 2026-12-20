@@ -14,7 +14,7 @@ date: 2026-12-19
 sources:
   - title: "Oʻzbekiston dzyudo federatsiyasi (Instagram): Toshkent World Judo Masters 2027 mezboni"
     url: https://www.instagram.com/p/DhI2wymn6LR/
-draft: true
+draft: false
 ---
 
 2027-yil dekabrida Toshkent tarixda birinchi marta World Judo Masters seriyasidagi turnirga mezbonlik qiladi. Bu haqda Oʻzbekiston dzyudo federatsiyasi Instagramda xabar berdi.

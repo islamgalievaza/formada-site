@@ -19,7 +19,7 @@ sources:
     url: https://gov.uz/oz/sport/news/view/202259
   - title: "Kun.uz: FIFA 2027-yilgi U-20 JCh sanalarini tasdiqladi, 23.10.2026"
     url: https://kun.uz/en/news/2026/10/23/fifa-confirms-dates-for-2027-u-20-world-cup-in-uzbekistan-and-azerbaijan
-draft: true
+draft: false
 ---
 
 Bu yangilik emas, tahririyat fikri. Sanalar va manbalar — [mezbon turnirlar tahlilimizda](/uz/zhurnal/2027-uzbekistan-hozyain-chempionaty-kalendar/).

@@ -14,7 +14,7 @@ date: 2026-12-19
 sources:
   - title: "Федерация дзюдо Узбекистана (Instagram): Ташкент примет World Judo Masters 2027"
     url: https://www.instagram.com/p/DhI2wymn6LR/
-draft: true
+draft: false
 ---
 
 В декабре 2027 года Ташкент впервые в истории примет турнир серии World Judo Masters. Об этом сообщила Федерация дзюдо Узбекистана в Instagram.

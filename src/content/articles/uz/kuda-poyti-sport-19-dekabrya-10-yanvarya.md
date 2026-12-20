@@ -23,7 +23,7 @@ sources:
     url: https://begaem.uz/events/plogging012027/2027-01-01-tashkent
   - title: "PlayOn: havaskor tennis turnirlari"
     url: https://playon.uz/tournaments/cmxd6nh4j00q001pld6zejmeo
-draft: true
+draft: false
 ---
 
 Afisha'dan 10-yanvargacha tomosha qilish yoki qatnashish mumkin boʻlgan narsalarni yigʻdik. Maʼlumotlar tashkilotchilardan olingan, shuning uchun uydan chiqishdan oldin tadbir sahifasida vaqt va joyni tekshirib oling: ular oʻzgargan boʻlishi mumkin. Filtrli toʻliq roʻyxat — [sport afishasida](/uz/afisha/).

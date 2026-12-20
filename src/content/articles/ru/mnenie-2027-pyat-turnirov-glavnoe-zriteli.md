@@ -19,7 +19,7 @@ sources:
     url: https://gov.uz/oz/sport/news/view/202259
   - title: "Kun.uz: FIFA подтвердила даты ЧМ U-20 2027, 23.10.2026"
     url: https://kun.uz/en/news/2026/10/23/fifa-confirms-dates-for-2027-u-20-world-cup-in-uzbekistan-and-azerbaijan
-draft: true
+draft: false
 ---
 
 Это мнение редакции, а не новость. Даты и источники — в [нашем разборе турниров-хозяев](/ru/zhurnal/2027-uzbekistan-hozyain-chempionaty-kalendar/).

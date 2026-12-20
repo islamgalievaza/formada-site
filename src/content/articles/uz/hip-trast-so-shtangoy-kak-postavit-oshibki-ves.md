@@ -17,7 +17,7 @@ sources:
     url: https://formada.uz/uz/uprazhnenie/yagodichnyy-most-so-shtangoy/
   - title: "NHS, Strength exercises"
     url: https://www.nhs.uk/live-well/exercise/strength-exercises/
-draft: true
+draft: false
 ---
 
 Xip-trast* — dumba uchun asosiy mashqlardan biri, unda xato qilish oson. Odatiy holat shunday: grifga vazn osildi, chanoq koʻtarildi, bel egildi, ertasi kuni dumba emas, bel ogʻriydi. Bunga yoʻl qoʻymaslikni koʻrib chiqamiz.

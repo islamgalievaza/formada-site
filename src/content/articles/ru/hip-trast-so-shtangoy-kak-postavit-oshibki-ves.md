@@ -17,7 +17,7 @@ sources:
     url: https://formada.uz/ru/uprazhnenie/yagodichnyy-most-so-shtangoy/
   - title: "NHS — Strength exercises"
     url: https://www.nhs.uk/live-well/exercise/strength-exercises/
-draft: true
+draft: false
 ---
 
 Хип-траст* — одно из главных упражнений на ягодицы, и при нём легко ошибиться. Типичная картина — человек нагрузил гриф, поднял таз, прогнулся в пояснице, а на следующий день болит спина, а не ягодицы. Разберём, как этого не допустить.

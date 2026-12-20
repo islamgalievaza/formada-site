@@ -21,7 +21,7 @@ sources:
     url: https://kun.uz/en/news/2024/12/04/uzbekistan-to-host-2027-fencing-world-championships
   - title: "Paralympic.org: чемпионаты мира по пара-атлетике"
     url: https://www.paralympic.org/athletics/competitions/world-championships
-draft: true
+draft: false
 ---
 
 Мы открыли наш [календарь спорта 2027](/ru/kalendar-2027/) и выписали из него турниры, которые Узбекистан принимает дома. Получилось четыре: три мировых первенства и Кубок Азии U-17.

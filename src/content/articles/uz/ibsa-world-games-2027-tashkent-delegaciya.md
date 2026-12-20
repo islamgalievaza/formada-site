@@ -17,7 +17,7 @@ sources:
     url: https://t.me/Minsportuz/99751
   - title: "Oʻzbekiston Sport vazirligi: Toshkent IBSA jahon oʻyinlari 2027 ga mezbonlik qiladi"
     url: https://gov.uz/oz/sport/news/view/202259
-draft: true
+draft: false
 ---
 
 Koʻzi ojizlar sporti xalqaro federatsiyasi (IBSA) delegatsiyasi Oʻzbekistonga tashrifini yakunladi. Bu haqida 19-dekabrda Sport vazirligi xabar berdi. Safar maqsadi — 2027-yilda Toshkentda oʻtkazish rejalashtirilgan IBSA jahon oʻyinlariga tayyorgarlik.

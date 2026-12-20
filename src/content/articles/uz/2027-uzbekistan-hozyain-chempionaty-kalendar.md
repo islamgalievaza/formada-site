@@ -21,7 +21,7 @@ sources:
     url: https://kun.uz/en/news/2024/12/04/uzbekistan-to-host-2027-fencing-world-championships
   - title: "Paralympic.org: para-atletika jahon chempionatlari"
     url: https://www.paralympic.org/athletics/competitions/world-championships
-draft: true
+draft: false
 ---
 
 Biz [2027-yil sport taqvimimizni](/ru/kalendar-2027/) ochib, Oʻzbekiston oʻz uyida oʻtkazadigan turnirlarni ajratib oldik. Toʻrtta chiqdi — uchta jahon birinchiligi va U-17 Osiyo kubogi.
