@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DhLHhXcscXS/
   - title: "Oʻzbekiston dzyudo federatsiyasi (Instagram): Toʻraboyev, «Masters» chempioni"
     url: https://www.instagram.com/p/DhLHdIft3l7/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston terma jamoasi dzyudochisi Muzaffarbek Toʻraboyev Dushanbedagi «Masters» turnirida gʻolib boʻldi. Bu haqda Milliy olimpiya qoʻmitasi va Oʻzbekiston dzyudo federatsiyasi Instagramda xabar berdi.

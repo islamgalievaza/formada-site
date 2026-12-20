@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DhLHhXcscXS/
   - title: "Федерация дзюдо Узбекистана (Instagram): Турабоев, чемпион «Мастерс»"
     url: https://www.instagram.com/p/DhLHdIft3l7/
-draft: true
+draft: false
 ---
 
 Дзюдоист сборной Узбекистана Музаффарбек Турабоев выиграл турнир «Мастерс» в Душанбе. Об этом сообщили Национальный олимпийский комитет и Федерация дзюдо Узбекистана в Instagram.
