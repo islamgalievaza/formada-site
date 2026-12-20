@@ -14279,11 +14279,64 @@
    "ru": "Ташкент, проезд Тафаккур, 43",
    "uz": "Toshkent, Tafakkur yoʻlagi, 43"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ],
   "phone": "+998 90 935 15 19",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/a_lin_alpha_gravity2025/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "pack",
+    "amount": 1200000,
+    "source": "https://instagram.com/a_lin_alpha_gravity2025",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "8 занятий в месяц, все направления",
+     "uz": "oyiga 8 mashgʻulot, barcha yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1400000,
+    "source": "https://instagram.com/a_lin_alpha_gravity2025",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "12 занятий в месяц, все направления",
+     "uz": "oyiga 12 mashgʻulot, barcha yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2700000,
+    "source": "https://instagram.com/a_lin_alpha_gravity2025",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "акция до февраля: 3 месяца по 8 занятий",
+     "uz": "fevralgacha aksiya: 3 oy, oyiga 8 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/115-a-lin",
    "checked": "2026-12-14"
@@ -14300,7 +14353,11 @@
    "ac",
    "music",
    "towels"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Абонемент действует на все занятия студии. Акция на 3 месяца — до февраля.",
+   "uz": "Abonement studiyaning barcha mashgʻulotlariga amal qiladi. 3 oylik aksiya — fevralgacha."
+  }
  },
  {
   "slug": "atlantisfit-gym",
