@@ -61,13 +61,13 @@ Ayollarda ikkala formula deyarli mos tushadi, erkaklarda 190 sm da Xamvi Devinda
 
 JSST «ideal» raqam bermaydi. Kattalar uchun chegaralar: BMI 25 va undan yuqori ortiqcha vazn, 30 va undan yuqori semizlik. Orasi norma, bu koridor.
 
-Hisoblash oson: vaznni boʻyning metrdagi kvadratiga boʻlamiz. 170 sm uchun kvadrat 2,89, uni 18,5 va 24,9 ga koʻpaytirsak, 53,5 va 72,0 chiqadi. Qoʻlda hisoblamoqchi boʻlmasangiz, [BMI kalkulyatorimiz](/ru/kalkulyator/imt/) bor. Bolalar uchun bu jadval ishlamaydi, ularning chegaralari boshqa, biz buni [alohida yozganmiz](/ru/zhurnal/imt-u-detej-kak-chitat-who-5-19-let/).
+Hisoblash oson: vaznni boʻyning metrdagi kvadratiga boʻlamiz. 170 sm uchun kvadrat 2,89, uni 18,5 va 24,9 ga koʻpaytirsak, 53,5 va 72,0 chiqadi. Qoʻlda hisoblamoqchi boʻlmasangiz, [BMI kalkulyatorimiz](/uz/kalkulyator/imt/) bor. Bolalar uchun bu jadval ishlamaydi, ularning chegaralari boshqa, biz buni [alohida yozganmiz](/uz/zhurnal/imt-u-detej-kak-chitat-who-5-19-let/).
 
 ## Formula kimga yolgʻon aytadi
 
 Formula ham, BMI ham vazn nimadan iboratligini koʻrmaydi. Boʻyi 175 sm, vazni 85 kg kurashchi jadvalda normadan chiqib ketadi, aslida yogʻi oz. Mushaksiz, qorni katta odam esa Devin boʻyicha «normada», lekin sogʻligi yaxshi emas boʻlishi mumkin.
 
-Shuning uchun sport bilan shugʻullanuvchilarga bel aylanasi, oʻzini his qilish, kuch dinamikasi va tahlillarga qarashni maslahat beramiz. BMI koridori birinchi tekshiruv, umr boʻyi maqsad emas. Oqsil qancha kerakligini [alohida hisobladik](/ru/zhurnal/skolko-belka-nuzhno-v-den-po-vesu/).
+Shuning uchun sport bilan shugʻullanuvchilarga bel aylanasi, oʻzini his qilish, kuch dinamikasi va tahlillarga qarashni maslahat beramiz. BMI koridori birinchi tekshiruv, umr boʻyi maqsad emas. Oqsil qancha kerakligini [alohida hisobladik](/uz/zhurnal/skolko-belka-nuzhno-v-den-po-vesu/).
 
 Biz yagona «ideal» raqam ortidan quvmaslik kerak deb hisoblaymiz. Koridorni tanlang, oʻzingiz qayerdaligingizni koʻring va shifokor bilan tekshiring. Maqola shifokor maslahatini almashtirmaydi.
 
