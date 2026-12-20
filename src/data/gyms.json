@@ -25609,11 +25609,66 @@
    "ru": "Ташкент, 4-й квартал, 93",
    "uz": "Toshkent, 4-chi kvartal, 93"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 88 309 53 53",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/wellnessgym.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 80000,
+    "source": "https://instagram.com/wellnessgym.uz",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 60000,
+    "source": "https://instagram.com/wellnessgym.uz",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "для женщин",
+     "uz": "ayollar uchun"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://instagram.com/wellnessgym.uz",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений в месяц",
+     "uz": "oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://instagram.com/wellnessgym.uz",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, безлимит — каждый день",
+     "uz": "VIP, cheksiz — har kuni"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2096-wellness-gym",
    "checked": "2026-12-14"
@@ -25634,7 +25689,11 @@
    "hairdryer",
    "parking",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Зал работает круглосуточно. Обычный абонемент — 12 посещений в месяц, VIP — безлимит.",
+   "uz": "Zal kecha-kunduz ishlaydi. Oddiy abonement — oyiga 12 marta, VIP — cheksiz."
+  }
  },
  {
   "slug": "leras-berry",
