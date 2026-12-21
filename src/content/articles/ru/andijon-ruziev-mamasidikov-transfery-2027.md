@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DhLU31ACsF1/
   - title: "«Андижан» (Instagram): Темур Мамасидиков в «Андижане»"
     url: https://www.instagram.com/p/DhLZfW6C17d/
-draft: true
+draft: false
 ---
 
 Клуб «Андижан» вечером 20 декабря сообщил в Instagram о двух новых игроках. Оба перешли из «Бухары». Цифры ниже из публикаций самого клуба.

@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DhLU31ACsF1/
   - title: "«Andijon» (Instagram): Temur Mamasidiqov «Andijon»da"
     url: https://www.instagram.com/p/DhLZfW6C17d/
-draft: true
+draft: false
 ---
 
 «Andijon» klubi 20-dekabr kechqurun Instagramda ikki yangi futbolchi haqida xabar berdi. Ikkalasi ham «Buxoro»dan kelgan. Quyidagi raqamlar klubning oʻz postlaridan.
