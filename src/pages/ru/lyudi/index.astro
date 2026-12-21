@@ -4,22 +4,36 @@ import Crumbs from '../../../components/Crumbs.astro';
 import { INBOX } from '../../../i18n';
 import sport from '../../../data/sport.json';
 const people = sport.people as any[];
+// группы по видам спорта (SEO-завод 21.12): вид, где 2+ человека, — свой раздел, остальные — «Другие виды спорта»
+const cnt: Record<string, number> = {};
+for (const p of people) cnt[p.sport] = (cnt[p.sport] ?? 0) + 1;
+const groups: { name: string; id: string; list: any[] }[] = [];
+for (const [name, n] of Object.entries(cnt).sort((a, b) => b[1] - a[1])) if (n >= 2) groups.push({ name, id: 'g' + groups.length, list: people.filter((p) => p.sport === name) });
+const rest = people.filter((p) => cnt[p.sport] < 2);
+if (rest.length) groups.push({ name: 'Другие виды спорта', id: 'g' + groups.length, list: rest });
+const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Люди спорта Узбекистана', numberOfItems: people.length, itemListElement: people.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/ru/lyudi/${p.slug}/`, name: p.name })) };
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта' }];
 ---
-<Base lang="ru" title="Люди спорта Узбекистана: чемпионы, тренеры и атлеты | Formada" description="Синдаров, Жалолов, Абдусатторов, Келдиёрова и другие: кто они, чего добились и последние результаты. Коротко и с источниками." route="lyudi" alts={['ru', 'uz']}>
+<Base lang="ru" title={`Спортсмены Узбекистана: ${people.length} чемпионов и тренеров | Formada`} description={`Олимпийские чемпионы и звёзды спорта Узбекистана: Синдаров, Жалолов, Дусматов, Шомуродов, Келдиёрова и ещё ${people.length - 5}. Возраст, рост, титулы и биографии.`} jsonld={[ld]} route="lyudi" alts={['ru', 'uz']}>
   <section class="page-head">
     <Crumbs items={items} />
-    <h1>Люди спорта</h1>
+    <h1>Спортсмены Узбекистана</h1>
     <p class="lead">Наши чемпионы, тренеры и атлеты: кто они и что происходит у них сейчас.</p>
   </section>
-  <div class="people-grid">
-    {people.map((p) => (
-      <a class="pp" href={`/ru/lyudi/${p.slug}/`}>
-        <img src={p.photo.src} alt={p.name} width="500" height="600" loading="lazy" />
-        <figcaption><span class="pp-k">{p.sport}</span><strong>{p.name}</strong><span class="pp-why">{p.line}</span></figcaption>
-      </a>
-    ))}
-  </div>
+  <nav class="chips lyudi-nav">{groups.map((g) => <a class="chip" href={`#${g.id}`}>{g.name} · {g.list.length}</a>)}</nav>
+  {groups.map((g) => (
+    <section class="lyudi-group" id={g.id}>
+      <h2>{g.name}</h2>
+      <div class="people-grid">
+        {g.list.map((p) => (
+          <a class="pp" href={`/ru/lyudi/${p.slug}/`}>
+            <img src={p.photo.src} alt={p.name} width="500" height="600" loading="lazy" />
+            <figcaption><span class="pp-k">{p.sport}</span><strong>{p.name}</strong><span class="pp-why">{p.line}</span></figcaption>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
   <aside class="cta">
     <p>Вы тренер, атлет или фитнес-блогер? Поделитесь результатами — лучшие истории попадут в подборку и в наш канал.</p>
     <a class="btn" href={INBOX} rel="noopener">Рассказать о себе</a>

@@ -1228,3 +1228,6 @@ section>h2{letter-spacing:.01em;font-size:clamp(20px,2.3vw,25px)}
 .a-person span{display:flex;flex-direction:column;line-height:1.25}
 .a-person small{color:var(--muted);font-size:13px}
 .who-arts{margin:var(--sp-5,32px) 0}
+.lyudi-nav{margin:0 0 24px}
+.lyudi-group{margin:0 0 36px}
+.lyudi-group h2{margin:0 0 14px}
