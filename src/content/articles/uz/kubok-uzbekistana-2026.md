@@ -1,7 +1,8 @@
 ---
 lang: uz
 slug: kubok-uzbekistana-2026
-title: "Futbol boʻyicha Oʻzbekiston kubogi 2026: «Navbahor» va «Lokomotiv»ning finalga yoʻli"
+title: "Futbol boʻyicha Oʻzbekiston kubogi: «Navbahor» va «Lokomotiv»ning finalga yoʻli"
+seo_title: "Oʻzbekiston kubogi: «Navbahor» — «Lokomotiv» finali 10-dekabr"
 description: "«Navbahor» va «Lokomotiv» 2026-yilgi Oʻzbekiston kubogi finaliga qanday chiqdi: chorak final, yarim final va 10-dekabr kuni «Paxtakor» stadionidagi final."
 kicker: "Kubok 2026"
 summary:
@@ -26,10 +27,11 @@ sources:
     url: https://www.gazetabirja.uz/88722-11-25-navbahor-i-lokomotiv-vyshli-v-final-kubka-uzbekistana.html
   - title: "Professional Futbol Ligasi (Instagram, @uzpfl): final chiptalari"
     url: https://www.instagram.com/p/Dgpt3Xfg6ZH/
+updated: 2026-12-21
 draft: false
 ---
 
-2026-yilgi Oʻzbekiston kubogi finalida namanganlik «Navbahor» va toshkentlik «Lokomotiv» oʻynaydi. Oʻyin 10-dekabr kuni soat 18:00 da Toshkentdagi «Paxtakor» stadionida boʻladi. PFL maʼlumotiga koʻra, chiptalar 8-dekabrdan sotuvga chiqadi.
+Oʻzbekiston kubogi-2026 finalida namanganlik «Navbahor» bilan toshkentlik «Lokomotiv» 10-dekabr kuni soat 18:00 da Toshkentdagi «Paxtakor» stadionida oʻynaydi. PFL maʼlumotiga koʻra, chiptalar 8-dekabrdan sotuvga chiqqan.
 
 ## Final
 
@@ -38,22 +40,20 @@ draft: false
 | Oʻyin | «Navbahor» — «Lokomotiv» |
 | Qachon | 2026-yil 10-dekabr, 18:00 |
 | Qayerda | «Paxtakor» stadioni, Toshkent |
-| Hisob | PFL maʼlumotlari boʻyicha [Formada bosh sahifasida](/uz/) yangilanadi |
+| Hisob | [Formada bosh sahifasida](/uz/), PFL maʼlumotlari boʻyicha |
 
-## «Navbahor»ning yoʻli
+## «Navbahor» finalga qanday chiqdi
 
-- **Chorak final:** «Navbahor» — «Gʻazalkent» — 3:1.
-- **Yarim final, 24-noyabr:** AGMK — «Navbahor» — 0:1. Oʻyin Toshkentdagi «Lokomotiv» stadionida boʻldi, yagona golni 22-daqiqada «Navbahor» hujumchisi Kojo urdi.
+Chorak finalda «Navbahor» «Gʻazalkent»ni 3:1 hisobida yengdi. Yarim finalda, 24-noyabr kuni, Toshkentdagi «Lokomotiv» stadionida AGMKni 1:0 ga magʻlub etdi. Yagona golni 22-daqiqada hujumchi Kojo urdi.
 
-## «Lokomotiv»ning yoʻli
+## «Lokomotiv» finalga qanday chiqdi
 
-- **Chorak final:** «Lokomotiv» — «Neftchi» — 4:2.
-- **Yarim final, 24-noyabr:** «Andijon» — «Lokomotiv» — qoʻshimcha vaqtda 0:2. Oʻyin Olmaliqda boʻldi, asosiy vaqt golsiz tugadi, qoʻshimcha vaqtda Muhammadali Reimov va Temurxoʻja Abduxoliqov gol urdi.
+Chorak finalda «Lokomotiv» «Neftchi»ni 4:2 hisobida yengdi. 24-noyabr kuni Olmaliqdagi yarim finalda «Andijon»ni 2:0 ga magʻlub etdi, lekin faqat qoʻshimcha vaqtda: asosiy vaqt golsiz tugagan edi. Gollarni Muhammadali Reimov va Temurxoʻja Abduxoliqov urdi.
 
-## Boshqa chorak finallar
+## Qolgan chorak finallar
 
-«Andijon» «Sugʻdiyona»ni (2:1), AGMK «Guliston»ni (2:0) yengdi.
+«Andijon» «Sugʻdiyona»ni 2:1, AGMK «Guliston»ni 2:0 hisobida yengdi.
 
-## Bu nimani anglatadi
+## Biz nima deymiz
 
-Bu tahririyat fikri: ikkala finalchi ham yarim finalda gol oʻtkazmadi, ammo «Lokomotiv»ga qoʻshimcha vaqt kerak boʻldi. Noyabrda Superliganing eng yaxshi murabbiyi va futbolchisi — «Lokomotiv»dan Mirko Yelichich va Temurxoʻja Abduxoliqov — [batafsil →](/uz/zhurnal/lokomotiv-navbahor-final-kubka-uzbekistana-2026/). Lekin kubok — bitta oʻyin.
+Ikkala finalchi ham yarim finalda gol oʻtkazmadi, ammo «Lokomotiv»ga buning uchun qoʻshimcha yarim soat kerak boʻldi. Noyabrda Superliganing eng yaxshi murabbiyi va futbolchisi deb «Lokomotiv»dan Mirko Yelichich va Temurxoʻja Abduxoliqov topildi ([batafsil](/uz/zhurnal/lokomotiv-navbahor-final-kubka-uzbekistana-2026/)). Biroq kubokni bitta oʻyin hal qiladi.
