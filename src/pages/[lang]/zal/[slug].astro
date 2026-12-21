@@ -10,6 +10,7 @@ import { CITIES, gyms, gymPages, allAreas as districts, cityOf, AMENITY, type Gy
 import gymPhotos from '../../../data/gym-photos.json';
 import gymGallery from '../../../data/gym-gallery.json';
 import GymGallery from '../../../components/GymGallery.astro';
+import { gymIndexable } from '../../../data/seo';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => gymPages.map((gym) => ({ params: { lang, slug: gym.slug }, props: { gym } })));
@@ -60,7 +61,7 @@ const faqLd = faq.length >= 2 ? { '@context': 'https://schema.org', '@type': 'FA
 const title = lang === 'ru' ? `${name}: цены, часы работы, адрес — Formada` : `${name}: narxlar, ish vaqti, manzil — Formada`;
 const desc = lang === 'ru' ? `${name} (${d.ru}): цены абонементов, часы работы, адрес и как записаться.` : `${name} (${d.uz}): abonement narxlari, ish vaqti, manzil va qanday yozilish.`;
 ---
-<Base lang={lang} title={title} description={desc} route={`zal/${gym.slug}`} image={`/og/gym-${lang}-${gym.slug}.png`} noindex={!!gym.demo || !!gym.duplicateOf} jsonld={gym.demo || gym.duplicateOf ? [] : [crumbsLd(Astro.site!, items, here), ld, ...(faqLd ? [faqLd] : [])]}>
+<Base lang={lang} title={title} description={desc} route={`zal/${gym.slug}`} image={`/og/gym-${lang}-${gym.slug}.png`} noindex={!gymIndexable(gym)} jsonld={gym.demo || gym.duplicateOf ? [] : [crumbsLd(Astro.site!, items, here), ld, ...(faqLd ? [faqLd] : [])]}>
   {gym.demo && <p class="demo">{c.demo}</p>}
   <section>
     <Crumbs items={items} />

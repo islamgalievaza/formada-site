@@ -9,6 +9,10 @@ import rehypeMidCta from './src/plugins/rehype-mid-cta.mjs';
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`./src/data/${f}`, import.meta.url), 'utf8'));
 const gyms = read('gyms.json').filter((g) => !g.demo && !g.duplicateOf);
 const dupGyms = new Set(read('gyms.json').filter((g) => g.duplicateOf).map((g) => g.slug));
+// 20.12 SEO-завод: те же правила, что src/data/seo.ts — в поиск только карточки со своими данными или те, что Google уже показывает
+const seoKeep = new Set(read('seo-keep.json').paths);
+const kept = (sec, slug) => seoKeep.has(`/ru/${sec}/${slug}/`) || seoKeep.has(`/uz/${sec}/${slug}/`);
+const thinGym = new Set(gyms.filter((g) => !(g.hours?.length || g.prices?.length || kept('zal', g.slug))).map((g) => g.slug));
 const districts = read('districts.json');
 export const MIN_GYMS = 3; // страница района индексируется, только если в ней 3+ зала
 // Те же правила, что на странице района (zallar/[district].astro): проверенные залы + места из OSM этого района
@@ -39,7 +43,8 @@ const placesRaw = read('places.json');
 // 17.12: армрестлинг переехал из /silovye/ в /armrestling/ — старые адреса только переадресуют, в sitemap не идут
 const strengthD = read('strength.json');
 const armMoved = new Set([...strengthD.events.filter((e) => e.sport === 'armwrestling').map((e) => 'turnir/' + e.id), ...strengthD.athletes.filter((a) => a.sport === 'armwrestling').map((a) => 'atlet/' + a.slug), 'armrestling']);
-const richPlace = new Set(placesRaw.filter((p) => [p.address, p.phone, p.website, p.opening_hours, p.instagram, p.telegram].filter(Boolean).length >= 1).map((p) => p.slug));
+const pf = (p) => [p.address, p.phone, p.website, p.opening_hours, p.instagram, p.telegram].filter(Boolean).length;
+const richPlace = new Set(placesRaw.filter((p) => pf(p) >= 2 || (pf(p) >= 1 && kept('mesto', p.slug))).map((p) => p.slug));
 const cityCount = {}; const cityCat = {};
 for (const p of placesRaw) { cityCount[p.city] = (cityCount[p.city] || 0) + 1; const k = p.city + '|' + p.category; cityCat[k] = (cityCat[k] || 0) + 1; }
 // Даты статей для <lastmod>: Google по ним решает, что перепроверить первым
@@ -82,6 +87,8 @@ const FRESH = /^\/(ru|uz)\/(zhurnal\/|rubrika\/[^/]+\/|afisha\/)?$/;
 const pubCount = (l) => Object.values(pub[l]).reduce((a, b) => a + b, 0);
 
 // Поиск по сайту: после сборки собираем из готовых страниц маленький индекс /ru/search.json и /uz/search.json
+// 20.12: страницы с noindex (собираются по готовому HTML ниже) в sitemap не попадают — одно правило для всех разделов
+const noindexPaths = new Set();
 const searchIndex = {
   name: 'formada-search-index',
   hooks: {
@@ -94,7 +101,7 @@ const searchIndex = {
         const u = p.slice(root.length - 1).replace(/index\.html$/, '');
         const m = u.match(/^\/(ru|uz)\//); if (!m || /\/(poisk|404|izbrannoe|trenirovka)\//.test(u)) return;
         const h = fs.readFileSync(p, 'utf8');
-        if (/<meta name="robots" content="noindex/.test(h)) return;
+        if (/<meta name="robots" content="noindex/.test(h)) { noindexPaths.add(u); return; }
         const t = dec(((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || (h.match(/<title>([^<]*)/) || [])[1] || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
         const d = dec((h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '').slice(0, 110);
         if (t) out[m[1]].push([t, u, d]);
@@ -130,11 +137,12 @@ export default defineConfig({
       },
       filter: (page) => {
         const p = new URL(page).pathname;
+        if (noindexPaths.has(p)) return false;
         if (p === '/' || p.includes('/404') || p.includes('/poisk/') || p.includes('/izbrannoe/') || p.includes('/trenirovka/')) return false;
         const sv = p.match(/^\/(?:ru|uz)\/silovye\/(.+)\/$/);
         if (sv && armMoved.has(sv[1])) return false;
         const zg = p.match(/^\/(?:ru|uz)\/zal\/([^/]+)\/$/);
-        if (zg && dupGyms.has(zg[1])) return false;
+        if (zg && (dupGyms.has(zg[1]) || thinGym.has(zg[1]))) return false;
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
         if (d) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;

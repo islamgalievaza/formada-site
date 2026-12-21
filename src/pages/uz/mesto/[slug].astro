@@ -6,6 +6,7 @@ import Icon from '../../../components/Icon.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../crumbs';
 import { places, CITIES, CATS, CATS_UZ, cityInUz, distKm, rich, placeNameUz, type Place } from '../../../data/places';
+import { placeIndexable } from '../../../data/seo';
 export function getStaticPaths() { return places.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
 const { p } = Astro.props as { p: Place };
 const C = CITIES[p.city]; const K = CATS[p.category]; const KU = CATS_UZ[p.category];
@@ -25,7 +26,7 @@ const hours = p.opening_hours ? (p.opening_hours.trim() === '24/7' ? 'kecha-kund
 const where = cityInUz(p.city);
 const desc = `${name} — ${where} ${KU.one.toLowerCase()}${p.address ? `, ${p.address}` : ''}. Xaritadagi manzil${p.opening_hours ? ', ish vaqti' : ''}${p.phone ? ', telefon' : ''} va yaqin atrofdagi joylar.`;
 ---
-<Base lang="uz" title={`${name} — ${where} ${KU.one.toLowerCase()} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!rich(p)} jsonld={ld}>
+<Base lang="uz" title={`${name} — ${where} ${KU.one.toLowerCase()} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!placeIndexable(p)} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
   <article class="plc">
     <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{KU.one}{p.city !== 'other' && ` · ${C.uz}`}</span></div>
