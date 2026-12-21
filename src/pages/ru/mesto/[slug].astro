@@ -7,6 +7,7 @@ import AdSlot from '../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../crumbs';
 import { places, CITIES, CATS, distKm, rich, type Place } from '../../../data/places';
 import { placeIndexable } from '../../../data/seo';
+import { districts, tashkentGyms } from '../../../data';
 export function getStaticPaths() { return places.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
 const { p } = Astro.props as { p: Place };
 const C = CITIES[p.city]; const K = CATS[p.category];
@@ -23,9 +24,16 @@ const ld = [crumbsLd(Astro.site!, items, `/ru/mesto/${p.slug}/`), { '@context': 
 const D: Record<string, string> = { Mo: 'Пн', Tu: 'Вт', We: 'Ср', Th: 'Чт', Fr: 'Пт', Sa: 'Сб', Su: 'Вс', PH: 'праздники', off: 'выходной' };
 const hours = p.opening_hours ? (p.opening_hours.trim() === '24/7' ? 'круглосуточно' : p.opening_hours.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH|off)\b/g, (m) => D[m]).replace(/-/g, '–').replace(/;\s*/g, '; ')) : null;
 const where = p.city !== 'other' ? C.in : 'в Узбекистане';
-const desc = `${p.name.ru} — ${K.ru.toLowerCase()} ${where}${p.address ? `, ${p.address}` : ''}. Адрес на карте${p.opening_hours ? ', часы работы' : ''}${p.phone ? ', телефон' : ''} и что рядом.`;
+// 21.12 SEO-завод: у зала из OSM без часов и цен — подборка залов того же района с ценами (то, что ищут по «фитнес»)
+const dist = p.category === 'gym' && p.city === 'tashkent' ? districts.find((d) => d.slug === (p as any).district) : undefined;
+const monthOf = (g: (typeof tashkentGyms)[number]) => g.prices.find((x) => x.kind === 'month')?.amount;
+const dGyms = p.category === 'gym' && p.city === 'tashkent' ? tashkentGyms.filter((g) => !g.demo && !g.duplicateOf && !g.closed && g.geo && monthOf(g)).map((g) => ({ g, d: distKm(p, { lat: g.geo!.lat, lon: g.geo!.lon } as any) })).filter((x) => x.d < 5).sort((a, b) => a.d - b.d).slice(0, 6) : [];
+const mins = dGyms.map((x) => monthOf(x.g)!);
+const sum = (v: number) => v.toLocaleString('ru-RU').replace(/\u00a0/g, ' ');
+const desc0 = `${p.name.ru} — ${K.ru.toLowerCase()} ${where}`;
+const desc = dGyms.length >= 2 ? `${desc0}${dist ? `, район ${dist.ru}` : ''}${p.address ? `, ${p.address}` : ''}. Адрес на карте и ближайшие фитнес-залы с ценами: абонемент от ${sum(Math.min(...mins))} сум в месяц.` : `${p.name.ru} — ${K.ru.toLowerCase()} ${where}${p.address ? `, ${p.address}` : ''}. Адрес на карте${p.opening_hours ? ', часы работы' : ''}${p.phone ? ', телефон' : ''} и что рядом.`;
 ---
-<Base lang="ru" title={`${p.name.ru} — ${K.ru.toLowerCase()} ${where} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!placeIndexable(p)} jsonld={ld}>
+<Base lang="ru" title={dist ? `${p.name.ru} — фитнес и тренажёрный зал, ${dist.ru}, Ташкент | Formada` : `${p.name.ru} — ${K.ru.toLowerCase()} ${where} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!placeIndexable(p)} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
   <article class="plc">
     <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{K.ru}{p.city !== 'other' && ` · ${C.ru}`}</span></div>
@@ -47,6 +55,16 @@ const desc = `${p.name.ru} — ${K.ru.toLowerCase()} ${where}${p.address ? `, ${
     </div>
     <p class="note">Данные из OpenStreetMap (© участники OpenStreetMap, ODbL), <a href={osm} rel="nofollow noopener">точка на карте</a>. Часы и цены могут меняться — уточняйте перед визитом.</p>
   </article>
+  {dGyms.length >= 2 && (
+    <section>
+      <h2>Фитнес-залы рядом с ценами</h2>
+      <p>У этой точки на карте пока нет часов и цен. В радиусе 5 км есть залы, где мы их проверили: абонемент на месяц стоит от {sum(Math.min(...mins))} до {sum(Math.max(...mins))} сум.</p>
+      <div class="pl-list">
+        {dGyms.map(({ g, d }) => <a class="pl" href={`/ru/zal/${g.slug}/`}><strong>{g.name.ru}</strong><span>{sum(monthOf(g)!)} сум в месяц · {d < 1 ? `${Math.round(d * 1000)} м` : `${d.toFixed(1)} км`}</span></a>)}
+      </div>
+      {dist && <p><a href={`/ru/zallar/${dist.slug}/`}>Все спортзалы и секции района {dist.ru} →</a></p>}
+    </section>
+  )}
   {near.length > 0 && (
     <section>
       <h2>Рядом</h2>

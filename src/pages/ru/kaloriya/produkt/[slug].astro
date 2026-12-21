@@ -29,8 +29,9 @@ const diet = x.kcal >= 15;
 const zone = lightName.ru[light(x.kcal)];
 const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
 const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
-const title = `${x.name_ru}: калорийность и БЖУ на 100 г${p1 ? ` и в ${p1.ru.replace(/^1 /, '1 ')}` : ''} | Formada`;
-const description = `В 100 г — ${Math.round(x.kcal)} ккал, белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г.${p1 ? ` ${p1.ru[0].toUpperCase() + p1.ru.slice(1)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200);
+const ck = x.cooked;
+const title = x.name_en ? `${x.name_ru} (${x.name_en}): ${Math.round(x.kcal)} ккал на 100 г${ck ? `, готовая ${Math.round(ck.kcal)}` : ''}, БЖУ | Formada` : `${x.name_ru}: калорийность и БЖУ на 100 г${p1 ? ` и в ${p1.ru.replace(/^1 /, '1 ')}` : ''} | Formada`;
+const description = ck ? `${x.name_en ? cap(x.name_en) + ' calories. ' : ''}В 100 г сырой — ${Math.round(x.kcal)} ккал, готовой — ${Math.round(ck.kcal)} ккал и ${n(r1(ck.p))} г белка.${p1 ? ` ${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200) : `В 100 г — ${Math.round(x.kcal)} ккал, белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г.${p1 ? ` ${p1.ru[0].toUpperCase() + p1.ru.slice(1)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200);
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории', url: '/ru/kaloriya/' }, { name: 'Продукты', url: '/ru/kaloriya/produkty/' }, { name: x.name_ru }];
 const faq = [
   { q: `Сколько калорий в 100 г — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(x.kcal)} ккал. Белки — ${n(x.p)} г, жиры — ${n(x.f)} г, углеводы — ${n(x.c)} г.` },
@@ -40,6 +41,7 @@ const faq = [
   { q: `Сколько калорий в 50, 150 и 200 г — ${x.name_ru.toLowerCase()}?`, a: `50 г — ${Math.round(x.kcal * 0.5)} ккал, 150 г — ${Math.round(x.kcal * 1.5)} ккал, 200 г — ${Math.round(x.kcal * 2)} ккал.` },
   ...(sizes.length ? [{ q: `${x.name_ru} разного размера: сколько калорий в одной штуке?`, a: sizes.map((p) => `${cap(sizeName(p.ru))} (${p.g} г) — ${kcalPortion(x, p.g)} ккал`).join(', ') + '.' }] : []),
   ...(diet ? [{ q: `Сколько можно съесть на 100 ккал — ${x.name_ru.toLowerCase()}?`, a: `Около ${g100} г. На 200 ккал — около ${g200} г.` }] : []),
+  ...(ck ? [{ q: `Сколько калорий в приготовленной — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(ck.kcal)} ккал на 100 г, если готовить без масла (${ck.ru}). Белки — ${n(r1(ck.p))} г, жиры — ${n(r1(ck.f))} г. Калорий больше, чем в сыром виде, потому что при готовке уходит вода, а не потому что добавляется энергия.` }] : []),
   { q: 'Это много или мало?', a: `По нашему светофору это ${zone.toLowerCase()}: меньше 120 ккал на 100 г — зелёная зона, 120–250 — жёлтая, больше 250 — красная. Светофор показывает плотность калорий, а не «полезно — вредно».` },
 ];
 const ld = [
@@ -51,7 +53,7 @@ const ld = [
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <span class="eyebrow">{x.group}{x.state ? ` · ${x.state}` : ''}</span>
-    <h1>{x.name_ru}: калорийность и БЖУ</h1>
+    <h1>{x.name_ru}{x.name_en && ` (${x.name_en})`}: калорийность и БЖУ</h1>
     <p class="lead">В 100 г — {Math.round(x.kcal)} ккал.{sizes.length ? ` Одна штука: ${sizes.map((p) => `${sizeName(p.ru)} — ${kcalPortion(x, p.g)} ккал`).join(', ')}.` : p1 ? ` ${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Белки {n(x.p)} г, жиры {n(x.f)} г, углеводы {n(x.c)} г на 100 г.</p>
   </section>
 
@@ -81,6 +83,22 @@ const ld = [
       </div>
     )}
   </section>
+
+  {ck && (
+    <section>
+      <h2>Сырая и готовая: сколько калорий после готовки</h2>
+      <p>При запекании и жарке без масла из продукта уходит вода, поэтому на 100 г готового веса калорий и белка больше. Взвесили сырым — считайте по сырой колонке, взвесили готовым — по готовой. Масло при жарке добавьте отдельно: 1 столовая ложка подсолнечного — около 120 ккал.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>На 100 г</th><th>Ккал</th><th>Белки, г</th><th>Жиры, г</th><th>Углеводы, г</th></tr></thead>
+        <tbody>
+          <tr><td>Сырая</td><td><b>{Math.round(x.kcal)}</b></td><td>{n(x.p)}</td><td>{n(x.f)}</td><td>{n(x.c)}</td></tr>
+          <tr><td>Готовая ({ck.ru})</td><td><b>{Math.round(ck.kcal)}</b></td><td>{n(r1(ck.p))}</td><td>{n(r1(ck.f))}</td><td>{n(r1(ck.c))}</td></tr>
+          {p1 && <tr><td>{cap(p1.ru)} сырое ({p1.g} г) после готовки</td><td><b>{kcalPortion(x, p1.g)}</b></td><td>{n(r1((x.p * p1.g) / 100))}</td><td>{n(r1((x.f * p1.g) / 100))}</td><td>{n(r1((x.c * p1.g) / 100))}</td></tr>}
+        </tbody>
+      </table></div>
+      <p class="note">Последняя строка: калории порции не меняются от готовки, меняется только вес. Источник готовых цифр: USDA — «<a href={usdaUrl(ck.usda_id)} rel="nofollow noopener">{ck.usda_name}</a>».</p>
+    </section>
+  )}
 
   <section>
     <h2>Калории по весу и в порции</h2>

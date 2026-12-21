@@ -5,6 +5,10 @@ export type Food = {
   slug: string; name_ru: string; name_uz: string | null; group: string; state?: string | null;
   kcal: number; p: number; f: number; c: number; fiber?: number | null; sugar?: number | null;
   portions: Portion[]; usda_id: number; usda_name: string; aliases?: string[]; analog?: boolean; note?: string | null;
+  /** английское название, если его ищут латиницей (tilapia calories) */
+  name_en?: string;
+  /** тот же продукт после готовки без масла (USDA), для сравнения «сырой → готовый» */
+  cooked?: { ru: string; kcal: number; p: number; f: number; c: number; usda_id: number; usda_name: string };
 };
 export const foods = (raw as Food[]).filter((x) => x.slug && x.kcal >= 0).sort((a, b) => a.name_ru.localeCompare(b.name_ru, 'ru'));
 export const foodGroups = [...new Set(foods.map((x) => x.group))];
