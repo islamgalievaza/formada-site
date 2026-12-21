@@ -60,7 +60,7 @@ draft: false
 | Упражнение | Подходы × повторения | Отдых |
 |---|---|---|
 | [Жим ногами в тренажёре](/ru/uprazhnenie/zhim-nogami-v-trenazhere/) | 3 × 10–12 | 90 сек |
-| [Тяга горизонтального блока](/ru/uprazhnenie/tyaga-gorizontalnogo-bloka/) | 3 × 10–12 | 90 сек |
+| [Тяга горизонтального блока](/ru/uprazhnenie/tyaga-gorizontalnogo-bloka/) или [тяга в Хаммере](/ru/uprazhnenie/tyaga-v-rychazhnom-trenazhere-hammer/) | 3 × 10–12 | 90 сек |
 | [Отжимания от пола](/ru/uprazhnenie/otzhimaniya-ot-pola/) (можно с колен) | 3 × 6–12 | 90 сек |
 | [Выпады назад](/ru/uprazhnenie/vypady-nazad/) | 2 × 8–10 на ногу | 60–90 сек |
 | [Махи гантелями в стороны](/ru/uprazhnenie/makhi-gantelyami-v-storony/) | 2 × 12–15 | 60 сек |

@@ -31,7 +31,7 @@ Javohir Sindarov shaxmat boʻyicha jahon chempioni boʻldi. Jenevadagi bahsning 
 
 Partiya 69 yurish davom etdi, deyarli besh yarim soat. Gukesh qora donalarda oʻynadi va unvonni saqlab qolish hamda 14-partiyaga erishish uchun yutishi kerak edi. U debyutda ustunlikka erishdi: ikki fil va xavfli oʻtuvchi piyoda. Sindarov himoyani toʻgʻri tashkil qildi, Gukesh esa baʼzi yurishlarga koʻp vaqt sarfladi va soat boʻyicha yomon ahvolda qoldi. Endshpilda* Sindarov otni ikki piyodaga qurbon qilib, raqibning hujumini susaytirdi. Gukesh himoyani yorib oʻta olmadi va 69-yurishdan soʻng durangga kelishildi. 14-partiya boʻlmadi.
 
-Bahs yakuni: Sindarovning uch gʻalabasi, toʻqqiz durang va bitta magʻlubiyat — 11-partiyada. Gukesh unvonni 2024-yil dekabrda Din Lijenni yengib olgan edi, endi uni boy berdi.
+Bahs yakuni: Sindarovning uch gʻalabasi, toʻqqiz durang va bitta magʻlubiyat — 11-partiyada. Partiya arafasida durang nega yetishini hisoblagan edik: «[Sindarov — Gukesh 13 partiya: durang yetadi](/uz/zhurnal/sindarovu-hvatit-nichyey-13-partiya/)». Gukesh unvonni 2024-yil dekabrda Din Lijenni yengib olgan edi, endi uni boy berdi.
 
 ## Mamlakatdagi javob
 

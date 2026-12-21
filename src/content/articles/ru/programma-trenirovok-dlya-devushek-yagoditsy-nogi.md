@@ -61,7 +61,7 @@ draft: false
 |---|---|---|
 | [Тяга верхнего блока к груди](/ru/uprazhnenie/tyaga-verhnego-bloka-k-grudi/) | 3 × 10–12 | 90 сек |
 | [Жим гантелей сидя](/ru/uprazhnenie/zhim-ganteley-sidya/) | 3 × 10–12 | 90 сек |
-| [Тяга горизонтального блока](/ru/uprazhnenie/tyaga-gorizontalnogo-bloka/) | 3 × 10–12 | 90 сек |
+| [Тяга горизонтального блока](/ru/uprazhnenie/tyaga-gorizontalnogo-bloka/) или [тяга в Хаммере](/ru/uprazhnenie/tyaga-v-rychazhnom-trenazhere-hammer/) | 3 × 10–12 | 90 сек |
 | [Жим гантелей лёжа](/ru/uprazhnenie/zhim-ganteley-lezha/) | 3 × 10–12 | 90 сек |
 | [Махи гантелями в стороны](/ru/uprazhnenie/makhi-gantelyami-v-storony/) | 2 × 12–15 | 60 сек |
 | [«Мёртвый жук»](/ru/uprazhnenie/myortvyj-zhuk/) | 3 × 8–10 на сторону | 60 сек |

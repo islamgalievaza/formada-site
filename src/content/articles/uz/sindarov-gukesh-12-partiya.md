@@ -47,7 +47,7 @@ Hisob 7 : 5. Ikki partiya qoldi, Gukesh bahsni tay-brekka* faqat ketma-ket ikkit
 
 | Partiya | Qachon |
 |---|---|
-| 13 | payshanba, 10-dekabr, Toshkent vaqti bilan 19:00 |
+| 13 | payshanba, 10-dekabr, Toshkent vaqti bilan 19:00 ([13 partiya natijasi](/uz/zhurnal/sindarovu-hvatit-nichyey-13-partiya/): durang, 7,5 : 5,5) |
 | 14 | juma, 11-dekabr, 19:00 |
 | Tay-brek, agar 7 : 7 boʻlsa | shanba, 12-dekabr |
 

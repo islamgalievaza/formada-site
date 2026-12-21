@@ -36,7 +36,7 @@ draft: false
 |---|---|---|
 | [Приседания со штангой на спине](/ru/uprazhnenie/prisedaniya-so-shtangoy-na-spine/) | 4 × 6–8 | 2–3 мин |
 | [Жим штанги лёжа](/ru/uprazhnenie/zhim-shtangi-lezha/) | 4 × 6–8 | 2–3 мин |
-| [Тяга штанги в наклоне](/ru/uprazhnenie/tyaga-shtangi-v-naklone/) | 3 × 8–10 | 2 мин |
+| [Тяга штанги в наклоне](/ru/uprazhnenie/tyaga-shtangi-v-naklone/) или [тяга в Хаммере](/ru/uprazhnenie/tyaga-v-rychazhnom-trenazhere-hammer/) | 3 × 8–10 | 2 мин |
 | [Жим гантелей сидя](/ru/uprazhnenie/zhim-ganteley-sidya/) | 3 × 8–12 | 90 сек |
 | [Подъём штанги на бицепс стоя](/ru/uprazhnenie/podyom-shtangi-na-biceps-stoya/) | 2 × 10–12 | 60–90 сек |
 | [Разгибание рук на блоке с канатом](/ru/uprazhnenie/razgibanie-ruk-na-bloke-s-kanatom/) | 2 × 10–12 | 60–90 сек |

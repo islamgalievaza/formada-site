@@ -704,7 +704,8 @@
     "similar": [
       "tyaga-ganteli-odnoy-rukoy-v-naklone",
       "tyaga-t-grifa",
-      "tyaga-gorizontalnogo-bloka"
+      "tyaga-gorizontalnogo-bloka",
+      "tyaga-v-rychazhnom-trenazhere-hammer"
     ]
   },
   {
@@ -1418,10 +1419,10 @@
     "level": 1,
     "home": false,
     "ru": {
-      "name": "Тяга в рычажном тренажёре (Хаммер)",
-      "title": "Тяга в Хаммере на спину: техника в рычажном тренажёре",
-      "desc": "Тяга в рычажном тренажёре Хаммер на спину: как настроить и делать правильно, какие мышцы работают, частые ошибки и чем удобна для новичков.",
-      "intro": "Тяга в рычажном тренажёре (Хаммер) — тяга рычагов к себе с упором грудью в подушку. Корпус зафиксирован, поэтому поясница разгружена, а спина работает изолированно. Можно тянуть двумя руками или по одной.",
+      "name": "Тяга в Хаммере на спину (рычажный тренажёр)",
+      "title": "Тяга в Хаммере на спину: техника, мышцы, ошибки",
+      "desc": "Тяга в Хаммере на спину: настройка сиденья, техника за 6 шагов, какие мышцы работают, 3–4 подхода по 10–12 и 4 частые ошибки новичков.",
+      "intro": "Тяга в Хаммере — это тяга рукоятей рычажного тренажёра к поясу сидя, с упором грудью в подушку. Она качает широчайшие и середину спины, а поясница почти не нагружается, потому что корпус зафиксирован. Новичку хватает 3–4 подходов по 10–12 повторений. В залах тренажёр называют и «хамер», и «хаммер»: это одно и то же. Тянуть можно двумя руками или по одной.",
       "main": [
         "Широчайшие мышцы спины",
         "Ромбовидные мышцы",
@@ -1475,6 +1476,18 @@
         {
           "q": "Хаммер или тяга штанги — что выбрать?",
           "a": "Хаммер проще и безопаснее для поясницы, штанга нагружает больше мышц-стабилизаторов. Новичку удобнее начинать с тренажёра."
+        },
+        {
+          "q": "Как правильно делать тягу в Хаммере на спину?",
+          "a": "Выставьте сиденье так, чтобы рукояти были на уровне низа груди, прижмитесь грудью к подушке и тяните локти назад вдоль корпуса. В конце сведите лопатки на секунду и плавно верните рукояти до прямых рук."
+        },
+        {
+          "q": "Тяга в Хаммере одной рукой или двумя?",
+          "a": "Оба варианта рабочие. Двумя руками можно взять больше вес, одной рукой легче почувствовать каждую сторону спины и выровнять отстающую."
+        },
+        {
+          "q": "Куда тянуть рукояти в Хаммере: к поясу или к груди?",
+          "a": "К поясу и низу груди, локти у корпуса — так больше работают широчайшие. Если тянуть выше, разводя локти, нагрузка уходит в верх спины и заднюю дельту."
         }
       ]
     },
@@ -1482,7 +1495,7 @@
       "name": "Richagli trenajyorda tortish (Hammer)",
       "title": "Hammer richagli trenajyorda tortish: texnika va xatolar",
       "desc": "Orqa uchun Hammer richagli trenajyorda tortish: qanday sozlash va toʻgʻri bajarish, qaysi mushaklar ishlaydi, xatolar va nega yangilarga qulay.",
-      "intro": "Richagli trenajyorda (Hammer) tortish — koʻkrak bilan yostiqqa tayanib, richaglarni oʻzingizga tortish. Tana mahkamlangan, shuning uchun bel yengillashadi, orqa esa alohida ishlaydi. Ikki qoʻl yoki bittadan tortish mumkin.",
+      "intro": "Hammerda tortish — richagli trenajyor dastalarini oʻtirgan holda belga tortish, koʻkrak yostiqqa tiralgan. U orqaning keng mushaklari va oʻrta qismini ishlatadi, bel esa deyarli yuklanmaydi, chunki tana mahkamlangan. Yangi boshlovchiga 10–12 takrorlashdan 3–4 yondashuv yetadi. Ikki qoʻl yoki bittadan tortish mumkin.",
       "main": [
         "Orqaning keng mushaklari",
         "Rombsimon mushaklar",
@@ -1536,6 +1549,18 @@
         {
           "q": "Hammer yoki shtanga tortish — qaysini tanlash kerak?",
           "a": "Hammer oddiyroq va belga xavfsizroq, shtanga koʻproq stabilizator mushaklarni yuklaydi. Yangi boshlovchiga trenajyordan boshlash qulayroq."
+        },
+        {
+          "q": "Hammerda orqaga tortishni qanday toʻgʻri bajarish kerak?",
+          "a": "Oʻrindiqni dastalar koʻkrakning pastki qismi balandligida boʻladigan qilib sozlang, koʻkrakni yostiqqa bosing va tirsaklarni tana boʻylab orqaga torting. Oxirida kuraklarni bir soniya jipslashtiring va dastalarni qoʻllar toʻgʻrilanguncha silliq qaytaring."
+        },
+        {
+          "q": "Hammerda bir qoʻl bilan yoki ikki qoʻl bilan tortish kerakmi?",
+          "a": "Ikkalasi ham foydali. Ikki qoʻl bilan koʻproq vazn olish mumkin, bir qoʻl bilan orqaning har tomonini sezish va orqada qolgan tomonni tenglashtirish osonroq."
+        },
+        {
+          "q": "Hammerda dastalarni qayerga tortish kerak: belgami yoki koʻkrakka?",
+          "a": "Belga va koʻkrakning pastki qismiga, tirsaklar tanaga yaqin — shunda keng mushaklar koʻproq ishlaydi. Tirsaklarni yoyib yuqoriroq tortsangiz, yuk orqaning yuqori qismi va orqa deltaga oʻtadi."
         }
       ]
     },

@@ -2,8 +2,8 @@
 lang: uz
 slug: sindarovu-hvatit-nichyey-13-partiya
 title: "Sindarov — Gukesh, 13-partiya: Sindarovga durang yetadi, bu qoʻrqoqlik emas, matematika"
-seo_title: "Sindarov — Gukesh 13-partiya: durang yetadi, hisob 7 : 5"
-description: "Tahririyat fikri: hisob 7 : 5 boʻlganda Sindarovga ikki partiyadan yarim ochko kerak. Payshanba kuni xotirjam oʻyin nega chiroyli oʻyindan foydali ekanini va nimadan qoʻrqish kerakligini hisoblaymiz."
+seo_title: "Sindarov — Gukesh 13 partiya natijasi: durang, hisob 7,5 : 5,5"
+description: "Sindarov — Gukesh 13-partiyasi 10-dekabr kuni 69 yurishda durang bilan tugadi: hisob 7,5 : 5,5, Sindarov jahon chempioni. Partiyadan oldingi hisob-kitobimiz."
 kicker: "Fikr"
 summary:
   - "Qolgan ikki partiyaning toʻqqizta natijasidan sakkiztasi unvonni Sindarovga beradi; tay-brek faqat Gukeshning ketma-ket ikkita gʻalabasidan keyin mumkin"
@@ -20,16 +20,31 @@ photo:
   source: "Wikimedia Commons"
 rubric: opinion
 date: 2026-12-09
+updated: 2026-12-21
 author: "Formada tahririyati"
 sources:
   - title: "FIDE: 12-partiya — Sindarov tugʻilgan kunida gʻalaba qozondi"
     url: https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/
   - title: "Vikipediya: 2026-yilgi shaxmat boʻyicha jahon chempionligi uchun bahs"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2026
+  - title: "UzDaily: Javohir Sindarov shaxmat boʻyicha jahon chempioni boʻldi"
+    url: https://www.uzdaily.uz/ru/zhavokhir-sindarov-stal-chempionom-mira-po-shakhmatam
 draft: false
 ---
 
-Ertaga, 10-dekabr, Toshkent vaqti bilan 19:00 da shaxmat tojiga bahsning 13-partiyasi boshlanadi. Sindarov **7 : 5** hisobida oldinda, gʻalaba uchun 7,5 ochko kerak. Biz shunday deb hisoblaymiz: unga hech narsani isbotlash shart emas. Payshanba kuni xotirjam durang qoʻrqoqlik emas, unvonga eng qisqa yoʻl.
+**13-partiya durang bilan tugadi.** 2026-yil 10-dekabr kuni Jenevada Javohir Sindarov oq donalarda Gukesh bilan 69 yurish, taxminan besh yarim soat oʻynadi va tomonlar durangga kelishdi. Bahs hisobi **7,5 : 5,5** boʻldi. Sindarov shaxmat boʻyicha 19-jahon chempioni boʻldi, 14-partiya kerak boʻlmadi. Partiyaning oʻzi haqida batafsil: «[Sindarov jahon chempioni, 13-partiyada durang](/uz/zhurnal/sindarov-chempion-mira-2026/)».
+
+| 13-partiya | Natija |
+|---|---|
+| Sana va joy | 2026-yil 10-dekabr, Jeneva |
+| Rang | Sindarov oq donalarda, Gukesh qora donalarda |
+| Natija | durang, 69 yurish |
+| Partiyadan keyingi hisob | 7,5 : 5,5, Sindarov foydasiga |
+| Bahs yakuni | Sindarovning 3 gʻalabasi, 9 durang, 1 magʻlubiyat |
+
+Quyida 9-dekabr, partiya arafasida yozilgan matnimiz. Hisob-kitob toʻgʻri chiqdi, durang yetdi.
+
+Oʻshanda shunday yozgan edik. Ertaga, 10-dekabr, Toshkent vaqti bilan 19:00 da shaxmat tojiga bahsning 13-partiyasi boshlanadi. Sindarov **7 : 5** hisobida oldinda, gʻalaba uchun 7,5 ochko kerak. Biz shunday deb hisoblaymiz: unga hech narsani isbotlash shart emas. Payshanba kuni xotirjam durang qoʻrqoqlik emas, unvonga eng qisqa yoʻl.
 
 Bu tahririyat fikri, bashorat emas. Quyida bizning hisob-kitobimiz.
 
@@ -63,4 +78,14 @@ Shunda ham zaxira mustahkam. 13-da magʻlubiyat boʻlsa, hisob 7 : 6 boʻladi va
 
 Sindarov oʻrnida biz payshanba kuni ishonchlilikka oʻynardik: sinalgan debyutni tanlab, tanqidiy variantlarga kirmay, hisoblamay qurbonlikni qabul qilmasdik. Payshanbaning eng yaxshi natijasi durang, shundan keyin 14-partiya kerak boʻlmaydi.
 
-Siz-chi: Sindarov durangga oʻynashi kerakmi yoki xavf qilib bahsni gʻalaba bilan tugatishi kerakmi? Kanaldagi postimiz ostida izohlarda yozing.
+## Koʻp beriladigan savollar
+
+**Sindarov — Gukesh 13-partiyasi qanday tugadi?** 69 yurishdan keyin durang bilan. Sindarov 7,5 ochko toʻpladi va jahon chempionligi uchun bahsni yutdi.
+
+**13-partiyadan keyin hisob qancha?** 7,5 : 5,5, Sindarov foydasiga. 14-partiya oʻynalmadi, bahs allaqachon hal boʻlgan edi.
+
+**13-partiya qachon boʻldi?** 2026-yil 10-dekabr kuni Jenevada, Toshkent vaqti bilan 19:00 da boshlandi. Sindarov oq donalarda oʻynadi.
+
+**Sindarov bahsda nechta partiya yutdi?** Uchta: 5-, 6- va 12-partiyalar. Gukesh bitta partiyani (11-) yutdi, qolgan toʻqqiztasi durang. Ikki kun oldin nima boʻlganini [12-partiya tahlilida](/uz/zhurnal/sindarov-gukesh-12-partiya/) oʻqing.
+
+Partiya oldidan Sindarov durangga oʻynashi kerakmi yoki xavf qilib bahsni gʻalaba bilan tugatishi kerakmi, deb soʻragan edik. Endi javob maʼlum. Uni kanaldagi postimiz ostida izohlarda muhokama qilish mumkin.
