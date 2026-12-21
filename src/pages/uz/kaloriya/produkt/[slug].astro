@@ -33,8 +33,9 @@ const zone = lightName.uz[light(x.kcal)];
 const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
 const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
 // «pomidor kaloriyasi» — uzbekcha qidiruv shunday: nom + kaloriyasi, raqam sarlavhada
-const title = `${name} kaloriyasi: 100 g da ${Math.round(x.kcal)} kkal, oqsil, yogʻ, uglevod | Formada`;
-const description = `100 g da ${Math.round(x.kcal)} kkal, oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g.${p1 ? ` ${p1.uz} (${p1.g} g) — ${kcalPortion(x, p1.g)} kkal.` : ''} USDA maʼlumoti.`.slice(0, 200);
+const pShort = p1 ? (p1.uz!.startsWith('1 dona') ? '1 dona' : p1.uz!.split(',')[0]) : '';
+const title = `${name} kaloriyasi: 100 g da ${Math.round(x.kcal)} kkal${p1 ? `, ${pShort} — ${kcalPortion(x, p1.g)} kkal` : ''}, OYU | Formada`;
+const description = `${p1 ? `${cap(p1.uz!)} (${p1.g} g) — ${kcalPortion(x, p1.g)} kkal, 100 g da — ${Math.round(x.kcal)} kkal.` : `100 g da — ${Math.round(x.kcal)} kkal.`} Oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g. Gramm va dona boʻyicha jadval, USDA maʼlumoti.`.slice(0, 200);
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/kaloriya/' }, { name: 'Mahsulotlar', url: '/uz/kaloriya/produkty/' }, { name }];
 const faq = [
   { q: `${name}: 100 g da necha kaloriya bor?`, a: `${Math.round(x.kcal)} kkal. Oqsil — ${n(x.p)} g, yogʻ — ${n(x.f)} g, uglevod — ${n(x.c)} g.` },

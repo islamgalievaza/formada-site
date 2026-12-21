@@ -22,6 +22,45 @@ const ld = [
   { '@context': 'https://schema.org', '@type': 'WebApplication', name: x.name, applicationCategory: 'HealthApplication', operatingSystem: 'Any', inLanguage: lang === 'uz' ? 'uz-Latn' : 'ru', offers: { '@type': 'Offer', price: '0', priceCurrency: 'UZS' } },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: x.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
+// 21.12 SEO: таблицы-ответы прямо в HTML — Google видит цифры, а не только форму (запросы «норма веса по росту», «пульс по возрасту таблица»)
+const ru = lang === 'ru';
+const fx = (n: number, d = 0) => n.toLocaleString('ru-RU', { maximumFractionDigits: d, minimumFractionDigits: d });
+const hs = [150, 155, 160, 165, 170, 175, 180, 185, 190, 195];
+const devine = (h: number, m: boolean) => (m ? 50 : 45.5) + 2.3 * (h / 2.54 - 60);
+const tables: Record<string, { h2: string; intro: string; head: string[]; rows: (string | number)[][]; after?: string }[]> = {
+  imt: [
+    { h2: ru ? 'Таблица ИМТ: что значит ваше число' : 'TVI jadvali: raqamingiz nimani anglatadi', intro: ru ? 'Шкала ВОЗ одинакова для взрослых женщин и мужчин.' : 'JSST shkalasi kattalar ayol va erkaklar uchun bir xil.',
+      head: ru ? ['ИМТ', 'Оценка'] : ['TVI', 'Baho'],
+      rows: ru ? [['меньше 16', 'Выраженный дефицит веса'], ['16–18,4', 'Недостаток веса'], ['18,5–24,9', 'Норма'], ['25–29,9', 'Лишний вес (предожирение)'], ['30–34,9', 'Ожирение 1 степени'], ['35–39,9', 'Ожирение 2 степени'], ['40 и больше', 'Ожирение 3 степени']]
+        : [['16 dan kam', 'Kuchli vazn yetishmasligi'], ['16–18,4', 'Vazn yetishmasligi'], ['18,5–24,9', 'Meʼyor'], ['25–29,9', 'Ortiqcha vazn'], ['30–34,9', '1-darajali semizlik'], ['35–39,9', '2-darajali semizlik'], ['40 va undan yuqori', '3-darajali semizlik']] },
+    { h2: ru ? 'Норма веса по росту для женщин и мужчин' : 'Ayollar va erkaklar uchun boʻyga koʻra meʼyoriy vazn', intro: ru ? 'Вес, при котором ИМТ попадает в норму 18,5–24,9, и вес, с которого начинается ожирение (ИМТ 30).' : 'TVI 18,5–24,9 meʼyoriga tushadigan vazn va semizlik boshlanadigan vazn (TVI 30).',
+      head: ru ? ['Рост', 'Норма веса', 'Лишний вес от', 'Ожирение от'] : ['Boʻy', 'Meʼyoriy vazn', 'Ortiqcha vazn', 'Semizlik'],
+      rows: hs.map((h) => { const m = (h / 100) ** 2; return [`${h} ${ru ? 'см' : 'sm'}`, `${fx(18.5 * m)}–${fx(24.9 * m)} ${ru ? 'кг' : 'kg'}`, `${fx(25 * m)} ${ru ? 'кг' : 'kg'}`, `${fx(30 * m)} ${ru ? 'кг' : 'kg'}`]; }) },
+  ],
+  'idealnyy-ves': [
+    { h2: ru ? 'Таблица идеального веса по росту' : 'Boʻyga koʻra ideal vazn jadvali', intro: ru ? 'Идеальный вес по формуле Девайна и здоровый диапазон по ИМТ для каждого роста.' : 'Devine formulasi boʻyicha ideal vazn va har bir boʻy uchun TVI boʻyicha sogʻlom oraliq.',
+      head: ru ? ['Рост', 'Женщина', 'Мужчина', 'Здоровый вес по ИМТ'] : ['Boʻy', 'Ayol', 'Erkak', 'TVI boʻyicha sogʻlom vazn'],
+      rows: hs.map((h) => { const m = (h / 100) ** 2; return [`${h} ${ru ? 'см' : 'sm'}`, `${fx(devine(h, false))} ${ru ? 'кг' : 'kg'}`, `${fx(devine(h, true))} ${ru ? 'кг' : 'kg'}`, `${fx(18.5 * m)}–${fx(24.9 * m)} ${ru ? 'кг' : 'kg'}`]; }),
+      after: ru ? 'Зависит ли идеальный вес от возраста? Формулы возраст не учитывают. Для людей старше 65 лет многие врачи считают нормой ИМТ до 27: небольшой запас веса в этом возрасте защищает от потери мышц и переломов.' : 'Ideal vazn yoshga bogʻliqmi? Formulalar yoshni hisobga olmaydi. 65 yoshdan katta odamlar uchun koʻp shifokorlar TVI 27 gacha meʼyor deb hisoblaydi: bu yoshda ozgina vazn zaxirasi mushak yoʻqotish va sinishlardan himoya qiladi.' },
+  ],
+  'pulsovye-zony': [
+    { h2: ru ? 'Таблица пульса для сжигания жира по возрасту' : 'Yosh boʻyicha yogʻ yoqish pulsi jadvali', intro: ru ? 'Максимальный пульс по формуле Танаки (208 − 0,7 × возраст), удары в минуту.' : 'Tanaka formulasi boʻyicha maksimal puls (208 − 0,7 × yosh), daqiqasiga urish.',
+      head: ru ? ['Возраст', 'Максимум', 'Жиросжигание 60–70%', 'Кардио 70–85%'] : ['Yosh', 'Maksimum', 'Yogʻ yoqish 60–70%', 'Kardio 70–85%'],
+      rows: [20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70].map((a) => { const mx = 208 - 0.7 * a; return [`${a}`, fx(mx), `${fx(mx * 0.6)}–${fx(mx * 0.7)}`, `${fx(mx * 0.7)}–${fx(mx * 0.85)}`]; }),
+      after: ru ? 'Формула пульса для жиросжигания: (208 − 0,7 × возраст) × 0,6 и × 0,7. Старая формула «220 − возраст» даёт почти те же цифры до 40 лет, а после 40 занижает максимум на 5–10 ударов. Точнее учитывать пульс в покое — формула Карвонена: (максимум − пульс покоя) × 0,6 + пульс покоя.' : 'Yogʻ yoqish pulsi formulasi: (208 − 0,7 × yosh) × 0,6 va × 0,7. Eski «220 − yosh» formulasi 40 yoshgacha deyarli bir xil raqam beradi, 40 dan keyin esa maksimumni 5–10 urishga kamaytiradi. Tinch holatdagi pulsni hisobga olish aniqroq — Karvonen formulasi: (maksimum − tinch puls) × 0,6 + tinch puls.' },
+  ],
+  belok: [
+    { h2: ru ? 'Сколько белка в день по весу: таблица' : 'Vaznga koʻra kuniga qancha oqsil: jadval', intro: ru ? 'Граммы белка в день. Без тренировок — 1,2 г на кг, с тренировками 2–3 раза в неделю — 1,6 г, при похудении с тренировками — 1,8 г.' : 'Kuniga oqsil grammlari. Mashqsiz — kg ga 1,2 g, haftasiga 2–3 marta mashq bilan — 1,6 g, mashq bilan ozishda — 1,8 g.',
+      head: ru ? ['Вес', 'Без тренировок', 'С тренировками', 'Похудение + тренировки'] : ['Vazn', 'Mashqsiz', 'Mashq bilan', 'Ozish + mashq'],
+      rows: [50, 55, 60, 65, 70, 75, 80, 85, 90, 100, 110].map((w) => [`${w} ${ru ? 'кг' : 'kg'}`, `${fx(w * 1.2)} ${ru ? 'г' : 'g'}`, `${fx(w * 1.6)} ${ru ? 'г' : 'g'}`, `${fx(w * 1.8)} ${ru ? 'г' : 'g'}`]) },
+  ],
+  voda: [
+    { h2: ru ? 'Норма воды в день по весу: таблица' : 'Vaznga koʻra kunlik suv meʼyori: jadval', intro: ru ? 'Базовая норма — 30 мл на кг веса. На каждый час тренировки добавьте 0,5 л, в жару — ещё 0,5 л.' : 'Asosiy meʼyor — vaznning har kg iga 30 ml. Har bir soat mashqqa 0,5 l, issiqda yana 0,5 l qoʻshing.',
+      head: ru ? ['Вес', 'Литров в день', 'Стаканов по 250 мл', 'С часом тренировки'] : ['Vazn', 'Kuniga litr', '250 ml stakan', 'Bir soat mashq bilan'],
+      rows: [50, 55, 60, 65, 70, 75, 80, 85, 90, 100, 110].map((w) => [`${w} ${ru ? 'кг' : 'kg'}`, `${fx(w * 0.03, 1)} ${ru ? 'л' : 'l'}`, fx(Math.round(w * 30 / 250)), `${fx(w * 0.03 + 0.5, 1)} ${ru ? 'л' : 'l'}`]) },
+  ],
+};
+const tbl = tables[c.slug] ?? [];
 const others = CALCS.filter((o) => o.slug !== c.slug);
 const ui = {
   kind: c.slug, lang,
@@ -59,6 +98,15 @@ const ui = {
     <p>{x.howText}</p>
     <p class="note">{lang === 'ru' ? 'Это ориентир для здоровых взрослых. При болезнях, беременности и в подростковом возрасте норму подбирает врач.' : 'Bu sogʻlom kattalar uchun taxminiy hisob. Kasallik, homiladorlik va oʻsmirlik davrida meʼyorni shifokor belgilaydi.'}</p>
   </section>
+
+  {tbl.map((tb) => (
+    <section>
+      <h2>{tb.h2}</h2>
+      <p>{tb.intro}</p>
+      <div class="tbl"><table><thead><tr>{tb.head.map((h) => <th>{h}</th>)}</tr></thead><tbody>{tb.rows.map((r) => <tr>{r.map((x) => <td>{x}</td>)}</tr>)}</tbody></table></div>
+      {tb.after && <p>{tb.after}</p>}
+    </section>
+  ))}
 
   <section class="faq">
     <h2>{lang === 'ru' ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>
@@ -207,4 +255,8 @@ const ui = {
   .faq summary{cursor:pointer;font-weight:600}
   .faq p{margin:8px 0 0}
   [hidden]{display:none!important}
+  .tbl{overflow-x:auto}
+  .tbl table{width:100%;border-collapse:collapse;font-size:.95rem}
+  .tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  .tbl th{font-weight:600;white-space:normal}
 </style>
