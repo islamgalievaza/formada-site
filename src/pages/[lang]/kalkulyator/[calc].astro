@@ -25,6 +25,7 @@ const ld = [
 // 21.12 SEO: таблицы-ответы прямо в HTML — Google видит цифры, а не только форму (запросы «норма веса по росту», «пульс по возрасту таблица»)
 const ru = lang === 'ru';
 const fx = (n: number, d = 0) => n.toLocaleString('ru-RU', { maximumFractionDigits: d, minimumFractionDigits: d });
+const KC = ru ? 'ккал' : 'kkal';
 const hs = [150, 155, 160, 165, 170, 175, 180, 185, 190, 195];
 const devine = (h: number, m: boolean) => (m ? 50 : 45.5) + 2.3 * (h / 2.54 - 60);
 const tables: Record<string, { h2: string; intro: string; head: string[]; rows: (string | number)[][]; after?: string }[]> = {
@@ -58,6 +59,36 @@ const tables: Record<string, { h2: string; intro: string; head: string[]; rows: 
     { h2: ru ? 'Норма воды в день по весу: таблица' : 'Vaznga koʻra kunlik suv meʼyori: jadval', intro: ru ? 'Базовая норма — 30 мл на кг веса. На каждый час тренировки добавьте 0,5 л, в жару — ещё 0,5 л.' : 'Asosiy meʼyor — vaznning har kg iga 30 ml. Har bir soat mashqqa 0,5 l, issiqda yana 0,5 l qoʻshing.',
       head: ru ? ['Вес', 'Литров в день', 'Стаканов по 250 мл', 'С часом тренировки'] : ['Vazn', 'Kuniga litr', '250 ml stakan', 'Bir soat mashq bilan'],
       rows: [50, 55, 60, 65, 70, 75, 80, 85, 90, 100, 110].map((w) => [`${w} ${ru ? 'кг' : 'kg'}`, `${fx(w * 0.03, 1)} ${ru ? 'л' : 'l'}`, fx(Math.round(w * 30 / 250)), `${fx(w * 0.03 + 0.5, 1)} ${ru ? 'л' : 'l'}`]) },
+  ],
+  zhim: [
+    { h2: ru ? 'Таблица одноповторного максимума' : 'Bir martalik maksimum jadvali', intro: ru ? 'Максимум (1ПМ) по формуле Эпли: вес × (1 + повторы ÷ 30), округлено до 2,5 кг.' : 'Epley formulasi boʻyicha maksimum (1PM): vazn × (1 + takror ÷ 30), 2,5 kg gacha yaxlitlangan.',
+      head: ru ? ['Рабочий вес', '3 повтора', '5 повторов', '8 повторов', '10 повторов'] : ['Ishchi vazn', '3 takror', '5 takror', '8 takror', '10 takror'],
+      rows: [40, 50, 60, 70, 80, 90, 100, 110, 120].map((w) => [`${w} ${ru ? 'кг' : 'kg'}`, ...[3, 5, 8, 10].map((r) => fx(Math.round((w * (1 + r / 30)) / 2.5) * 2.5, 1))]) },
+  ],
+  'shagi-v-kalorii': [
+    { h2: ru ? 'Сколько калорий в шагах: таблица' : 'Qadamlarda qancha kaloriya: jadval', intro: ru ? 'Для роста 170 см (длина шага около 70 см). Чем выше вес, тем больше калорий на тот же путь.' : '170 sm boʻy uchun (qadam uzunligi taxminan 70 sm). Vazn qancha koʻp boʻlsa, oʻsha yoʻlga shuncha koʻp kaloriya.',
+      head: ru ? ['Шагов', 'Километров', 'Вес 60 кг', 'Вес 80 кг', 'Вес 100 кг'] : ['Qadam', 'Kilometr', '60 kg', '80 kg', '100 kg'],
+      rows: [3000, 5000, 7500, 10000, 12000, 15000, 20000].map((st) => { const km = (st * 170 * 0.415) / 100000; return [fx(st), fx(km, 1), ...[60, 80, 100].map((w) => `${fx(km * w * 0.5)} ${KC}`)]; }) },
+  ],
+  'kalorii-bega': [
+    { h2: ru ? 'Сколько калорий сжигает бег: таблица' : 'Yugurish qancha kaloriya yoqadi: jadval', intro: ru ? 'Бег тратит около 1 ккал на килограмм веса на каждый километр, почти независимо от скорости.' : 'Yugurish har bir kilometrga vaznning har kg iga taxminan 1 kkal sarflaydi, tezlikka deyarli bogʻliq emas.',
+      head: ru ? ['Дистанция', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг'] : ['Masofa', '60 kg', '70 kg', '80 kg', '90 kg'],
+      rows: [1, 3, 5, 10, 21.1, 42.2].map((d) => [`${fx(d, d % 1 ? 1 : 0)} ${ru ? 'км' : 'km'}`, ...[60, 70, 80, 90].map((w) => `${fx(d * w)} ${KC}`)]) },
+  ],
+  'temp-bega': [
+    { h2: ru ? 'Таблица темпа бега: время на 5, 10 км, полумарафон и марафон' : 'Yugurish surʼati jadvali: 5, 10 km, yarim marafon va marafon vaqti', intro: ru ? 'Темп — минуты на километр. Время округлено до минуты.' : 'Surʼat — kilometrga daqiqa. Vaqt daqiqagacha yaxlitlangan.',
+      head: ru ? ['Темп', 'Скорость', '5 км', '10 км', '21,1 км', '42,2 км'] : ['Surʼat', 'Tezlik', '5 km', '10 km', '21,1 km', '42,2 km'],
+      rows: [240, 270, 300, 330, 360, 390, 420, 480].map((p) => { const t = (km: number) => { const m = Math.round((p * km) / 60); return m >= 60 ? `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}` : `${m} ${ru ? 'мин' : 'daq.'}`; }; return [`${Math.floor(p / 60)}:${String(p % 60).padStart(2, '0')}`, `${fx(3600 / p, 1)} ${ru ? 'км/ч' : 'km/soat'}`, t(5), t(10), t(21.0975), t(42.195)]; }) },
+  ],
+  'kalorii-skakalka': [
+    { h2: ru ? 'Сколько калорий сжигает скакалка: таблица' : 'Sakragich qancha kaloriya yoqadi: jadval', intro: ru ? 'Прыжки в среднем темпе, около 120 прыжков в минуту.' : 'Oʻrtacha surʼatda sakrash, daqiqasiga taxminan 120 sakrash.',
+      head: ru ? ['Время', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг'] : ['Vaqt', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg'],
+      rows: [5, 10, 15, 20, 30, 60].map((t) => [`${t} ${ru ? 'мин' : 'daq.'}`, ...[50, 60, 70, 80, 90].map((w) => `${fx((12 * w * t) / 60)} ${KC}`)]) },
+  ],
+  'kalorii-plavaniya': [
+    { h2: ru ? 'Сколько калорий сжигает плавание: таблица' : 'Suzish qancha kaloriya yoqadi: jadval', intro: ru ? 'Плавание в умеренном темпе.' : 'Oʻrtacha surʼatda suzish.',
+      head: ru ? ['Время', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг'] : ['Vaqt', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg'],
+      rows: [15, 30, 45, 60, 90].map((t) => [`${t} ${ru ? 'мин' : 'daq.'}`, ...[50, 60, 70, 80, 90].map((w) => `${fx((6 * w * t) / 60)} ${KC}`)]) },
   ],
 };
 const tbl = tables[c.slug] ?? [];
