@@ -100,6 +100,7 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           <a href={`/${lang}/afisha/`} class:list={[{ on: path.startsWith(`/${lang}/afisha`) }]}>{s.nav.afisha}</a>
           <a href={href(lang, 'zhurnal')} class:list={[{ on: active('zhurnal') }]}>{s.nav.mag}</a>
           <a href={href(lang, 'kaloriya')} class:list={[{ on: active('kaloriya') }]}>{s.nav.kcal}</a>
+          <a href={href(lang, 'kalkulyator')} class:list={[{ on: active('kalkulyator') }]}>{lang === 'ru' ? 'Калькуляторы' : 'Kalkulyatorlar'}</a>
           <a href={href(lang, 'uprazhneniya')} class:list={[{ on: active('uprazhneniya') || active('uprazhnenie') }]}>{lang === 'ru' ? 'Упражнения' : 'Mashqlar'}</a>
           <a href={`/${lang}/sport/`} class:list={[{ on: path.startsWith(`/${lang}/sport`) || path.startsWith(`/${lang}/mesto`) || active('zallar') || active('zal') }]}>{lang === 'ru' ? 'Спорт' : 'Sport'}</a>
           <a href={`/${lang}/lyudi/`} class:list={[{ on: path.startsWith(`/${lang}/lyudi`) }]}>{lang === 'ru' ? 'Люди' : 'Odamlar'}</a>
@@ -135,6 +136,15 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
           <li><a href={href(lang, 'zallar')}>{s.nav.gyms}</a></li>
           <li><a href={href(lang, 'silovye')}>{lang === 'ru' ? 'Бодибилдинг и силовые' : 'Bodibilding va kuch sporti'}</a></li>
           <li><a href={href(lang, 'armrestling')}>{lang === 'ru' ? 'Армрестлинг' : 'Armrestling'}</a></li>
+        </ul>
+        {/* 21.12 SEO: ссылки на самые востребованные в поиске страницы со всех страниц сайта */}
+        <ul class="foot-links">
+          <li><a href={href(lang, 'kalkulyator', 'imt')}>{lang === 'ru' ? 'Калькулятор ИМТ' : 'TVI kalkulyatori'}</a></li>
+          <li><a href={href(lang, 'kalkulyator', 'kalorii')}>{lang === 'ru' ? 'Калькулятор калорий' : 'Kaloriya kalkulyatori'}</a></li>
+          <li><a href={href(lang, 'kalkulyator', 'idealnyy-ves')}>{lang === 'ru' ? 'Идеальный вес по росту' : 'Boʻyga koʻra ideal vazn'}</a></li>
+          <li><a href={href(lang, 'kalkulyator', 'deficit-kalorii')}>{lang === 'ru' ? 'Дефицит калорий' : 'Kaloriya kamomadi'}</a></li>
+          <li><a href={href(lang, 'kalkulyator', 'belok')}>{lang === 'ru' ? 'Норма белка в день' : 'Kunlik oqsil meʼyori'}</a></li>
+          <li><a href={href(lang, 'kalkulyator', 'pulsovye-zony')}>{lang === 'ru' ? 'Пульс для сжигания жира' : 'Yogʻ yoqish pulsi'}</a></li>
         </ul>
         <ul class="foot-links">
           <li><a href="https://t.me/formada_uzb">Telegram · Formada.uz</a></li>
