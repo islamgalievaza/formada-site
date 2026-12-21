@@ -53,7 +53,7 @@ Qoʻshimcha dalil Gukeshning ahvoli. Unga faqat gʻalaba kerak, 12-partiyani esa
 
 ## Nima xato ketishi mumkin
 
-Sindarovning asosiy xavfi — magʻlubiyat emas, passivlik: maqsad durang boʻlganda, vaqt tanqisligiga* tushib qolish oson. 9-partiyada Sindarov gʻalabaga yaqin edi, ammo vaqt tanqisligida uni qoʻldan boy berdi, 10-da esa himoyalanishga majbur boʻldi, partiya abadiy shoh bilan durang tugadi. Xotirjam oʻyin rejasi boʻyicha xotirjam boʻlishi kerak, soat boʻyicha emas.
+Sindarovning asosiy xavfi — magʻlubiyat emas, passivlik: maqsad durang boʻlganda, vaqt tanqisligiga* tushib qolish oson. 9-partiyada Sindarov gʻalabaga yaqin edi, ammo vaqt tanqisligida uni qoʻldan boy berdi, 10-da esa avval himoyalanishga majbur boʻldi, keyin oʻzi gʻalaba imkoniyatlariga ega boʻldi, ammo partiya abadiy shoh bilan durang tugadi. Xotirjam oʻyin rejasi boʻyicha xotirjam boʻlishi kerak, soat boʻyicha emas.
 
 <i>* VAQT TANQISLIGI — soatda vaqt deyarli qolmagan, yurish esa hali koʻp.</i>
 
