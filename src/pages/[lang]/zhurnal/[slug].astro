@@ -9,6 +9,7 @@ import AdSlot from '../../../components/AdSlot.astro';
 import ArticleList from '../../../components/ArticleList.astro';
 import { t, href, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
+import { peopleIn } from '../../../people-links';
 import { articles, rubricName, rubricSlug, rubricColor, fmtDate, readingMinutes, minLabel, ogPath, heroSrcset, relatedTo, hubFor, type Article } from '../../../articles';
 
 export async function getStaticPaths() {
@@ -40,6 +41,8 @@ const all = await articles(lang);
 const related = relatedTo(a, all, 3);
 // ссылка на статью-хаб о герое (Синдаров, Хусанов), если хаб опубликован
 const hub = hubFor(a, all);
+// герои статьи → их страницы в «Людях спорта» (src/people-links.ts)
+const heroes = peopleIn(a, lang);
 const L = lang === 'ru'
   ? { short: 'Коротко', toc: 'В статье', src: 'Источники', more: 'Читайте также', upd: 'обновлено', read: 'чтения', share: 'Поделиться', tg: 'Отправить в Telegram', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована', draft: 'Черновик. На сайт не попадёт, пока не одобришь.', bio: 'Formada — спортивная жизнь Узбекистана: афиша, результаты наших спортсменов, еда и залы. Пишем своими словами и проверяем цифры по первоисточникам.', note: 'Материал не заменяет консультацию врача. Если нашли ошибку, напишите в Telegram.' }
   : { short: 'Qisqacha', toc: 'Maqolada', src: 'Manbalar', more: 'Shuningdek oʻqing', upd: 'yangilangan', read: 'oʻqish', share: 'Ulashish', tg: 'Telegramda yuborish', copy: 'Havolani nusxalash', copied: 'Havola nusxalandi', draft: 'Qoralama.', bio: 'Formada — Toshkentdagi ovqat, mashgʻulot va zallar haqidagi media. Haqiqiy narxlar va birlamchi manbalar asosida hisoblaymiz.', note: 'Material shifokor maslahatini almashtirmaydi.' };
@@ -86,6 +89,20 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
       <div class="prose"><Content />{hub && <p class="hub-link"><a href={href(lang, 'zhurnal', hub.slug)}>{hub.text}</a></p>}</div>
     </div>
   </article>
+
+  {heroes.length > 0 && (
+    <section class="a-people">
+      <h2>{lang === 'ru' ? 'Герои статьи' : 'Maqola qahramonlari'}</h2>
+      <div class="a-people-row">
+        {heroes.map((p) => (
+          <a class="a-person" href={href(lang, 'lyudi', p.slug)}>
+            <img src={p.photo.src} alt={p.name} width="56" height="67" loading="lazy" decoding="async" />
+            <span><b>{p.name}</b><small>{p.sport}</small></span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   {['guide', 'menu', 'engineer', 'compare'].includes(d.rubric) && <CalcLinks lang={lang} />}
   <ChannelCta lang={lang} />

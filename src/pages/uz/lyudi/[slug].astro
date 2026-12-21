@@ -1,6 +1,9 @@
 ---
 // Odam sahifasi (oʻzbekcha): kim, asosiysi, manba. Haftalik natijalar faqat ruscha boʻlgani uchun bu yerda yoʻq.
 import Base from '../../../layouts/Base.astro';
+import ArticleList from '../../../components/ArticleList.astro';
+import { articles } from '../../../articles';
+import { articlesAbout } from '../../../people-links';
 import Crumbs from '../../../components/Crumbs.astro';
 import { INBOX, CHANNEL } from '../../../i18n';
 import Icon from '../../../components/Icon.astro';
@@ -20,6 +23,7 @@ const title = p.seo_title ? `${p.seo_title} | Formada` : `${p.name}: ${p.sport.t
 const description = p.seo_desc || `${p.name} — ${kind[p.kind].toLowerCase()}, ${p.sport.toLowerCase()}. ${p.line}`.slice(0, 200);
 const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: kind[p.kind], nationality: { '@type': 'Country', name: 'Oʻzbekiston' }, image: `https://formada.uz${p.photo.src}`, description: p.why, url: `https://formada.uz/uz/lyudi/${p.slug}/`, ...(p.birth ? { birthDate: p.birth } : {}), ...(p.height_cm ? { height: { '@type': 'QuantitativeValue', value: p.height_cm, unitCode: 'CMT' } } : {}) }, ...(p.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])];
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport odamlari', url: '/uz/lyudi/' }, { name: p.name }];
+const arts = articlesAbout(p.slug, 'uz', await articles('uz'));
 ---
 <Base lang="uz" title={title} description={description} route={`lyudi/${p.slug}`} alts={['ru', 'uz']} image={p.photo.src} jsonld={ld}>
   <Crumbs items={items} />
@@ -57,6 +61,7 @@ const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport odamlari', url: 
       {p.links?.length > 0 && <p>{p.links.map((l: any) => <a class="chip" href={l.u}>{l.t}</a>)}</p>}
     </section>
   )}
+  {arts.length > 0 && <section class="who-arts"><h2>Formada jurnalida</h2><ArticleList lang="uz" items={arts} layout="grid" /></section>}
   {p.faq?.length > 0 && (
     <section class="faq">
       <h2>Koʻp beriladigan savollar</h2>

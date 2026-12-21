@@ -1218,3 +1218,13 @@ section>h2{letter-spacing:.01em;font-size:clamp(20px,2.3vw,25px)}
 .gym-links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
 .ymap{position:relative;height:300px;border-radius:16px;overflow:hidden;background:#e8e4dc;margin:4px 0 6px}
 .ymap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* «Герои статьи» — карточки людей под статьёй (21.12) */
+.a-people{margin:var(--sp-5,32px) 0}
+.a-people-row{display:flex;flex-wrap:wrap;gap:10px}
+.a-person{display:flex;color:var(--fg);align-items:center;gap:12px;padding:8px 16px 8px 8px;border:1px solid var(--line,#e5e5e5);border-radius:14px;text-decoration:none;background:var(--surface,#fff)}
+.a-person:hover{border-color:currentColor}
+.a-person img{width:48px;height:58px;object-fit:cover;border-radius:10px;flex:none}
+.a-person span{display:flex;flex-direction:column;line-height:1.25}
+.a-person small{color:var(--muted);font-size:13px}
+.who-arts{margin:var(--sp-5,32px) 0}

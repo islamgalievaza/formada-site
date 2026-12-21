@@ -2,38 +2,460 @@
  "javokhir-sindarov": {
   "name": "Javohir Sindarov",
   "sport": "Shaxmat",
-  "line": "Shaxmat tojini talashmoqda va amaldagi jahon chempionidan oldinda.",
-  "why": "Jahon toji uchun oʻyinda daʼvogar: 7 partiyadan keyin Gukeshdan 4,5:2,5 hisobida oldinda."
+  "line": "Mutlaq jahon chempioni boʻlgan birinchi oʻzbek shaxmatchisi.",
+  "why": "Shaxmat boʻyicha 19-jahon chempioni: 2026-yil dekabrida Gukeshni 7½:5½ hisobida yengdi.",
+  "seo_title": "Javohir Sindarov: shaxmat boʻyicha jahon chempioni",
+  "seo_desc": "Javohir Sindarov — shaxmat boʻyicha 19-jahon chempioni: 21 yoshida Gukeshni 7½:5½ hisobida yengdi. 2025-yilgi Jahon kubogi gʻolibi. Tarjimai hol, yoshi.",
+  "bio": [
+   "Javohir Sindarov — toshkentlik shaxmatchi va 19-jahon chempioni. 2026-yil 10-dekabrda Jenevada u amaldagi chempion Gukesh Dommarajuni 7½:5½ hisobida yengdi va unvonni oʻyin tugashiga bir partiya qolganda qoʻlga kiritdi. Oʻshanda u 21 yoshda edi.",
+   "Shaxmat oʻynashni unga bobosi Komil Sindarov toʻrt yarim yoshida oʻrgatgan. Grossmeyster normasini 2018-yilda, 12 yil 10 oy 8 kunlik paytida bajargan — bu oʻsha paytda tarixdagi ikkinchi natija edi. 2022-yilda Oʻzbekiston terma jamoasi bilan birinchi marta Shaxmat olimpiadasida gʻolib boʻlgan.",
+   "Keyin natijalar yanada oshdi: 2025-yilda Sindarov Jahon kubogining eng yosh gʻolibi boʻldi, 2026-yil aprelida daʼvogarlar turnirida hozirgi format uchun rekord — 14 dan 10 ochko bilan gʻolib chiqdi, sentabrda esa Samarqandda terma jamoa bilan yana olimpiada oltinini oldi. Gukesh bilan oʻyinda u uchta partiyada yutdi, bittasida yutqazdi, qolgan toʻqqiztasi durang boʻldi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Sindarov Javohir Sanjarbekovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "2005-yil 8-dekabr (21 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Unvoni",
+    "v": "grossmeyster (norma — 2018, 12 yoshida)"
+   },
+   {
+    "k": "Jahon chempioni",
+    "v": "2026-yil 10-dekabrdan — Gukesh ustidan 7½:5½ (+3 −1 =9), Jeneva"
+   },
+   {
+    "k": "Jahon kubogi",
+    "v": "2025-yil gʻolibi — tarixdagi eng yosh"
+   },
+   {
+    "k": "Daʼvogarlar turniri",
+    "v": "2026-yil gʻolibi, 14 dan 10 — format rekordi"
+   },
+   {
+    "k": "Shaxmat olimpiadasi",
+    "v": "Oʻzbekiston terma jamoasi bilan 2022 va 2026-yillarda oltin"
+   },
+   {
+    "k": "Eng yuqori reytingi",
+    "v": "2782 (2026-yil oktabr, Vikipediya boʻyicha)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Javokhir Sindarov», fide.com"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Sindarov — Gukesh oʻyinida kim gʻolib boʻldi?",
+    "a": "Javohir Sindarov. Jahon chempionligi uchun oʻyin 2026-yil noyabr–dekabrida Jenevada boʻlib oʻtdi. Sindarov 13 partiyada 7½ ochko toʻpladi va 10-dekabrda chempion boʻldi."
+   },
+   {
+    "q": "Javohir Sindarov necha yoshda?",
+    "a": "U 2005-yil 8-dekabrda Toshkentda tugʻilgan. 2026-yil dekabrida 21 yoshga toʻldi."
+   },
+   {
+    "q": "Sindarov nechanchi jahon chempioni?",
+    "a": "FIDE va Vikipediya maʼlumotlariga koʻra, shaxmat boʻyicha 19-mutlaq jahon chempioni va Oʻzbekistondan birinchisi."
+   },
+   {
+    "q": "Sindarovga shaxmatni kim oʻrgatgan?",
+    "a": "Bobosi Komil Sindarov — Oʻzbekiston shaxmat federatsiyasi vitse-prezidenti. Nabirasi toʻrt yarim yoshida oʻynay boshlagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
  },
  "nodirbek-abdusattorov": {
   "name": "Nodirbek Abdusattorov",
   "sport": "Shaxmat",
-  "line": "2021-yilgi tezkor shaxmat boʻyicha jahon chempioni. Samarqandda birinchi doskada shaxsiy oltin oldi.",
-  "why": "2021-yilgi tezkor shaxmat boʻyicha jahon chempioni, Samarqanddagi 2026-yilgi Olimpiadada birinchi doskada shaxsiy oltin oldi; reytingi 2780 (2026-yil oktyabr)."
+  "line": "17 yoshida tezkor shaxmat boʻyicha jahon chempioni va Oʻzbekiston terma jamoasi yetakchisi.",
+  "why": "Tezkor shaxmat boʻyicha tarixdagi eng yosh jahon chempioni (2021) va olimpiadada ikki marta gʻolib boʻlgan terma jamoaning birinchi doskasi.",
+  "seo_title": "Nodirbek Abdusattorov: shaxmatchi, rapid boʻyicha chempion",
+  "seo_desc": "Nodirbek Abdusattorov — 17 yoshida rapid boʻyicha jahon chempioni (2021), Vayk-an-Zee 2026 gʻolibi, 2022 va 2026 olimpiada oltini. Tarjimai hol, yoshi.",
+  "bio": [
+   "Nodirbek Abdusattorov — toshkentlik grossmeyster, dunyoning eng kuchli shaxmatchilaridan biri. 2021-yil dekabrida Varshavada u tezkor shaxmat (rapid) boʻyicha jahon chempionatida gʻolib boʻldi, turnirda Magnus Karlsenni ham yengdi va istalgan formatdagi eng yosh jahon chempioniga aylandi — u 17 yoshda edi.",
+   "Shaxmatni unga otasi toʻrt yoshida oʻrgatgan. Sakkiz yoshida Nodirbek 8 yoshgacha boʻlganlar oʻrtasidagi jahon chempionatida gʻolib chiqdi, toʻqqiz yoshida Toshkentdagi Agzamov xotira turnirida ikki grossmeysterni yengdi. Grossmeyster normasini 2017-yil oktabrida, 13 yoshida bajardi.",
+   "Abdusattorov Oʻzbekiston terma jamoasining birinchi doskasida oʻynaydi. Jamoa bilan 2022-yilda Chennayda va 2026-yilda Samarqandda olimpiada oltinini oldi, Samarqandda birinchi doskada magʻlubiyatsiz shaxsiy oltin ham yutdi. 2026-yilda u Vayk-an-Zee superturniri (13 dan 9) va Praga turnirida ham gʻolib boʻldi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Abdusattorov Nodirbek Fazliddin oʻgʻli"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "2004-yil 18-sentabr (22 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Unvoni",
+    "v": "grossmeyster (norma — 2017-yil oktabr, 13 yoshida)"
+   },
+   {
+    "k": "Rapid boʻyicha jahon chempionati",
+    "v": "2021-yil oltini — tarixdagi eng yosh jahon chempioni"
+   },
+   {
+    "k": "Shaxmat olimpiadasi",
+    "v": "2022 va 2026-yillarda jamoaviy oltin; 2026-yilda 1-doskada shaxsiy oltin"
+   },
+   {
+    "k": "Vayk-an-Zee",
+    "v": "2026-yil gʻolibi (13 dan 9)"
+   },
+   {
+    "k": "Eng yuqori reytingi",
+    "v": "2783 (2024-yil oktabr), dunyoda 4-oʻrin (2024-yil aprel)"
+   },
+   {
+    "k": "Unvonlar",
+    "v": "«Oʻzbekiston iftixori» (2022), Oʻzbekistonda xizmat koʻrsatgan sportchi (2026)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Nodirbek Abdusattorov»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Nodirbek Abdusattorov necha yoshda?",
+    "a": "U 2004-yil 18-sentabrda Toshkentda tugʻilgan, 2026-yilda 22 yoshda."
+   },
+   {
+    "q": "Abdusattorovning qanday unvonlari bor?",
+    "a": "Rapid boʻyicha 2021-yilgi jahon chempioni, Oʻzbekiston terma jamoasi tarkibida ikki karra olimpiada chempioni (2022, 2026), Vayk-an-Zee 2026 gʻolibi."
+   },
+   {
+    "q": "Abdusattorov necha yoshida grossmeyster boʻlgan?",
+    "a": "Grossmeyster normasini 2017-yil oktabrida, 13 yosh 1 oyligida bajargan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
  },
  "bakhodir-jalolov": {
   "name": "Bahodir Jalolov",
   "sport": "Boks",
-  "line": "Ikki karra olimpiya chempioni. Professional ringda birorta ham magʻlubiyat yoʻq.",
-  "why": "Ikki karra olimpiya chempioni, magʻlubiyatsiz professional ogʻir vazn bokschisi; 17.10.2026 da Londonda Solomon Dakresni yengdi."
+  "line": "Boks boʻyicha ikki karra olimpiada chempioni, professional ringda magʻlubiyatsiz.",
+  "why": "Ikki karra olimpiada chempioni (2020, 2024) va oʻta ogʻir vazndagi ikki karra jahon chempioni.",
+  "seo_title": "Bahodir Jalolov: ikki karra olimpiada chempioni, boks",
+  "seo_desc": "Bahodir Jalolov — Tokio va Parij olimpiadalari chempioni, 2019 va 2023 jahon chempioni. Professional ringda 18 gʻalaba (15 nokaut). Boʻyi, yoshi.",
+  "bio": [
+   "Bahodir Jalolov — Oʻzbekistonlik oʻta ogʻir vazndagi bokschi, ikki karra olimpiada chempioni. Oltin medallarni Tokioda (2020-yilgi Oʻyinlar 2021-yilda oʻtgan) va 2024-yilda Parijda yutgan, Parijda barcha janglarni hakamlarning bir ovozdan qarori bilan yutgan. Bundan tashqari, havaskorlar oʻrtasida ikki karra jahon chempioni — 2019 va 2023-yillar.",
+   "1994-yil 8-iyulda Surxondaryo viloyatining Sariosiyo tumanida tugʻilgan. Bolaligida futbol oʻynamoqchi boʻlgan, ammo sobiq kurashchi otasi uni boksga olib borgan. Chirchiq olimpiya zaxiralari kollejida Rustam Saidov va Toʻlqin Qilichev qoʻlida shugʻullangan. 2016 va 2020-yilgi olimpiadalarda ochilish marosimida Oʻzbekiston bayrogʻini koʻtarib chiqqan.",
+   "Professional boksda 2018-yildan beri chiqadi. Parijdan keyin olimpiya boksini tark etib, faqat professional ringda davom etishini aytgan. 2026-yil 17-oktabrda Londondagi O2 Arenaʼda britaniyalik Solomon Dakresni bir ovozdan qaror bilan yengdi — UzDaily maʼlumotiga koʻra, bu 18-gʻalaba (15 tasi nokaut), professional ringda magʻlubiyati yoʻq."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Jalolov Bahodir Isomiddin oʻgʻli"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1994-yil 8-iyul (32 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Sariosiyo, Surxondaryo viloyati"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "198–201 sm (manbalarda turlicha)"
+   },
+   {
+    "k": "Olimpiada oʻyinlari",
+    "v": "2020 (Tokio) va 2024 (Parij) oltini"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "2019 va 2023 oltini, 2015 bronzasi"
+   },
+   {
+    "k": "Osiyo chempionati",
+    "v": "2017, 2019, 2021 oltini"
+   },
+   {
+    "k": "Professional rekord",
+    "v": "18 gʻalaba, 15 nokaut, magʻlubiyatsiz (UzDaily, 2026-yil oktabr)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Bakhodir Jalolov», uzdaily.uz"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bahodir Jalolov necha yoshda?",
+    "a": "U 1994-yil 8-iyulda tugʻilgan, 2026-yilda 32 yoshda."
+   },
+   {
+    "q": "Bahodir Jalolovning boʻyi qancha?",
+    "a": "Manbalar turlicha: inglizcha Vikipediyada 201 sm, ruscha Vikipediyada 198 sm."
+   },
+   {
+    "q": "Jalolov qayerdan?",
+    "a": "Surxondaryo viloyati Sariosiyo tumanidan."
+   },
+   {
+    "q": "Jalolov professional ringda nechta jang qilgan?",
+    "a": "UzDaily maʼlumotiga koʻra, 2026-yil oktabr holatida 18 gʻalaba, ulardan 15 tasi nokaut, magʻlubiyat yoʻq."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
  },
  "abdukodir-khusanov": {
-  "name": "Abduqodir Husanov",
+  "name": "Abduqodir Xusanov",
   "sport": "Futbol",
-  "line": "«Manchester Siti» va Oʻzbekiston terma jamoasi himoyachisi.",
-  "why": "«Manchester Siti» va terma jamoa himoyachisi; Kursiv reytingi boʻyicha Instagramdagi eng mashhur oʻzbek futbolchisi."
+  "line": "«Manchester Siti» va Oʻzbekiston terma jamoasi himoyachisi, APLdagi birinchi oʻzbek.",
+  "why": "Angliya Premyer-ligasidagi birinchi oʻzbek futbolchisi: 2025-yil yanvarida «Manchester Siti»ga oʻtgan.",
+  "seo_title": "Abduqodir Xusanov: «Manchester Siti» himoyachisi",
+  "seo_desc": "Abduqodir Xusanov — APLdagi birinchi oʻzbek: 2025-yildan «Manchester Siti» himoyachisi, shartnoma 2031-yilgacha. Boʻyi 186 sm, 22 yosh, JCH-2026.",
+  "bio": [
+   "Abduqodir Xusanov — toshkentlik markaziy himoyachi. 2025-yil 20-yanvarda u «Manchester Siti»ga oʻtdi va Angliya Premyer-ligasidagi birinchi oʻzbek futbolchisi boʻldi. OAV maʼlumotlariga koʻra, transfer summasi taxminan 40 mln yevro. 2026-yil yozida klub u bilan shartnomani 2031-yilgacha uzaytirdi.",
+   "Xusanov — «Bunyodkor» tarbiyalanuvchisi. Kattalar faoliyatini 2022-yilda Belarusning «Energetik-BGU» klubida boshlagan va darhol chempionatning ramziy jamoasiga kirgan. 2023-yilda Fransiyaning «Lans» klubiga oʻtib, Liga 1 dagi birinchi oʻzbek, keyin esa Chempionlar ligasidagi eng yosh oʻzbek boʻldi.",
+   "Oʻzbekiston terma jamoasida 2023-yildan beri oʻynaydi: 2023-yilgi Osiyo kubogida qatnashgan, jamoaga tarixda birinchi marta jahon chempionatiga chiqishga yordam bergan va JCH-2026 da maydonga tushgan. «Siti» bilan 2025/26 mavsumida Angliya kubogi va Liga kubogini yutgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Xusanov Abduqodir Hikmatjon oʻgʻli"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "2004-yil 29-fevral (22 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "186 sm"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "markaziy yoki oʻng himoyachi"
+   },
+   {
+    "k": "Klubi",
+    "v": "2025-yil yanvaridan «Manchester Siti», shartnoma 2031-yilgacha (Vikipediya, 2026-yil dekabr)"
+   },
+   {
+    "k": "Avvalgi klublari",
+    "v": "«Energetik-BGU» (2022–2023), «Lans» (2023–2025)"
+   },
+   {
+    "k": "Terma jamoa",
+    "v": "2023-yildan Oʻzbekiston, JCH-2026 ishtirokchisi"
+   },
+   {
+    "k": "«Siti» bilan sovrinlar",
+    "v": "Angliya kubogi 2025/26, Liga kubogi 2025/26"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Abdukodir Khusanov»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Abduqodir Xusanov necha yoshda?",
+    "a": "U 2004-yil 29-fevralda Toshkentda tugʻilgan, 2026-yilda 22 yoshda."
+   },
+   {
+    "q": "Xusanovning boʻyi qancha?",
+    "a": "186 sm — inglizcha va ruscha Vikipediyada shunday koʻrsatilgan."
+   },
+   {
+    "q": "Abduqodir Xusanov uylanganmi?",
+    "a": "Ha. Vikipediya maʼlumotiga koʻra, u 2025-yil mayida uylangan, toʻy Toshkentda oʻzbek anʼanalari boʻyicha oʻtgan. Ruscha Vikipediyaga koʻra, 2026-yil martida oʻgʻli tugʻilgan."
+   },
+   {
+    "q": "Xusanov «Manchester Siti»ga qanchaga oʻtgan?",
+    "a": "OAV xabarlariga koʻra, boshlangʻich summa taxminan 40 mln yevro."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
  },
  "akbar-djuraev": {
-  "name": "Akbar Djurayev",
+  "name": "Akbar Joʻrayev",
   "sport": "Ogʻir atletika",
-  "line": "2026-yilgi jahon chempionatida uchta oltin va 110 kg gacha vaznda jahon rekordlari.",
-  "why": "Ningbodagi (Xitoy) 2026-yilgi jahon chempionatida 110 kg vaznda uchta oltin yutdi va jahon rekordlarini yangiladi (siltab koʻtarish 198, jami 432)."
+  "line": "Ogʻir atletika boʻyicha olimpiada chempioni va jahon rekordchisi.",
+  "why": "Tokio olimpiadasi chempioni va toʻrt karra jahon chempioni; 2026-yilda ikki mashq yigʻindisida 432 kg jahon rekordini oʻrnatgan.",
+  "seo_title": "Akbar Joʻrayev: olimpiada chempioni, ogʻir atletika",
+  "seo_desc": "Akbar Joʻrayev — Tokio olimpiadasi chempioni, Parij kumushi, 4 karra jahon chempioni. 110 kg gacha vaznda 432 kg jahon rekordi (2026). Tarjimai hol, yoshi.",
+  "bio": [
+   "Akbar Joʻrayev — oʻzbekistonlik ogʻir atlet, olimpiada chempioni va jahon rekordchisi. Olimpiada oltinini Tokioda 109 kg gacha vaznda yutgan, armanistonlik Simon Martirosyanni ortda qoldirgan. Bu Oʻyinlarga yoʻllanma uchun Oʻzbekiston chempionatida olimpiada chempioni Ruslan Nurudinovdan 12 kg koʻp koʻtargan.",
+   "Joʻrayev toʻrt marta jahon chempioni boʻlgan: 2021-yilda Toshkentda, 2023-yilda Saudiya Arabistonida, 2025-yilda Norvegiyaning Fyorde shahrida va 2026-yilda Xitoyning Ningbo shahrida. Oxirgi ikkitasida yangi 110 kg gacha vaznda chiqib, jahon rekordlarini oʻrnatgan: 2025-yilda yigʻindida 428 kg, 2026-yilda 432 kg (yulqib koʻtarishda 198 kg).",
+   "2024-yilda Parij olimpiadasida 102 kg gacha vaznda kumush olgan — xitoylik Lyu Xuanxuadan atigi 2 kg ortda qolgan. Chirchiqdagi Oʻzbekiston davlat jismoniy tarbiya va sport universitetida oʻqigan. «Oʻzbekiston iftixori» (2021) va Oʻzbekistonda xizmat koʻrsatgan sportchi (2024) unvonlari sohibi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Joʻrayev Akbar Xusnidilla oʻgʻli"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1999-yil 8-oktabr (27 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent yoki Toshkent viloyati (manbalarda turlicha)"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "183 sm (ruscha Vikipediya boʻyicha)"
+   },
+   {
+    "k": "Olimpiada oʻyinlari",
+    "v": "2020 oltini (Tokio, 109 kg gacha), 2024 kumushi (Parij, 102 kg gacha)"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "2021, 2023, 2025, 2026 oltini"
+   },
+   {
+    "k": "Jahon rekordlari",
+    "v": "yigʻindida 432 kg va yulqib koʻtarishda 198 kg, 110 kg gacha (Ningbo, 2026)"
+   },
+   {
+    "k": "Unvonlar",
+    "v": "«Oʻzbekiston iftixori» (2021), xizmat koʻrsatgan sportchi (2024)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Akbar Djuraev», daryo.uz"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Akbar Joʻrayev necha yoshda?",
+    "a": "U 1999-yil 8-oktabrda tugʻilgan, 2026-yilda 27 yoshda."
+   },
+   {
+    "q": "Joʻrayev necha marta jahon chempioni boʻlgan?",
+    "a": "Toʻrt marta: 2021, 2023, 2025 va 2026-yillarda."
+   },
+   {
+    "q": "Akbar Joʻrayevning rekordi qanday?",
+    "a": "2026-yilda Ningboda 110 kg gacha vaznda ikki mashq yigʻindisida 432 kg (yulqib koʻtarishda 198 kg) — ikkalasi ham jahon rekordi."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
  },
  "diyora-keldiyorova": {
   "name": "Diyora Keldiyorova",
   "sport": "Dzyudo",
-  "line": "Yozgi sport turlarida Oʻzbekistonning birinchi olimpiya chempionkasi. Kuzda tatamiga qaytdi.",
-  "why": "Yozgi sport turlarida Oʻzbekistonning birinchi olimpiya chempionkasi; 2026-yil kuzida katta sportga qaytdi."
+  "line": "Dzyudo boʻyicha Oʻzbekistonning birinchi olimpiada chempioni.",
+  "why": "Parij-2024 olimpiadasi chempioni (52 kg gacha) — Oʻzbekistonning dzyudodagi birinchi olimpiada oltini.",
+  "seo_title": "Diyora Keldiyorova: dzyudo boʻyicha olimpiada chempioni",
+  "seo_desc": "Diyora Keldiyorova — Parij-2024 olimpiadasi chempioni, dzyudo, 52 kg gacha, jahon chempionatlarining ikki kumushi. Yoshi, qayerdan, turmush oʻrtogʻi va qizi.",
+  "bio": [
+   "Diyora Keldiyorova — Samarqand viloyatidan dzyudochi, 2024-yilgi olimpiada chempioni (52 kg gacha). 2024-yil 28-iyulda Parijda u 1/16 finaldayoq bir yil oldin jahon chempionati finalida yutqazgan yaponiyalik Uta Abeni toza gʻalaba — ippon bilan yengdi, finalda esa Kosovodan Distriya Krasnichini magʻlub etdi. Bu Oʻzbekistonning dzyudodagi birinchi olimpiada oltini.",
+   "1998-yil 13-iyulda Juma shahrida tugʻilgan. Uni buvisi Gulsara Ruxsatova va uning turmush oʻrtogʻi Keldiyor tarbiyalagan — familiyasini qiz uning sharafiga olgan. Dzyudo bilan olti yoshida murabbiy Xurshida Xoliqova qoʻlida shugʻullana boshlagan, 12 yoshida esa Oʻzbekiston chempioni boʻlib, terma jamoaga kirgan.",
+   "Parijgacha u jahon chempionatlarida ikki kumush (2023 va 2024), 2019-yilgi Osiyo chempionati oltini va oʻzbek dzyudochi qizlari orasida birinchi «Katta dubulgʻa» turniri gʻalabasini (Antaliya, 2021) qoʻlga kiritgan. Olimpiadadan keyin Milliy ijtimoiy himoya agentligining gender tengsizligi va bolalarga nisbatan zoʻravonlik masalalari boʻyicha ijtimoiy komissari etib tayinlangan. Anhor.uz maʼlumotiga koʻra, 2025-yil avgustida Diyoraning qizi tugʻilgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Keldiyorova Diyora Baxtiyor qizi"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1998-yil 13-iyul (28 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Juma, Pastdargʻom tumani, Samarqand viloyati"
+   },
+   {
+    "k": "Vazn toifasi",
+    "v": "52 kg gacha"
+   },
+   {
+    "k": "Olimpiada oʻyinlari",
+    "v": "2024 oltini (Parij)"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "2023 (Doha) va 2024 (Abu-Dabi) kumushi"
+   },
+   {
+    "k": "Osiyo chempionati",
+    "v": "2019 oltini"
+   },
+   {
+    "k": "Birinchi murabbiyi",
+    "v": "Xurshida Xoliqova"
+   },
+   {
+    "k": "Oilasi",
+    "v": "turmush qurgan, 2025-yilda qizi tugʻilgan (Anhor.uz); turmush oʻrtogʻining ismi manbalarda keltirilmagan"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Diyora Keldiyorova», anhor.uz"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Diyora Keldiyorova necha yoshda?",
+    "a": "U 1998-yil 13-iyulda tugʻilgan, 2026-yilda 28 yoshda."
+   },
+   {
+    "q": "Diyora Keldiyorova qayerdan?",
+    "a": "Samarqand viloyati Pastdargʻom tumanidagi Juma shahridan."
+   },
+   {
+    "q": "Diyora Keldiyorovaning farzandlari bormi?",
+    "a": "Ha, qizi bor. Anhor.uz 2025-yil 22-avgustda Diyora qiz koʻrganini yozgan — bu haqda turmush oʻrtogʻi Instagramʼda xabar bergan. Boshqa farzandlar haqida manbalarda maʼlumot yoʻq."
+   },
+   {
+    "q": "Diyora Keldiyorovaning turmush oʻrtogʻi kim?",
+    "a": "U turmush qurgan: qizining tugʻilganini turmush oʻrtogʻi eʼlon qilgan. Biz tekshirgan ochiq manbalarda uning ismi keltirilmagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
  },
  "mikhail-volinkin": {
   "name": "Mixail Volinkin",
@@ -121,8 +543,77 @@
  "rustam-kasimdzhanov": {
   "name": "Rustam Qosimjonov",
   "sport": "Shaxmat",
-  "line": "Samarqanddagi Shaxmat olimpiadasida gʻolib boʻlgan terma jamoa murabbiyi.",
-  "why": "Samarqanddagi 2026-yilgi Shaxmat olimpiadasida gʻolib boʻlgan terma jamoa murabbiyi."
+  "line": "2004-yilgi FIDE jahon chempioni va Oʻzbekiston shaxmat terma jamoasi bosh murabbiyi.",
+  "why": "2004-yilgi FIDE jahon chempioni, Anand va Karuana sekundanti, 2025-yildan Oʻzbekiston terma jamoasi bosh murabbiyi — 2026-yilgi olimpiada chempioni.",
+  "seo_title": "Rustam Qosimjonov: FIDE jahon chempioni, murabbiy",
+  "seo_desc": "Rustam Qosimjonov — 2004-yilgi FIDE jahon chempioni, Anand va Karuana sekundanti, 2025-yildan terma jamoa bosh murabbiyi, Olimpiada-2026 oltini.",
+  "bio": [
+   "Rustam Qosimjonov (Rustam Kasimdzhanov) — toshkentlik grossmeyster, 2004-yilgi FIDE jahon chempioni. Tripolidagi oʻsha nokaut-chempionat shov-shuvga aylangan: turnirdan oldin u reyting roʻyxatida atigi 54-oʻrinda edi, ammo yoʻlda Ivanchuk, Grishchuk va Topalovni chiqarib yubordi, finalda esa tay-breykda ingliz Maykl Adamsni yengdi.",
+   "Uning nomi murabbiylik ishida yanada mashhur. Qosimjonov Vishvanatan Anandning jahon chempionligi uchun uchta gʻolibona oʻyinida — 2008, 2010 va 2012-yillarda sekundant boʻlgan, keyin Sergey Karyakin va Fabiano Karuanani daʼvogarlar turnirlariga tayyorlagan, 2018-yilda esa Karlsen bilan oʻyinda Karuana jamoasida ishlagan. 2011-yilda uning rahbarligida Germaniya terma jamoasi Yevropa jamoaviy chempionatida gʻolib boʻlgan.",
+   "2025-yil oktabrida Qosimjonov Oʻzbekiston terma jamoasi bosh murabbiyi etib tayinlandi, 2026-yil sentabrida esa jamoa Samarqanddagi uy olimpiadasida gʻolib chiqdi. 2022-yildan Nodirbek Abdusattorov u bilan ishlaydi. 2026-yilda unga «Oʻzbekiston Respublikasida xizmat koʻrsatgan murabbiy» unvoni berilgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Qosimjonov Rustam Mashrukovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1979-yil 5-dekabr (47 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Unvoni",
+    "v": "grossmeyster (1997)"
+   },
+   {
+    "k": "Asosiy unvoni",
+    "v": "2004-yilgi FIDE jahon chempioni (Tripoli)"
+   },
+   {
+    "k": "Boshqa unvonlar",
+    "v": "1998-yil Osiyo chempioni, 2002-yil Jahon kubogi finalchisi, 2010-yil Osiyo oʻyinlarida rapid boʻyicha oltin"
+   },
+   {
+    "k": "Eng yuqori reytingi",
+    "v": "2715 (2015-yil may)"
+   },
+   {
+    "k": "Murabbiylik",
+    "v": "Anand (2008, 2010, 2012), Karuana (2018) sekundanti; 2025-yil oktabridan Oʻzbekiston terma jamoasi bosh murabbiyi"
+   },
+   {
+    "k": "Mukofotlar",
+    "v": "«Oʻzbekiston iftixori» (2000), Amir Temur ordeni (2004), xizmat koʻrsatgan murabbiy (2026)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Rustam Kasimdzhanov», kun.uz"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Rustam Qosimjonov necha yoshda?",
+    "a": "U 1979-yil 5-dekabrda Toshkentda tugʻilgan, 2026-yil dekabrida 47 yoshga toʻldi."
+   },
+   {
+    "q": "Qosimjonov qachon jahon chempioni boʻlgan?",
+    "a": "2004-yilda Tripolida FIDE nokaut-jahon chempionatida gʻolib chiqqan, finalda Maykl Adamsni yengan."
+   },
+   {
+    "q": "Rustam Qosimjonov kimlarni tayyorlagan?",
+    "a": "Vishvanatan Anand sekundanti boʻlgan, Fabiano Karuana, Sergey Karyakin, Nodirbek Abdusattorov bilan ishlagan. 2025-yil oktabridan Oʻzbekiston terma jamoasi bosh murabbiyi."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
  },
  "hasanboy-dusmatov": {
   "name": "Hasanboy Doʻsmatov",
@@ -2489,6 +2980,2490 @@
    {
     "q": "Toʻlaganova hozir oʻynaydimi?",
     "a": "Yoʻq, professional faoliyatini 2010-yilda yakunlagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "maksim-shatskikh": {
+  "name": "Maksim Shatskix",
+  "sport": "Futbol",
+  "line": "Kiyev «Dinamo»si hujumchisi va 2023-yilgacha Oʻzbekiston terma jamoasining eng yaxshi bombardiri.",
+  "why": "Chempionlar ligasida gol urgan birinchi osiyolik futbolchi; Oʻzbekiston terma jamoasi uchun 34 gol — 2023-yilgacha saqlangan rekord.",
+  "seo_title": "Maksim Shatskix: Oʻzbekiston terma jamoasi afsonasi",
+  "seo_desc": "Maksim Shatskix — terma jamoada 34 gol, Chempionlar ligasida gol urgan birinchi osiyolik, «Dinamo» bilan 6 karra Ukraina chempioni. Boʻyi 187 sm, 48 yosh.",
+  "bio": [
+   "Maksim Shatskix — Oʻzbekiston tarixidagi eng yaxshi futbolchilardan biri hisoblangan hujumchi. 1978-yil 30-avgustda Toshkentda tugʻilgan, «Paxtakor» maktabida shugʻullangan, katta futbolni Rossiyaning quyi liga klublarida boshlagan.",
+   "1999-yilda uni Valeriy Lobanovskiy boshqargan Kiyev «Dinamo»si «Milan»ga ketgan Andrey Shevchenko oʻrniga olib ketdi. Kiyevda Shatskix oʻn yil oʻynadi: olti marta Ukraina chempioni, besh marta kubok sohibi boʻldi, ikki marta liganing eng yaxshi bombardiri boʻldi. 1999-yil 28-iyulda «Jalgiris»ga gol urib, Chempionlar ligasida gol urgan birinchi osiyolik futbolchiga aylandi.",
+   "Oʻzbekiston terma jamoasi safida 61 oʻyinda 34 gol urgan. Bu rekord 2023-yil iyunigacha turdi, keyin uni Eldor Shomurodov yangiladi. Toʻrt marta Oʻzbekistonda yilning eng yaxshi futbolchisi deb topilgan. Futbolchilik faoliyatidan soʻng «Dinamo» va «Rotor» murabbiylar shtabida ishladi, 2022-yilda «Paxtakor» bosh murabbiyi sifatida Oʻzbekiston chempionatini yutdi. Inglizcha Vikipediyaga koʻra, 2025-yil noyabridan Qirgʻizistonning Talasdagi «Aziya» klubini boshqaradi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Maksim Aleksandrovich Shatskix"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1978-yil 30-avgust (48 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "187 sm"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "hujumchi"
+   },
+   {
+    "k": "Asosiy klubi",
+    "v": "Kiyev «Dinamo»si (1999–2009): chempionatda 215 oʻyin, 97 gol"
+   },
+   {
+    "k": "Oʻzbekiston terma jamoasi",
+    "v": "61 oʻyin, 34 gol (1999–2014)"
+   },
+   {
+    "k": "«Dinamo» bilan unvonlar",
+    "v": "6 marta Ukraina chempioni, 5 marta Ukraina kubogi"
+   },
+   {
+    "k": "Oʻzbekistonda yil futbolchisi",
+    "v": "2003, 2005, 2006, 2007"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Maksim Shatskikh» (en), «Шацких, Максим Александрович» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Maksim Shatskix necha yoshda?",
+    "a": "U 1978-yil 30-avgustda tugʻilgan, 2026-yil dekabr holatiga 48 yoshda."
+   },
+   {
+    "q": "Shatskix terma jamoada nechta gol urgan?",
+    "a": "61 oʻyinda 34 gol. 2023-yil iyunigacha bu terma jamoa rekordi edi, keyin uni Eldor Shomurodov yangiladi."
+   },
+   {
+    "q": "Shatskix Chempionlar ligasida gol urgan birinchi osiyolikmi?",
+    "a": "Ha. 1999-yil 28-iyulda Kiyev «Dinamo»si safida Litvaning «Jalgiris» klubiga gol urgan."
+   },
+   {
+    "q": "Maksim Shatskix hozir qayerda murabbiylik qiladi?",
+    "a": "Inglizcha Vikipediyaga koʻra, 2025-yil noyabridan Qirgʻizistonning «Aziya» (Talas) klubi bosh murabbiyi. Undan oldin «Paxtakor» va «Andijon»da ishlagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "mirjalol-qosimov": {
+  "name": "Mirjalol Qosimov",
+  "sport": "Futbol",
+  "line": "1994-yilgi oltin terma jamoaning pleymeykeri, keyinchalik Oʻzbekiston terma jamoasi bosh murabbiyi.",
+  "why": "1994-yilgi Osiyo oʻyinlari chempioni, Yevrokuboklarda gol urgan birinchi oʻzbek futbolchisi (1995-yil «Liverpul»ga), ikki marta Oʻzbekiston terma jamoasi bosh murabbiyi.",
+  "seo_title": "Mirjalol Qosimov: terma jamoa afsonasi va murabbiyi",
+  "seo_desc": "Mirjalol Qosimov — 1994-yil Osiyo oʻyinlari chempioni, terma jamoada 31 gol, «Alaniya» bilan Rossiya chempioni, ikki marta terma jamoa murabbiyi. 56 yosh.",
+  "bio": [
+   "Mirjalol Qosimov — Oʻzbekistonning eng mashhur futbolchilaridan biri, pleymeyker yarim himoyachi. 1970-yil 17-sentabrda Toshkentda tugʻilgan. Oʻsmirligida SSSR yoshlar terma jamoasi bilan 1987-yilda Kanadada U-16 jahon chempionatini, bir yildan soʻng U-18 Yevropa chempionatini yutgan.",
+   "Faoliyatining katta qismini «Paxtakor» va Vladikavkazning «Alaniya» klubida oʻtkazdi, «Alaniya» bilan 1995-yilda Rossiya chempioni boʻldi. 1995-yil 12-sentabrda UEFA kubogida «Liverpul»ga gol urdi — bu oʻzbek futbolchisining Yevrokuboklardagi birinchi goli. Oʻzbekiston terma jamoasi safida 67 oʻyinda 31 gol urgan, 1994-yilgi Osiyo oʻyinlarini yutgan va toʻrt marta mamlakatning yil futbolchisi deb topilgan.",
+   "Murabbiylikni «Mashʼal»da boshlagan, keyin uzoq yillar «Bunyodkor»ni boshqargan: u bilan uch marta chempion boʻlgan va ikki marta Osiyo Chempionlar ligasi yarim finaliga chiqqan. Oʻzbekiston terma jamoasini ikki marta — 2008–2010 va 2012–2015-yillarda boshqargan. Vikipediyaga koʻra, 2018-yil dekabridan OKMK bosh murabbiyi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Mirjalol Qoʻshoqovich Qosimov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1970-yil 17-sentabr (56 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "174 sm"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "yarim himoyachi"
+   },
+   {
+    "k": "Oʻzbekiston terma jamoasi",
+    "v": "67 oʻyin, 31 gol (1992–2005)"
+   },
+   {
+    "k": "Asosiy unvonlari",
+    "v": "1994-yil Osiyo oʻyinlari (oltin), 1995-yil «Alaniya» bilan Rossiya chempionati, 1987-yil SSSR bilan U-16 jahon chempionati"
+   },
+   {
+    "k": "Oʻzbekistonda yil futbolchisi",
+    "v": "1993, 1998, 2001, 2004"
+   },
+   {
+    "k": "Murabbiylik",
+    "v": "Oʻzbekiston terma jamoasi (2008–2010, 2012–2015), «Bunyodkor», 2018-yil dekabridan — OKMK"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Mirjalol Qosimov» (en), «Касымов, Мирджалол Кушакович» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mirjalol Qosimov necha yoshda?",
+    "a": "U 1970-yil 17-sentabrda tugʻilgan, 2026-yil dekabr holatiga 56 yoshda."
+   },
+   {
+    "q": "Yevrokuboklarda birinchi gol urgan oʻzbek futbolchisi kim?",
+    "a": "Mirjalol Qosimov. 1995-yil 12-sentabrda «Alaniya» safida UEFA kubogida «Liverpul»ga gol urgan."
+   },
+   {
+    "q": "Qosimov Oʻzbekiston terma jamoasini boshqarganmi?",
+    "a": "Ha, ikki marta: 2008–2010 va 2012–2015-yillarda."
+   },
+   {
+    "q": "Mirjalol Qosimov hozir qayerda ishlaydi?",
+    "a": "Vikipediyaga koʻra (2026-yil dekabr), 2018-yil dekabridan Olmaliqning OKMK klubi bosh murabbiyi."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "alexander-geynrikh": {
+  "name": "Aleksandr Geynrix",
+  "sport": "Futbol",
+  "line": "Oʻzbekiston terma jamoasi hujumchisi, Oʻzbekiston, Rossiya va Qozogʻiston chempioni.",
+  "why": "2002–2017-yillarda Oʻzbekiston terma jamoasi hujumchisi, uch mamlakat chempioni — Oʻzbekiston, Rossiya (CSKA bilan) va Qozogʻiston («Aqtoʻbe» bilan).",
+  "seo_title": "Aleksandr Geynrix: Oʻzbekiston terma jamoasi hujumchisi",
+  "seo_desc": "Aleksandr Geynrix — 2002–2017-yillarda terma jamoa hujumchisi, Oʻzbekiston, Rossiya (CSKA) va Qozogʻiston chempioni, 2002-yil yil futbolchisi. 42 yosh.",
+  "bio": [
+   "Aleksandr Geynrix — Oʻzbekiston terma jamoasida oʻn besh yil oʻynagan hujumchi. 1984-yil 6-oktabrda Angrenda, nemis millatiga mansub oilada tugʻilgan. «Doʻstlik»da boshlagan, 2002-yilda «Paxtakor»ga oʻtib, 18 yoshida Oʻzbekiston chempioni boʻlgan. Oʻsha yili mamlakatning eng yaxshi futbolchisi deb topilgan.",
+   "2003-yilda Moskva CSKA klubi bilan shartnoma imzolab, bor-yoʻgʻi bir necha oʻyin oʻynagan boʻlsa-da, Rossiya chempioni boʻldi. Keyin Moskva «Torpedo»si, yana «Paxtakor» (yana ikki chempionlik), Janubiy Koreyaning «Suvon Samsung Bluvings», BAAning «Emirates» klublari, Qozogʻistonda esa 2013-yilda chempionatni yutgan «Aqtoʻbe» va «Ordabasi» boʻldi.",
+   "Oʻzbekiston terma jamoasida 2002–2017-yillarda oʻynagan va 2011-yilgi Osiyo kubogida toʻrtinchi oʻrinni egallagan jamoa tarkibida boʻlgan. Inglizcha Vikipediyaga koʻra, 98 oʻyin va 31 gol, ruscha Vikipediya 108 oʻyin va 36 gol deb yozadi — manbalar oʻyinlarni turlicha hisoblaydi. 2018-yilda futbolni tugatib, «Aqtoʻbe»da ishlashda davom etgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Aleksandr Rudolfovich Geynrix"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1984-yil 6-oktabr (42 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Angren, Toshkent viloyati"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "183 sm"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "hujumchi"
+   },
+   {
+    "k": "Oʻzbekiston terma jamoasi",
+    "v": "2002–2017: 98 oʻyin va 31 gol (en Vikipediya) yoki 108 va 36 (ru Vikipediya)"
+   },
+   {
+    "k": "Chempionliklar",
+    "v": "Oʻzbekiston (2002, 2005, 2007), Rossiya (2003, CSKA), Qozogʻiston (2013, «Aqtoʻbe»)"
+   },
+   {
+    "k": "Osiyo kubogi",
+    "v": "2011-yilda 4-oʻrin"
+   },
+   {
+    "k": "Oʻzbekistonda yil futbolchisi",
+    "v": "2002"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Alexander Geynrikh» (en), «Гейнрих, Александр Рудольфович» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Aleksandr Geynrix necha yoshda?",
+    "a": "U 1984-yil 6-oktabrda tugʻilgan, 2026-yil dekabr holatiga 42 yoshda."
+   },
+   {
+    "q": "Geynrix qayerdan?",
+    "a": "Toshkent viloyatidagi Angrendan. Nemis ildizlari bor: nemischa familiyasi Heinrich deb yoziladi."
+   },
+   {
+    "q": "Geynrix qaysi klublar bilan chempion boʻlgan?",
+    "a": "Oʻzbekistonda «Paxtakor» bilan (2002, 2005, 2007), Rossiyada CSKA bilan (2003), Qozogʻistonda «Aqtoʻbe» bilan (2013)."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "ignatiy-nesterov": {
+  "name": "Ignatiy Nesterov",
+  "sport": "Futbol",
+  "line": "Beshta Osiyo kubogida oʻynagan Oʻzbekiston terma jamoasi darvozaboni.",
+  "why": "2002–2019-yillarda Oʻzbekiston terma jamoasi darvozaboni: 100 dan ortiq oʻyin va beshta Osiyo kubogi; klub darajasida mamlakatning eng koʻp unvon olgan futbolchilaridan biri.",
+  "seo_title": "Ignatiy Nesterov: Oʻzbekiston terma jamoasi darvozaboni",
+  "seo_desc": "Ignatiy Nesterov — 2002–2019-yillarda terma jamoa darvozaboni, 100 dan ortiq oʻyin, 5 ta Osiyo kubogi, 10 marta Oʻzbekiston chempioni. Boʻyi 182 sm, 43 yosh.",
+  "bio": [
+   "Ignatiy Nesterov — qariyb yigirma yil Oʻzbekiston terma jamoasining birinchi raqamli darvozaboni boʻlgan futbolchi. 1983-yil 20-iyunda tugʻilgan; inglizcha Vikipediya tugʻilgan joyini Samarqand, ruschasi esa Toshkent deb koʻrsatadi. Faoliyatini Samarqand «Dinamo»sida boshlagan.",
+   "2002–2009-yillarda «Paxtakor»da, keyin «Bunyodkor» va Toshkent «Lokomotiv»ida, qisqa muddat Saudiya Arabistonining «Uhud» klubida, faoliyati oxirida esa «Qizilqum» va «Navbahor»da oʻynagan. Inglizcha Vikipediyaga koʻra, u 10 marta Oʻzbekiston chempioni va 10 marta kubok sohibi — bu boshqa har qanday oʻzbek futbolchisidan koʻp; ruscha Vikipediya 13 tadan deb yozadi.",
+   "Terma jamoada 2002-yil 21-avgustda Ozarbayjonga qarshi oʻrtoqlik oʻyinida debyut qilgan va 100 dan ortiq oʻyin oʻtkazgan (inglizcha Vikipediyada 106, ruschada 105). Nesterov ketma-ket beshta Osiyo kubogida qatnashgan: 2004, 2007, 2011, 2015 va 2019. U rus va oʻzbek tillarida gapiradi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Ignatiy Mixaylovich Nesterov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1983-yil 20-iyun (43 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Samarqand (en Vikipediya) yoki Toshkent (ru Vikipediya)"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "182 sm"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "darvozabon"
+   },
+   {
+    "k": "Oʻzbekiston terma jamoasi",
+    "v": "2002–2019, 106 oʻyin (en Vikipediya)"
+   },
+   {
+    "k": "Osiyo kuboklari",
+    "v": "2004, 2007, 2011, 2015, 2019"
+   },
+   {
+    "k": "Klublari",
+    "v": "«Paxtakor», «Bunyodkor», Toshkent «Lokomotiv»i, «Uhud», «Qizilqum», «Navbahor»"
+   },
+   {
+    "k": "Unvonlari",
+    "v": "10 marta Oʻzbekiston chempioni va 10 marta kubok sohibi (en Vikipediya)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Ignatiy Nesterov» (en), «Нестеров, Игнатий Михайлович» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ignatiy Nesterov necha yoshda?",
+    "a": "U 1983-yil 20-iyunda tugʻilgan, 2026-yil dekabr holatiga 43 yoshda."
+   },
+   {
+    "q": "Nesterov terma jamoada nechta oʻyin oʻtkazgan?",
+    "a": "100 dan ortiq: inglizcha Vikipediyada 106, ruschada 105. Terma jamoada 2002–2019-yillarda oʻynagan."
+   },
+   {
+    "q": "Nesterov nechta Osiyo kubogida oʻynagan?",
+    "a": "Beshtasida: 2004, 2007, 2011, 2015 va 2019-yillarda."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "makhmud-muradov": {
+  "name": "Mahmud Murodov",
+  "sport": "MMA",
+  "line": "UFCdagi birinchi oʻzbek jangchisi, hozir Chexiyaning Oktagon MMA ligasi chempioni.",
+  "why": "UFCga chiqqan birinchi oʻzbekistonlik jangchi; Oktagon MMA yarim ogʻir vazn chempioni va oʻrta vaznda muvaqqat chempion.",
+  "seo_title": "Mahmud Murodov: MMA jangchisi, sobiq UFC, Oktagon chempioni",
+  "seo_desc": "Mahmud Murodov — UFCdagi birinchi oʻzbek jangchisi, Oktagon MMA yarim ogʻir vazn chempioni (2026). Rekordi 30–8, boʻyi 188 sm, 36 yosh.",
+  "bio": [
+   "Mahmud Murodov — Oʻzbekistondan chiqqan aralash yakkakurash jangchisi, UFCdagi birinchi oʻzbek. 1990-yil 8-fevralda Dushanbeda tugʻilgan: otasi tojik, onasi Oʻzbekistondan. 1993-yilda fuqarolar urushi sababli oila Oʻzbekistonga koʻchib kelgan. Yoshligida boks va kikboksing bilan shugʻullangan, K-1 qoidalari boʻyicha oʻsmirlar oʻrtasida Oʻzbekiston chempioni boʻlgan, keyin jangovar sambo bilan chiqqan.",
+   "2011-yilda, 21 yoshida, ish izlab Chexiyaga ketgan: qurilishda, farrosh va ofitsiant boʻlib ishlagan. Pragada murabbiy Petr Knije unga zalda bepul mashq qilish va yashashga ruxsat bergan. MMAdagi professional debyuti — 2012-yil. 2018-yilda Floyd Meyvezerning The Money Team jamoasiga qabul qilingan birinchi MMA jangchisi boʻlgan.",
+   "UFCda 2019-yil sentabrida debyut qilgan va u yerda yetti jang oʻtkazgan: toʻrt gʻalaba, ikki magʻlubiyat va bitta oʻtmagan deb topilgan jang. Ikki marta «Kechaning eng yaxshi chiqishi» bonusini olgan. 2024-yilda UFC u bilan xayrlashdi va Murodov Chexiyaning Oktagon MMA ligasiga qaytdi. 2025-yil iyunida oʻrta vaznda Oktagonning muvaqqat chempioni boʻldi, 2026-yil 1-avgustda esa nokaut bilan yarim ogʻir vazn kamarini yutdi. Rekordi — 30 gʻalaba va 8 magʻlubiyat (Vikipediya, 2026-yil avgust)."
+  ],
+  "facts": [
+   {
+    "k": "Ismi",
+    "v": "Mahmud Murodov (Makhmud Muradov), laqabi Mach"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1990-yil 8-fevral (36 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Dushanbe, Tojikiston"
+   },
+   {
+    "k": "Fuqaroligi",
+    "v": "Oʻzbekiston (pasportni 2019-yilda olgan), Pragada yashaydi"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "188 sm"
+   },
+   {
+    "k": "Vazn toifalari",
+    "v": "oʻrta va yarim ogʻir"
+   },
+   {
+    "k": "MMA rekordi",
+    "v": "30 gʻalaba, 8 magʻlubiyat, 1 jang oʻtmagan deb topilgan (2026-yil avgust)"
+   },
+   {
+    "k": "UFC",
+    "v": "2019–2024, ikki marta «Kechaning eng yaxshi chiqishi» bonusi"
+   },
+   {
+    "k": "Unvonlari",
+    "v": "Oktagon MMA yarim ogʻir vazn chempioni (2026), Oktagon oʻrta vazn muvaqqat chempioni (2025)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Makhmud Muradov» (en), «Мурадов, Махмуд» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mahmud Murodov necha yoshda?",
+    "a": "U 1990-yil 8-fevralda tugʻilgan, 2026-yil dekabr holatiga 36 yoshda."
+   },
+   {
+    "q": "Mahmud Murodov qayerdan?",
+    "a": "Dushanbeda tojik ota va oʻzbek ona oilasida tugʻilgan, 1993-yilda oila Oʻzbekistonga koʻchgan. Oʻzbekiston fuqaroligini 2019-yilda olgan, Pragada yashaydi va mashq qiladi."
+   },
+   {
+    "q": "Murodovning rekordi qanday?",
+    "a": "Vikipediyaga koʻra (2026-yil avgust), 30 gʻalaba va 8 magʻlubiyat, yana bir jang oʻtmagan deb topilgan. 19 gʻalabasi nokaut bilan."
+   },
+   {
+    "q": "Murodov UFCda chiqadimi?",
+    "a": "Yoʻq. U UFCda 2019–2024-yillarda jang qilgan, keyin Chexiyaning Oktagon MMA ligasiga qaytib, u yerda chempion boʻlgan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "odil-ahmedov": {
+  "name": "Odil Ahmedov",
+  "sport": "Futbol",
+  "line": "Oʻzbekiston terma jamoasining tayanch yarim himoyachisi va sardori, olti karra yil futbolchisi.",
+  "why": "Oʻzbekiston terma jamoasi sardori, u uchun 108 oʻyin; olti marta Oʻzbekistonda yil futbolchisi; «Shanxay SIPG» bilan Xitoy chempioni.",
+  "seo_title": "Odil Ahmedov: Oʻzbekiston terma jamoasi sardori",
+  "seo_desc": "Odil Ahmedov — terma jamoada 108 oʻyin va 21 gol, 6 marta yil futbolchisi, «Anji», «Krasnodar», 2018-yil Xitoy chempioni. Boʻyi 180 sm, 39 yosh.",
+  "bio": [
+   "Odil Ahmedov — markaziy yarim himoyachi, Oʻzbekiston terma jamoasining sobiq sardori. 1987-yil 25-noyabrda Namangan viloyatida tugʻilgan, «Paxtakor»da yetishib chiqqan va 2006–2007-yillarda u bilan ikki marta Oʻzbekiston chempioni boʻlgan. Uni qattiq toʻp olishi va uzoqdan kuchli zarbasi bilan eslashadi.",
+   "2011-yilgi Osiyo kubogidan keyin unga koʻplab klublar qiziqdi va 2011-yil fevralida Ahmedov Maxachqalaning «Anji» klubiga ketdi. Birinchi mavsum yakunida muxlislar va murabbiylar uni jamoaning eng yaxshi oʻyinchisi deb topdi — Samuel Eto'o va Yuriy Jirkovdan yuqori. 2014-yildan «Krasnodar»da oʻynadi va 2014/15-yilgi Rossiya chempionatining 33 eng yaxshi futbolchisi roʻyxatiga kirdi.",
+   "2017-yilda Xitoyning «Shanxay SIPG» klubiga oʻtdi va 2018-yilda Xitoy chempionatini yutdi. Keyin «Tyanszin Teda» va «Sanchjou Mayti Layons»da oʻynab, 2021-yil dekabrida faoliyatini yakunladi. Terma jamoada 108 oʻyinda 21 gol urgan, 100-oʻyinini 2019-yil 10-oktabrda Yamanga qarshi oʻtkazgan. Olti marta Oʻzbekistonning eng yaxshi futbolchisi deb topilgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Odil Olimjonovich Ahmedov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1987-yil 25-noyabr (39 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Namangan"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "180 sm"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "markaziy yarim himoyachi"
+   },
+   {
+    "k": "Oʻzbekiston terma jamoasi",
+    "v": "108 oʻyin, 21 gol (2007–2021)"
+   },
+   {
+    "k": "Klublari",
+    "v": "«Paxtakor», «Anji», «Krasnodar», «Shanxay SIPG», «Tyanszin Teda», «Sanchjou Mayti Layons»"
+   },
+   {
+    "k": "Asosiy unvonlari",
+    "v": "2018-yil Xitoy chempioni, 2006 va 2007-yillarda Oʻzbekiston chempioni"
+   },
+   {
+    "k": "Oʻzbekistonda yil futbolchisi",
+    "v": "2009, 2011, 2014, 2015, 2016, 2018"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Odil Ahmedov» (en), «Ахмедов, Одил Алимжанович» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Odil Ahmedov necha yoshda?",
+    "a": "U 1987-yil 25-noyabrda tugʻilgan, 2026-yil dekabr holatiga 39 yoshda."
+   },
+   {
+    "q": "Ahmedov terma jamoada nechta oʻyin oʻtkazgan?",
+    "a": "2007–2021-yillarda 108 oʻyin va 21 gol. 100-oʻyinini 2019-yil 10-oktabrda Yamanga qarshi oʻtkazgan."
+   },
+   {
+    "q": "Odil Ahmedov qaysi klublarda oʻynagan?",
+    "a": "«Paxtakor», Rossiyaning «Anji» va «Krasnodar», Xitoyning «Shanxay SIPG», «Tyanszin Teda» va «Sanchjou Mayti Layons» klublarida."
+   },
+   {
+    "q": "Odil Ahmedov hali oʻynaydimi?",
+    "a": "Yoʻq, u 2021-yil dekabrida faoliyatini yakunlagan, terma jamoadan esa oʻsha yilning iyunida ketgan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "vitaliy-denisov": {
+  "name": "Vitaliy Denisov",
+  "sport": "Futbol",
+  "line": "«Lokomotiv» va Oʻzbekiston terma jamoasining chap himoyachisi, 2018-yil Rossiya chempioni.",
+  "why": "Yevropa kubogini qoʻlga kiritgan birinchi oʻzbek futbolchisi (2005-yil CSKA bilan UEFA kubogi); 2018-yilda «Lokomotiv» bilan Rossiya chempioni, terma jamoada 72 oʻyin.",
+  "seo_title": "Vitaliy Denisov: Oʻzbekiston terma jamoasi himoyachisi",
+  "seo_desc": "Vitaliy Denisov — terma jamoada 72 oʻyin, 2018-yilda «Lokomotiv» bilan Rossiya chempioni, 2005-yilda CSKA bilan UEFA kubogi sohibi. Boʻyi 178 sm, 39 yosh.",
+  "bio": [
+   "Vitaliy Denisov — faoliyatining katta qismini Rossiya va Ukrainada oʻtkazgan chap himoyachi. 1987-yil 23-fevralda Toshkentda futbolchi oilasida tugʻilgan: otasi Gennadiy Denisov «Paxtakor»da oʻynagan. Vitaliy ham «Paxtakor» maktabida shugʻullangan, Moskvada oʻqishni davom ettirib, CSKAga kelgan.",
+   "CSKA asosiy tarkibida chempionatda oʻynamagan boʻlsa-da, klub 2005-yilda UEFA kubogini yutganda jamoa roʻyxatida boʻlgan. Shuning uchun Denisovni Yevropa kubogini qoʻlga kiritgan birinchi oʻzbek futbolchisi deyishadi. 2007-yilda uni 2,5 mln yevroga «Dnepr» sotib olgan va u yerda 160 dan ortiq oʻyin oʻtkazgan.",
+   "2013-yilda Moskva «Lokomotiv»iga oʻtdi: 2013/14-yilgi mavsum yakunida Rossiya Premyer-ligasining eng yaxshi chap himoyachisi, Oʻzbekistonda esa yil futbolchisi deb topildi. «Lokomotiv» bilan ikki marta Rossiya kubogini yutgan va 2018-yilda mamlakat chempioni boʻlgan. Oʻzbekiston terma jamoasida 72 oʻyinda 1 gol urgan. Ruscha Vikipediyaga koʻra, 2022–2024-yillarda vatanida — «Sugʻdiyona», OKMK va «Buxoro»da oʻynagan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Vitaliy Gennadyevich Denisov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1987-yil 23-fevral (39 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "178 sm"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "chap himoyachi"
+   },
+   {
+    "k": "Oʻzbekiston terma jamoasi",
+    "v": "72 oʻyin, 1 gol (2006–2018)"
+   },
+   {
+    "k": "Asosiy klublari",
+    "v": "Moskva CSKA, «Dnepr», Moskva «Lokomotiv»i"
+   },
+   {
+    "k": "Unvonlari",
+    "v": "2005-yil UEFA kubogi (CSKA), 2018-yil Rossiya chempioni, 2015 va 2017-yillarda Rossiya kubogi («Lokomotiv»)"
+   },
+   {
+    "k": "Mukofotlari",
+    "v": "2013-yil Oʻzbekistonda yil futbolchisi, RPL 2013/14 eng yaxshi chap himoyachisi"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Vitaliy Denisov» (en), «Денисов, Виталий Геннадьевич» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Vitaliy Denisov necha yoshda?",
+    "a": "U 1987-yil 23-fevralda tugʻilgan, 2026-yil dekabr holatiga 39 yoshda."
+   },
+   {
+    "q": "Denisovning unvonlari qanday?",
+    "a": "CSKA bilan 2005-yilgi UEFA kubogi va Rossiya kubogi, «Lokomotiv» bilan 2018-yilgi Rossiya chempionati va ikki Rossiya kubogi (2015, 2017)."
+   },
+   {
+    "q": "Vitaliy Denisovning otasi kim?",
+    "a": "Gennadiy Denisov — Toshkent «Paxtakor»i futbolchisi va murabbiy."
+   },
+   {
+    "q": "Denisov terma jamoada nechta oʻyin oʻtkazgan?",
+    "a": "2006–2018-yillarda 72 oʻyin va 1 gol."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "dostonbek-khamdamov": {
+  "name": "Dostonbek Hamdamov",
+  "sport": "Futbol",
+  "line": "«Paxtakor» vingeri, 2015-yilda Osiyoning eng yaxshi yosh futbolchisi va JCH-2026 ishtirokchisi.",
+  "why": "2015-yilda Osiyoning eng yaxshi yosh futbolchisi, 2018-yilda U-23 Osiyo chempioni, JCH-2026da Oʻzbekiston terma jamoasi tarkibida.",
+  "seo_title": "Dostonbek Hamdamov: Oʻzbekiston terma jamoasi vingeri",
+  "seo_desc": "Dostonbek Hamdamov — 2015-yil Osiyoning eng yaxshi yosh futbolchisi, 2018-yil U-23 Osiyo chempioni, JCH-2026 ishtirokchisi. Boʻyi 178 sm, 30 yosh.",
+  "bio": [
+   "Dostonbek Hamdamov — «Paxtakor» va Oʻzbekiston terma jamoasi vingeri. 1996-yil 24-iyulda Toshkent viloyatining Bekobod shahrida tugʻilgan. 2012-yilda U-16 Osiyo chempionatini yutgan, 2015-yilda esa yoshlar oʻrtasidagi jahon chempionatida yorqin oʻynab, uchta gol urgan va Oʻzbekistonning chorak finalga chiqishiga yordam bergan.",
+   "2015-yil yakunlariga koʻra Hamdamov Osiyoning eng yaxshi yosh futbolchisi mukofotini oldi. 2018-yilda tarixda ilk bor U-23 Osiyo chempionatini yutgan olimpiya terma jamoasining yetakchilaridan biri boʻldi. Oʻsha yili Maxachqalaning «Anji» klubi bilan shartnoma imzoladi, 2019-yilda «Paxtakor»ga qaytdi. BAA va Qatar klublarida ham oʻynagan.",
+   "Asosiy terma jamoada 2015-yildan oʻynaydi, 2019-yilgi Osiyo kubogida qatnashgan. 2026-yil 2-iyunda Fabio Kannavaro uni Oʻzbekiston tarixidagi birinchi jahon chempionati tarkibiga kiritdi. Inglizcha Vikipediyaga koʻra (2026-yil iyul), «Paxtakor»da 17-raqam ostida oʻynaydi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Dostonbek Xurshid oʻgʻli Hamdamov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1996-yil 24-iyul (30 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Bekobod, Toshkent viloyati"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "178 sm (en Vikipediya; ru Vikipediyada — 180 sm)"
+   },
+   {
+    "k": "Pozitsiyasi",
+    "v": "vinger"
+   },
+   {
+    "k": "Klubi",
+    "v": "«Paxtakor» (2026-yil iyul holatiga)"
+   },
+   {
+    "k": "Oʻzbekiston terma jamoasi",
+    "v": "2015-yildan, 2019-yilgi Osiyo kubogi, 2026-yilgi jahon chempionati"
+   },
+   {
+    "k": "Asosiy unvonlari",
+    "v": "2018-yil U-23 Osiyo chempioni, 2012-yil U-16 Osiyo chempioni"
+   },
+   {
+    "k": "Shaxsiy mukofoti",
+    "v": "2015-yil Osiyoning eng yaxshi yosh futbolchisi"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya: «Dostonbek Khamdamov» (en), «Хамдамов, Достонбек Хуршид огли» (ru)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Dostonbek Hamdamov necha yoshda?",
+    "a": "U 1996-yil 24-iyulda tugʻilgan, 2026-yil dekabr holatiga 30 yoshda."
+   },
+   {
+    "q": "Hamdamov qayerdan?",
+    "a": "Toshkent viloyatining Bekobod shahridan."
+   },
+   {
+    "q": "Hamdamov 2026-yilgi jahon chempionatida boʻlganmi?",
+    "a": "Ha, Fabio Kannavaro 2026-yil 2-iyunda eʼlon qilgan 26 kishilik Oʻzbekiston terma jamoasi tarkibida boʻlgan."
+   },
+   {
+    "q": "Dostonbek Hamdamov qaysi klubda oʻynaydi?",
+    "a": "Inglizcha Vikipediyaga koʻra (2026-yil iyul), Toshkentning «Paxtakor» klubida."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "gulrukhbegim-tokhirjonova": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Gulruhbegim Toxirjonova",
+  "sport": "Shaxmat",
+  "line": "Oʻzbekistonlik shaxmatchi: jahon chempionati chorak finali va olimpiada bronzasi.",
+  "why": "Xalqaro usta va ayollar oʻrtasida grossmeyster; 2024-yilda AQSh ayollar terma jamoasi bilan olimpiada bronzasini olgan, 2025-yildan yana Oʻzbekiston uchun oʻynaydi.",
+  "seo_title": "Gulruhbegim Toxirjonova (Tokhirjonova): shaxmatchi",
+  "seo_desc": "Gulruhbegim Toxirjonova — oʻzbekistonlik xalqaro usta va WGM, 27 yosh. AQSh tarkibida 2024 olimpiada bronzasi, 2018 JCh chorak finali. Tarjimai hol.",
+  "bio": [
+   "Gulruhbegim Toxirjonova (Gulrukhbegim Tokhirjonova, yaqinlari uni Begim deb chaqiradi) — oʻzbekistonlik shaxmatchi. Ayollar oʻrtasida grossmeyster unvonini 2016-yilda olgan, 2024-yilda esa xalqaro usta boʻlgan — bu FIDEning ayollarga xos boʻlmagan umumiy unvoni.",
+   "Shaxmatni besh yoshida boshlagan. 2011-yilda 12 yoshgacha boʻlganlar oʻrtasidagi jahon chempionatida bronza olgan, 2015-yilda 20 yoshgacha qizlar oʻrtasida Osiyo birinchiligida gʻolib chiqqan, 2018-yilda Oʻzbekiston ayollar chempionatini yutgan. Oʻsha yili nokaut tizimidagi jahon chempionatida chorak finalga chiqqan va yoʻlda sobiq jahon chempioni Tan Chjunyini magʻlub etgan. Oʻzbekiston nomidan 2016 va 2018-yilgi olimpiadalarda oʻynagan.",
+   "2019-yildan Missuri universitetida oʻqigan, 2020–2024-yillarda AQSh uchun oʻynagan: AQSh ayollar chempionatida kumush, 2024-yilda esa birinchi doskada amerikaliklarga shaxmat olimpiadasi bronzasini olishga yordam bergan. 2025-yilda Oʻzbekiston bayrogʻi ostiga qaytgan — FIDE profiliga koʻra, u yana Oʻzbekiston federatsiyasida. Opalari ham shaxmatchi: Nafisa Moʻminova — ayollar oʻrtasida birinchi oʻzbek grossmeysteri."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Gulruhbegim Toxirjonova"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1999-yil 16-iyul (27 yosh)"
+   },
+   {
+    "k": "Mamlakati",
+    "v": "Oʻzbekiston (2020–2024-yillarda AQSh uchun oʻynagan)"
+   },
+   {
+    "k": "FIDE unvonlari",
+    "v": "ayollar oʻrtasida grossmeyster (2016), xalqaro usta (2024)"
+   },
+   {
+    "k": "Eng yuqori reytingi",
+    "v": "2446 (2019-yil yanvar, Vikipediya boʻyicha)"
+   },
+   {
+    "k": "2018 jahon chempionati",
+    "v": "chorak final"
+   },
+   {
+    "k": "2024 shaxmat olimpiadasi",
+    "v": "AQSh ayollar terma jamoasi tarkibida bronza, birinchi doska"
+   },
+   {
+    "k": "Oʻzbekiston chempioni",
+    "v": "2018-yil"
+   },
+   {
+    "k": "Oilasi",
+    "v": "grossmeyster Nafisa Moʻminovaning singlisi"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Gulrukhbegim Tokhirjonova», «Тохирджонова, Гулрухбегим», FIDE profili"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Gulruhbegim Toxirjonova necha yoshda?",
+    "a": "U 1999-yil 16-iyulda tugʻilgan, 2026-yilda 27 yoshda."
+   },
+   {
+    "q": "Toxirjonova qaysi davlat uchun oʻynaydi?",
+    "a": "2020–2024-yillarda AQSh uchun oʻynagan, 2025-yilda Oʻzbekiston federatsiyasiga qaytgan — bu uning FIDE profilida koʻrsatilgan."
+   },
+   {
+    "q": "Gulruhbegim Toxirjonovaning qanday unvonlari bor?",
+    "a": "2016-yildan ayollar oʻrtasida grossmeyster, 2024-yildan xalqaro usta. 2018-yilgi Oʻzbekiston chempioni, 2018 jahon chempionati chorak finalchisi, AQSh tarkibida 2024 shaxmat olimpiadasi bronza sovrindori."
+   },
+   {
+    "q": "Nafisa Moʻminova unga kim boʻladi?",
+    "a": "Opasi. Nafisa Moʻminova — ayollar oʻrtasida grossmeyster unvonini olgan birinchi oʻzbekistonlik shaxmatchi."
+   }
+  ]
+ },
+ "afruza-khamdamova": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Afruza Hamdamova",
+  "sport": "Shaxmat",
+  "line": "Qizlar oʻrtasida ikki karra jahon chempioni, 17 yoshida xalqaro usta.",
+  "why": "Oʻsmirlar oʻrtasida jahon chempioni boʻlgan birinchi oʻzbekistonlik qiz: 2023-yilda 14 yoshgacha, 2024-yilda 16 yoshgacha.",
+  "seo_title": "Afruza Hamdamova (Khamdamova): shaxmatchi, jahon chempioni",
+  "seo_desc": "Afruza Hamdamova — surxondaryolik shaxmatchi, 17 yosh. Qizlar oʻrtasida 14 yoshgacha (2023) va 16 yoshgacha (2024) jahon chempioni, WGM va xalqaro usta.",
+  "bio": [
+   "Afruza Hamdamova (Afruza Khamdamova) — Surxondaryo viloyatidan boʻlgan shaxmatchi, 2009-yil 25-fevralda tugʻilgan. U oʻsmirlar oʻrtasida jahon chempioni boʻlgan birinchi oʻzbekistonlik qiz va buni ikki marta takrorlagan.",
+   "2023-yilda Afruza 14 yoshgacha qizlar oʻrtasidagi jahon chempionatini 10 dan 10 ochko bilan yutgan. Birinchi turni viza muammosi tufayli oʻtkazib yuborgan — shunga qaramay bitta ham partiyani boy bermagan. 2024-yilda 16 yoshgacha toifada ikkinchi unvonni olgan.",
+   "2025-yilda unga ayollar oʻrtasida grossmeyster, 2026-yilda esa xalqaro usta unvoni berilgan (FIDE profili buni tasdiqlaydi). Eng yuqori reytingi — 2447, 2026-yil oktyabr, Vikipediya maʼlumotiga koʻra. Oʻzbekiston uchun oʻynaydi, shaxmat olimpiadasi va 2022-yilgi Osiyo oʻyinlarida qatnashgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Afruza Hamdamova"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "2009-yil 25-fevral (17 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Surxondaryo viloyati, Oʻzbekiston"
+   },
+   {
+    "k": "FIDE unvonlari",
+    "v": "ayollar oʻrtasida grossmeyster (2025), xalqaro usta (2026)"
+   },
+   {
+    "k": "Eng yuqori reytingi",
+    "v": "2447 (2026-yil oktyabr, Vikipediya boʻyicha)"
+   },
+   {
+    "k": "14 yoshgacha jahon chempionati",
+    "v": "oltin, 2023 — 10 dan 10"
+   },
+   {
+    "k": "16 yoshgacha jahon chempionati",
+    "v": "oltin, 2024"
+   },
+   {
+    "k": "Rekord",
+    "v": "oʻsmirlar oʻrtasida jahon chempioni boʻlgan birinchi oʻzbekistonlik qiz"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Afruza Khamdamova», FIDE profili"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Afruza Hamdamova necha yoshda?",
+    "a": "U 2009-yil 25-fevralda tugʻilgan, 2026-yilda 17 yoshda."
+   },
+   {
+    "q": "Afruza Hamdamova qayerdan?",
+    "a": "Oʻzbekistonning Surxondaryo viloyatidan."
+   },
+   {
+    "q": "Afruza Hamdamovaning qanday unvonlari bor?",
+    "a": "Qizlar oʻrtasida 14 yoshgacha (2023) va 16 yoshgacha (2024) jahon chempioni. 2025-yildan ayollar oʻrtasida grossmeyster, 2026-yildan xalqaro usta."
+   },
+   {
+    "q": "U jahon chempionatini 10 dan 10 bilan yutganmi?",
+    "a": "Ha. 2023-yilda 14 yoshgacha jahon chempionatida viza sababli birinchi turni oʻtkazib yuborgan, keyin barcha 10 partiyada gʻalaba qozongan."
+   }
+  ]
+ },
+ "akgul-amanmuradova": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Oqgul Omonmurodova",
+  "sport": "Tennis",
+  "line": "Boʻyi 190 sm boʻlgan toshkentlik tennischi — jahonning 50-raketkasi.",
+  "why": "WTA yakkalik reytingida Oʻzbekistonning eng yaxshi tennischilaridan biri: jahonning 50-raketkasi (2008), juftlikda ikki WTA unvoni, 2010 Osiyo oʻyinlari kumushi.",
+  "seo_title": "Oqgul Omonmurodova (Amanmuradova): tennischi",
+  "seo_desc": "Oqgul Omonmurodova — toshkentlik tennischi, 42 yosh, boʻyi 190 sm. Jahonning 50-raketkasi (2008), juftlikda 2 WTA unvoni, 2010 Osiyo oʻyinlari kumushi.",
+  "bio": [
+   "Oqgul Omonmurodova (Akgul Amanmuradova) — toshkentlik tennischi, 1984-yil 23-iyunda tugʻilgan. Boʻyi 190 sm — u tarixdagi eng baland boʻyli tennischi ayollardan biri. Tennisga uni 10 yoshida buvisi olib borgan; oʻsha paytda uni basketbol boʻyicha oʻsmirlar terma jamoasiga ham taklif qilishgan, lekin u kortni tanlagan.",
+   "Birinchi professional oʻyinini 2000-yilda ona shahri Toshkentdagi turnirda oʻtkazgan. 2008-yil 26-mayda WTA yakkalik reytingida 50-oʻringa, 2010-yil 18-yanvarda juftlikda 36-oʻringa koʻtarilgan. Juftlikda ikki WTA unvoni bor, ITF turnirlarida esa ingliz Vikipediyasiga koʻra yakkalikda 10 ta, juftlikda 16 ta gʻalaba qozongan.",
+   "Tashkent Open finaliga ikki marta — 2005 va 2009-yillarda chiqqan. Katta dubulgʻa turnirlarida yakkalikdagi eng yaxshi natijasi — 2010 Roland Garros va 2011 US Open uchinchi davrasi. Oʻzbekiston nomidan 2010 Osiyo oʻyinlarida yakkalikda kumush, 2006 Osiyo oʻyinlarida jamoaviy bronza va 2003 Universiadada bronza olgan. Ingliz Vikipediyasiga koʻra, oxirgi oʻyinini 2022-yilda oʻtkazgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Omonmurodova Oqgul Chariyevna"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1984-yil 23-iyun (42 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "190 sm"
+   },
+   {
+    "k": "Eng yaxshi WTA reytingi",
+    "v": "yakkalikda 50 (26.05.2008), juftlikda 36 (18.01.2010)"
+   },
+   {
+    "k": "WTA unvonlari",
+    "v": "juftlikda 2 ta"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "2010 kumush (yakkalik), 2006 bronza (jamoa)"
+   },
+   {
+    "k": "Katta dubulgʻa",
+    "v": "3-davra: Roland Garros 2010, US Open 2011"
+   },
+   {
+    "k": "Faoliyati",
+    "v": "2000-yildan, oxirgi oʻyini — 2022 (ingliz Vikipediyasi boʻyicha)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Akgul Amanmuradova», «Аманмурадова, Акгуль Чариевна»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Oqgul Omonmurodova necha yoshda?",
+    "a": "U 1984-yil 23-iyunda Toshkentda tugʻilgan, 2026-yilda 42 yoshda."
+   },
+   {
+    "q": "Oqgul Omonmurodovaning boʻyi qancha?",
+    "a": "190 sm. U tarixdagi eng baland boʻyli tennischi ayollardan biri."
+   },
+   {
+    "q": "Omonmurodovaning eng yuqori reytingi qanday?",
+    "a": "Yakkalikda 50-oʻrin (2008-yil 26-may) va juftlikda 36-oʻrin (2010-yil 18-yanvar)."
+   },
+   {
+    "q": "Oqgul Omonmurodovaning qanday unvonlari bor?",
+    "a": "Juftlikda ikki WTA unvoni, 2010 Osiyo oʻyinlarida yakkalikda kumush, 2006 Osiyo oʻyinlarida jamoaviy bronza va 2003 Universiada bronzasi. Tashkent Open finalida ikki marta oʻynagan."
+   }
+  ]
+ },
+ "khusniddin-norbekov": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Husniddin Norbekov",
+  "sport": "Para yengil atletika",
+  "line": "Navoiylik uloqtiruvchi — ketma-ket uchta Paralimpiada oltini.",
+  "why": "Uch karra paralimpiya chempioni (Rio-2016, Tokio-2020, Parij-2024) va disk uloqtirish hamda yadro itqitish boʻyicha besh karra jahon chempioni.",
+  "seo_title": "Husniddin Norbekov (Norbekov): 3 karra paralimpiya chempioni",
+  "seo_desc": "Husniddin Norbekov — 2016, 2020 va 2024-yillar paralimpiya chempioni, besh karra jahon chempioni, boʻyi 187 sm, 39 yosh. Tarjimai hol va medallar.",
+  "bio": [
+   "Husniddin Norbekov (Khusniddin Norbekov) — navoiylik paralimpiyachi yengil atletikachi, disk uloqtiradi va yadro itqitadi. U bolalar serebral falaji bilan yashaydi. 1987-yil 23-mayda tugʻilgan, boʻyi — 187 sm.",
+   "Sport bilan professional tarzda 2008-yilda ona shahrida shugʻullana boshlagan, 2009-yildan Oʻzbekiston terma jamoasi uchun chiqadi. Birinchi katta gʻalabasini 2014-yilda Inchxondagi Paraosiyo oʻyinlarida qozongan. 2015-yilda disk uloqtirishda (F37 toifasi) jahon chempioni boʻlgan, 2016-yilda esa Riodagi Paralimpiadada diskda oltin va yadro itqitishda bronza olgan.",
+   "Keyin Norbekov F35 toifasiga oʻtib, yadroga eʼtibor qaratgan: Tokio-2020 da 16,13 m natija bilan oltin va Parij-2024 oltini. Jami besh marta jahon chempioni boʻlgan (2015, 2017, 2019, 2023, 2024). «Oʻzbekiston iftixori» va «Oʻzbekistonda xizmat koʻrsatgan sportchi» unvonlari sohibi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Norbekov Husniddin Qilichboyevich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1987-yil 23-may (39 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Navoiy"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "187 sm"
+   },
+   {
+    "k": "Yoʻnalishlari",
+    "v": "disk uloqtirish, yadro itqitish (F37, keyin F35 toifalari)"
+   },
+   {
+    "k": "Paralimpiya oʻyinlari",
+    "v": "oltin 2016 (disk), 2020 va 2024 (yadro); bronza 2016 (yadro)"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "5 ta oltin: 2015, 2017, 2019, 2023, 2024"
+   },
+   {
+    "k": "Paraosiyo oʻyinlari",
+    "v": "oltin 2014 va 2018"
+   },
+   {
+    "k": "Unvonlari",
+    "v": "«Oʻzbekiston iftixori», «Oʻzbekistonda xizmat koʻrsatgan sportchi»"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Khusniddin Norbekov», «Норбеков, Хусниддин Киличбоевич»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Husniddin Norbekov necha yoshda?",
+    "a": "U 1987-yil 23-mayda tugʻilgan, 2026-yilda 39 yoshda."
+   },
+   {
+    "q": "Husniddin Norbekov qayerdan?",
+    "a": "Navoiy shahridan. Sport bilan ham 2008-yilda shu yerda shugʻullana boshlagan."
+   },
+   {
+    "q": "Norbekov necha marta paralimpiya chempioni boʻlgan?",
+    "a": "Uch marta: Rio-2016 da (disk uloqtirish), Tokio-2020 va Parij-2024 da (yadro itqitish)."
+   },
+   {
+    "q": "Husniddin Norbekovning boʻyi qancha?",
+    "a": "187 sm."
+   }
+  ]
+ },
+ "mokhigul-khamdamova": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Mohigul Hamdamova",
+  "sport": "Para yengil atletika",
+  "line": "Fargʻonalik disk uloqtiruvchi — Tokio Paralimpiadasi chempioni.",
+  "why": "Tokio-2020 da disk uloqtirish (F57) boʻyicha paralimpiya chempioni, Parij-2024 bronzasi va 2023 jahon chempionati kumushi sohibi.",
+  "seo_title": "Mohigul Hamdamova (Khamdamova): paralimpiya chempioni",
+  "seo_desc": "Mohigul Hamdamova, fargʻonalik, 31 yosh — Tokio-2020 da disk uloqtirish boʻyicha paralimpiya chempioni (31,46 m), Parij-2024 bronzasi, JCh-2023 kumushi.",
+  "bio": [
+   "Mohigul Hamdamova (Mokhigul Khamdamova) — fargʻonalik paralimpiyachi yengil atletikachi, 1995-yil 2-oktyabrda tugʻilgan. Disk va nayza uloqtiradi, yadro itqitadi, F57 toifasida chiqadi.",
+   "Sport bilan 2016-yildan professional shugʻullanadi, 2017-yildan xalqaro musobaqalarda Oʻzbekiston terma jamoasi uchun chiqadi. Birinchi yirik medali — 2018-yilgi Jakarta Paraosiyo oʻyinlarida nayza uloqtirishda kumush. 2019-yilda Dubaydagi jahon chempionatida diskda beshinchi boʻlgan.",
+   "Eng katta gʻalabasi — Tokio Paralimpiadasi: disk uloqtirishda 31,46 m natija bilan oltin. Shundan keyin 2023 Parij jahon chempionatida kumush, 2022 Xanchjou Paraosiyo oʻyinlarida oltin va Parij-2024 Paralimpiadasida bronza olgan. «Oʻzbekiston iftixori» unvoni va «Jasorat» medali (2024) bilan taqdirlangan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Hamdamova Mohigul Qabayor qizi"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1995-yil 2-oktyabr (31 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Fargʻona"
+   },
+   {
+    "k": "Yoʻnalishlari",
+    "v": "disk uloqtirish, yadro itqitish, nayza uloqtirish (F57)"
+   },
+   {
+    "k": "Paralimpiya oʻyinlari",
+    "v": "oltin Tokio-2020 (disk, 31,46 m), bronza Parij-2024 (disk)"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "kumush 2023 (disk)"
+   },
+   {
+    "k": "Paraosiyo oʻyinlari",
+    "v": "oltin 2022 (disk), kumush 2018 (nayza), bronza 2022 (yadro)"
+   },
+   {
+    "k": "Murabbiylari",
+    "v": "Sardor Abduxoliqov, Aziz Normatov"
+   },
+   {
+    "k": "Mukofotlari",
+    "v": "«Oʻzbekiston iftixori», «Jasorat» medali (2024)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Mokhigul Khamdamova», «Хамдамова, Мохигул Кабаёр кизи»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mohigul Hamdamova necha yoshda?",
+    "a": "U 1995-yil 2-oktyabrda tugʻilgan, 2026-yilda 31 yoshda."
+   },
+   {
+    "q": "Mohigul Hamdamova qayerdan?",
+    "a": "Fargʻonadan."
+   },
+   {
+    "q": "Mohigul Hamdamovaning qanday medallari bor?",
+    "a": "Disk uloqtirishda Tokio Paralimpiadasi oltini va Parij-2024 bronzasi, 2023 jahon chempionati kumushi, 2022 Paraosiyo oʻyinlari oltini."
+   },
+   {
+    "q": "Tokioda qanday natija bilan gʻolib boʻlgan?",
+    "a": "Disk uloqtirishda 31,46 m, F57 toifasi."
+   }
+  ]
+ },
+ "asila-mirzayorova": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Asila Mirzayorova",
+  "sport": "Para yengil atletika",
+  "line": "Qarshilik koʻzi ojiz uzunlikka sakrovchi — Parij-2024 oltini.",
+  "why": "Parij-2024 da uzunlikka sakrash (T11) boʻyicha paralimpiya rekordi bilan chempion, ikki karra jahon chempioni.",
+  "seo_title": "Asila Mirzayorova: paralimpiya chempioni, uzunlikka sakrash",
+  "seo_desc": "Asila Mirzayorova, qarshilik, 27 yosh — Parij-2024 da uzunlikka sakrash boʻyicha paralimpiya chempioni (5,24 m), Tokio kumushi, 2023 va 2024 jahon chempioni.",
+  "bio": [
+   "Asila Mirzayorova — qarshilik paralimpiyachi yengil atletikachi, 1999-yil 3-iyulda tugʻilgan. 15 yoshigacha koʻzi yaxshi koʻrgan va musiqa maktabida fortepiano chalishni oʻrgangan. Bosh jarohatidan keyin koʻrish qobiliyatini yoʻqotgan — va sportga kelgan.",
+   "2016-yildan murabbiy Sardor Abduxoliqov rahbarligida uzunlikka sakraydi, T11 toifasida (koʻzi ojiz sportchilar) chiqadi. 2018-yilda Jakarta Paraosiyo oʻyinlarida 4,47 m bilan bronza, Tokio Paralimpiadasida esa 4,91 m bilan kumush olgan.",
+   "Keyin faqat oltin. 2023-yilda Parijdagi jahon chempionatida (5,13 m), 2024-yilda Kobedagi jahon chempionatida, soʻng Parij Paralimpiadasida gʻolib boʻlgan: paralimpiya rekordini ikki marta yangilagan, eng yaxshi sakrashi — 5,24 m. 2021-yilda «Oʻzbekiston Respublikasida xizmat koʻrsatgan sportchi» unvonini olgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Mirzayorova Asila Ubaydulla qizi"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1999-yil 3-iyul (27 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Qarshi, Qashqadaryo viloyati"
+   },
+   {
+    "k": "Yoʻnalishi",
+    "v": "uzunlikka sakrash, T11 toifasi"
+   },
+   {
+    "k": "Paralimpiya oʻyinlari",
+    "v": "oltin Parij-2024 (5,24 m, paralimpiya rekordi), kumush Tokio-2020 (4,91 m)"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "oltin 2023 (Parij) va 2024 (Kobe)"
+   },
+   {
+    "k": "Paraosiyo oʻyinlari",
+    "v": "oltin 2022, bronza 2018"
+   },
+   {
+    "k": "Murabbiyi",
+    "v": "Sardor Abduxoliqov"
+   },
+   {
+    "k": "Unvoni",
+    "v": "«Oʻzbekistonda xizmat koʻrsatgan sportchi» (2021)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Asila Mirzayorova», «Мирзаёрова, Асила Убайдулла кизи»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Asila Mirzayorova necha yoshda?",
+    "a": "U 1999-yil 3-iyulda tugʻilgan, 2026-yilda 27 yoshda."
+   },
+   {
+    "q": "Asila Mirzayorova qayerdan?",
+    "a": "Qashqadaryo viloyati, Qarshi shahridan."
+   },
+   {
+    "q": "Asila Mirzayorova koʻrish qobiliyatini qanday yoʻqotgan?",
+    "a": "Vikipediyaga koʻra, 15 yoshigacha koʻzi yaxshi koʻrgan, keyin bosh jarohati tufayli koʻrish qobiliyatini yoʻqotgan."
+   },
+   {
+    "q": "Asila Mirzayorovaning qanday medallari bor?",
+    "a": "Uzunlikka sakrashda Paralimpiada-2024 oltini va Tokio-2020 kumushi, ikki marta jahon chempioni (2023, 2024), 2022 Paraosiyo oʻyinlari oltini."
+   }
+  ]
+ },
+ "elbek-sultonov": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Elbek Sultonov",
+  "sport": "Para yengil atletika",
+  "line": "Navoiylik zaif koʻruvchi yadro itqituvchi — Parij-2024 oltini.",
+  "why": "Parij-2024 da yadro itqitish (F12) boʻyicha paralimpiya chempioni va Tokio-2020 bronza sovrindori.",
+  "seo_title": "Elbek Sultonov: Paralimpiada-2024 chempioni, yadro itqitish",
+  "seo_desc": "Elbek Sultonov, navoiylik, 30 yosh — Parij-2024 da yadro itqitish (F12) boʻyicha paralimpiya chempioni, Tokio-2020 bronzasi, JCh 2 bronzasi, Paraosiyo 2 oltini.",
+  "bio": [
+   "Elbek Sultonov — navoiylik zaif koʻruvchi paralimpiyachi yengil atletikachi, 1995-yil 31-dekabrda tugʻilgan. F12 toifasida yadro itqitadi va disk uloqtiradi, murabbiyi — Sardor Abduxoliqov.",
+   "Birinchi yirik medallar 2018-yilda kelgan: Jakarta Paraosiyo oʻyinlarida yadroda gʻolib boʻlgan va diskda bronza olgan. Keyin 2019 Dubay jahon chempionatida bronza va Tokio Paralimpiadasida bronza.",
+   "2022-yilda Sultonov yana Paraosiyo oʻyinlarida gʻolib chiqqan, 2023-yilda jahon chempionatida yana bir bronza qoʻshgan, 2024-yilda esa Parijda yadro itqitish boʻyicha paralimpiya chempioni boʻlgan."
+  ],
+  "facts": [
+   {
+    "k": "Ismi",
+    "v": "Elbek Sultonov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1995-yil 31-dekabr (30 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Navoiy"
+   },
+   {
+    "k": "Yoʻnalishlari",
+    "v": "yadro itqitish, disk uloqtirish, F12 toifasi"
+   },
+   {
+    "k": "Paralimpiya oʻyinlari",
+    "v": "oltin Parij-2024, bronza Tokio-2020 (yadro)"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "bronza 2019 va 2023 (yadro)"
+   },
+   {
+    "k": "Paraosiyo oʻyinlari",
+    "v": "oltin 2018 va 2022 (yadro), bronza 2018 (disk)"
+   },
+   {
+    "k": "Murabbiyi",
+    "v": "Sardor Abduxoliqov"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Elbek Sultonov», «Uzbekistan at the 2024 Summer Paralympics»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Elbek Sultonov necha yoshda?",
+    "a": "U 1995-yil 31-dekabrda tugʻilgan. 2026-yil 21-dekabr holatiga 30 yoshda, 31 yoshga yil oxirgi kuni toʻladi."
+   },
+   {
+    "q": "Elbek Sultonov qayerdan?",
+    "a": "Navoiydan."
+   },
+   {
+    "q": "Elbek Sultonovning qanday medallari bor?",
+    "a": "Yadro itqitishda Paralimpiada-2024 oltini va Tokio-2020 bronzasi, jahon chempionatlarining ikki bronzasi (2019, 2023), Paraosiyo oʻyinlarining ikki oltini (2018, 2022)."
+   }
+  ]
+ },
+ "doniyor-saliev": {
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "name": "Doniyor Saliyev",
+  "sport": "Para yengil atletika",
+  "line": "Zaif koʻruvchi uzunlikka sakrovchi — uch karra jahon chempioni.",
+  "why": "Uzunlikka sakrash (T12) boʻyicha uch karra jahon chempioni va Paralimpiadalarning uch karra sovrindori: Parij-2024 kumushi, Rio-2016 ning ikki bronzasi.",
+  "seo_title": "Doniyor Saliyev (Saliev): uzunlikka sakrash, jahon chempioni",
+  "seo_desc": "Doniyor Saliyev — oʻzbekistonlik paralimpiyachi: Parij-2024 kumushi, Rio-2016 ning ikki bronzasi, uzunlikka sakrash T12 boʻyicha uch karra jahon chempioni.",
+  "bio": [
+   "Doniyor Saliyev (Doniyor Saliev) — oʻzbekistonlik zaif koʻruvchi paralimpiyachi yengil atletikachi. T12 toifasida chiqadi, uzunlikka va uch hatlab sakraydi.",
+   "Birinchi xalqaro medalini 2010-yilgi Guanchjou Paraosiyo oʻyinlarida olgan — uzunlikka sakrashda bronza. London-2012 va Rio-2016 Paralimpiadalarida qatnashgan. Rioda ochilish marosimida Oʻzbekiston bayrogʻini koʻtarib chiqqan va ikki bronza olgan: uzunlikka sakrashda (7,04 m) va 4×100 m estafetada.",
+   "Uzunlikka sakrash boʻyicha uch marta jahon chempioni boʻlgan: 2017-yilda Londonda, 2019-yilda Dubayda va 2023-yilda Parijda. Paraosiyo oʻyinlarida ikki marta gʻolib chiqqan (2018, 2022), Parij-2024 Paralimpiadasida esa kumush olgan."
+  ],
+  "facts": [
+   {
+    "k": "Ismi",
+    "v": "Doniyor Saliyev"
+   },
+   {
+    "k": "Mamlakati",
+    "v": "Oʻzbekiston"
+   },
+   {
+    "k": "Yoʻnalishlari",
+    "v": "uzunlikka sakrash, uch hatlab sakrash, T12 toifasi"
+   },
+   {
+    "k": "Paralimpiya oʻyinlari",
+    "v": "kumush Parij-2024 (uzunlik); bronza Rio-2016 (uzunlik, 7,04 m va 4×100 m estafeta)"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "oltin 2017, 2019, 2023 (uzunlik); kumush 2013 (uch hatlab)"
+   },
+   {
+    "k": "Paraosiyo oʻyinlari",
+    "v": "oltin 2018 va 2022, bronza 2010"
+   },
+   {
+    "k": "Islom birdamligi oʻyinlari",
+    "v": "oltin 2017"
+   },
+   {
+    "k": "Bayroqdor",
+    "v": "2016 Paralimpiadasi ochilish marosimi"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Doniyor Saliev», «Uzbekistan at the 2024 Summer Paralympics»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Doniyor Saliyev necha marta jahon chempioni boʻlgan?",
+    "a": "Uch marta, hammasi uzunlikka sakrash T12 boʻyicha: 2017, 2019 va 2023-yillarda."
+   },
+   {
+    "q": "Doniyor Saliyevning Paralimpiada medallari qanday?",
+    "a": "Uzunlikka sakrashda Parij-2024 kumushi va Rio-2016 ning ikki bronzasi — uzunlikka sakrash va 4×100 m estafetada."
+   },
+   {
+    "q": "Saliyev yoki Saliev — qaysi biri toʻgʻri?",
+    "a": "Oʻzbekcha — Saliyev. Lotin xalqaro yozuvida Saliev deb ham yoziladi."
+   }
+  ]
+ },
+ "bekzod-abdurakhmonov": {
+  "name": "Bekzod Abduraxmonov",
+  "sport": "Erkin kurash",
+  "line": "Toshkentlik erkin kurashchi: Tokio-2020 bronzasi va Osiyo oʻyinlarining ikki oltini.",
+  "why": "Tokio Olimpiadasi (2020) bronza sovrindori, erkin kurash boʻyicha jahon chempionatlarining ikki karra sovrindori.",
+  "seo_title": "Bekzod Abduraxmonov: erkin kurash, Tokio bronzasi",
+  "seo_desc": "Bekzod Abduraxmonov — toshkentlik erkin kurashchi: Olimpiada-2020 bronzasi, JCh 2 bronzasi, Osiyo oʻyinlari oltini (2014, 2018). Yoshi, boʻyi, tarjimai holi.",
+  "bio": [
+   "Bekzod Abduraxmonov — Toshkentdan erkin kurashchi. Uning eng katta yutugʻi — Tokio Olimpiadasi (2020) bronzasi, 74 kg vazn toifasida. Bundan tashqari, jahon chempionatlarida ikki bronza (2014-yil Toshkentda va 2018-yil Budapeshtda) va Osiyo oʻyinlarida ikki oltin (2014 va 2018) olgan.",
+   "Katta sportga yoʻli oʻziga xos boʻlgan. Vikipediya maʼlumotlariga koʻra, u raqibini urgani uchun Oʻzbekiston yoshlar terma jamoasidan chetlatilgan. Shundan soʻng ingliz tilini deyarli bilmay AQShga oʻqishga ketgan: avval Colby kolleji, soʻng Clarion universiteti, u yerda 2012-yilda NCAA talabalar chempionati sovrindori boʻlgan.",
+   "Rio-2016 Olimpiadasida Abduraxmonov olimpiya chempioni Jordan Berrouzni 11:1 hisobida yengdi, ammo bronza uchun bahsda magʻlub boʻldi. Medalni keyingi Oʻyinlarda, Tokioda oldi. 2024-yilda Oʻzbekiston uchun Parij Olimpiadasiga litsenziya qoʻlga kiritgan. Vikipediyada u Garvard universitetida kurash boʻyicha murabbiy yordamchisi deb koʻrsatilgan; aralash yakkakurashlarda ham jang qilgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Bekzod Mahamadjonovich Abduraxmonov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1990-yil 15-mart (36 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "taxminan 178 sm (5 fut 10 dyuym)"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "bronza, Tokio-2020, 74 kg"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "bronza 2014 (Toshkent, 70 kg) va 2018 (Budapesht, 74 kg)"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "oltin 2014 va 2018, bronza 2022"
+   },
+   {
+    "k": "Osiyo chempionatlari",
+    "v": "oltin 2015 va 2017"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Bekzod Abdurakhmonov»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bekzod Abduraxmonov necha yoshda?",
+    "a": "U 1990-yil 15-martda Toshkentda tugʻilgan, 2026-yil dekabr holatiga 36 yoshda."
+   },
+   {
+    "q": "Bekzod Abduraxmonovning qanday medallari bor?",
+    "a": "Tokio Olimpiadasi (2020) bronzasi, jahon chempionatlarining ikki bronzasi (2014 va 2018), Osiyo oʻyinlarining ikki oltini (2014 va 2018) va Osiyo chempionligi (2015 va 2017)."
+   },
+   {
+    "q": "Abduraxmonov Jordan Berrouzni yenganmi?",
+    "a": "Ha. Rio-2016 Olimpiadasida u olimpiya chempioni Berrouzni 11:1 hisobida yengan, lekin bronza uchun bahsda ozarbayjonlik Jabrayil Hasanovga yutqazgan."
+   },
+   {
+    "q": "Bekzod Abduraxmonov kimga uylangan?",
+    "a": "Vikipediya maʼlumotlariga koʻra, 2021-yildan u oʻzbekistonlik taekvondochi Nigora Tursunqulovaga uylangan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "elmurat-tasmuradov": {
+  "name": "Elmurod Tasmurodov",
+  "sport": "Yunon-rum kurashi",
+  "line": "Yunon-rum kurashchisi: Rio-2016 bronzasi, besh karra Osiyo chempioni.",
+  "why": "Rio Olimpiadasi (2016) bronza sovrindori, yunon-rum kurashi boʻyicha jahon chempionatlarining uch karra sovrindori.",
+  "seo_title": "Elmurod Tasmurodov (Tasmuradov): Rio-2016 bronzasi",
+  "seo_desc": "Elmurod Tasmurodov — oʻzbekistonlik yunon-rum kurashchisi: Olimpiada-2016 bronzasi, JCh 3 medali, 5 karra Osiyo chempioni. Yoshi, tarjimai holi, unvonlari.",
+  "bio": [
+   "Elmurod Tasmurodov — Oʻzbekistonning yunon-rum kurashchisi, millati qozoq. U 2016-yilgi Rio Olimpiadasining 59 kg vazndagi bronza sovrindori, jahon chempionatlarida uch marta medal olgan va besh marta Osiyo chempioni boʻlgan.",
+   "Rus tilidagi Vikipediyaga koʻra, u Toshkent viloyati Boʻstonliq tumanidagi Qizil-tu qishlogʻida tugʻilgan. 2004-yilda ota-onasi uni Qozogʻistonga yuborgan: Turkistondagi sport internatida toʻrt yil oʻqigan va Qozogʻiston terma jamoasiga nomzod boʻlgan, ammo 2008-yilgi turnirdagi magʻlubiyatdan keyin bu yoʻl yopilgan. Keyin Oʻzbekiston sharafini himoya qilgan.",
+   "London Olimpiadasida (2012) Tasmurodov 16-oʻrinni egallagan, toʻrt yildan soʻng Rioda uchinchi oʻrin uchun bahsda gʻalaba qozongan. Jahon chempionatlarida 2013 va 2014-yillarda bronza, 2018-yilda kumush olgan. Tokio Oʻyinlarida ham qatnashgan. Rus Vikipediyasiga koʻra, 2021-yil dekabrida karyerasini yakunlaganini eʼlon qilgan. «Mehnat shuhrati» ordeni bilan taqdirlangan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Elmurod Zulipqarovich Tasmurodov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1991-yil 12-dekabr (35 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Qizil-tu qishlogʻi, Boʻstonliq tumani, Toshkent viloyati"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "160–166 sm (ingliz va rus Vikipediyasida turlicha)"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "bronza, Rio-2016, 59 kg"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "bronza 2013 va 2014, kumush 2018"
+   },
+   {
+    "k": "Osiyo chempionatlari",
+    "v": "oltin 2013, 2014, 2015, 2018 va 2020"
+   },
+   {
+    "k": "Karyera",
+    "v": "2021-yil dekabrida yakunlagan (rus Vikipediyasi)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Elmurat Tasmuradov», «Тасмурадов, Эльмурат Зулыпкарович»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Elmurod Tasmurodov necha yoshda?",
+    "a": "U 1991-yil 12-dekabrda tugʻilgan, 2026-yil dekabr holatiga 35 yoshda."
+   },
+   {
+    "q": "Elmurod Tasmurodov qayerdan?",
+    "a": "Toshkent viloyati Boʻstonliq tumanidagi Qizil-tu qishlogʻidan. Millati qozoq, oʻsmirligida Turkistondagi sport internatida oʻqigan."
+   },
+   {
+    "q": "Tasmurodovning qanday unvonlari bor?",
+    "a": "Rio-2016 Olimpiadasi bronzasi, jahon chempionatlarining uch medali (2013 va 2014-yilda bronza, 2018-yilda kumush) va Osiyo chempionatlarining besh oltini."
+   },
+   {
+    "q": "Tasmurodov hozir ham kurash tushadimi?",
+    "a": "Rus Vikipediyasiga koʻra, 2021-yil dekabrida u sport karyerasini yakunlaganini eʼlon qilgan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "gulomjon-abdullaev": {
+  "name": "Gʻulomjon Abdullayev",
+  "sport": "Erkin kurash",
+  "line": "Toshkentlik erkin kurashchi: Parij-2024 va 2025-yilgi jahon chempionati bronzasi.",
+  "why": "Parij Olimpiadasi (2024) va 2025-yilgi erkin kurash boʻyicha jahon chempionati bronza sovrindori.",
+  "seo_title": "Gʻulomjon Abdullayev: erkin kurash, Parij bronzasi",
+  "seo_desc": "Gʻulomjon Abdullayev — toshkentlik erkin kurashchi, 57 kg: Olimpiada-2024 va JCh-2025 bronzasi, boʻyi 168 sm. Yoshi, tarjimai holi, medallari.",
+  "bio": [
+   "Gʻulomjon Abdullayev — Toshkentdan erkin kurashchi, 57 kg vazn toifasida bellashadi. 2024-yilda Parij Olimpiadasida bronza, 2025-yilda Zagrebdagi jahon chempionatida bronza olgan.",
+   "Ilk koʻzga koʻringan medalini oʻsmirlik chogʻida qoʻlga kiritgan: 2016-yilgi yoshlar oʻrtasidagi jahon chempionati bronzasi. Tokio Olimpiadasiga 2021-yilgi Osiyo saralash turnirida gʻolib chiqib yoʻllanma olgan. Oʻsha yili Konyadagi Islom birdamligi oʻyinlari chempioni boʻlgan.",
+   "Abdullayev AQSh talabalar sportida ham qatnashgan: Kaliforniyadagi Menlo College safida 2023-yilda NAIA chempioni boʻlgan. Parijga litsenziyani Bishkekdagi saralashda olgan va u yerdan medal bilan qaytgan."
+  ],
+  "facts": [
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1998-yil 11-noyabr (28 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "168 sm"
+   },
+   {
+    "k": "Vazn toifasi",
+    "v": "57 kg"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "bronza, Parij-2024; Tokio-2020 ishtirokchisi"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "bronza, 2025 (Zagreb)"
+   },
+   {
+    "k": "Islom birdamligi oʻyinlari",
+    "v": "oltin 2021 (Konya), bronza 2025 (Ar-Riyod)"
+   },
+   {
+    "k": "Yoshlar jahon chempionati",
+    "v": "bronza, 2016"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Gulomjon Abdullaev»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Gʻulomjon Abdullayev necha yoshda?",
+    "a": "U 1998-yil 11-noyabrda Toshkentda tugʻilgan, 2026-yil dekabr holatiga 28 yoshda."
+   },
+   {
+    "q": "Gʻulomjon Abdullayevning qanday medallari bor?",
+    "a": "Parij-2024 Olimpiadasi bronzasi, 2025-yilgi jahon chempionati bronzasi, 2021-yilgi Islom birdamligi oʻyinlari oltini va 2016-yilgi yoshlar jahon chempionati bronzasi."
+   },
+   {
+    "q": "Abdullayev qaysi vaznda bellashadi?",
+    "a": "Erkin kurashda 57 kg vazn toifasida. Boʻyi — 168 sm."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "ikhtiyor-navruzov": {
+  "name": "Ixtiyor Navroʻzov",
+  "sport": "Erkin kurash",
+  "line": "Buxorolik erkin kurashchi: Rio-2016 bronzasi, 2015-yilgi jahon chempionati kumushi.",
+  "why": "Rio Olimpiadasi (2016) bronza sovrindori va 2015-yilgi erkin kurash boʻyicha jahon chempionati kumush sovrindori.",
+  "seo_title": "Ixtiyor Navroʻzov (Navruzov): Rio-2016 bronzasi",
+  "seo_desc": "Ixtiyor Navroʻzov — buxorolik erkin kurashchi: Olimpiada-2016 bronzasi (65 kg), JCh-2015 kumushi, 2018-yil Osiyo chempioni. Yoshi, tarjimai holi.",
+  "bio": [
+   "Ixtiyor Navroʻzov — Buxorodan erkin kurashchi. U 2016-yilgi Rio Olimpiadasining 65 kg vazndagi bronza sovrindori va 2015-yilgi Las-Vegasdagi jahon chempionatining kumush sovrindori.",
+   "Kurash bilan oʻn yoshida shugʻullana boshlagan — seksiyaga uni amakivachchalari olib borgan. 2001-yilda oʻsmirlar oʻrtasida Oʻzbekiston chempioni, 2008-yilda yoshlar jahon chempionati bronza sovrindori boʻlgan. London Olimpiadasida (2012) chorak finalgacha yetib borib, hindistonlik Sushil Kumarga yutqazgan.",
+   "Eng yaxshi mavsumi — 2015-yil: jahon chempionatida avvalgi chempionat sovrindorlaridan ikkitasini yengib finalga chiqqan va Frank Chamisoga yutqazgan. Riodagi bronzani soʻnggi soniyalar hal qilgan: Navroʻzov moʻgʻul Mandaxnaranga qarshi jarima ochkosini olgan, raqib murabbiylari norozilik bildirgan. 2018-yilda Osiyo chempioni boʻlgan. Rus Vikipediyasiga koʻra — Oʻzbekistonda xizmat koʻrsatgan sportchi, jismoniy tarbiya institutining bakalavriat va magistraturasini tamomlagan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Ixtiyor Karimovich Navroʻzov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1989-yil 5-iyul (37 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Buxoro"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "166–175 sm (ingliz va rus Vikipediyasida turlicha)"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "bronza, Rio-2016, 65 kg; London-2012 ishtirokchisi"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "kumush, 2015 (Las-Vegas, 65 kg)"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "bronza, 2014 (Inchxon)"
+   },
+   {
+    "k": "Osiyo chempionati",
+    "v": "oltin, 2018 (Bishkek)"
+   },
+   {
+    "k": "Unvon",
+    "v": "Oʻzbekistonda xizmat koʻrsatgan sportchi (rus Vikipediyasi)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Ikhtiyor Navruzov», «Наврузов, Ихтиёр Каримович»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ixtiyor Navroʻzov necha yoshda?",
+    "a": "U 1989-yil 5-iyulda Buxoroda tugʻilgan, 2026-yil dekabr holatiga 37 yoshda."
+   },
+   {
+    "q": "Ixtiyor Navroʻzov qayerdan?",
+    "a": "Buxorodan. Kurashni u yerda oʻn yoshida boshlagan, keyin Respublika olimpiya zaxiralari kollejida oʻqigan."
+   },
+   {
+    "q": "Navroʻzovning qanday medallari bor?",
+    "a": "Rio-2016 Olimpiadasi bronzasi, 2015-yilgi jahon chempionati kumushi, 2014-yilgi Osiyo oʻyinlari bronzasi va 2018-yilgi Osiyo chempionati oltini."
+   },
+   {
+    "q": "Navroʻzovning Riodagi bronzasi nega bahsga sabab boʻlgan?",
+    "a": "Moʻgʻul Mandaxnaran bilan uchinchi oʻrin uchun bahsni soʻnggi soniyalardagi jarima ochkosi hal qilgan. Raqib murabbiylari norozilik bildirgan, ammo natija oʻzgarmagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "magomed-ibragimov": {
+  "name": "Magomed Ibragimov",
+  "sport": "Erkin kurash",
+  "line": "Erkin kurash ogʻir vazni: Oʻzbekiston uchun Rio-2016 bronzasi, ikki karra Osiyo chempioni.",
+  "why": "Rio Olimpiadasi (2016) bronza sovrindori, erkin kurash 97 kg — Oʻzbekiston terma jamoasi safida.",
+  "seo_title": "Magomed Ibragimov: Rio-2016 bronzasi, erkin kurash 97 kg",
+  "seo_desc": "Magomed Ibragimov — erkin kurashchi, 97 kg: Oʻzbekiston uchun Olimpiada-2016 bronzasi, 2017 va 2018-yil Osiyo chempioni. Yoshi, tarjimai holi, medallari.",
+  "bio": [
+   "Magomed Ibragimov — 97 kg vazndagi erkin kurashchi. Dogʻistonning Irib qishlogʻida tugʻilgan, kurashni 12 yoshida Mahachqalada boshlagan. Avval Rossiya sharafini himoya qilgan, 2016-yilda Oʻzbekiston fuqaroligini olgan.",
+   "Oʻsha 2016-yilning oʻzida Ulan-Batordagi turnirda olimpiya litsenziyasini qoʻlga kiritgan va Oʻzbekistonga Rio Olimpiadasi bronzasini keltirgan. Medal yoʻlida ikki karra jahon chempioni Rizo Yazdoniy va 2012-yil Olimpiadasi sovrindori Valeriy Andriysevni yenggan.",
+   "Keyin ikki marta Osiyo chempioni (2017 va 2018) boʻlgan va 2018-yilgi Osiyo oʻyinlarida bronza olgan. Rus Vikipediyasiga koʻra, Tokio Olimpiadasida ham qatnashgan, 2024-yil 12-mayda Istanbuldagi jahon saralash turnirida magʻlub boʻlgach, kurash poyabzalini yechib, karyerasini yakunlaganini eʼlon qilgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Magomed Idrisovich Ibragimov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1985-yil 2-iyun (41 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Irib qishlogʻi, Dogʻiston"
+   },
+   {
+    "k": "Terma jamoa",
+    "v": "Rossiya, 2016-yildan — Oʻzbekiston"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "188–190 sm (ingliz va rus Vikipediyasida turlicha)"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "bronza, Rio-2016, 97 kg; Tokio-2020 ishtirokchisi"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "bronza, 2018 (Jakarta)"
+   },
+   {
+    "k": "Osiyo chempionatlari",
+    "v": "oltin 2017 va 2018"
+   },
+   {
+    "k": "Karyera",
+    "v": "2024-yil 12-mayda yakunlagan (rus Vikipediyasi)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Magomed Ibragimov (wrestler, born 1985)», «Ибрагимов, Магомед Идрисович»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Magomed Ibragimov necha yoshda?",
+    "a": "U 1985-yil 2-iyunda tugʻilgan, 2026-yil dekabr holatiga 41 yoshda."
+   },
+   {
+    "q": "Magomed Ibragimov nega Oʻzbekiston uchun kurashgan?",
+    "a": "U Dogʻistonda tugʻilgan va avval Rossiya uchun kurashgan, 2016-yilda Oʻzbekiston fuqaroligini olib, oʻsha yili Rio Olimpiadasida bronza olgan."
+   },
+   {
+    "q": "Magomed Ibragimovning qanday medallari bor?",
+    "a": "Rio-2016 Olimpiadasi bronzasi, 2018-yilgi Osiyo oʻyinlari bronzasi va Osiyo chempionatlarining ikki oltini (2017 va 2018)."
+   },
+   {
+    "q": "Ibragimov hozir ham kurash tushadimi?",
+    "a": "Rus Vikipediyasiga koʻra, u 2024-yil 12-mayda Istanbuldagi olimpiya saralashidagi magʻlubiyatdan soʻng karyerasini yakunlagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "rustam-assakalov": {
+  "name": "Rustam Assakalov",
+  "sport": "Yunon-rum kurashi",
+  "line": "Yunon-rum kurashchisi: jahon chempionatlarining ikki medali va Oʻzbekiston uchun uch Olimpiada.",
+  "why": "Yunon-rum kurashi boʻyicha jahon chempionatlarining kumush (2015) va bronza (2019) sovrindori, Oʻzbekiston uchun 2014-yilgi Osiyo oʻyinlari chempioni.",
+  "seo_title": "Rustam Assakalov: yunon-rum kurashi, jahon sovrindori",
+  "seo_desc": "Rustam Assakalov — Oʻzbekiston yunon-rum kurashchisi: JCh-2015 kumushi, JCh-2019 bronzasi, Osiyo oʻyinlari oltini (2014), Parijda 5-oʻrin. Yoshi.",
+  "bio": [
+   "Rustam Assakalov — yunon-rum kurashchisi, millati cherkes. Novorossiyskda tugʻilgan, 1994-yilda otasining izidan borib kurash bilan shugʻullana boshlagan. 2012-yilgacha Rossiya sharafini himoya qilgan, soʻng Oʻzbekistonga koʻchib, terma jamoaning yetakchilaridan biriga aylangan.",
+   "Oʻzbekiston uchun 2015-yilgi Las-Vegasdagi jahon chempionatida kumush (85 kg) va 2019-yilgi Nur-Sultondagi jahon chempionatida bronza (87 kg) olgan — oʻsha medal mamlakatga olimpiya litsenziyasini keltirgan. Osiyo oʻyinlarida toʻliq toʻplam: 2014-yilda oltin, 2018-yilda kumush, 2022-yilda bronza. Uch marta Osiyo chempioni boʻlgan.",
+   "Assakalov uch Olimpiadada qatnashgan: Rio-2016 da sakkizinchi boʻlgan, keyin Tokioda kurashgan, Parij-2024 da esa 40 yoshida bronza uchun bahsgacha yetib, beshinchi oʻrinni egallagan. Rus Vikipediyasiga koʻra, 2026-yil avgustida «Mehnat shuhrati» ordeni bilan taqdirlangan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Rustam Sxatbiyevich Assakalov"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1984-yil 13-iyul (42 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Novorossiysk"
+   },
+   {
+    "k": "Terma jamoa",
+    "v": "Rossiya, 2012-yildan — Oʻzbekiston"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "183–188 sm (ingliz va rus Vikipediyasida turlicha)"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "kumush 2015 (85 kg), bronza 2019 (87 kg)"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "oltin 2014, kumush 2018, bronza 2022"
+   },
+   {
+    "k": "Osiyo chempionatlari",
+    "v": "oltin 2013, 2015 va 2018"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "Rio-2016 — 8-oʻrin, Tokio-2020, Parij-2024 — 5-oʻrin (97 kg)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Rustam Assakalov», «Ассакалов, Рустам Схатбиевич»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Rustam Assakalov necha yoshda?",
+    "a": "U 1984-yil 13-iyulda tugʻilgan, 2026-yil dekabr holatiga 42 yoshda."
+   },
+   {
+    "q": "Rustam Assakalov qayerdan va nega Oʻzbekiston uchun kurashadi?",
+    "a": "U Novorossiyskdan, 2012-yilgacha Rossiya uchun kurashgan, keyin Oʻzbekistonga koʻchib, shundan beri uning terma jamoasida."
+   },
+   {
+    "q": "Rustam Assakalovning qanday medallari bor?",
+    "a": "2015-yilgi jahon chempionati kumushi, 2019-yilgi jahon chempionati bronzasi, Osiyo oʻyinlarining oltin, kumush va bronzasi (2014, 2018, 2022) hamda uch marta Osiyo chempionligi."
+   },
+   {
+    "q": "Assakalov Parij Olimpiadasida qanday natija koʻrsatgan?",
+    "a": "97 kg vaznda bronza uchun bahsgacha yetgan, unda yutqazib, beshinchi oʻrinni egallagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "nikita-rafalovich": {
+  "name": "Nikita Rafalovich",
+  "sport": "Taekvondo",
+  "line": "Toshkentlik taekvondochi: jahon chempionatlarining uch medali va uch Olimpiada.",
+  "why": "Taekvondo boʻyicha jahon chempionatlarining ikki karra kumush (2015, 2017) va bronza (2022) sovrindori, 2018-yilgi Osiyo oʻyinlari chempioni.",
+  "seo_title": "Nikita Rafalovich: taekvondo, jahon sovrindori",
+  "seo_desc": "Nikita Rafalovich — toshkentlik taekvondochi: JCh 2015 va 2017 kumushi, JCh-2022 bronzasi, 2018-yil Osiyo oʻyinlari oltini, boʻyi 190 sm. Yoshi, medallari.",
+  "bio": [
+   "Nikita Rafalovich — Toshkentdan taekvondochi. Jahon chempionatlarida uchta medali bor: 2015-yil Chelyabinskda va 2017-yil Mujuda kumush (ikkalasi 74 kg) hamda 2022-yil Gvadalaxarada bronza (87 kg).",
+   "Qitʼadagi asosiy gʻalabasi — 2018-yilgi Jakarta Osiyo oʻyinlarida 80 kg vazndagi oltin. Bundan tashqari, ikki marta Osiyo chempioni (2018 va 2022) boʻlgan va 2014-yilgi Osiyo oʻyinlarida kumush olgan.",
+   "Rafalovich uch Olimpiadada qatnashgan: Rio-2016 va Tokio-2020 da 80 kg, Parij-2024 da 80 kg dan yuqori vaznda. Uni akasi Maksim Rafalovich — Oʻzbekiston terma jamoasining sobiq taekvondochisi — murabbiylik qiladi."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Nikita Igorevich Rafalovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1993-yil 10-oktabr (33 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "190 sm"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "kumush 2015 va 2017 (74 kg), bronza 2022 (87 kg)"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "oltin 2018 (80 kg), kumush 2014 (74 kg)"
+   },
+   {
+    "k": "Osiyo chempionatlari",
+    "v": "oltin 2018 va 2022"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "Rio-2016, Tokio-2020, Parij-2024"
+   },
+   {
+    "k": "Murabbiy",
+    "v": "akasi Maksim Rafalovich"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Nikita Rafalovich»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Nikita Rafalovich necha yoshda?",
+    "a": "U 1993-yil 10-oktabrda Toshkentda tugʻilgan, 2026-yil dekabr holatiga 33 yoshda."
+   },
+   {
+    "q": "Nikita Rafalovichning qanday medallari bor?",
+    "a": "Jahon chempionatlarining ikki kumushi (2015 va 2017), 2022-yilgi jahon chempionati bronzasi, 2018-yilgi Osiyo oʻyinlari oltini va ikki marta Osiyo chempionligi (2018 va 2022)."
+   },
+   {
+    "q": "Nikita Rafalovichning boʻyi qancha?",
+    "a": "Vikipediya maʼlumotlariga koʻra, 190 sm."
+   },
+   {
+    "q": "Nikita Rafalovichni kim tayyorlaydi?",
+    "a": "Akasi Maksim Rafalovich, Oʻzbekiston terma jamoasining sobiq taekvondochisi."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "dmitriy-shokin": {
+  "name": "Dmitriy Shokin",
+  "sport": "Taekvondo",
+  "line": "Toshkentlik ogʻir vazndagi taekvondochi, 2015-yil jahon chempioni.",
+  "why": "Taekvondo boʻyicha 2015-yilgi jahon chempioni, ogʻir vazn (87 kg dan yuqori).",
+  "seo_title": "Dmitriy Shokin: taekvondo boʻyicha jahon chempioni",
+  "seo_desc": "Dmitriy Shokin — toshkentlik taekvondochi: 2015-yil jahon chempioni (87 kg+), ikki karra Osiyo chempioni, Rioda 5-oʻrin, boʻyi 193 sm. Yoshi, tarjimai holi.",
+  "bio": [
+   "Dmitriy Shokin — Toshkentdan ogʻir vazndagi taekvondochi. 2015-yilda Chelyabinskda 87 kg dan yuqori vaznda jahon chempioni boʻlgan. Oʻsha yili Koreyaning Gvanju shahrida Universiadada ham gʻolib chiqqan.",
+   "Taekvondo bilan yetti yoshidan shugʻullanadi. Ikki marta Osiyo chempioni boʻlgan — 2014-yilda Toshkentda va 2016-yilda Pasayda (Filippin). Osiyo oʻyinlarida ikki kumushi bor — 2014 va 2018-yillar.",
+   "Rio-2016 Olimpiadasida Shokin 80 kg dan yuqori vaznda beshinchi oʻrinni egallagan. Vikipediyaga koʻra, u Toshkent davlat iqtisodiyot universitetini «turizm» yoʻnalishi boʻyicha tamomlagan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Dmitriy Aleksandrovich Shokin"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1992-yil 30-may (34 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "193 sm"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "oltin, 2015 (Chelyabinsk, 87 kg dan yuqori)"
+   },
+   {
+    "k": "Osiyo chempionatlari",
+    "v": "oltin 2014 va 2016, bronza 2018"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "kumush 2014 va 2018"
+   },
+   {
+    "k": "Universiada",
+    "v": "oltin, 2015 (Gvanju)"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "Rio-2016 — 5-oʻrin (80 kg dan yuqori)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Dmitriy Shokin»"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Dmitriy Shokin necha yoshda?",
+    "a": "U 1992-yil 30-mayda Toshkentda tugʻilgan, 2026-yil dekabr holatiga 34 yoshda."
+   },
+   {
+    "q": "Dmitriy Shokin qachon jahon chempioni boʻlgan?",
+    "a": "2015-yilda Chelyabinskdagi jahon chempionatida, 87 kg dan yuqori vaznda."
+   },
+   {
+    "q": "Dmitriy Shokinning boʻyi qancha?",
+    "a": "Vikipediya maʼlumotlariga koʻra, 193 sm."
+   },
+   {
+    "q": "Shokin Olimpiadada qatnashganmi?",
+    "a": "Ha, 2016-yilgi Rio Oʻyinlarida 80 kg dan yuqori vaznda beshinchi oʻrinni egallagan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "shakhram-giyasov": {
+  "name": "Shaxram Giyasov",
+  "sport": "Boks",
+  "line": "Buxorolik nokautchi: Rio-2016 kumushi, jahon chempionati oltini va professional ring.",
+  "why": "2016-yilgi Olimpiada kumush medali sohibi va 2017-yilgi jahon chempioni (havaskorlar), keyin professional.",
+  "seo_title": "Shaxram Giyasov (Giyasov): bokschi, Olimpiya kumushi",
+  "seo_desc": "Shaxram Giyasov — 2016 Olimpiada kumushi, 2017 jahon chempioni, Buxorodan. Yoshi, boʻyi, professional rekordi va 2026-yilgi WBA titul jangi.",
+  "bio": [
+   "Shaxram Giyasov (Shakhram Giyasov) — buxorolik bokschi. Boks bilan 12 yoshida Buxoro sport maktabida murabbiylar Olim Muhamedov va Ravshan Xoʻjayev qoʻlida shugʻullana boshlagan. Ringdagi laqabi — Wonder Boy («Moʻjiza bola»).",
+   "Havaskorlikda Giyasov Rio-2016 Olimpiadasida 69 kg gacha vaznda kumush olgan: finalda qozogʻistonlik Doniyor Yeleusinovga yutqazgan. Bir yildan soʻng Toshkentda Osiyo chempionatini va Gamburgda jahon chempionatini yutgan, finalda kubalik Roniel Iglesiasni magʻlub etgan. Rus Vikipediyasi uni 2017-yilda Osiyoning eng yaxshi havaskor bokschisi deb ataydi.",
+   "Professional ringda Giyasov 2018-yil martida debyut qilgan, 2019-yilda Eddi Xirnning Matchroom kompaniyasi bilan shartnoma imzolagan va WBA International kamarini yutgan. 2026-yil mayida Giza piramidalari yonida u birinchi marta jahon chempionligi uchun — yarim oʻrta vazndagi WBA (Regular) titulu uchun jang qilgan va Jek Ketterolga ochkolar boʻyicha yutqazgan. Bu uning professional faoliyatidagi birinchi magʻlubiyati."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Giyasov Shaxram Jamshedovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1993-yil 7-iyul (33 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Buxoro, Oʻzbekiston"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "176–177 sm (rus va ingliz Vikipediyasi)"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "kumush 2016, 69 kg gacha"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "oltin 2017, Gamburg, 69 kg gacha"
+   },
+   {
+    "k": "Osiyo chempionati",
+    "v": "oltin 2017, Toshkent"
+   },
+   {
+    "k": "Professional rekordi",
+    "v": "17 gʻalaba (10 nokaut), 1 magʻlubiyat — ingliz Vikipediyasi, 2026-yil dekabr"
+   },
+   {
+    "k": "Mukofotlar",
+    "v": "«Oʻzbekiston iftixori» faxriy unvoni"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (ru, en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Shaxram Giyasov necha yoshda?",
+    "a": "U 1993-yil 7-iyulda tugʻilgan, 2026-yil dekabrida 33 yoshda."
+   },
+   {
+    "q": "Shaxram Giyasov qayerdan?",
+    "a": "Buxorodan. Boks bilan ham oʻsha yerda 12 yoshida shugʻullana boshlagan."
+   },
+   {
+    "q": "Shaxram Giyasovning qanday unvonlari bor?",
+    "a": "Havaskorlar orasida 2016 Olimpiada kumushi, 2017 jahon va Osiyo chempionatlari oltini. Professionallarda — WBA International kamari (2019)."
+   },
+   {
+    "q": "Giyasov professional ringda yutqazganmi?",
+    "a": "Ha, bir marta: 2026-yil mayida WBA (Regular) titulu uchun jangda Jek Ketterolga ochkolar boʻyicha yutqazgan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "mirazizbek-mirzakhalilov": {
+  "name": "Mirazizbek Mirzaxalilov",
+  "sport": "Boks",
+  "line": "Quvalik bokschi: jahon chempionati finalida Olimpiadaning ikki karra sovrindorini yenggan.",
+  "why": "2019-yilgi jahon chempioni va 2018-yilgi Osiyo oʻyinlari chempioni (havaskorlar).",
+  "seo_title": "Mirazizbek Mirzaxalilov: 2019 boks boʻyicha jahon chempioni",
+  "seo_desc": "Mirazizbek Mirzaxalilov — 2019 jahon chempioni, 2018 Osiyo oʻyinlari va Osiyo chempioni, Quvadan. Yoshi, boʻyi 169 sm, unvonlari, professional janglari.",
+  "bio": [
+   "Mirazizbek Mirzaxalilov (Mirazizbek Mirzakhalilov) — Fargʻona viloyati Quva shahridan chiqqan bokschi, 56–57 kg vaznlarda chiqadi. Rus Vikipediyasiga koʻra, havaskor boksda 2014-yildan beri, murabbiyi — Bahodir Erkayev.",
+   "Birinchi yirik oltinni 2018-yilda Jakartadagi Osiyo oʻyinlarida qoʻlga kiritgan. 2019-yilda Bangkokda Osiyo chempionatini, soʻng Yekaterinburgda jahon chempionatini yutgan — finalda kubalik Lasaro Alvaresni hakamlarning boʻlingan qarori bilan yenggan. Keyinroq 2021-yilgi Osiyo chempionati kumushi va 2024-yilgi Osiyo chempionati oltinini qoʻshgan.",
+   "Tokio Olimpiadasida Mirzaxalilov ikkinchi jangdayoq irlandiyalik Kurt Uokerga yutqazgan. Professional ringda u Toshkentda 2021 va 2022-yillarda ikki jang oʻtkazgan va ikkalasida ham muddatidan oldin gʻalaba qozongan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Mirzaxalilov Mirazizbek Mirzakarimovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1995-yil 27-fevral (31 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Quva, Fargʻona viloyati"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "169 sm"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "oltin 2019, Yekaterinburg, 57 kg gacha"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "oltin 2018, Jakarta, 56 kg gacha"
+   },
+   {
+    "k": "Osiyo chempionatlari",
+    "v": "oltin 2019 va 2024, kumush 2021"
+   },
+   {
+    "k": "Tokio-2020 Olimpiadasi",
+    "v": "1/8 finalda magʻlubiyat"
+   },
+   {
+    "k": "Professional rekordi",
+    "v": "2 gʻalaba, ikkalasi nokaut (2021–2022)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (ru, en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mirazizbek Mirzaxalilov necha yoshda?",
+    "a": "U 1995-yil 27-fevralda tugʻilgan, 2026-yil dekabrida 31 yoshda."
+   },
+   {
+    "q": "Mirzaxalilov qayerdan?",
+    "a": "Oʻzbekistonning Fargʻona viloyati Quva shahridan."
+   },
+   {
+    "q": "Mirzaxalilovning qanday unvonlari bor?",
+    "a": "2019 jahon chempioni, 2018 Osiyo oʻyinlari chempioni, 2019 va 2024 Osiyo chempioni, 2021 Osiyo chempionati kumushi."
+   },
+   {
+    "q": "Mirzaxalilov jahon chempionati finalida kimni yenggan?",
+    "a": "Kubalik Lasaro Alvaresni, hakamlarning boʻlingan qarori bilan (3:2), 2019-yilda Yekaterinburgda."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "ikboljon-kholdarov": {
+  "name": "Iqboljon Xoldarov",
+  "sport": "Boks",
+  "line": "Andijonlik chapaqay: 20 yoshida jahon chempionati kumushi va Osiyo oʻyinlari oltini.",
+  "why": "2017 jahon chempionati kumush medali sohibi, 2018 Osiyo oʻyinlari va 2017 Osiyo chempioni.",
+  "seo_title": "Iqboljon Xoldarov (Kholdarov): bokschi, Osiyo oʻyinlari",
+  "seo_desc": "Iqboljon Xoldarov — 2017 jahon chempionati kumushi, 2018 Osiyo oʻyinlari va 2017 Osiyo chempioni, Andijondan. Yoshi va professional rekordi.",
+  "bio": [
+   "Iqboljon Xoldarov (Ikboljon Kholdarov) — andijonlik bokschi, chapaqay, havaskorlikda 64 kg gacha vaznda chiqqan. Oʻzbekistonda yarim professional WSB ligasida «Uzbek Tigers» klubi safida jang qilgan.",
+   "Uning eng muvaffaqiyatli yili 2017-yil boʻlgan: Xoldarov Toshkentda Osiyo chempionatini yutgan, Gamburgdagi jahon chempionatida esa finalga chiqib, kumush olgan. 2018-yilda Jakartada Osiyo oʻyinlari chempioni boʻlgan.",
+   "2021-yil aprelidan Xoldarov professional ringda chiqadi. U Toshkent, Meksika, Andijon va Bishkekda jang qilgan va ingliz Vikipediyasiga koʻra, 7 jangning hammasida gʻalaba qozongan, 6 tasida muddatidan oldin (oxirgisi — 2025-yil oktabrida)."
+  ],
+  "facts": [
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1997-yil 8-mart (29 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Andijon, Oʻzbekiston"
+   },
+   {
+    "k": "Turishi",
+    "v": "chapaqay"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "kumush 2017, Gamburg, 64 kg gacha"
+   },
+   {
+    "k": "Osiyo oʻyinlari",
+    "v": "oltin 2018, Jakarta, 64 kg gacha"
+   },
+   {
+    "k": "Osiyo chempionati",
+    "v": "oltin 2017, Toshkent"
+   },
+   {
+    "k": "Professional debyut",
+    "v": "2021-yil 3-aprel, Toshkent"
+   },
+   {
+    "k": "Professional rekordi",
+    "v": "7 gʻalaba, 6 tasi muddatidan oldin, magʻlubiyatsiz (ingliz Vikipediyasi, 2026-yil dekabr)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (ru, en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Iqboljon Xoldarov necha yoshda?",
+    "a": "U 1997-yil 8-martda tugʻilgan, 2026-yil dekabrida 29 yoshda."
+   },
+   {
+    "q": "Iqboljon Xoldarov qayerdan?",
+    "a": "Andijondan."
+   },
+   {
+    "q": "Xoldarovning qanday medallari bor?",
+    "a": "2017 jahon chempionati kumushi, 2018 Osiyo oʻyinlari va 2017 Osiyo chempionati oltini — hammasi 64 kg gacha vaznda."
+   },
+   {
+    "q": "Xoldarov professional ringda chiqadimi?",
+    "a": "Ha, 2021-yildan. Ingliz Vikipediyasiga koʻra, 7 gʻalaba, magʻlubiyatsiz, 6 tasi muddatidan oldin."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "sabina-bobokulova": {
+  "name": "Sabina Boboqulova",
+  "sport": "Boks",
+  "line": "Eng yengil vazndagi buxorolik bokschi: bir yilda ikki jahon chempionati bronzasi.",
+  "why": "2025-yilgi ikki jahon chempionati (World Boxing va IBA) bronza medali sohibi, Parij-2024 Olimpiadasi ishtirokchisi.",
+  "seo_title": "Sabina Boboqulova: bokschi, 2025 jahon chempionati bronzasi",
+  "seo_desc": "Sabina Boboqulova — 2025 jahon chempionatlari bronzasi (World Boxing va IBA), Parij Olimpiadasi ishtirokchisi, Buxorodan. Yoshi, murabbiyi, unvonlari.",
+  "bio": [
+   "Sabina Boboqulova — buxorolik bokschi qiz, eng yengil vaznda, 48 kg gacha chiqadi. 2019-yildan uning murabbiyi — Ulugʻbek Baratov.",
+   "Boboqulova Osiyo oʻsmirlar chempionatini (2019), Dubaydagi yoshlar turnirini (2021) va Bangkokdagi 22 yoshgacha boʻlganlar turnirini (2023) yutgan. 2024-yil martida Italiyadagi saralashda ketma-ket uch jangda gʻalaba qozonib, Parij Olimpiadasiga yoʻllanma olgan, u yerda birinchi jangda tailandlik Chutxamat Raksatga yutqazgan.",
+   "2025-yil unga ikki jahon chempionati bronzasini keltirgan: martda — Serbiyaning Nish shahridagi IBA turnirida, kuzda — Liverpuldagi World Boxing jahon chempionatida, u yerda yarim finalda qozogʻistonlik Nazim Qizaybayga yutqazgan. Undan oldin, 2024-yilda Osiyo chempionati bronzasini olgan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Boboqulova Sabina Komiljon qizi"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "2003-yil 29-iyul (23 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Buxoro, Oʻzbekiston"
+   },
+   {
+    "k": "Vazn toifasi",
+    "v": "48 kg gacha"
+   },
+   {
+    "k": "Murabbiyi",
+    "v": "Ulugʻbek Baratov (2019-yildan)"
+   },
+   {
+    "k": "World Boxing jahon chempionati",
+    "v": "bronza 2025, Liverpul"
+   },
+   {
+    "k": "IBA jahon chempionati",
+    "v": "bronza 2025, Nish"
+   },
+   {
+    "k": "Osiyo chempionati",
+    "v": "bronza 2024"
+   },
+   {
+    "k": "Parij-2024 Olimpiadasi",
+    "v": "birinchi jangda magʻlubiyat"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Sabina Boboqulova necha yoshda?",
+    "a": "U 2003-yil 29-iyulda tugʻilgan, 2026-yil dekabrida 23 yoshda."
+   },
+   {
+    "q": "Sabina Boboqulova qayerdan?",
+    "a": "Buxorodan."
+   },
+   {
+    "q": "Sabina Boboqulovaning qanday medallari bor?",
+    "a": "2025-yilgi ikki jahon chempionati bronzasi (Nishdagi IBA va Liverpuldagi World Boxing) va 2024 Osiyo chempionati bronzasi."
+   },
+   {
+    "q": "Sabina Boboqulovaning murabbiyi kim?",
+    "a": "2019-yildan — Ulugʻbek Baratov."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "ruslan-abdullaev": {
+  "name": "Ruslan Abdullayev",
+  "sport": "Boks",
+  "line": "Qibraylik jahon chempioni, endi AQShda Oskar De La Xoya kompaniyasi bilan jang qiladi.",
+  "why": "2023-yilgi jahon chempioni va 2022-yilgi Osiyo chempioni (havaskorlar), 2025-yildan magʻlubiyatsiz professional.",
+  "seo_title": "Ruslan Abdullayev (Abdullaev): 2023 boks jahon chempioni",
+  "seo_desc": "Ruslan Abdullayev — 2023 jahon va 2022 Osiyo chempioni, Qibraydan, boʻyi 170 sm. Yoshi, unvonlari, Golden Boy kompaniyasidagi professional rekordi.",
+  "bio": [
+   "Ruslan Abdullayev (Ruslan Abdullaev) — Toshkent viloyati Qibray tumanidan chiqqan bokschi, birinchi yarim oʻrta vaznda (63,5 kg gacha) chiqadi. Millati qozoq — buni rus va ingliz Vikipediyasi ham yozadi.",
+   "Terma jamoaga yoʻli oson boʻlmagan: rus Vikipediyasiga koʻra, 2019–2020-yillarda u Oʻzbekiston yoshlar terma jamoasiga kira olmagan va hatto Qozogʻiston yoshlar chempionatida qatnashgan. 2021-yil dekabrida Oʻzbekiston chempioni, 2022-yil noyabrida Ammanda Osiyo chempioni boʻlgan, finalda hindistonlik Shiva Tapani muddatidan oldin yenggan. 2023-yil mayida Toshkentda IBA jahon chempionatini yutgan.",
+   "2025-yilda Abdullayev Oskar De La Xoyaning Golden Boy Promotions kompaniyasi bilan shartnoma imzolagan va Kaliforniyada professional debyut qilgan. Ingliz Vikipediyasiga koʻra, 2026-yil dekabr holatiga 6 gʻalaba, magʻlubiyatsiz, 4 tasi nokaut bilan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Abdullayev Ruslan Anvarovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "2002-yil 19-iyul (24 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Qibray, Oʻzbekiston"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "170 sm"
+   },
+   {
+    "k": "Jahon chempionati",
+    "v": "oltin 2023, Toshkent, 63,5 kg gacha"
+   },
+   {
+    "k": "Osiyo chempionati",
+    "v": "oltin 2022, Amman"
+   },
+   {
+    "k": "Oʻzbekiston chempionati",
+    "v": "oltin 2021"
+   },
+   {
+    "k": "Promouter",
+    "v": "Golden Boy Promotions (2025-yildan)"
+   },
+   {
+    "k": "Professional rekordi",
+    "v": "6 gʻalaba, 4 nokaut, magʻlubiyatsiz (ingliz Vikipediyasi, 2026-yil dekabr)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (ru, en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ruslan Abdullayev necha yoshda?",
+    "a": "U 2002-yil 19-iyulda tugʻilgan, 2026-yil dekabrida 24 yoshda."
+   },
+   {
+    "q": "Ruslan Abdullayev qayerdan?",
+    "a": "Toshkent viloyati Qibray tumanidan. Millati — qozoq."
+   },
+   {
+    "q": "Ruslan Abdullayevning qanday unvonlari bor?",
+    "a": "Havaskorlar orasida 2023 jahon chempioni (Toshkent) va 2022 Osiyo chempioni (Amman), 2021 Oʻzbekiston chempioni."
+   },
+   {
+    "q": "Abdullayev professional ringda chiqadimi?",
+    "a": "Ha, 2025-yildan Golden Boy kompaniyasi bilan. Ingliz Vikipediyasiga koʻra, 2026-yil dekabr holatiga 6 gʻalaba, magʻlubiyatsiz."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "ruslan-chagaev": {
+  "name": "Ruslan Chagayev",
+  "sport": "Boks",
+  "line": "Andijonlik «Oq Tayson»: magʻlubiyat bilmagan Valuyevdan kamarni tortib olgan.",
+  "why": "Ogʻir vazndagi ikki karra WBA jahon chempioni — ogʻir vaznda jahon chempioni boʻlgan birinchi osiyolik bokschi.",
+  "seo_title": "Ruslan Chagayev (Chagaev): ogʻir vaznda WBA jahon chempioni",
+  "seo_desc": "Ruslan Chagayev — ogʻir vaznda ikki karra WBA jahon chempioni, Valuyev ustidan gʻolib, Andijondan, boʻyi 185 sm. Yoshi, unvonlari, oilasi.",
+  "bio": [
+   "Ruslan Chagayev (Ruslan Chagaev) — andijonlik ogʻir vazn toifasidagi bokschi, millati tatar, chapaqay. «Oq Tayson» laqabini u 2001-yilda Belfastdagi havaskorlar jahon chempionatidan keyin olgan: u yerda barcha raqiblarini muddatidan oldin yengib, 91 kg dan ogʻir vaznda oltin olgan.",
+   "Havaskorlikda Chagayev 1998-yilgi Osiyo oʻyinlarini va Osiyo chempionatini yutgan, buyuk kubalik Feliks Savonni ikki marta yenggan. 1997-yilgi jahon chempionati oltini keyinroq undan olib qoʻyilgan: turnirdan oldin u AQShda ikkita professional jang oʻtkazgan edi. 2003-yildan Gamburgning Universum klubi safida chiqqan va oʻshandan beri Germaniyada yashaydi.",
+   "2007-yil 14-aprelda Shtutgartda Chagayev magʻlubiyat bilmagan Nikolay Valuyevni ochkolar bilan yengib, WBA jahon chempioni boʻlgan — toʻrtta asosiy tashkilotdan birida ogʻir vaznda titul olgan birinchi osiyolik. 2009-yilda Vladimir Klichkoga yutqazgan, 2014-yilda WBA (Regular) kamarini qaytarib olgan, 2016-yil iyulida koʻz jarohatlari sababli faoliyatini yakunlagan. Ingliz Vikipediyasiga koʻra, yakuni — 34 gʻalaba (21 nokaut), 3 magʻlubiyat va 1 durang."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Chagayev Ruslan Shamilovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1978-yil 19-oktabr (48 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Andijon, Oʻzbekiston"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "185 sm"
+   },
+   {
+    "k": "Laqabi",
+    "v": "«Oq Tayson» (White Tyson)"
+   },
+   {
+    "k": "WBA jahon chempioni",
+    "v": "2007–2009, soʻng WBA (Regular) 2014–2016"
+   },
+   {
+    "k": "Havaskorlik unvonlari",
+    "v": "2001 jahon chempioni, 1998 Osiyo oʻyinlari chempioni"
+   },
+   {
+    "k": "Professional rekordi",
+    "v": "34 gʻalaba (21 nokaut), 3 magʻlubiyat, 1 durang"
+   },
+   {
+    "k": "Yashash joyi",
+    "v": "Gamburg, Germaniya (rus Vikipediyasi boʻyicha)"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (ru, en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ruslan Chagayev necha yoshda?",
+    "a": "U 1978-yil 19-oktabrda tugʻilgan, 2026-yil dekabrida 48 yoshda."
+   },
+   {
+    "q": "Ruslan Chagayev qayerdan?",
+    "a": "Andijondan. Millati — tatar; 2003-yildan Gamburgda yashaydi."
+   },
+   {
+    "q": "Ruslan Chagayevning qanday unvonlari bor?",
+    "a": "Ogʻir vaznda WBA jahon chempioni (2007–2009) va WBA (Regular) chempioni (2014–2016). Havaskorlikda — 2001 jahon chempioni va 1998 Osiyo oʻyinlari chempioni."
+   },
+   {
+    "q": "Chagayev kimlarni yenggan?",
+    "a": "Eng mashhur gʻalabasi — 2007-yilda magʻlubiyat bilmagan Nikolay Valuyev ustidan. Havaskorlikda kubalik Feliks Savonni ikki marta yenggan."
+   },
+   {
+    "q": "Ruslan Chagayev uylanganmi?",
+    "a": "Rus Vikipediyasiga koʻra, ha: rafiqasining ismi Viktoriya, u ham Andijondan. Uch oʻgʻli bor."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "misha-ge": {
+  "name": "Misha Ge",
+  "sport": "Figurali uchish",
+  "line": "Ikki Olimpiadada Oʻzbekiston nomidan chiqqan, endi chempionlarga dastur tayyorlaydigan figurachi.",
+  "why": "Oʻzbekistonning eng mashhur figurachisi: Gran-pri bosqichi bronzasi, ikki Olimpiada, endi yulduzlar xoreografi.",
+  "seo_title": "Misha Ge: Oʻzbekiston figurachisi va xoreograf",
+  "seo_desc": "Misha Ge — Oʻzbekiston terma jamoasi figurachisi, 2017 Gran-pri bronzasi, ikki Olimpiada, 4 karra mamlakat chempioni, boʻyi 175 sm. Yoshi, faoliyati.",
+  "bio": [
+   "Misha Ge (toʻliq ismi Mixail Szyunovich Ge) — 2010–2018-yillarda Oʻzbekiston nomidan chiqqan figurachi. U Moskvada figurali uchish murabbiylari Larisa va Szyun Ge oilasida tugʻilgan, rus, xitoy va koreys qoni bor. Oʻn yoshidan Pekinda yashagan, keyin AQShda mashq qilgan.",
+   "Ge Oʻzbekiston chempionatini toʻrt marta yutgan, jahon chempionatlarida ikki marta oʻntalikka kirgan (2015-yilda 6-oʻrin, 2018-yilda 9-oʻrin) va ikki Olimpiadada — Sochi-2014 va Pxenchxan-2018 da qatnashgan, ikkalasida ham 17-oʻrin. Eng katta yutugʻi — 2017-yilgi Internationaux de France Gran-pri bosqichi bronzasi, undan yuqorida faqat Xavyer Fernandes va Shoma Uno boʻlgan.",
+   "2018-yilgi jahon chempionatidan soʻng Ge faoliyatini yakunlab, xoreografga aylangan. U Yevgeniya Medvedeva, Yelizaveta Tuktamisheva, Mai Mixara, Greysi Gold va boshqa koʻplab sportchilarga dastur qoʻygan. 2025-yil fevralida janubiy koreyalik figurachi Pak So Yonga uylangan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Ge Mixail Szyunovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1991-yil 17-may (35 yosh)"
+   },
+   {
+    "k": "Tugʻilgan joyi",
+    "v": "Moskva"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "175 sm"
+   },
+   {
+    "k": "Kim nomidan chiqqan",
+    "v": "Oʻzbekiston (2010–2018), undan oldin Xitoy"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "2014 va 2018 — ikkalasida 17-oʻrin"
+   },
+   {
+    "k": "Jahon chempionatlari",
+    "v": "6-oʻrin (2015), 9-oʻrin (2018)"
+   },
+   {
+    "k": "Gran-pri",
+    "v": "Internationaux de France 2017 bronzasi"
+   },
+   {
+    "k": "Oʻzbekiston chempionati",
+    "v": "oltin 2011, 2015, 2016, 2017"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (ru, en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Misha Ge necha yoshda?",
+    "a": "U 1991-yil 17-mayda tugʻilgan, 2026-yil dekabrida 35 yoshda."
+   },
+   {
+    "q": "Misha Ge nega Oʻzbekiston nomidan chiqqan?",
+    "a": "U Moskvada tugʻilgan, Xitoyda oʻsgan va AQShda mashq qilgan, 2010-yildan esa xalqaro musobaqalarda Oʻzbekistonni vakil qilgan."
+   },
+   {
+    "q": "Misha Ge hozir nima bilan shugʻullanadi?",
+    "a": "2018-yilda faoliyatini yakunlagach, murabbiy va xoreograf boʻlib ishlaydi: Rossiya, Yaponiya, Koreya, AQSh va boshqa mamlakatlar figurachilariga dastur qoʻyadi."
+   },
+   {
+    "q": "Misha Ge uylanganmi?",
+    "a": "Ha. 2025-yil fevralida sobiq janubiy koreyalik figurachi Pak So Yonga uylangan."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/lyudi/",
+    "t": "Oʻzbekiston sport odamlari"
+   }
+  ]
+ },
+ "djamolidine-abdoujaparov": {
+  "name": "Jamoliddin Abdujaparov",
+  "sport": "Velosport",
+  "line": "«Toshkent ekspressi» — uchala Gran-turda ochkolar tasnifini yutgan sprinter.",
+  "why": "«Tur de Frans» ochkolar tasnifining uch karra gʻolibi — 1991, 1993 va 1994-yillardagi yashil mayka.",
+  "seo_title": "Jamoliddin Abdujaparov: velopoygachi, Tur yashil maykasi",
+  "seo_desc": "Jamoliddin Abdujaparov — toshkentlik sprinter, «Tur de Frans»da uch marta yashil mayka, Turda 9 bosqich, uchala Gran-turda ochkolar tasnifi. Yoshi, boʻyi.",
+  "bio": [
+   "Jamoliddin Abdujaparov (Djamolidine Abdoujaparov) — toshkentlik shosse velopoygachisi, 1990-yillar boshidagi eng yaxshi sprinterlardan biri. Laqablari — «Toshkent ekspressi» va «Toshkent terminatori»: u keskin va kutilmagan tarzda marraga kelardi, shu sababli bir necha bor ommaviy yiqilishlar boʻlgan. Oʻzbekistonga deportatsiya qilingan qrim-tatar oilasida tugʻilgan.",
+   "Abdujaparov sovet sport tizimida yetishgan: 1987-yilda guruhli poygada SSSR chempioni boʻlgan, 1988-yilgi Seul Olimpiadasida beshinchi oʻrinni olgan. 1990-yilda professionallarga oʻtgan. U «Tur de Frans»ning yashil maykasini uch marta (1991, 1993, 1994), «Vuelta» (1992) va «Jiro» (1994) ochkolar tasnifini yutgan va uchala Gran-turning ochkolar tasnifida gʻolib boʻlgan oltita poygachi qatoriga kirgan. Jami Turda 9, «Vuelta»da 7 va «Jiro»da 1 bosqichda gʻalaba qozongan.",
+   "Eng mashhur voqea — 1991-yilda Yelisey maydonlarida yiqilishi: marraga 100 metr qolganda u toʻsiqqa urilgan, ammo baribir marrani kesib oʻtib, yashil maykani saqlab qolgan. 1997-yilda Abdujaparov bir nechta doping-testdan, jumladan klenbuterol boʻyicha oʻta olmagan va faoliyatini yakunlagan. 1996-yilda u Olimpiadada endi Oʻzbekiston nomidan chiqqan."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Abdujaparov Jamoliddin Mirgarifanovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1964-yil 28-fevral (62 yosh)"
+   },
+   {
+    "k": "Qayerdan",
+    "v": "Toshkent"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "174 sm"
+   },
+   {
+    "k": "Ixtisosligi",
+    "v": "sprinter, shosse"
+   },
+   {
+    "k": "Tur de Frans",
+    "v": "yashil mayka 1991, 1993, 1994; 9 bosqichda gʻalaba"
+   },
+   {
+    "k": "Vuelta va Jiro",
+    "v": "«Vuelta» 1992 va «Jiro» 1994 ochkolar tasnifi"
+   },
+   {
+    "k": "Olimpiya oʻyinlari",
+    "v": "1988 (SSSR) — 5-oʻrin, 1996 (Oʻzbekiston)"
+   },
+   {
+    "k": "Professional yillari",
+    "v": "1990–1997"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya (ru, en)"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Jamoliddin Abdujaparov necha yoshda?",
+    "a": "U 1964-yil 28-fevralda tugʻilgan, 2026-yil dekabrida 62 yoshda."
+   },
+   {
+    "q": "Abdujaparov yashil maykani necha marta yutgan?",
+    "a": "Uch marta: 1991, 1993 va 1994-yillardagi «Tur de Frans»da."
+   },
+   {
+    "q": "Nega Abdujaparovni «Toshkent ekspressi» deyishadi?",
+    "a": "Kuchli va tavakkalli sprinti uchun shunday laqab olgan. Yana bir laqabi — «Toshkent terminatori»."
+   },
+   {
+    "q": "Abdujaparov nega faoliyatini yakunlagan?",
+    "a": "1997-yilda u bir nechta doping-testdan, jumladan klenbuterol boʻyicha oʻta olmagan va shundan soʻng sportni tark etgan."
    }
   ],
   "links": [
