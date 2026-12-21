@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
+import CalcLinks from '../../../components/CalcLinks.astro';
 import MuscleMap from '../../../components/MuscleMap.astro';
 import Icon from '../../../components/Icon.astro';
 import WorkoutBar from '../../../components/WorkoutBar.astro';
@@ -86,6 +87,7 @@ const ld = [
       <p><a href={href(lang, 'uprazhneniya', e.group)}>{lang === 'ru' ? `Все ${g?.ru.h1.toLowerCase()}` : `${L.all} ${g?.uz.name.toLowerCase()}`} →</a></p>
     </section>}
   </article>
+  <CalcLinks lang={lang} pick={['imt', 'protsent-zhira', 'belok', 'pulsovye-zony', 'zhim', 'deficit-kalorii']} />
   <WorkoutBar lang={lang} />
 </Base>
 <style>

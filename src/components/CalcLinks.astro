@@ -1,0 +1,29 @@
+---
+// 21.12 SEO: ссылки на калькуляторы с тысяч страниц. До этого на калькулятор ИМТ (главный источник кликов из Google)
+// вели всего 24 страницы из 3 300. Текст ссылок — как люди ищут.
+import type { Lang } from '../i18n';
+interface Props { lang: Lang; pick?: string[] }
+const { lang, pick = ['imt', 'idealnyy-ves', 'deficit-kalorii', 'belok', 'pulsovye-zony', 'voda'] } = Astro.props;
+const T: Record<string, Record<Lang, string>> = {
+  imt: { ru: 'Калькулятор ИМТ', uz: 'TVI kalkulyatori' },
+  'idealnyy-ves': { ru: 'Идеальный вес по росту', uz: 'Boʻyga koʻra ideal vazn' },
+  'deficit-kalorii': { ru: 'Дефицит калорий для похудения', uz: 'Ozish uchun kaloriya kamomadi' },
+  belok: { ru: 'Сколько белка нужно в день', uz: 'Kuniga qancha oqsil kerak' },
+  'pulsovye-zony': { ru: 'Пульс для сжигания жира', uz: 'Yogʻ yoqish uchun puls' },
+  voda: { ru: 'Сколько воды пить в день', uz: 'Kuniga qancha suv ichish kerak' },
+  bzhu: { ru: 'Калькулятор БЖУ', uz: 'OYU kalkulyatori' },
+  zhim: { ru: 'Максимум в жиме (1ПМ)', uz: 'Jim maksimumi (1PM)' },
+  'protsent-zhira': { ru: 'Процент жира в теле', uz: 'Tanadagi yogʻ foizi' },
+};
+const head = lang === 'ru' ? 'Посчитать для себя' : 'Oʻzingiz uchun hisoblang';
+---
+<section class="calc-links" aria-label={head}>
+  <h2>{head}</h2>
+  <ul>{pick.filter((s) => T[s]).map((s) => <li><a href={`/${lang}/kalkulyator/${s}/`}>{T[s][lang]}</a></li>)}</ul>
+</section>
+<style>
+  .calc-links { margin-bottom: 2rem; }
+  .calc-links ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .calc-links a { display: inline-block; padding: .45rem .8rem; border: 1px solid currentColor; border-radius: 999px; font-size: .92rem; text-decoration: none; opacity: .85; }
+  .calc-links a:hover { opacity: 1; }
+</style>

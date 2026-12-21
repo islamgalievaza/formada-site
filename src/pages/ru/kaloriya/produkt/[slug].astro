@@ -3,6 +3,7 @@
 import Base from '../../../../layouts/Base.astro';
 import Crumbs from '../../../../components/Crumbs.astro';
 import Light from '../../../../components/Light.astro';
+import CalcLinks from '../../../../components/CalcLinks.astro';
 import AdSlot from '../../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../../crumbs';
 import { light, lightName } from '../../../../data';
@@ -30,8 +31,10 @@ const zone = lightName.ru[light(x.kcal)];
 const macroK = x.p * 4 + x.f * 9 + x.c * 4 || 1;
 const share = { p: Math.round((x.p * 4 * 100) / macroK), f: Math.round((x.f * 9 * 100) / macroK), c: Math.round((x.c * 4 * 100) / macroK) };
 const ck = x.cooked;
-const title = x.name_en ? `${x.name_ru} (${x.name_en}): ${Math.round(x.kcal)} ккал на 100 г${ck ? `, готовая ${Math.round(ck.kcal)}` : ''}, БЖУ | Formada` : `${x.name_ru}: калорийность и БЖУ на 100 г${p1 ? ` и в ${p1.ru.replace(/^1 /, '1 ')}` : ''} | Formada`;
-const description = ck ? `${x.name_en ? cap(x.name_en) + ' calories. ' : ''}В 100 г сырой — ${Math.round(x.kcal)} ккал, готовой — ${Math.round(ck.kcal)} ккал и ${n(r1(ck.p))} г белка.${p1 ? ` ${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200) : `В 100 г — ${Math.round(x.kcal)} ккал, белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г.${p1 ? ` ${p1.ru[0].toUpperCase() + p1.ru.slice(1)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200);
+// 21.12 SEO: цифра в заголовке и ответ первым в описании (у страниц продуктов был 0 кликов при 1 300 показах за 28 дней)
+const pShort = p1 ? (p1.ru.startsWith('1 шт') ? '1 шт.' : p1.ru.split(',')[0]) : '';
+const title = x.name_en ? `${x.name_ru} (${x.name_en}): ${Math.round(x.kcal)} ккал на 100 г${ck ? `, готовая ${Math.round(ck.kcal)}` : ''}, БЖУ | Formada` : `${x.name_ru}: ${Math.round(x.kcal)} ккал на 100 г${p1 ? `, ${pShort} — ${kcalPortion(x, p1.g)} ккал` : ''}, БЖУ | Formada`;
+const description = ck ? `${x.name_en ? cap(x.name_en) + ' calories. ' : ''}В 100 г сырой — ${Math.round(x.kcal)} ккал, готовой — ${Math.round(ck.kcal)} ккал и ${n(r1(ck.p))} г белка.${p1 ? ` ${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200) : `${p1 ? `${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал, в 100 г — ${Math.round(x.kcal)} ккал.` : `В 100 г — ${Math.round(x.kcal)} ккал.`} Белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г. Таблица по граммам и штукам, данные USDA.`.slice(0, 200);
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории', url: '/ru/kaloriya/' }, { name: 'Продукты', url: '/ru/kaloriya/produkty/' }, { name: x.name_ru }];
 const faq = [
   { q: `Сколько калорий в 100 г — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(x.kcal)} ккал. Белки — ${n(x.p)} г, жиры — ${n(x.f)} г, углеводы — ${n(x.c)} г.` },
@@ -115,6 +118,8 @@ const ld = [
       <p>Вес уходит от дефицита калорий за день, а не от одного продукта. Свою дневную норму посчитайте в <a href="/ru/kalkulyator/deficit-kalorii/">калькуляторе дефицита калорий</a>, белки и жиры — в <a href="/ru/kalkulyator/bzhu/">калькуляторе БЖУ</a>.</p>
     </section>
   )}
+
+  <CalcLinks lang="ru" />
 
   {lighter.length > 0 && (
     <section>

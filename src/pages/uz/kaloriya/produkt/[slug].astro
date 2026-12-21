@@ -3,6 +3,7 @@
 import Base from '../../../../layouts/Base.astro';
 import Crumbs from '../../../../components/Crumbs.astro';
 import Light from '../../../../components/Light.astro';
+import CalcLinks from '../../../../components/CalcLinks.astro';
 import AdSlot from '../../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../../crumbs';
 import { light, lightName } from '../../../../data';
@@ -103,6 +104,8 @@ const ld = [
       <p>Vazn bitta mahsulotdan emas, kunlik kaloriya tanqisligidan kamayadi. Kunlik meʼyoringizni <a href="/uz/kalkulyator/deficit-kalorii/">kaloriya tanqisligi kalkulyatorida</a>, oqsil va yogʻni <a href="/uz/kalkulyator/bzhu/">OYU kalkulyatorida</a> hisoblang.</p>
     </section>
   )}
+
+  <CalcLinks lang="uz" />
 
   {lighter.length > 0 && (
     <section>

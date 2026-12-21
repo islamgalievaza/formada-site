@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
+import CalcLinks from '../../../components/CalcLinks.astro';
 import BotCta from '../../../components/BotCta.astro';
 import ChannelCta from '../../../components/ChannelCta.astro';
 import AdSlot from '../../../components/AdSlot.astro';
@@ -86,6 +87,7 @@ const tgShare = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${en
     </div>
   </article>
 
+  {['guide', 'menu', 'engineer', 'compare'].includes(d.rubric) && <CalcLinks lang={lang} />}
   <ChannelCta lang={lang} />
   <BotCta lang={lang} tag={d.botTag ?? `art_${d.slug}`} text={d.cta ?? s.cta.article} />
   {lang === 'ru' && <AdSlot slot="article" />}
