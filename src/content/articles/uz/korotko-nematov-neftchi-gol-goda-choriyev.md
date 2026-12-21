@@ -21,7 +21,7 @@ sources:
 draft: true
 ---
 
-Futbol boʻyicha oxirgi sutkadagi yangiliklar. Hammasi klublar va liganing Instagramdagi xabarlariga asoslangan.
+Soʻnggi sutkadagi futbol yangiliklari. Hammasi klublar va liganing Instagramdagi postlaridan olingan.
 
 **Neʼmatov, «Neftchi»da.** Fargʻona klubi Oʻzbekiston terma jamoasi darvozaboni Abduvohid Neʼmatov rasman «Neftchi» futbolchisiga aylanganini eʼlon qildi. Klub maʼlumotiga koʻra, 25 yoshli darvozabon «Nasaf» safida 209 uchrashuvda maydonga tushgan va 89 tasida darvozasini daxlsiz saqlagan. Bitim shartlari va shartnoma muddati postda keltirilmagan.
 
@@ -31,7 +31,7 @@ Futbol boʻyicha oxirgi sutkadagi yangiliklar. Hammasi klublar va liganing Insta
 
 ## Nega bu muhim
 
-«Neftchi» uchun terma jamoa darvozaboni, mavsumga daʼvo. «Nasaf» esa tajribali darvozabonni yoʻqotdi; klub darvozaga kimni qoʻyishi keyingi mavsumga taʼsir qiladi. Biz uchta mavzu ichida buni eng muhim deb hisoblaymiz, ammo bitim summasi nomaʼlum, shuning uchun baholarimiz cheklangan.
+«Neftchi» uchun terma jamoa darvozaboni — shunchaki transfer emas, mavsumga daʼvo. «Nasaf» esa tajribali darvozabonidan ayrildi; darvozaga kim turishi klubning keyingi mavsumiga taʼsir qiladi. Biz uchala xabar ichida shuni eng muhim deb bilamiz, lekin bitim summasi nomaʼlum, shuning uchun baho ham aniq emas.
 
 
 Yana oʻqing: [Ahadov — Dushanbe «Masters» sovrindori](/uz/zhurnal/ahadov-prizer-dzyudo-masters-dushanbe-2026/) va [2027-yil dekabrida Toshkent «Masters»i](/uz/zhurnal/tashkent-world-judo-masters-2027-dekabr/).

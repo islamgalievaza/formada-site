@@ -23,11 +23,11 @@ Gʻaybullayev 1996-yil 22-yanvarda Qashqadaryoda tugʻilgan, «Nasaf» tarbiyala
 
 «Nasaf» bilan himoyachi bir marta Oʻzbekiston chempioni, ikki marta Superkubok va uch marta Oʻzbekiston Kubogi gʻolibi boʻlgan. «Andijon» bilan 1,5 yillik kelishuvga erishilgan; u yangi mavsumda klub safida oʻynaydi. Bitim summasini klub aytmagan.
 
-Bu «Andijon»ning soʻnggi kunlardagi uchinchi yirik kuchaytirishi: avvalroq klub Javohir Roʻziyev va Temur Mamasidiqovni eʼlon qilgan edi.
+Soʻnggi kunlarda «Andijon» uchinchi yirik futbolchisini olmoqda: avvalroq klub Javohir Roʻziyev va Temur Mamasidiqovni eʼlon qilgan edi.
 
 ## Biz qanday fikrdamiz
 
-«Andijon» 2027-yilgi mavsum uchun yadro yigʻmoqda. Yarim himoya, hujum, endi esa himoya markazi. «Nasaf»da 300 ga yaqin uchrashuv oʻynagan futbolchi jamoaga tajriba va barqarorlik beradi. Biz klub jiddiy kayfiyatda deb hisoblaymiz, ammo baholash hali erta. Avval Gʻaybullayev Kaxaber Chxetiani sxemasiga qanday moslashishini koʻrish kerak.
+«Andijon» 2027-yilgi mavsum uchun yadro yigʻmoqda. Yarim himoya, hujum, endi esa himoya markazi ham mustahkamlandi. «Nasaf»da 300 ga yaqin uchrashuv oʻynagan futbolchi jamoaga tajriba va barqarorlik beradi. Klub jiddiy niyatda, deb oʻylaymiz, lekin xulosa chiqarish hali erta. Avval Gʻaybullayev Kaxaber Chxetiani sxemasiga qanday moslashishini koʻrish kerak.
 
 <i>* Golli pas — sherik gol urishiga olib kelgan pas.</i>
 

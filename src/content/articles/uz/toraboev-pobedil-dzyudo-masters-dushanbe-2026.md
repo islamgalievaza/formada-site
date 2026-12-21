@@ -27,4 +27,4 @@ Oltin medal evaziga Toʻraboyev jahon reytingi uchun 1800, Olimpiada reytingi uc
 
 ## Keyingi qadam
 
-Shunday raqib ustidan gʻalaba va Olimpiada reytingidagi 900 ochko yangi mavsum uchun kuchli zaxira: Olimpiada reytingi Oʻyinlarga kim borishini hal qiladi. [Ahadovning sovrinli oʻrni](/uz/zhurnal/ahadov-prizer-dzyudo-masters-dushanbe-2026/) bilan birga Dushanbe terma jamoa uchun muvaffaqiyatli keldi. Keyingi «Masters» bizda: [Toshkent uni 2027-yil dekabrida oʻtkazadi](/uz/zhurnal/tashkent-world-judo-masters-2027-dekabr/). Final haqidagi raqamlarni IJF protokolidan kutish kerak, deb hisoblaymiz.
+Bunday raqib ustidan gʻalaba va Olimpiada reytingidagi 900 ochko yangi mavsumga kuchli start beradi: Olimpiada reytingi Oʻyinlarga kim borishini hal qiladi. [Ahadovning sovrinli oʻrni](/uz/zhurnal/ahadov-prizer-dzyudo-masters-dushanbe-2026/) bilan birga Dushanbe terma jamoa uchun omadli boʻldi. Keyingi «Masters» bizda: [Toshkent uni 2027-yil dekabrida oʻtkazadi](/uz/zhurnal/tashkent-world-judo-masters-2027-dekabr/). Final raqamlarini IJF protokolidan kutgan maʼqul, deb oʻylaymiz.
