@@ -4,6 +4,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
 import { t, href, langPaths, botLink, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
+import { questionsOf } from '../../../questions';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
@@ -86,6 +87,11 @@ const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g
     <p>{c.howText}</p>
     <p class="note">{c.warn}</p>
     <p><a href={href(lang, 'kaloriya')}>{s.nav.kcal}</a></p>
+  </section>
+
+  <section>
+    <h2>{lang === 'ru' ? 'Ответы по теме' : 'Mavzu boʻyicha javoblar'}</h2>
+    <ul>{questionsOf('kalorii').map((q) => <li><a href={href(lang, 'kalkulyator', 'kalorii', q.slug)}>{q[lang].h1}</a></li>)}</ul>
   </section>
 
   <script define:vars={{ ui }}>

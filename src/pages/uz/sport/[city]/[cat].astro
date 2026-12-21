@@ -31,10 +31,11 @@ const priceLo = priceRows.length ? Math.min(...priceRows.map((r) => r.lo)) : 0;
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport', url: '/uz/sport/' }, { name: C.uz, url: `/uz/sport/${city}/` }, { name: KU.many }];
 const ld = [crumbsLd(Astro.site!, items, `/uz/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/uz/mesto/${p.slug}/`, name: p.nm })) }];
 ---
-<Base lang="uz" title={priceRows.length ? `Toshkentda fitnes-klublar: 2026-yil narxlari — ${priceRows.length} ta zalning oylik abonementi | Formada` : `${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={`${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
+<Base lang="uz" title={priceRows.length ? `Toshkentda sport zallar va fitnes-klublar: 2026-yil narxlari — ${priceRows.length} ta trenajyor zali | Formada` : `${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={`${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
-    <h1>{priceRows.length ? 'Toshkentda fitnes-klublar: 2026-yil narxlari' : `${C.uz}da ${KU.many.toLowerCase()}`}</h1>
+    <h1>{priceRows.length ? 'Toshkentda sport zallar va fitnes-klublar: 2026-yil narxlari' : `${C.uz}da ${KU.many.toLowerCase()}`}</h1>
+    {priceRows.length > 0 && <p><a href="/uz/zallar/tseny/">Oʻzbekistonda fitnes narx indeksi: shahar va tumanlar boʻyicha →</a></p>}
     {priceRows.length > 0 && <p class="lead"><b>Toshkentda xaritada {list.length} ta zal.</b> Narxi ochiq manbada koʻrsatilgan {priceRows.length} ta klubda oylik abonement {fmt('uz', priceLo)} soʻmdan boshlanadi (eng arzoni — {priceRows[0].name}), eng qimmat tarif {fmt('uz', Math.max(...priceRows.map((r) => r.hi)))} soʻmgacha.</p>}
     <p class="lead">OpenStreetMap maʼlumotlari boʻyicha {list.length} ta joy. Manzil, ish vaqti va qanday borishni koʻrish uchun bosing.</p>
   </section>

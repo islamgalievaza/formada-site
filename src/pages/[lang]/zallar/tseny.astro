@@ -1,0 +1,107 @@
+---
+// 21.12.2026 SEO: «Индекс цен фитнеса» — страница с цифрами, на которую удобно ссылаться СМИ и блогерам.
+// Всё считается из карточек залов при каждой сборке, поэтому цифры сами обновляются.
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { t, href, som, langPaths, type Lang } from '../../../i18n';
+import { crumbsLd } from '../../../crumbs';
+import { gyms, cityOf, CITIES, allAreas, type Gym } from '../../../data';
+export const getStaticPaths = langPaths;
+
+const lang = Astro.params.lang as Lang;
+const ru = lang === 'ru';
+const s = t[lang];
+const real = gyms.filter((g) => !g.demo);
+const price = (g: Gym, kinds: string[]) => g.prices.find((p) => kinds.includes(p.kind) && p.amount > 0)?.amount ?? null;
+const month = (g: Gym) => price(g, ['month']);
+const med = (a: number[]) => { const v = [...a].sort((x, y) => x - y); const m = v.length >> 1; return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+const r1k = (n: number) => Math.round(n / 1000) * 1000;
+const S = (n: number) => som(lang, r1k(n));
+const withM = real.filter((g) => month(g) != null);
+const all = withM.map((g) => month(g)!);
+const tash = withM.filter((g) => cityOf(g) === 'tashkent');
+const checked = real.map((g) => g.source?.checked).filter(Boolean).sort().at(-1) ?? '';
+const [yy, mm] = checked.split('-');
+const MON_RU = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'];
+const MON_UZ = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+const when = ru ? `${MON_RU[+mm - 1]} ${yy}` : `${yy}-yil ${MON_UZ[+mm - 1]}`;
+const row = (name: string, list: Gym[]) => { const v = list.map((g) => month(g)!); return [name, String(v.length), S(med(v)), S(Math.min(...v)), S(Math.max(...v))]; };
+const cityName = (k: string) => (k === 'tashkent' ? (ru ? 'Ташкент' : 'Toshkent') : CITIES[k]?.[ru ? 'ru' : 'uz'] ?? k);
+const byCity = Object.entries(Object.groupBy(withM, (g) => cityOf(g))).filter(([, l]) => l!.length >= 3).sort((a, b) => b[1]!.length - a[1]!.length).map(([k, l]) => row(cityName(k), l!));
+const area = (slug: string) => allAreas.find((d) => d.slug === slug)?.[lang] ?? slug;
+const byDistrict = Object.entries(Object.groupBy(tash, (g) => g.district)).filter(([, l]) => l!.length >= 3).map(([k, l]) => row(area(k), l!)).sort((a, b) => r1kNum(b[2]) - r1kNum(a[2]));
+function r1kNum(x: string | number) { return +String(x).replace(/\D/g, ''); }
+const TYPES: Record<string, [string, string]> = { gym: ['Тренажёрный зал', 'Trenajyor zali'], group: ['Групповые занятия', 'Guruh mashgʻulotlari'], yoga: ['Йога', 'Yoga'], dance: ['Танцы', 'Raqs'], stretching: ['Растяжка', 'Stretching'], pilates: ['Пилатес', 'Pilates'], martial: ['Единоборства', 'Yakkakurash'], boxing: ['Бокс', 'Boks'], crossfit: ['Кроссфит', 'Krossfit'] };
+const byType = Object.entries(TYPES).map(([k, n]) => [n[ru ? 0 : 1], withM.filter((g) => g.types.includes(k))] as const).filter(([, l]) => l.length >= 5).map(([n, l]) => row(n, l)).sort((a, b) => r1kNum(a[2]) - r1kNum(b[2]));
+const kinds = [['single', 'Разовое посещение', 'Bir martalik tashrif'], ['month', 'Месяц', 'Bir oy'], ['3m', '3 месяца', '3 oy'], ['6m', '6 месяцев', '6 oy'], ['year', 'Год', 'Bir yil']] as const;
+const byKind = kinds.map(([k, r, u]) => { const v = real.map((g) => price(g, [k])).filter((x): x is number => x != null); return v.length >= 10 ? [ru ? r : u, String(v.length), S(med(v)), S(Math.min(...v)), S(Math.max(...v))] : null; }).filter(Boolean) as string[][];
+const cheap = [...withM].sort((a, b) => month(a)! - month(b)!).slice(0, 10);
+const M = med(all), MT = med(tash.map((g) => month(g)!));
+const head = ru ? ['', 'Залов', 'Медиана', 'От', 'До'] : ['', 'Zallar', 'Mediana', 'Dan', 'Gacha'];
+const here = href(lang, 'zallar', 'tseny');
+const title = ru ? `Цены на фитнес в Узбекистане ${yy}: сколько стоит абонемент в зал | Formada` : `Oʻzbekistonda fitnes narxlari ${yy}: zal abonementi qancha turadi | Formada`;
+const h1 = ru ? `Сколько стоит фитнес в Узбекистане: индекс цен Formada` : `Oʻzbekistonda fitnes qancha turadi: Formada narx indeksi`;
+const lead = ru
+  ? `Средний (медианный) абонемент в зал на месяц в Узбекистане — ${S(M)}, в Ташкенте — ${S(MT)}. Мы собрали цены ${withM.length} залов и студий из ${new Set(withM.map((g) => cityOf(g))).size} городов и регионов; данные — ${when}.`
+  : `Oʻzbekistonda zalga bir oylik abonementning oʻrtacha (mediana) narxi — ${S(M)}, Toshkentda — ${S(MT)}. ${withM.length} ta zal va studiya narxlarini yigʻdik; maʼlumotlar — ${when}.`;
+const desc = ru ? `Медианная цена абонемента в фитнес на месяц: Узбекистан — ${S(M)}, Ташкент — ${S(MT)}. Цены по городам, районам Ташкента и видам занятий, ${withM.length} залов.` : `Fitnes abonementining oʻrtacha narxi: Oʻzbekiston — ${S(M)}, Toshkent — ${S(MT)}. Shaharlar, tumanlar va mashgʻulot turlari boʻyicha.`;
+const items = [{ name: s.crumbs.home, url: href(lang) }, { name: s.nav.gyms, url: href(lang, 'zallar') }, { name: ru ? 'Цены' : 'Narxlar' }];
+const cite = ru ? `Formada.uz, «Индекс цен фитнеса Узбекистана», ${when}: медианный абонемент на месяц — ${S(M)} (Ташкент — ${S(MT)}). https://formada.uz${here}` : `Formada.uz, «Oʻzbekiston fitnes narx indeksi», ${when}: oylik abonement medianasi — ${S(M)} (Toshkent — ${S(MT)}). https://formada.uz${here}`;
+const ld = [
+  crumbsLd(Astro.site!, items, here),
+  { '@context': 'https://schema.org', '@type': 'Dataset', name: ru ? 'Индекс цен фитнеса Узбекистана' : 'Oʻzbekiston fitnes narx indeksi', description: desc, url: `https://formada.uz${here}`, inLanguage: ru ? 'ru' : 'uz-Latn', spatialCoverage: { '@type': 'Place', name: 'Uzbekistan' }, dateModified: checked, creator: { '@type': 'Organization', name: 'Formada', url: 'https://formada.uz/' }, isAccessibleForFree: true, license: 'https://creativecommons.org/licenses/by/4.0/', variableMeasured: ru ? 'Цена абонемента в фитнес-зал, сум' : 'Fitnes abonementi narxi, soʻm' },
+];
+const tables = [
+  { h2: ru ? 'Цена абонемента на месяц по городам' : 'Shaharlar boʻyicha oylik abonement narxi', rows: byCity },
+  { h2: ru ? 'Ташкент: цены по районам' : 'Toshkent: tumanlar boʻyicha narxlar', rows: byDistrict },
+  { h2: ru ? 'Цены по видам занятий' : 'Mashgʻulot turlari boʻyicha narxlar', rows: byType },
+  { h2: ru ? 'Разовое посещение, месяц, год' : 'Bir martalik, oylik, yillik', rows: byKind },
+].filter((x) => x.rows.length);
+---
+<Base lang={lang} title={title} description={desc} route="zallar/tseny" alts={['ru', 'uz']} jsonld={ld}>
+  <Crumbs items={items} />
+  <h1>{h1}</h1>
+  <p class="lead">{lead}</p>
+  <div class="grid kpi">
+    <div class="card"><span class="s">{ru ? 'Узбекистан, месяц' : 'Oʻzbekiston, oy'}</span><strong>{S(M)}</strong></div>
+    <div class="card"><span class="s">{ru ? 'Ташкент, месяц' : 'Toshkent, oy'}</span><strong>{S(MT)}</strong></div>
+    <div class="card"><span class="s">{ru ? 'Залов в выборке' : 'Tanlovdagi zallar'}</span><strong>{withM.length}</strong></div>
+  </div>
+
+  {tables.map((tb) => (
+    <section>
+      <h2>{tb.h2}</h2>
+      <div class="tbl"><table><thead><tr>{head.map((h) => <th>{h}</th>)}</tr></thead><tbody>{tb.rows.map((r) => <tr>{r.map((v) => <td>{v}</td>)}</tr>)}</tbody></table></div>
+    </section>
+  ))}
+
+  <section>
+    <h2>{ru ? '10 самых доступных залов' : 'Eng arzon 10 ta zal'}</h2>
+    <ol>{cheap.map((g) => <li><a href={href(lang, 'zal', g.slug)}>{g.name[lang]}</a> — {S(month(g)!)} {ru ? 'в месяц' : 'oyiga'}, {cityName(cityOf(g))}</li>)}</ol>
+  </section>
+
+  <section>
+    <h2>{ru ? 'Как мы считали' : 'Qanday hisobladik'}</h2>
+    <p>{ru ? 'Берём цену месячного абонемента без скидок и акций с сайтов, Instagram и прайсов самих залов, у каждой цены есть дата проверки. Медиана — цена «посередине»: половина залов дешевле, половина дороже. Она честнее среднего, потому что пара премиальных клубов её не задирает. В таблицы попадают города и районы, где цены есть хотя бы у трёх залов. Страница пересчитывается сама при каждом обновлении базы.' : 'Oylik abonement narxini chegirmasiz, zallarning saytlari, Instagram va prayslaridan olamiz; har bir narxning tekshirilgan sanasi bor. Mediana — «oʻrtadagi» narx: zallarning yarmi arzonroq, yarmi qimmatroq. Jadvallarga kamida uchta zalda narx bor shahar va tumanlar kiradi. Sahifa baza yangilanganda oʻzi qayta hisoblanadi.'}</p>
+    <p>{ru ? 'Нашли ошибку в цене или вы владелец зала? Напишите нам в Telegram — исправим.' : 'Narxda xato topdingizmi yoki zal egasimisiz? Telegramda yozing — tuzatamiz.'} <a href="https://t.me/formada_uzb">t.me/formada_uzb</a></p>
+  </section>
+
+  <section>
+    <h2>{ru ? 'Как ссылаться на данные' : 'Maʼlumotlarga qanday havola berish'}</h2>
+    <p>{ru ? 'Цифры можно свободно использовать в статьях и постах со ссылкой на Formada (лицензия CC BY 4.0):' : 'Raqamlardan maqola va postlarda Formada’ga havola bilan erkin foydalanish mumkin (CC BY 4.0):'}</p>
+    <blockquote class="cite">{cite}</blockquote>
+  </section>
+
+  <p><a class="btn" href={href(lang, 'zallar')}>{ru ? 'Все залы с ценами и адресами' : 'Narx va manzilli barcha zallar'} →</a></p>
+</Base>
+
+<style>
+  .lead{font-size:1.15rem;line-height:1.5}
+  .kpi{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));margin:1.2rem 0 2rem}
+  .kpi .card strong{font-size:1.5rem}
+  .tbl{overflow-x:auto}
+  .tbl table{width:100%;border-collapse:collapse;font-size:.95rem}
+  .tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  .tbl th{font-weight:600}
+  .cite{margin:0;padding:14px 16px;border-left:4px solid var(--accent);background:rgba(0,0,0,.03);border-radius:8px;font-size:.95rem;user-select:all}
+</style>

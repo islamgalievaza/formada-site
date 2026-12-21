@@ -18,6 +18,7 @@ export const MIN_GYMS = 3; // страница района индексируе
 // Те же правила, что на странице района (zallar/[district].astro): проверенные залы + места из OSM этого района
 const DISTRICT_CATS = ['gym', 'pool', 'martial', 'yoga', 'dance', 'tennis', 'football', 'kids', 'other_sport'];
 const placesAll = read('places.json');
+const districtSlugs = new Set(districts.map((d) => d.slug));
 const liveDistricts = new Set(
   districts.filter((d) => gyms.filter((g) => g.district === d.slug).length + placesAll.filter((p) => p.city === 'tashkent' && p.district === d.slug && DISTRICT_CATS.includes(p.category)).length >= MIN_GYMS).map((d) => d.slug)
 );
@@ -144,7 +145,8 @@ export default defineConfig({
         const zg = p.match(/^\/(?:ru|uz)\/zal\/([^/]+)\/$/);
         if (zg && (dupGyms.has(zg[1]) || thinGym.has(zg[1]))) return false;
         const d = p.match(/^\/(ru|uz)\/zallar\/([^/]+)\/$/);
-        if (d) return liveDistricts.has(d[2]);
+        // 21.12: правило «живой район» только для районов; подборки (zhenskie, basseyn, tseny, города) раньше выпадали из карты
+        if (d && districtSlugs.has(d[2])) return liveDistricts.has(d[2]);
         if (/^\/(ru|uz)\/zallar\/$/.test(p)) return liveDistricts.size > 0;
         const pl = p.match(/^\/(?:ru|uz)\/mesto\/([^/]+)\/$/);
         if (pl) return richPlace.has(pl[1]);

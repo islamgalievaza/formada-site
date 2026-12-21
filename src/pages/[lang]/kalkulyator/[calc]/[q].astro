@@ -1,0 +1,81 @@
+---
+// 21.12.2026 SEO: страница-ответ на частый вопрос (данные в src/questions.ts).
+import Base from '../../../../layouts/Base.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import BotCta from '../../../../components/BotCta.astro';
+import CalcLinks from '../../../../components/CalcLinks.astro';
+import { t, href, LANGS, type Lang } from '../../../../i18n';
+import { crumbsLd } from '../../../../crumbs';
+import { CALCS } from '../../../../calcs';
+import { QUESTIONS, questionsOf, type Question } from '../../../../questions';
+
+export const getStaticPaths = () =>
+  LANGS.flatMap((lang) => QUESTIONS.map((q) => ({ params: { lang, calc: q.calc, q: q.slug }, props: { q } })));
+
+const lang = Astro.params.lang as Lang;
+const { q } = Astro.props as { q: Question };
+const ru = lang === 'ru';
+const s = t[lang];
+const x = q[lang];
+const parent = CALCS.find((c) => c.slug === q.calc)?.[lang].name ?? (ru ? 'Калькулятор калорий' : 'Kaloriya kalkulyatori');
+const items = [
+  { name: s.crumbs.home, url: href(lang) },
+  { name: ru ? 'Калькуляторы' : 'Kalkulyatorlar', url: href(lang, 'kalkulyator') },
+  { name: parent, url: href(lang, 'kalkulyator', q.calc) },
+  { name: x.h1 },
+];
+const here = href(lang, 'kalkulyator', q.calc, q.slug);
+const ld = [
+  crumbsLd(Astro.site!, items, here),
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [{ q: x.h1 + '?', a: x.answer }, ...x.faq].map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const more = QUESTIONS.filter((o) => o !== q);
+const pick = q.calc === 'imt' ? ['idealnyy-ves', 'protsent-zhira', 'deficit-kalorii', 'belok', 'voda', 'pulsovye-zony'] : undefined;
+---
+<Base lang={lang} title={x.title} description={x.desc} route={`kalkulyator/${q.calc}/${q.slug}`} alts={['ru', 'uz']} jsonld={ld}>
+  <Crumbs items={items} />
+  <h1>{x.h1}</h1>
+  <p class="answer">{x.answer}</p>
+  <p><a class="btn" href={href(lang, 'kalkulyator', q.calc)}>{x.cta} →</a></p>
+
+  {x.tables.map((tb) => (
+    <section>
+      <h2>{tb.h2}</h2>
+      {tb.intro && <p>{tb.intro}</p>}
+      <div class="tbl"><table><thead><tr>{tb.head.map((h) => <th>{h}</th>)}</tr></thead><tbody>{tb.rows.map((r) => <tr>{r.map((v) => <td>{v}</td>)}</tr>)}</tbody></table></div>
+      {tb.after && <p>{tb.after}</p>}
+    </section>
+  ))}
+
+  <section>
+    {x.text.map((p) => <p>{p}</p>)}
+    <p class="note">{ru ? 'Это ориентир для здоровых взрослых. При болезнях, беременности и в подростковом возрасте норму подбирает врач.' : 'Bu sogʻlom kattalar uchun moʻljal. Kasallik, homiladorlik va oʻsmirlik davrida meʼyorni shifokor belgilaydi.'}</p>
+  </section>
+
+  <section class="faq">
+    <h2>{ru ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>
+    {x.faq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <BotCta lang={lang} tag={`q_${q.slug}`} text={ru ? 'Хотите прийти к норме? Тренер Formada посчитает калории и будет вести вас каждый день' : 'Meʼyorga kelmoqchimisiz? Formada murabbiyi kaloriyani hisoblaydi va har kuni yoʻl koʻrsatadi'} />
+
+  <section>
+    <h2>{ru ? 'Ещё ответы' : 'Boshqa javoblar'}</h2>
+    <ul class="more">{more.map((o) => <li><a href={href(lang, 'kalkulyator', o.calc, o.slug)}>{o[lang].h1}</a></li>)}</ul>
+  </section>
+
+  <CalcLinks lang={lang} pick={pick} />
+</Base>
+
+<style>
+  .answer{font-size:1.15rem;line-height:1.5;padding:16px 18px;border-left:4px solid var(--accent);background:var(--card, rgba(0,0,0,.03));border-radius:8px}
+  .faq details{border-bottom:1px solid var(--line);padding:12px 0}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq p{margin:8px 0 0}
+  .more{padding-left:1.2em}
+  .more li{margin:6px 0}
+  .tbl{overflow-x:auto}
+  .tbl table{width:100%;border-collapse:collapse;font-size:.95rem}
+  .tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  .tbl th{font-weight:600;white-space:normal}
+</style>

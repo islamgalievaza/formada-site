@@ -6,6 +6,7 @@ import Icon from '../../../components/Icon.astro';
 import { t, href, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { CALCS, type Calc } from '../../../calcs';
+import { questionsOf } from '../../../questions';
 
 export const getStaticPaths = () =>
   LANGS.flatMap((lang) => CALCS.map((c) => ({ params: { lang, calc: c.slug }, props: { c } })));
@@ -138,6 +139,13 @@ const ui = {
       {tb.after && <p>{tb.after}</p>}
     </section>
   ))}
+
+  {questionsOf(c.slug).length > 0 && (
+    <section>
+      <h2>{lang === 'ru' ? 'Ответы по теме' : 'Mavzu boʻyicha javoblar'}</h2>
+      <ul>{questionsOf(c.slug).map((q) => <li><a href={href(lang, 'kalkulyator', c.slug, q.slug)}>{q[lang].h1}</a></li>)}</ul>
+    </section>
+  )}
 
   <section class="faq">
     <h2>{lang === 'ru' ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>

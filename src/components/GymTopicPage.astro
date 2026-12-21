@@ -94,6 +94,7 @@ const TN: Record<string, { ru: string; uz: string }> = { basseyn: { ru: 'С ба
     <Crumbs items={items.slice(0, -1)} />
     <h1>{cfg.h1}</h1>
     <p class="lead">{cfg.lead}</p>
+    <p class="tseny-link"><a href={`/${lang}/zallar/tseny/`}>{lang === 'ru' ? 'Сколько стоит фитнес: цены по городам и районам →' : 'Fitnes qancha turadi: shahar va tumanlar boʻyicha narxlar →'}</a></p>
   </section>
   <section><GymCollection lang={lang} gyms={cfg.main} empty={cfg.empty} women={topic === 'zhenskie'} /></section>
   {cfg.extra && cfg.extra.length > 0 && <section><h2>{cfg.extraH}</h2><GymCollection lang={lang} gyms={cfg.extra} women={topic === 'zhenskie'} /></section>}
