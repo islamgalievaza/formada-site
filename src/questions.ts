@@ -28,6 +28,16 @@ const kcalHead = (l: Lang) => (l === 'ru' ? ['Возраст', 'Мало дви�
 const kcalAge = (l: Lang, w: number, h: number, male: boolean) => [20, 30, 40, 50, 60, 70].map((a) => { const b = bmr(w, h, a, male); return [l === 'ru' ? `${a} лет` : `${a} yosh`, r50(b * 1.2), r50(b * 1.375), r50(b * 1.55), r50(b * 1.375 * 0.85)]; });
 const kcalW = (l: Lang, ws: number[], h: number, male: boolean) => ws.map((w) => { const b = bmr(w, h, 30, male); return [`${w} ${kg(l)}`, r50(b * 1.2), r50(b * 1.375), r50(b * 1.55), r50(b * 1.375 * 0.85)]; });
 
+
+// идеальный вес: Девайн, Робинсон, Миллер (как в калькуляторе idealnyy-ves); дюймы сверх 5 футов
+const inch = (h: number) => h / 2.54 - 60;
+const IW = { f: [[45.5, 2.3], [49, 1.7], [53.1, 1.36]], m: [[50, 2.3], [52, 1.9], [56.2, 1.41]] };
+const idealRows = (l: Lang, hs: number[], male: boolean) => hs.map((h) => { const m = (h / 100) ** 2; const v = IW[male ? 'm' : 'f'].map(([a, b]) => a + b * inch(h)); return [`${h} ${sm(l)}`, `${fx(Math.min(...v))}–${fx(Math.max(...v))} ${kg(l)}`, `${fx(18.5 * m)}–${fx(24.9 * m)} ${kg(l)}`, `${fx(22 * m)}–${fx(27 * m)} ${kg(l)}`]; });
+const idealHead = (l: Lang) => (l === 'ru' ? ['Рост', 'Идеальный вес по формулам', 'Здоровый вес (ИМТ 18,5–24,9)', 'После 65 лет (ИМТ 22–27)'] : ['Boʻy', 'Formulalar boʻyicha ideal vazn', 'Sogʻlom vazn (TVI 18,5–24,9)', '65 yoshdan keyin (TVI 22–27)']);
+const FW = [150, 155, 158, 160, 163, 165, 168, 170, 173, 175, 178, 180];
+const MW = [160, 165, 168, 170, 173, 175, 178, 180, 183, 185, 188, 190, 195];
+const defRows = (l: Lang) => [1600, 1800, 2000, 2200, 2400, 2600, 2800, 3000].map((n) => [`${fx(n)} ${l === 'ru' ? 'ккал' : 'kkal'}`, r50(n * 0.85), r50(n * 0.8), `${fx((n * 0.15 * 7) / 7700, 2)}–${fx((n * 0.2 * 7) / 7700, 2)} ${kg(l)}`]);
+
 export const QUESTIONS: Question[] = [
   {
     calc: 'imt', slug: 'zhenshchiny',
@@ -269,6 +279,101 @@ export const QUESTIONS: Question[] = [
         { q: '10 000 qadam necha kilometr?', a: '170 sm boʻyda taxminan 7 km.' },
       ],
       cta: 'Qadamdagi kaloriyani hisoblash',
+    },
+  },
+  {
+    calc: 'idealnyy-ves', slug: 'zhenshchiny',
+    ru: {
+      title: 'Идеальный вес для женщин по росту и возрасту: таблица | Formada',
+      h1: 'Идеальный вес для женщины по росту и возрасту',
+      desc: 'Таблица идеального веса для женщин ростом 150–180 см: по формулам Девайна, Робинсона и Миллера, здоровый диапазон по ИМТ и норма после 65 лет.',
+      answer: 'Идеальный вес женщины ростом 165 см по медицинским формулам — 57–60 кг, а здоровый диапазон — от 50 до 68 кг. Возраст в формулах не учитывается; после 65 лет врачи советуют держаться в верхней части нормы.',
+      tables: [{ h2: 'Идеальный вес для женщин: таблица по росту', intro: 'Формулы Девайна, Робинсона и Миллера дают разные цифры — показываем разброс между ними.', head: idealHead('ru'), rows: idealRows('ru', FW, false) }],
+      text: [
+        'Почему формул несколько: их придумали в 1970–80-х для расчёта доз лекарств, а не для похудения. Поэтому «идеальный вес» — это ориентир, а здоровым считается весь диапазон по ИМТ.',
+        'Возраст. До 65 лет норма одна. После 65 лет небольшой запас веса защищает при болезнях и переломах, поэтому многие врачи считают нормой ИМТ 22–27 — это последний столбец таблицы.',
+        'Если вы тренируетесь, вес может быть выше таблицы при подтянутой фигуре. Точнее смотреть процент жира и талию: у женщин риски растут при талии больше 80 см.',
+      ],
+      faq: [
+        { q: 'Какой идеальный вес при росте 160 см?', a: 'По формулам — 52–57 кг, здоровый диапазон — 47–64 кг.' },
+        { q: 'Какой идеальный вес при росте 170 см?', a: 'По формулам — 61–63 кг, здоровый диапазон — 53–72 кг.' },
+      ],
+      cta: 'Рассчитать идеальный вес',
+    },
+    uz: {
+      title: 'Ayollar uchun ideal vazn: boʻy va yosh boʻyicha jadval | Formada',
+      h1: 'Ayol uchun boʻy va yoshga koʻra ideal vazn',
+      desc: '150–180 sm boʻyli ayollar uchun ideal vazn jadvali: Devayn, Robinson va Miller formulalari, TVI boʻyicha sogʻlom oraliq va 65 yoshdan keyingi meʼyor.',
+      answer: '165 sm boʻyli ayolning tibbiy formulalar boʻyicha ideal vazni — 57–60 kg, sogʻlom oraliq esa 50 dan 68 kg gacha. Formulalarda yosh hisobga olinmaydi.',
+      tables: [{ h2: 'Ayollar uchun ideal vazn: boʻy boʻyicha jadval', intro: 'Devayn, Robinson va Miller formulalari turli raqam beradi — oraliqni koʻrsatamiz.', head: idealHead('uz'), rows: idealRows('uz', FW, false) }],
+      text: [
+        'Formulalar 1970–80-yillarda dori dozasini hisoblash uchun yaratilgan. Shuning uchun «ideal vazn» — moʻljal, sogʻlom deb TVI boʻyicha butun oraliq hisoblanadi.',
+        '65 yoshdan keyin koʻp shifokorlar TVI 22–27 ni meʼyor deb hisoblaydi — jadvalning oxirgi ustuni.',
+      ],
+      faq: [{ q: '160 sm boʻyda ideal vazn qancha?', a: 'Formulalar boʻyicha 52–57 kg, sogʻlom oraliq — 47–64 kg.' }],
+      cta: 'Ideal vaznni hisoblash',
+    },
+  },
+  {
+    calc: 'idealnyy-ves', slug: 'muzhchiny',
+    ru: {
+      title: 'Идеальный вес для мужчин по росту и возрасту: таблица | Formada',
+      h1: 'Идеальный вес для мужчины по росту и возрасту',
+      desc: 'Таблица идеального веса для мужчин ростом 160–195 см: по формулам Девайна, Робинсона и Миллера, здоровый диапазон по ИМТ и норма после 65 лет.',
+      answer: 'Идеальный вес мужчины ростом 178 см по медицинским формулам — 70–73 кг, здоровый диапазон — от 59 до 79 кг. Возраст в формулах не учитывается.',
+      tables: [{ h2: 'Идеальный вес для мужчин: таблица по росту', intro: 'Разброс между формулами Девайна, Робинсона и Миллера.', head: idealHead('ru'), rows: idealRows('ru', MW, true) }],
+      text: [
+        'Формулы не видят мышц. У мужчины, который регулярно тренируется, вес на 5–10 кг выше таблицы может быть нормой. Проверка простая: талия меньше 94 см — повода для тревоги обычно нет.',
+        'После 65 лет многие врачи считают нормой ИМТ 22–27 — это последний столбец таблицы.',
+      ],
+      faq: [
+        { q: 'Какой идеальный вес при росте 175 см?', a: 'По формулам — 69–70 кг, здоровый диапазон — 57–76 кг.' },
+        { q: 'Какой идеальный вес при росте 180 см?', a: 'По формулам — 72–75 кг, здоровый диапазон — 60–81 кг.' },
+      ],
+      cta: 'Рассчитать идеальный вес',
+    },
+    uz: {
+      title: 'Erkaklar uchun ideal vazn: boʻy va yosh boʻyicha jadval | Formada',
+      h1: 'Erkak uchun boʻy va yoshga koʻra ideal vazn',
+      desc: '160–195 sm boʻyli erkaklar uchun ideal vazn jadvali: Devayn, Robinson va Miller formulalari, TVI boʻyicha sogʻlom oraliq.',
+      answer: '178 sm boʻyli erkakning formulalar boʻyicha ideal vazni — 70–73 kg, sogʻlom oraliq — 59 dan 79 kg gacha.',
+      tables: [{ h2: 'Erkaklar uchun ideal vazn: boʻy boʻyicha jadval', intro: 'Devayn, Robinson va Miller formulalari oraligʻi.', head: idealHead('uz'), rows: idealRows('uz', MW, true) }],
+      text: ['Formulalar mushakni koʻrmaydi. Muntazam mashq qiladigan erkakda jadvaldan 5–10 kg ortiq vazn meʼyor boʻlishi mumkin. Bel aylanasi 94 sm dan kam boʻlsa, xavotirga odatda sabab yoʻq.'],
+      faq: [{ q: '180 sm boʻyda ideal vazn qancha?', a: 'Formulalar boʻyicha 72–75 kg, sogʻlom oraliq — 60–81 kg.' }],
+      cta: 'Ideal vaznni hisoblash',
+    },
+  },
+  {
+    calc: 'deficit-kalorii', slug: 'skolko-est-chtoby-pohudet',
+    ru: {
+      title: 'Сколько калорий есть, чтобы похудеть: таблица дефицита | Formada',
+      h1: 'Сколько калорий в день есть, чтобы похудеть',
+      desc: 'Чтобы похудеть, ешьте на 15–20% меньше своей нормы. Таблица: норма калорий → сколько есть для похудения → сколько кг уйдёт в неделю.',
+      answer: 'Чтобы похудеть, ешьте на 15–20% меньше своей нормы калорий. Если ваша норма 2 000 ккал, для похудения — 1 600–1 700 ккал в день, и вес будет уходить примерно на 0,3–0,35 кг в неделю.',
+      tables: [{ h2: 'Сколько есть для похудения: таблица', intro: '1 кг жира — около 7 700 ккал. Скорость похудения посчитана по этой цифре; в первые недели вес уходит быстрее за счёт воды.', head: ['Ваша норма', 'Дефицит 15%', 'Дефицит 20%', 'Минус в неделю'], rows: defRows('ru') }],
+      text: [
+        'Сначала узнайте свою норму — сколько вы тратите в день. Это зависит от пола, возраста, роста, веса и активности; калькулятор посчитает за минуту.',
+        'Не опускайтесь ниже 1 200 ккал для женщин и 1 500 ккал для мужчин без врача. Жёсткий дефицит съедает мышцы и почти всегда заканчивается срывом.',
+        'Чтобы уходил жир, а не мышцы: 1,6–2 г белка на кг веса и 2–3 силовые тренировки в неделю.',
+      ],
+      faq: [
+        { q: 'Можно ли худеть на 1 500 ккал в день?', a: 'Женщине с нормой 1 800–2 000 ккал — да, это дефицит 15–25%. Мужчине это часто слишком мало.' },
+        { q: 'Почему вес стоит на дефиците?', a: 'Чаще всего калории считаются неточно: масло, соусы, перекусы. Второе — задержка воды после тренировок. Смотрите на тренд за 2–3 недели, а не на день.' },
+      ],
+      cta: 'Рассчитать дефицит калорий',
+    },
+    uz: {
+      title: 'Ozish uchun qancha kaloriya yeyish kerak: kamomad jadvali | Formada',
+      h1: 'Ozish uchun kuniga qancha kaloriya yeyish kerak',
+      desc: 'Ozish uchun meʼyoringizdan 15–20% kam yeng. Jadval: kaloriya meʼyori → ozish uchun qancha → haftasiga necha kg ketadi.',
+      answer: 'Ozish uchun kaloriya meʼyoringizdan 15–20% kam yeng. Meʼyoringiz 2 000 kkal boʻlsa, ozish uchun kuniga 1 600–1 700 kkal, vazn haftasiga taxminan 0,3–0,35 kg ketadi.',
+      tables: [{ h2: 'Ozish uchun qancha yeyish kerak: jadval', intro: '1 kg yogʻ — taxminan 7 700 kkal. Dastlabki haftalarda suv hisobiga vazn tezroq ketadi.', head: ['Meʼyoringiz', '15% kamomad', '20% kamomad', 'Haftasiga kamayish'], rows: defRows('uz') }],
+      text: [
+        'Avval meʼyoringizni bilib oling — kuniga qancha sarflaysiz. Kalkulyator bir daqiqada hisoblaydi.',
+        'Shifokorsiz ayollar 1 200, erkaklar 1 500 kkal dan pastga tushmang.',
+      ],
+      faq: [{ q: 'Kuniga 1 500 kkal bilan ozsa boʻladimi?', a: 'Meʼyori 1 800–2 000 kkal boʻlgan ayolga — ha. Erkakka bu koʻpincha juda kam.' }],
+      cta: 'Kaloriya kamomadini hisoblash',
     },
   },
 ];
