@@ -14,7 +14,7 @@ date: 2026-12-21
 sources:
   - title: "Daryo: Баходир Жалолов вызвал на бой французского олимпийского чемпиона"
     url: https://daryo.uz/2026/12/21/bahodir-jalolov-fransiyalik-olimpiada-chempionini-jangga-chaqirdi/
-draft: true
+draft: false
 ---
 
 Двукратный олимпийский чемпион по боксу Баходир Жалолов вызвал на бой француза Тони Йоку, чемпиона Игр-2016 в Рио-де-Жанейро. Об этом сообщает Daryo со ссылкой на пост Жалолова в соцсети.

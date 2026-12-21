@@ -14,7 +14,7 @@ date: 2026-12-21
 sources:
   - title: "Daryo: Bahodir Jalolov fransiyalik olimpiada chempionini jangga chaqirdi"
     url: https://daryo.uz/2026/12/21/bahodir-jalolov-fransiyalik-olimpiada-chempionini-jangga-chaqirdi/
-draft: true
+draft: false
 ---
 
 Boks boʻyicha ikki karra olimpiada chempioni Bahodir Jalolov fransiyalik bokschi, Rio-2016 gʻolibi Toni Yokani jangga chaqirdi. Bu haqida Daryo Jalolovning ijtimoiy tarmoqdagi postiga tayanib xabar berdi.
