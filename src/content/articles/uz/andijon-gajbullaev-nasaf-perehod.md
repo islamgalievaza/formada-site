@@ -14,7 +14,7 @@ date: 2026-12-21
 sources:
   - title: "«Andijon» (Instagram): Gʻolib Gʻaybullayev «Andijon»da"
     url: https://www.instagram.com/p/DhNNj9pCoyQ/
-draft: true
+draft: false
 ---
 
 «Andijon» klubi 21-dekabr kuni Instagramda yana bir yangi futbolchi — «Nasaf»dan ketayotgan himoyachi Gʻolib Gʻaybullayev haqida xabar berdi. Barcha raqamlar klubning oʻz postidan olingan.
