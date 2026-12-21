@@ -7,7 +7,7 @@ description: "«Andijon» himoyachi Gʻolib Gʻaybullayevni jalb qilganini eʼlo
 kicker: "Futbol"
 summary:
   - "«Andijon» himoyachi Gʻolib Gʻaybullayev bilan 1,5 yillik shartnoma tuzganini eʼlon qildi"
-  - "U 28 yoshda, 2017-yildan «Nasaf»da oʻynagan: 287 uchrashuv, 9 gol, 5 golli pas"
+  - "U 30 yoshda, 2017-yildan «Nasaf»da oʻynagan: 287 uchrashuv, 9 gol, 5 golli pas"
   - "«Nasaf» bilan Oʻzbekiston chempioni, 2 marta Superkubok va 3 marta Kubok gʻolibi"
 rubric: sport
 date: 2026-12-21
@@ -23,7 +23,7 @@ Gʻaybullayev 1996-yil 22-yanvarda Qashqadaryoda tugʻilgan, «Nasaf» tarbiyala
 
 «Nasaf» bilan himoyachi bir marta Oʻzbekiston chempioni, ikki marta Superkubok va uch marta Oʻzbekiston Kubogi gʻolibi boʻlgan. «Andijon» bilan 1,5 yillik kelishuvga erishilgan; u yangi mavsumda klub safida oʻynaydi. Bitim summasini klub aytmagan.
 
-Bu «Andijon»ning soʻnggi sutkadagi uchinchi yirik kuchaytirishi: bir kun oldin klub Javohir Roʻziyev va Temur Mamasidiqovni eʼlon qilgan edi.
+Bu «Andijon»ning soʻnggi kunlardagi uchinchi yirik kuchaytirishi: avvalroq klub Javohir Roʻziyev va Temur Mamasidiqovni eʼlon qilgan edi.
 
 ## Biz qanday fikrdamiz
 
