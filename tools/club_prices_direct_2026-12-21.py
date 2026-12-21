@@ -57,8 +57,8 @@ FAZ_NOTE = L("Расписание: Пн, Ср, Пт — 8:30 аэробика, 
 l = mk("https://instagram.com/laziza_yoga")
 LAZ = [l("single", 100000, ("разовое занятие", "bir martalik mashgʻulot")),
        l("pack", 720000, ("8 занятий", "8 mashgʻulot")), l("pack", 800000, ("10 занятий", "10 mashgʻulot"))]
-LAZ_NOTE = L("В холодное время занятия проходят в зале: Ц-1, улица Узбекистон Овози, 21, 4-й этаж, зал Osanka.",
-             "Sovuq kunlarda mashgʻulotlar zalda: Ts-1, Oʻzbekiston Ovozi koʻchasi, 21, 4-qavat, Osanka zali.")
+LAZ_NOTE = L("В холодное время занятия проходят в зале: Ц-1, улица Узбекистон Овози, 21, 4-й этаж, зал Osanka. Расписание: Пн, Ср, Пт в 10:30 — инь-йога в студии Shakti.",
+             "Sovuq kunlarda mashgʻulotlar zalda: Ts-1, Oʻzbekiston Ovozi koʻchasi, 21, 4-qavat, Osanka zali. Jadval: Du, Ch, Ju soat 10:30 — Shakti studiyasida in-yoga.")
 
 # Spine Center — цены клуб не сообщает, только часы
 SP_NOTE = L("Пробное занятие и осмотр — бесплатно, занятия групповые. Стоимость курса клуб сообщает при записи. Обеденный перерыв 15:00–16:00.",
