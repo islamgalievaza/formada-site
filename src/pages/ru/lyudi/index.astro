@@ -11,10 +11,11 @@ const groups: { name: string; id: string; list: any[] }[] = [];
 for (const [name, n] of Object.entries(cnt).sort((a, b) => b[1] - a[1])) if (n >= 2) groups.push({ name, id: 'g' + groups.length, list: people.filter((p) => p.sport === name) });
 const rest = people.filter((p) => cnt[p.sport] < 2);
 if (rest.length) groups.push({ name: 'Другие виды спорта', id: 'g' + groups.length, list: rest });
+const champ = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'чемпион' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'чемпиона' : 'чемпионов');
 const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Люди спорта Узбекистана', numberOfItems: people.length, itemListElement: people.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/ru/lyudi/${p.slug}/`, name: p.name })) };
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Люди спорта' }];
 ---
-<Base lang="ru" title={`Спортсмены Узбекистана: ${people.length} чемпионов и тренеров | Formada`} description={`Олимпийские чемпионы и звёзды спорта Узбекистана: Синдаров, Жалолов, Дусматов, Шомуродов, Келдиёрова и ещё ${people.length - 5}. Возраст, рост, титулы и биографии.`} jsonld={[ld]} route="lyudi" alts={['ru', 'uz']}>
+<Base lang="ru" title={`Спортсмены Узбекистана: ${people.length} ${champ(people.length)} и тренеров | Formada`} description={`Олимпийские чемпионы и звёзды спорта Узбекистана: Синдаров, Жалолов, Дусматов, Шомуродов, Келдиёрова и ещё ${people.length - 5}. Возраст, рост, титулы и биографии.`} jsonld={[ld]} route="lyudi" alts={['ru', 'uz']}>
   <section class="page-head">
     <Crumbs items={items} />
     <h1>Спортсмены Узбекистана</h1>
