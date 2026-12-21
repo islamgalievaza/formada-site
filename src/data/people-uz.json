@@ -39,7 +39,84 @@
   "name": "Mixail Volinkin",
   "sport": "Bodibilding",
   "line": "Markaziy Osiyodan IFBB professional kartasini olgan birinchi kulturist.",
-  "why": "Markaziy Osiyodan IFBB pro-kartasini olgan birinchi sportchi (Arnold Amateur 2018 mutlaq gʻolibi)."
+  "why": "Markaziy Osiyodan IFBB pro-kartasini olgan birinchi sportchi (Arnold Amateur 2018 mutlaq gʻolibi).",
+  "seo_title": "Mixail Volinkin (Volinkin): bodibilder, IFBB Pro",
+  "seo_desc": "Mixail Volinkin — Markaziy Osiyodan birinchi IFBB Pro: Arnold Amateur 2018, boʻyi 171 sm, sahnadagi vazni 110 kg. Tarjimai hol, unvonlar, yoshi.",
+  "bio": [
+   "Mixail Volinkin (Mikhail Volinkin) — toshkentlik bodibilder, Markaziy Osiyodan IFBB professional kartasini olgan birinchi sportchi. Kartani u 2018-yilda AQShda havaskorlar Arnold Classic turnirining mutlaq gʻolibi boʻlib qoʻlga kiritgan.",
+   "Vikipediya maʼlumotlariga koʻra, Volinkin 1994-yil 1-fevralda Novgorodda tugʻilgan, oilasi Toshkentga u toʻrt yoshligida koʻchib kelgan. Pro-kartagacha u Oʻzbekiston va Markaziy Osiyo chempionatlarida gʻolib chiqqan, WBPF jahon chempioni va Osiyoning mutlaq chempioni boʻlgan.",
+   "Professional debyuti — Arnold Classic 2019, 12-oʻrin. Oʻsha yili Koreyadagi Monsterzym Pro turnirida 7-oʻrinni egallagan. Hozir Volinkin fitnes-bloger ham: auditoriyasi 500 mingga yaqin (Yoloco, 2026)."
+  ],
+  "facts": [
+   {
+    "k": "Toʻliq ismi",
+    "v": "Volinkin Mixail Viktorovich"
+   },
+   {
+    "k": "Tugʻilgan sanasi",
+    "v": "1994-yil 1-fevral (32 yosh)"
+   },
+   {
+    "k": "Shahri",
+    "v": "Toshkent, Oʻzbekiston"
+   },
+   {
+    "k": "Boʻyi",
+    "v": "171 sm"
+   },
+   {
+    "k": "Musobaqadagi vazni",
+    "v": "taxminan 110 kg"
+   },
+   {
+    "k": "Mavsumdan tashqari vazni",
+    "v": "123–130 kg (manbalarda turlicha)"
+   },
+   {
+    "k": "Asosiy havaskorlik unvoni",
+    "v": "Arnold Amateur 2018 — mutlaq gʻolib, IFBB Pro kartasi"
+   },
+   {
+    "k": "WBPF jahon chempionati",
+    "v": "oltin, 2013 va 2014 (Vikipediya jadvali boʻyicha)"
+   },
+   {
+    "k": "Arnold Classic Pro 2019",
+    "v": "12-oʻrin"
+   },
+   {
+    "k": "Monsterzym Pro 2019 (Koreya)",
+    "v": "7-oʻrin"
+   },
+   {
+    "k": "Manba",
+    "v": "Vikipediya «Mikhail Volinkin», fitnessvolt.com"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Mixail Volinkin kim?",
+    "a": "Toshkentlik bodibilder, Markaziy Osiyodan IFBB professional kartasini olgan birinchi sportchi. Uni 2018-yilda AQShdagi havaskorlar Arnold Classic turnirida mutlaq gʻolib boʻlib olgan."
+   },
+   {
+    "q": "Mixail Volinkin necha yoshda?",
+    "a": "Vikipediya maʼlumotlariga koʻra, u 1994-yil 1-fevralda tugʻilgan, yaʼni 2026-yilda 32 yoshda."
+   },
+   {
+    "q": "Volinkinning boʻyi va vazni qancha?",
+    "a": "Boʻyi 171 sm. Musobaqada vazni taxminan 110 kg, mavsumdan tashqari — 123–130 kg (manbalar turlicha yozadi)."
+   }
+  ],
+  "links": [
+   {
+    "u": "/uz/silovye/atlet/mikhail-volinkin/",
+    "t": "Volinkinning barcha turnirlari va oʻrinlari"
+   },
+   {
+    "u": "/uz/kalkulyator/imt/",
+    "t": "Tana vazni indeksingizni hisoblang"
+   }
+  ]
  },
  "rustam-kasimdzhanov": {
   "name": "Rustam Qosimjonov",

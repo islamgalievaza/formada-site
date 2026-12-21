@@ -32,6 +32,7 @@ const monthPrice = (g: (typeof list)[number]) => g.prices.find((p) => p.kind ===
   <section>
     <Crumbs items={items} />
     <h1>{c.h1}</h1>
+    <p><a href={`/${lang}/sport/tashkent/gym/`}>{lang === 'ru' ? 'Все тренажёрные залы Ташкента: цены 2026' : 'Toshkentda barcha trenajyor zallari: narxlar 2026'}</a></p>
   </section>
   {list.length === 0 && osm.length === 0 ? <p class="lead">{c.empty}</p> : list.length === 0 ? null : (
     <div class="grid">

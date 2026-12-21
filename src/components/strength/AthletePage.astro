@@ -8,6 +8,8 @@ import { href, type Lang } from '../../i18n';
 import { crumbsLd } from '../../crumbs';
 import { athletes, athleteEvents, sportById, tr, fmtDate, place, medal, host, wcat, wres, athleteStats, sameCategory, LEVEL, SEC, ROOT, performances, bests, factsOf, galleryOf, type Athlete } from '../../data/strength';
 import Gallery from './Gallery.astro';
+import sportData from '../../data/sport.json';
+import peopleUzData from '../../data/people-uz.json';
 import '../../styles/strength.css';
 const { a } = Astro.props as { lang: Lang; a: Athlete };
 const lang = Astro.props.lang as Lang; const ru = lang === 'ru';
@@ -99,6 +101,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'atlet', a.slug)), { '@c
     <p>{ru ? `Нет данных о росте, весе, тренере и клубе ${a.name.split(' ')[0]}. Это вы или ваш спортсмен? Дополните — редакция сверит и добавит.` : `${a.name.split(' ')[0]} boʻyi, vazni, murabbiyi va klubi haqida maʼlumot yoʻq. Bu sizmisiz? Toʻldiring — tahririyat tekshirib qoʻshadi.`}</p>
     <a class="chip" href="#anketa">{ru ? 'Дополнить профиль' : 'Profilni toʻldirish'}</a>
   </aside>
+  {(sportData.people as any[]).some((x) => x.slug === a.slug) && (ru || (peopleUzData as Record<string, unknown>)[a.slug]) && <p><a class="chip" href={`/${lang}/lyudi/${a.slug}/`}>{ru ? `${a.name}: биография, рост и вес` : `${a.name_lat || a.name}: tarjimai hol`}</a></p>}
   <p class="st-src">{ru ? 'Источники' : 'Manbalar'}: {a.sources.map((u, i) => <>{i > 0 && ', '}<a href={u} rel="nofollow noopener">{host(u)}</a></>)}</p>
   {others.length > 0 && (
     <section class="st-sec">

@@ -28,13 +28,24 @@ const priceRows = city === 'tashkent' && cat === 'gym'
     }).filter(Boolean).sort((a: any, b: any) => a.lo - b.lo) as { slug: string; name: string; d: string; lo: number; hi: number; checked: string; host: string }[]
   : [];
 const priceLo = priceRows.length ? Math.min(...priceRows.map((r) => r.lo)) : 0;
+// SEO-завод 21.12.2026: «fitness» и «toshkentda trenajyor zali» — короткий title, ответ с ценой, FAQ из данных
+const isTG = city === 'tashkent' && cat === 'gym' && priceRows.length > 0;
+const priceHi = priceRows.length ? Math.max(...priceRows.map((r) => r.hi)) : 0;
+const topDist = [...byDist].sort((a, b) => b.n - a.n)[0];
+const h24 = list.filter((p) => p.opening_hours === '24/7').length;
+const faq = isTG ? [
+  { q: 'Toshkentda fitness zal narxi qancha?', a: `Ochiq manbada narxi bor ${priceRows.length} ta klubda oylik abonement ${fmt('uz', priceLo)} soʻmdan ${fmt('uz', priceHi)} soʻmgacha (2026-yil dekabr). Narx mashgʻulotlar soni, vaqti va VIP tarifga bogʻliq.` },
+  { q: 'Toshkentda eng arzon trenajyor zali qaysi?', a: `Biz tekshirgan narxlar ichida eng arzoni — ${priceRows[0].name}${priceRows[0].d ? ` (${priceRows[0].d})` : ''}: oyiga ${fmt('uz', priceRows[0].lo)} soʻmdan. Borishdan oldin narxni zalning oʻzidan soʻrang.` },
+  { q: 'Toshkentda nechta trenajyor zali bor?', a: `OpenStreetMap xaritasida Toshkentda ${list.length} ta fitnes va trenajyor zali belgilangan${topDist ? `, eng koʻpi — ${topDist.d.uz} tumanida (${topDist.n} ta)` : ''}. Haqiqiy soni bundan koʻproq boʻlishi mumkin.` },
+  ...(h24 > 0 ? [{ q: 'Toshkentda kecha-kunduz ishlaydigan zal bormi?', a: `Ha, xaritada ${h24} ta zal 24/7 ishlashini koʻrsatgan. Roʻyxatda «ish vaqti bor» belgisi bor zallarni oching.` }] : []),
+] : [];
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport', url: '/uz/sport/' }, { name: C.uz, url: `/uz/sport/${city}/` }, { name: KU.many }];
-const ld = [crumbsLd(Astro.site!, items, `/uz/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/uz/mesto/${p.slug}/`, name: p.nm })) }];
+const ld = [crumbsLd(Astro.site!, items, `/uz/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/uz/mesto/${p.slug}/`, name: p.nm })) }, ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])];
 ---
-<Base lang="uz" title={priceRows.length ? `Toshkentda sport zallar va fitnes-klublar: 2026-yil narxlari — ${priceRows.length} ta trenajyor zali | Formada` : `${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={`${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
+<Base lang="uz" title={priceRows.length ? `Fitness va trenajyor zali Toshkentda: narxlar 2026 | Formada` : `${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={isTG ? `Toshkentda fitness: oylik abonement ${fmt('uz', priceLo)} soʻmdan. ${priceRows.length} ta zal narxi va ${list.length} ta trenajyor zali xaritada — manzil, ish vaqti.` : `${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
-    <h1>{priceRows.length ? 'Toshkentda sport zallar va fitnes-klublar: 2026-yil narxlari' : `${C.uz}da ${KU.many.toLowerCase()}`}</h1>
+    <h1>{priceRows.length ? 'Toshkentda fitness va trenajyor zallari: 2026-yil narxlari' : `${C.uz}da ${KU.many.toLowerCase()}`}</h1>
     {priceRows.length > 0 && <p><a href="/uz/zallar/tseny/">Oʻzbekistonda fitnes narx indeksi: shahar va tumanlar boʻyicha →</a></p>}
     {priceRows.length > 0 && <p class="lead"><b>Toshkentda xaritada {list.length} ta zal.</b> Narxi ochiq manbada koʻrsatilgan {priceRows.length} ta klubda oylik abonement {fmt('uz', priceLo)} soʻmdan boshlanadi (eng arzoni — {priceRows[0].name}), eng qimmat tarif {fmt('uz', Math.max(...priceRows.map((r) => r.hi)))} soʻmgacha.</p>}
     <p class="lead">OpenStreetMap maʼlumotlari boʻyicha {list.length} ta joy. Manzil, ish vaqti va qanday borishni koʻrish uchun bosing.</p>
@@ -60,6 +71,10 @@ const ld = [crumbsLd(Astro.site!, items, `/uz/sport/${city}/${cat}/`), { '@conte
   {byDist.length > 0 && <section>
     <h2>Toshkent tumanlari boʻyicha</h2>
     <p class="chips">{byDist.map(({ d, n }) => <a href={`/uz/zallar/${d.slug}/`}>{d.uz} · {n}</a>)}</p>
+  </section>}
+  {faq.length > 0 && <section class="faq">
+    <h2>Koʻp beriladigan savollar</h2>
+    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </section>}
   <AdSlot slot="article" />
   <p class="note">Maʼlumot: © OpenStreetMap ishtirokchilari (ODbL litsenziyasi). Xato topdingizmi yoki oʻz joyingizni qoʻshmoqchimisiz — <a href="https://t.me/formada_uzb?direct">bizga yozing</a>.</p>
