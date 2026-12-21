@@ -14304,6 +14304,17 @@
   "instagram": "https://www.instagram.com/a_lin_alpha_gravity2025/",
   "prices": [
    {
+    "kind": "trial",
+    "amount": 120000,
+    "source": "https://instagram.com/a_lin_alpha_gravity2025",
+    "checked": "2026-12-20",
+    "byClub": true,
+    "note": {
+     "ru": "пробное занятие",
+     "uz": "sinov mashgʻuloti"
+    }
+   },
+   {
     "kind": "single",
     "amount": 200000,
     "source": "https://instagram.com/a_lin_alpha_gravity2025",
