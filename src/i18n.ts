@@ -24,7 +24,7 @@ export const t = {
   ru: {
     langName: 'Русский',
     nav: { afisha: 'Афиша', mag: 'Журнал', kcal: 'Калории', calc: 'Калькулятор', gyms: 'Залы' },
-    tagline: 'Formada — спортивная жизнь Узбекистана',
+    tagline: 'Formada — портал о спорте и здоровье Узбекистана',
     coach: 'Тренер — Formada',
     footer: 'Афиша, результаты наших спортсменов, залы и калории нашей еды. Калории считаем по обычному домашнему рецепту — у каждого повара порция своя.',
     cta: {
@@ -45,7 +45,7 @@ export const t = {
   uz: {
     langName: 'Oʻzbekcha',
     nav: { afisha: 'Afisha', mag: 'Jurnal', kcal: 'Taomlar kaloriyasi', calc: 'Kalkulyator', gyms: 'Toshkent zallari' },
-    tagline: 'Formada — Oʻzbekiston sport hayoti',
+    tagline: 'Formada — Oʻzbekiston sporti va salomatligi portali',
     coach: 'Murabbiy — Formada',
     footer: 'Afisha, sportchilarimiz natijalari, zallar va taomlarimiz kaloriyasi. Kaloriyani odatiy uy retsepti boʻyicha hisoblaymiz.',
     cta: {

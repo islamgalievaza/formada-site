@@ -61,11 +61,11 @@ const realGyms = gyms.filter((g) => !g.demo);
 const areas = districts.filter((d) => gymsIn(d.slug).some((g) => !g.demo));
 const c = {
   ru: {
-    title: 'Formada — спортивная жизнь Узбекистана: афиша, результаты, калории и залы',
-    desc: 'Куда пойти заниматься спортом в Ташкенте на этой неделе, результаты наших спортсменов, калории плова и фастфуда, залы по районам и новости.',
+    title: 'Formada — портал о спорте и здоровье Узбекистана: новости, залы, калории',
+    desc: 'Спорт и здоровье в Узбекистане: новости и результаты наших спортсменов, афиша, залы и бассейны по городам, калории плова и узбекской еды, калькуляторы ИМТ и калорий, упражнения.',
     eyebrow: 'Ташкент · еда · тренировки',
     h1: 'Худеть в Ташкенте <mark>по цифрам</mark>, а не на глаз',
-    hand: 'и без чудо-диет',
+    hand: 'спорт и здоровье Узбекистана',
     lead: 'Калории нашей еды, цены залов и продуктов, новости и разборы. Без марафонов и чудо-диет.',
     news: 'Новости',
     allNews: 'Все новости',
@@ -76,11 +76,11 @@ const c = {
     read: 'Читать ещё', dishes: 'Сколько калорий в нашей еде', allDishes: 'Все блюда',
   },
   uz: {
-    title: 'Formada — oʻzbek taomlari kaloriyasi, Toshkent zallari va salomatlik jurnali',
-    desc: 'Palov va somsada qancha kaloriya bor, kunlik meʼyor kalkulyatori, Toshkent tumanlaridagi sport zallari.',
+    title: 'Formada — Oʻzbekiston sporti va salomatligi portali: yangiliklar, zallar, kaloriya',
+    desc: 'Oʻzbekistonda sport va salomatlik: sportchilarimiz yangiliklari va natijalari, afisha, shaharlar boʻyicha zallar, palov va oʻzbek taomlari kaloriyasi, TVI va kaloriya kalkulyatorlari, mashqlar.',
     eyebrow: 'Toshkent · ovqat · mashgʻulot',
     h1: 'Toshkentda taxminan emas, <mark>raqamlar bilan</mark> ozish',
-    hand: 'moʻjizaviy parhezlarsiz',
+    hand: 'Oʻzbekiston sporti va salomatligi',
     lead: 'Taomlarimiz kaloriyasi, zallar va mahsulotlar narxi, yangiliklar va tahlillar.',
     news: 'Yangiliklar',
     allNews: 'Barcha yangiliklar',
@@ -96,7 +96,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
 <Base lang={lang} title={c.title} description={c.desc} route="">
   {lang === 'ru' ? (
     <>
-      <h1 class="sr-only">Formada — спортивная жизнь Узбекистана: афиша, результаты, калории и залы</h1>
+      <h1 class="sr-only">Formada — портал о спорте и здоровье Узбекистана</h1>
       <SportHome lead={lead} pool={pool}><Reading slot="reading" lang={lang} items={reading} /></SportHome>
       <CalBanner lang="ru" />
       {(news.length > 0 || more.length > 0) && (
