@@ -25,6 +25,8 @@ U Yokaga amerikalik Jarell Miller bilan jang oldidan omad ham tilagan. Biroq kec
 
 Jalolov Tokio-2020 va Parij-2024 olimpiadalarida oltin medal olgan. Professional boksda uning 18 ta jangi va 18 ta gʻalabasi bor. Oxirgi jangi oktyabrda Londondagi «O2 Arena»da boʻlgan. Jang sanasi, joyi va Yokaning roziligi hozircha eʼlon qilinmagan.
 
-## Bu nimani anglatadi
+## Jang boʻladimi
 
 Chaqiriq katta jangga daʼvoga oʻxshaydi, ammo Yokaning nokautdagi magʻlubiyati uni raqib sifatida kuchsizroq qiladi: Jalolov uchun bunday jang darajadan pastga qadam boʻlardi. Bizningcha, muzokaralar boʻlishi mumkin, ammo unvon uchun emas, shov-shuv uchun. Yoka rozilik bermaguncha bu ijtimoiy tarmoqdagi soʻzlardan oshmaydi.
+
+Bokschilarimizning soʻnggi janglari: [Toshkentdagi Jahon kubogida 8 oltin](/uz/zhurnal/boks-kubok-mira-2026-final-tashkent/) va [Erkinboyevning professionallardagi nokauti](/uz/zhurnal/erkinboev-pro-bokser-dubay-tko-2-0/).
