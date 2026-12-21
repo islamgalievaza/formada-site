@@ -12109,18 +12109,27 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, г. Ташкент, Юнусабадский район, махалля Адолат, 4-й квартал, дом 4",
-   "uz": "Toshkent sh., Yunusobod tumani, \"Adolat\" mahallasi, 4-kvartal, 4-uy"
+   "ru": "Ташкент, Юнусабадский район, улица Ахмада Дониша, 4/80",
+   "uz": "Toshkent, Yunusobod tumani, Ahmad Donish koʻchasi, 4/80"
   },
   "hours": [
    {
-    "code": "Mo-Su",
+    "code": "Mo-Sa",
     "days": {
-     "ru": "ежедневно",
-     "uz": "har kuni"
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
     },
     "open": "06:00",
     "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Yak"
+    },
+    "open": "09:00",
+    "close": "23:00"
    }
   ],
   "phone": "+998 50 103 00 44",
@@ -12130,101 +12139,177 @@
    {
     "kind": "month_day",
     "amount": 550000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
     "note": {
-     "ru": "мужчины, 06:00–16:00",
-     "uz": "erkaklar, 06:00–16:00"
+     "ru": "мужчины, дневной 06:00–16:00",
+     "uz": "erkaklar, kunduzgi 06:00–16:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1320000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, дневной 06:00–16:00",
+     "uz": "erkaklar, kunduzgi 06:00–16:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2475000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, дневной 06:00–16:00",
+     "uz": "erkaklar, kunduzgi 06:00–16:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4200000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, дневной 06:00–16:00",
+     "uz": "erkaklar, kunduzgi 06:00–16:00"
     }
    },
    {
     "kind": "month",
     "amount": 750000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
     "note": {
-     "ru": "мужчины",
-     "uz": "erkaklar"
-    }
-   },
-   {
-    "kind": "month_day",
-    "amount": 350000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
-    "note": {
-     "ru": "женщины, 06:00–16:00",
-     "uz": "ayollar, 06:00–16:00"
-    }
-   },
-   {
-    "kind": "month",
-    "amount": 490000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
-    "note": {
-     "ru": "женщины",
-     "uz": "ayollar"
+     "ru": "мужчины, полный",
+     "uz": "erkaklar, toʻliq"
     }
    },
    {
     "kind": "3m",
     "amount": 1800000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
     "note": {
-     "ru": "мужчины",
-     "uz": "erkaklar"
-    }
-   },
-   {
-    "kind": "3m",
-    "amount": 1250000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
-    "note": {
-     "ru": "женщины",
-     "uz": "ayollar"
+     "ru": "мужчины, полный",
+     "uz": "erkaklar, toʻliq"
     }
    },
    {
     "kind": "6m",
     "amount": 3100000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
     "note": {
-     "ru": "мужчины",
-     "uz": "erkaklar"
-    }
-   },
-   {
-    "kind": "6m",
-    "amount": 2000000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
-    "note": {
-     "ru": "женщины",
-     "uz": "ayollar"
+     "ru": "мужчины, полный",
+     "uz": "erkaklar, toʻliq"
     }
    },
    {
     "kind": "year",
     "amount": 5400000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
     "note": {
-     "ru": "мужчины",
-     "uz": "erkaklar"
+     "ru": "мужчины, полный",
+     "uz": "erkaklar, toʻliq"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 350000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, дневной 06:00–16:00",
+     "uz": "ayollar, kunduzgi 06:00–16:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 945000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, дневной 06:00–16:00",
+     "uz": "ayollar, kunduzgi 06:00–16:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1680000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, дневной 06:00–16:00",
+     "uz": "ayollar, kunduzgi 06:00–16:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, дневной 06:00–16:00",
+     "uz": "ayollar, kunduzgi 06:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 490000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, полный",
+     "uz": "ayollar, toʻliq"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1250000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, полный",
+     "uz": "ayollar, toʻliq"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2000000,
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, полный",
+     "uz": "ayollar, toʻliq"
     }
    },
    {
     "kind": "year",
     "amount": 3500000,
-    "source": "https://www.instagram.com/unfitnessclub/",
-    "checked": "2026-12-18",
+    "source": "https://instagram.com/unfitnessclub",
+    "checked": "2026-12-21",
+    "byClub": true,
     "note": {
-     "ru": "женщины",
-     "uz": "ayollar"
+     "ru": "женщины, полный",
+     "uz": "ayollar, toʻliq"
     }
    }
   ],
@@ -12246,8 +12331,8 @@
    "parking"
   ],
   "priceNote": {
-   "ru": "Цены из прайса клуба в Instagram (опубликован около октября 2026) — могли измениться, уточняйте у клуба.",
-   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+   "ru": "Есть рассрочка через Uzum Nasiya — до 12 месяцев.",
+   "uz": "Uzum Nasiya orqali 12 oygacha boʻlib toʻlash mumkin."
   }
  },
  {
@@ -18806,14 +18891,103 @@
    "dance"
   ],
   "address": {
-   "ru": "Ташкент, улица Катартал, 60",
-   "uz": "Toshkent, Katartal koʻchasi, 60"
+   "ru": "Ташкент, улица Катартал, 60, ТЦ «Парус», 5-й этаж",
+   "uz": "Toshkent, Katartal koʻchasi, 60, «Parus» savdo markazi, 5-qavat"
   },
   "hours": [],
   "phone": "+998 93 300 23 43",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/mercidanse/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые, в зависимости от направления",
+     "uz": "kattalar, yoʻnalishga qarab"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые, в зависимости от направления",
+     "uz": "kattalar, yoʻnalishga qarab"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые, в зависимости от направления",
+     "uz": "kattalar, yoʻnalishga qarab"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые, в зависимости от направления",
+     "uz": "kattalar, yoʻnalishga qarab"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые, в зависимости от направления",
+     "uz": "kattalar, yoʻnalishga qarab"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые, в зависимости от направления",
+     "uz": "kattalar, yoʻnalishga qarab"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "детские направления",
+     "uz": "bolalar yoʻnalishlari"
+    }
+   },
+   {
+    "kind": "trial",
+    "amount": 60000,
+    "source": "https://instagram.com/mercidanse",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "детские направления",
+     "uz": "bolalar yoʻnalishlari"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1552-merci-danse",
    "checked": "2026-12-14"
@@ -18832,7 +19006,11 @@
    "ac",
    "parking",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Студия в ТЦ «Парус», 5-й этаж — подниматься на лифте. Цена абонемента и разового зависит от направления.",
+   "uz": "Studiya «Parus» savdo markazida, 5-qavat — liftda chiqiladi. Narx yoʻnalishga bogʻliq."
+  }
  },
  {
   "slug": "olympik-star",
@@ -22745,7 +22923,35 @@
    "ru": "Ташкент, тупик Алай Бозори, 59/7",
    "uz": "Toshkent, Aloy Bozori berk koʻchasi, 59/7"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sha"
+    },
+    "open": "09:00",
+    "close": "15:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Yak"
+    },
+    "open": "10:00",
+    "close": "15:00"
+   }
+  ],
   "phone": "+998 93 001 47 31",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/spine.center.tashkent/",
@@ -22759,6 +22965,10 @@
    "lat": 41.319862,
    "lon": 69.287545,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Пробное занятие и осмотр — бесплатно, занятия групповые. Стоимость курса клуб сообщает при записи. Обеденный перерыв 15:00–16:00.",
+   "uz": "Sinov mashgʻuloti va koʻrik — bepul, mashgʻulotlar guruhda. Kurs narxini klub yozilishda aytadi. Tushlik tanaffusi 15:00–16:00."
   }
  },
  {
@@ -24061,7 +24271,52 @@
   "phone": "+998 97 776 33 54",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/fazish_fitness_woman/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://instagram.com/fazish_fitness_woman",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые",
+     "uz": "kattalar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://instagram.com/fazish_fitness_woman",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "взрослые",
+     "uz": "kattalar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://instagram.com/fazish_fitness_woman",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "дети",
+     "uz": "bolalar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://instagram.com/fazish_fitness_woman",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "дети",
+     "uz": "bolalar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1979-fazish-fitness-woman",
    "checked": "2026-12-14"
@@ -24078,7 +24333,11 @@
    "hairdryer",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Расписание: Пн, Ср, Пт — 8:30 аэробика, 10:00 шейпинг, 13:00 танцы для детей, 15:00 аэробика, 19:00 шейпинг; Вт, Чт, Сб — 10:00 шейпинг, 12:00 ЛФК, 16:00 гимнастика, 19:00 аэробика. Есть массаж по записи.",
+   "uz": "Jadval: Du, Ch, Ju — 8:30 aerobika, 10:00 sheyping, 13:00 bolalar raqsi, 15:00 aerobika, 19:00 sheyping; Se, Pa, Sha — 10:00 sheyping, 12:00 LFK, 16:00 gimnastika, 19:00 aerobika. Massaj — oldindan yozilib."
+  }
  },
  {
   "slug": "alligator",
@@ -26701,7 +26960,26 @@
    "ru": "Ташкент, улица Фурката, 23, Рядом Универсал банк",
    "uz": "Toshkent, Furkat koʻchasi, 23, Universal bank yonida"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sha"
+    },
+    "open": "10:00",
+    "close": "15:00"
+   }
+  ],
   "phone": "+998 90 001 77 29",
   "bookingUrl": null,
   "instagram": null,
@@ -26715,6 +26993,10 @@
    "lat": 41.315786,
    "lon": 69.241317,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Пробное занятие и осмотр — бесплатно, занятия групповые. Стоимость курса клуб сообщает при записи. Обеденный перерыв 15:00–16:00.",
+   "uz": "Sinov mashgʻuloti va koʻrik — bepul, mashgʻulotlar guruhda. Kurs narxini klub yozilishda aytadi. Tushlik tanaffusi 15:00–16:00."
   }
  },
  {
@@ -29153,7 +29435,41 @@
   "phone": "+998 33 347 40 70",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/laziza_yoga/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://instagram.com/laziza_yoga",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "разовое занятие",
+     "uz": "bir martalik mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 720000,
+    "source": "https://instagram.com/laziza_yoga",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "8 занятий",
+     "uz": "8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://instagram.com/laziza_yoga",
+    "checked": "2026-12-21",
+    "byClub": true,
+    "note": {
+     "ru": "10 занятий",
+     "uz": "10 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2449-йога-в-эко-парке-с-лазизой",
    "checked": "2026-12-14"
@@ -29163,6 +29479,10 @@
    "lat": 41.311864,
    "lon": 69.294982,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "В холодное время занятия проходят в зале: Ц-1, улица Узбекистон Овози, 21, 4-й этаж, зал Osanka.",
+   "uz": "Sovuq kunlarda mashgʻulotlar zalda: Ts-1, Oʻzbekiston Ovozi koʻchasi, 21, 4-qavat, Osanka zali."
   }
  },
  {
