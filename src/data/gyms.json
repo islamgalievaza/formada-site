@@ -18894,7 +18894,17 @@
    "ru": "Ташкент, улица Катартал, 60, ТЦ «Парус», 5-й этаж",
    "uz": "Toshkent, Katartal koʻchasi, 60, «Parus» savdo markazi, 5-qavat"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "10:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 93 300 23 43",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/mercidanse/",

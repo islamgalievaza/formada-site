@@ -41,6 +41,7 @@ MERCI = [
 ]
 MERCI_NOTE = L("Студия в ТЦ «Парус», 5-й этаж — подниматься на лифте. Цена абонемента и разового зависит от направления.",
                "Studiya «Parus» savdo markazida, 5-qavat — liftda chiqiladi. Narx yoʻnalishga bogʻliq.")
+MERCI_H = [h("Mo-Sa", "Пн–Сб", "Du–Sha", "10:00", "21:00")]
 MERCI_ADDR = L("Ташкент, улица Катартал, 60, ТЦ «Парус», 5-й этаж", "Toshkent, Katartal koʻchasi, 60, «Parus» savdo markazi, 5-qavat")
 
 # FAZISH FITNESS WOMAN
@@ -69,7 +70,7 @@ gs = json.load(open(P)); seen = set()
 for g in gs:
     s = g["slug"]
     if s == "un-fitness-club": g["prices"], g["priceNote"], g["hours"], g["address"] = UNF, UNF_NOTE, UNF_H, UNF_ADDR
-    elif s == "merci-danse": g["prices"], g["priceNote"], g["address"] = MERCI, MERCI_NOTE, MERCI_ADDR
+    elif s == "merci-danse": g["prices"], g["priceNote"], g["address"], g["hours"] = MERCI, MERCI_NOTE, MERCI_ADDR, MERCI_H
     elif s == "fazish-fitness-woman": g["prices"], g["priceNote"] = FAZ, FAZ_NOTE
     elif s == "yoga-v-eko-parke-s-lazizoy": g["prices"], g["priceNote"] = LAZ, LAZ_NOTE
     elif s == "spine-center-amira-temura": g["priceNote"], g["hours"] = SP_NOTE, SP_ALAI
