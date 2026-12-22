@@ -15,7 +15,7 @@ date: 2026-12-22
 sources:
   - title: "Kun.uz: goʻsht va chorva narxlari qancha, 21.12.2026"
     url: https://kun.uz/ru/news/2026/12/21/skolko-stoyat-myaso-i-skot-i-kogda-vygodnee-kupit-zhivotnoe-tselikom-65816
-draft: true
+draft: false
 ---
 Kun.uz goʻsht bozorini Markaziy bankning «Narx tahlili» platformasi maʼlumotlari asosida tahlil qildi. Platforma Milliy statistika qoʻmitasining oʻrtacha chakana narxlarini oladi. 2026-yil 2-dekabr holatiga mamlakat boʻyicha mol goʻshti kilosi 126 082 soʻm, qoʻy goʻshti 138 024, tovuq 32 433 soʻm. Bir yilda mol goʻshti 17,6%, qoʻy goʻshti 18,4%, tovuq 4,5% qimmatlashdi.
 
@@ -31,4 +31,4 @@ Kilogramm emas, oqsil narxiga qarang. Tovuq mol goʻshtidan deyarli toʻrt barav
 
 Mol goʻshtini ikki-uch joyda solishtirgan maʼqul: viloyatlar orasidagi farq 20% gacha yetadi, bozorda esa narx statistikadagidan yuqori boʻlishi mumkin.
 
-Haftani oldindan rejalash qulay: tuxum, tvorog, nohot va mosh oqsil byudjetini ushlab turadi. Batafsil [arzon oqsil](/uz/zhurnal/belok-podeshevle-myaso-dorozhaet/) haqidagi maqolada, mahsulotlarning kaloriyasi va oqsilini esa [kalkulyatordan](/uz/kaloriya/) koʻring.
+Haftani oldindan rejalash qulay: tuxum, tvorog, nohot va mosh oqsil byudjetini ushlab turadi. Batafsil [oqsil](/uz/zhurnal/protein-chto-eto-i-kak-pit/) haqidagi maqolada, mahsulotlarning kaloriyasi va oqsilini esa [kalkulyatordan](/uz/kaloriya/) koʻring.

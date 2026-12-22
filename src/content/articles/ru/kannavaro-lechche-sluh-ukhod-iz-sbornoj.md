@@ -17,7 +17,7 @@ sources:
     url: https://sports.ru/football/1117482982-kannavaro-mozhet-vozglavit-lechche-sportitalia.html
   - title: "Kursiv Media Узбекистан: Тренер сборной Узбекистана Каннаваро может возглавить итальянский «Лечче»"
     url: https://uz.kursiv.media/2026-12-21/trener-sbornoj-uzbekistana-kannavaro-mozhet-vozglavit-italyanskij-lechche/
-draft: true
+draft: false
 ---
 
 «Лечче» рассматривает Фабио Каннаваро как нового главного тренера. Об этом 21 декабря сообщил телеканал Sportitalia, а Sports.ru пересказал это сообщение. Клуб остался без тренера после ухода Эузебио Ди Франческо. Запасной вариант, по тому же источнику, — Фабрицио Дель Россо из тренерского штаба.

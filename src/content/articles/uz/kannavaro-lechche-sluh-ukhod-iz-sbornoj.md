@@ -17,7 +17,7 @@ sources:
     url: https://sports.ru/football/1117482982-kannavaro-mozhet-vozglavit-lechche-sportitalia.html
   - title: "Kursiv Media Oʻzbekiston: Kannavaro italiyalik «Lechche»ni boshqarishi mumkin"
     url: https://uz.kursiv.media/2026-12-21/trener-sbornoj-uzbekistana-kannavaro-mozhet-vozglavit-italyanskij-lechche/
-draft: true
+draft: false
 ---
 
 «Lechche» Fabio Kannavaroni bosh murabbiy lavozimiga koʻrib chiqmoqda. Buni 21-dekabr kuni Sportitalia xabar qildi, Sports.ru bu xabarni qayta yozdi. Klub Evzebio Di Franchesko ketganidan keyin murabbiysiz qoldi. Xuddi shu manbaga koʻra, zaxira variant — murabbiylar shtabidan Fabritsio Del Rosso.
