@@ -26,7 +26,7 @@ Oʻzbekistonni Kamilla Rahimova (WTA reytingida 58-oʻrin), Mariya Timofeyeva (6
 
 ## Turnir qachon boshlanadi
 
-Turnir 10-yanvar, yakshanba kuni boshlanadi, final 31-yanvarda. Qurʼa tashlash va birinchi raqiblar eʼlon qilingach, yozamiz. Yaqin haftalardagi boshqa sport tadbirlari [afishada](/uz/kuda-poyti-sport-19-dekabrya-10-yanvarya/), shaxmat yangiligi esa [Sindarovning Firuzjadan gʻalabasi](/uz/zhurnal/sindarov-obygral-firuzhu-speed-chess-chetvertfinal/) haqidagi maqolada.
+Turnir 10-yanvar, yakshanba kuni boshlanadi, asosiy setka oʻyinlari esa Melbourn Park jadvaliga koʻra 17-yanvar (yakshanba) kuni boshlanadi; final 31-yanvarda. Qurʼa tashlash va birinchi raqiblar eʼlon qilingach, yozamiz. Yaqin haftalardagi boshqa sport tadbirlari [afishada](/uz/kuda-poyti-sport-19-dekabrya-10-yanvarya/), shaxmat yangiligi esa [Sindarovning Firuzjadan gʻalabasi](/uz/zhurnal/sindarov-obygral-firuzhu-speed-chess-chetvertfinal/) haqidagi maqolada.
 
 ## Reyting ikkinchi davraga yetadimi
 
