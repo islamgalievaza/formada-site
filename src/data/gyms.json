@@ -21988,11 +21988,99 @@
    "ru": "Ташкент, улица Алишера Навои, 14",
    "uz": "Toshkent, Alisher Navoiy koʻchasi, 14"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "20:00"
+   }
+  ],
   "phone": "+998 93 390 60 90",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/tonusclub_tashkent/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет M — 1 процедура",
+     "uz": "M paket — 1 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 450000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет L — 5 процедур",
+     "uz": "L paket — 5 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 620000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет XL — 8 процедур",
+     "uz": "XL paket — 8 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет XXL — 10 процедур",
+     "uz": "XXL paket — 10 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "программа «Комфорт» — 8 процедур: тонусные столы и роликовый тренажёр",
+     "uz": "«Komfort» dasturi — 8 muolaja: tonus stollari va rolikli trenajyor"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "программа «Кардио» — 8 процедур: велотренажёр, баротренажёр, баланс- и виброплатформа (до 2 тренажёров в день)",
+     "uz": "«Kardio» dasturi — 8 muolaja: velotrenajyor, barotrenajyor, balans- va vibroplatforma (kuniga 2 tagacha)"
+    }
+   },
+   {
+    "kind": "trial",
+    "amount": 50000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пробная тренировка, 1,5 часа",
+     "uz": "sinov mashgʻuloti, 1,5 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1814-тонус-клуб-шайхонтохур",
    "checked": "2026-12-14"
@@ -22006,7 +22094,11 @@
   "amenities": [
    "parking",
    "ac"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Женский оздоровительный клуб. Цены и условия одинаковые в обоих филиалах. На пробной тренировке тренер заводит анкету с противопоказаниями, делает замеры и анализ состава тела и подбирает программу. Ориентир: бывший Минздрав.",
+   "uz": "Ayollar sogʻlomlashtirish klubi. Narxlar ikkala filialda bir xil. Sinov mashgʻulotida murabbiy anketa toʻldiradi, oʻlchov va tana tarkibi tahlilini qiladi hamda dastur tanlaydi. Moʻljal: sobiq Sogʻliqni saqlash vazirligi."
+  }
  },
  {
   "slug": "generals-gym-shayxantaxur",
@@ -29040,11 +29132,99 @@
    "ru": "Ташкент, улица Паркент, 227",
    "uz": "Toshkent, Parkent koʻchasi, 227"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "20:00"
+   }
+  ],
   "phone": "+998 33 380 60 90",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/tonusclub_tashkent/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет M — 1 процедура",
+     "uz": "M paket — 1 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 450000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет L — 5 процедур",
+     "uz": "L paket — 5 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 620000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет XL — 8 процедур",
+     "uz": "XL paket — 8 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 750000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пакет XXL — 10 процедур",
+     "uz": "XXL paket — 10 muolaja"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "программа «Комфорт» — 8 процедур: тонусные столы и роликовый тренажёр",
+     "uz": "«Komfort» dasturi — 8 muolaja: tonus stollari va rolikli trenajyor"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "программа «Кардио» — 8 процедур: велотренажёр, баротренажёр, баланс- и виброплатформа (до 2 тренажёров в день)",
+     "uz": "«Kardio» dasturi — 8 muolaja: velotrenajyor, barotrenajyor, balans- va vibroplatforma (kuniga 2 tagacha)"
+    }
+   },
+   {
+    "kind": "trial",
+    "amount": 50000,
+    "source": "https://www.instagram.com/tonusclub_tashkent/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "пробная тренировка, 1,5 часа",
+     "uz": "sinov mashgʻuloti, 1,5 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2414-тонус-клуб-паркентская",
    "checked": "2026-12-14"
@@ -29054,6 +29234,10 @@
    "lat": 41.311359,
    "lon": 69.334493,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Женский оздоровительный клуб. Цены и условия одинаковые в обоих филиалах. На пробной тренировке тренер заводит анкету с противопоказаниями, делает замеры и анализ состава тела и подбирает программу. Ориентир: не доезжая моста ТАПОиЧ.",
+   "uz": "Ayollar sogʻlomlashtirish klubi. Narxlar ikkala filialda bir xil. Sinov mashgʻulotida murabbiy anketa toʻldiradi, oʻlchov va tana tarkibi tahlilini qiladi hamda dastur tanlaydi. Moʻljal: TAPOiCh koʻprigiga yetmasdan."
   }
  },
  {
