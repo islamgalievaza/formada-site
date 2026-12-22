@@ -31,6 +31,26 @@ const week = Array.from({ length: 7 }, (_, i) => {
   const dd = new Date(iso + 'T00:00:00Z');
   return { iso, n: list.filter((e) => e.date <= iso && (e.end_date ?? e.date) >= iso).length, num: dd.getUTCDate(), wd: i === 0 ? 'сегодня' : i === 1 ? 'завтра' : dd.toLocaleDateString('ru-RU', { weekday: 'short', timeZone: 'UTC' }) };
 });
+// SEO-завод 22.12: ответ на «какие спортивные мероприятия на этой неделе», забеги с регистрацией на Begaem.uz, частые вопросы — всё из данных афиши
+const weekEnd = week[6].iso;
+const thisWeek = list.filter((e) => e.date <= weekEnd && (e.end_date ?? e.date) >= today);
+const dm = (iso: string) => new Date(iso + 'T00:00:00Z').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+const host = (u?: string | null) => { try { return u ? new URL(u).hostname.replace(/^www\./, '') : ''; } catch { return ''; } };
+const begaem = list.filter((e) => host(e.reg_url) === 'begaem.uz');
+const runs = list.filter((e) => e.type === 'run');
+const freeN = list.filter((e) => e.price_uzs === 0).length;
+const plural = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'событие' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 'события' : 'событий');
+const weekLine = thisWeek.length
+  ? `С ${dm(today)} по ${dm(weekEnd)} в афише ${thisWeek.length} ${plural(thisWeek.length)}: ${thisWeek.slice(0, 3).map((e) => `${e.title} (${e.date < today ? 'уже идёт' : dm(e.date)})`).join(', ')}${thisWeek.length > 3 ? ' и другие' : ''}.`
+  : `На ближайшие 7 дней событий в афише нет${list.length ? `; следующее — ${list[0].title}, ${dm(list[0].date)}` : ''}.`;
+const faq = [
+  { q: 'Какие спортивные мероприятия проходят на этой неделе?', a: weekLine },
+  { q: 'Где зарегистрироваться на забег в Ташкенте?', a: runs.length ? `По ссылке «Регистрация» у каждого забега: она ведёт на сайт организатора или на Begaem.uz${begaem.length ? `: через него сейчас идёт запись на ${begaem.length} ${plural(begaem.length)} афиши` : ''}. Ближайший забег — ${runs[0].title}, ${dm(runs[0].date)}.` : 'Сейчас забегов в афише нет. Новые старты мы добавляем, как только организаторы открывают регистрацию.' },
+  { q: 'Есть ли бесплатные спортивные события?', a: freeN ? `Да, ${freeN} ${plural(freeN)} без оплаты: нажмите фильтр «Бесплатно».` : 'Сейчас все события в афише платные или цену нужно уточнять у организатора.' },
+  { q: 'Как добавить своё событие в афишу?', a: 'Пришлите анонс через кнопку внизу страницы. Добавляем бесплатно, если есть дата, место и ссылка организатора.' },
+];
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const descTxt = (thisWeek.length ? `На этой неделе ${thisWeek.length} ${plural(thisWeek.length)} в Ташкенте: ` : 'Спорт в Ташкенте: ') + 'забеги с регистрацией (Begaem.uz и организаторы), турниры, открытые тренировки. Даты и цены.';
 const ld = list.map((e) => ({
   '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
   startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
@@ -40,11 +60,12 @@ const ld = list.map((e) => ({
   url: e.reg_url ?? e.source_url,
 }));
 ---
-<Base lang="ru" title="Спортивная афиша Ташкента: забеги, турниры, тренировки — Formada" description="Куда пойти заниматься спортом в Ташкенте: забеги, шахматные турниры, открытые тренировки, походы и горнолыжный сезон. Даты, цены, регистрация." route="afisha" alts={['ru', 'uz']} noindex={list.length === 0} jsonld={ld}>
+<Base lang="ru" title="Спортивная афиша на неделю: забеги и турниры в Ташкенте" description={descTxt} route="afisha" alts={['ru', 'uz']} noindex={list.length === 0} jsonld={[...ld, faqLd]}>
   <section class="page-head">
     <Crumbs items={items} />
     <h1>Спортивная афиша Ташкента</h1>
     <p class="lead">Забеги, турниры, открытые тренировки и выезды в горы. Только события, которые мы нашли у организаторов, — с датой, ценой и ссылкой на регистрацию.</p>
+    <p class="lead"><b>{weekLine}</b></p>
     <span class="hand">обновляем каждый день</span>
   </section>
 
@@ -96,6 +117,19 @@ const ld = list.map((e) => ({
     })}
   </div>
   <p class="empty" id="empty" hidden>По этому фильтру событий нет. Попробуйте «Все».</p>
+
+  {begaem.length > 0 && (
+    <section class="afisha-more">
+      <h2>Пробежки и забеги с регистрацией на Begaem.uz</h2>
+      <p>Begaem.uz — сервис записи на забеги и беговые тренировки в Узбекистане. Ближайшие события, где запись идёт через него:</p>
+      <ul>{begaem.map((e) => <li><a href={`/ru/afisha/${e.id}/`}>{e.title}</a> — {dm(e.date)}, {price(e)}</li>)}</ul>
+    </section>
+  )}
+
+  <section class="afisha-more">
+    <h2>Частые вопросы</h2>
+    {faq.map((f) => <p><b>{f.q}</b> {f.a}</p>)}
+  </section>
 
   <aside class="cta">
     <p>Проводите забег, турнир или открытую тренировку в Ташкенте? Пришлите анонс — бесплатно добавим в афишу.</p>

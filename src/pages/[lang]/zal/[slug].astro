@@ -56,14 +56,19 @@ if (mMonth) faq.push(ru ? { q: `Сколько стоит месяц в ${name}?
 if (gym.prices.length) faq.push(ru ? { q: 'Можно прийти на одну тренировку?', a: mSingle ? `Да, разовое посещение — ${som(lang, mSingle)}.` : 'Разового посещения в прайсе клуба нет. Уточняйте по телефону.' } : { q: 'Bir martalik kelish mumkinmi?', a: mSingle ? `Ha, bir martalik tashrif — ${som(lang, mSingle)}.` : 'Klub narxlarida bir martalik tashrif yoʻq. Telefon orqali aniqlang.' });
 if (mYear) faq.push(ru ? { q: 'Сколько стоит год?', a: `Годовой абонемент — от ${som(lang, mYear)}.${gym.priceNote ? ' ' + gym.priceNote.ru : ''}` } : { q: 'Yillik abonement qancha?', a: `Yillik abonement — ${som(lang, mYear)} dan.${gym.priceNote ? ' ' + gym.priceNote.uz : ''}` });
 if (firstHours) faq.push(ru ? { q: `Во сколько открывается ${name}?`, a: gym.hours.map((h) => `${h.days.ru}: ${h.open}–${h.close}`).join('; ') + '.' } : { q: `${name} soat nechada ochiladi?`, a: gym.hours.map((h) => `${h.days.uz}: ${h.open}–${h.close}`).join('; ') + '.' });
-if (branches.length) faq.push(ru ? { q: `Сколько филиалов у ${gym.brand}?`, a: `У нас на сайте ${branches.length + 1}: ${[gym, ...branches].map((x) => x.name.ru.replace(gym.brand + ', ', '')).join(', ')}.` } : { q: `${gym.brand} filiallari nechta?`, a: `Saytimizda ${branches.length + 1} ta: ${[gym, ...branches].map((x) => x.name.uz.replace(gym.brand + ', ', '')).join(', ')}.` });
+// SEO-завод 22.12 (вечер): люди ищут «<зал> адрес», «<зал> номер телефона» — отвечаем из карточки, без выдумок
+const inTash = cityOf(gym) === 'tashkent';
+faq.push(ru ? { q: `Где находится ${name}?`, a: `${d.ru}${inTash && d.ru !== 'Ташкент' ? ', Ташкент' : ''}: ${gym.address.ru}.` } : { q: `${name} qayerda joylashgan?`, a: `${d.uz}${inTash && d.uz !== 'Toshkent' ? ', Toshkent' : ''}: ${gym.address.uz}.` });
+if (gym.phone) faq.push(ru ? { q: `Какой номер телефона у ${name}?`, a: `${gym.phone}.` } : { q: `${name} telefon raqami qanday?`, a: `${gym.phone}.` });
+else if (gym.instagram) faq.push(ru ? { q: `Какой номер телефона у ${name}?`, a: 'Телефона в открытых данных клуба нет. Быстрее всего написать клубу в Instagram, ссылка выше.' } : { q: `${name} telefon raqami qanday?`, a: 'Klubning ochiq maʼlumotlarida telefon yoʻq. Klubga Instagram orqali yozish mumkin, havola yuqorida.' });
+if (branches.length) faq.push(ru ? { q: `Сколько филиалов у ${gym.brand}?`, a: `У нас на сайте ${branches.length + 1}: ${[gym, ...branches].map((x) => (x.name.ru === gym.brand ? `${gym.brand} (${districts.find((z) => z.slug === x.district)?.ru ?? x.district})` : x.name.ru.replace(gym.brand + ', ', ''))).join(', ')}.` } : { q: `${gym.brand} filiallari nechta?`, a: `Saytimizda ${branches.length + 1} ta: ${[gym, ...branches].map((x) => (x.name.uz === gym.brand ? `${gym.brand} (${districts.find((z) => z.slug === x.district)?.uz ?? x.district})` : x.name.uz.replace(gym.brand + ', ', ''))).join(', ')}.` });
 const faqLd = faq.length >= 2 ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
 // SEO-завод 22.12.2026: title обещает только то, что есть в карточке (нет цен — нет «цены»); описание — сами часы, цена и адрес
 const hoursTxt = gym.hours.map((h) => `${h.days[lang]} ${h.open}–${h.close}`).join(', ');
 const street = gym.address[lang].split(', ').slice(-2).join(', ');
 const title = gym.prices.length
   ? (ru ? `${name}: цены, часы работы, адрес — Formada` : `${name}: narxlar, ish vaqti, manzil — Formada`)
-  : (ru ? `${name} (${d.ru}): часы работы, адрес, телефон` : `${name} (${d.uz}): ish vaqti, manzil, telefon`);
+  : (ru ? `${name}, ${d.ru}${inTash && d.ru !== 'Ташкент' ? ' (Ташкент)' : ''}: часы работы, адрес${gym.phone ? ', телефон' : gym.instagram ? ', Instagram' : ''}` : `${name}, ${d.uz}${inTash && d.uz !== 'Toshkent' ? ' (Toshkent)' : ''}: ish vaqti, manzil${gym.phone ? ', telefon' : gym.instagram ? ', Instagram' : ''}`);
 const descParts = ru
   ? [`${name} — ${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
   : [`${name} — ${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
