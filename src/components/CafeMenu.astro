@@ -1,0 +1,52 @@
+---
+/** Полное меню сети с ценами. Данные: src/data/cafe-menus.json (tools/import_menus.py, официальные сайты сетей) */
+import raw from '../data/cafe-menus.json';
+interface Item { n: string; u?: string; p: number; g?: number; kcal?: number; v?: number[][] }
+interface Props { slug: string; chain: string; lang?: 'ru' | 'uz' }
+const { slug, chain, lang = 'ru' } = Astro.props;
+const ru = lang === 'ru';
+const menu = (raw as unknown as { menus: Record<string, { url: string; checked: string; sections: { cat: string; items: Item[] }[] }> }).menus[slug];
+const UZ: Record<string, string> = { 'Бургеры': 'Burgerlar', 'Гарниры': 'Garnirlar', 'Горячие напитки': 'Issiq ichimliklar', 'Десерты': 'Desertlar', 'На десерт!': 'Desertlar', 'Детское меню': 'Bolalar menyusi', 'Детское Меню': 'Bolalar menyusi', 'Детям': 'Bolalarga', 'Донеры': 'Donerlar', 'Другое': 'Boshqa', 'Закуски': 'Gazaklar', 'Снеки': 'Gazaklar', 'Комбо': 'Kombo', 'Комбо-сеты': 'Kombo-setlar', 'Сеты': 'Setlar', 'Курочка': 'Tovuq', 'Лаваш': 'Lavash', 'Напитки': 'Ichimliklar', 'Холодные напитки': 'Salqin ichimliklar', 'Пиде и Лаваш': 'Pide va lavash', 'Пицца': 'Pitsa', 'Салаты': 'Salatlar', 'Соус': 'Souslar', 'Соусы': 'Souslar', 'Сэндвичи': 'Sendvichlar', 'Сэндвич': 'Sendvichlar', 'Хагги': 'Haggi', 'Хот-доги': 'Hot-doglar', 'Хот-дог': 'Hot-doglar', 'Лонгеры/Хот-дог': 'Longer va hot-dog', 'Шаурма': 'Shaurma', 'Лестеры': 'Lesterlar', 'Бокс на компанию': 'Davra uchun box', 'Мини Box': 'Mini box' };
+const DR = /напитк|соус/i;
+const money = (x: number) => String(x).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
+const cur = ru ? 'сум' : 'soʻm';
+const kk = ru ? 'ккал' : 'kkal';
+const secs = menu ? [...menu.sections].sort((a, b) => Number(DR.test(a.cat)) - Number(DR.test(b.cat))) : [];
+const date = menu ? new Date(menu.checked).toLocaleDateString(ru ? 'ru-RU' : 'uz-Latn-UZ', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+---
+{menu && (
+  <section class="cmenu" id="menu">
+    <h2>{ru ? `Меню ${chain} с ценами` : `${chain} menyusi va narxlari`}</h2>
+    <p class="cmenu-d">{ru ? `Цены с сайта сети на ${date}, Ташкент. В зале и у служб доставки могут отличаться.` : `Narxlar tarmoq saytidan, ${date} holatiga, Toshkent. Zalda va yetkazib berishda farq qilishi mumkin.`} <a href={menu.url} rel="nofollow noopener">{new URL(menu.url).hostname}</a></p>
+    <div class="cmenu-g">
+      {secs.map((s) => (
+        <details open={!DR.test(s.cat)}>
+          <summary><h3>{ru ? s.cat : (UZ[s.cat] ?? s.cat)}</h3><span>{s.items.length}</span></summary>
+          <ul>
+            {s.items.map((i) => (
+              <li>
+                <span class="cm-n">{ru ? i.n : (i.u ?? i.n)}{(i.g || i.kcal) && <small>{[i.g && !DR.test(s.cat) ? `${i.g} ${ru ? 'г' : 'g'}` : '', i.kcal ? `${i.kcal} ${kk}` : ''].filter(Boolean).join(' · ')}</small>}{i.v && <small>{i.v.map(([d, p]) => `${d} ${ru ? 'см' : 'sm'} — ${money(p)}`).join(' · ')}</small>}</span>
+                <b class="cm-p">{i.v ? (ru ? 'от ' : '') : ''}{money(i.p)} {cur}{i.v && !ru ? 'dan' : ''}</b>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </div>
+  </section>
+)}
+<style>
+  .cmenu { margin: 40px 0; }
+  .cmenu-d { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+  .cmenu-g { columns: 2; column-gap: 32px; }
+  .cmenu details { break-inside: avoid-column; margin: 0 0 20px; border-top: 2px solid var(--fg); }
+  .cmenu summary { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; cursor: pointer; }
+  .cmenu summary h3 { margin: 0; font-size: 19px; }
+  .cmenu summary span { color: var(--muted); font-size: 14px; }
+  .cmenu ul { list-style: none; margin: 0; padding: 0; }
+  .cmenu li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-top: 1px solid var(--line); margin: 0; }
+  .cm-n { min-width: 0; overflow-wrap: anywhere; }
+  .cm-n small { display: block; color: var(--muted); font-size: 13px; }
+  .cm-p { white-space: nowrap; font-weight: 700; }
+  @media (max-width: 760px) { .cmenu-g { columns: 1; } }
+</style>

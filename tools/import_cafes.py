@@ -19,5 +19,8 @@ for d in rows:
 out = sorted(chains.values(), key=lambda c: -len(c["dishes"]))
 for c in out:
     c["dishes"].sort(key=lambda x: x["kcal"])
+# сети, которые приходят не из базы бота (Bellissimo — tools/import_menus.py), не терять
+prev = json.loads((ROOT / "src/data/cafes.json").read_text(encoding="utf-8"))["chains"]
+out += [c for c in prev if c["slug"] not in {x["slug"] for x in out}]
 (ROOT / "src/data/cafes.json").write_text(json.dumps({"source": SRC.name, "checked": "2026-12-01", "chains": out}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(SRC.name, "→", len(out), "сетей,", sum(len(c["dishes"]) for c in out), "блюд")
