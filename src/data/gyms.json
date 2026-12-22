@@ -30624,11 +30624,97 @@
    "ru": "Ташкент, улица Катта Хирмонтепа, 18А",
    "uz": "Toshkent, Katta Xirmontepa koʻchasi, 18A"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   },
+   {
+    "code": "Sa-Su",
+    "days": {
+     "ru": "Сб–Вс",
+     "uz": "Sha–Ya"
+    },
+    "open": "17:00",
+    "close": "19:00"
+   }
+  ],
   "phone": "+998 91 166 90 80",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/crosslifting_club/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/crosslifting_club/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "мужской абонемент",
+     "uz": "erkaklar abonementi"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/crosslifting_club/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "женский абонемент",
+     "uz": "ayollar abonementi"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/crosslifting_club/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "закрытая женская группа: Пн, Ср, Пт 15:30–16:30",
+     "uz": "yopiq ayollar guruhi: Du, Ch, Ju 15:30–16:30"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/crosslifting_club/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "разовая тренировка",
+     "uz": "bir martalik mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1620000,
+    "source": "https://www.instagram.com/crosslifting_club/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, оплата сразу за 3 месяца",
+     "uz": "erkaklar, 3 oyga birdaniga"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1350000,
+    "source": "https://www.instagram.com/crosslifting_club/",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, оплата сразу за 3 месяца",
+     "uz": "ayollar, 3 oyga birdaniga"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2503-crosslifting-club",
    "checked": "2026-12-14"
@@ -30648,7 +30734,11 @@
    "music",
    "kids_ok",
    "ac"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Групповые тренировки по кроссфиту. В будни группы в 7:00, 8:00, 9:00, 18:00, 19:00, 20:00 и 21:00, в выходные — в 17:00 и 18:00. Можно заниматься по 1Fit и Push30.",
+   "uz": "Krossfit boʻyicha guruh mashgʻulotlari. Ish kunlari guruhlar 7:00, 8:00, 9:00, 18:00, 19:00, 20:00 va 21:00 da, dam olish kunlari — 17:00 va 18:00 da. 1Fit va Push30 orqali ham kelish mumkin."
+  }
  },
  {
   "slug": "sabur-team",
