@@ -15,7 +15,7 @@ date: 2026-12-22
 sources:
   - title: "Stadion.uz: Sindarov chorak finalda Firuzja ustidan ishonchli gʻalabaga erishdi"
     url: https://stadion.uz/news/detail/595722
-draft: true
+draft: false
 ---
 
 Jahon chempioni Javohir Sindarov Speed Chess Championship chorak finalida fransiyalik Alireza Firuzjani yengdi. Umumiy hisob — 14 va 8, oʻzbek grossmeyster foydasiga. Uchrashuv 21-dekabrda oʻtdi, natijani Stadion.uz xabar qildi. Sindarov dekabrda Gukeshni yengib jahon chempioni boʻlgan ([tafsilot](/uz/zhurnal/karpov-o-pobede-sindarova/)).
