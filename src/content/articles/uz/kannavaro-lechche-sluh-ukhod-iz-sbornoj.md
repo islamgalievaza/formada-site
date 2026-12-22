@@ -20,7 +20,7 @@ sources:
 draft: true
 ---
 
-«Lechche» Fabio Kannavaroni bosh murabbiy lavozimiga koʻrib chiqmoqda. Buni 21-dekabr kuni Sportitalia xabar qildi, Sports.ru uning X dagi postini keltirdi. Klub Evzebio Di Franchesko ketganidan keyin murabbiysiz qoldi. Xuddi shu manbaga koʻra, zaxira variant — murabbiylar shtabidan Fabritsio Del Rosso.
+«Lechche» Fabio Kannavaroni bosh murabbiy lavozimiga koʻrib chiqmoqda. Buni 21-dekabr kuni Sportitalia xabar qildi, Sports.ru bu xabarni qayta yozdi. Klub Evzebio Di Franchesko ketganidan keyin murabbiysiz qoldi. Xuddi shu manbaga koʻra, zaxira variant — murabbiylar shtabidan Fabritsio Del Rosso.
 
 Insayder Nikolo Skiraning aytishicha (Kursiv Media keltirgan), Kannavaro klubni boshqarishga tayyor. Uning maʼlumotiga koʻra, shartnoma 2027-yil iyunigacha, «Lechche» Seriya Ada qolsa, 2028-yilgacha avtomatik uzayadi. Hozir jamoa 16 turdan keyin 16-oʻrinda, 13 ochko toʻplagan.
 
@@ -32,4 +32,4 @@ Ilgari ommaviy axborot vositalari teskarisini ham yozgan: murabbiyni kamida Osiy
 
 ## Ehtimol rost, lekin hozircha mish-mish
 
-Bizning bahomiz — «ehtimol rost»: ikki italiyalik manba bir xil ismni aytmoqda, klubga esa murabbiy hozir kerak. Biroq rasmiy bayonotgacha bu mish-mish: na «Lechche», na OʻFA hech narsani tasdiqlamadi. Ketish sodir boʻlsa, terma jamoa Osiyo kubogiga bir necha oy qolganda yangi murabbiy topishi kerak; rasmiy soʻzlar chiqqach maqolani toʻldiramiz.
+Bizning bahomiz — «ehtimol rost»: ikki italiyalik manba bir xil ismni aytmoqda, klubga esa murabbiy hozir kerak. Biroq rasmiy bayonotgacha bu mish-mish: na «Lechche», na OʻFA hech narsani tasdiqlamadi. Ketish sodir boʻlsa, terma jamoa Osiyo kubogiga (u 2027-yil 23-dekabrga koʻchirilgan) taxminan bir yil qolganda yangi murabbiy topishi kerak; rasmiy soʻzlar chiqqach maqolani toʻldiramiz.

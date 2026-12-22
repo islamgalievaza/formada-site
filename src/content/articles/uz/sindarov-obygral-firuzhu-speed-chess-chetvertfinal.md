@@ -8,7 +8,7 @@ kicker: "14:8"
 summary:
   - "Sindarov Speed Chess Championship chorak finalida Alireza Firuzjani 14:8 hisobida yengdi"
   - "Firuzja favorit hisoblangan, tezkor shaxmat uning kuchli tomoni"
-  - "Yarim finalda Sindarov Denis Lazavik bilan oʻynaydi, ikkinchisida — Karlsen va Sarin"
+  - "Yarim finalda Sindarov Denis Lazavik bilan oʻynaydi, ikkinchisida, Stadion.uz maʼlumotiga koʻra, — Karlsen va Sarin"
   - "Yarim final va final 2027-yil 5–7 fevralda Londonda boʻladi"
 rubric: sport
 date: 2026-12-22
@@ -28,7 +28,7 @@ Firuzja tezkor shaxmatda eng kuchlilardan, shuning uchun uni favorit deb atashga
 
 ## Keyingi raqib kim
 
-Yarim finalda Sindarov Denis Lazavik bilan oʻynaydi. Ikkinchi yarim finalda Magnus Karlsen va Nihal Sarin uchrashadi. Yarim final va final 2027-yil 5–7 fevralda Londonda oʻtkaziladi.
+Yarim finalda Sindarov Denis Lazavik bilan oʻynaydi. Ikkinchi yarim finalda, Stadion.uz maʼlumotiga koʻra, Magnus Karlsen Nihal Sarin bilan oʻynaydi. Yarim final va final 2027-yil 5–7 fevralda Londonda oʻtkaziladi.
 
 ## Bu gʻalaba nega muhim
 
