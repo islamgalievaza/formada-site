@@ -7,8 +7,7 @@ description: "Professional futbol ligasi «Andijon» va «Surxon» klublariga qo
 kicker: "Futbol"
 summary:
   - "Professional futbol ligasi Instagramda «Andijon» va «Surxon» uchun yangi futbolchilarni roʻyxatdan oʻtkazish taqiqlari olib tashlanganini maʼlum qildi"
-  - "Shu kuni «Andijon» «Dinamo»dan yarim himoyachi Jahongir Abdusalomovni jalb qilganini eʼlon qildi"
-  - "Abdusalomov bilan shartnoma 1,5 yilga, u 27 yoshda"
+  - "Shu kuni «Andijon» andijonlik Jahongir Abdusalomov qaytganini eʼlon qildi"
 rubric: sport
 date: 2026-12-22
 sources:
@@ -21,9 +20,7 @@ draft: true
 
 Professional futbol ligasi 22-dekabr kuni Instagramda «Andijon» va «Surxon» klublariga yangi futbolchilarni roʻyxatdan oʻtkazish boʻyicha qoʻyilgan taqiqlar olib tashlanganini maʼlum qildi. Taqiq nima uchun va qancha muddatga qoʻyilgani postda yozilmagan.
 
-«Andijon» uchun bu muhim. Klub mavsum oldidan faol kuchaymoqda, shu kuni esa jamoa yarim himoyachi Jahongir Abdusalomovni jalb qilganini eʼlon qildi; shartnoma 1,5 yilga.
-
-Abdusalomov 1999-yil 21-mayda Andijon viloyatining Xonobod shahrida tugʻilgan, yaʼni oʻz hududiga qaytgan. U avval «Bunyodkor», «Mash'al», «Yangiyer», «Surxon» va «Dinamo»da oʻynagan. Oʻtgan mavsumda «Dinamo» safida Superligada 28 uchrashuvda maydonga tushib, 2 gol urgan va 6 ta golli pas* bergan.
+«Andijon» uchun bu muhim. Klub mavsum oldidan faol kuchaymoqda, shu kuni esa klub andijonlik Jahongir Abdusalomov qaytganini eʼlon qildi.
 
 Barcha maʼlumotlar liga va klub postlaridan olingan.
 
@@ -31,6 +28,4 @@ Barcha maʼlumotlar liga va klub postlaridan olingan.
 
 Taqiqning olib tashlanishi «Andijon»ga qoʻl ochadi: klub jalb qilgan va jalb qilmoqchi boʻlgan futbolchilarni rasman roʻyxatdan oʻtkazishi mumkin. Bizningcha, «Andijon»ning transfer kampaniyasi endi tezlashadi. «Surxon» uchun ham xabar yaxshi, biroq klub kimni olmoqchi ekani hozircha nomaʼlum.
 
-<i>* Golli pas — oʻyinchi bergan paslardan keyin hamjamoa gol uradi.</i>
-
-Oʻqing: [«Andijon» «Nasaf»dan himoyachi Gʻaybullayevni jalb qildi](/uz/zhurnal/andijon-gajbullaev-nasaf-perehod/) va [«Andijon» Roʻziyev va Mamasidiqovni jalb qildi](/uz/zhurnal/andijon-ruziev-mamasidikov-transfery-2027/).
+Oʻqing [«Andijon» «Nasaf»dan himoyachi Gʻaybullayevni jalb qildi](/uz/zhurnal/andijon-gajbullaev-nasaf-perehod/) va [«Andijon» Roʻziyev va Mamasidiqovni jalb qildi](/uz/zhurnal/andijon-ruziev-mamasidikov-transfery-2027/).
