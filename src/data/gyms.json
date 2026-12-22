@@ -19869,7 +19869,74 @@
   "phone": "+998 90 066 99 11",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/artha.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://t.me/artha_uz/8325",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение любого урока",
+     "uz": "istalgan darsga bir martalik tashrif"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://t.me/artha_uz/8325",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "4 занятия на 2 недели, любые направления",
+     "uz": "2 haftaga 4 mashgʻulot, istalgan yoʻnalish"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 880000,
+    "source": "https://t.me/artha_uz/8325",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "8 занятий в месяц, любые направления, заморозка 5 дней",
+     "uz": "oyiga 8 mashgʻulot, istalgan yoʻnalish, 5 kun muzlatish"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1200000,
+    "source": "https://t.me/artha_uz/8325",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "12 занятий в месяц, любые направления, заморозка 5 дней",
+     "uz": "oyiga 12 mashgʻulot, istalgan yoʻnalish, 5 kun muzlatish"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3200000,
+    "source": "https://t.me/artha_uz/8325",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "36 занятий на 3 месяца, заморозка 2 недели",
+     "uz": "3 oyga 36 mashgʻulot, 2 hafta muzlatish"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 370000,
+    "source": "https://t.me/artha_uz/8325",
+    "checked": "2026-12-22",
+    "byClub": true,
+    "note": {
+     "ru": "детская йога, 4 занятия",
+     "uz": "bolalar yogasi, 4 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1639-artha-центр-йоги",
    "checked": "2026-12-14"
@@ -19887,7 +19954,11 @@
    "ac",
    "music",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Абонементы действуют на классы основного расписания. Лекции, мастер-классы и практики с приглашёнными преподавателями — по отдельной цене. Расписание и запись — у администратора в Telegram @artha_team. При центре есть вег-кафе и коворкинг.",
+   "uz": "Abonementlar asosiy jadvaldagi darslarga amal qiladi. Ma'ruzalar, master-klasslar va mehmon ustozlar amaliyoti — alohida narxda. Jadval va yozilish — Telegramda @artha_team administratorida. Markazda veg-kafe va kovorking bor."
+  }
  },
  {
   "slug": "studiya-baleta-i-sovremennogo-tantsa-marii-levitskoy",
