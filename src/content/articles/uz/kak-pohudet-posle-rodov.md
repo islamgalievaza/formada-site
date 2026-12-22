@@ -19,63 +19,60 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/physical-activity
   - title: "JSST: sogʻlom ovqatlanish (axborot byulleteni)"
     url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+updated: 2026-12-22
 draft: false
 ---
 
-Tugʻruqdan keyin koʻp ayollar koʻzguga qarab, «hammasini avvalgidek» imkon qadar tez qaytargisi keladi. Bu tushunarli. Lekin tana toʻqqiz oy qayta qurildi, keyin tugʻruqni boshdan kechirdi — unga vaqt kerak. Bu qoʻllanma tugʻruqdan keyin oʻzingizga va bolaga zarar yetkazmasdan qanday ozish haqida. U shifokor oʻrnini bosmaydi: har qanday oʻzgarishni ginekolog koʻrigidan keyin, emizayotgan boʻlsangiz — pediatr yoki emizish boʻyicha maslahatchi tavsiyalarini hisobga olib boshlang.
+Tugʻruqdan keyin koʻp ayollar koʻzguga qarab, hammasini avvalgidek qaytargisi keladi, imkon qadar tez. Bu tushunarli. Lekin tana toʻqqiz oy qayta qurildi, keyin tugʻruqni boshdan kechirdi, unga vaqt kerak. Bu qoʻllanma tugʻruqdan keyin oʻzingizga va bolaga zarar bermay qanday ozishni tushuntiradi. Shifokor oʻrnini bosmaydi. Har qanday oʻzgarishni ginekolog koʻrigidan keyin boshlang, emizayotgan boʻlsangiz pediatr yoki emizish boʻyicha maslahatchi tavsiyasini ham hisobga oling.
 
-## Qancha vazn oʻzi ketadi
+## Nega vazn bir yoʻla ketmaydi
 
-Vaznning bir qismi tugʻruqdan keyin darhol ketadi: bola, yoʻldosh, homila suvi. Birinchi haftalarda homiladorlik davrida yigʻilgan suyuqlik ham chiqadi. Keyin vazn sekinroq va hammada har xil kamayadi.
+Birinchi qismi oʻzi ketadi: bola, yoʻldosh, homila suvi, keyin homiladorlikda yigʻilgan ortiqcha suyuqlik. Keyin vazn sekin kamayadi va hammada har xil.
 
-Yarim yildan keyin hali oldingi vazningizga qaytmagan boʻlsangiz, bu normal. Koʻp ayollarga buning uchun 6 oydan bir yilgacha va undan koʻproq vaqt ketadi. Oʻzingizni «bir oyda press chiqdi» degan blogerlar bilan solishtirish maʼnosiz.
+Yarim yildan keyin ham eski shimingiz sigʻmasa, bu normal. Koʻp ayollarga olti oydan bir yilgacha, baʼzan undan ham koʻp vaqt ketadi. «Bir oyda press chiqdi» deydigan blogerlar sizga moʻljal emas.
 
-## Qachon ozishni boshlash mumkin
+## Qachondan boshlash mumkin
 
 | Davr | Nima qilish kerak |
 |---|---|
-| Birinchi 6–8 hafta | tiklanish: uyqu, normal ovqat, sayr, dieta va sportsiz |
-| Shifokor koʻrigidan keyin (odatda 6–8 hafta) | asta-sekin faollik va kerak boʻlsa yumshoq defitsit qoʻshish |
-| Kesarcha kesishdan keyin | muddatni shifokor surishi mumkin, odatda tiklanish uzoqroq |
-| 3–6 oydan keyin | hammasi yaxshi va sut barqaror boʻlsa, yuklamani oshirish mumkin |
+| Birinchi 6–8 hafta | Tiklanish: uxlash, normal ovqatlanish, sayr. Dieta va sportsiz |
+| Shifokor koʻrigidan keyin (odatda 6–8 haftada) | Asta-sekin harakat qoʻshish va kerak boʻlsa yumshoq defitsit* |
+| Kesarcha kesishdan keyin | Muddatni shifokor surishi mumkin, tiklanish odatda uzoqroq |
+| 3–6 oydan keyin | Hammasi yaxshi va sut yetarli boʻlsa, yuklamani oshirish mumkin |
 
-Asoratlar boʻlgan boʻlsa — kuchli qon yoʻqotish, kamqonlik, bosim, homiladorlik diabeti — rejani shifokor tuzadi.
+Kuchli qon yoʻqotish, kamqonlik, yuqori bosim yoki homiladorlik diabeti boʻlgan boʻlsa, rejani shifokor tuzadi.
+
+<i>* DEFITSIT — tanangiz sarflaganidan sal kamroq yeyish, vazn esa sekin tushadi.</i>
 
 ## Emizganda qancha yeyish kerak
 
-Koʻkrak suti bilan emizish qoʻshimcha energiya talab qiladi — faqat koʻkrak suti bilan boqishda kuniga oʻrtacha taxminan 400–500 kkal. Shuning uchun emizikli onaga homiladorlikdan oldingidan koʻproq ovqat kerak.
+Sut ishlab chiqarish energiya talab qiladi. Faqat koʻkrak suti bilan boqishda bu kuniga oʻrtacha taxminan 400–500 kkal. Shuning uchun emizikli onaga homiladorlikdan oldingidan koʻproq ovqat kerak, och qolish mumkin emas. Keskin defitsitdan kuch tushadi, baʼzilarda sut ham kamayadi.
 
-Muhim jihatlar:
+Ortiqchasini olib tashlash yetadi, yaʼni shirinlik, pishiriq va shirin ichimliklarni. Asosiy ovqatni kesmang, kaloriyani raqamigacha sanash odatda shart emas. Emizikli onalar uchun tez-tez aytiladigan moʻljal 1800 kkal dan kam emas, lekin oʻz raqamingizni shifokor bilan kelishing. Surʼat haftasiga 0,5 kg gacha, vazn tezroq ketsa koʻproq yeng. Chanqaganda iching va siydik och rangda boʻlishini kuzating. Taxminiy meʼyorni [suv kalkulyatori](/uz/kalkulyator/voda/) koʻrsatadi.
 
-- **Och qolish va qattiq dietalarsiz.** Keskin defitsit kuchni, baʼzilarda esa sut miqdorini ham kamaytirishi mumkin.
-- **Yumshoq defitsit.** Shifokor qarshi boʻlmasa, ortiqchasini — shirinlik, pishiriqlar, shirin ichimliklarni olib tashlash va asosiy ovqatni kesmaslik yetarli. Odatda kaloriyani raqamgacha hisoblash shart emas.
-- **1800 kkal dan kam emas** — emizikli onalar uchun keng tarqalgan moʻljal, lekin aniq raqamni shifokor bilan muhokama qilgan maʼqul.
-- **Haftasiga 0,5 kg gacha surʼat.** Vazn tezroq ketsa — koʻproq yeng.
-- **Chanqaganda iching.** Emizikli ayolga koʻproq suyuqlik kerak. Moʻljalni [suv kalkulyatorida](/uz/kalkulyator/voda/) koʻrish mumkin, lekin asosiysi — xohlaganda ichish va siydik och rangda boʻlishini kuzatish.
+## Oqsil: emizikli onaga qancha kerak
 
-## Emizikli onaga qancha oqsil kerak
+Emizganda oqsilga ehtiyoj odatdagidan yuqori. Eng oson yoʻli: har ovqatga oqsilli narsa qoʻshing, tuxum, tvorog, qatiq, goʻsht, baliq yoki mosh boʻlsin. Oʻz vazningizga aniq raqamni [oqsil kalkulyatorida](/uz/kalkulyator/belok/) chamalab, shifokorga koʻrsating. Oqsil uzoqroq toʻq tutadi, shirinlik tortganda bu qutqaradi.
 
-Emizganda oqsilga ehtiyoj odatdagidan yuqori. Oddiy moʻljal — har ovqatda oqsilli mahsulot: tuxum, tvorog, qatiq, goʻsht, baliq, mosh. Oʻz vazningizga aniq raqamni [oqsil kalkulyatorida](/uz/kalkulyator/belok/) chamalab, shifokor bilan muhokama qilish mumkin. Oqsil uzoqroq toʻq turishga ham yordam beradi — shirin gazak yegingiz kelganda bu foydali.
+## Emizikli ona nima yeydi
 
-## Emizikli ona nima yeyishi kerak
-
-Oddiy uy ovqati mos keladi. Asosi — oqsil, sabzavot, yorma, sut mahsulotlari, mevalar.
+Oddiy uy ovqati mos. Asosi oqsil, sabzavot, yorma, sut mahsulotlari va mevalar.
 
 | Nima | Misollar |
 |---|---|
 | Har ovqatda oqsil | tovuq, mol goʻshti, baliq, tuxum, tvorog, qatiq, mosh, yasmiq |
-| Sabzavot va mevalar | qovoq, sabzi, karam, lavlagi, koʻkatlar, olma, xurmo |
+| Sabzavot va mevalar | qovoq, sabzi, karam, lavlagi, koʻkat, olma, xurmo |
 | Yormalar | grechka, suli, guruch, jigarrang guruch |
 | Sut mahsulotlari | tvorog, qatiq, kefir, suzma |
-| Yogʻlar | ozgina yogʻ, yongʻoq — kuniga bir hovuch |
+| Yogʻlar | ozgina yogʻ, kuniga bir hovuch yongʻoq |
 
-Shoʻrva, mastava, dimlama, goʻshtli grechka — emizikli ona uchun normal ovqat. Somsa, har kuni choyxonaning yogʻli palovi, har choyga shirinlik — maqsad ozish boʻlsa, kamaytirgan maʼqul. Odatiy taomlar kaloriyasini [taomlar kaloriyasi jadvalida](/uz/kaloriya/) koʻrish mumkin.
+Shoʻrva, mastava, dimlama va goʻshtli grechka emizikli onaga mos. Somsa, har kungi yogʻli choyxona palovi va har choyga shirinlikni maqsad ozish boʻlsa kamaytirgan yaxshi. Odatiy taomlar kaloriyasi [kaloriya jadvalida](/uz/kaloriya/) bor.
 
-Mahsulotlarni «bola uchun» chiqarib tashlash (karam, dukkaklilar, mevalar) haqida pediatrdan soʻrang. Sababsiz ularni chiqarish shart emas, ortiqcha taqiqlar esa faqat ovqatni kambagʻallashtiradi.
+Karam, dukkakli yoki mevani «bola uchun» sababsiz chiqarib tashlamang, pediatrdan soʻrang. Ortiqcha taqiqlar ovqatni kambagʻallashtiradi, xolos.
 
-## Emizikli ona uchun kun namunasi
+## Kun namunasi
 
-Bu shunchaki misol, qatʼiy hisobsiz. Porsiyalar taxminiy — ochlikka qarab yeng.
+Bu moʻljal, qatʼiy hisobsiz. Porsiyalarni ochlikka qarab oling.
 
 | Ovqat | Nima |
 |---|---|
@@ -84,41 +81,39 @@ Bu shunchaki misol, qatʼiy hisobsiz. Porsiyalar taxminiy — ochlikka qarab yen
 | Tushlik | shoʻrva yoki mastava, bir boʻlak non, yangi sabzavot salati |
 | Gazak | qatiq, banan |
 | Kechki ovqat | tovuq yoki baliq, grechka, dimlangan sabzavot |
-| Tunda emizganda | suv, och boʻlsangiz — kefir yoki tvorog |
+| Tunda emizganda | suv, och boʻlsangiz kefir yoki tvorog |
 
-Emizish paytida bir qoʻl bilan yeyish mumkin boʻlgan narsalarni yaqin tuting: tvorog, tuxum, toʻgʻralgan meva, yongʻoq. Shunda kechga borib och qolib, yarim paket pechenye yeb qoʻyish ehtimoli kamroq.
+Emizayotganda bir qoʻl bilan yeyiladigan narsani yaqin tuting. Tvorog, tuxum, toʻgʻralgan meva, yongʻoq yaxshi. Shunda kechga borib yarim paket pechenye yeb qoʻymaysiz.
 
-## Emizish davrida nima mumkin emas
+## Nima mumkin emas
 
-- **Ozdiruvchi choylar, «detoks» va kapsulalar.** Koʻp oʻtlar va moddalar sutga oʻtadi, bunday vositalarning tarkibi esa koʻpincha nomaʼlum. Batafsil — [choy va yogʻ yoquvchilar tahlilimizda](/uz/zhurnal/chay-kapsuly-zhiroszhigateli-dlya-pohudeniya/).
-- **Intervalli ochlik (faqat maʼlum soatlarda ovqatlanish) va och qolish** — shifokor bilan kelishmasdan.
-- **Ozdiruvchi dorilar** — faqat shifokor toʻgʻridan-toʻgʻri ruxsat bersa.
-- **Ketoda uglevodni keskin kesish** — buni ham shifokor bilan muhokama qiling.
+Ozdiruvchi choy, «detoks» va kapsulalar mumkin emas, chunki koʻp oʻt va moddalar sutga oʻtadi, tarkibi esa koʻpincha nomaʼlum. Batafsil [choy va yogʻ yoquvchilar tahlilimizda](/uz/zhurnal/chay-kapsuly-zhiroszhigateli-dlya-pohudeniya/). Intervalli ochlik* va och qolishni shifokor bilan kelishing. Ketoda uglevodni keskin kesish ham shunday. Ozdiruvchi dorilarni faqat shifokor toʻgʻridan-toʻgʻri ruxsat bersa ichish mumkin.
+
+<i>* INTERVALLI OCHLIK — faqat belgilangan soatlarda ovqatlanish, qolgan vaqtda yemaslik.</i>
 
 ## Tugʻruqdan keyin mashqlar
 
-JSST tugʻruqdan keyin ayollarga shifokor ruxsat bergach, asta-sekin faollikka qaytishni — haftasiga taxminan 150 daqiqa oʻrtacha yuklamani maslahat beradi. Shunday boshlagan yaxshi:
+JSST shifokor ruxsat bergach faollikka asta-sekin qaytishni maslahat beradi, haftasiga taxminan 150 daqiqa oʻrtacha yuklama. Tartib oddiydan murakkabga.
 
-1. **Aravacha bilan sayr** — oʻzingizni yaxshi his qilsangiz, birinchi haftalardanoq. 20–30 daqiqa, keyin koʻproq.
-2. **Chanoq tubi mushaklari va nafas** — ginekolog yoki reabilitolog koʻrsatadigan mashqlar.
-3. **Shifokor ruxsatidan keyin** — oʻz vazni bilan yengil kuch mashqlari: [dumba koʻprigi](/uz/uprazhnenie/yagodichnyy-most-na-polu/), oʻtirib-turish, rezina bilan tortish.
-4. **Yugurish, sakrash, ogʻir vaznlar** — keyinroq, chanoq tubi va qorin mushaklari tiklanganda.
+1. Oʻzingizni yaxshi his qilsangiz, birinchi haftalardanoq aravacha bilan sayr qiling. Avval 20–30 daqiqa, keyin koʻproq.
+2. Chanoq tubi mushaklari va nafas ustida ishlang. Mashqlarni ginekolog yoki reabilitolog koʻrsatadi.
+3. Shifokor ruxsati bilan oʻz vazni bilan yengil kuch mashqlari qoʻshing: [dumba koʻprigi](/uz/uprazhnenie/yagodichnyy-most-na-polu/), oʻtirib-turish, rezina bilan tortish.
+4. Yugurish, sakrash va ogʻir vaznlarni chanoq tubi va qorin mushaklari tiklangunicha qoldiring.
 
-**Diastaz** — qorin toʻgʻri mushaklarining ajralishi — homiladorlikdan keyin koʻp uchraydi. Chalqancha yotib boshni koʻtarganda qorin oʻrtasida «tirqish» yoki boʻrtib chiqish koʻrinsa, press mashq qilishdan oldin shifokorga koʻrining. Bunday holda klassik buralishlar zarar qilishi mumkin.
+Diastaz* alohida gap. Chalqancha yotib boshni koʻtarganda qorin oʻrtasida tirqish yoki boʻrtma koʻrinsa, avval shifokorga, keyin pressga. Bunday holda klassik buralishlar zarar qilishi mumkin.
 
-Toʻxtab shifokorga borish kerakligi belgilari: yuklamadan keyin qon ketishi, chanoq yoki chokda ogʻriq, sakraganda siydik tomishi, qorin pastida ogʻirlik.
+Mashqdan keyin qon ketsa, chanoq yoki chok ogʻrisa, sakraganda siydik tomsa yoki qorin pasti ogʻirlashsa, toʻxtang va shifokorga boring.
+
+<i>* DIASTAZ — qorin toʻgʻri mushaklarining ajralishi, homiladorlikdan keyin koʻp uchraydi.</i>
 
 ## Uyqu va charchoq
 
-Emizikli bola bilan normal uyqu deyarli boʻlmaydi, bu esa ishtaha va kuchga taʼsir qiladi. Shu holatda oʻzingizni qattiq dieta va har kungi mashqlar bilan «tugatishga» urinmang. Oddiy qoida: hech boʻlmasa baʼzan bola uxlaganda uxlang va yaqinlaringizdan yordam soʻrang.
+Emizikli bola bilan normal uxlash deyarli mumkin emas, bu ishtaha va kuchga taʼsir qiladi. Oʻzingizni qattiq dieta va har kungi mashq bilan tugatmang. Hech boʻlmasa baʼzan bola uxlaganda uxlang va yaqinlaringizdan yordam soʻrang.
 
 ## Qachon shifokorga borish kerak
 
-- Normal ovqatlanishga qaramay, tugʻruqdan 6–12 oy oʻtib vazn ketmasa yoki oshsa.
-- Doimiy holsizlik, soch toʻkilishi, sovuq qotish yoki aksincha yurak tez urishi va terlash — tugʻruqdan keyingi tireoidit boʻladi.
-- Kuchli holsizlik va rangparlik — gemoglobinni tekshiring.
-- Ikki haftadan uzoq tushkun kayfiyat, yigʻlash, xavotir — bu tugʻruqdan keyingi depressiya boʻlishi mumkin. U davolanadi va bunda uyaladigan joyi yoʻq.
+Normal ovqatlanishga qaramay, tugʻruqdan 6–12 oy oʻtib vazn ketmasa yoki oshsa, koʻrikdan oʻting. Doimiy holsizlik, soch toʻkilishi, sovuq qotish yoki aksincha yurak urishi va terlash boʻlsa kechiktirmang. Bu tugʻruqdan keyingi tireoidit (qalqonsimon bez yalligʻlanishi) boʻlishi mumkin. Kuchli holsizlik va rangparlik gemoglobinni tekshirish sababi. Ikki haftadan uzoq tushkun kayfiyat, yigʻlash va xavotir tugʻruqdan keyingi depressiya boʻlishi mumkin. U davolanadi, uyalishga oʻrin yoʻq.
 
-## Asosiysi
+## Xulosa
 
-Tugʻruqdan keyin birinchi maqsad — tiklanish va kuch yigʻish. Eski shimlar kutib turadi: imkon qadar normal ovqatlansangiz, harakat qilsangiz va uxlasangiz, vazn vaqt oʻtishi bilan ketadi.
+Avval tiklaning va kuch yigʻing. Eski shimlar kutib turadi, normal ovqatlansangiz, harakat qilsangiz va imkon qadar uxlasangiz, vazn vaqt oʻtishi bilan ketadi.
