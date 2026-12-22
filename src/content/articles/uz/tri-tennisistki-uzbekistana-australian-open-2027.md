@@ -18,7 +18,7 @@ sources:
 draft: false
 ---
 
-Oʻzbekistonlik uch tennischi Avstraliya ochiq chempionatining (Australian Open-2027) asosiy setkasida oʻynaydi. Milliy olimpiya qoʻmitasi Instagramda «Katta dubulgʻa»* turnirining ishtirokchilar roʻyxati eʼlon qilinganini yozdi. Musobaqa 10–31-yanvar kunlari Melburnda oʻtadi.
+Oʻzbekistonlik uch tennischi qiz Avstraliya ochiq chempionatining (Australian Open-2027) asosiy setkasida oʻynaydi. Milliy olimpiya qoʻmitasi Instagramda «Katta dubulgʻa»* turnirining ishtirokchilar roʻyxati eʼlon qilinganini yozdi. Musobaqa 10–31-yanvar kunlari Melburnda oʻtadi.
 
 ## Asosiy setkada kimlar oʻynaydi
 
@@ -30,6 +30,6 @@ Turnir 10-yanvar, yakshanba kuni boshlanadi, asosiy setka oʻyinlari esa Melbour
 
 ## Reyting ikkinchi davraga yetadimi
 
-Oʻzbek tennisi uchun «Katta dubulgʻa» asosiy setkasida uch ishtirokchi yaxshi natija: uchalasining reytingi saralashsiz oʻynash imkonini beradi. Bizningcha, turnirning asosiy savoli: ulardan kamida bittasi ikkinchi davraga chiqadimi. Javobni qurʼa tashlash beradi.
+Oʻzbek tennisi uchun «Katta dubulgʻa» asosiy setkasida uch ishtirokchi yaxshi natija: uchalasining reytingi saralashsiz oʻynashga yetadi. Bizningcha, turnirdagi asosiy savol bitta: ulardan kamida bittasi ikkinchi davraga chiqadimi. Javobni qurʼa tashlash beradi.
 
 <i>* «KATTA DUBULGʻA» — yilning eng muhim toʻrtta tennis turniri: Avstraliya, Fransiya, Angliya va AQShda.</i>

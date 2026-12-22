@@ -19,7 +19,7 @@ draft: false
 
 Boks boʻyicha ikki karra olimpiada chempioni Bahodir Jalolov fransiyalik bokschi, Rio-2016 gʻolibi Toni Yokani jangga chaqirdi. Bu haqida Daryo Jalolovning ijtimoiy tarmoqdagi postiga tayanib xabar berdi.
 
-«Dunyo boʻylab koʻplab insonlar ikki Olimpiada chempionining ringda oʻzaro kuch sinashishini kutishmoqda. Men senga katta hurmat bilan qarayman va ishonamanki, bu butun dunyodagi boks ixlosmandlari uchun oʻzgacha bir jang boʻladi», deb yozgan Jalolov.
+«Dunyo boʻylab koʻplab insonlar ikki Olimpiada chempionining ringda oʻzaro kuch sinashishini kutishmoqda. Men senga katta hurmat bilan qarayman va ishonamanki, bu butun dunyodagi boks muxlislari uchun oʻzgacha bir jang boʻladi», deb yozgan Jalolov.
 
 U Yokaga amerikalik Jarell Miller bilan jang oldidan omad ham tilagan. Biroq kecha Gana poytaxti Akkrada Yoka 4-raundda nokautga uchrab, Millerga yutqazdi.
 
@@ -27,6 +27,6 @@ Jalolov Tokio-2020 va Parij-2024 olimpiadalarida oltin medal olgan. Professional
 
 ## Jang boʻladimi
 
-Chaqiriq katta jangga daʼvoga oʻxshaydi, ammo Yokaning nokautdagi magʻlubiyati uni raqib sifatida kuchsizroq qiladi: Jalolov uchun bunday jang darajadan pastga qadam boʻlardi. Bizningcha, muzokaralar boʻlishi mumkin, ammo unvon uchun emas, shov-shuv uchun. Yoka rozilik bermaguncha bu ijtimoiy tarmoqdagi soʻzlardan oshmaydi.
+Chaqiriq jiddiy daʼvoga oʻxshaydi, ammo Yokaning nokautdagi magʻlubiyati uni raqib sifatida kuchsizroq qiladi: Jalolov uchun bunday jang orqaga qadam boʻlardi. Bizningcha, muzokaralar boʻlishi mumkin, ammo unvon uchun emas, shov-shuv uchun. Yoka rozilik bermaguncha bu ijtimoiy tarmoqdagi soʻzlardan oshmaydi.
 
 Bokschilarimizning soʻnggi janglari: [Toshkentdagi Jahon kubogida 8 oltin](/uz/zhurnal/boks-kubok-mira-2026-final-tashkent/) va [Erkinboyevning professionallardagi nokauti](/uz/zhurnal/erkinboev-pro-bokser-dubay-tko-2-0/).
