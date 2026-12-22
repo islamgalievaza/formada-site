@@ -20,7 +20,8 @@ const sections: [string, string[], string?][] = ru
       ['4. Передача данных', ['Издание не продаёт персональные данные и не передаёт их третьим лицам, кроме технических партнёров, которые обеспечивают работу сервисов, и случаев, предусмотренных законодательством Республики Узбекистан.']],
       ['5. Хранение и защита', ['Данные хранятся столько, сколько нужно для целей обработки, и защищаются от неправомерного доступа организационными и техническими мерами.']],
       ['6. Удаление данных', ['Чтобы удалить свои данные, напишите «Удалите мои данные» боту @Formada_app или в Telegram-канал t.me/formada_uzb. Мы удалим данные в течение 7 дней и сообщим об этом. Файлы cookie можно удалить в настройках браузера.'], 'udalenie'],
-      ['7. Изменения', ['Издание может изменять Политику. Новая редакция действует с момента публикации на этой странице.']],
+      ['7. Реклама Google', ['На русских страницах сайта могут показываться объявления Google AdSense. Сторонние поставщики, включая Google, используют файлы cookie, чтобы показывать рекламу с учётом прошлых посещений этого и других сайтов.', 'Отключить персонализированную рекламу Google можно на странице adssettings.google.com, других поставщиков — на aboutads.info. Как Google использует данные сайтов-партнёров: policies.google.com/technologies/partner-sites.'], 'reklama'],
+      ['8. Изменения', ['Издание может изменять Политику. Новая редакция действует с момента публикации на этой странице.']],
     ]
   : [
       ['1. Umumiy qoidalar', ['Ushbu Siyosat Formada (keyingi oʻrinlarda — Nashr) formada.uz sayti, @Formada_app Telegram boti va Nashrning ijtimoiy tarmoqlardagi rasmiy akkauntlari foydalanuvchisi haqida olishi mumkin boʻlgan maʼlumotlarga nisbatan amal qiladi.', 'Nashr xizmatlaridan foydalanib, foydalanuvchi ushbu Siyosatga rozilik bildiradi. Rozi boʻlmasangiz, xizmatlardan foydalanmang.']],
@@ -29,7 +30,8 @@ const sections: [string, string[], string?][] = ru
       ['4. Maʼlumotlarni berish', ['Nashr shaxsiy maʼlumotlarni sotmaydi va uchinchi shaxslarga bermaydi, xizmatlar ishlashini taʼminlovchi texnik hamkorlar va Oʻzbekiston Respublikasi qonunchiligida nazarda tutilgan hollar bundan mustasno.']],
       ['5. Saqlash va himoya', ['Maʼlumotlar qayta ishlash maqsadlari uchun zarur muddat davomida saqlanadi va tashkiliy hamda texnik choralar bilan himoyalanadi.']],
       ['6. Maʼlumotlarni oʻchirish', ['Maʼlumotlaringizni oʻchirish uchun @Formada_app botiga yoki t.me/formada_uzb Telegram kanaliga «Maʼlumotlarimni oʻchiring» deb yozing. 7 kun ichida oʻchiramiz va xabar beramiz. Cookie fayllarini brauzer sozlamalarida oʻchirish mumkin.'], 'udalenie'],
-      ['7. Oʻzgarishlar', ['Nashr Siyosatni oʻzgartirishi mumkin. Yangi tahrir ushbu sahifada eʼlon qilingan paytdan amal qiladi.']],
+      ['7. Google reklamasi', ['Saytning rus tilidagi sahifalarida Google AdSense eʼlonlari koʻrsatilishi mumkin. Uchinchi tomon yetkazib beruvchilari, jumladan Google, foydalanuvchining ushbu va boshqa saytlarga avvalgi tashriflari asosida reklama koʻrsatish uchun cookie fayllaridan foydalanadi.', 'Google shaxsiylashtirilgan reklamasini adssettings.google.com sahifasida, boshqa yetkazib beruvchilarnikini aboutads.info saytida oʻchirish mumkin. Google hamkor saytlar maʼlumotlaridan qanday foydalanishi: policies.google.com/technologies/partner-sites.'], 'reklama'],
+      ['8. Oʻzgarishlar', ['Nashr Siyosatni oʻzgartirishi mumkin. Yangi tahrir ushbu sahifada eʼlon qilingan paytdan amal qiladi.']],
     ];
 ---
 <Base lang={lang} title={`${title} — Formada`} description={desc} route="konfidencialnost">
@@ -41,6 +43,6 @@ const sections: [string, string[], string?][] = ru
     {sections.map(([h, ps, id]) => (
       <section id={id}><h2>{h}</h2>{ps.map((p) => <p>{p}</p>)}</section>
     ))}
-    <p class="note">{ru ? 'Редакция от 7 декабря 2026 года. Связаться:' : '2026-yil 7-dekabrdagi tahrir. Aloqa:'} <a href="https://t.me/formada_uzb">t.me/formada_uzb</a></p>
+    <p class="note">{ru ? 'Редакция от 22 декабря 2026 года. Связаться:' : '2026-yil 22-dekabrdagi tahrir. Aloqa:'} <a href="https://t.me/formada_uzb">t.me/formada_uzb</a></p>
   </div>
 </Base>

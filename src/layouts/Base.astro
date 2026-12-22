@@ -84,6 +84,8 @@ const active = (seg: string) => path.startsWith(href(lang, seg)) || (seg === 'zh
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content={lang === 'uz' ? 'uz_UZ' : 'ru_RU'} />
     <meta name="twitter:card" content="summary_large_image" />
+    {/* AdSense: только русские страницы — узбекского нет среди языков AdSense, код рекламы там запрещён правилами Google */}
+    {lang === 'ru' && <meta name="google-adsense-account" content="ca-pub-1951008547926272" />}
     <meta name="theme-color" content="#0f3a2b" />
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
