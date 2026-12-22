@@ -8240,7 +8240,8 @@
    "rugby_union",
    "athletics"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "near": "Ibn Sino ko'chasi, Oqsaroy"
  },
  {
   "slug": "afsona-aquapark-samarkand",
@@ -8489,7 +8490,8 @@
    "rugby_union",
    "running"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "near": "Samarqand tumani, Chordara, Yuqori Turkman"
  },
  {
   "slug": "prosport-samarkand",
@@ -8556,7 +8558,8 @@
   "sports": [
    "multi"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "near": "Panjob mahallasi"
  },
  {
   "slug": "spartak-stadium-samarkand",
@@ -8619,7 +8622,8 @@
   "telegram": null,
   "opening_hours": null,
   "sports": [],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "near": "Urgut tumani, Dehqonobod (Qulqishloq)"
  },
  {
   "slug": "stadion-mini-football-uchun-samarkand",
@@ -8887,7 +8891,8 @@
   "sports": [
    "футбол"
   ],
-  "source": "OpenStreetMap"
+  "source": "OpenStreetMap",
+  "near": "Samarqand tumani, Kavchinoni Bolo, Alvon 3-tor ko'chasi"
  },
  {
   "slug": "flex-samarkand",

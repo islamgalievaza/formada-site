@@ -16,19 +16,23 @@ const list = places.filter((p) => p.city === city && p.category === cat).sort((a
 const byDist = city === 'tashkent' ? districts.map((d) => ({ d, n: list.filter((p) => (p as any).district === d.slug).length })).filter((x) => x.n) : [];
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Спорт', url: '/ru/sport/' }, { name: C.ru, url: `/ru/sport/${city}/` }, { name: K.many }];
 const ld = [crumbsLd(Astro.site!, items, `/ru/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz/ru/mesto/${p.slug}/`, name: p.name.ru })) }];
+// SEO-завод 22.12.2026: ответ первой строкой — сколько мест и где они (адрес или ориентир), то же в описании
+const where = (p: (typeof list)[number]) => p.address ?? (p.near ? `рядом: ${p.near}` : null);
+const named = list.slice(0, 4).map((p) => (where(p) ? `${p.name.ru} (${where(p)})` : p.name.ru));
+const desc = `${K.many} ${C.in} на карте: ${list.length}. ${named.join(', ')}${list.length > 4 ? ' и другие' : ''}. Адрес, часы и маршрут.`.slice(0, 200);
 ---
-<Base lang="ru" title={`${K.many} ${C.in} — ${list.length} адресов на карте | Formada`} description={`${K.many} ${C.in}: ${list.slice(0, 4).map((p) => p.name.ru).join(', ')} и другие. Адреса, часы работы, телефоны и сайты.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
+<Base lang="ru" title={`${K.many} ${C.in}: ${list.length} на карте — адреса и маршрут`} description={desc} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>{K.many} {C.in}</h1>
-    <p class="lead">{list.length} мест по данным OpenStreetMap. Нажмите, чтобы увидеть адрес, часы и как добраться.</p>
+    <p class="lead">{K.many} {C.in}: {list.length} {list.length % 10 === 1 && list.length % 100 !== 11 ? 'место' : [2, 3, 4].includes(list.length % 10) && ![12, 13, 14].includes(list.length % 100) ? 'места' : 'мест'} на карте — {named.join(', ')}{list.length > 4 ? ' и другие' : ''}. Нажмите на место, чтобы увидеть адрес, часы и маршрут.</p>
   </section>
   {list.length > 2 && <NearMe target="#pl-list" />}
   <div class="pl-list" id="pl-list">
     {list.map((p) => (
       <a class="pl" href={`/ru/mesto/${p.slug}/`} style={`--kc:${K.color}`} data-lat={p.lat} data-lon={p.lon}>
         <strong>{p.name.ru}</strong>
-        <span>{p.address ?? 'адрес уточняется'}</span>
+        <span>{p.address ?? (p.near ? `рядом: ${p.near}` : 'адрес уточняется')}</span>
         <span class="pl-tags">{p.opening_hours && <em>часы указаны</em>}{p.phone && <em>телефон</em>}{(p.website || p.instagram || p.telegram) && <em>сайт или соцсети</em>}</span>
       </a>
     ))}

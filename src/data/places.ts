@@ -4,6 +4,7 @@ export type Place = {
   slug: string; osm_type: string; osm_id: number; name: { ru: string; uz: string }; category: string; city: string;
   lat: number; lon: number; address?: string | null; phone?: string | null; website?: string | null; instagram?: string | null; telegram?: string | null;
   opening_hours?: string | null; sports?: string[]; source: string;
+  near?: string | null; // ориентир по координатам OSM (обратный геокодинг), если нет адреса; на индексацию не влияет
 };
 export const CITIES: Record<string, { ru: string; in: string; uz: string }> = {
   tashkent: { ru: 'Ташкент', in: 'в Ташкенте', uz: 'Toshkent' }, samarkand: { ru: 'Самарканд', in: 'в Самарканде', uz: 'Samarqand' },
