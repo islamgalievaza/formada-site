@@ -8,7 +8,7 @@ kicker: "Futbol"
 summary:
   - "«Neftchi» himoyachi Muhsinjon Ubaydullayev bilan shartnoma muddati tugaganini, futbolchi boshqa jamoada davom etishini maʼlum qildi"
   - "U klub safida 184 ta oʻyin oʻtkazdi, 5 ta gol urdi va 9 ta golli uzatma* berdi"
-  - "Shu kunlarda liga «Neftchi» Abrorbek Ismoilov va Jamshid Iskanderov bilan kelishuvni uzaytirganini maʼlum qildi"
+  - "Avvalroq liga «Neftchi» Abrorbek Ismoilov va Jamshid Iskanderov bilan kelishuvni uzaytirganini maʼlum qildi"
 rubric: sport
 date: 2026-12-22
 sources:
@@ -24,8 +24,6 @@ Fargʻonaning «Neftchi» klubi 22-dekabr kuni Instagramda himoyachi Muhsinjon U
 Klub natijalarni sarhisob qildi, «Neftchi» safida Ubaydullayev 184 ta uchrashuvda maydonga tushdi, 5 ta gol urdi va 9 ta golli uzatma berdi. Klubda uni maydondagi jonkuyarligi va ishonchli oʻyini uchun maqtashadi hamda jamoa sharafini munosib himoya qilgani uchun minnatdorchilik bildirishadi.
 
 Bu «Neftchi»dagi yagona kadr yangiligi emas. Professional futbol ligasi avvalroq klub Abrorbek Ismoilov va Jamshid Iskanderov bilan kelishuvni uzaytirganini maʼlum qilgan edi. Muddat va shartlar postda koʻrsatilmagan.
-
-Alohida, liga Superliga-2026 «ramziy terma jamoasi»ni eʼlon qilmoqda, unga Sharof Muhitdinov, Giorgi Papava va Giorgi Jgerenaia kirdi.
 
 Barcha maʼlumotlar klub va liga postlaridan olindi.
 
