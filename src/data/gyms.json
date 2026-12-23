@@ -5035,11 +5035,66 @@
    "ru": "Бухара, ул. Ходжа Алоуддин Гиждувани, 233, цокольный этаж",
    "uz": "Buxoro, Xoja Alouddin Gʻijduvoniy koʻchasi, 233"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 91 415 70 20",
   "bookingUrl": null,
   "instagram": "https://instagram.com/temp_usa_gym",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 200000,
+    "source": "https://www.instagram.com/temp_usa_gym",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "без тренера",
+     "uz": "trenersiz"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/temp_usa_gym",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "с тренером",
+     "uz": "trener bilan"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/temp_usa_gym",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "для иностранных граждан",
+     "uz": "chet el fuqarolari uchun"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/temp_usa_gym",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "разовая тренировка",
+     "uz": "bir martalik mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/usa_gym/119578719162/",
    "checked": "2026-12-14"
@@ -5049,7 +5104,12 @@
    "lat": 39.78052,
    "lon": 64.436469,
    "exact": true
-  }
+  },
+  "priceNote": {
+   "ru": "Цены 200 000 и 600 000 сум — для граждан Узбекистана. В воскресенье зал не работает.",
+   "uz": "200 000 va 600 000 soʻm — Oʻzbekiston fuqarolari uchun. Yakshanba kuni zal ishlamaydi."
+  },
+  "phone2": "+998 91 410 52 25"
  },
  {
   "slug": "gym-park-bukhara",
