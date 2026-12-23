@@ -15,14 +15,15 @@ author: "Formada tahririyati"
 sources:
   - title: "JSST: sogʻlom ovqatlanish (axborot byulleteni)"
     url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+updated: 2026-12-23
 draft: false
 ---
 
-16/8 intervalli ochlik — «soat boʻyicha ovqatlanish»ning eng mashhur varianti. Atrofida vaʼdalar koʻp: modda almashinuvini tezlashtiradi, yogʻ yoqishni «yoqadi», yoshartiradi. Halol javob kamtarroq: bu kamroq yeyishning qulay usuli. Kimgadir juda mos keladi, kimgadir faqat xalaqit beradi.
+16/8 intervalli ochlik «soat boʻyicha ovqatlanish»ning eng mashhur varianti. Atrofida vaʼdalar koʻp: modda almashinuvini tezlashtiradi, yogʻ yoqishni «yoqadi», yoshartiradi. Halol javob kamtarroq: bu kamroq yeyishning qulay usuli. Kimgadir juda mos keladi, kimgadir faqat xalaqit beradi.
 
 ## 16/8 qanday ishlaydi
 
-Sutka ikki qismga boʻlinadi: 16 soat yemaysiz, 8 soat yeysiz. Misol: oxirgi ovqat 20:00 da, keyingisi — kunduzi 12:00 da. Tun va ertalab «ochlik»ka ketadi, bu vaqtning katta qismida esa uxlaysiz.
+Sutka ikki qismga boʻlinadi: 16 soat yemaysiz, 8 soat yeysiz. Misol: oxirgi ovqat 20:00 da, keyingisi kunduzi 12:00 da. Tun va ertalab «ochlik»ka ketadi, bu vaqtning katta qismida esa uxlaysiz.
 
 | Ovqat oynasi | Kimga qulay |
 |---|---|
@@ -34,32 +35,23 @@ Yumshoq variantlar ham bor: 14/10 va 12/12. Ulardan boshlash osonroq.
 
 ## Intervalli ochlik ozishga yordam beradimi
 
-Natijada kamroq kaloriya yesangiz, yordam beradi. Oyna qisqa boʻlsa, koʻpincha nonushta yoki kechki gazak tushib qoladi — va defitsit oʻz-oʻzidan paydo boʻladi.
+Natijada kamroq kaloriya yesangiz, yordam beradi. Oyna qisqa boʻlsa, koʻpincha nonushta yoki kechki gazak tushib qoladi, va defitsit oʻz-oʻzidan paydo boʻladi.
 
 Bir xil defitsitda intervalli ochlik va oddiy kaloriya kamaytirishni solishtirgan tadqiqotlarda vazn kamayishi boʻyicha natijalar umuman oʻxshash chiqqan. Rejimning qandaydir alohida afzalligi haqidagi maʼlumotlar hozircha qarama-qarshi. Shuning uchun qoida bitta: 8 soatda meʼyordan koʻp yesangiz, vazn ketmaydi. Oʻz meʼyoringizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang, defitsit qanday tuzilganini esa [alohida qoʻllanmada](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/) koʻrib chiqdik.
 
-## Rejimning afzalliklari
+## Afzalliklari va yashirin tuzoqlar
 
-- **Kamroq qaror.** Nonushta va gazaklar haqida oʻylash shart emas — shunchaki tushgacha yemaysiz.
-- **Kechki muzlatkich «hujumlari»ni olib tashlaydi,** agar oyna 20:00 da yopilsa.
-- **Ertalab baribir och boʻlmaydiganlarga mos.**
-- **Ramazondan tanish.** Oʻzbekistonda koʻpchilik kunduzi yemaslik qandayligini biladi. Farqi shundaki, 16/8 da suv va shakarsiz choyni istalgan vaqtda ichish mumkin.
+16/8 ning asosiy afzalligi qarorlar kamayishida. Nonushta va gazaklar haqida oʻylash shart emas, tushgacha shunchaki yemaysiz. Oyna 20:00 da yopilsa, kechki muzlatkich «hujumlari» yoʻqoladi, ertalab baribir och boʻlmaydiganlarga rejim darrov mos keladi. Oʻzbekistonda koʻpchilikka bu Ramazondan tanish, faqat 16/8 da suv va shakarsiz choyni istalgan vaqtda ichish mumkin.
 
-## Kamchiliklari va yashirin tuzoqlar
-
-- **Oynada koʻp yeyish.** Koʻpchilik 16 soatdan keyin «toʻyib oladi»: palov, somsa, shirinlik. Natija — oʻsha kaloriya, hatto koʻproq.
-- **Oqsilni yigʻish qiyin.** 2–3 ovqatga 80–130 g oqsil sigʻdirish kerak. Oqsil kam boʻlsa, yogʻ bilan birga mushak ham ketadi.
-- **Birinchi 1–2 hafta ochlik va asabiylik.**
-- **Nahorga mashq** hammaga yoqmaydi: bosh aylanishi mumkin.
-- **Oila va ish ritmi.** Ota-onalar bilan ertalabki non-choy, hamkasblar bilan tushlik — baʼzan hamma bilan birga yegan osonroq.
+Endi kamchiliklari. Koʻpchilik 16 soatdan keyin «toʻyib oladi»: palov, somsa, shirinlik, natijada kaloriya oʻshancha yoki koʻproq. 2–3 ovqatga 80–130 g oqsil sigʻdirish qiyin, oqsil kam boʻlsa, yogʻ bilan birga mushak ham ketadi. Birinchi 1–2 hafta ochlik va asabiylik boʻladi, nahorga mashq hammaga yoqmaydi va bosh aylanishi mumkin. Oila va ish ritmi ham xalaqit beradi: ota-onalar bilan ertalabki non-choy, hamkasblar bilan tushlik, baʼzan hamma bilan birga yegan osonroq.
 
 ## Qanday boshlash
 
-1. **12/12 dan boshlang.** Kechki ovqat 20:00 da — nonushta 8:00 da. Bir haftadan keyin nonushtani 10:00 ga (14/10), yana bir haftadan keyin 12:00 ga suring.
-2. **Butun kun uchun kaloriya va oqsilni hisoblang.** Oyna defitsitni bekor qilmaydi. Oqsilni [oqsil kalkulyatorida](/uz/kalkulyator/belok/) hisoblash qulay.
-3. **Birinchi ovqat — oqsil bilan.** Tuxum, tvorog, tovuq, qatiq. Oynani shirinlikdan boshlamang.
-4. **Suv iching.** Ochlik oynasida suv, shakarsiz choy va qahva — normal. Qancha suv kerakligini [suv kalkulyatori](/uz/kalkulyator/voda/) aytadi.
-5. **Mashqni oynaga yoki undan oldinroqqa qoʻying.** Masalan, zal 11:00 da, tushlik 12:00 da.
+1. 12/12 dan boshlang: kechki ovqat 20:00 da, nonushta 8:00 da. Bir haftadan keyin nonushtani 10:00 ga (14/10), yana bir haftadan keyin 12:00 ga suring.
+2. Butun kun uchun kaloriya va oqsilni hisoblang, chunki oyna defitsitni bekor qilmaydi. Oqsilni [oqsil kalkulyatorida](/uz/kalkulyator/belok/) hisoblash qulay.
+3. Birinchi ovqatni oqsil bilan qiling: tuxum, tvorog, tovuq, qatiq. Oynani shirinlikdan boshlamang.
+4. Suv iching. Ochlik oynasida suv, shakarsiz choy va qahva normal, qancha suv kerakligini [suv kalkulyatori](/uz/kalkulyator/voda/) aytadi.
+5. Mashqni oynaga yoki undan oldinroqqa qoʻying, masalan zal 11:00 da, tushlik 12:00 da.
 
 ## Ochlik vaqtida nima ichish mumkin
 
@@ -83,36 +75,32 @@ Qahvaga ozgina sut (bir-ikki qoshiq) maqsad ozish boʻlsa, unchalik buzmaydi, le
 
 ## Intervalli ochlik va mashqlar
 
-16/8 da mashq qilish mumkin, lekin oynani zalga moslagan yaxshi.
+16/8 da mashq qilish mumkin, lekin oynani zalga moslagan yaxshi. Kunduzi yoki kechqurun mashq qilish eng oson: allaqachon ovqatlangansiz, kuch yetadi. Ertalab nahorga oʻzini yaxshi his qiladiganlar mashq qiladi. Yengil kardio (yurish, velosiped, yengil yugurish) odatda yaxshi oʻtadi, ogʻir oʻtirib-turishlar hammaga mos emas, bosh aylansa mashqni boshqa vaqtga oʻtkazing. Kuch mashqidan keyin bir-ikki soat ichida ovqatlanishga harakat qiling, masalan guruchli tovuq yoki bananli tvorog.
 
-- **Kunduzi yoki kechqurun mashq** — eng oson variant: allaqachon ovqatlangansiz, kuch yetadi.
-- **Ertalab nahorga** — oʻzini yaxshi his qiladiganlarga mos. Nahorga yengil kardio (yurish, velosiped, yengil yugurish) odatda yaxshi oʻtadi, ogʻir oʻtirib-turishlar — hammaga emas. Bosh aylansa, mashqni boshqa vaqtga oʻtkazing.
-- **Kuch mashqidan keyin** bir-ikki soat ichida ovqatlanishga harakat qiling: oqsil va uglevod, masalan guruchli tovuq yoki bananli tvorog.
-
-«Nahorga» koʻproq yogʻ yoqib boʻlmaydi: sutka boʻyicha natijani umumiy defitsit belgilaydi, mashq vaqti deyarli taʼsir qilmaydi.
+«Nahorga» koʻproq yogʻ yoqib boʻlmaydi. Sutka boʻyicha natijani umumiy defitsit belgilaydi, mashq vaqti deyarli taʼsir qilmaydi.
 
 ## Ayollarda xususiyatlar bormi
 
-Baʼzi ayollar uzun ochlik oynalarini yomonroq koʻtaradi: ochlik kuchliroq, asabiylik, uyqu yomonroq. Qattiq rejimlarda, ayniqsa katta defitsitda, hayz sikli buzilishi haqida xabarlar bor. Maʼlumot hozircha kam, shuning uchun 12/12 yoki 14/10 dan boshlab, 18/6 va 20/4 ga intilmaslik oqilona. Sikl buzilsa — rejimni toʻxtatib, ginekologga borish kerak.
+Baʼzi ayollar uzun ochlik oynalarini yomonroq koʻtaradi: ochlik kuchliroq, asabiylik, uyqu yomonroq. Qattiq rejimlarda, ayniqsa katta defitsitda, hayz sikli buzilishi haqida xabarlar bor. Maʼlumot hozircha kam, shuning uchun 12/12 yoki 14/10 dan boshlab, 18/6 va 20/4 ga intilmaslik oqilona. Sikl buzilsa, rejimni toʻxtatib, ginekologga borish kerak.
 
 ## 16/8 ni Ramazon bilan qoʻshish mumkinmi
 
-Ramazonda rejim oʻzi intervalli ochlikka oʻxshab qoladi, faqat qatʼiyroq: kunduzi suvsiz. Iftor va saharlik orasidagi oynani qoʻshimcha qisqartirish shart emas. Kechqurun va tunda yetarli suv ichish va normal porsiya oqsil yeyish muhimroq. Ramazondan keyin, qulay boʻlgan boʻlsa, 16/8 ga yoki odatiy rejimga qaytish mumkin.
+Ramazonda rejim oʻzi intervalli ochlikka oʻxshab qoladi, faqat qatʼiyroq, kunduzi suvsiz. Iftor va saharlik orasidagi oynani qoʻshimcha qisqartirish shart emas. Kechqurun va tunda yetarli suv ichish va normal porsiya oqsil yeyish muhimroq. Ramazondan keyin, qulay boʻlgan boʻlsa, 16/8 ga yoki odatiy rejimga qaytish mumkin.
 
 ## Intervalli ochlik kimga toʻgʻri kelmaydi
 
-Shifokor maslahatisiz sinab koʻrmang:
+Shifokor maslahatisiz quyidagilar sinab koʻrmasligi kerak:
 
 - homilador va emizikli ayollar;
 - oʻsmirlar va bolalar;
-- diabet bilan, ayniqsa insulin yoki qandni tushiruvchi tabletka ichadiganlar — gipoglikemiya xavfi bor;
+- diabet bilan, ayniqsa insulin yoki qandni tushiruvchi tabletka ichadiganlar (gipoglikemiya xavfi bor);
 - anoreksiya, bulimiya, kompulsiv koʻp yeyish boʻlganlar;
 - oshqozon yarasi va gastrit qoʻzigʻan paytda;
 - vazn past boʻlganda;
 - ovqat bilan ichiladigan dorilarni qabul qilayotganlar.
 
-Rejimda kuchli bosh aylanishi, holsizlik, tungi ochlik xurujlari yoki kun boʻyi ovqat haqida oʻylash boshlansa — rejim sizga mos emas. Bu normal: oddiy uch mahal ovqatlanib ham ozish mumkin.
+Rejimda kuchli bosh aylanishi, holsizlik, tungi ochlik xurujlari yoki kun boʻyi ovqat haqida oʻylash boshlansa, rejim sizga mos emas. Bu normal: oddiy uch mahal ovqatlanib ham ozish mumkin.
 
-## Xulosa
+## Oxirgi gap
 
-16/8 — shunchaki vosita. Tushgacha yemaslik sizga oson boʻlsa va kaloriyani ushlashga yordam bersa, rejim yaxshi. Uning tufayli kechqurun ikki porsiya yeyayotgan boʻlsangiz, odatdagidek ovqatlaning va kaloriyani hisoblang.
+16/8 shunchaki vosita. Tushgacha yemaslik sizga oson boʻlsa va kaloriyani ushlashga yordam bersa, rejim yaxshi. Uning tufayli kechqurun ikki porsiya yeyayotgan boʻlsangiz, odatdagidek ovqatlaning va kaloriyani hisoblang.
