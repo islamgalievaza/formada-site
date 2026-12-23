@@ -2,6 +2,8 @@
 Запуск: python3 -I tools/channel_post.py "<очередь.json>" [--only id1,id2] [--dry] [--edit — заменить вышедшие посты с полем "edit": message_id]
 Каждый пост: {"id", "text" (HTML Telegram), "photo": путь к картинке или null, "pin": true/false}.
 Видео (23.12): "youtube": ссылка на официальное видео — играет плеером в посте, вместо картинки; "video_key": ключ из Канал/tools/video.py (ig:… | tg:…) — файл скачается в момент выхода.
+Опрос (23.12): "poll": {"q": вопрос, "options": [2–10 ответов], "correct": номер с нуля и "explain" — только у викторины}. Рядом с "text" — опрос уходит ответом под пост; без "text" — отдельным постом.
+Звук (23.12): всё уходит тихо; "loud": true — со звуком, не больше 3 в день; "rubric": "срочно" — всегда со звуком; с 23 до 8 — тихо.
 С 07.12 (v1.2, Азамат: «нужно как раньше с картинками», образец — пост про змеиное мясо) пост БЕЗ картинки не уходит:
 нет photo — скрипт берёт фото статьи по ссылке в посте и делает карточку «фото + заголовок»; фото нет — ошибка, текст не шлём.
 Отправленные id пишутся в Канал/Отправлено.json — повторно не уходят. Ключ берётся из ~/.formada_tg_key и не печатается.
@@ -67,6 +69,21 @@ def ensure_photo(p):
     print("карточка из фото статьи:", rel)
     return rel
 
+def quiet(p, sent):
+    """Тихо или со звуком (Азамат 23.12): звук — у срочного и 3 главных постов дня, ночью звука нет."""
+    import datetime as D
+    tz = D.timezone(D.timedelta(hours=5)); now = D.datetime.now(tz)
+    if not 8 <= now.hour < 23: return True
+    if p.get("rubric") == "срочно": return False
+    n = sum(1 for s in sent.values() if isinstance(s, dict) and s.get("loud") and D.datetime.fromtimestamp(s["date"], tz).date() == now.date())
+    return not (p.get("loud") and n < 3)
+
+def send_poll(p, silent, reply=None):
+    q = p["poll"]; f = {"chat_id": CHAT, "question": q["q"], "options": [{"text": o} for o in q["options"]], "is_anonymous": True, "disable_notification": silent}
+    if q.get("correct") is not None: f.update(type="quiz", correct_option_id=q["correct"], explanation=q.get("explain", ""))
+    if reply: f["reply_parameters"] = {"message_id": reply, "allow_sending_without_reply": True}
+    return call("sendPoll", f)
+
 def video_file(key):
     import subprocess, tempfile
     out = pathlib.Path(tempfile.mkdtemp()) / "v.mp4"
@@ -89,22 +106,33 @@ def main():
         if (only and p["id"] not in only) or p["id"] in sent:
             continue
         if dry:
-            print("DRY", p["id"], len(p["text"])); continue
+            print("DRY", p["id"], len(p.get("text", ""))); continue
+        still = quiet(p, sent); mark = {"rubric": p.get("rubric"), **({} if still else {"loud": True})}
+        if p.get("poll") and not p.get("text"):   # опрос отдельным постом
+            msg = send_poll(p, still)
+            sent[p["id"]] = {"message_id": msg["message_id"], "date": msg["date"], "poll_id": msg["message_id"], **mark}
+            SENT.write_text(json.dumps(sent, ensure_ascii=False, indent=1))
+            print("отправлено", p["id"], "→ t.me/formada_uzb/" + str(msg["message_id"])); continue
         cap = utm(p["text"], p["id"])
         if len(strip(cap)) > 1024:
             raise SystemExit(f"{p['id']}: текст {len(strip(cap))} знаков — в подпись к картинке влезает 1024, сократи пост")
         if p.get("youtube"):
-            msg = call("sendMessage", {"chat_id": CHAT, "text": cap, "parse_mode": "HTML", "link_preview_options": {"url": p["youtube"], "prefer_large_media": True, "show_above_text": True}})
+            msg = call("sendMessage", {"chat_id": CHAT, "text": cap, "parse_mode": "HTML", "disable_notification": still, "link_preview_options": {"url": p["youtube"], "prefer_large_media": True, "show_above_text": True}})
         elif p.get("video_key"):
-            msg = call("sendVideo", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "supports_streaming": "true"}, video_file(p["video_key"]), field="video")
+            msg = call("sendVideo", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "supports_streaming": "true", "disable_notification": str(still).lower()}, video_file(p["video_key"]), field="video")
         else:
             photo = ensure_photo(p)
-            msg = call("sendPhoto", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML"}, (ROOT / photo).read_bytes())
+            msg = call("sendPhoto", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "disable_notification": str(still).lower()}, (ROOT / photo).read_bytes())
         if p.get("pin"):
             call("pinChatMessage", {"chat_id": CHAT, "message_id": msg["message_id"], "disable_notification": True})
-        sent[p["id"]] = {"message_id": msg["message_id"], "date": msg["date"]}
+        sent[p["id"]] = {"message_id": msg["message_id"], "date": msg["date"], **mark}
         SENT.write_text(json.dumps(sent, ensure_ascii=False, indent=1))
         print("отправлено", p["id"], "→ t.me/formada_uzb/" + str(msg["message_id"]))
+        if p.get("poll"):   # пост уже вышел и записан: сбой опроса его не отменяет
+            try:
+                sent[p["id"]]["poll_id"] = send_poll(p, True, msg["message_id"])["message_id"]
+                SENT.write_text(json.dumps(sent, ensure_ascii=False, indent=1)); print("опрос под постом →", sent[p["id"]]["poll_id"])
+            except (Exception, SystemExit) as e: print("ОПРОС НЕ УШЁЛ:", p["id"], str(e)[:200])
 
 if __name__ == "__main__":
     main()
