@@ -19,7 +19,7 @@ sources:
     url: https://www.instagram.com/p/DhQjRfNoS98/
   - title: "«Андижан» (Instagram): Голиб Гайбуллаев"
     url: https://www.instagram.com/p/DhNNj9pCoyQ/
-draft: true
+draft: false
 ---
 
 Две новости дня: узбекский бокс держит верх в мировом рейтинге, а «Андижан» продолжает собирать состав на сезон-2027.

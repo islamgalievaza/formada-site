@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/reel/DhQXYJgAsQV/
   - title: "Профессиональная футбольная лига (Instagram): «Нефтчи» продлил соглашения"
     url: https://www.instagram.com/p/DhNjnXZgBdf/
-draft: true
+draft: false
 ---
 
 Ферганский «Нефтчи» 22 декабря сообщил в Instagram, что действующий контракт с защитником Мухсинжоном Убайдуллаевым истёк. По данным клуба, игрок решил продолжить карьеру в другой команде. Куда именно, не сказано.

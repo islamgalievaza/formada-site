@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DhQw3Sko8xy/
   - title: "«Андижан» (Instagram): видео о подписании Собирходжаева"
     url: https://www.instagram.com/reel/DhQvHMWIlOE/
-draft: true
+draft: false
 ---
 
 «Андижан» 22 декабря объявил в Instagram о подписании центрального полузащитника Сардора Собирходжаева. Контракт рассчитан на 1,5 года.

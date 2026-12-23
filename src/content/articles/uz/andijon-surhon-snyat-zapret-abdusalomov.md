@@ -15,7 +15,7 @@ sources:
     url: https://www.instagram.com/p/DhPh6C7AKwh/
   - title: "«Andijon» (Instagram): Jahongir Abdusalomov — «Andijon» futbolchisi"
     url: https://www.instagram.com/p/DhPjr_FCmni/
-draft: true
+draft: false
 ---
 
 Professional futbol ligasi 22-dekabr kuni Instagramda «Andijon» va «Surxon» klublariga yangi futbolchilarni roʻyxatdan oʻtkazish boʻyicha qoʻyilgan taqiqlar olib tashlanganini maʼlum qildi. Taqiq nima uchun va qancha muddatga qoʻyilgani postda yozilmagan.

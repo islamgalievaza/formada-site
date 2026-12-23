@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/p/DhQw3Sko8xy/
   - title: "«Andijon» (Instagram): Sobirxoʻjayevni jalb qilish haqida video"
     url: https://www.instagram.com/reel/DhQvHMWIlOE/
-draft: true
+draft: false
 ---
 
 «Andijon» 22-dekabr kuni Instagramda markaziy yarim himoyachi Sardor Sobirxoʻjayevni jalb qilgani haqida maʼlum qildi. Shartnoma 1,5 yilga moʻljallangan.

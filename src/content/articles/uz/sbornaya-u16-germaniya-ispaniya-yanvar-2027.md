@@ -13,7 +13,7 @@ date: 2026-12-22
 sources:
   - title: "Oʻzbekiston futbol assotsiatsiyasi (Instagram): U-16 Germaniyaga qarshi"
     url: https://www.instagram.com/p/DhPVfsxN5ji/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston futbol assotsiatsiyasi Instagramda eʼlon qildiki, 16 yoshgacha yoshlar terma jamoasi Germaniyaning shu yoshdagi jamoasi bilan oʻynaydi. Uchrashuvlar 2027-yil 12 va 15-yanvar kunlari Ispaniyada boʻlib oʻtadi.

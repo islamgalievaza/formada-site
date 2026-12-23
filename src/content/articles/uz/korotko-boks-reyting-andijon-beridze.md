@@ -19,7 +19,7 @@ sources:
     url: https://www.instagram.com/p/DhQjRfNoS98/
   - title: "«Andijon» (Instagram): Goʻlib Gʻaybullayev"
     url: https://www.instagram.com/p/DhNNj9pCoyQ/
-draft: true
+draft: false
 ---
 
 Kunning ikki yangiligi: oʻzbek boksi jahon reytingida yetakchilik qilmoqda, «Andijon» esa 2027-yilgi mavsum uchun tarkibni toʻldirishda davom etmoqda.

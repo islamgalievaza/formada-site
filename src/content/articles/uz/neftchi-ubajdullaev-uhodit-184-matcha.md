@@ -16,7 +16,7 @@ sources:
     url: https://www.instagram.com/reel/DhQXYJgAsQV/
   - title: "Professional futbol ligasi (Instagram): «Neftchi» kelishuvni uzaytirdi"
     url: https://www.instagram.com/p/DhNjnXZgBdf/
-draft: true
+draft: false
 ---
 
 Fargʻonaning «Neftchi» klubi 22-dekabr kuni Instagramda himoyachi Muhsinjon Ubaydullayev bilan amaldagi shartnoma muddati tugaganini maʼlum qildi. Klub maʼlumotiga koʻra, futbolchi faoliyatini boshqa jamoada davom ettirishga qaror qilgan. Qaysi jamoa ekani aytilmagan.
