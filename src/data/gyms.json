@@ -11927,14 +11927,69 @@
    "outdoor"
   ],
   "address": {
-   "ru": "Ташкент, 3-й квартал",
-   "uz": "Toshkent, 3-chi kvartal"
+   "ru": "Ташкент, Чиланзар, 3-й квартал, 36А, спортивная школа Чиланзарского района",
+   "uz": "Toshkent, Chilonzor, 3-kvartal, 36A, Chilonzor tumani sport maktabi"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ],
   "phone": "+998 77 007 97 62",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/chilonzor_kamon/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/chilonzor_kamon/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "абонемент на месяц",
+     "uz": "oylik abonement"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 200000,
+    "source": "https://www.instagram.com/chilonzor_kamon/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "разовое профессиональное занятие",
+     "uz": "bir martalik professional mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 150000,
+    "source": "https://www.instagram.com/chilonzor_kamon/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "свободная стрельба, 1 час",
+     "uz": "erkin otish, 1 soat"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 2000,
+    "source": "https://www.instagram.com/chilonzor_kamon/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "свободная стрельба, за одну стрелу",
+     "uz": "erkin otish, bitta oʻq uchun"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/23-kamondan-oq-otish-chilonzor",
    "checked": "2026-12-14"
@@ -11944,6 +11999,10 @@
    "lat": 41.286506,
    "lon": 69.220677,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Пробное профессиональное занятие бесплатно. Бронировать время нужно заранее. На профессиональное обучение берут с 10 лет, если ребёнок справится с нагрузкой. Часы указаны зимние; с весны в Сб–Вс работают до 22:00. Ориентир: спортивная школа Чиланзарского района, метро «Новза» и «Мирзо Улугбек».",
+   "uz": "Sinov professional mashgʻuloti bepul. Vaqtni oldindan band qilish shart. Professional taʼlimga 10 yoshdan olinadi, agar bola yuklamani koʻtara olsa. Ish vaqti qishki; bahordan Sha–Ya kunlari 22:00 gacha. Moʻljal: Chilonzor tumani sport maktabi, «Novza» va «Mirzo Ulugʻbek» metrosi."
   }
  },
  {
