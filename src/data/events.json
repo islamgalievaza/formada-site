@@ -842,5 +842,41 @@
   "reg_url": "https://playon.uz/tournaments/cmxw2hpoq03l501paqna0ovj7",
   "source_url": "https://playon.uz/tournaments/cmxw2hpoq03l501paqna0ovj7",
   "source": "PlayOn"
+ },
+ {
+  "id": "ny-marathon-blue-domes-2027",
+  "title": "Ташкентский новогодний марафон",
+  "type": "run",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "11:00",
+  "place": "Парк «Голубые купола»",
+  "address": "ул. Шарафа Рашидова, 77",
+  "district": null,
+  "price_uzs": 360000,
+  "price_note": "сбор участников в 10:00, старт в 11:00; участие по предварительной регистрации",
+  "level": "all",
+  "desc": "Дистанции на выбор: символические 2027 метров, 5, 10, 21 или 42 км. Полумарафон и марафон можно бежать по трассе в парке или со свободным стартом; каждому финишёру — медаль первого забега 2027 года.",
+  "reg_url": "https://www.afisha.uz/ru/sport/2026/12/23/ny-marathon",
+  "source_url": "https://www.afisha.uz/ru/sport/2026/12/23/ny-marathon",
+  "source": "Afisha.uz"
+ },
+ {
+  "id": "tennis-ny-mixed-meridian-26dec",
+  "title": "Новогодний микст-турнир по теннису (пары, любители)",
+  "type": "tennis",
+  "date": "2026-12-26",
+  "end_date": null,
+  "time": "16:00",
+  "place": "Теннисный центр «Меридиан», Бешкурган",
+  "address": null,
+  "district": null,
+  "price_uzs": 750000,
+  "price_note": "взнос 750 000 сумов за пару (375 000 с игрока); на 23 декабря записано 13 из 16 пар",
+  "level": "all",
+  "desc": "Парный микст на харде: 4 группы по 4 пары, затем плей-офф, один сет до 6 геймов. Играют до 22:00. Участие подтверждает организатор.",
+  "reg_url": "https://playon.uz/tournaments/cmxx1bfxe003001kttccy9cxa",
+  "source_url": "https://playon.uz/tournaments/cmxx1bfxe003001kttccy9cxa",
+  "source": "PlayOn"
  }
 ]
