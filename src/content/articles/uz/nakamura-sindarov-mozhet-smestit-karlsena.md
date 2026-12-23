@@ -29,9 +29,9 @@ Nakamuraning fikricha, Sindarov 2820–2850 ballga yetsa, tarixdagi eng kuchli s
 
 ## Raqamlar
 
-Dekabr holatiga Karlsenda 2804 ball, u reytingda birinchi. Sindarovda 2782 ball, u hozircha toʻrtinchi. Nakamuraning asl soʻzlarini koʻrmadik — faqat UPL.UZ bayonini, shuning uchun iqtibos keltirmaymiz.
+Dekabr holatiga Karlsenda 2804 ball, u reytingda birinchi. Sindarovda 2782 ball, u hozircha toʻrtinchi. Nakamuraning asl soʻzlarini koʻrmadik — faqat UPL.UZ xabarini, shuning uchun iqtibos keltirmaymiz.
 
-## Xulosa
+## Oʻzbekiston uchun muhimi nima
 
 Bizningcha, Nakamuraning gaplari kuchli raqibni eʼtirof etish, prognoz emas. 22 ballik farqni bir mavsumda yopish mumkin, lekin Karlsen ham joyida turmaydi: birinchi oʻrinni kutib emas, olib olish kerak. Oʻzbekiston uchun muhimi boshqa: Sindarov haqida endi nafaqat jahon chempioni, balki reytingdagi birinchi oʻrin daʼvogari sifatida ham gapirishmoqda.
 
