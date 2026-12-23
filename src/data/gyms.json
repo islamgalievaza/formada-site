@@ -30777,19 +30777,19 @@
   },
   "hours": [
    {
-    "code": "Mo-Fr",
+    "code": "Mo-Sa",
     "days": {
-     "ru": "Пн–Пт",
-     "uz": "Du–Ju"
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
     },
     "open": "07:00",
     "close": "22:00"
    },
    {
-    "code": "Sa-Su",
+    "code": "Su",
     "days": {
-     "ru": "Сб–Вс",
-     "uz": "Sha–Ya"
+     "ru": "Вс",
+     "uz": "Ya"
     },
     "open": "17:00",
     "close": "19:00"
@@ -30887,8 +30887,8 @@
    "ac"
   ],
   "priceNote": {
-   "ru": "Групповые тренировки по кроссфиту. В будни группы в 7:00, 8:00, 9:00, 18:00, 19:00, 20:00 и 21:00, в выходные — в 17:00 и 18:00. Можно заниматься по 1Fit и Push30.",
-   "uz": "Krossfit boʻyicha guruh mashgʻulotlari. Ish kunlari guruhlar 7:00, 8:00, 9:00, 18:00, 19:00, 20:00 va 21:00 da, dam olish kunlari — 17:00 va 18:00 da. 1Fit va Push30 orqali ham kelish mumkin."
+   "ru": "Групповые тренировки по кроссфиту. С понедельника по субботу группы в 7:00, 8:00, 9:00, 18:00, 19:00, 20:00 и 21:00, в воскресенье — в 17:00 и 18:00. Можно заниматься по 1Fit и Push30.",
+   "uz": "Krossfit boʻyicha guruh mashgʻulotlari. Dushanbadan shanbagacha guruhlar 7:00, 8:00, 9:00, 18:00, 19:00, 20:00 va 21:00 da, yakshanba kuni — 17:00 va 18:00 da. 1Fit va Push30 orqali ham kelish mumkin."
   },
   "phone2": "+998 93 918 70 62"
  },
