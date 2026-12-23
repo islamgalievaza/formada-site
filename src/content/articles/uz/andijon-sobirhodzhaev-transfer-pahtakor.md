@@ -2,7 +2,7 @@
 lang: uz
 slug: andijon-sobirhodzhaev-transfer-pahtakor
 title: "«Andijon» «Paxtakor»dan Sardor Sobirxoʻjayevni 1,5 yilga jalb qildi"
-seo_title: "Sardor Sobirxoʻjayev «Paxtakor»dan «Andijon»ga oʻtdi: shartnoma 1,5 yil"
+seo_title: "Sobirxoʻjayev «Paxtakor»dan «Andijon»ga oʻtdi: 1,5 yillik shartnoma"
 description: "«Andijon» yarim himoyachi Sardor Sobirxoʻjayev bilan shartnoma tuzdi. 2026-yilda u «Paxtakor»da 33 ta oʻyin oʻtkazgan, yangi klub bilan shartnoma 1,5 yilga moʻljallangan."
 kicker: "Futbol"
 summary:
