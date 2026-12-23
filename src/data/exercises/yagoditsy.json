@@ -1299,9 +1299,9 @@
     "home": true,
     "ru": {
       "name": "Выпады в сторону",
-      "title": "Выпады в стороны: техника, какие мышцы работают, ошибки",
-      "desc": "Выпады в сторону: как правильно делать боковые выпады дома и в зале, какие мышцы работают, частые ошибки для коленей и схема подходов на ягодицы.",
-      "intro": "Боковой выпад — широкий шаг в сторону с приседанием на одну ногу. Упражнение нагружает ягодицы и внутреннюю поверхность бедра и тренирует подвижность тазобедренного сустава.",
+      "title": "Выпады в стороны: какие мышцы работают, техника, подходы",
+      "desc": "Боковые выпады качают ягодицы, квадрицепс и внутреннюю часть бедра. Техника в 6 шагах, 4 ошибки, 3 подхода по 10–12 на ногу — дома или с гантелью.",
+      "intro": "Выпады в сторону (боковые выпады) — широкий шаг в сторону с приседанием на одну ногу, вторая остаётся прямой. Главные мышцы — большая ягодичная, квадрицепс и приводящие мышцы внутренней поверхности бедра; помогают средняя ягодичная и задняя поверхность бедра. Упражнение делают дома без веса или с гантелью у груди, оно ещё и тренирует подвижность тазобедренного сустава.",
       "main": [
         "Большая ягодичная мышца",
         "Квадрицепс",
@@ -1344,18 +1344,30 @@
       ],
       "faq": [
         {
-          "q": "Что качают выпады в сторону?",
-          "a": "Ягодицы, переднюю поверхность бедра и приводящие мышцы — внутреннюю часть бедра."
+          "q": "Какие мышцы работают при выпадах в сторону?",
+          "a": "Основные — большая ягодичная мышца, квадрицепс (передняя поверхность бедра) и приводящие мышцы (внутренняя часть бедра). Помогают средняя ягодичная и задняя поверхность бедра."
         },
         {
           "q": "Почему при выпадах в сторону болит колено?",
           "a": "Чаще всего колено уходит внутрь или вперёд за носок. Отводите таз назад, держите колено над стопой и уменьшите глубину. Если боль остаётся, уберите упражнение и обратитесь к врачу."
+        },
+        {
+          "q": "Сколько делать выпадов в сторону?",
+          "a": "Новичкам — 3 подхода по 10–12 повторений на каждую ногу 2–3 раза в неделю. Когда 12–15 повторений даются легко, возьмите гантель у груди."
+        },
+        {
+          "q": "Чем выпады в сторону отличаются от обычных выпадов?",
+          "a": "Обычный выпад — шаг вперёд или назад, больше работают квадрицепс и ягодицы. В боковом шаг идёт в сторону, поэтому сильнее нагружены приводящие мышцы внутренней части бедра. Хорошо делать оба вида в одной программе."
+        },
+        {
+          "q": "Можно ли делать выпады в сторону дома?",
+          "a": "Да, нужен только свободный метр по бокам. Без веса или с бутылкой воды у груди вместо гантели."
         }
       ]
     },
     "uz": {
       "name": "Yon tomonga hamla",
-      "title": "Yon tomonga hamla: texnika, xatolar, mushaklar",
+      "title": "Yon tomonga hamla: qaysi mushaklar ishlaydi, texnika",
       "desc": "Yon tomonga hamla: uyda va zalda yon hamlalarni toʻgʻri bajarish, qaysi mushaklar ishlaydi, tizza uchun xatolar va dumba uchun yondashuvlar soni.",
       "intro": "Yon hamla — yon tomonga keng qadam tashlab, bir oyoqqa oʻtirish. Mashq dumba va sonning ichki qismiga yuk beradi hamda son boʻgʻimining harakatchanligini oshiradi.",
       "main": [
@@ -1406,6 +1418,14 @@
         {
           "q": "Yon hamlada nega tizza ogʻriydi?",
           "a": "Koʻpincha tizza ichkariga yoki oyoq uchidan oldinga ketadi. Chanoqni orqaga oling, tizzani oyoq panjasi ustida tuting va chuqurlikni kamaytiring. Ogʻriq qolsa, mashqni olib tashlang va shifokorga murojaat qiling."
+        },
+        {
+          "q": "Yon hamlani qancha bajarish kerak?",
+          "a": "Yangi boshlovchilarga — haftasiga 2–3 marta, har oyoqqa 3 yondashuv, 10–12 takrordan. 12–15 takror oson boʻlsa, koʻkrak oldida gantel ushlang."
+        },
+        {
+          "q": "Yon hamla oddiy hamladan nimasi bilan farq qiladi?",
+          "a": "Oddiy hamlada qadam oldinga yoki orqaga tashlanadi. Yon hamlada qadam yon tomonga, shuning uchun sonning ichki qismidagi yaqinlashtiruvchi mushaklar koʻproq ishlaydi."
         }
       ]
     },

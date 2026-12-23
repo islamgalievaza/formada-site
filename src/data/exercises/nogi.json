@@ -419,7 +419,7 @@
         {"q": "Hamlada nega tizza ogʻriydi?", "a": "Koʻpincha qadam juda qisqa yoki tizza ichkariga ketadi. Orqaga hamlani sinab koʻring. Ogʻriq oʻtmasa, shifokorga murojaat qiling."}
       ]
     },
-    "similar": ["vypady-nazad", "bolgarskie-split-prisedaniya", "zashagivaniya-na-platformu"]
+    "similar": ["vypady-nazad", "bolgarskie-split-prisedaniya", "zashagivaniya-na-platformu", "vypady-v-storonu"]
   },
   {
     "slug": "bolgarskie-split-prisedaniya",
@@ -1151,7 +1151,7 @@
         {"q": "Orqaga hamlada qaysi mushaklar ishlaydi?", "a": "Dumba mushaklari va kvadritseps, sonning orqa va ichki qismi yordam beradi."}
       ]
     },
-    "similar": ["vypady-s-gantelyami", "bolgarskie-split-prisedaniya", "prisedaniya-bez-vesa-doma"]
+    "similar": ["vypady-s-gantelyami", "bolgarskie-split-prisedaniya", "prisedaniya-bez-vesa-doma", "vypady-v-storonu"]
   },
   {
     "slug": "zashagivaniya-na-platformu",
