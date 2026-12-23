@@ -1,0 +1,40 @@
+---
+// 23.12.2026: единая карточка зала. Есть фото или цена — полная, нет — короткая строка.
+import '../styles/gyms.css';
+import Icon from './Icon.astro';
+import GymPic from './GymPic.astro';
+import { t, href, type Lang } from '../i18n';
+import { allAreas, distM, type Gym } from '../data';
+import { hoursData, isFull, priceParts } from '../data/gymView';
+interface Props { gym: Gym; lang: Lang; women?: boolean; from?: { lat: number; lon: number } }
+const { gym: g, lang, women, from } = Astro.props;
+const ru = lang === 'ru';
+const full = isFull(g);
+const area = allAreas.find((x) => x.slug === g.district);
+const place = area && !area.city ? area[lang] : '';
+const types = g.types.slice(0, 3).map((x) => t[lang].gymTypes[x] ?? x).join(' · ');
+const p = priceParts(lang, g, women);
+const hours = hoursData(g);
+const rate = g.gmaps?.rating;
+const far = from && g.geo ? `${distM(g.geo, from)} ${ru ? 'м от станции' : 'm bekatdan'}` : '';
+---
+<a class:list={['g-row', { slim: !full }]} href={href(lang, 'zal', g.slug)}>
+  {full && <GymPic gym={g} />}
+  <span class="g-body">
+    <strong class="g-name">{g.name[lang]}</strong>
+    <span class="g-meta">{full ? types : [place, g.address[lang]].filter(Boolean).join(', ')}</span>
+    <span class="g-bits">
+      {rate && <span class="g-star"><Icon name="star" size={14} stroke={2} /><span class="sr-only">{ru ? 'Оценка' : 'Baho'} </span>{String(rate).replace('.', ',')}</span>}
+      {hours && <span class="g-open" data-hours={hours} hidden></span>}
+      {g.tempClosed && <span class="g-open">{ru ? 'Временно закрыт' : 'Vaqtincha yopiq'}</span>}
+      {g.women && <span class="g-meta">{ru ? 'Для женщин' : 'Ayollar uchun'}</span>}
+      {full && <span class="g-meta">{place || g.address[lang]}</span>}
+      <span class="g-far" hidden={!far}>{far}</span>
+    </span>
+    {full && (p ? <span class="g-price">{p.pre}<b>{p.n}</b> {p.post}</span> : <span class="g-meta">{g.phone ? (ru ? 'Цену подскажут по телефону' : 'Narxni telefonda aytishadi') : (ru ? 'Цену уточняйте в клубе' : 'Narxni klubdan aniqlang')}</span>)}
+  </span>
+</a>
+<script>
+  import { paintOpen } from '../scripts/openNow';
+  paintOpen();
+</script>

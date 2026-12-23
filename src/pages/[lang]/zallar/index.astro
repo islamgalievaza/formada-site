@@ -1,11 +1,15 @@
 ---
 import { SPORTS } from '../../../data/topics';
 import { CITIES } from '../../../data';
+// 23.12.2026: каталог «Сборный» — вид спорта, фильтры, список с ценой и карта; внизу цены по районам, подборки, вопросы.
 // Хаб «Залы Ташкента» v2 (14.12.2026): ответ сверху, сравнительная таблица с фильтрами, цены по районам,
 // как сэкономить, частые вопросы. Всё считается из src/data/gyms.json — цифры только с источником и датой проверки.
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
-import NearMe from '../../../components/NearMe.astro';
+import Icon from '../../../components/Icon.astro';
+import GymRow from '../../../components/GymRow.astro';
+import { KINDS, kindsOf, monthOf, isFull, byScore } from '../../../data/gymView';
+import '../../../styles/gyms.css';
 import { t, href, som, date, langPaths, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { districts, gymsIn, tashkentGyms as gyms, MIN_GYMS, type Gym } from '../../../data';
@@ -74,15 +78,15 @@ const c = ru
   ? {
       title: `Тренажёрные залы Ташкента: цены абонементов, адреса, часы — ${real.length} ${plural(real.length)}`,
       desc: `${real.length} тренажёрных ${real.length % 10 === 1 && real.length % 100 !== 11 ? 'зал' : 'залов'} Ташкента в ${districtsWith} районах: цены абонемента на месяц и разового посещения, часы работы, бассейн, групповые. Дата проверки у каждого зала.`,
-      h1: 'Тренажёрные залы Ташкента: цены и адреса',
+      h1: 'Тренажёрные залы и секции Ташкента: цены и адреса',
     }
   : {
       title: `Toshkentdagi trenajyor zallari: abonement narxlari, manzillar — ${real.length} ta zal`,
       desc: `Toshkentning ${districtsWith} tumanidagi ${real.length} ta fitnes zal: oylik abonement va bir martalik tashrif narxi, ish vaqti, basseyn, guruh mashgʻulotlari. Har bir zalda tekshirilgan sana.`,
-      h1: 'Toshkentdagi trenajyor zallari: narxlar va manzillar',
+      h1: 'Toshkentdagi trenajyor zallari va seksiyalar: narxlar va manzillar',
     };
 const lead = ru
-  ? `${real.length} ${plural(real.length)} в ${districtsWith} районах Ташкента. Студии, бассейны и секции (ещё ${studios}) — в подборках ниже.` + (months.length ? ` Абонемент на месяц — от ${som(lang, months[0])} до ${som(lang, months.at(-1)!)}, в середине — ${som(lang, median(months)!)} (цены есть у ${months.length} ${months.length % 10 === 1 && months.length % 100 !== 11 ? 'зала' : 'залов'}).` : '') + (singles.length ? ` Разовое посещение — от ${som(lang, singles[0])}.` : '') + ` Последняя проверка — ${date(lang, checkedMax).replace(/\.$/, "")}.`
+  ? `${real.length} ${plural(real.length)} в ${districtsWith} районах Ташкента. Студий, бассейнов и секций — ещё ${studios}.` + (months.length ? ` Абонемент на месяц — от ${som(lang, months[0])} до ${som(lang, months.at(-1)!)}, в середине — ${som(lang, median(months)!)} (цены есть у ${months.length} ${months.length % 10 === 1 && months.length % 100 !== 11 ? 'зала' : 'залов'}).` : '') + (singles.length ? ` Разовое посещение — от ${som(lang, singles[0])}.` : '') + ` Последняя проверка — ${date(lang, checkedMax).replace(/\.$/, "")}.`
   : `Toshkentning ${districtsWith} tumanida ${real.length} ta zal.` + (months.length ? ` Oylik abonement — ${som(lang, months[0])} dan ${som(lang, months.at(-1)!)} gacha, oʻrtachasi — ${som(lang, median(months)!)} (narx ${months.length} ta zalda bor).` : '') + (singles.length ? ` Bir martalik tashrif — ${som(lang, singles[0])} dan.` : '') + ` Oxirgi tekshiruv — ${date(lang, checkedMax).replace(/\.$/, "")}.`;
 
 const faq = [
@@ -119,70 +123,82 @@ const ld = [
     itemListElement: rows.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(href(lang, 'zal', g.slug), Astro.site).href, name: g.name[lang] })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
-const located = real.filter((g) => g.geo);
+
+// ── каталог ──
+const all = gyms.filter((g) => !g.demo).sort(byScore(lang));
+const FULL = 12, SLIM = 6, START = 'gym';
+const norm = (x: string) => x.toLowerCase().replace(/ё/g, 'е').replace(/[ʻʼ’'`«»"]/g, '');
+const mk = (list: Gym[], lim: number) => { let n = 0; return list.map((g) => ({ g, show: g.types.includes(START) && ++n <= lim })); };
+const fullL = mk(all.filter(isFull), FULL), slimL = mk(all.filter((g) => !isFull(g)), SLIM);
+const nOf = (list: typeof fullL) => list.filter((x) => x.g.types.includes(START)).length;
+const pm = (n: number) => (ru ? `${n} ${n % 10 === 1 && n % 100 !== 11 ? 'место' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'места' : 'мест'}` : `${n} ta joy`);
+const tiles = [...KINDS.map((x) => ({ k: x.k as string, icon: x.icon as string, name: x[lang], n: all.filter((g) => kindsOf(g).includes(x.k)).length })), { k: 'all', icon: 'map-pin', name: ru ? 'Все места' : 'Barcha joylar', n: all.length }];
+const attrs = (g: Gym) => ({ 'data-k': kindsOf(g).join(' '), 'data-t': isFull(g) && g.types.length > 3 ? g.types.map((x) => `${s.gymTypes[x] ?? x}:${KINDS.find((v) => (v.types as readonly string[]).includes(x))?.k ?? ''}`).join('|') : undefined, 'data-d': g.district, 'data-m': monthOf(g)?.amount, 'data-w': g.women ? '1' : undefined, 'data-g': g.geo ? `${g.geo.lat},${g.geo.lon}` : undefined, 'data-q': norm([g.name.ru, g.name.uz, g.address[lang], dname(g.district)].join(' ')) });
 const L = ru
-  ? { all: 'Все районы', table: 'Сравнение залов', gym: 'Зал', area: 'Район', month: 'Месяц', one: 'Разово', hours: 'Часы', what: 'Что есть', chk: 'Проверено', ask: 'уточняйте', sort: 'Сортировка', byPrice: 'Сначала дешевле', byArea: 'По районам', byName: 'По названию', shown: 'Показано', of: 'из', none: 'Под эти условия залов нет — снимите один из фильтров.', sun: 'Работает в воскресенье', priceOnly: 'Только с ценой', areas: 'Цены по районам', from: 'от', to: 'до', noPrice: 'цен пока нет', save: 'Как сэкономить', near: 'Залы рядом с вами', districtsH: 'Залы по районам', faqH: 'Частые вопросы', gymsW: 'залов' }
-  : { all: 'Barcha tumanlar', table: 'Zallarni solishtirish', gym: 'Zal', area: 'Tuman', month: 'Oylik', one: 'Bir marta', hours: 'Ish vaqti', what: 'Nimalar bor', chk: 'Tekshirilgan', ask: 'aniqlang', sort: 'Saralash', byPrice: 'Avval arzonlari', byArea: 'Tumanlar boʻyicha', byName: 'Nomi boʻyicha', shown: 'Koʻrsatildi', of: 'dan', none: 'Bu shartlarga mos zal yoʻq — filtrlardan birini olib tashlang.', sun: 'Yakshanba ishlaydi', priceOnly: 'Faqat narxi borlar', areas: 'Tumanlar boʻyicha narxlar', from: 'dan', to: 'gacha', noPrice: 'narx hali yoʻq', save: 'Qanday tejash mumkin', near: 'Sizga yaqin zallar', districtsH: 'Tumanlar boʻyicha zallar', faqH: 'Koʻp soʻraladigan savollar', gymsW: 'ta zal' };
+  ? { short: `${pm(all.length)}: цены, часы работы и карта. Выберите, чем хотите заниматься.`, kinds: 'Вид спорта', find: 'Название или улица', all: 'Все районы', area: 'Район', price: 'Цена за месяц', any: 'Любая цена', open: 'Открыто сейчас', near: 'Рядом со мной', women: 'Для женщин', sort: 'Порядок', s0: 'С фото и ценой', s1: 'Дешевле', map: 'Карта', list: 'Список', more: 'Показать ещё', none: 'По этим условиям ничего нет.', reset: 'Сбросить фильтры', pin: 'Показать на карте', mapT: 'Залы на Яндекс Картах', back: 'Показать все', areas: 'Сколько стоит абонемент по районам', month: 'Месяц', gyms: 'Залов', noPrice: 'цен пока нет', save: 'Как сэкономить', picks: 'Готовые подборки', cities: 'Другие города', faqH: 'Частые вопросы' }
+  : { short: `${pm(all.length)}: narxlar, ish vaqti va xarita. Nima bilan shugʻullanmoqchisiz?`, kinds: 'Sport turi', find: 'Nomi yoki koʻcha', all: 'Barcha tumanlar', area: 'Tuman', price: 'Oylik narx', any: 'Istalgan narx', open: 'Hozir ochiq', near: 'Menga yaqin', women: 'Ayollar uchun', sort: 'Tartib', s0: 'Rasm va narxi borlar', s1: 'Arzonroq', map: 'Xarita', list: 'Roʻyxat', more: 'Yana koʻrsatish', none: 'Bu shartlarga mos joy yoʻq.', reset: 'Filtrlarni tozalash', pin: 'Xaritada koʻrsatish', mapT: 'Zallar Yandex Xaritada', back: 'Hammasini koʻrsatish', areas: 'Tumanlar boʻyicha abonement narxi', month: 'Oylik', gyms: 'Zallar', noPrice: 'narx hali yoʻq', save: 'Qanday tejash mumkin', picks: 'Tayyor toʻplamlar', cities: 'Boshqa shaharlar', faqH: 'Koʻp soʻraladigan savollar' };
+const budgets = [[500000, ru ? 'До 500 тыс. сум' : '500 ming soʻmgacha'], [800000, ru ? 'До 800 тыс. сум' : '800 ming soʻmgacha'], [1200000, ru ? 'До 1,2 млн сум' : '1,2 mln soʻmgacha']] as const;
 ---
 <Base lang={lang} title={c.title} description={c.desc} route="zallar" noindex={live.length === 0} jsonld={ld}>
   <section class="page-head">
-    <Crumbs items={items.slice(0, -1)} />
+    <Crumbs items={items} />
     <h1>{c.h1}</h1>
-    <p class="lead">{lead}</p>
-    <p class="tseny-link"><a href={`/${lang}/zallar/tseny/`}>{lang === 'ru' ? 'Сколько стоит фитнес: цены по городам и районам →' : 'Fitnes qancha turadi: shahar va tumanlar boʻyicha narxlar →'}</a> · <a href={`/${lang}/sport/tashkent/gym/`}>{lang === 'ru' ? 'Тренажёрные залы Ташкента на карте' : 'Toshkentda fitness va trenajyor zallari xaritada'}</a></p>
-    <nav class="gtopics" aria-label={ru ? 'Подборки залов' : 'Zallar toʻplamlari'}>
-      <a class="chip" href={href(lang, 'zallar', 'basseyn')}>{ru ? '🏊 С бассейном' : '🏊 Basseynli'}</a>
-      <a class="chip" href={href(lang, 'zallar', 'zhenskie')}>{ru ? '👩 Женские' : '👩 Ayollar uchun'}</a>
-      <a class="chip" href={href(lang, 'zallar', 'kruglosutochno')}>{ru ? '🌙 Круглосуточно' : '🌙 Kecha-kunduz'}</a>
-      <a class="chip" href={href(lang, 'zallar', 'metro')}>{ru ? '🚇 У метро' : '🚇 Metro yonida'}</a>
-      {Object.entries(SPORTS).map(([k, v]) => <a class="chip" href={href(lang, 'zallar', k)}>{v[lang]}</a>)}
-      {Object.values(CITIES).map((c) => <a class="chip" href={href(lang, 'zallar', c.topic)}>{ru ? c.ru : c.uz}</a>)}
-    </nav>
+    <p class="lead">{L.short}</p>
   </section>
 
-  <section id="compare">
-    <h2>{L.table}</h2>
-    <form class="gf" aria-label={L.table} onsubmit="return false">
-      <label><span class="sr-only">{L.area}</span>
-        <select name="d"><option value="">{L.all}</option>{districts.filter((d) => real.some((g) => g.district === d.slug)).map((d) => <option value={d.slug}>{d[lang]}</option>)}</select>
-      </label>
-      <label><span class="sr-only">{L.sort}</span>
-        <select name="s"><option value="price">{L.byPrice}</option><option value="area">{L.byArea}</option><option value="name">{L.byName}</option></select>
-      </label>
-      <div class="gf-chips">
-        {typesShown.filter((x) => real.some((g) => g.types.includes(x))).map((x) => <label class="chip"><input type="checkbox" name="t" value={x} /> {s.gymTypes[x]}</label>)}
-        {sundays.length > 0 && <label class="chip"><input type="checkbox" name="sun" value="1" /> {L.sun}</label>}
-        {priced.length > 0 && <label class="chip"><input type="checkbox" name="p" value="1" /> {L.priceOnly}</label>}
+  <section class="g-cat" data-lang={lang} data-full={FULL} data-slim={SLIM}>
+    <form class="gc-top" onsubmit="return false" role="search">
+      <div class="gc-kinds" role="group" aria-label={L.kinds}>
+        {tiles.map((x) => <button type="button" class="gc-kind" data-kind={x.k} aria-pressed={x.k === START ? 'true' : 'false'}><Icon name={x.icon} size={24} stroke={2} /><span><b>{x.name}</b><small>{pm(x.n)}</small></span></button>)}
+      </div>
+      <div class="gc-bar">
+        <label class="gc-find"><Icon name="search" size={20} stroke={2} /><span class="sr-only">{L.find}</span><input type="search" name="q" placeholder={L.find} autocomplete="off" enterkeyhint="search" /></label>
+        <div class="gc-filters">
+          <label><span class="sr-only">{L.area}</span><select name="d"><option value="">{L.all}</option>{districts.filter((d) => all.some((g) => g.district === d.slug)).map((d) => <option value={d.slug}>{d[lang]}</option>)}</select></label>
+          <label><span class="sr-only">{L.price}</span><select name="b"><option value="">{L.any}</option>{budgets.map(([v, x]) => <option value={v}>{x}</option>)}</select></label>
+          <label class="gc-tog"><input type="checkbox" name="o" value="1" />{L.open}</label>
+          <label class="gc-tog"><input type="checkbox" name="n" value="1" />{L.near}</label>
+          <label class="gc-tog"><input type="checkbox" name="w" value="1" />{L.women}</label>
+        </div>
       </div>
     </form>
-    <p class="note gf-count" aria-live="polite" data-total={rows.length} data-l={`${L.shown}|${L.of}`}>{L.shown} {rows.length} {L.of} {rows.length}</p>
-    <div class="tbl gt-wrap"><table class="gt">
-      <thead><tr><th>{L.gym}</th><th>{L.area}</th><th class="n">{L.month}</th><th class="n">{L.one}</th><th>{L.hours}</th><th>{L.what}</th><th>{L.chk}</th></tr></thead>
-      <tbody>
-        {rows.map((g, i) => (
-          <tr data-d={g.district} data-t={g.types.join(' ')} data-m={month(g) ?? ''} data-sun={sunday(g) ? '1' : ''} data-i={i} data-a={dname(g.district)} data-n={g.name[lang]}>
-            <td data-h={L.gym}><a href={href(lang, 'zal', g.slug)}><b>{g.name[lang]}</b></a><span class="gt-addr">{g.address[lang]}</span></td>
-            <td data-h={L.area}><a href={href(lang, 'zallar', g.district)}>{dname(g.district)}</a></td>
-            <td data-h={L.month} class="n">{month(g) != null ? <b>{fromTxt(g, 'month')}{som(lang, month(g)!)}{fromSfx(g, 'month')}{isOld(pdate(g)) && '*'}</b> : <span class="note">{L.ask}</span>}</td>
-            <td data-h={L.one} class="n">{single(g) != null ? `${fromTxt(g, 'single')}${som(lang, single(g)!)}${fromSfx(g, 'single')}` : <span class="note">—</span>}</td>
-            <td data-h={L.hours}>{hoursShort(g) || <span class="note">{L.ask}</span>}</td>
-            <td data-h={L.what}>{g.types.filter((x) => x !== 'gym').map((x) => s.gymTypes[x]).join(', ') || s.gymTypes.gym}</td>
-            <td data-h={L.chk} class="note">{pdate(g) ? <a href={psrc(g)!} rel="nofollow noopener">{dd(pdate(g)!)}</a> : g.source.url ? <a href={g.source.url} rel="nofollow noopener">{dd(g.source.checked)}</a> : dd(g.source.checked)}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table></div>
-    <p class="note gf-none" hidden>{L.none}</p>
-    {oldPriced.length > 0 && <p class="note">* {ru ? `Цены у ${oldPriced.length} залов — по публикации afisha.uz от 1 декабря 2025 года: на сайтах клубов их нет. Перед покупкой уточняйте у администратора, мы обновляем по мере проверки.` : `${oldPriced.length} ta zal narxi — afisha.uz 2025-yil 1-dekabrdagi maqolasi boʻyicha: klublar saytida narx yoʻq. Sotib olishdan oldin administratordan aniqlang, tekshirgan sari yangilaymiz.`}</p>}
+
+    <div class="gc-split">
+      <div class="gc-list">
+        <div class="gc-head">
+          <p class="gc-count" aria-live="polite">{pm(nOf(fullL) + nOf(slimL))}</p>
+          <label><span class="sr-only">{L.sort}</span><select name="s"><option value="">{L.s0}</option><option value="price">{L.s1}</option></select></label>
+        </div>
+        <ul class="g-list" data-list="full">
+          {fullL.map(({ g, show }) => <li hidden={!show} {...attrs(g)}><GymRow gym={g} lang={lang} />{g.geo && <button type="button" class="gc-pin" aria-label={`${L.pin}: ${g.name[lang]}`} title={L.pin}><Icon name="map-pin" size={20} stroke={2} /></button>}</li>)}
+        </ul>
+        <button type="button" class="g-more" data-more="full">{L.more}</button>
+        <h2 class="g-sub gc-slimh">{ru ? `Ещё ${pm(nOf(slimL))}, цены уточняем` : `Yana ${pm(nOf(slimL))}, narxini aniqlayapmiz`}</h2>
+        <ul class="g-list" data-list="slim">
+          {slimL.map(({ g, show }) => <li hidden={!show} {...attrs(g)}><GymRow gym={g} lang={lang} /></li>)}
+        </ul>
+        <button type="button" class="g-more" data-more="slim">{L.more}</button>
+        <p class="gc-none" hidden>{L.none} <button type="button" class="btn-o gc-reset">{L.reset}</button></p>
+      </div>
+      <div class="gc-map" id="gc-map">
+        <div class="gc-frame" data-title={L.mapT}></div>
+        <p class="gc-cap"><span></span><button type="button" class="gc-back" hidden>{L.back}</button></p>
+      </div>
+    </div>
+    <button type="button" class="gc-fab" aria-controls="gc-map" aria-expanded="false" data-l={`${L.map}|${L.list}`}><Icon name="map-pin" size={20} stroke={2} /><span>{L.map}</span></button>
+    <noscript><style>.g-cat li[hidden]{'{'}display:block!important{'}'}.gc-top,.gc-map,.gc-fab,.g-more,.gc-pin{'{'}display:none!important{'}'}</style></noscript>
   </section>
 
   {byDistrict.length > 0 && (
     <section>
       <h2>{L.areas}</h2>
+      <p>{lead}</p>
       <div class="tbl"><table>
-        <thead><tr><th>{L.area}</th><th class="n">{ru ? 'Залов' : 'Zallar'}</th><th class="n">{ru ? 'Месяц' : 'Oylik'}</th></tr></thead>
+        <thead><tr><th>{L.area}</th><th class="n">{L.gyms}</th><th class="n">{L.month}</th></tr></thead>
         <tbody>{byDistrict.map((x) => <tr><td><a href={href(lang, 'zallar', x.d.slug)}>{x.d[lang]}</a></td><td class="n">{x.n}</td><td class="n">{x.min != null ? (x.min === x.max ? som(lang, x.min) : `${Math.round(x.min / 1000)}–${Math.round(x.max! / 1000)} ${ru ? 'тыс. сум' : 'ming soʻm'}`) : <span class="note">{L.noPrice}</span>}</td></tr>)}</tbody>
       </table></div>
+      <p><a href={href(lang, 'zallar', 'tseny')}>{ru ? 'Цены по всем городам →' : 'Barcha shaharlar boʻyicha narxlar →'}</a></p>
+      {oldPriced.length > 0 && <p class="note">{ru ? `Цены у ${oldPriced.length} залов — по публикации afisha.uz от 1 декабря 2025 года: на сайтах клубов их нет. Перед покупкой уточняйте у администратора.` : `${oldPriced.length} ta zal narxi — afisha.uz 2025-yil 1-dekabrdagi maqolasi boʻyicha: klublar saytida narx yoʻq. Sotib olishdan oldin administratordan aniqlang.`}</p>}
     </section>
   )}
 
@@ -199,85 +215,33 @@ const L = ru
   )}
 
   <section>
-    <h2>{L.districtsH}</h2>
-    <div class="grid">
-      {districts.filter((d) => gymsIn(d.slug).length > 0).map((d) => (
-        <a class="card" href={href(lang, 'zallar', d.slug)}>
-          <strong>{d[lang]}</strong>
-          <span class="s">{gymsIn(d.slug).length} {ru ? plural(gymsIn(d.slug).length) : L.gymsW}</span>
-        </a>
-      ))}
-    </div>
+    <h2>{L.picks}</h2>
+    <nav class="gtopics">
+      <a class="chip" href={href(lang, 'zallar', 'basseyn')}>{ru ? 'Залы с бассейном' : 'Basseynli zallar'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'zhenskie')}>{ru ? 'Женские залы' : 'Ayollar zallari'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'kruglosutochno')}>{ru ? 'Круглосуточно' : 'Kecha-kunduz'}</a>
+      <a class="chip" href={href(lang, 'zallar', 'metro')}>{ru ? 'У метро' : 'Metro yonida'}</a>
+      {Object.entries(SPORTS).map(([k, v]) => <a class="chip" href={href(lang, 'zallar', k)}>{v[lang]}</a>)}
+      <a class="chip" href={`/${lang}/sport/tashkent/gym/`}>{ru ? 'Залы на карте города' : 'Shahar xaritasidagi zallar'}</a>
+      <a class="chip" href={`/${lang}/sport/`}>{ru ? 'Стадионы и корты' : 'Stadion va kortlar'}</a>
+    </nav>
   </section>
 
-  {located.length > 0 && (
-    <section>
-      <h2>{L.near}</h2>
-      <NearMe target="#gym-near" lang={lang} />
-      <div class="pl-list" id="gym-near">
-        {located.map((g) => <a class="pl" href={href(lang, 'zal', g.slug)} data-lat={g.geo!.lat} data-lon={g.geo!.lon}><strong>{g.name[lang]}</strong><span>{g.address[lang]}</span></a>)}
-      </div>
-    </section>
-  )}
+  <section>
+    <h2>{L.cities}</h2>
+    <nav class="gtopics">{Object.values(CITIES).map((x) => <a class="chip" href={href(lang, 'zallar', x.topic)}>{ru ? x.ru : x.uz}</a>)}</nav>
+  </section>
 
   <section>
     <h2>{L.faqH}</h2>
-    <div class="faq">{faq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+    <div class="faq">{faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
   </section>
 
-  <p class="note">{ru ? 'Каждый зал проверяем по сайту клуба, его соцсетям или открытым справочникам; источник и дата — в последней колонке и на странице зала. Нашли ошибку или ваш зал не в списке — напишите нам в Telegram.' : 'Har bir zalni klub sayti, ijtimoiy tarmoqlari yoki ochiq maʼlumotnomalar orqali tekshiramiz; manba va sana — oxirgi ustunda va zal sahifasida. Xato topsangiz yoki zalingiz roʻyxatda boʻlmasa — Telegramda yozing.'} <a href={href(lang, 'kak-my-rabotaem')}>{ru ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></p>
+  <p class="note">{ru ? 'Каждый зал проверяем по сайту клуба, его соцсетям или открытым справочникам. Нашли ошибку или вашего зала нет в списке — напишите нам в Telegram.' : 'Har bir zalni klub sayti, ijtimoiy tarmoqlari yoki ochiq maʼlumotnomalar orqali tekshiramiz. Xato topsangiz yoki zalingiz roʻyxatda boʻlmasa — Telegramda yozing.'} <a href={href(lang, 'kak-my-rabotaem')}>{ru ? 'Как мы работаем' : 'Qanday ishlaymiz'}</a></p>
 
   <style>
-    .gf{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
-    .gf select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--fg);max-width:100%}
-    .gf-chips{display:flex;flex-wrap:wrap;gap:8px;width:100%}
-    .gf-chips .chip{gap:6px;padding:6px 12px;font-size:14px}
-    .gf-chips input{accent-color:var(--accent);margin:0}
-    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-    .gt td,.gt th{vertical-align:top;padding:10px 12px;text-align:left}
-    .gt .n{text-align:right;white-space:nowrap}
-    .gt td:last-child{white-space:nowrap}
-    .gt-addr{display:block;font-size:13px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
-    .gt tbody tr+tr td{border-top:1px solid var(--line)}
-    .gtopics{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+    .gtopics{display:flex;flex-wrap:wrap;gap:8px}
     .gsave{display:flex;flex-direction:column;gap:8px;padding-left:20px;margin:0}
-    @media (max-width:760px){
-      .gt-wrap{border:0;background:none;overflow:visible}
-      .gt thead{display:none}
-      .gt,.gt tbody,.gt tr,.gt td{display:block;width:100%}
-      .gt tr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px}
-      .gt tbody tr+tr td{border-top:0}
-      .gt td{padding:3px 0;display:flex;gap:10px;justify-content:space-between}
-      .gt td::before{content:attr(data-h);color:var(--muted);font-size:13px;flex:0 0 auto}
-      .gt td:first-child{display:block}
-      .gt td:first-child::before{content:none}
-      .gt .n{text-align:right}
-      .gt td>*:last-child{text-align:right}
-    }
   </style>
-  <script>
-    const f = document.querySelector<HTMLFormElement>('.gf');
-    const tb = document.querySelector<HTMLTableSectionElement>('.gt tbody');
-    const cnt = document.querySelector<HTMLElement>('.gf-count');
-    const none = document.querySelector<HTMLElement>('.gf-none');
-    if (f && tb && cnt && none) {
-      const rows = [...tb.querySelectorAll<HTMLTableRowElement>('tr')];
-      const [shown, of] = cnt.dataset.l!.split('|');
-      const apply = () => {
-        const fd = new FormData(f);
-        const d = fd.get('d') as string, types = fd.getAll('t') as string[], sun = fd.get('sun'), p = fd.get('p'), s = fd.get('s') as string;
-        let n = 0;
-        for (const r of rows) {
-          const ok = (!d || r.dataset.d === d) && types.every((x) => r.dataset.t!.split(' ').includes(x)) && (!sun || r.dataset.sun) && (!p || r.dataset.m);
-          r.hidden = !ok; if (ok) n++;
-        }
-        const key = (r: HTMLTableRowElement) => s === 'area' ? r.dataset.a! + r.dataset.n : s === 'name' ? r.dataset.n! : '';
-        const sorted = [...rows].sort((a, b) => s === 'price' ? +a.dataset.i! - +b.dataset.i! : key(a).localeCompare(key(b)));
-        sorted.forEach((r) => tb.appendChild(r));
-        cnt.textContent = `${shown} ${n} ${of} ${rows.length}`;
-        none.hidden = n > 0;
-      };
-      f.addEventListener('change', apply);
-    }
-  </script>
+  <script>import '../../../scripts/gymCatalog';</script>
 </Base>

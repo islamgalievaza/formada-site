@@ -2,8 +2,8 @@
 // 14.12.2026: «Сообщить новую цену» — посетитель или клуб присылает цену. Уходит в Supabase-функцию formada-price-report →
 // бот редакции @check_formada_bot и пульт Formada. На сайт попадает только после «✅ Внести» редакции.
 import { t, type Lang } from '../i18n';
-interface Props { lang: Lang; slug: string; gym: string }
-const { lang, slug, gym } = Astro.props;
+interface Props { lang: Lang; slug: string; gym: string; known?: boolean }
+const { lang, slug, gym, known = true } = Astro.props;
 const ru = lang === 'ru';
 const kinds = ['month', 'single', 'month_day', 'student_month', 'women_month', '3m', '6m', 'year'];
 const L = ru
@@ -11,7 +11,7 @@ const L = ru
   : { open: 'Narx oʻzgardimi? Bizga yozing', kind: 'Nimaning narxi', amount: 'Summa, soʻm', note: 'Izoh (ixtiyoriy)', notePh: 'masalan: 1-yanvardan, oy oxirigacha aksiya', who: 'Siz', visitor: 'mijoz', club: 'klub xodimi', contact: 'Aloqa uchun (ixtiyoriy)', send: 'Yuborish', ok: 'Rahmat! Tahririyat narxni tekshirib, sahifani yangilaydi.', err: 'Yuborilmadi. Qayta urinib koʻring.', other: 'Boshqa' };
 ---
 <details class="pr">
-  <summary>{L.open}</summary>
+  <summary>{known ? L.open : ru ? 'Знаете цену? Сообщите нам' : 'Narxni bilasizmi? Bizga yozing'}</summary>
   <form class="pr-f" data-slug={slug} data-gym={gym} data-lang={lang} data-ok={L.ok} data-err={L.err}>
     <label>{L.kind}<select name="kind" required>{kinds.map((k) => <option value={k}>{t[lang].priceKinds[k]}</option>)}<option value="other">{L.other}</option></select></label>
     <label>{L.amount}<input name="amount" inputmode="numeric" autocomplete="off" required pattern="[0-9 ]{4,12}" placeholder="450 000" /></label>

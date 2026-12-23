@@ -83,7 +83,7 @@ export const AMENITY: Record<string, { ru: string; uz: string }> = {
   shower: { ru: 'душ', uz: 'dush' }, sauna: { ru: 'сауна', uz: 'sauna' }, parking: { ru: 'парковка', uz: 'avtoturargoh' }, wifi: { ru: 'Wi‑Fi', uz: 'Wi‑Fi' },
   towels: { ru: 'полотенца', uz: 'sochiq' }, prayer_room: { ru: 'намазхана', uz: 'namozxona' }, kids_ok: { ru: 'можно с ребёнком', uz: 'bola bilan mumkin' },
   ac: { ru: 'кондиционер', uz: 'konditsioner' }, hairdryer: { ru: 'фен', uz: 'fen' }, water: { ru: 'вода', uz: 'suv' }, tea: { ru: 'чай', uz: 'choy' },
-  bathrobes: { ru: 'халаты', uz: 'xalat' }, fitbar: { ru: 'фитобар', uz: 'fitobar' }, music: { ru: 'музыка', uz: 'musiqa' }, metro: { ru: 'метро рядом', uz: 'metro yaqin' },
+  bathrobes: { ru: 'халаты', uz: 'xalat' }, fitobar: { ru: 'фитобар', uz: 'fitobar' }, robes: { ru: 'халаты', uz: 'xalat' }, fitbar: { ru: 'фитобар', uz: 'fitobar' }, music: { ru: 'музыка', uz: 'musiqa' }, metro: { ru: 'метро рядом', uz: 'metro yaqin' },
 };
 /** Расстояние в метрах между двумя точками */
 export const distM = (a: { lat: number; lon: number }, b: { lat: number; lon: number }) => {

@@ -4,12 +4,16 @@ import Crumbs from '../../../components/Crumbs.astro';
 import BotCta from '../../../components/BotCta.astro';
 import Icon from '../../../components/Icon.astro';
 import PriceReport from '../../../components/PriceReport.astro';
-import { t, href, som, date, LANGS, type Lang } from '../../../i18n';
+import { t, href, som, fmt, date, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { CITIES, gyms, gymPages, allAreas as districts, cityOf, AMENITY, type Gym } from '../../../data';
 import gymPhotos from '../../../data/gym-photos.json';
 import gymGallery from '../../../data/gym-gallery.json';
 import GymGallery from '../../../components/GymGallery.astro';
+import GymPic from '../../../components/GymPic.astro';
+import GymRow from '../../../components/GymRow.astro';
+import { hoursData, byScore } from '../../../data/gymView';
+import '../../../styles/gyms.css';
 import { gymIndexable } from '../../../data/seo';
 
 export function getStaticPaths() {
@@ -40,9 +44,20 @@ type Pic = { src: string; big: string; source: string; url?: string | null };
 const pics: Pic[] = (gymGallery as Record<string, Pic[]>)[gym.slug] ?? (photo ? [photo] : []);
 if (pics.length) ld.image = pics.slice(0, 5).map((p) => new URL(p.big, Astro.site).href);
 const route = gym.geo ? `https://yandex.uz/maps/?rtext=~${gym.geo.lat},${gym.geo.lon}&rtt=auto` : 'https://yandex.uz/maps/?text=' + encodeURIComponent(`${gym.name.ru}, ${gym.address.ru}`);
-const nearby = gyms.filter((x) => !x.demo && x.slug !== gym.slug && x.district === gym.district).slice(0, 4);
-const nearby2 = nearby.length ? nearby : gyms.filter((x) => !x.demo && x.slug !== gym.slug).slice(0, 4);
-const minPrice = (x: Gym) => (x.prices.length ? Math.min(...x.prices.map((p) => p.amount)) : null);
+// похожие: тот же район и вид спорта, сначала с фото и ценой
+const alike = (x: Gym) => (x.types.some((y) => gym.types.slice(0, 2).includes(y)) ? 0 : 1);
+const others = gyms.filter((x) => !x.demo && x.slug !== gym.slug && x.brand !== (gym.brand || null)).sort((a, b) => alike(a) - alike(b) || byScore(lang)(a, b));
+const nearby = others.filter((x) => x.district === gym.district).slice(0, 6);
+const nearby2 = nearby.length ? nearby : others.filter((x) => cityOf(x) === cityOf(gym)).slice(0, 6);
+const hours = hoursData(gym);
+// плитки: по одной самой низкой цене каждого вида, остальные тарифы — в раскрывашке
+const ORDER = ['month', 'single', 'trial', 'women_month', 'month_day', 'student_month', '3m', '6m', 'year'];
+const rank = (k: string) => (ORDER.includes(k) ? ORDER.indexOf(k) : 99);
+const sortedP = [...gym.prices].sort((a, b) => rank(a.kind) - rank(b.kind) || a.amount - b.amount);
+const firsts = sortedP.filter((p, i) => sortedP.findIndex((x) => x.kind === p.kind) === i);
+const tiles = [...firsts, ...sortedP.filter((p) => !firsts.includes(p))].slice(0, 6).sort((a, b) => rank(a.kind) - rank(b.kind) || a.amount - b.amount);
+const rest = sortedP.filter((p) => !tiles.includes(p));
+const priceDate = gym.prices.map((p) => p.checked).filter(Boolean).sort()[0];
 // 14.12: короткий ответ сверху, «цены от клуба», филиалы сети, частые вопросы — всё из данных карточки
 const minOf = (k: string) => { const a = gym.prices.filter((p) => p.kind === k).map((p) => p.amount); return a.length ? Math.min(...a) : null; };
 const mMonth = minOf('month'), mSingle = minOf('single'), mYear = minOf('year'), mStudent = minOf('student_month');
@@ -76,62 +91,60 @@ const desc = descParts.filter(Boolean).join(' ');
 ---
 <Base lang={lang} title={title} description={desc} route={`zal/${gym.slug}`} image={`/og/gym-${lang}-${gym.slug}.png`} noindex={!gymIndexable(gym)} jsonld={gym.demo || gym.duplicateOf ? [] : [crumbsLd(Astro.site!, items, here), ld, ...(faqLd ? [faqLd] : [])]}>
   {gym.demo && <p class="demo">{c.demo}</p>}
-  <section>
-    <Crumbs items={items} />
-    <h1>{name}</h1>
-    {main && <p class="note">{ru ? 'Основная карточка этого зала: ' : 'Bu zalning asosiy sahifasi: '}<a href={href(lang, 'zal', main.slug)}>{main.name[lang]}</a></p>}
-    {(mMonth || mSingle) && <p class="gym-answer">{mMonth && <span>{ru ? 'Месяц' : 'Oylik'} — <b>{ru ? 'от ' : ''}{som(lang, mMonth)}{ru ? '' : ' dan'}</b></span>}{mSingle && <span>{ru ? 'Разовое' : 'Bir martalik'} — <b>{som(lang, mSingle)}</b></span>}</p>}
-    {clubDate && <div class="club-badge"><span class="club-badge-i" aria-hidden="true">✓</span><span><b>{ru ? 'Цены подтверждены клубом' : 'Narxlar klub tomonidan tasdiqlangan'}</b><small>{date(lang, clubDate)}</small></span></div>}
-    <ul class="chips">{gym.types.map((x) => <li>{s.gymTypes[x] ?? x}</li>)}</ul>
-    {gym.hours.length > 0 && <p class="open-now" data-hours={JSON.stringify(gym.hours.map((h) => [h.code, h.open, h.close]))} data-lang={lang} hidden></p>}
-    <div class="evp-actions gym-act">
-      <a class="btn-o" href={route} rel="nofollow noopener" target="_blank"><Icon name="route" size={18} stroke={2} />{ru ? 'Маршрут' : 'Yoʻnalish'}</a>
-      {gym.phone && <a class="btn-o" href={`tel:${gym.phone.replace(/\s/g, '')}`}>{ru ? 'Позвонить' : 'Qoʻngʻiroq'}</a>}
-      <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `gym:${gym.slug}`, t: name, u: here, k: ru ? 'Залы' : 'Zallar' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>{ru ? 'В избранное' : 'Saqlash'}</span></button>
+  <Crumbs items={items} />
+  <section class="gp">
+    <div class="gp-pic">{pics.length > 0 ? <GymGallery pics={pics} name={name} lang={lang} /> : <GymPic gym={gym} icon={110} />}</div>
+    <div class="gp-info">
+      <h1>{name}</h1>
+      {main && <p class="note">{ru ? 'Основная карточка этого зала: ' : 'Bu zalning asosiy sahifasi: '}<a href={href(lang, 'zal', main.slug)}>{main.name[lang]}</a></p>}
+      <p class="g-bits">
+        {gym.gmaps?.rating && <span class="g-star"><Icon name="star" size={16} stroke={2} />{String(gym.gmaps.rating).replace('.', ',')}</span>}
+        {gym.gmaps?.rating && <span class="g-meta">{gym.gmaps.reviews ? (ru ? `${gym.gmaps.reviews} отз. в Google` : `Google’da ${gym.gmaps.reviews} ta sharh`) : ru ? 'в Google' : 'Google’da'}</span>}
+        {hours && <span class="g-open" data-hours={hours} hidden></span>}
+        {gym.women && <span class="g-meta">{ru ? 'Только для женщин' : 'Faqat ayollar uchun'}</span>}
+      </p>
+      <p>{gym.address[lang]}<br /><a href={href(lang, 'zallar', d.city ? (CITIES[d.city]?.topic ?? d.city) : d.slug)}>{ru ? `Все залы: ${d.ru}` : `Barcha zallar: ${d.uz}`}</a></p>
+      {gym.tempClosed && <p class="g-open">{ru ? 'В Google Картах место отмечено как временно закрытое. Уточните перед визитом.' : 'Google Xaritada vaqtincha yopiq deb belgilangan. Borishdan oldin aniqlang.'}</p>}
+
+      <h2 class="sr-only">{c.prices}</h2>
+      {tiles.length > 0 ? (
+        <div class="gp-prices">{tiles.map((x) => <div class="gp-tile"><span>{s.priceKinds[x.kind] ?? x.kind}</span><span>{x.from && ru ? 'от ' : ''}<b>{fmt(lang, x.amount)}</b> {ru ? 'сум' : x.from ? 'soʻmdan' : 'soʻm'}</span>{x.note?.[lang] && <span class="g-meta">{x.note[lang]}</span>}</div>)}</div>
+      ) : <p>{gym.phone ? (ru ? 'Цену подскажут по телефону.' : 'Narxni telefonda aytishadi.') : (ru ? 'Цену уточняйте в клубе.' : 'Narxni klubdan aniqlang.')}</p>}
+      {rest.length > 0 && <details class="gp-more"><summary>{ru ? `Ещё тарифы: ${rest.length}` : `Yana tariflar: ${rest.length}`}</summary><div class="tbl"><table><tbody>{rest.map((x) => <tr><td>{s.priceKinds[x.kind] ?? x.kind}{x.note?.[lang] && <span class="note"> · {x.note[lang]}</span>}</td><td class="n"><b>{x.from && ru ? 'от ' : ''}{som(lang, x.amount)}{x.from && !ru ? 'dan' : ''}</b></td></tr>)}</tbody></table></div></details>}
+      {clubDate ? <p class="gp-ok"><Icon name="check" size={20} stroke={2.4} />{ru ? 'Цены подтверждены клубом' : 'Narxlar klub tomonidan tasdiqlangan'}, {date(lang, clubDate)}</p> : priceDate && <p class="g-meta">{ru ? `Цены на ${date(lang, priceDate)}` : `Narxlar sanasi: ${date(lang, priceDate)}`}</p>}
+      {gym.priceNote && <p class="g-meta">{gym.priceNote[lang]}</p>}
+
+      <div class="gp-acts">
+        {gym.phone ? <a class="gp-a" href={`tel:${gym.phone.replace(/[^+\d]/g, '')}`}>{ru ? 'Позвонить' : 'Qoʻngʻiroq'}</a> : gym.instagram && <a class="gp-a" href={gym.instagram} rel="noopener nofollow" target="_blank"><Icon name="brand-instagram" size={20} stroke={2} />{ru ? 'Написать' : 'Yozish'}</a>}
+        <a class="gp-a" href={route} rel="nofollow noopener" target="_blank"><Icon name="route" size={20} stroke={2} />{ru ? 'Маршрут' : 'Yoʻnalish'}</a>
+      </div>
+
+      <h2 class="sr-only">{c.what}</h2>
+      <ul class="gp-tags">{[...gym.types.map((x) => s.gymTypes[x] ?? x), ...(gym.amenities ?? []).map((a) => AMENITY[a]?.[lang] ?? a)].map((x) => <li>{x}</li>)}</ul>
+
+      <h2 class="g-sub">{c.hours}</h2>
+      {gym.hours.length ? <dl class="gp-week">{gym.hours.map((h) => <div><dt>{h.days[lang]}</dt><dd>{h.open}–{h.close}</dd></div>)}</dl> : <p>{c.unknown}</p>}
+      {(gym.phone || gym.phone2) && <p>{c.phone}: {[gym.phone, gym.phone2].filter(Boolean).map((x, i) => <>{i ? ', ' : ''}<a href={`tel:${x!.replace(/[^+\d]/g, '')}`}>{x}</a></>)}</p>}
+      <div class="evp-actions">
+        {gym.bookingUrl && <a class="btn-o" href={gym.bookingUrl} rel="noopener nofollow" target="_blank"><Icon name="world" size={18} stroke={2} />{c.book}</a>}
+        {gym.instagram && <a class="btn-o" href={gym.instagram} rel="noopener nofollow" target="_blank"><Icon name="brand-instagram" size={18} stroke={2} />Instagram</a>}
+        <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `gym:${gym.slug}`, t: name, u: here, k: ru ? 'Залы' : 'Zallar' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>{ru ? 'В избранное' : 'Saqlash'}</span></button>
+      </div>
+      {!gym.demo && <PriceReport lang={lang} slug={gym.slug} gym={gym.name.ru} known={gym.prices.length > 0} />}
     </div>
-    {pics.length > 0 && <GymGallery pics={pics} name={name} lang={lang} />}
+    {gym.geo && (
+      <div class="gp-map">
+        <div class="ymap"><iframe src={`https://yandex.uz/map-widget/v1/?ll=${gym.geo.lon}%2C${gym.geo.lat}&z=16&pt=${gym.geo.lon}%2C${gym.geo.lat}%2Cpm2rdm&lang=${ru ? 'ru_RU' : 'uz_UZ'}`} title={ru ? `${name} на Яндекс Картах` : `${name} Yandex Xaritada`} loading="lazy" allowfullscreen></iframe></div>
+        <p class="note"><a href={route} rel="nofollow noopener" target="_blank">{ru ? 'Открыть в Яндекс Картах ↗' : 'Yandex Xaritada ochish ↗'}</a></p>
+        {!gym.geo.exact && <p class="note">{ru ? 'Точка примерная — по улице. Точный вход уточняйте по телефону.' : 'Nuqta taxminiy — koʻcha boʻyicha.'}</p>}
+      </div>
+    )}
   </section>
-
-  <dl class="facts">
-    <dt>{c.addr}</dt><dd>{gym.address[lang]}</dd>
-    <dt>{c.area}</dt><dd><a href={href(lang, 'zallar', d.city ? (CITIES[d.city]?.topic ?? d.city) : d.slug)}>{d[lang]}</a></dd>
-    <dt>{c.hours}</dt><dd>{gym.hours.length ? gym.hours.map((h) => <div>{h.days[lang]}: {h.open}–{h.close}</div>) : c.unknown}</dd>
-    <dt>{c.phone}</dt><dd>{gym.phone ?? c.unknown}{gym.phone2 && <div>{gym.phone2}</div>}</dd>
-  </dl>
-
-  <section>
-    <h2>{c.prices}</h2>
-    {gym.prices.length ? (
-      <div class="tbl"><table><tbody>
-        {gym.prices.map((p) => <tr><td>{s.priceKinds[p.kind] ?? p.kind}{p.note?.[lang] && <span class="note"> · {p.note[lang]}</span>}</td><td class="n"><b>{p.from ? (lang === 'ru' ? 'от ' : '') : ''}{som(lang, p.amount)}{p.from && lang === 'uz' ? ' dan' : ''}</b>{p.checked && !p.byClub && <span class="note" style="display:block">{lang === 'ru' ? 'на' : ''} {date(lang, p.checked)}</span>}</td></tr>)}
-      </tbody></table></div>
-    ) : <p>{c.unknown}</p>}
-    {gym.priceNote && <p class="note">{gym.priceNote[lang]}</p>}
-        {gym.tempClosed && <p class="muted">{ru ? 'В Google Картах место отмечено как временно закрытое — уточните перед визитом.' : 'Google Xaritada vaqtincha yopiq deb belgilangan — borishdan oldin aniqlang.'}</p>}
-    {gym.gmaps?.rating && <p class="gym-rating"><Icon name="star" size={16} stroke={2} /><b>{String(gym.gmaps.rating).replace('.', ru ? ',' : '.')}</b> {ru ? 'в Google' : 'Google’da'}{gym.gmaps.reviews ? (ru ? ` · ${gym.gmaps.reviews} отз.` : ` · ${gym.gmaps.reviews} ta sharh`) : ''}</p>}
-    {(gym.bookingUrl || gym.instagram) && <p class="gym-links">{gym.bookingUrl && <a class="btn-o" href={gym.bookingUrl} rel="noopener nofollow" target="_blank"><Icon name="world" size={18} stroke={2} />{c.book}</a>}{gym.instagram && <a class="btn-o" href={gym.instagram} rel="noopener nofollow" target="_blank"><Icon name="brand-instagram" size={18} stroke={2} />Instagram</a>}</p>}
-    {!gym.demo && <PriceReport lang={lang} slug={gym.slug} gym={gym.name.ru} />}
-  </section>
-
-  {gym.geo && (
-    <section>
-      <div class="ymap"><iframe src={`https://yandex.uz/map-widget/v1/?ll=${gym.geo.lon}%2C${gym.geo.lat}&z=16&pt=${gym.geo.lon}%2C${gym.geo.lat}%2Cpm2rdm&lang=${ru ? 'ru_RU' : 'uz_UZ'}`} title={ru ? `${name} на Яндекс Картах` : `${name} Yandex Xaritada`} loading="lazy" allowfullscreen></iframe></div>
-      <p class="note"><a href={route} rel="nofollow noopener" target="_blank">{ru ? 'Открыть в Яндекс Картах ↗' : 'Yandex Xaritada ochish ↗'}</a></p>
-      {!gym.geo.exact && <p class="note">{ru ? 'Точка примерная — по улице. Точный вход уточняйте по телефону.' : 'Nuqta taxminiy — koʻcha boʻyicha.'}</p>}
-    </section>
-  )}
-
-  {gym.amenities && gym.amenities.length > 0 && (
-    <section>
-      <h2>{c.what}</h2>
-      <ul class="chips">{gym.amenities.map((a) => <li>{AMENITY[a]?.[lang] ?? a}</li>)}</ul>
-    </section>
-  )}
 
   {branches.length > 0 && (
     <section>
       <h2>{ru ? `Другие филиалы ${gym.brand}` : `${gym.brand}ning boshqa filiallari`}</h2>
-      <div class="pl-list">{branches.map((x) => { const m = x.prices.filter((p) => p.kind === 'month').map((p) => p.amount); const mm = m.length ? Math.min(...m) : null; return <a class="pl" href={href(lang, 'zal', x.slug)}><strong>{x.name[lang]}</strong><span>{x.address[lang]}</span>{mm && <span class="pl-tags"><em>{ru ? 'месяц от' : 'oylik'} {som(lang, mm)}{ru ? '' : ' dan'}</em></span>}</a>; })}</div>
+      <ul class="g-list g-cols">{branches.map((x) => <li><GymRow gym={x} lang={lang} /></li>)}</ul>
     </section>
   )}
 
@@ -147,25 +160,12 @@ const desc = descParts.filter(Boolean).join(' ');
   {nearby2.length > 0 && (
     <section>
       <h2>{nearby.length ? (ru ? `Ещё залы: ${d.ru}` : `Yana zallar: ${d.uz}`) : (ru ? 'Другие залы' : 'Boshqa zallar')}</h2>
-      <div class="pl-list">{nearby2.map((x) => <a class="pl" href={href(lang, 'zal', x.slug)}><strong>{x.name[lang]}</strong><span>{x.address[lang]}</span>{minPrice(x) && <span class="pl-tags"><em>{ru ? 'от' : 'dan'} {som(lang, minPrice(x)!)}</em></span>}</a>)}</div>
+      <ul class="g-list g-cols">{nearby2.map((x) => <li><GymRow gym={x} lang={lang} /></li>)}</ul>
     </section>
   )}
   <script>
-    document.querySelectorAll<HTMLElement>('.open-now').forEach((el) => {
-      const H = JSON.parse(el.dataset.hours!) as [string, string, string][]; const ru = el.dataset.lang === 'ru';
-      const now = new Date(Date.now() + 5 * 3600e3); const dow = now.getUTCDay(); const hm = now.toISOString().slice(11, 16);
-      const D = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
-      const inRange = (code: string, dow: number) => code.split(',').some((part) => { const [a, b] = part.split('-'); if (!b) return D.indexOf(a) === dow; const i = D.indexOf(a), j = D.indexOf(b); return i <= j ? dow >= i && dow <= j : dow >= i || dow <= j; });
-      const today = H.find(([c]) => inRange(c, dow));
-      // зал закрывается после полуночи: 09:00–02:00
-      const night = (x?: string[]) => !!x && x[2] < x[1];
-      const prev = H.find(([c]) => inRange(c, (dow + 6) % 7));
-      if (prev && night(prev) && hm < prev[2]) { el.textContent = ru ? `Открыто до ${prev[2]}` : `${prev[2]} gacha ochiq`; el.classList.add('open'); }
-      else if (!today) { el.textContent = ru ? 'Сегодня закрыто' : 'Bugun yopiq'; el.classList.add('closed'); }
-      else if (hm >= today[1] && (hm < today[2] || night(today))) { el.textContent = ru ? `Открыто до ${today[2]}` : `${today[2]} gacha ochiq`; el.classList.add('open'); }
-      else { el.textContent = hm < today[1] ? (ru ? `Закрыто, откроется в ${today[1]}` : `Yopiq, ${today[1]} da ochiladi`) : (ru ? 'Сегодня уже закрыто' : 'Bugun yopildi'); el.classList.add('closed'); }
-      el.hidden = false;
-    });
+    import { paintOpen } from '../../../scripts/openNow';
+    paintOpen();
   </script>
 
   <p class="note">{c.src}: {gym.source.url ? <a href={gym.source.url} rel="nofollow noopener">{new URL(gym.source.url).hostname}</a> : '—'} · {c.checked} {date(lang, gym.source.checked)}</p>

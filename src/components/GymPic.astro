@@ -1,0 +1,11 @@
+---
+// Фото зала или фирменная плашка с иконкой вида спорта, пока фото нет.
+import '../styles/gyms.css';
+import Icon from './Icon.astro';
+import { iconOf, picsOf } from '../data/gymView';
+import type { Gym } from '../data';
+interface Props { gym: Gym; icon?: number }
+const { gym, icon = 48 } = Astro.props;
+const p = picsOf(gym)[0];
+---
+<span class="g-pic">{p ? <img src={p.src} alt="" width="800" height="600" loading="lazy" decoding="async" /> : <Icon name={iconOf(gym)} size={icon} stroke={1.4} />}</span>

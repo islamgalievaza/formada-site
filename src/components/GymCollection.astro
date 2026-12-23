@@ -1,33 +1,20 @@
 ---
-// 14.12.2026: подборка залов (бассейн / для женщин / круглосуточно / город). Список — карточки с ценой месяца, разовым, часами и датой цены.
-import { t, href, som, type Lang } from '../i18n';
-import { allAreas as districts, distM, AMENITY, type Gym } from '../data';
+// Подборка залов (бассейн / для женщин / круглосуточно / город / метро / район). 23.12.2026: единая карточка GymRow, как в каталоге.
+import GymRow from './GymRow.astro';
+import type { Lang } from '../i18n';
+import type { Gym } from '../data';
+import { byScore, isFull } from '../data/gymView';
 interface Props { lang: Lang; gyms: Gym[]; empty?: string; women?: boolean; from?: { lat: number; lon: number } }
 const { lang, gyms, empty, women, from } = Astro.props;
-const s = t[lang]; const ru = lang === 'ru';
-const price = (g: Gym, k: string) => g.prices.find((p) => p.kind === k)?.amount ?? null;
-const month = (g: Gym) => (women ? price(g, 'women_month') ?? price(g, 'month') : price(g, 'month') ?? price(g, 'women_month'));
-const dname = (g: Gym) => { const d = districts.find((x) => x.slug === g.district); return d && !d.city ? d[lang] : ''; };
-const pdate = (g: Gym) => g.prices.map((p) => (p as any).checked).filter(Boolean).sort()[0] as string | undefined;
-const dd = (iso: string) => iso.split('-').reverse().join('.');
-const sorted = from ? gyms : [...gyms].sort((a, b) => (month(a) ?? 9e12) - (month(b) ?? 9e12) || a.name[lang].localeCompare(b.name[lang]));
+const ru = lang === 'ru';
+// у метро порядок — по расстоянию, его задаёт страница
+const list = from ? gyms : [...gyms].sort(byScore(lang));
+const full = from ? list : list.filter(isFull), slim = from ? [] : list.filter((g) => !isFull(g));
 ---
-{sorted.length === 0 ? <p class="lead">{empty}</p> : (
-  <div class="grid gc">
-    {sorted.map((g) => (
-      <a class="card" href={href(lang, 'zal', g.slug)}>
-        <strong>{g.name[lang]}</strong>
-        {from && g.geo && <span class="k">{distM(g.geo, from)} {ru ? 'м от станции' : 'm bekatdan'}</span>}
-        <span class="s">{[dname(g), g.address[lang]].filter(Boolean).join(' · ')}</span>
-        {g.hours.length > 0 && <span class="s">{g.hours.map((h) => `${h.days[lang]} ${h.open}–${h.close}`).join('; ')}</span>}
-        <span class="s">{g.types.filter((x) => x !== 'gym').map((x) => s.gymTypes[x] ?? x).join(' · ') || s.gymTypes.gym}</span>
-        {month(g) != null
-          ? <span class="k">{ru ? `от ${som(lang, month(g)!)} в месяц` : `oyiga ${som(lang, month(g)!)} dan`}{women && price(g, 'women_month') != null ? (ru ? ' (женский)' : ' (ayollar)') : ''}</span>
-          : <span class="s">{ru ? 'цену уточняйте в зале' : 'narxni zaldan aniqlang'}</span>}
-        {price(g, 'single') != null && <span class="s">{ru ? 'разово' : 'bir marta'}: {som(lang, price(g, 'single')!)}</span>}
-        {g.amenities && g.amenities.length > 0 && <span class="s">{g.amenities.slice(0, 5).map((a) => AMENITY[a]?.[lang] ?? a).join(', ')}</span>}
-        {pdate(g) && <span class="s">{ru ? 'цены на' : 'narx sanasi'} {dd(pdate(g)!)}</span>}
-      </a>
-    ))}
-  </div>
+{list.length === 0 ? <p class="lead">{empty}</p> : (
+  <>
+    {full.length > 0 && <ul class="g-list g-cols">{full.map((g) => <li><GymRow gym={g} lang={lang} women={women} from={from} /></li>)}</ul>}
+    {slim.length > 0 && full.length > 0 && <h3 class="g-sub">{ru ? `Ещё ${slim.length}, цены уточняем` : `Yana ${slim.length} ta, narxini aniqlayapmiz`}</h3>}
+    {slim.length > 0 && <ul class="g-list g-cols">{slim.map((g) => <li><GymRow gym={g} lang={lang} women={women} /></li>)}</ul>}
+  </>
 )}
