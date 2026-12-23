@@ -18,7 +18,7 @@ sources:
     url: https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship
   - title: "Kursiv: Якуббоев обыграл Яна Непомнящего"
     url: https://uz.kursiv.media/2026-12-18/nodirbek-yakubboev-obygral-yana-nepomnyashhego-i-priblizilsya-k-vyhodu-na-chempionat-mira-po-fristajl-shahmatam/
-draft: true
+draft: false
 ---
 
 Гроссмейстер Нодирбек Якуббоев выиграл плей-офф Freestyle Friday Championship 2026 и получил место на чемпионате мира по фристайл-шахматам 2027 года. Об этом сообщила Федерация шахмат Узбекистана в Instagram.
@@ -37,6 +37,6 @@ draft: true
 
 ## Чем это важно для шахмат Узбекистана
 
-По нашему мнению, это ещё один знак, что Узбекистан сильнее всего не в одной фамилии, а в целой шахматной линейке: Синдаров, Абдусатторов, Якуббоев. Три победы подряд над Ниманном, Непомнящим и Бортником показывают, что Якуббоев умеет играть без заготовок. Счёт мы берём из сообщения федерации; если Chess.com или ФИДЕ приведут другие цифры, обновим материал (см. также [наш разбор Синдарова](/ru/articles/sindarov-presskonferenciya-chempion-ne-predel)).
+По нашему мнению, это ещё один знак, что Узбекистан сильнее всего не в одной фамилии, а в целой шахматной линейке: Синдаров, Абдусатторов, Якуббоев. Три победы подряд над Ниманном, Непомнящим и Бортником показывают, что Якуббоев умеет играть без заготовок. Счёт мы берём из сообщения федерации; если Chess.com или ФИДЕ приведут другие цифры, обновим материал (см. также [наш разбор Синдарова](/ru/zhurnal/sindarov-presskonferenciya-chempion-ne-predel)).
 
-Что делать с шахматами в махалле после Синдарова, читайте в [нашем материале](/ru/articles/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle).
+Что делать с шахматами в махалле после Синдарова, читайте в [нашем материале](/ru/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle).

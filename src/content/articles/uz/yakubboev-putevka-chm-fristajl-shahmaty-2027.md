@@ -18,7 +18,7 @@ sources:
     url: https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship
   - title: "Kursiv: Yakubboyev Yan Nepomnyashiyni yutdi"
     url: https://uz.kursiv.media/2026-12-18/nodirbek-yakubboev-obygral-yana-nepomnyashhego-i-priblizilsya-k-vyhodu-na-chempionat-mira-po-fristajl-shahmatam/
-draft: true
+draft: false
 ---
 
 Grossmeyster Nodirbek Yakubboyev Freestyle Friday Championship 2026 pley-offida gʻolib boʻldi va 2027-yil freestayl-shaxmat jahon chempionatida qatnashish huquqini oldi. Bu haqda Oʻzbekiston Shaxmat federatsiyasi Instagramda xabar berdi.
@@ -39,4 +39,4 @@ Bu shunday shaxmatki, oʻyin boshida donalar odatdagi tartibda emas, qurʼa boʻ
 
 Bizningcha, bu Oʻzbekiston kuchi bitta ism emasligining yana bir belgisi: Sindarov, Abdusattorov, Yakubboyev. Nimanni, Nepomnyashiyni va Bortnikni ketma-ket yutish uning tayyorgarliksiz ham oʻynay olishini koʻrsatadi. Hisobni federatsiya xabaridan oldik; Chess.com yoki FIDE boshqa raqam keltirsa, maqolani yangilaymiz.
 
-Sindarovdan keyin mahallalardagi shaxmat boʻlimlari haqida [bizning maqolamizda](/uz/articles/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle).
+Sindarovdan keyin mahallalardagi shaxmat boʻlimlari haqida [bizning maqolamizda](/uz/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle).
