@@ -21,7 +21,11 @@ PY
 if python3 -c 'import PIL' 2>/dev/null; then python3 tools/tile-check.py dist
 elif command -v uv >/dev/null; then uv run -q --with pillow python tools/tile-check.py dist
 else echo "ВНИМАНИЕ: нет Pillow — плитки не проверены"; fi
-sh tools/deploy.sh | tail -2
+# 23.12: сбой выкладки не прячем. Коммит в main всё равно отправляем (его подхватит следующая выкладка), но в конце честно выходим с ошибкой.
+DL=$(mktemp); DEPLOYED=1
+sh tools/deploy.sh >"$DL" 2>&1 || DEPLOYED=
+if [ -n "$DEPLOYED" ]; then tail -2 "$DL"; else tail -15 "$DL"; fi
+rm -f "$DL"
 [ $# -gt 0 ] && git add "$@" && git -c user.name="Azamat Islamgaliev" -c user.email="islamgalievaza@users.noreply.github.com" commit -q -m "$MSG
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
@@ -35,4 +39,5 @@ for t in 1 2 3; do
   [ "$(git ls-remote "$U" refs/heads/main | cut -c1-40)" = "$(git rev-parse HEAD)" ] && break
   [ $t = 3 ] && { echo "push не прошёл за 3 попытки"; exit 1; }; sleep 5
 done
+[ -n "$DEPLOYED" ] || { echo "НЕ ОПУБЛИКОВАНО: коммит в main есть, но сайт не обновился — повторить: sh tools/deploy.sh"; exit 1; }
 echo "опубликовано"
