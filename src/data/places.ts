@@ -1,9 +1,12 @@
 // Спортивные места Узбекистана из OpenStreetMap (ODbL, © участники OpenStreetMap).
 import raw from './places.json';
+type L<T> = { ru: T; uz: T };
+export type PlaceExtra = { title?: L<string>; desc?: L<string>; lead?: L<string>; prices?: { what: L<string>; amount: number }[]; faq?: L<{ q: string; a: string }[]>; src: { name: string; url: string; checked: string } };
 export type Place = {
   slug: string; osm_type: string; osm_id: number; name: { ru: string; uz: string }; category: string; city: string;
   lat: number; lon: number; address?: string | null; phone?: string | null; website?: string | null; instagram?: string | null; telegram?: string | null;
   opening_hours?: string | null; sports?: string[]; source: string;
+  extra?: PlaceExtra; // 23.12 SEO-завод: проверенные цены, FAQ и свой title — только из открытого источника с датой
   near?: string | null; // ориентир по координатам OSM (обратный геокодинг), если нет адреса; на индексацию не влияет
 };
 export const CITIES: Record<string, { ru: string; in: string; uz: string }> = {

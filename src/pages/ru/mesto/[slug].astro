@@ -32,12 +32,16 @@ const mins = dGyms.map((x) => monthOf(x.g)!);
 const sum = (v: number) => v.toLocaleString('ru-RU').replace(/\u00a0/g, ' ');
 const desc0 = `${p.name.ru} — ${K.ru.toLowerCase()} ${where}`;
 const desc = dGyms.length >= 2 ? `${desc0}${dist ? `, район ${dist.ru}` : ''}${p.address ? `, ${p.address}` : ''}. Адрес на карте и ближайшие фитнес-залы с ценами: абонемент от ${sum(Math.min(...mins))} сум в месяц.` : `${p.name.ru} — ${K.ru.toLowerCase()} ${where}${p.address ? `, ${p.address}` : ''}. Адрес на карте${p.opening_hours ? ', часы работы' : ''}${p.phone ? ', телефон' : ''} и что рядом.`;
+const X = p.extra;
+const xFaq = X?.faq?.ru ?? [];
+if (xFaq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: xFaq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } as any);
 ---
-<Base lang="ru" title={dist ? `${p.name.ru} — фитнес и тренажёрный зал, ${dist.ru}, Ташкент | Formada` : `${p.name.ru} — ${K.ru.toLowerCase()} ${where} | Formada`} description={desc.slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!placeIndexable(p)} jsonld={ld}>
+<Base lang="ru" title={X?.title ? `${X.title.ru} | Formada` : dist ? `${p.name.ru} — фитнес и тренажёрный зал, ${dist.ru}, Ташкент | Formada` : `${p.name.ru} — ${K.ru.toLowerCase()} ${where} | Formada`} description={(X?.desc?.ru ?? desc).slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!placeIndexable(p)} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
   <article class="plc">
     <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{K.ru}{p.city !== 'other' && ` · ${C.ru}`}</span></div>
-    <h1>{p.name.ru}</h1>
+    <h1>{X?.title ? X.title.ru.split(':')[0] : p.name.ru}</h1>
+    {X?.lead && <p class="answer">{X.lead.ru}</p>}
     {p.name.uz && p.name.uz !== p.name.ru && <p class="muted">{p.name.uz}</p>}
     <StaticMap lat={p.lat} lon={p.lon} title={`${p.name.ru} на карте`} href={`https://yandex.uz/maps/?pt=${p.lon},${p.lat}&z=17&l=map`} />
     <dl class="evp-facts" style={`--tc:${K.color}`}>
@@ -53,6 +57,16 @@ const desc = dGyms.length >= 2 ? `${desc0}${dist ? `, район ${dist.ru}` : '
       {ig && <a class="chip" href={ig} rel="nofollow noopener">Instagram</a>}
       {tg && <a class="chip" href={tg} rel="nofollow noopener">Telegram</a>}
     </div>
+    {X?.prices && (
+      <section class="xprice">
+        <h2>Цены</h2>
+        <table><tbody>{X.prices.map((r) => <tr><td>{r.what.ru}</td><td><b>{r.amount.toLocaleString('ru-RU')} сум</b></td></tr>)}</tbody></table>
+      </section>
+    )}
+    {X && <p class="note">Часы и цены: <a href={X.src.url} rel="nofollow noopener">{X.src.name}</a>, проверено {X.src.checked.split('-').reverse().join('.')}.</p>}
+    {xFaq.length > 0 && (
+      <section class="xfaq"><h2>Частые вопросы</h2>{xFaq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
+    )}
     <p class="note">Данные из OpenStreetMap (© участники OpenStreetMap, ODbL), <a href={osm} rel="nofollow noopener">точка на карте</a>. Часы и цены могут меняться — уточняйте перед визитом.</p>
   </article>
   {dGyms.length >= 2 && (
@@ -76,3 +90,11 @@ const desc = dGyms.length >= 2 ? `${desc0}${dist ? `, район ${dist.ru}` : '
   <AdSlot slot="article" />
   <aside class="cta"><p>Это ваш зал или секция? Пришлите часы, цены и фото — обновим страницу бесплатно.</p><a class="btn" href="https://t.me/formada_uzb?direct" rel="noopener">Написать</a></aside>
 </Base>
+<style>
+  .xprice table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; }
+  .xprice td { padding: 8px 0; border-top: 1px solid var(--line); }
+  .xprice td:last-child { text-align: right; white-space: nowrap; }
+  .xfaq details { border-top: 1px solid var(--line); padding: 10px 0; }
+  .xfaq summary { font-weight: 700; cursor: pointer; }
+  .xfaq p { margin: 8px 0 0; }
+</style>

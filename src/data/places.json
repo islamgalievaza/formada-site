@@ -11157,16 +11157,103 @@
   "lat": 41.344934,
   "lon": 69.205186,
   "address": "Проспект Беруни, 41",
-  "phone": null,
+  "phone": "+998 95 171 66 88",
   "website": null,
   "instagram": null,
   "telegram": null,
-  "opening_hours": null,
+  "opening_hours": "Mo-Su 11:00-23:00",
   "sports": [
    "ice_hockey"
   ],
   "source": "OpenStreetMap",
-  "district": "olmazor"
+  "district": "olmazor",
+  "extra": {
+   "title": {
+    "ru": "Каток Алпомиш в Ташкенте: цены 2026 и часы работы",
+    "uz": "Alpomish katok Toshkentda: narxlari 2026 va ish vaqti"
+   },
+   "desc": {
+    "ru": "Каток Алпомиш (Alpomish), Беруни, 41: каждый день 11:00–23:00. Катание — 60 000 сум за 30 минут, 100 000 за час, стойка для новичков от 10 000 сум.",
+    "uz": "Alpomish katok, Beruniy koʻchasi, 41: har kuni 11:00–23:00. Uchish 30 daqiqa — 60 000 soʻm, 1 soat — 100 000 soʻm, yangi boshlovchilar uchun tayanch 10 000 soʻmdan."
+   },
+   "lead": {
+    "ru": "Каток в ледовом дворце Alpomish (ул. Беруни, 41) открыт каждый день с 11:00 до 23:00, перерывы на заливку льда — 13:30–14:00 и 17:30–18:00. Катание стоит 60 000 сум за 30 минут и 100 000 сум за час.",
+    "uz": "Alpomish muz saroyidagi katok (Beruniy koʻchasi, 41) har kuni 11:00 dan 23:00 gacha ochiq, muz quyish tanaffusi — 13:30–14:00 va 17:30–18:00. Uchish narxi: 30 daqiqa — 60 000 soʻm, 1 soat — 100 000 soʻm."
+   },
+   "prices": [
+    {
+     "what": {
+      "ru": "Катание, 30 минут",
+      "uz": "Uchish, 30 daqiqa"
+     },
+     "amount": 60000
+    },
+    {
+     "what": {
+      "ru": "Катание, 1 час",
+      "uz": "Uchish, 1 soat"
+     },
+     "amount": 100000
+    },
+    {
+     "what": {
+      "ru": "Стойка для новичков, 30 минут",
+      "uz": "Yangi boshlovchilar tayanchi, 30 daqiqa"
+     },
+     "amount": 10000
+    },
+    {
+     "what": {
+      "ru": "Стойка для новичков, 1 час",
+      "uz": "Yangi boshlovchilar tayanchi, 1 soat"
+     },
+     "amount": 20000
+    }
+   ],
+   "faq": {
+    "ru": [
+     {
+      "q": "Сколько стоит каток Алпомиш?",
+      "a": "60 000 сум за 30 минут и 100 000 сум за час (Afisha.uz, октябрь 2026). Стойка для новичков — 10 000 сум за 30 минут, 20 000 за час."
+     },
+     {
+      "q": "Во сколько работает каток Алпомиш?",
+      "a": "Каждый день с 11:00 до 23:00. Лёд заливают с 13:30 до 14:00 и с 17:30 до 18:00 — в это время кататься нельзя."
+     },
+     {
+      "q": "Где находится каток Алпомиш?",
+      "a": "В ледовом дворце Alpomish на улице Беруни, 41, Алмазарский район Ташкента. Рядом — Дворец водных видов спорта НУУз."
+     },
+     {
+      "q": "Нужно ли брать свои коньки?",
+      "a": "По обзору Afisha.uz (декабрь 2025), коньки и одноразовые носки входят в стоимость катания. Перед визитом уточните по телефону +998 95 171 66 88."
+     }
+    ],
+    "uz": [
+     {
+      "q": "Alpomish katok qancha turadi?",
+      "a": "30 daqiqa — 60 000 soʻm, 1 soat — 100 000 soʻm (Afisha.uz, 2026-yil oktabr). Yangi boshlovchilar tayanchi — 30 daqiqa 10 000, 1 soat 20 000 soʻm."
+     },
+     {
+      "q": "Alpomish katok soat nechada ishlaydi?",
+      "a": "Har kuni 11:00 dan 23:00 gacha. 13:30–14:00 va 17:30–18:00 da muz quyiladi, bu vaqtda uchib boʻlmaydi."
+     },
+     {
+      "q": "Alpomish katok qayerda joylashgan?",
+      "a": "Alpomish muz saroyida, Beruniy koʻchasi, 41, Toshkentning Olmazor tumani."
+     },
+     {
+      "q": "Konkini oʻzim olib borishim kerakmi?",
+      "a": "Afisha.uz sharhiga koʻra (2025-yil dekabr), konki va bir martalik paypoq narxga kiradi. Borishdan oldin +998 95 171 66 88 raqamiga qoʻngʻiroq qilib aniqlang."
+     }
+    ]
+   },
+   "src": {
+    "name": "Afisha.uz",
+    "url": "https://www.afisha.uz/ru/discount/2026/10/16/alpomish-w",
+    "checked": "2026-12-23"
+   }
+  }
  },
  {
   "slug": "alfar-tashkent",

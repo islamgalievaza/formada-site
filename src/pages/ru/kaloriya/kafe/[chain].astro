@@ -20,8 +20,22 @@ const here = `/ru/kaloriya/kafe/${c.slug}/`;
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории блюд', url: '/ru/kaloriya/' }, { name: 'Кафе Ташкента', url: '/ru/kaloriya/kafe/' }, { name: c.chain }];
 const m = (menus.menus as Record<string, { sections: { items: unknown[] }[] }>)[c.slug];
 const mn = m ? m.sections.reduce((s, x) => s + x.items.length, 0) : 0;
-const title = m ? `Меню ${c.chain}: цены и калорийность, Ташкент` : `Калорийность меню ${c.chain} в Ташкенте: ${c.dishes.length} блюд с КБЖУ`;
-const desc = (m ? `Меню ${c.chain} в Ташкенте с ценами, позиций: ${mn}. Калории, белки, жиры и углеводы: от ${lightest.kcal} ккал (${lightest.name.toLowerCase()}) до ${heaviest.kcal} ккал (${heaviest.name.toLowerCase()}).` : `Сколько калорий в блюдах ${c.chain}: ${c.dishes.length} позиций с весом, белками, жирами и углеводами. Самое лёгкое — ${lightest.name.toLowerCase()} (${lightest.kcal} ккал), самое тяжёлое — ${heaviest.name.toLowerCase()} (${heaviest.kcal} ккал).`).slice(0, 200);
+// Цены из меню сети (SEO-завод 23.12): ответ на «<сеть> menu / меню» — сколько позиций и сколько стоит
+type MI = { n: string; p: number; kcal?: number };
+const mItems = m ? (m.sections as unknown as { cat: string; items: MI[] }[]).flatMap((s) => s.items.filter((i) => i.p > 0 && !/напитк|соус/i.test(s.cat)).map((i) => ({ ...i, cat: s.cat }))) : [];
+const byP = [...mItems].sort((a, b) => a.p - b.p);
+const cheap = byP[0], dear = byP[byP.length - 1];
+const combos = byP.filter((i) => /комбо|сет|box/i.test(i.cat));
+const money = (x: number) => String(x).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
+const checked = m ? new Date((m as unknown as { checked: string }).checked).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+const faq = m && cheap ? [
+  { q: `Какие цены в ${c.chain}?`, a: `По сайту сети на ${checked}: от ${money(cheap.p)} сум (${cheap.n}) до ${money(dear.p)} сум (${dear.n}) без напитков и соусов, всего ${mn} позиций.` },
+  ...(combos.length ? [{ q: `Сколько стоит комбо в ${c.chain}?`, a: `От ${money(combos[0].p)} сум (${combos[0].n}) до ${money(combos[combos.length - 1].p)} сум (${combos[combos.length - 1].n}).` }] : []),
+  { q: `Что самое калорийное в меню ${c.chain}?`, a: `${heaviest.name} — ${heaviest.kcal} ккал. Самое лёгкое — ${lightest.name}, ${lightest.kcal} ккал.` },
+  { q: `Где посмотреть меню ${c.chain}?`, a: `Полное меню с ценами — ниже на этой странице, источник — ${new URL((m as unknown as { url: string }).url).hostname}. Цены в зале и у доставки могут отличаться.` },
+] : [];
+const title = m ? `Меню ${c.chain} (menu): цены 2026 и калории, Ташкент` : `Калорийность меню ${c.chain} в Ташкенте: ${c.dishes.length} блюд с КБЖУ`;
+const desc = (m && cheap ? `Меню ${c.chain} в Ташкенте: ${mn} позиций, цены от ${money(cheap.p)} до ${money(dear.p)} сум. Калории, белки, жиры и углеводы: от ${lightest.kcal} ккал (${lightest.name.toLowerCase()}) до ${heaviest.kcal} ккал (${heaviest.name.toLowerCase()}).` : `Сколько калорий в блюдах ${c.chain}: ${c.dishes.length} позиций с весом, белками, жирами и углеводами. Самое лёгкое — ${lightest.name.toLowerCase()} (${lightest.kcal} ккал), самое тяжёлое — ${heaviest.name.toLowerCase()} (${heaviest.kcal} ккал).`).slice(0, 200);
 const others = cafes.chains.filter((x) => x.slug !== c.slug);
 // «Чем заменить»: внутри одного вида блюда (первое слово названия) — самое тяжёлое → самое лёгкое
 const groups = new Map<string, typeof c.dishes>();
@@ -29,10 +43,11 @@ for (const d of c.dishes) { const k = d.name.split(/[\s,]/)[0].toLowerCase(); gr
 const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ from: g[g.length - 1], to: g[0], save: g[g.length - 1].kcal - g[0].kcal })).filter((x) => x.save >= 100).sort((a, b) => b.save - a.save).slice(0, 3);
 const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein / b.kcal - a.protein / a.kcal).slice(0, 3);
 ---
-<Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, here)]}>
+<Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, here), ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])]}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>{m ? `Меню ${c.chain}: цены и калорийность` : `Калорийность меню ${c.chain}`}</h1>
+    {cheap && <p class="answer">В меню {c.chain} — <b>{mn} позиций</b>, еда от {money(cheap.p)} до {money(dear.p)} сум без напитков и соусов (сайт сети, {checked}). <a href="#menu">Всё меню с ценами ↓</a></p>}
     <p class="answer">Самое лёгкое — <b>{lightest.name}</b>: {lightest.kcal} ккал. Самое тяжёлое — <b>{heaviest.name}</b>: {heaviest.kcal} ккал, это примерно {Math.round(heaviest.kcal / 18)}% дневной нормы в 1800 ккал.</p>
   </section>
   <LightLegend />
@@ -53,9 +68,21 @@ const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein
   )}
   <p class="note">{official > 0 ? `${official} из ${c.dishes.length} позиций — данные самой сети, остальные — оценка редакции по составу.` : 'Сеть не публикует калорийность: все цифры — оценка редакции по составу и весу из меню.'} {c.site && <>Меню: <a href={c.site} rel="nofollow noopener">{new URL(c.site).hostname}</a>.</>}</p>
   <CafeMenu slug={c.slug} chain={c.chain} />
+  {faq.length > 0 && (
+    <section class="cfaq">
+      <h2>Частые вопросы</h2>
+      {faq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    </section>
+  )}
   <BotCta lang="ru" tag={`cafe_${c.slug.replace(/-/g, '_')}`} text={`Заказал в ${c.chain}? Сфоткай — тренер Formada посчитает и скажет, сколько осталось на день`} />
   <section>
     <h2>Другие сети</h2>
-    <ul class="chips">{others.map((x) => <li><a href={`/ru/kaloriya/kafe/${x.slug}/`}>{x.chain}</a></li>)}</ul>
+    <ul class="chips">{others.map((x) => <li><a href={`/ru/kaloriya/kafe/${x.slug}/`}>Меню {x.chain}</a></li>)}</ul>
   </section>
 </Base>
+<style>
+  .cfaq { margin: 40px 0; }
+  .cfaq details { border-top: 1px solid var(--line); padding: 10px 0; }
+  .cfaq summary { font-weight: 700; cursor: pointer; }
+  .cfaq p { margin: 8px 0 0; }
+</style>

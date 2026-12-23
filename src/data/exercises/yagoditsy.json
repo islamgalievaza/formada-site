@@ -6,10 +6,10 @@
     "level": 2,
     "home": false,
     "ru": {
-      "name": "Ягодичный мост со штангой (хип-траст)",
-      "title": "Хип-траст (ягодичный мост со штангой): техника и ошибки",
-      "desc": "Как делать ягодичный мост со штангой (хип-траст): положение у скамьи, техника подъёма, частые ошибки и схема подходов для роста ягодиц.",
-      "intro": "Хип-траст — ягодичный мост, в котором лопатки лежат на скамье, а на бёдрах штанга. Это одно из главных упражнений для ягодиц: большой вес, полная амплитуда и минимальная нагрузка на колени.",
+      "name": "Хип-траст со штангой (ягодичный мост)",
+      "title": "Хип-траст со штангой: что это, техника, какие мышцы работают",
+      "desc": "Хип-траст — ягодичный мост со штангой, лопатки на скамье. Техника в 7 шагах, 4 ошибки, 3–4 подхода по 8–12. Работают ягодицы и задняя поверхность бедра.",
+      "intro": "Хип-траст (hip thrust) — это ягодичный мост, в котором лопатки лежат на скамье, а на бёдрах штанга. Главная мышца — большая ягодичная, помогают задняя поверхность бедра и средняя ягодичная. Это одно из главных упражнений для ягодиц: большой вес, полная амплитуда и минимальная нагрузка на колени.",
       "main": [
         "Большая ягодичная мышца"
       ],
@@ -58,6 +58,18 @@
       ],
       "faq": [
         {
+          "q": "Что такое хип-траст?",
+          "a": "Хип-траст — ягодичный мост со штангой: вы сидите спиной к скамье, лопатки упираются в её край, штанга лежит на сгибе таза, и вы поднимаете таз до прямой линии от плеч до колен. Название — от английского hip thrust, «толчок бёдрами»."
+        },
+        {
+          "q": "Какие мышцы работают в хип-трасте со штангой?",
+          "a": "Основная — большая ягодичная мышца. Помогают задняя поверхность бедра, средняя ягодичная мышца, квадрицепс и мышцы кора."
+        },
+        {
+          "q": "Какой вес брать в хип-трасте новичку?",
+          "a": "Начните с пустого грифа (обычно 20 кг) или 20–30 кг и прибавляйте, только если наверху нет прогиба в пояснице и таз доходит до прямой линии."
+        },
+        {
           "q": "Чем хип-траст отличается от ягодичного моста?",
           "a": "В хип-трасте лопатки лежат на скамье, поэтому амплитуда больше и можно взять тяжёлый вес. Ягодичный мост делают лёжа на полу, он проще и подходит для дома."
         },
@@ -72,7 +84,7 @@
       ]
     },
     "uz": {
-      "name": "Shtanga bilan dumba koʻprigi (hip-trast)",
+      "name": "Hip-trast: shtanga bilan dumba koʻprigi",
       "title": "Shtanga bilan hip-trast: texnika, xatolar, mushaklar",
       "desc": "Shtanga bilan dumba koʻprigi (hip-trast) qanday bajariladi: skameykada toʻgʻri holat, koʻtarish texnikasi, koʻp uchraydigan xatolar va yondashuvlar.",
       "intro": "Hip-trast — kuraklar skameykaga tiralgan, shtanga esa son ustida turadigan dumba koʻprigi. Bu dumba uchun asosiy mashqlardan biri: ogʻir vazn, toʻliq amplituda va tizzaga kam yuk.",
@@ -123,6 +135,14 @@
         }
       ],
       "faq": [
+        {
+          "q": "Hip-trast nima?",
+          "a": "Hip-trast — shtanga bilan dumba koʻprigi: skameykaga orqa oʻgirib oʻtirasiz, kuraklar uning chetiga tiraladi, shtanga chanoq bukilgan joyda turadi va chanoqni yelkadan tizzagacha toʻgʻri chiziqqacha koʻtarasiz. Nomi inglizcha hip thrust soʻzidan."
+        },
+        {
+          "q": "Hip-trastda qaysi mushaklar ishlaydi?",
+          "a": "Asosiysi — katta dumba mushagi. Son orqa mushaklari, oʻrta dumba mushagi, kvadritseps va kor mushaklari yordam beradi."
+        },
         {
           "q": "Hip-trast dumba koʻprigidan nimasi bilan farq qiladi?",
           "a": "Hip-trastda kuraklar skameykada yotadi, shuning uchun amplituda kattaroq va ogʻir vazn olish mumkin. Dumba koʻprigi polda yotib bajariladi, u oddiyroq va uyga mos."
@@ -274,9 +294,9 @@
       ]
     },
     "similar": [
+      "yagodichnyy-most-so-shtangoy",
       "yagodichnyy-most-na-odnoy-noge",
-      "yagodichnyy-most-s-gantelyu",
-      "makhi-nogoy-nazad-na-chetverenkakh"
+      "yagodichnyy-most-s-gantelyu"
     ]
   },
   {
