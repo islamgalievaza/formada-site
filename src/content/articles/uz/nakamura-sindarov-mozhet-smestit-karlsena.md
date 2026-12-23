@@ -16,7 +16,7 @@ author: "Formada tahririyati"
 sources:
   - title: "UPL.UZ: В США верят, что узбекский гроссмейстер Жавохир Синдаров сместит Магнуса Карлсена, 23.12.2026"
     url: https://upl.uz/sport/69247-news.html
-draft: true
+draft: false
 ---
 
 **22 ball.** Hozir jahon chempioni Javohir Sindarovni reytingda Magnus Karlsendan shuncha ball ajratib turadi.
