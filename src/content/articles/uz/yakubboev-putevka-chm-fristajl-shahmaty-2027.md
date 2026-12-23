@@ -25,16 +25,18 @@ Grossmeyster Nodirbek Yakubboyev Freestyle Friday Championship 2026 pley-offida 
 
 ## Yakubboyev yoʻllanmaga qanday yetib keldi
 
-Hal qiluvchi finalda u ukrainalik grossmeyster Aleksandr Bortnikni 2:0 hisobida yutdi. Bundan oldin chorak finalda Yakubboyev Hans Nimanni 1,5:0,5 hisobida, yarim finalda esa 1:1 dan keyin qoʻshimcha partiyada Yan Nepomnyashiyni magʻlub etgan edi. Nepomnyashiy ustidan gʻalabani 18-dekabrda Kursiv ham yozgan; Chess.com yoʻllanmani Yakubboyev va Melika Mohammadi olganini maʼlum qildi (Mohammadi — ayollar hisobida).
+Hal qiluvchi finalda u ukrainalik grossmeyster Aleksandr Bortnikni 2:0 hisobida yutdi. Bundan oldin chorak finalda Yakubboyev Hans Nimanni 1,5:0,5 hisobida, yarim finalda esa 1:1 dan keyin qoʻshimcha partiyada Yan Nepomnyashiyni magʻlub etgan edi. Nepomnyashiy ustidan gʻalabani 18-dekabrda Kursiv ham yozgan; Chess.com yoʻllanmani Yakubboyev va Melika Mohammadi olganini maʼlum qildi (Mohammadi ayollar hisobida).
 
 FIDE reglamentiga koʻra, 2027-yil chempionatiga yoʻllanmani Freestyle Friday finali gʻolibi oladi.
 
 ## Freestayl-shaxmat oddiy shaxmatdan nimasi bilan farq qiladi
 
-Bu — dastlabki oʻyin boshida donalar odatdagi tartibda emas, qurʼa boʻyicha joylashtiriladigan shaxmat. Shu sababli oldindan oʻrganilgan debyutlar* ishlamaydi, birinchi yurishdanoq oʻzingiz oʻylashingiz kerak.
+Bu shunday shaxmatki, oʻyin boshida donalar odatdagi tartibda emas, qurʼa boʻyicha joylashtiriladi. Shu sababli oldindan oʻrganilgan debyutlar* ishlamaydi, birinchi yurishdanoq oʻzingiz oʻylashingiz kerak.
 
 <i>* DEBYUT TAYYORGARLIGI — uyda oldindan yodlab olingan yurishlar.</i>
 
 ## Bu Oʻzbekiston shaxmati uchun nimani anglatadi
 
 Bizningcha, bu Oʻzbekiston kuchi bitta ism emasligining yana bir belgisi: Sindarov, Abdusattorov, Yakubboyev. Nimanni, Nepomnyashiyni va Bortnikni ketma-ket yutish uning tayyorgarliksiz ham oʻynay olishini koʻrsatadi. Hisobni federatsiya xabaridan oldik; Chess.com yoki FIDE boshqa raqam keltirsa, maqolani yangilaymiz.
+
+Sindarovdan keyin mahallalardagi shaxmat boʻlimlari haqida [bizning maqolamizda](/uz/articles/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle).
