@@ -1,6 +1,7 @@
 ---
 lang: uz
 slug: nakamura-sindarov-mozhet-smestit-karlsena
+seo_title: "Nakamura: Sindarov Karlsenni reytingda siqib chiqarishi mumkin"
 title: "Nakamura: Sindarov reytingda Karlsenni birinchi oʻrindan siqib chiqarishi mumkin"
 description: "Xikaru Nakamura Javohir Sindarov jahon reytingida birinchi boʻlishi mumkin, deb hisoblaydi. Hozir Karlsenda 2804, Sindarovda 2782 ball."
 kicker: "Fikr"
@@ -30,8 +31,8 @@ Nakamuraning fikricha, Sindarov 2820–2850 ballga yetsa, tarixdagi eng kuchli s
 
 Dekabr holatiga Karlsenda 2804 ball, u reytingda birinchi. Sindarovda 2782 ball, u hozircha toʻrtinchi. Nakamuraning asl soʻzlarini koʻrmadik — faqat UPL.UZ bayonini, shuning uchun iqtibos keltirmaymiz.
 
-## Bu nimani anglatadi
+## Xulosa
 
 Bizningcha, Nakamuraning gaplari kuchli raqibni eʼtirof etish, prognoz emas. 22 ballik farqni bir mavsumda yopish mumkin, lekin Karlsen ham joyida turmaydi: birinchi oʻrinni kutib emas, olib olish kerak. Oʻzbekiston uchun muhimi boshqa: Sindarov haqida endi nafaqat jahon chempioni, balki reytingdagi birinchi oʻrin daʼvogari sifatida ham gapirishmoqda.
 
-Oʻqing: [Sindarov — 2026-yil jahon chempioni](/uz/zhurnal/sindarov-chempion-mira-2026/).
+Oʻqing: [Sindarov — 2026-yil jahon chempioni](/uz/zhurnal/sindarov-chempion-mira-2026/), [supermatch: hozircha ustun, shartnoma emas](/uz/zhurnal/mnenie-supermatch-karlsen-sindarov-50-mln/).
