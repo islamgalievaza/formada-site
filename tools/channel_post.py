@@ -1,6 +1,7 @@
 """Публикация в Telegram-канал Formada.uz (t.me/formada_uzb) через бота-админа.
 Запуск: python3 -I tools/channel_post.py "<очередь.json>" [--only id1,id2] [--dry] [--edit — заменить вышедшие посты с полем "edit": message_id]
 Каждый пост: {"id", "text" (HTML Telegram), "photo": путь к картинке или null, "pin": true/false}.
+Видео (23.12): "youtube": ссылка на официальное видео — играет плеером в посте, вместо картинки; "video_key": ключ из Канал/tools/video.py (ig:… | tg:…) — файл скачается в момент выхода.
 С 07.12 (v1.2, Азамат: «нужно как раньше с картинками», образец — пост про змеиное мясо) пост БЕЗ картинки не уходит:
 нет photo — скрипт берёт фото статьи по ссылке в посте и делает карточку «фото + заголовок»; фото нет — ошибка, текст не шлём.
 Отправленные id пишутся в Канал/Отправлено.json — повторно не уходят. Ключ берётся из ~/.formada_tg_key и не печатается.
@@ -25,11 +26,11 @@ def call(method, fields, file=None, field="photo"):
         b = uuid.uuid4().hex; body = b""
         for k, v in fields.items():
             body += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
-        body += f'--{b}\r\nContent-Disposition: form-data; name="{field}"; filename="p.png"\r\nContent-Type: image/png\r\n\r\n'.encode() + file + f"\r\n--{b}--\r\n".encode()
+        body += f'--{b}\r\nContent-Disposition: form-data; name="{field}"; filename="{"v.mp4" if field == "video" else "p.png"}"\r\nContent-Type: {"video/mp4" if field == "video" else "image/png"}\r\n\r\n'.encode() + file + f"\r\n--{b}--\r\n".encode()
         req = urllib.request.Request(API + method, data=body, headers={"Content-Type": f"multipart/form-data; boundary={b}"})
     else:
         req = urllib.request.Request(API + method, data=json.dumps(fields).encode(), headers={"Content-Type": "application/json"})
-    r = json.load(urllib.request.urlopen(req, timeout=60))
+    r = json.load(urllib.request.urlopen(req, timeout=180 if field == "video" else 60))
     if not r.get("ok"):
         raise SystemExit(f"{method}: {r.get('description')}")
     return r["result"]
@@ -66,6 +67,13 @@ def ensure_photo(p):
     print("карточка из фото статьи:", rel)
     return rel
 
+def video_file(key):
+    import subprocess, tempfile
+    out = pathlib.Path(tempfile.mkdtemp()) / "v.mp4"
+    r = subprocess.run([sys.executable, "-I", str(ROOT / "Канал/tools/video.py"), "get", key, str(out)], capture_output=True, text=True)
+    if r.returncode or not out.exists(): raise SystemExit(f"видео {key} не скачалось: {(r.stderr or r.stdout).strip()[-200:]}")
+    return out.read_bytes()
+
 def main():
     queue = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
     only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
@@ -85,8 +93,13 @@ def main():
         cap = utm(p["text"], p["id"])
         if len(strip(cap)) > 1024:
             raise SystemExit(f"{p['id']}: текст {len(strip(cap))} знаков — в подпись к картинке влезает 1024, сократи пост")
-        photo = ensure_photo(p)
-        msg = call("sendPhoto", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML"}, (ROOT / photo).read_bytes())
+        if p.get("youtube"):
+            msg = call("sendMessage", {"chat_id": CHAT, "text": cap, "parse_mode": "HTML", "link_preview_options": {"url": p["youtube"], "prefer_large_media": True, "show_above_text": True}})
+        elif p.get("video_key"):
+            msg = call("sendVideo", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "supports_streaming": "true"}, video_file(p["video_key"]), field="video")
+        else:
+            photo = ensure_photo(p)
+            msg = call("sendPhoto", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML"}, (ROOT / photo).read_bytes())
         if p.get("pin"):
             call("pinChatMessage", {"chat_id": CHAT, "message_id": msg["message_id"], "disable_notification": True})
         sent[p["id"]] = {"message_id": msg["message_id"], "date": msg["date"]}
