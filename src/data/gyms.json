@@ -29389,11 +29389,99 @@
    "ru": "Ташкент, улица Ислама Каримова, 55, Мы находимся в Муниципальном здании рядом с Poytaxt Bank.  Вход через главные двери(дверь слева), оттуда на лифте на 17 этаж и один этаж по лестнице (студия находится на самом последнем 18 этаже).",
    "uz": "Toshkent, Islom Karimov koʻchasi, 55, Biz Poytaxt Bank yonidagi Munitsipal binoda joylashganmiz. Kirish asosiy eshiklar orqali (chap tomondagi eshik), u yerdan lift bilan 17-qavatga, soʻng zinapoya orqali yana bir qavat yuqoriga (studio eng oxirgi 18-qavatda joylashgan)."
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "11:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 90 000 60 31",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/dzen_yoga/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/dzen_yoga/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "12 занятий, дневной тариф — до 16:00",
+     "uz": "12 mashgʻulot, kunduzgi tarif — 16:00 gacha"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/dzen_yoga/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "12 занятий, весь день — до 21:00",
+     "uz": "12 mashgʻulot, kun boʻyi — 21:00 gacha"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1700000,
+    "source": "https://www.instagram.com/dzen_yoga/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "36 занятий, дневной тариф — до 16:00",
+     "uz": "36 mashgʻulot, kunduzgi tarif — 16:00 gacha"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2100000,
+    "source": "https://www.instagram.com/dzen_yoga/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "36 занятий, весь день — до 21:00",
+     "uz": "36 mashgʻulot, kun boʻyi — 21:00 gacha"
+    }
+   },
+   {
+    "kind": "trial",
+    "amount": 100000,
+    "source": "https://www.instagram.com/dzen_yoga/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "пробное занятие",
+     "uz": "sinov mashgʻuloti"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 120000,
+    "source": "https://www.instagram.com/dzen_yoga/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "разовое занятие",
+     "uz": "bir martalik mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 200000,
+    "source": "https://www.instagram.com/dzen_yoga/",
+    "checked": "2026-12-23",
+    "byClub": true,
+    "note": {
+     "ru": "аренда студии по воскресеньям, 1 час",
+     "uz": "studiya ijarasi, yakshanba kunlari, 1 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2417-dzenyoga",
    "checked": "2026-12-14"
@@ -29415,7 +29503,11 @@
    "shower",
    "music",
    "towels"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Женская студия. Пропущенные занятия не сгорают. Сейчас студия открывается в 11:00, воскресенье — выходной: в этот день её сдают в аренду под мероприятия, цену аренды дольше 5 часов обсуждают отдельно.",
+   "uz": "Ayollar studiyasi. Qoldirilgan mashgʻulotlar kuyib ketmaydi. Hozircha studiya 11:00 da ochiladi, yakshanba — dam olish kuni: shu kuni u tadbirlar uchun ijaraga beriladi, 5 soatdan ortiq ijara narxi alohida kelishiladi."
+  }
  },
  {
   "slug": "gigant-gym",
