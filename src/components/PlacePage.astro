@@ -1,0 +1,68 @@
+---
+// 23.12.2026: страница места из OpenStreetMap — та же раскладка, что у страницы зала.
+import '../styles/gyms.css';
+import Icon from './Icon.astro';
+import GymRow from './GymRow.astro';
+import PlaceRow from './PlaceRow.astro';
+import { fmt, type Lang } from '../i18n';
+import { districts, gyms, distM } from '../data';
+import { monthOf } from '../data/gymView';
+import { CATS, CATS_UZ, CITIES, places, type Place } from '../data/places';
+import { catOfType, osmHours, placeWhere, twinOf } from '../data/sportList';
+interface Props { p: Place; lang: Lang; h1: string; alt?: string | null; hours: string | null }
+const { p, lang, h1, alt, hours } = Astro.props;
+const ru = lang === 'ru';
+const X = p.extra;
+const url = (v: string | null | undefined, base: string) => (v ? (v.startsWith('http') ? v : base + v.replace(/^@/, '')) : null);
+const links = [[p.website, 'world', ru ? 'Сайт' : 'Sayt'], [url(p.instagram, 'https://instagram.com/'), 'brand-instagram', 'Instagram'], [url(p.telegram, 'https://t.me/'), 'brand-telegram', 'Telegram']].filter((x) => x[0]) as string[][];
+const route = `https://yandex.uz/maps/?rtext=~${p.lat},${p.lon}&rtt=auto`;
+const onMap = `https://yandex.uz/maps/?pt=${p.lon},${p.lat}&z=17&l=map`;
+const type = ru ? CATS[p.category].ru : CATS_UZ[p.category].one;
+const cityName = p.city !== 'other' ? CITIES[p.city][lang] : '';
+const dist = p.city === 'tashkent' ? districts.find((d) => d.slug === (p as any).district) : undefined;
+const open = osmHours(p.opening_hours);
+const twin = twinOf(p);
+const far = (m: number) => (m < 1000 ? `${Math.round(m / 10) * 10} ${ru ? 'м' : 'm'}` : `${(m / 1000).toFixed(1).replace('.', ',')} ${ru ? 'км' : 'km'}`);
+// рядом: сначала залы с ценами того же вида, потом другие места
+const nearGyms = gyms.filter((g) => !g.demo && g !== twin && g.geo && (g.types.some((x) => catOfType(x) === p.category) || p.category !== 'shop')).map((g) => ({ g, m: distM(p, g.geo!), same: g.types.some((x) => catOfType(x) === p.category), price: !!monthOf(g) })).filter((x) => x.m < 5000).sort((a, b) => Number(b.price) - Number(a.price) || Number(b.same) - Number(a.same) || a.m - b.m).slice(0, 6).sort((a, b) => a.m - b.m);
+const near = places.filter((q) => q.slug !== p.slug && !twinOf(q)).map((q) => ({ q, m: distM(p, q) })).filter((x) => x.m < 5000).sort((a, b) => a.m - b.m).slice(0, 6);
+const back = p.city !== 'other' ? `/${lang}/sport/${p.city}/${p.category}/` : `/${lang}/sport/`;
+---
+<section class="gp">
+  <div class="gp-map gp-first">
+    <div class="ymap"><iframe src={`https://yandex.uz/map-widget/v1/?ll=${p.lon}%2C${p.lat}&z=16&pt=${p.lon}%2C${p.lat}%2Cpm2rdm&lang=${ru ? 'ru_RU' : 'uz_UZ'}`} title={ru ? `${h1} на Яндекс Картах` : `${h1} Yandex Xaritada`} loading="lazy" allowfullscreen></iframe></div>
+    <p class="note"><a href={onMap} rel="nofollow noopener" target="_blank">{ru ? 'Открыть в Яндекс Картах ↗' : 'Yandex Xaritada ochish ↗'}</a></p>
+  </div>
+  <div class="gp-info">
+    <h1>{h1}</h1>
+    {alt && <p class="g-meta">{alt}</p>}
+    <p class="g-bits">{open && <span class="g-open" data-hours={open} hidden></span>}<span class="g-meta">{type}</span></p>
+    <p>{placeWhere(p, lang) ?? (ru ? 'Точный адрес не указан — смотрите точку на карте.' : 'Aniq manzil koʻrsatilmagan — xaritadagi nuqtaga qarang.')}<br /><a href={back}>{ru ? `${CATS[p.category].many}${cityName ? `: ${cityName}` : ''}` : `${CATS_UZ[p.category].many}${cityName ? `: ${cityName}` : ''}`}</a></p>
+    {twin && <div><h2 class="g-sub">{ru ? 'Цены, фото и часы этого места' : 'Bu joyning narxi, rasmi va ish vaqti'}</h2><GymRow gym={twin} lang={lang} /></div>}
+    {X?.lead && <p>{X.lead[lang]}</p>}
+    {X?.prices && <h2 class="sr-only">{ru ? 'Цены' : 'Narxlar'}</h2>}
+    {X?.prices && <div class="gp-prices">{X.prices.map((r) => <div class="gp-tile"><span>{r.what[lang]}</span><span><b>{fmt(lang, r.amount)}</b> {ru ? 'сум' : 'soʻm'}</span></div>)}</div>}
+    {X && <p class="g-meta">{ru ? 'Часы и цены' : 'Ish vaqti va narxlar'}: <a href={X.src.url} rel="nofollow noopener">{X.src.name}</a>, {X.src.checked.split('-').reverse().join('.')}</p>}
+    <div class="gp-acts">
+      {p.phone && <a class="gp-a" href={`tel:${p.phone.split(/[;,]/)[0].replace(/[^+\d]/g, '')}`}>{ru ? 'Позвонить' : 'Qoʻngʻiroq'}</a>}
+      <a class="gp-a" href={route} rel="nofollow noopener" target="_blank"><Icon name="route" size={20} stroke={2} />{ru ? 'Маршрут' : 'Yoʻnalish'}</a>
+    </div>
+    {hours && <h2 class="g-sub">{ru ? 'Часы работы' : 'Ish vaqti'}</h2>}
+    {hours && <dl class="gp-week">{hours.split('; ').map((h) => { const m = h.match(/^(\D+?) (\d.*)$/); return <div><dt>{m ? m[1] : ru ? 'Каждый день' : 'Har kuni'}</dt><dd>{m ? m[2] : h}</dd></div>; })}</dl>}
+    {p.phone && <p>{ru ? 'Телефон' : 'Telefon'}: {p.phone.split(/[;,]/).map((x, i) => <>{i ? ', ' : ''}<a href={`tel:${x.replace(/[^+\d]/g, '')}`}>{x.trim()}</a></>)}</p>}
+    {links.length > 0 && <div class="evp-actions">{links.map(([u, icon, name]) => <a class="btn-o" href={u} rel="noopener nofollow" target="_blank"><Icon name={icon} size={18} stroke={2} />{name}</a>)}</div>}
+  </div>
+</section>
+{nearGyms.length > 0 && <section>
+  <h2>{ru ? 'Залы и секции рядом' : 'Yaqin atrofdagi zal va seksiyalar'}</h2>
+  <ul class="g-list g-cols">{nearGyms.map(({ g, m }) => <li><GymRow gym={g} lang={lang} far={far(m)} /></li>)}</ul>
+  {dist && <p><a href={`/${lang}/zallar/${dist.slug}/`}>{ru ? `Все залы и секции: ${dist.ru} →` : `Barcha zal va seksiyalar: ${dist.uz} →`}</a></p>}
+</section>}
+{near.length > 0 && <section>
+  <h2>{ru ? 'Другие спортивные места рядом' : 'Yaqin atrofdagi boshqa sport joylari'}</h2>
+  <ul class="g-list g-cols">{near.map(({ q, m }) => <li><PlaceRow place={q} lang={lang} far={far(m)} /></li>)}</ul>
+</section>}
+{(X?.faq?.[lang]?.length ?? 0) > 0 && <section>
+  <h2>{ru ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>
+  <div class="faq">{X!.faq![lang].map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+</section>}

@@ -1,0 +1,82 @@
+---
+// 23.12.2026: каталог раздела «Спорт» — плитки видов спорта, фильтры, список и карта. Один экран для города и для вида спорта.
+import '../styles/gyms.css';
+import Icon from './Icon.astro';
+import GymRow from './GymRow.astro';
+import PlaceRow from './PlaceRow.astro';
+import { t, type Lang } from '../i18n';
+import { districts } from '../data';
+import { monthOf } from '../data/gymView';
+import { CAT_SHORT, catIcon, catOfType, fullRow, plMest, placeWhere, sportCats, sportCount, sportRows, type Row } from '../data/sportList';
+interface Props { lang: Lang; city: string; cat?: string | null }
+const { lang, city, cat = null } = Astro.props;
+const ru = lang === 'ru';
+const all = sportRows(city, cat, lang);
+const full = all.filter(fullRow), slim = all.filter((r) => !fullRow(r));
+const FULL = 12, SLIM = full.length < 6 ? 18 : 6;
+const tiles = [{ k: '', name: ru ? 'Все места' : 'Barcha joylar', icon: 'map-pin', n: sportCount(city) }, ...sportCats(city).map((k) => ({ k, name: CAT_SHORT[k][lang], icon: catIcon(k), n: sportCount(city, k) }))];
+const norm = (x: string) => x.toLowerCase().replace(/ё/g, 'е').replace(/[ʻʼ’'`«»"]/g, '');
+const distOf = (r: Row): string => (city === 'tashkent' ? (r.g?.district ?? (r.p as any)?.district ?? '') : '');
+const dname = (s: string) => districts.find((d) => d.slug === s)?.[lang] ?? '';
+const attrs = (r: Row) => {
+  const geo = r.g ? r.g.geo : r.p;
+  return { 'data-k': r.cats.join(' '), 'data-d': distOf(r), 'data-m': r.g ? monthOf(r.g)?.amount : undefined, 'data-w': r.g?.women ? '1' : undefined, 'data-g': geo ? `${geo.lat},${geo.lon}` : undefined,
+    'data-t': r.g && fullRow(r) && r.g.types.length > 3 ? r.g.types.map((x) => `${t[lang].gymTypes[x] ?? x}:${catOfType(x)}`).join('|') : undefined,
+    'data-q': norm([r.name.ru, r.name.uz, r.g ? r.g.address[lang] : placeWhere(r.p!, lang) ?? '', dname(distOf(r))].join(' ')) };
+};
+const inDist = districts.filter((d) => all.some((r) => distOf(r) === d.slug));
+const priced = all.filter((r) => r.g && monthOf(r.g)).length;
+const hasHours = all.filter((r) => r.g?.hours.length || r.p?.opening_hours).length;
+const women = all.filter((r) => r.g?.women).length;
+const pts = all.map((r) => (r.g ? r.g.geo : r.p)).filter(Boolean) as { lat: number; lon: number }[];
+const mid = (a: number[]) => [...a].sort((x, y) => x - y)[a.length >> 1];
+const center = pts.length ? `${mid(pts.map((x) => x.lon)).toFixed(4)},${mid(pts.map((x) => x.lat)).toFixed(4)}` : '69.2797,41.3111';
+const budgets = [[500000, ru ? 'До 500 тыс. сум' : '500 ming soʻmgacha'], [800000, ru ? 'До 800 тыс. сум' : '800 ming soʻmgacha'], [1200000, ru ? 'До 1,2 млн сум' : '1,2 mln soʻmgacha']] as const;
+const L = ru
+  ? { kinds: 'Вид спорта', find: 'Название или улица', all: 'Все районы', area: 'Район', price: 'Цена за месяц', any: 'Любая цена', open: 'Открыто сейчас', near: 'Рядом со мной', women: 'Для женщин', sort: 'Порядок', s0: 'С фото и ценой', s1: 'Дешевле', map: 'Карта', list: 'Список', more: 'Показать ещё', none: 'По этим условиям ничего нет.', reset: 'Сбросить фильтры', pin: 'Показать на карте', mapT: 'Места на Яндекс Картах', back: 'Показать все' }
+  : { kinds: 'Sport turi', find: 'Nomi yoki koʻcha', all: 'Barcha tumanlar', area: 'Tuman', price: 'Oylik narx', any: 'Istalgan narx', open: 'Hozir ochiq', near: 'Menga yaqin', women: 'Ayollar uchun', sort: 'Tartib', s0: 'Rasm va narxi borlar', s1: 'Arzonroq', map: 'Xarita', list: 'Roʻyxat', more: 'Yana koʻrsatish', none: 'Bu shartlarga mos joy yoʻq.', reset: 'Filtrlarni tozalash', pin: 'Xaritada koʻrsatish', mapT: 'Joylar Yandex Xaritada', back: 'Hammasini koʻrsatish' };
+const small = all.length <= 6;
+const groups = [{ name: 'full', list: full, lim: FULL }, { name: 'slim', list: slim, lim: SLIM }];
+---
+<section class="g-cat" data-lang={lang} data-full={FULL} data-slim={SLIM} data-start={cat ?? 'all'} data-ll={center} data-quiet>
+  <form class="gc-top" onsubmit="return false" role="search">
+    <nav class="gc-kinds many" aria-label={L.kinds}>
+      {tiles.map((x) => <a class="gc-kind" href={`/${lang}/sport/${city}/${x.k ? `${x.k}/` : ''}`} aria-current={x.k === (cat ?? '') ? 'page' : undefined}><Icon name={x.icon} size={24} stroke={2} /><span><b>{x.name}</b><small>{plMest(x.n, lang)}</small></span></a>)}
+    </nav>
+    <div class="gc-bar" hidden={small}>
+      <label class="gc-find"><Icon name="search" size={20} stroke={2} /><span class="sr-only">{L.find}</span><input type="search" name="q" placeholder={L.find} autocomplete="off" enterkeyhint="search" /></label>
+      <div class="gc-filters">
+        <label hidden={inDist.length < 2}><span class="sr-only">{L.area}</span><select name="d"><option value="">{L.all}</option>{inDist.map((d) => <option value={d.slug}>{d[lang]}</option>)}</select></label>
+        <label hidden={priced < 3}><span class="sr-only">{L.price}</span><select name="b"><option value="">{L.any}</option>{budgets.map(([v, x]) => <option value={v}>{x}</option>)}</select></label>
+        <label class="gc-tog" hidden={hasHours < 3}><input type="checkbox" name="o" value="1" />{L.open}</label>
+        <label class="gc-tog"><input type="checkbox" name="n" value="1" />{L.near}</label>
+        <label class="gc-tog" hidden={!women}><input type="checkbox" name="w" value="1" />{L.women}</label>
+      </div>
+    </div>
+  </form>
+  <div class="gc-split">
+    <div class="gc-list">
+      <div class="gc-head">
+        <p class="gc-count" aria-live="polite">{plMest(all.length, lang)}</p>
+        <label hidden={priced < 3}><span class="sr-only">{L.sort}</span><select name="s"><option value="">{L.s0}</option><option value="price">{L.s1}</option></select></label>
+      </div>
+      {groups.map(({ name, list, lim }) => (
+        <>
+          {name === 'slim' && <h2 class="g-sub gc-slimh" hidden={!full.length || !slim.length}>{ru ? `Ещё ${plMest(slim.length, lang)}, цены уточняем` : `Yana ${plMest(slim.length, lang)}, narxini aniqlayapmiz`}</h2>}
+          <ul class="g-list" data-list={name}>
+            {list.map((r, i) => <li hidden={i >= lim} {...attrs(r)}>{r.g ? <GymRow gym={r.g} lang={lang} /> : <PlaceRow place={r.p!} lang={lang} kind={!cat} />}{(r.g ? r.g.geo : true) && <button type="button" class="gc-pin" aria-label={`${L.pin}: ${r.name[lang]}`} title={L.pin}><Icon name="map-pin" size={20} stroke={2} /></button>}</li>)}
+          </ul>
+          <button type="button" class="g-more" data-more={name} hidden={list.length <= lim}>{L.more}</button>
+        </>
+      ))}
+      <p class="gc-none" hidden>{L.none} <button type="button" class="btn-o gc-reset">{L.reset}</button></p>
+    </div>
+    <div class="gc-map" id="gc-map">
+      <div class="gc-frame" data-title={L.mapT}></div>
+      <p class="gc-cap"><span></span><button type="button" class="gc-back" hidden>{L.back}</button></p>
+    </div>
+  </div>
+  <button type="button" class="gc-fab" aria-controls="gc-map" aria-expanded="false" data-l={`${L.map}|${L.list}`}><Icon name="map-pin" size={20} stroke={2} /><span>{L.map}</span></button>
+  <noscript><style>.g-cat li[hidden]{'{'}display:block!important{'}'}.gc-bar,.gc-map,.gc-fab,.g-more,.gc-pin{'{'}display:none!important{'}'}</style></noscript>
+</section>
+<script>import '../scripts/gymCatalog';</script>

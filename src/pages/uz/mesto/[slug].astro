@@ -1,8 +1,7 @@
 ---
-import StaticMap from '../../../components/StaticMap.astro';
+import PlacePage from '../../../components/PlacePage.astro';
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
-import Icon from '../../../components/Icon.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../crumbs';
 import { places, CITIES, CATS, CATS_UZ, cityInUz, distKm, rich, placeNameUz, type Place } from '../../../data/places';
@@ -40,63 +39,8 @@ if (xFaq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
 ---
 <Base lang="uz" title={X?.title ? `${X.title.uz} | Formada` : title} description={(X?.desc?.uz ?? desc).slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!placeIndexable(p)} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
-  <article class="plc">
-    <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{KU.one}{p.city !== 'other' && ` · ${C.uz}`}</span></div>
-    <h1>{X?.title ? X.title.uz.split(":")[0] : name}</h1>
-    {p.name.ru && p.name.ru !== name && <p class="muted">{p.name.ru}</p>}
-    <StaticMap lat={p.lat} lon={p.lon} title={`${name} xaritada`} href={yandex} lang="uz" />
-    <dl class="evp-facts" style={`--tc:${K.color}`}>
-      <div><dt>Manzil</dt><dd>{p.address ?? 'koʻrsatilmagan — xaritadagi nuqtaga qarang'}</dd></div>
-      {p.opening_hours && <div><dt>Ish vaqti</dt><dd>{hours}</dd></div>}
-      {p.phone && <div><dt>Telefon</dt><dd><a href={`tel:${p.phone.replace(/\s/g, '')}`}>{p.phone}</a></dd></div>}
-      {p.sports && p.sports.length > 0 && <div><dt>Sport turlari</dt><dd>{p.sports.join(', ')}</dd></div>}
-    </dl>
-    <div class="evp-actions">
-      <a class="btn" href={yandex} rel="nofollow noopener">Yandex Xaritada ochish</a>
-      <a class="chip" href={google} rel="nofollow noopener">Google Maps</a>
-      {p.website && <a class="chip" href={p.website} rel="nofollow noopener">Sayt</a>}
-      {ig && <a class="chip" href={ig} rel="nofollow noopener">Instagram</a>}
-      {tg && <a class="chip" href={tg} rel="nofollow noopener">Telegram</a>}
-    </div>
-    {X?.lead && <p class="answer">{X.lead.uz}</p>}
-    {X?.prices && (
-      <section class="xprice">
-        <h2>Narxlar</h2>
-        <table><tbody>{X.prices.map((r) => <tr><td>{r.what.uz}</td><td><b>{r.amount.toLocaleString('ru-RU')} soʻm</b></td></tr>)}</tbody></table>
-      </section>
-    )}
-    {X && <p class="note">Ish vaqti va narxlar: <a href={X.src.url} rel="nofollow noopener">{X.src.name}</a>, {X.src.checked.split('-').reverse().join('.')} holatiga.</p>}
-    {xFaq.length > 0 && (
-      <section class="xfaq"><h2>Koʻp soʻraladigan savollar</h2>{xFaq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
-    )}
-    <p class="note">Maʼlumot OpenStreetMap dan (© OpenStreetMap ishtirokchilari, ODbL), <a href={osm} rel="nofollow noopener">xaritadagi nuqta</a>. Ish vaqti va narxlar oʻzgarishi mumkin — borishdan oldin aniqlang.</p>
-  </article>
-  {dGyms.length >= 2 && (
-    <section>
-      <h2>Yaqin atrofdagi zallar narxlari</h2>
-      <p>5 km radiusda narxlarini biz tekshirgan zallar bor: bir oylik abonement {sum(Math.min(...mins))} soʻmdan {sum(Math.max(...mins))} soʻmgacha.</p>
-      <div class="pl-list">
-        {dGyms.map(({ g, d }) => <a class="pl" href={`/uz/zal/${g.slug}/`}><strong>{g.name.uz ?? g.name.ru}</strong><span>oyiga {sum(monthOf(g)!)} soʻm · {d < 1 ? `${Math.round(d * 1000)} m` : `${d.toFixed(1).replace('.', ',')} km`}</span></a>)}
-      </div>
-      {dist && <p><a href={`/uz/zallar/${dist.slug}/`}>{dist.uz} tumanidagi barcha sport zallari →</a></p>}
-    </section>
-  )}
-  {near.length > 0 && (
-    <section>
-      <h2>Yaqin atrofda</h2>
-      <div class="pl-list">
-        {near.map(({ q, d }) => <a class="pl" href={`/uz/mesto/${q.slug}/`} style={`--kc:${CATS[q.category].color}`}><strong>{placeNameUz(q)}</strong><span>{CATS_UZ[q.category].one} · {d < 1 ? `${Math.round(d * 1000)} m` : `${d.toFixed(1).replace('.', ',')} km`}</span></a>)}
-      </div>
-    </section>
-  )}
+  <PlacePage p={p} lang="uz" h1={X?.title ? X.title.uz.split(":")[0] : name} alt={p.name.ru && p.name.ru !== name ? p.name.ru : null} hours={hours} />
   <AdSlot slot="article" />
+  <p class="note">Maʼlumot OpenStreetMap dan (© OpenStreetMap ishtirokchilari, ODbL), <a href={osm} rel="nofollow noopener">xaritadagi nuqta</a>. Ish vaqti va narxlar oʻzgarishi mumkin — borishdan oldin aniqlang.</p>
   <aside class="cta"><p>Bu sizning zalingiz yoki seksiyangizmi? Ish vaqti, narxlar va suratlarni yuboring — sahifani bepul yangilaymiz.</p><a class="btn" href="https://t.me/formada_uzb?direct" rel="noopener">Yozish</a></aside>
 </Base>
-<style>
-  .xprice table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; }
-  .xprice td { padding: 8px 0; border-top: 1px solid var(--line); }
-  .xprice td:last-child { text-align: right; white-space: nowrap; }
-  .xfaq details { border-top: 1px solid var(--line); padding: 10px 0; }
-  .xfaq summary { font-weight: 700; cursor: pointer; }
-  .xfaq p { margin: 8px 0 0; }
-</style>

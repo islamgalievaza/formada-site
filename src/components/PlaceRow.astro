@@ -1,0 +1,32 @@
+---
+// 23.12.2026: место из OpenStreetMap — тот же вид, что у карточки зала (GymRow).
+import '../styles/gyms.css';
+import Icon from './Icon.astro';
+import type { Lang } from '../i18n';
+import { CATS, CATS_UZ, placeNameUz, type Place } from '../data/places';
+import { osmHours, placePrice, placeWhere } from '../data/sportList';
+interface Props { place: Place; lang: Lang; kind?: boolean; far?: string }
+const { place: p, lang, kind = true, far = '' } = Astro.props;
+const ru = lang === 'ru';
+const price = placePrice(p, lang);
+const hours = osmHours(p.opening_hours);
+const type = ru ? CATS[p.category].ru : CATS_UZ[p.category].one;
+const where = placeWhere(p, lang);
+---
+<a class:list={['g-row', { slim: !price }]} href={`/${lang}/mesto/${p.slug}/`}>
+  {price && <span class="g-pic"><Icon name={CATS[p.category].icon} size={48} stroke={1.4} /></span>}
+  <span class="g-body">
+    <strong class="g-name">{ru ? p.name.ru : placeNameUz(p)}</strong>
+    <span class="g-meta">{where ?? (kind ? type : ru ? 'Точка на карте' : 'Xaritadagi nuqta')}</span>
+    <span class="g-bits">
+      {hours && <span class="g-open" data-hours={hours} hidden></span>}
+      {kind && where && <span class="g-meta">{type}</span>}
+      <span class="g-far" hidden={!far}>{far}</span>
+    </span>
+    {price && <span class="g-price">{ru ? 'от ' : ''}<b>{price}</b> {ru ? 'сум' : 'soʻmdan'}</span>}
+  </span>
+</a>
+<script>
+  import { paintOpen } from '../scripts/openNow';
+  paintOpen();
+</script>

@@ -1,0 +1,19 @@
+---
+// 23.12.2026: «Спорт» → выбор города. Счётчики — по общему списку (залы + места на карте).
+import '../styles/gyms.css';
+import Icon from './Icon.astro';
+import { som, type Lang } from '../i18n';
+import { CITIES as GYM_CITIES, gyms, cityOf } from '../data';
+import { CITIES } from '../data/places';
+import { minMonth, plMest, sportCities, sportCount } from '../data/sportList';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const price = (n: number | null) => (n ? (ru ? ` · зал от ${som(lang, n)}` : ` · zal ${som(lang, n)}dan`) : '');
+const list = sportCities().map((c) => ({ c, name: CITIES[c][lang], url: `/${lang}/sport/${c}/`, n: sportCount(c), min: minMonth(c) }));
+// города, где у нас есть только залы
+const extra = Object.entries(GYM_CITIES).filter(([k]) => !CITIES[k]).map(([k, x]) => ({ c: k, name: x[lang], url: `/${lang}/zallar/${x.topic}/`, n: gyms.filter((g) => cityOf(g) === k).length, min: null })).filter((x) => x.n);
+---
+<ul class="sc-grid">
+  {[...list, ...extra].map((x) => <li class:list={{ 'sc-main': x.c === 'tashkent' }}><a class="sc" href={x.url}><b>{x.name}</b><span class="g-meta">{plMest(x.n, lang)}{price(x.min)}</span><Icon name="map-pin" size={x.c === 'tashkent' ? 34 : 24} stroke={2} /></a></li>)}
+</ul>

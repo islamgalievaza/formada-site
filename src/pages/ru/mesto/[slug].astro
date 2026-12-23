@@ -1,8 +1,7 @@
 ---
-import StaticMap from '../../../components/StaticMap.astro';
+import PlacePage from '../../../components/PlacePage.astro';
 import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
-import Icon from '../../../components/Icon.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../crumbs';
 import { places, CITIES, CATS, distKm, rich, type Place } from '../../../data/places';
@@ -38,63 +37,8 @@ if (xFaq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
 ---
 <Base lang="ru" title={X?.title ? `${X.title.ru} | Formada` : dist ? `${p.name.ru} — фитнес и тренажёрный зал, ${dist.ru}, Ташкент | Formada` : `${p.name.ru} — ${K.ru.toLowerCase()} ${where} | Formada`} description={(X?.desc?.ru ?? desc).slice(0, 200)} route={`mesto/${p.slug}`} alts={['ru', 'uz']} noindex={!placeIndexable(p)} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
-  <article class="plc">
-    <div class="evp-head"><span class="evp-ico" style={`--tc:${K.color}`}><Icon name={K.icon} size={30} /></span><span class="evp-type">{K.ru}{p.city !== 'other' && ` · ${C.ru}`}</span></div>
-    <h1>{X?.title ? X.title.ru.split(':')[0] : p.name.ru}</h1>
-    {X?.lead && <p class="answer">{X.lead.ru}</p>}
-    {p.name.uz && p.name.uz !== p.name.ru && <p class="muted">{p.name.uz}</p>}
-    <StaticMap lat={p.lat} lon={p.lon} title={`${p.name.ru} на карте`} href={`https://yandex.uz/maps/?pt=${p.lon},${p.lat}&z=17&l=map`} />
-    <dl class="evp-facts" style={`--tc:${K.color}`}>
-      <div><dt>Адрес</dt><dd>{p.address ?? 'не указан — смотрите точку на карте'}</dd></div>
-      {p.opening_hours && <div><dt>Часы работы</dt><dd>{hours}</dd></div>}
-      {p.phone && <div><dt>Телефон</dt><dd><a href={`tel:${p.phone.replace(/\s/g, '')}`}>{p.phone}</a></dd></div>}
-      {p.sports && p.sports.length > 0 && <div><dt>Виды спорта</dt><dd>{p.sports.join(', ')}</dd></div>}
-    </dl>
-    <div class="evp-actions">
-      <a class="btn" href={yandex} rel="nofollow noopener">Открыть в Яндекс Картах</a>
-      <a class="chip" href={google} rel="nofollow noopener">Google Maps</a>
-      {p.website && <a class="chip" href={p.website} rel="nofollow noopener">Сайт</a>}
-      {ig && <a class="chip" href={ig} rel="nofollow noopener">Instagram</a>}
-      {tg && <a class="chip" href={tg} rel="nofollow noopener">Telegram</a>}
-    </div>
-    {X?.prices && (
-      <section class="xprice">
-        <h2>Цены</h2>
-        <table><tbody>{X.prices.map((r) => <tr><td>{r.what.ru}</td><td><b>{r.amount.toLocaleString('ru-RU')} сум</b></td></tr>)}</tbody></table>
-      </section>
-    )}
-    {X && <p class="note">Часы и цены: <a href={X.src.url} rel="nofollow noopener">{X.src.name}</a>, проверено {X.src.checked.split('-').reverse().join('.')}.</p>}
-    {xFaq.length > 0 && (
-      <section class="xfaq"><h2>Частые вопросы</h2>{xFaq.map((f) => <details open><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
-    )}
-    <p class="note">Данные из OpenStreetMap (© участники OpenStreetMap, ODbL), <a href={osm} rel="nofollow noopener">точка на карте</a>. Часы и цены могут меняться — уточняйте перед визитом.</p>
-  </article>
-  {dGyms.length >= 2 && (
-    <section>
-      <h2>Фитнес-залы рядом с ценами</h2>
-      <p>У этой точки на карте пока нет часов и цен. В радиусе 5 км есть залы, где мы их проверили: абонемент на месяц стоит от {sum(Math.min(...mins))} до {sum(Math.max(...mins))} сум.</p>
-      <div class="pl-list">
-        {dGyms.map(({ g, d }) => <a class="pl" href={`/ru/zal/${g.slug}/`}><strong>{g.name.ru}</strong><span>{sum(monthOf(g)!)} сум в месяц · {d < 1 ? `${Math.round(d * 1000)} м` : `${d.toFixed(1)} км`}</span></a>)}
-      </div>
-      {dist && <p><a href={`/ru/zallar/${dist.slug}/`}>Все спортзалы и секции района {dist.ru} →</a></p>}
-    </section>
-  )}
-  {near.length > 0 && (
-    <section>
-      <h2>Рядом</h2>
-      <div class="pl-list">
-        {near.map(({ q, d }) => <a class="pl" href={`/ru/mesto/${q.slug}/`} style={`--kc:${CATS[q.category].color}`}><strong>{q.name.ru}</strong><span>{CATS[q.category].ru} · {d < 1 ? `${Math.round(d * 1000)} м` : `${d.toFixed(1)} км`}</span></a>)}
-      </div>
-    </section>
-  )}
+  <PlacePage p={p} lang="ru" h1={X?.title ? X.title.ru.split(':')[0] : p.name.ru} alt={p.name.uz && p.name.uz !== p.name.ru ? p.name.uz : null} hours={hours} />
   <AdSlot slot="article" />
+  <p class="note">Данные из OpenStreetMap (© участники OpenStreetMap, ODbL), <a href={osm} rel="nofollow noopener">точка на карте</a>. Часы и цены могут меняться — уточняйте перед визитом.</p>
   <aside class="cta"><p>Это ваш зал или секция? Пришлите часы, цены и фото — обновим страницу бесплатно.</p><a class="btn" href="https://t.me/formada_uzb?direct" rel="noopener">Написать</a></aside>
 </Base>
-<style>
-  .xprice table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; }
-  .xprice td { padding: 8px 0; border-top: 1px solid var(--line); }
-  .xprice td:last-child { text-align: right; white-space: nowrap; }
-  .xfaq details { border-top: 1px solid var(--line); padding: 10px 0; }
-  .xfaq summary { font-weight: 700; cursor: pointer; }
-  .xfaq p { margin: 8px 0 0; }
-</style>

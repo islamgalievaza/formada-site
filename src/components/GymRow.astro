@@ -6,7 +6,7 @@ import GymPic from './GymPic.astro';
 import { t, href, type Lang } from '../i18n';
 import { allAreas, distM, type Gym } from '../data';
 import { hoursData, isFull, priceParts } from '../data/gymView';
-interface Props { gym: Gym; lang: Lang; women?: boolean; from?: { lat: number; lon: number } }
+interface Props { gym: Gym; lang: Lang; women?: boolean; from?: { lat: number; lon: number }; far?: string }
 const { gym: g, lang, women, from } = Astro.props;
 const ru = lang === 'ru';
 const full = isFull(g);
@@ -16,7 +16,7 @@ const types = g.types.slice(0, 3).map((x) => t[lang].gymTypes[x] ?? x).join(' ·
 const p = priceParts(lang, g, women);
 const hours = hoursData(g);
 const rate = g.gmaps?.rating;
-const far = from && g.geo ? `${distM(g.geo, from)} ${ru ? 'м от станции' : 'm bekatdan'}` : '';
+const far = Astro.props.far ?? (from && g.geo ? `${distM(g.geo, from)} ${ru ? 'м от станции' : 'm bekatdan'}` : '');
 ---
 <a class:list={['g-row', { slim: !full }]} href={href(lang, 'zal', g.slug)}>
   {full && <GymPic gym={g} />}

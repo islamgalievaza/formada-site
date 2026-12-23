@@ -7,6 +7,8 @@ import { t, href, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { districts, gymsIn, MIN_GYMS, type District } from '../../../data';
 import { places, CATS } from '../../../data/places';
+import PlaceRow from '../../../components/PlaceRow.astro';
+import { twinOf } from '../../../data/sportList';
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => districts.map((d) => ({ params: { lang, district: d.slug }, props: { d } })));
@@ -18,7 +20,8 @@ const list = gymsIn(d.slug);
 const real = list.filter((g) => !g.demo);
 const SHOW = ['gym', 'pool', 'martial', 'yoga', 'dance', 'tennis', 'football', 'kids', 'other_sport'];
 const osm = places.filter((p) => p.city === 'tashkent' && (p as any).district === d.slug && SHOW.includes(p.category));
-const byCat = SHOW.map((k) => ({ k, list: osm.filter((p) => p.category === k) })).filter((x) => x.list.length);
+const shown = osm.filter((p) => !twinOf(p)); // места, которых ещё нет среди карточек залов
+const byCat = SHOW.map((k) => ({ k, list: shown.filter((p) => p.category === k) })).filter((x) => x.list.length);
 const CAT_UZ: Record<string, string> = { gym: 'Sport zallari va fitnes', pool: 'Basseynlar', martial: 'Yakkakurash seksiyalari', yoga: 'Yoga studiyalari', dance: 'Raqs studiyalari', tennis: 'Tennis kortlari', football: 'Futbol maydonlari', kids: 'Bolalar sport maktablari', other_sport: 'Boshqa sport joylari' };
 const noindex = real.length + osm.length < MIN_GYMS;
 const name = d[lang];
@@ -40,17 +43,9 @@ const here = href(lang, 'zallar', d.slug);
   {byCat.map(({ k, list: arr }) => (
     <section>
       <h2>{lang === 'ru' ? CATS[k].many : CAT_UZ[k]}</h2>
-      <div class="grid">
-        {arr.map((p) => (
-          <a class="card" href={`/ru/mesto/${p.slug}/`}>
-            <strong>{p.name[lang]}</strong>
-            {p.address && <span class="s">{p.address}</span>}
-            {p.opening_hours && <span class="s">{p.opening_hours === '24/7' ? (lang === 'ru' ? 'Круглосуточно' : 'Kecha-kunduz') : p.opening_hours}</span>}
-          </a>
-        ))}
-      </div>
+      <ul class="g-list g-cols">{arr.map((p) => <li><PlaceRow place={p} lang={lang} kind={false} /></li>)}</ul>
     </section>
   ))}
-  {osm.length > 0 && <p class="note">{lang === 'ru' ? 'Адреса и часы — по данным OpenStreetMap (© участники OpenStreetMap, ODbL). Цены уточняйте в зале.' : 'Manzil va ish vaqti — OpenStreetMap maʼlumotlari (© OpenStreetMap ishtirokchilari, ODbL). Narxlarni zaldan aniqlang.'}</p>}
+  {shown.length > 0 && <p class="note">{lang === 'ru' ? 'Адреса и часы — по данным OpenStreetMap (© участники OpenStreetMap, ODbL). Цены уточняйте в зале.' : 'Manzil va ish vaqti — OpenStreetMap maʼlumotlari (© OpenStreetMap ishtirokchilari, ODbL). Narxlarni zaldan aniqlang.'}</p>}
   <BotCta lang={lang} tag={`area_${d.slug}`} text={s.cta.gym} />
 </Base>

@@ -31,13 +31,13 @@
 .gc-kinds,.gc-filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:3px 16px}
 .gc-kinds::-webkit-scrollbar,.gc-filters::-webkit-scrollbar{display:none}
 .gc-kinds>*,.gc-filters>*{flex:none}
-.gc-kind{display:flex;align-items:center;gap:10px;min-height:60px;padding:9px 14px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface);color:var(--fg);font:inherit;text-align:left;cursor:pointer}
+.gc-kind{text-decoration:none;display:flex;align-items:center;gap:10px;min-height:60px;padding:9px 14px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface);color:var(--fg);font:inherit;text-align:left;cursor:pointer}
 .gc-kind .ico{color:var(--accent);flex:none}
 .gc-kind b{display:block;font:700 16px/1.2 var(--head);white-space:nowrap}
 .gc-kind small{font-size:14px;line-height:1.3;color:#55665c}
 .gc-kind:hover{border-color:var(--accent)}
-.gc-kind[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.gc-kind[aria-pressed=true] .ico{color:var(--lime)}.gc-kind[aria-pressed=true] small{color:#cfe0d5}
+.gc-kind:is([aria-pressed=true],[aria-current]){background:var(--ink);border-color:var(--ink);color:#fff}
+.gc-kind:is([aria-pressed=true],[aria-current]) .ico{color:var(--lime)}.gc-kind:is([aria-pressed=true],[aria-current]) small{color:#cfe0d5}
 .gc-bar{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
 .gc-find{display:flex;align-items:center;gap:10px;height:48px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:#55665c}
 .gc-find input{flex:1;min-width:0;height:100%;border:0;outline:0;background:none;color:var(--fg);font:inherit;font-size:16px}
@@ -66,6 +66,7 @@ li.on .g-row{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
   .gc-kinds,.gc-filters{margin-inline:0;padding-inline:0;overflow:visible}
   .gc-filters{flex-wrap:wrap}
   .gc-kinds{display:grid;grid-template-columns:repeat(9,minmax(0,1fr))}
+  .gc-kinds.many{grid-template-columns:repeat(auto-fill,minmax(136px,1fr))}.many .gc-kind{min-height:92px;padding:10px 12px}
   .gc-kind{flex-direction:column;align-items:flex-start;justify-content:space-between;min-height:112px;padding:12px}
   .gc-kind b{white-space:normal;font-size:15px}
   .gc-bar{grid-template-columns:minmax(0,1fr)}
@@ -101,4 +102,15 @@ li.on .g-row{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 @media (max-width:899px){.gp-acts{position:sticky;bottom:0;z-index:5;margin-inline:-16px;padding:11px 16px max(11px,env(safe-area-inset-bottom));background:var(--surface);border-block:1px solid var(--line)}}
 @media (min-width:900px){.gp{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;grid-template-rows:auto 1fr;align-items:start}.gp-info{grid-column:2;grid-row:1/3}.gp-map{grid-column:1}.gp-pic>.g-pic{aspect-ratio:4/3}}
 @media (min-width:1200px){.gc-bar{grid-template-columns:minmax(240px,1fr) auto;align-items:center}}
-@media (min-width:900px) and (max-width:1099px){.gc-kinds{grid-template-columns:repeat(5,minmax(0,1fr))}.gc-kind{min-height:96px}}
+@media (min-width:900px) and (max-width:1099px){.gc-kinds:not(.many){grid-template-columns:repeat(5,minmax(0,1fr))}.gc-kind{min-height:96px}}
+
+/* раздел «Спорт»: выбор города */
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px;margin:0;padding:0;list-style:none}
+.sc{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 12px;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface);color:var(--fg);text-decoration:none}
+.sc:hover{border-color:var(--accent)}
+.sc b{font:700 19px/1.2 var(--head)}
+.sc .g-meta{grid-column:1}
+.sc .ico{grid-column:2;grid-row:1/3;color:var(--accent)}
+.sc-main{grid-column:1/-1}.sc-main .sc{background:var(--ink);border-color:var(--ink);color:#fff;padding:20px}
+.sc-main b{font-size:26px}.sc-main .g-meta{color:#cfe0d5;font-size:16px}.sc-main .ico{color:var(--lime)}
+@media (min-width:900px){.gp-first{grid-row:1/3}.gp-first .ymap{height:460px}}
