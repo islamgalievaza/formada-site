@@ -7,7 +7,7 @@ description: "Nodirbek Yakubboyev Freestyle Friday pley-off finalida Aleksandr B
 kicker: "Shaxmat"
 summary:
   - "Nodirbek Yakubboyev Freestyle Friday Championship 2026 nokaut bosqichida gʻolib boʻldi"
-  - "Finalda u Aleksandr Bortnikni 2:0, yarim finalda Yan Nepomnyashiyni 2:1 hisobida yutdi"
+  - "Finalda u Aleksandr Bortnikni 2:0, yarim finalda 1:1 dan keyin qoʻshimcha partiyada Yan Nepomnyashiyni yutdi"
   - "Bu gʻalaba 2027-yil freestayl-shaxmat jahon chempionatiga yoʻllanma berdi"
 rubric: sport
 date: 2026-12-19
@@ -25,7 +25,7 @@ Grossmeyster Nodirbek Yakubboyev Freestyle Friday Championship 2026 pley-offida 
 
 ## Yakubboyev yoʻllanmaga qanday yetib keldi
 
-Hal qiluvchi finalda u ukrainalik grossmeyster Aleksandr Bortnikni 2:0 hisobida yutdi. Bundan oldin chorak finalda Yakubboyev Hans Nimanni 1,5:0,5 hisobida, yarim finalda esa Yan Nepomnyashiyni 2:1 hisobida magʻlub etgan edi. Nepomnyashiy ustidan gʻalabani 18-dekabrda Kursiv ham yozgan; Chess.com yoʻllanmani Yakubboyev va Melika Mohammadi olganini maʼlum qildi (Mohammadi — ayollar hisobida).
+Hal qiluvchi finalda u ukrainalik grossmeyster Aleksandr Bortnikni 2:0 hisobida yutdi. Bundan oldin chorak finalda Yakubboyev Hans Nimanni 1,5:0,5 hisobida, yarim finalda esa 1:1 dan keyin qoʻshimcha partiyada Yan Nepomnyashiyni magʻlub etgan edi. Nepomnyashiy ustidan gʻalabani 18-dekabrda Kursiv ham yozgan; Chess.com yoʻllanmani Yakubboyev va Melika Mohammadi olganini maʼlum qildi (Mohammadi — ayollar hisobida).
 
 FIDE reglamentiga koʻra, 2027-yil chempionatiga yoʻllanmani Freestyle Friday finali gʻolibi oladi.
 
