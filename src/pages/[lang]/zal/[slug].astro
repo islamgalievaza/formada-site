@@ -155,10 +155,14 @@ const desc = descParts.filter(Boolean).join(' ');
       const H = JSON.parse(el.dataset.hours!) as [string, string, string][]; const ru = el.dataset.lang === 'ru';
       const now = new Date(Date.now() + 5 * 3600e3); const dow = now.getUTCDay(); const hm = now.toISOString().slice(11, 16);
       const D = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
-      const inRange = (code: string) => code.split(',').some((part) => { const [a, b] = part.split('-'); if (!b) return D.indexOf(a) === dow; const i = D.indexOf(a), j = D.indexOf(b); return i <= j ? dow >= i && dow <= j : dow >= i || dow <= j; });
-      const today = H.find(([c]) => inRange(c));
-      if (!today) { el.textContent = ru ? 'Сегодня закрыто' : 'Bugun yopiq'; el.classList.add('closed'); }
-      else if (hm >= today[1] && hm < today[2]) { el.textContent = ru ? `Открыто до ${today[2]}` : `${today[2]} gacha ochiq`; el.classList.add('open'); }
+      const inRange = (code: string, dow: number) => code.split(',').some((part) => { const [a, b] = part.split('-'); if (!b) return D.indexOf(a) === dow; const i = D.indexOf(a), j = D.indexOf(b); return i <= j ? dow >= i && dow <= j : dow >= i || dow <= j; });
+      const today = H.find(([c]) => inRange(c, dow));
+      // зал закрывается после полуночи: 09:00–02:00
+      const night = (x?: string[]) => !!x && x[2] < x[1];
+      const prev = H.find(([c]) => inRange(c, (dow + 6) % 7));
+      if (prev && night(prev) && hm < prev[2]) { el.textContent = ru ? `Открыто до ${prev[2]}` : `${prev[2]} gacha ochiq`; el.classList.add('open'); }
+      else if (!today) { el.textContent = ru ? 'Сегодня закрыто' : 'Bugun yopiq'; el.classList.add('closed'); }
+      else if (hm >= today[1] && (hm < today[2] || night(today))) { el.textContent = ru ? `Открыто до ${today[2]}` : `${today[2]} gacha ochiq`; el.classList.add('open'); }
       else { el.textContent = hm < today[1] ? (ru ? `Закрыто, откроется в ${today[1]}` : `Yopiq, ${today[1]} da ochiladi`) : (ru ? 'Сегодня уже закрыто' : 'Bugun yopildi'); el.classList.add('closed'); }
       el.hidden = false;
     });

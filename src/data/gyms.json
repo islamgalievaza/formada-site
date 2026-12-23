@@ -3572,11 +3572,88 @@
    "ru": "Самарканд, ул. Бустонсарой, 32А, цокольный этаж",
    "uz": "Samarqand, Boʻstonsaroy koʻchasi, 32A, yertoʻla qavat"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 91 540 31 03",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/flexclub.uz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "через день",
+     "uz": "kun ora"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
+    },
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/flex/146979688764/",
    "checked": "2026-12-14"
@@ -3591,7 +3668,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Сеть из трёх залов: Flex, Plaza и Atlant. По VIP-абонементу можно тренироваться во всех трёх. Скидка на 3, 6 и 12 месяцев пока бессрочная.",
+   "uz": "Uchta zaldan iborat tarmoq: Flex, Plaza va Atlant. VIP abonement bilan uchalasida ham shugʻullanish mumkin. 3, 6 va 12 oylik chegirma hozircha muddatsiz."
+  }
  },
  {
   "slug": "life-gym-samarkand",
@@ -3939,14 +4020,124 @@
    "gym"
   ],
   "address": {
-   "ru": "Самарканд, махалля Мир Сайид Барака",
-   "uz": "Samarqand, Mir Sayyid Baraka MFY"
+   "ru": "Самарканд, ул. М. Кашгари, 58",
+   "uz": "Samarqand, M. Qoshgʻariy koʻchasi, 58"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "06:00",
+    "close": "02:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "12:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 90 448 88 80",
   "bookingUrl": null,
   "instagram": "https://instagram.com/lifefitness_samarkand_",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, 12 тренировок",
+     "uz": "erkaklar, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, безлимит",
+     "uz": "erkaklar, cheksiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, 36 тренировок",
+     "uz": "erkaklar, 36 mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, безлимит",
+     "uz": "erkaklar, cheksiz"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2200000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, 72 тренировки",
+     "uz": "erkaklar, 72 mashgʻulot"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, безлимит",
+     "uz": "erkaklar, cheksiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, через день",
+     "uz": "erkaklar, kun ora"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, безлимит",
+     "uz": "erkaklar, cheksiz"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/p/DV_w00JgKSW/",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "мужчины, разовая тренировка",
+     "uz": "erkaklar, bir martalik mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/life_fitness/182696402724/",
    "checked": "2026-12-14"
@@ -3957,7 +4148,6 @@
    "lon": 66.94733,
    "exact": true
   },
-  "h24": true,
   "amenities": [
    "ac",
    "fitobar",
@@ -3965,7 +4155,11 @@
    "music",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены для мужчин из прайса в Instagram зала, опубликован в марте 2026 года. Цены для женщин уточняйте у клуба.",
+   "uz": "Erkaklar uchun narxlar zalning Instagramidagi 2026-yil mart oyidagi narxnomadan. Ayollar uchun narxlarni klubdan aniqlang."
+  }
  },
  {
   "slug": "gigante-gym-samarkand",
@@ -4038,8 +4232,75 @@
   ],
   "phone": "+998 91 540 31 03",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/flexclub.uz",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "через день",
+     "uz": "kun ora"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
+    },
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/plaza/81564817192/",
    "checked": "2026-12-14"
@@ -4054,7 +4315,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Сеть из трёх залов: Flex, Plaza и Atlant. По VIP-абонементу можно тренироваться во всех трёх. Скидка на 3, 6 и 12 месяцев пока бессрочная.",
+   "uz": "Uchta zaldan iborat tarmoq: Flex, Plaza va Atlant. VIP abonement bilan uchalasida ham shugʻullanish mumkin. 3, 6 va 12 oylik chegirma hozircha muddatsiz."
+  }
  },
  {
   "slug": "xakimov-fit-samarkand",
@@ -4199,11 +4464,88 @@
    "ru": "Самарканд, ул. Абу Райхана Беруни, 115",
    "uz": "Samarqand, Abu Rayhon Beruniy koʻchasi, 115"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "02:00"
+   }
+  ],
   "phone": "+998 90 603 00 71",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/atlantclub.uz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "через день",
+     "uz": "kun ora"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "VIP, по акции",
+     "uz": "VIP, aksiya boʻyicha"
+    },
+    "byClub": true
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/flexclub.uz",
+    "checked": "2026-12-23",
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
+    },
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/sport_zali/74226062982/",
    "checked": "2026-12-14"
@@ -4218,7 +4560,11 @@
    "ac",
    "fitobar",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Сеть из трёх залов: Flex, Plaza и Atlant. По VIP-абонементу можно тренироваться во всех трёх. Скидка на 3, 6 и 12 месяцев пока бессрочная.",
+   "uz": "Uchta zaldan iborat tarmoq: Flex, Plaza va Atlant. VIP abonement bilan uchalasida ham shugʻullanish mumkin. 3, 6 va 12 oylik chegirma hozircha muddatsiz."
+  }
  },
  {
   "slug": "alpha-sport-samarkand",
