@@ -96,7 +96,7 @@ const desc = descParts.filter(Boolean).join(' ');
     <dt>{c.addr}</dt><dd>{gym.address[lang]}</dd>
     <dt>{c.area}</dt><dd><a href={href(lang, 'zallar', d.city ? (CITIES[d.city]?.topic ?? d.city) : d.slug)}>{d[lang]}</a></dd>
     <dt>{c.hours}</dt><dd>{gym.hours.length ? gym.hours.map((h) => <div>{h.days[lang]}: {h.open}–{h.close}</div>) : c.unknown}</dd>
-    <dt>{c.phone}</dt><dd>{gym.phone ?? c.unknown}</dd>
+    <dt>{c.phone}</dt><dd>{gym.phone ?? c.unknown}{gym.phone2 && <div>{gym.phone2}</div>}</dd>
   </dl>
 
   <section>

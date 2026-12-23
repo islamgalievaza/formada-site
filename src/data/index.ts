@@ -21,6 +21,8 @@ export type Gym = {
   city?: string; women?: boolean; h24?: boolean;
   /** 14.12: из карточки 1fit — «метро рядом» и удобства (душ, сауна, парковка…) */
   metro_near?: boolean; amenities?: string[];
+  /** 23.12: второй телефон, если клуб сам его прислал */
+  phone2?: string;
   /** 14.12: карточка в Google Картах (ссылка, рейтинг), закрыт навсегда / временно */
   gmaps?: { url: string; title?: string; rating?: number; reviews?: number; checked?: string }; closed?: boolean; tempClosed?: boolean;
 };
