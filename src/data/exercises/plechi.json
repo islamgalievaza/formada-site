@@ -266,7 +266,8 @@
     "similar": [
       "zhim-ganteley-stoya",
       "zhim-arnolda",
-      "armeyskiy-zhim-shtangi-stoya"
+      "armeyskiy-zhim-shtangi-stoya",
+      "makhi-gantelyami-v-naklone"
     ]
   },
   {
@@ -524,7 +525,8 @@
     "similar": [
       "makhi-v-krossovere-odnoy-rukoy",
       "podyom-ganteley-pered-soboy",
-      "tyaga-shtangi-k-podborodku"
+      "tyaga-shtangi-k-podborodku",
+      "makhi-gantelyami-v-naklone"
     ]
   },
   {
@@ -535,9 +537,9 @@
     "home": true,
     "ru": {
       "name": "Махи гантелями в наклоне",
-      "title": "Махи в наклоне на заднюю дельту с гантелями: техника",
-      "desc": "Махи гантелями в наклоне на заднюю дельту: как делать правильно, какие мышцы работают, ошибки, вес и подходы. Упражнение для осанки и объёма плеч.",
-      "intro": "Махи в наклоне прорабатывают заднюю дельту — пучок, который часто отстаёт. Сильная задняя дельта делает плечи объёмными сбоку и помогает держать осанку.",
+      "title": "Махи гантелями в наклоне на заднюю дельту: техника, вес",
+      "desc": "Махи в наклоне на заднюю дельту: 3–4 подхода по 12–20 повторений с гантелями 2–6 кг. Техника стоя, сидя и на скамье, мышцы, ошибки.",
+      "intro": "Махи гантелями в наклоне качают заднюю дельту. Наклонитесь почти до параллели с полом и разводите гантели 2–6 кг в стороны до линии корпуса и сделайте 3–4 подхода по 12–20 повторений. Помогают ромбовидные мышцы и средняя часть трапеции. Задняя дельта часто отстаёт, хотя именно она делает плечи объёмными сбоку и помогает держать осанку.",
       "main": [
         "Задняя дельта"
       ],
@@ -590,13 +592,25 @@
         {
           "q": "Можно ли делать махи в наклоне при болях в пояснице?",
           "a": "Лучше делать их лёжа грудью на наклонной скамье: так поясница не нагружается."
+        },
+        {
+          "q": "Как делать махи гантелями сидя на заднюю дельту?",
+          "a": "Сядьте на край скамьи, наклонитесь грудью к бёдрам, гантели держите под коленями. Разводите руки в стороны со слегка согнутыми локтями до линии корпуса. Сидя труднее раскачиваться, поэтому вариант подходит новичкам."
+        },
+        {
+          "q": "Разводка гантелей в наклоне и махи в наклоне — одно и то же?",
+          "a": "Да, это два названия одного упражнения на заднюю дельту. Так же называют махи лёжа грудью на наклонной скамье. Техника та же, только спина разгружена."
+        },
+        {
+          "q": "Какой вес гантелей брать для махов в наклоне?",
+          "a": "Обычно 2–6 кг, новичкам и девушкам хватит 1–2 кг. Если не получается развести руки до линии корпуса без рывка, вес слишком большой."
         }
       ]
     },
     "uz": {
       "name": "Engashib gantellarni yonga koʻtarish (orqa delta)",
-      "title": "Engashib gantellarni yonga koʻtarish: orqa delta",
-      "desc": "Orqa delta uchun engashib gantellarni yonga koʻtarish: toʻgʻri bajarish, ishlaydigan mushaklar, xatolar, vazn va yondashuvlar. Qomat va yelka hajmi uchun.",
+      "title": "Engashib gantel koʻtarish: orqa delta, texnika, vazn",
+      "desc": "Orqa delta uchun engashib gantellarni yonga koʻtarish: 2–6 kg gantel bilan 3–4 yondashuv, 12–20 takror. Tik turib, oʻtirib va skameykada.",
       "intro": "Engashib yonga koʻtarish orqa deltani ishlatadi — bu koʻpincha orqada qoladigan qism. Kuchli orqa delta yelkani yondan hajmli qiladi va qomatni ushlab turishga yordam beradi.",
       "main": [
         "Orqa delta"
@@ -650,6 +664,14 @@
         {
           "q": "Bel ogʻriganda engashib koʻtarishni qilsa boʻladimi?",
           "a": "Koʻkrak bilan qiya skameykaga yotib bajargan maʼqul: shunda belga yuk tushmaydi."
+        },
+        {
+          "q": "Oʻtirib orqa deltaga qanday koʻtariladi?",
+          "a": "Skameyka chetiga oʻtiring, koʻkrakni sonlarga egib, gantellarni tizza ostida ushlang. Tirsaklarni biroz bukib, qoʻllarni tana chizigʻigacha yonga oching. Oʻtirganda tebranish qiyin, shuning uchun bu variant yangi boshlovchilarga mos."
+        },
+        {
+          "q": "Qanday vazndagi gantel olish kerak?",
+          "a": "Odatda 2–6 kg, yangi boshlovchilar va qizlarga 1–2 kg yetadi. Qoʻllarni siltamasdan tana chizigʻigacha ocha olmasangiz, vazn ogʻir."
         }
       ]
     },

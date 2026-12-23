@@ -5,6 +5,7 @@ import BotCta from '../../../../components/BotCta.astro';
 import CafeTable from '../../../../components/CafeTable.astro';
 import LightLegend from '../../../../components/LightLegend.astro';
 import CafeMenu from '../../../../components/CafeMenu.astro';
+import CalcLinks from '../../../../components/CalcLinks.astro';
 import menus from '../../../../data/cafe-menus.json';
 import { crumbsLd } from '../../../../crumbs';
 import { cafes, type Chain } from '../../../../data/cafes';
@@ -75,6 +76,8 @@ const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein
     </section>
   )}
   <BotCta lang="ru" tag={`cafe_${c.slug.replace(/-/g, '_')}`} text={`Заказал в ${c.chain}? Сфоткай — тренер Formada посчитает и скажет, сколько осталось на день`} />
+  {/* 23.12 SEO: в меню есть Б/Ж/У — ссылка на калькулятор БЖУ (был в очереди «поднять», 18 показов, место 17,7) */}
+  <CalcLinks lang="ru" pick={['bzhu', 'deficit-kalorii', 'belok', 'imt']} />
   <section>
     <h2>Другие сети</h2>
     <ul class="chips">{others.map((x) => <li><a href={`/ru/kaloriya/kafe/${x.slug}/`}>Меню {x.chain}</a></li>)}</ul>

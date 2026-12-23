@@ -324,10 +324,10 @@
       ]
     },
     "uz": {
-      "name": "Planka",
-      "title": "Planka: qancha turish kerak, texnika va xatolar",
-      "desc": "Plankada qanday toʻgʻri turish: bosqichma-bosqich texnika, yangi boshlovchi necha soniya turishi, bel bilan bogʻliq xatolar va planka qoringa nima beradi.",
-      "intro": "Statik mashq: tanani tirsak va oyoq uchlariga tayanib toʻgʻri chiziqda ushlab turasiz. Planka gavdani mahkam ushlashni oʻrgatadi — bu prisedanda, stanovayada va umuman bel uchun foydali.",
+      "name": "Planka turish",
+      "title": "Planka turish: nima, necha daqiqa turish kerak, texnika",
+      "desc": "Planka nima va qanday turiladi: yangi boshlovchiga 20–30 soniya, keyin 60 soniyagacha, 3–4 set. Toʻgʻri texnika, xatolar va variantlar.",
+      "intro": "Planka turish bu tanani tirsak va oyoq uchlariga tayanib, boshdan tovongacha toʻgʻri chiziqda ushlab turish. Yangi boshlovchiga 20–30 soniyadan 3 set yetarli, vaqt oʻtib 60 soniyagacha. Planka qorinning koʻndalang va toʻgʻri mushaklarini ishlatadi va gavdani mahkam ushlashni oʻrgatadi. Bu prisedanda, stanovayada va umuman bel uchun foydali.",
       "main": [
         "Qorinning koʻndalang mushagi",
         "Qorinning toʻgʻri mushagi"
@@ -374,6 +374,10 @@
       ],
       "faq": [
         {
+          "q": "Planka nima?",
+          "a": "Planka statik mashq. Harakat qilmaysiz, tanani tirsak va oyoq uchlarida toʻgʻri chiziqda ushlab turasiz. Asosan qorin mushaklari, yordamchi sifatida yelka va dumba ishlaydi."
+        },
+        {
           "q": "Plankada qancha turish kerak?",
           "a": "Yangi boshlovchiga bir setda 20–30 soniya yetarli, vaqt oʻtib — 60 soniyagacha. Bir-ikki daqiqadan uzoq turishning foydasi kam, variantni qiyinlashtirgan maʼqul."
         },
@@ -384,6 +388,10 @@
         {
           "q": "Plankani har kuni qilsa boʻladimi?",
           "a": "Bel va yelkada ogʻriq boʻlmasa, mumkin. Lekin oʻsish uchun haftasiga 3–4 marta yetarli."
+        },
+        {
+          "q": "Plankada toʻgʻri turganimni qanday bilaman?",
+          "a": "Yon tomondan telefonda video oling. Yelka, tos va tovon bir chiziqda boʻlishi kerak. Bel pastga osilsa yoki tos yuqoriga koʻtarilsa, setni toʻxtating va dam olib qaytadan boshlang."
         }
       ]
     },
