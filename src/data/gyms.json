@@ -3876,19 +3876,119 @@
   },
   "hours": [
    {
-    "code": "Mo-Su",
+    "code": "Mo-Sa",
     "days": {
-     "ru": "Пн–Вс",
-     "uz": "Du–Ya"
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
     },
     "open": "07:00",
     "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "21:00"
    }
   ],
   "phone": "+998 91 710 14 14",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/oxygen.samarkand/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, через день",
+     "uz": "erkaklar uchun, kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, каждый день (VIP)",
+     "uz": "erkaklar uchun, har kuni (VIP)"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, через день",
+     "uz": "erkaklar uchun, kunora"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, каждый день (VIP)",
+     "uz": "erkaklar uchun, har kuni (VIP)"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, через день",
+     "uz": "erkaklar uchun, kunora"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, каждый день (VIP)",
+     "uz": "erkaklar uchun, har kuni (VIP)"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, через день",
+     "uz": "erkaklar uchun, kunora"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 6000000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "мужской, каждый день (VIP)",
+     "uz": "erkaklar uchun, har kuni (VIP)"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "source": "https://www.instagram.com/oxygen.samarkand/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "один день",
+     "uz": "bir kunlik"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/oxygen_fitness/19436851770/",
    "checked": "2026-12-14"
@@ -3898,6 +3998,10 @@
    "lat": 39.682062,
    "lon": 66.926438,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены и часы из профиля клуба в Instagram, прайс лета 2026 года, могли измениться. Это цены мужского зала; женский зал, кроссфит и единоборства — уточняйте в клубе.",
+   "uz": "Narxlar va ish vaqti klubning Instagram sahifasidan, 2026-yil yozidagi narxlar, oʻzgargan boʻlishi mumkin. Bular erkaklar zali narxlari; ayollar zali, krossfit va yakkakurash narxlarini klubdan aniqlang."
   }
  },
  {
@@ -9356,8 +9460,19 @@
   "hours": [],
   "phone": "+998 99 141 55 11",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/adrenaline_fitness_club/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/adrenaline_fitness_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "по акции до 1 марта",
+     "uz": "1-martgacha aksiya boʻyicha"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/namangan/studios/2047-adrenaline-fitness",
    "checked": "2026-12-14"
@@ -9367,6 +9482,10 @@
    "lat": 40.992584,
    "lon": 71.659553,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цена из профиля клуба в Instagram: акция с 1 декабря 2026 года до 1 марта 2027 года. Обычную цену и часы работы уточняйте по телефону.",
+   "uz": "Narx klubning Instagram sahifasidan: aksiya 2026-yil 1-dekabrdan 2027-yil 1-martgacha. Odatdagi narx va ish vaqtini telefon orqali aniqlang."
   }
  },
  {
@@ -9943,11 +10062,32 @@
    "ru": "Навои, улица Алишер Навоий, 108",
    "uz": "Navoiy, Alisher Navoiy koʻchasi, 108"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:30",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 94 229 00 20",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/adrenaline_gym_navoiy/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/adrenaline_gym_navoiy/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для мужчин и женщин, можно ходить каждый день",
+     "uz": "erkaklar va ayollar uchun, har kuni kelish mumkin"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/navoi/studios/53-adrenaline-gym",
    "checked": "2026-12-14"
@@ -9957,6 +10097,10 @@
    "lat": 40.131202,
    "lon": 65.350169,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цена и часы из профиля клуба в Instagram, прайсу около года: перед визитом уточните по телефону. Женское время — каждый день с 6:30 до 12:00.",
+   "uz": "Narx va ish vaqti klubning Instagram sahifasidan, narx taxminan bir yil oldin eʼlon qilingan: borishdan oldin telefon orqali aniqlang. Ayollar vaqti — har kuni 6:30 dan 12:00 gacha."
   }
  },
  {
