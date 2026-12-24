@@ -7963,11 +7963,122 @@
    "ru": "Фергана, улица Тарона, 17g",
    "uz": "Fargʻona, Tarona koʻchasi, 17g"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 97 504 20 50",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 650000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для женщин",
+     "uz": "ayollar uchun"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для женщин",
+     "uz": "ayollar uchun"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для женщин",
+     "uz": "ayollar uchun"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2300000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для женщин",
+     "uz": "ayollar uchun"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 65000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/crossfit_fitnes_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "для женщин",
+     "uz": "ayollar uchun"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/fergana/studios/235-crossfit-fitness-club",
    "checked": "2026-12-14"
@@ -7977,6 +8088,11 @@
    "lat": 40.372059,
    "lon": 71.80339,
    "exact": true
+  },
+  "phone2": "+998 97 210 97 77",
+  "priceNote": {
+   "ru": "Прайс из профиля клуба в Instagram, опубликован в 2025 году: перед визитом уточните цену по телефону. Часы тоже из профиля, график в выходные уточняйте. Ориентир: Mediapark.",
+   "uz": "Narxlar klubning Instagram sahifasidan, 2025-yilda eʼlon qilingan: borishdan oldin telefon orqali aniqlang. Ish vaqti ham sahifadan, dam olish kunlarini aniqlang. Moʻljal: Mediapark."
   }
  },
  {
