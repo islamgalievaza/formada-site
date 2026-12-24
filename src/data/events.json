@@ -1407,5 +1407,41 @@
    }
   ],
   "city": "samarkand"
- }
+ },
+ {
+ "id": "night-run-39-tashkent-city",
+ "title": "Night Run #39: вечерний забег в Tashkent City",
+ "type": "run",
+ "date": "2026-12-25",
+ "end_date": null,
+ "time": "19:00",
+ "place": "Tashkent City",
+ "address": null,
+ "district": null,
+ "price_uzs": null,
+ "price_note": null,
+ "level": "all",
+ "desc": "Вечерняя пробежка на 4 или 8 км. Раздевалки на месте нет, приходите в спортивной одежде; вещи можно оставить под присмотром. Участники бегут с гирляндами.",
+ "reg_url": "https://t.me/marathon_challenge_runclub/455",
+ "source_url": "https://t.me/marathon_challenge_runclub/455",
+ "source": "Night Run Club"
+},
+ {
+ "id": "uzbekistan-cup-tennis-2026",
+ "title": "Кубок Узбекистана по теннису среди взрослых",
+ "type": "tennis",
+ "date": "2026-12-21",
+ "end_date": "2026-12-26",
+ "time": null,
+ "place": "Республиканская теннисная школа олимпийского резерва",
+ "address": null,
+ "district": null,
+ "price_uzs": null,
+ "price_note": null,
+ "level": "spectator",
+ "desc": "Командный турнир: сборные регионов и Ташкента играют мужские и женские одиночные матчи и смешанные пары. Расписание дня публикует федерация тенниса.",
+ "reg_url": null,
+ "source_url": "https://t.me/utfuz/3818",
+ "source": "Федерация тенниса Узбекистана"
+}
 ]
