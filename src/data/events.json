@@ -878,5 +878,23 @@
   "reg_url": "https://playon.uz/tournaments/cmxx1bfxe003001kttccy9cxa",
   "source_url": "https://playon.uz/tournaments/cmxx1bfxe003001kttccy9cxa",
   "source": "PlayOn"
+ },
+ {
+   "id": "weightlifting-iwf-qualifier-2-tashkent-15mar",
+   "title": "Олимпийский отборочный турнир IWF по тяжёлой атлетике (Qualifier II)",
+   "type": "other",
+   "date": "2027-03-15",
+   "end_date": "2027-03-24",
+   "time": null,
+   "place": "Олимпийский городок, Ташкент",
+   "address": null,
+   "district": null,
+   "price_uzs": null,
+   "price_note": "условия входа пока не объявлены",
+   "level": "spectator",
+   "desc": "Второй этап отбора к Олимпиаде-2028 в Лос-Анджелесе: спортсмены набирают рейтинговые очки на лицензии. Расписание по дням и билеты организаторы пока не объявили.",
+   "reg_url": null,
+   "source_url": "https://www.uzdaily.uz/en/uzbekistan-finishes-second-at-iwf-qualifier-in-doha/",
+   "source": "UzDaily"
  }
 ]
