@@ -3,7 +3,7 @@ import { ogPng, tilePng } from '../../og';
 import { articles, rubricName, rubricColor, type Article } from '../../articles';
 import { events, TYPES, TYPES_UZ, uzOf } from '../../data/events';
 import { coverFor } from '../../data/covers';
-import { dishes, gyms, districts } from '../../data';
+import { dishes, gyms, allAreas, CITIES } from '../../data';
 import dishPhotos from '../../data/dish-photos.json';
 import gymPhotos from '../../data/gym-photos.json';
 
@@ -29,7 +29,8 @@ function extra() {
     out.push({ params: { name: `dish-uz-${d.slug}` }, props: { title: `${d.name.uz} kaloriyasi: 100 g va porsiyada`, label: 'Taomlar kaloriyasi', kicker: `${v.kcal} kkal / 100 g`, color: '#b45309', photo: ph } });
   }
   for (const g of gyms) {
-    const dist = districts.find((x) => x.slug === g.district);
+    // 24.12: у залов вне Ташкента — свой город (раньше на превью всем писали «Ташкент»)
+    const dist = (g.city ? CITIES[g.city] : undefined) ?? allAreas.find((x) => x.slug === g.district);
     const min = g.prices.length ? Math.min(...g.prices.map((p) => p.amount)) : null;
     for (const lang of ['ru', 'uz'] as const) {
       out.push({ params: { name: `gym-${lang}-${g.slug}` }, props: {
