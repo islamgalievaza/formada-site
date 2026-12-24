@@ -6031,11 +6031,54 @@
    "ru": "Андижан, улица Ж. Мангуберди, 11",
    "uz": "Andijon, J. Manguberdi koʻchasi, 11"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "12:00",
+    "close": "23:30"
+   }
+  ],
   "phone": "+998 94 381 00 70",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/energyfit__asaka/",
+    "checked": "2026-12-24"
+   },
+   {
+    "kind": "3m",
+    "amount": 1350000,
+    "source": "https://www.instagram.com/energyfit__asaka/",
+    "checked": "2026-12-24"
+   },
+   {
+    "kind": "other",
+    "amount": 350000,
+    "source": "https://www.instagram.com/energyfit__asaka/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "месяц, занятия через день",
+     "uz": "bir oy, kunora"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/energyfit__asaka/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "за день",
+     "uz": "bir kunlik"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/andijan/studios/2249-energy-fitness-asaka",
    "checked": "2026-12-14"
@@ -6045,6 +6088,11 @@
    "lat": 40.650005,
    "lon": 72.243543,
    "exact": true
+  },
+  "phone2": "+998 88 174 10 10",
+  "priceNote": {
+   "ru": "Цены и часы из профиля клуба в Instagram, могли измениться. 12:00–23:30 — мужское время, женское уточняйте по телефону. Ориентир: город Асака, у торгового центра «Гарант», здание Mustafo, 3-й этаж.",
+   "uz": "Narxlar va ish vaqti klubning Instagram sahifasidan olingan, oʻzgargan boʻlishi mumkin. 12:00–23:30 — erkaklar vaqti, ayollar vaqtini telefon orqali aniqlang. Moʻljal: Asaka shahri, Garant savdo markazi yonida, Mustafo binosi, 3-qavat."
   }
  },
  {
@@ -6236,7 +6284,36 @@
   "phone": "+998 95 665 60 60",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 225000,
+    "source": "https://www.instagram.com/limon_fitness_club/",
+    "checked": "2026-12-24"
+   },
+   {
+    "kind": "3m",
+    "amount": 600000,
+    "source": "https://www.instagram.com/limon_fitness_club/",
+    "checked": "2026-12-24"
+   },
+   {
+    "kind": "6m",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/limon_fitness_club/",
+    "checked": "2026-12-24"
+   },
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/limon_fitness_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "за день",
+     "uz": "bir kunlik"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/andijan/studios/2407-limon-fit",
    "checked": "2026-12-14"
@@ -6246,6 +6323,10 @@
    "lat": 40.797428,
    "lon": 72.329929,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Прайс из профиля клуба в Instagram, опубликован в 2025 году: перед визитом уточните цену по телефону. Зал работает каждый день. Ориентир: Limone Arena.",
+   "uz": "Narxlar klubning Instagram sahifasidan, 2025-yilda eʼlon qilingan: borishdan oldin telefon orqali aniqlang. Zal har kuni ochiq. Moʻljal: Limone Arena."
   }
  },
  {
@@ -8879,7 +8960,7 @@
   "prices": [
    {
     "kind": "month",
-    "amount": 400000,
+    "amount": 500000,
     "source": "https://www.instagram.com/temiroof_gym/",
     "checked": "2026-12-24",
     "byClub": true,
@@ -8890,7 +8971,7 @@
    },
    {
     "kind": "month",
-    "amount": 300000,
+    "amount": 400000,
     "source": "https://www.instagram.com/temiroof_gym/",
     "checked": "2026-12-24",
     "byClub": true,
@@ -8901,13 +8982,13 @@
    },
    {
     "kind": "other",
-    "amount": 500000,
+    "amount": 600000,
     "source": "https://www.instagram.com/temiroof_gym/",
     "checked": "2026-12-24",
     "byClub": true,
     "note": {
-     "ru": "сборная команда Ахрорбека Хамидовича",
-     "uz": "Axrorbek Xamidovich terma jamoasi"
+     "ru": "группа Ахрорбека Хамидовича",
+     "uz": "Axrorbek Xamidovich guruhi"
     }
    }
   ],
@@ -8921,7 +9002,7 @@
    "lon": 71.613025,
    "exact": true
   },
-  "phone2": "+998 88 576 00 00",
+  "phone2": "+998 50 157 20 20",
   "priceNote": {
    "ru": "Муай-тай: 9:00, 15:30, 17:00 и 19:00. Кикбоксинг: 9:00 и 15:30. ММА: 20:30. С 11:00 до 15:30 групп нет. Индивидуальные занятия — от 100 долларов. Ориентир: 6-й микрорайон, у супермаркета Makro.",
    "uz": "Muay-tay: 9:00, 15:30, 17:00 va 19:00. Kikboksing: 9:00 va 15:30. MMA: 20:30. 11:00 dan 15:30 gacha guruh yoʻq. Individual mashgʻulotlar 100 dollardan. Moʻljal: 6-mikrorayon, Makro supermarketi oldida."
@@ -11594,9 +11675,16 @@
     "checked": "2026-12-24",
     "byClub": true,
     "note": {
-     "ru": "для мужчин и женщин",
-     "uz": "erkaklar va ayollar uchun"
+     "ru": "для мужчин",
+     "uz": "erkaklar uchun"
     }
+   },
+   {
+    "kind": "women_month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/pride.fitness_club/",
+    "checked": "2026-12-24",
+    "byClub": true
    },
    {
     "kind": "single",
@@ -11614,9 +11702,10 @@
     "amount": 1200000,
     "source": "https://www.instagram.com/pride.fitness_club/",
     "checked": "2026-12-24",
+    "byClub": true,
     "note": {
-     "ru": "акция до 31 декабря 2026 года",
-     "uz": "aksiya, 2026-yil 31-dekabrgacha"
+     "ru": "акция до 31 декабря 2026 года, обычная цена 2 400 000",
+     "uz": "aksiya, 2026-yil 31-dekabrgacha, asl narxi 2 400 000"
     }
    }
   ],
@@ -11639,8 +11728,8 @@
   ],
   "phone2": "+998 77 231 99 99",
   "priceNote": {
-   "ru": "Зал общий для мужчин и женщин, женщинам делают скидку: размер уточняйте в клубе. Цена за год — акция из профиля клуба.",
-   "uz": "Zal erkaklar va ayollar uchun umumiy, ayollarga chegirma bor: miqdorini klubdan aniqlang. Yillik narx — klub profilidagi aksiya."
+   "ru": "Мужчины и женщины занимаются в общем зале.",
+   "uz": "Erkaklar va ayollar umumiy zalda shugʻullanadi."
   }
  },
  {
