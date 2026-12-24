@@ -4827,6 +4827,17 @@
      "ru": "гормональная йога и гвоздестояние, мини-группа, месяц, 12 занятий",
      "uz": "gormonal yoga va mixda turish, mini-guruh, bir oy, 12 mashgʻulot"
     }
+   },
+   {
+    "kind": "trial",
+    "amount": 30000,
+    "source": "https://www.instagram.com/_bodywork__/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "первая тренировка, цена со скидкой",
+     "uz": "birinchi mashgʻulot, chegirmali narx"
+    }
    }
   ],
   "source": {
@@ -4840,8 +4851,8 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "Клуб только для женщин. Занятия строго по расписанию. Фитнес: Пн, Ср, Пт — 10:00 и 11:30 (мини-группы), 15:30, 18:20, 19:40; Вт, Чт, Сб — 18:20. Йога: Вт, Чт, Сб — 9:00 и 20:00 (мини-группа). Абонемент не замораживается и не передаётся другому человеку. Есть первая пробная тренировка, цену уточняйте в клубе.",
-   "uz": "Klub faqat ayollar uchun. Mashgʻulotlar qatʼiy jadval boʻyicha. Fitnes: Du, Chor, Ju — 10:00 va 11:30 (mini-guruhlar), 15:30, 18:20, 19:40; Se, Pay, Sha — 18:20. Yoga: Se, Pay, Sha — 9:00 va 20:00 (mini-guruh). Abonement muzlatilmaydi va boshqa odamga oʻtkazilmaydi. Birinchi sinov mashgʻuloti bor, narxini klubdan aniqlang."
+   "ru": "Клуб только для женщин. Занятия строго по расписанию. Фитнес: Пн, Ср, Пт — 10:00 и 11:30 (мини-группы), 15:30, 18:20, 19:40; Вт, Чт, Сб — 18:20. Йога: Вт, Чт, Сб — 9:00 и 20:00 (мини-группа). Абонемент не замораживается и не передаётся другому человеку. Пробная — один раз, со второй тренировки нужен абонемент.",
+   "uz": "Klub faqat ayollar uchun. Mashgʻulotlar qatʼiy jadval boʻyicha. Fitnes: Du, Chor, Ju — 10:00 va 11:30 (mini-guruhlar), 15:30, 18:20, 19:40; Se, Pay, Sha — 18:20. Yoga: Se, Pay, Sha — 9:00 va 20:00 (mini-guruh). Abonement muzlatilmaydi va boshqa odamga oʻtkazilmaydi. Sinov mashgʻuloti bir marta, ikkinchisidan boshlab abonement kerak."
   }
  },
  {
@@ -7199,6 +7210,17 @@
   "instagram": "https://www.instagram.com/sahidzarafshonuzbekistan/",
   "prices": [
    {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/sahidzarafshonuzbekistan/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "тренажёрный зал, 1 час",
+     "uz": "trenajyor zali, 1 soat"
+    }
+   },
+   {
     "kind": "other",
     "amount": 60000,
     "source": "https://www.instagram.com/sahidzarafshonuzbekistan/",
@@ -7261,8 +7283,8 @@
   ],
   "phone2": "+998 65 505 55 53",
   "priceNote": {
-   "ru": "Спа-комплекс Aquamarine при отеле, можно приходить без проживания. Цены по зимней акции, действуют до 28 февраля 2027 года. В SPA-пакет входят сауна, бассейн, фрукты, напитки и полотенца. Цену входа в тренажёрный зал уточняйте по телефону.",
-   "uz": "Mehmonxona qoshidagi Aquamarine spa-majmuasi, mehmonxonada yashamasdan ham kirish mumkin. Narxlar qishki aksiya boʻyicha, 2027-yil 28-fevralgacha amal qiladi. SPA-paketga sauna, hovuz, meva, ichimliklar va sochiqlar kiradi. Trenajyor zaliga kirish narxini telefon orqali aniqlang."
+   "ru": "Спа-комплекс Aquamarine при отеле, можно приходить без проживания, работает без выходных. Цены на бассейн, сауну и SPA-пакет — по зимней акции, до 28 февраля 2027 года. В SPA-пакет входят сауна, бассейн, фрукты, напитки и полотенца.",
+   "uz": "Mehmonxona qoshidagi Aquamarine spa-majmuasi, mehmonxonada yashamasdan ham kirish mumkin, dam olish kunisiz ishlaydi. Hovuz, sauna va SPA-paket narxlari qishki aksiya boʻyicha, 2027-yil 28-fevralgacha. SPA-paketga sauna, hovuz, meva, ichimliklar va sochiqlar kiradi."
   }
  },
  {
