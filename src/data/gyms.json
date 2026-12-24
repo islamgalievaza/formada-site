@@ -8862,11 +8862,55 @@
    "ru": "Наманган, махаллинский сход граждан Давлатобод",
    "uz": "Namangan, Davlatobod mahallasining fuqarolar yigʻini"
   },
-  "hours": [],
-  "phone": "+998 88 576 00 00",
+  "hours": [
+   {
+    "code": "Mo-Fr",
+    "days": {
+     "ru": "Пн–Пт",
+     "uz": "Du–Ju"
+    },
+    "open": "09:00",
+    "close": "22:30"
+   }
+  ],
+  "phone": "+998 70 217 20 20",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/temiroof_gym/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/temiroof_gym/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "с 16 лет",
+     "uz": "16 yoshdan"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/temiroof_gym/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "до 15 лет",
+     "uz": "15 yoshgacha"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "source": "https://www.instagram.com/temiroof_gym/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "сборная команда Ахрорбека Хамидовича",
+     "uz": "Axrorbek Xamidovich terma jamoasi"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/namangan/studios/2044-temiroof",
    "checked": "2026-12-14"
@@ -8876,6 +8920,11 @@
    "lat": 40.99284,
    "lon": 71.613025,
    "exact": true
+  },
+  "phone2": "+998 88 576 00 00",
+  "priceNote": {
+   "ru": "Муай-тай: 9:00, 15:30, 17:00 и 19:00. Кикбоксинг: 9:00 и 15:30. ММА: 20:30. С 11:00 до 15:30 групп нет. Индивидуальные занятия — от 100 долларов. Ориентир: 6-й микрорайон, у супермаркета Makro.",
+   "uz": "Muay-tay: 9:00, 15:30, 17:00 va 19:00. Kikboksing: 9:00 va 15:30. MMA: 20:30. 11:00 dan 15:30 gacha guruh yoʻq. Individual mashgʻulotlar 100 dollardan. Moʻljal: 6-mikrorayon, Makro supermarketi oldida."
   }
  },
  {
