@@ -4,7 +4,7 @@ import type { Lang } from './i18n';
 export interface ExText {
   name: string; title: string; desc: string; intro: string;
   main: string[]; extra: string[]; steps: string[]; mistakes: string[]; tips: string[];
-  sets: string; women: string; variants: { name: string; note: string }[]; faq: { q: string; a: string }[];
+  sets: string; women: string; variants: { name: string; note: string }[]; faq: { q: string; a: string }[]; h1?: string;
 }
 export interface Exercise {
   slug: string; group: string; equipment: string; level: 1 | 2 | 3; home: boolean;

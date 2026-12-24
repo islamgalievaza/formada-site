@@ -34,7 +34,7 @@ const ld = [
 <Base lang={lang} title={`${x.title} — Formada`} description={x.desc} route={`uprazhnenie/${e.slug}`} jsonld={ld}>
   <article class="ex">
     <Crumbs items={items} />
-    <h1>{x.name}</h1>
+    <h1>{x.h1 ?? x.name}</h1>
     <p class="lead">{x.intro}</p>
 
     <div class="ex-top">

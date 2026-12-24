@@ -453,6 +453,18 @@
       ],
       "faq": [
         {
+          "q": "Какие махи качают среднюю дельту?",
+          "a": "Махи гантелями в стороны стоя или сидя: руки идут строго через стороны до уровня плеч. Махи перед собой больше нагружают переднюю дельту, махи в наклоне — заднюю."
+        },
+        {
+          "q": "Махи на среднюю дельту лучше делать сидя или стоя?",
+          "a": "Оба варианта работают. Сидя сложнее раскачиваться, поэтому техника чище; стоя можно взять чуть больше веса. Новичкам удобнее начать сидя."
+        },
+        {
+          "q": "Какой вес гантелей брать для махов?",
+          "a": "Небольшой: обычно 3–8 кг мужчинам и 1–3 кг девушкам. Если не получается сделать 12 повторений без рывков, вес слишком большой."
+        },
+        {
           "q": "Почему от махов не растут плечи?",
           "a": "Чаще всего вес слишком большой и работает раскачка. Снизьте вес, делайте 12–20 чистых повторений и следите, чтобы плечи не поднимались к ушам."
         },
@@ -460,7 +472,8 @@
           "q": "До какой высоты поднимать гантели?",
           "a": "До уровня плеч или чуть ниже. Выше начинает работать трапеция, а плечевой сустав может защемляться."
         }
-      ]
+      ],
+      "h1": "Махи гантелями в стороны на среднюю дельту"
     },
     "uz": {
       "name": "Gantellarni yonga koʻtarish",
@@ -513,6 +526,18 @@
       ],
       "faq": [
         {
+          "q": "Oʻrta deltani qaysi mashq ishlatadi?",
+          "a": "Tik turib yoki oʻtirib gantellarni yonga koʻtarish: qoʻllar yelka darajasigacha aynan yon tomondan koʻtariladi. Oldinga koʻtarish koʻproq old deltani, egilib koʻtarish orqa deltani ishlatadi."
+        },
+        {
+          "q": "Oʻtirib yoki tik turib bajargan yaxshimi?",
+          "a": "Ikkalasi ham ishlaydi. Oʻtirganda tanani tebratish qiyin, texnika tozaroq; tik turib biroz ogʻirroq vazn olish mumkin. Yangi boshlovchilarga oʻtirib boshlash qulay."
+        },
+        {
+          "q": "Qancha ogʻirlikdagi gantel olish kerak?",
+          "a": "Kichik: odatda erkaklarga 3–8 kg, qizlarga 1–3 kg. Siltamasdan 12 marta bajara olmasangiz, vazn ogʻir."
+        },
+        {
           "q": "Nega yonga koʻtarishdan yelkalar oʻsmayapti?",
           "a": "Koʻpincha vazn juda ogʻir va tebranish ishlaydi. Vaznni kamaytiring, 12–20 toza takror qiling va yelkalar quloqqa koʻtarilmasligini kuzating."
         },
@@ -520,7 +545,8 @@
           "q": "Gantellarni qaysi balandlikkacha koʻtarish kerak?",
           "a": "Yelka darajasigacha yoki biroz pastroq. Undan yuqorida trapetsiya ishlay boshlaydi, yelka boʻgʻimi qisilishi mumkin."
         }
-      ]
+      ],
+      "h1": "Oʻrta delta uchun gantellarni yonga koʻtarish"
     },
     "similar": [
       "makhi-v-krossovere-odnoy-rukoy",

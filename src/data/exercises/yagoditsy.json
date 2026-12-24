@@ -1602,6 +1602,18 @@
       ],
       "faq": [
         {
+          "q": "Кикбэки — это что?",
+          "a": "Кикбэк (от англ. kickback — «толчок назад») — отведение прямой или чуть согнутой ноги назад. Работает в основном большая ягодичная мышца, немного — задняя поверхность бедра."
+        },
+        {
+          "q": "Как делать кикбэки в тренажёре?",
+          "a": "Упритесь грудью или предплечьями в подушку, поставьте стопу на платформу и отводите ногу назад, пока бедро не окажется на одной линии с корпусом. Наверху сожмите ягодицу на секунду, вниз — медленно."
+        },
+        {
+          "q": "Сколько подходов делать?",
+          "a": "3–4 подхода по 12–15 повторений на каждую ногу, в конце тренировки ягодиц: после хип-траста или приседаний."
+        },
+        {
           "q": "Что лучше для ягодиц: кикбэк в тренажёре или в кроссовере?",
           "a": "Оба работают на ягодицу. В тренажёре проще держать технику и прогрессировать по весу, в кроссовере движение свободнее. Можно чередовать."
         },
@@ -1609,7 +1621,8 @@
           "q": "Почему в кикбэке устаёт спина?",
           "a": "Скорее всего, нога уходит слишком далеко и поясница прогибается. Уменьшите вес и остановите движение, когда бедро на одной линии с корпусом."
         }
-      ]
+      ],
+      "h1": "Кикбэки в тренажёре: отведение ноги назад"
     },
     "uz": {
       "name": "Trenajyorda oyoqni orqaga uzatish (kikbek)",
@@ -1654,6 +1667,18 @@
       ],
       "faq": [
         {
+          "q": "Kikbek nima?",
+          "a": "Kikbek (inglizcha kickback — «orqaga turtish») — oyoqni orqaga uzatish mashqi. Asosan katta dumba mushagi, biroz son orqa mushaklari ishlaydi."
+        },
+        {
+          "q": "Trenajyorda kikbek qanday bajariladi?",
+          "a": "Koʻkrak yoki bilaklarni yostiqchaga tirang, oyoq panjasini platformaga qoʻying va son tana bilan bir chiziqqa kelguncha oyoqni orqaga uzating. Tepada dumbani bir soniya qising, sekin qaytaring."
+        },
+        {
+          "q": "Nechta yondashuv qilish kerak?",
+          "a": "Har bir oyoqqa 12–15 martadan 3–4 yondashuv, dumba mashgʻulotining oxirida: hip-trast yoki oʻtirib-turishdan keyin."
+        },
+        {
           "q": "Dumba uchun qaysi biri yaxshi: trenajyordagi kikbekmi yoki krossoverdagimi?",
           "a": "Ikkalasi ham dumbani ishlatadi. Trenajyorda texnikani saqlash va vaznni oshirish osonroq, krossoverda harakat erkinroq. Navbatma-navbat qilish mumkin."
         },
@@ -1661,7 +1686,8 @@
           "q": "Kikbekda nega orqa charchaydi?",
           "a": "Ehtimol, oyoq juda uzoqqa ketadi va bel egiladi. Vaznni kamaytiring va son tana bilan bir chiziqqa kelganda harakatni toʻxtating."
         }
-      ]
+      ],
+      "h1": "Trenajyorda kikbek: oyoqni orqaga uzatish"
     },
     "similar": [
       "otvedenie-nogi-nazad-v-krossovere",
