@@ -59,6 +59,16 @@ def watched():
         except Exception as e: return x, [], str(e)[:120]
     with ThreadPoolExecutor(8) as ex: return list(ex.map(one, src))
 
+def seasons():
+    """Сезонный календарь: что идёт сейчас и что начнётся в ближайшие 45 дней, сколько событий у нас уже есть."""
+    ev = json.loads((ROOT / "src/data/events.json").read_text(encoding="utf-8"))
+    now = dt.datetime.now(TZ).date(); soon = now + dt.timedelta(days=45)
+    for s in json.loads((HERE / "seasons.json").read_text(encoding="utf-8")):
+        on = now.month in s["months"]
+        if not (on or soon.month in s["months"]): continue
+        n = sum(e["type"] in s["types"] and (e.get("end_date") or e["date"]) >= now.isoformat() for e in ev)
+        yield f"- {'СЕЙЧАС' if on else 'СКОРО'}: {s['sport']} — событий в афише {n}, страница: {s['page'] or 'НЕТ'}; проверить: {s['check']}"
+
 def title(url):
     try:
         t = get(url)
@@ -94,6 +104,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     lines = [f"# Новые события для афиши — {today}", "", f"Найдено новых ссылок: {len(found)}. Каждое проверить по странице (дата, время, место, цена) и только потом добавить в src/data/events.json.", ""]
     lines += [f"- [{f['source']}] {f['title']} — {f['url']}" for f in found] or ["- новых нет"]
+    lines += ["", "## Сезон: что поднять на главную", ""] + list(seasons())
     if errors:
         lines += ["", "## Не загрузились", ""] + [f"- {e}" for e in errors]
     (OUT / f"{today} новые события.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

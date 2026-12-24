@@ -1,6 +1,6 @@
 ---
 // Карточка события с фото: афиша («Не пропустите») и главная.
-import { TYPES, TYPES_UZ, price, priceUz, todayTash, type SportEvent } from '../data/events';
+import { TYPES, TYPES_UZ, price, priceUz, todayTash, CITY, cityOf, type SportEvent } from '../data/events';
 import { coverFor } from '../data/covers';
 import type { Lang } from '../i18n';
 interface Props { e: SportEvent; lang: Lang }
@@ -15,7 +15,7 @@ const when = e.end_date && e.date <= todayTash() ? (lang === 'ru' ? `до ${day(
   <span class="wk-body">
     <span class="wk-tags"><span class="wk-when">{when}</span><span class="ev-type">{lang === 'ru' ? TYPES[e.type]?.ru ?? e.type : TYPES_UZ[e.type] ?? e.type}</span></span>
     <strong>{e.title}</strong>
-    <span class="wk-meta">{e.time && `${e.time} · `}{e.place}</span>
+    <span class="wk-meta">{cityOf(e) !== 'tashkent' && `${CITY[cityOf(e)][lang]} · `}{e.time && `${e.time} · `}{e.place}</span>
     <span class:list={['wk-price', { free: e.price_uzs === 0, muted: e.price_uzs === null }]}>{lang === 'ru' ? price(e) : priceUz(e)}</span>
   </span>
 </a>

@@ -6,6 +6,7 @@ import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
 import { upcoming, TYPES, LEVEL, price, type SportEvent, isOn, mixed, repeatDays, CITY, cityOf } from '../../../data/events';
 import SportPlaces from '../../../components/SportPlaces.astro';
+import Season from '../../../components/Season.astro';
 import EventTile from '../../../components/EventTile.astro';
 import { coverFor } from '../../../data/covers';
 import { articles } from '../../../articles';
@@ -30,7 +31,8 @@ const fmtDay = (iso: string) => {
 };
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Афиша' }];
 // 24.12: наверху витрина — события с фото и известной ценой, разовые вперёд, фото не повторяются
-const top = mixed([...list].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e)), 4, (e) => coverFor(e)!.src);
+const near = new Date(Date.now() + 26 * 864e5).toISOString().slice(0, 10); // витрина — ближайшие недели
+const top = mixed([...list].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e) && e.date <= near), 4, (e) => coverFor(e)!.src);
 // Полоска дней: сегодня и 6 дней вперёд, сколько событий в каждый день
 const week = Array.from({ length: 7 }, (_, i) => {
   const iso = new Date(Date.parse(today + 'T00:00:00Z') + i * 864e5).toISOString().slice(0, 10);
@@ -56,7 +58,7 @@ const faq = [
   { q: 'Как добавить своё событие в афишу?', a: 'Пришлите анонс через кнопку внизу страницы. Добавляем бесплатно, если есть дата, место и ссылка организатора.' },
 ];
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-const descTxt = (thisWeek.length ? `На этой неделе ${thisWeek.length} ${plural(thisWeek.length)} в Ташкенте: ` : 'Спорт в Ташкенте: ') + 'забеги с регистрацией (Begaem.uz и организаторы), турниры, открытые тренировки. Даты и цены.';
+const descTxt = (thisWeek.length ? `На этой неделе ${thisWeek.length} ${plural(thisWeek.length)} в Ташкенте и областях: ` : 'Спорт в Узбекистане: ') + 'забеги с регистрацией (Begaem.uz и организаторы), турниры, открытые тренировки. Даты и цены.';
 const ld = list.map((e) => ({
   '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
   startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
@@ -69,13 +71,15 @@ const ld = list.map((e) => ({
 <Base lang="ru" title="Спортивная афиша на неделю: забеги и турниры в Ташкенте" description={descTxt} route="afisha" alts={['ru', 'uz']} noindex={list.length === 0} jsonld={[...ld, faqLd]}>
   <section class="page-head">
     <Crumbs items={items} />
-    <h1>Спортивная афиша Ташкента</h1>
+    <h1>Спортивная афиша Узбекистана</h1>
     <p class="lead">Забеги, турниры, открытые тренировки и выезды в горы. Только события, которые мы нашли у организаторов, — с датой, ценой и ссылкой на регистрацию.</p>
     <p class="lead"><b>{weekLine}</b></p>
     <span class="hand">обновляем каждый день</span>
   </section>
 
   <AdSlot slot="afisha" />
+
+  <Season lang="ru" />
 
   {top.length >= 2 && (
     <section class="af-top">

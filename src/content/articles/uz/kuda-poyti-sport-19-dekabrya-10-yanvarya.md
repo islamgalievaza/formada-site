@@ -44,7 +44,7 @@ RTShOR'da (Yalangach massivi) tennis: 17:00 da havaskor erkaklar yakkalik turnir
 
 23-dekabr, chorshanba kuni 20:00 dan 23:00 gacha «Meridian»da kechki mini-turnir oʻtadi. PlayOn maʼlumotiga koʻra, 18-dekabr holatiga oltita oʻrinning hammasi band.
 
-27-dekabr, yakshanba kuni RTShOR'da soat 12:00 da yillik yakuniy juftlik turniri: har oʻyinchidan 375 000 soʻm ([batafsil](/uz/afisha/tennis-final-doubles-rtshor-27dec/)). Shu kuni 16:00 da «Meridian»da «Masters 4.5+» — yilning oxirgi yakkalik turniri, kuchli havaskorlar uchun, badal 400 000 soʻm ([batafsil](/uz/afisha/tennis-masters-singles-meridian-27dec/)).
+27-dekabr, yakshanba kuni RTShOR'da soat 12:00 da yillik yakuniy juftlik turniri: har oʻyinchidan 375 000 soʻm ([batafsil](/uz/afisha/tennis-final-doubles-rtshor-27dec/)). Shu kuni 16:00 da «Meridian»da «Masters 4.5+» yakkalik turniri rejalashtirilgan edi, tashkilotchi uni bekor qildi ([batafsil](/uz/afisha/tennis-masters-singles-meridian-27dec/)).
 
 ## Yangi yilni yugurib kutib olish
 

@@ -1,0 +1,144 @@
+[
+ {
+  "sport": "Лыжи, сноуборд, тюбинг",
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "page": "gory",
+  "types": [
+   "ski"
+  ],
+  "check": "amirsoy.com (цены, прокат, подъёмники), t.me/amirsoy_resort, Чимган, Бельдерсай"
+ },
+ {
+  "sport": "Катки",
+  "months": [
+   12,
+   1,
+   2
+  ],
+  "page": "sport (плитка «Катки»)",
+  "types": [
+   "skating"
+  ],
+  "check": "Tashkent City Mall, катки в парках, Afisha.uz"
+ },
+ {
+  "sport": "Зимние залы: футзал, волейбол, шахматы",
+  "months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "page": "",
+  "types": [
+   "football",
+   "chess"
+  ],
+  "check": "cosportsuz, afl_uz, chess-results"
+ },
+ {
+  "sport": "Весенние забеги",
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "page": "",
+  "types": [
+   "run"
+  ],
+  "check": "samarkandmarathon.uz, prorun.uz, begaem.uz"
+ },
+ {
+  "sport": "Походы: Чимган, Заамин, весеннее цветение",
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "page": "",
+  "types": [
+   "hike"
+  ],
+  "check": "peakuz, турклубы, маршруты выходного дня"
+ },
+ {
+  "sport": "Велосипед: заезды, прокат, веломарафоны",
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "page": "",
+  "types": [
+   "cycling"
+  ],
+  "check": "audax.uz, cyclecomuz, велогонки UCI"
+ },
+ {
+  "sport": "Открытые бассейны, Чарвак, сапы",
+  "months": [
+   6,
+   7,
+   8
+  ],
+  "page": "",
+  "types": [
+   "other"
+  ],
+  "check": "аквапарки, бассейны с ценами на сезон, Чарвак"
+ },
+ {
+  "sport": "Теннис и падел на открытых кортах",
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "page": "sport (плитка «Теннис и падел»)",
+  "types": [
+   "tennis"
+  ],
+  "check": "playon.uz, utfuz, padeluzb"
+ },
+ {
+  "sport": "Детские спортивные лагеря и секции",
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "page": "",
+  "types": [
+   "kids"
+  ],
+  "check": "лагеря с датами и ценами, набор в секции к 1 сентября"
+ },
+ {
+  "sport": "Большие осенние старты",
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "page": "",
+  "types": [
+   "run"
+  ],
+  "check": "Samarkand Marathon, Aral Ultra, триатлоны"
+ }
+]

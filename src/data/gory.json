@@ -1,0 +1,181 @@
+{
+ "checked": "2026-12-24",
+ "source": "https://amirsoy.com/ru/skipass",
+ "phone": "+998 71 200-22-90",
+ "telegram": "https://t.me/amirsoy_resort",
+ "buy": "https://amirsoy.com/ru/skipass",
+ "lessons_url": "https://amirsoy.com/ru/ski-academy",
+ "rent_url": "https://amirsoy.com/ru/rentals",
+ "cams": "https://amirsoy.com/ru/webcams",
+ "months": [
+  12,
+  1,
+  2,
+  3
+ ],
+ "skipass": [
+  {
+   "ru": "День, все трассы, 9:00–16:00",
+   "uz": "Kun boʻyi, barcha trassalar, 9:00–16:00",
+   "adult": [
+    380000,
+    430000
+   ],
+   "child": [
+    190000,
+    215000
+   ]
+  },
+  {
+   "ru": "Полдня, все трассы, 12:00–16:00",
+   "uz": "Yarim kun, barcha trassalar, 12:00–16:00",
+   "adult": [
+    270000,
+    330000
+   ],
+   "child": [
+    140000,
+    165000
+   ]
+  },
+  {
+   "ru": "День для начинающих, 9:00–16:00",
+   "uz": "Yangi boshlovchilar uchun kun, 9:00–16:00",
+   "adult": [
+    230000,
+    290000
+   ],
+   "child": [
+    130000,
+    160000
+   ]
+  },
+  {
+   "ru": "Полдня для начинающих, 12:00–16:00",
+   "uz": "Yangi boshlovchilar uchun yarim kun, 12:00–16:00",
+   "adult": [
+    180000,
+    220000
+   ],
+   "child": [
+    110000,
+    125000
+   ]
+  },
+  {
+   "ru": "Вечер, трасса Oscar, 18:00–22:00",
+   "uz": "Kechqurun, Oscar trassasi, 18:00–22:00",
+   "adult": [
+    250000,
+    290000
+   ],
+   "child": null
+  }
+ ],
+ "card": 75000,
+ "rent": [
+  {
+   "ru": "Лыжи или сноуборд",
+   "uz": "Changʻi yoki snoubord",
+   "from": 160000
+  },
+  {
+   "ru": "Ботинки",
+   "uz": "Botinka",
+   "from": 85000
+  },
+  {
+   "ru": "Шлем",
+   "uz": "Shlem",
+   "from": 65000
+  },
+  {
+   "ru": "Куртка",
+   "uz": "Kurtka",
+   "from": 85000
+  },
+  {
+   "ru": "Штаны",
+   "uz": "Shim",
+   "from": 85000
+  }
+ ],
+ "lessons": [
+  {
+   "ru": "Взрослый, 1 час один на один",
+   "uz": "Kattalar, 1 soat, yakka",
+   "p": [
+    800000,
+    990000
+   ]
+  },
+  {
+   "ru": "Взрослый, 2 часа один на один",
+   "uz": "Kattalar, 2 soat, yakka",
+   "p": [
+    1100000,
+    1300000
+   ]
+  },
+  {
+   "ru": "Взрослые втроём, 2 часа, с человека",
+   "uz": "Uch kishi, 2 soat, bir kishidan",
+   "p": [
+    750000,
+    850000
+   ]
+  },
+  {
+   "ru": "Дети 6–11 лет, мини-группа, 1 час",
+   "uz": "6–11 yoshli bolalar, mini-guruh, 1 soat",
+   "p": [
+    500000,
+    650000
+   ]
+  },
+  {
+   "ru": "Малыши 3–5 лет, 1 час",
+   "uz": "3–5 yoshli bolalar, 1 soat",
+   "p": [
+    450000,
+    550000
+   ]
+  }
+ ],
+ "tubing": {
+  "adult": [
+   150000,
+   170000
+  ],
+  "child": [
+   110000,
+   140000
+  ]
+ },
+ "photos": {
+  "trassa": {
+   "src": "/images/zhurnal/gory-amirsoy-trassa",
+   "author": "Iplossusvulpes19",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Вид_с_горнолыжного_комплекса_\"Амирсой\"_27.jpg"
+  },
+  "vecher": {
+   "src": "/images/zhurnal/gory-amirsoy-vecher",
+   "author": "Iplossusvulpes19",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Вид_с_горнолыжного_комплекса_\"Амирсой\"_34.jpg"
+  },
+  "charlie": {
+   "src": "/images/zhurnal/gory-amirsoy-charlie",
+   "author": "Stephanieadams99",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Amirsoy_Mountains.jpg"
+  },
+  "chimgan": {
+   "src": "/images/zhurnal/gory-chimgan",
+   "author": "TwoWings",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Chimgan_ski.JPG"
+  }
+ }
+}

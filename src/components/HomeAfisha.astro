@@ -3,6 +3,7 @@
 import { upcoming, isOn, mixed, todayTash, uzOf, type SportEvent } from '../data/events';
 import { coverFor } from '../data/covers';
 import EventTile from './EventTile.astro';
+import Season from './Season.astro';
 import SportPlaces from './SportPlaces.astro';
 import type { Lang } from '../i18n';
 interface Props { lang: Lang }
@@ -19,7 +20,8 @@ const days = Array.from({ length: 7 }, (_, i) => {
   return { iso, num: d.getUTCDate(), wd, n: n ? (ru ? `${n} соб.` : `${n} ta`) : ru ? 'нет' : 'yoʻq' };
 });
 // разовые вперёд, фото не повторяются
-const go = mixed([...all].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e)), 4, (e) => coverFor(e)!.src);
+const near = new Date(Date.now() + 26 * 864e5).toISOString().slice(0, 10); // витрина — ближайшие недели
+const go = mixed([...all].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e) && e.date <= near), 4, (e) => coverFor(e)!.src);
 const c = ru
   ? { h: 'Спортивная афиша Узбекистана', all: 'Вся афиша', days: 'Афиша по дням', org: 'Проводите турнир или забег? Добавьте бесплатно' }
   : { h: 'Oʻzbekiston sport afishasi', all: 'Barcha tadbirlar', days: 'Kunlar boʻyicha afisha', org: 'Turnir yoki yugurish oʻtkazyapsizmi? Bepul qoʻshing' };
@@ -32,4 +34,5 @@ const c = ru
   <div class="wk-grid">{go.map((e) => <EventTile e={e} lang={lang} />)}</div>
   <p class="go-org"><a href={`/${lang}/afisha/dobavit/`}>{c.org}</a></p>
 </section>
+<Season lang={lang} />
 <SportPlaces lang={lang} />

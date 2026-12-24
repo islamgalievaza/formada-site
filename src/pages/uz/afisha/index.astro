@@ -5,6 +5,7 @@ import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
 import { upcoming, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, type SportEvent, isOn, mixed, repeatDays, CITY, cityOf } from '../../../data/events';
 import SportPlaces from '../../../components/SportPlaces.astro';
+import Season from '../../../components/Season.astro';
 import EventTile from '../../../components/EventTile.astro';
 import { coverFor } from '../../../data/covers';
 import { articles } from '../../../articles';
@@ -32,7 +33,8 @@ const fmtDay = (iso: string) => {
 };
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Afisha' }];
 // 24.12: наверху витрина — события с фото и известной ценой, разовые вперёд, фото не повторяются
-const top = mixed([...list].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e)), 4, (e) => coverFor(e)!.src);
+const near = new Date(Date.now() + 26 * 864e5).toISOString().slice(0, 10); // витрина — ближайшие недели
+const top = mixed([...list].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e) && e.date <= near), 4, (e) => coverFor(e)!.src);
 // Полоска дней: сегодня и 6 дней вперёд, сколько событий в каждый день
 const week = Array.from({ length: 7 }, (_, i) => {
   const iso = new Date(Date.parse(today + 'T00:00:00Z') + i * 864e5).toISOString().slice(0, 10);
@@ -51,12 +53,14 @@ const ld = list.map((e) => ({
 <Base lang="uz" title="Toshkent sport afishasi: yugurishlar, turnirlar, mashgʻulotlar — Formada" description="Toshkentda qayerda sport bilan shugʻullanish mumkin: yugurishlar, shaxmat turnirlari, ochiq mashgʻulotlar. Sanalar, narxlar, roʻyxatdan oʻtish." route="afisha" alts={['ru', 'uz']} noindex={list.length === 0} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items} />
-    <h1>Toshkent sport afishasi</h1>
+    <h1>Oʻzbekiston sport afishasi</h1>
     <p class="lead">Yugurishlar, turnirlar, ochiq mashgʻulotlar. Faqat tashkilotchilardan topgan tadbirlarimiz — sana, narx va roʻyxat havolasi bilan.</p>
     <span class="hand">har kuni yangilaymiz</span>
   </section>
 
   
+  <Season lang="uz" />
+
   {top.length >= 2 && (
     <section class="af-top">
       <div class="sp-head"><h2>Oʻtkazib yubormang</h2><a class="more" href="#mesta">Istalgan kuni borish mumkin</a></div>

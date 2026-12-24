@@ -1,0 +1,283 @@
+[
+ {
+  "name": "Begaem.uz",
+  "kind": "tg",
+  "url": "https://t.me/begaem_uz",
+  "sport": "бег",
+  "city": "вся страна"
+ },
+ {
+  "name": "Samarkand Marathon Series",
+  "kind": "tg",
+  "url": "https://t.me/samarkandmarathon",
+  "sport": "бег, трейл, ультра",
+  "city": "Самарканд, Бухара, Заамин, Нукус"
+ },
+ {
+  "name": "ProRun",
+  "kind": "tg",
+  "url": "https://t.me/prorunuz",
+  "sport": "бег",
+  "city": "Ташкент"
+ },
+ {
+  "name": "Tashkent Runners",
+  "kind": "tg",
+  "url": "https://t.me/tashkentrunners",
+  "sport": "бег, трейл",
+  "city": "Ташкент"
+ },
+ {
+  "name": "CoSports / Корпоративная лига чемпионов",
+  "kind": "tg",
+  "url": "https://t.me/cosportsuz",
+  "sport": "футбол, футзал, волейбол, боулинг, настольный теннис, падел и другие",
+  "city": "Ташкент"
+ },
+ {
+  "name": "AFL — Любительская футбольная лига",
+  "kind": "tg",
+  "url": "https://t.me/afl_uz",
+  "sport": "футбол, футзал",
+  "city": "Ташкент"
+ },
+ {
+  "name": "Федерация функционального многоборья",
+  "kind": "tg",
+  "url": "https://t.me/fkkfuz",
+  "sport": "кроссфит, функциональный фитнес",
+  "city": "Ташкент"
+ },
+ {
+  "name": "Федерация триатлона Узбекистана",
+  "kind": "tg",
+  "url": "https://t.me/triathlonuz",
+  "sport": "триатлон, бег, плавание",
+  "city": "Ташкент, Самарканд"
+ },
+ {
+  "name": "SUPERSPORT",
+  "kind": "tg",
+  "url": "https://t.me/ilovesupersportuz",
+  "sport": "триатлон, бег, плавание",
+  "city": "Ташкент"
+ },
+ {
+  "name": "Phoenix Pack / Die Hard Tashkent",
+  "kind": "tg",
+  "url": "https://t.me/phoenix_pack",
+  "sport": "бег",
+  "city": "Ташкент"
+ },
+ {
+  "name": "RUNshanba",
+  "kind": "tg",
+  "url": "https://t.me/runshanba",
+  "sport": "бег",
+  "city": "Ташкент, Самарканд"
+ },
+ {
+  "name": "Tashkent Ploggers",
+  "kind": "tg",
+  "url": "https://t.me/tashkentploggers",
+  "sport": "бег, плоггинг",
+  "city": "Ташкент"
+ },
+ {
+  "name": "Night Run Club",
+  "kind": "tg",
+  "url": "https://t.me/marathon_challenge_runclub",
+  "sport": "бег",
+  "city": "Ташкент"
+ },
+ {
+  "name": "Jizzakh Runners",
+  "kind": "tg",
+  "url": "https://t.me/jizzakh_runners",
+  "sport": "бег",
+  "city": "Джизак"
+ },
+ {
+  "name": "Спортивное ориентирование Узбекистана",
+  "kind": "tg",
+  "url": "https://t.me/souzbekistan",
+  "sport": "ориентирование, рогейн",
+  "city": "Ташкентская область"
+ },
+ {
+  "name": "Федерация шахмат Узбекистана",
+  "kind": "tg",
+  "url": "https://t.me/Uzbchessfederation",
+  "sport": "шахматы",
+  "city": "вся страна"
+ },
+ {
+  "name": "Министерство спорта",
+  "kind": "tg",
+  "url": "https://t.me/Minsportuz",
+  "sport": "все виды",
+  "city": "вся страна"
+ },
+ {
+  "name": "Федерация дзюдо (Judo Uz)",
+  "kind": "tg",
+  "url": "https://t.me/judouz",
+  "sport": "дзюдо",
+  "city": "вся страна"
+ },
+ {
+  "name": "Спорт Самаркандской области",
+  "kind": "tg",
+  "url": "https://t.me/samarqandsport",
+  "sport": "все виды",
+  "city": "Самарканд"
+ },
+ {
+  "name": "Управление спорта Бухарской области",
+  "kind": "tg",
+  "url": "https://t.me/buxorosport",
+  "sport": "все виды",
+  "city": "Бухара"
+ },
+ {
+  "name": "Спорт Кашкадарьи",
+  "kind": "tg",
+  "url": "https://t.me/qashqadaryosport",
+  "sport": "все виды",
+  "city": "Карши"
+ },
+ {
+  "name": "Спорт Сырдарьи",
+  "kind": "tg",
+  "url": "https://t.me/sirdaryosport",
+  "sport": "все виды",
+  "city": "Гулистан"
+ },
+ {
+  "name": "Управление спорта Навоийской области",
+  "kind": "tg",
+  "url": "https://t.me/navoisport",
+  "sport": "все виды",
+  "city": "Навои"
+ },
+ {
+  "name": "Amirsoy Resort",
+  "kind": "tg",
+  "url": "https://t.me/amirsoy_resort",
+  "sport": "горные лыжи, сноуборд",
+  "city": "Бостанлыкский район"
+ },
+ {
+  "name": "iTicket.uz",
+  "kind": "tg",
+  "url": "https://t.me/iticket_tg",
+  "sport": "билеты",
+  "city": "вся страна"
+ },
+ {
+  "name": "Национальный олимпийский комитет",
+  "kind": "tg",
+  "url": "https://t.me/OlympicUz",
+  "sport": "все виды",
+  "city": "вся страна"
+ },
+ {
+  "name": "Федерация тенниса Узбекистана",
+  "kind": "tg",
+  "url": "https://t.me/utfuz",
+  "sport": "теннис",
+  "city": "вся страна"
+ },
+ {
+  "name": "Профессиональная футбольная лига",
+  "kind": "tg",
+  "url": "https://t.me/uzpfl",
+  "sport": "футбол",
+  "city": "вся страна"
+ },
+ {
+  "name": "Ассоциация футбола Узбекистана",
+  "kind": "tg",
+  "url": "https://t.me/FAUzbekistan",
+  "sport": "футбол",
+  "city": "вся страна"
+ },
+ {
+  "name": "Национальный паралимпийский комитет",
+  "kind": "tg",
+  "url": "https://t.me/ParalympicUz",
+  "sport": "параспорт",
+  "city": "вся страна"
+ },
+ {
+  "name": "Uzbekistan Aquatics",
+  "kind": "tg",
+  "url": "https://t.me/aquatics_uz",
+  "sport": "водные виды",
+  "city": "вся страна"
+ },
+ {
+  "name": "Samarkand Marathon Series",
+  "kind": "page",
+  "url": "https://samarkandmarathon.uz/events",
+  "links": "/events/[a-z0-9-]+",
+  "sport": "бег",
+  "city": "Самарканд, Бухара, Заамин, Нукус"
+ },
+ {
+  "name": "Begaem.uz",
+  "kind": "page",
+  "url": "https://begaem.uz",
+  "links": "/events/[a-z0-9-]+",
+  "sport": "бег",
+  "city": "вся страна"
+ },
+ {
+  "name": "Taekwondo.uz",
+  "kind": "page",
+  "url": "https://taekwondo.uz/ru/calendar",
+  "links": "/ru/events/[a-z0-9-]+",
+  "sport": "тхэквондо",
+  "city": "вся страна"
+ },
+ {
+  "name": "Chess-Results UZB",
+  "kind": "page",
+  "url": "https://chess-results.com/fed.aspx?lan=1&fed=UZB",
+  "links": "tnr\\d+",
+  "sport": "шахматы",
+  "city": "вся страна"
+ },
+ {
+  "name": "UZTIMING",
+  "kind": "page",
+  "url": "https://uztiming.uz/allevents/",
+  "links": "event",
+  "sport": "бег, триатлон",
+  "city": "вся страна"
+ },
+ {
+  "name": "Федерация триатлона",
+  "kind": "page",
+  "url": "https://triathlon.uz/ru/competitions",
+  "links": "/competitions?/[^/]+",
+  "sport": "триатлон",
+  "city": "Самарканд, Ташкент"
+ },
+ {
+  "name": "iTicket — спорт",
+  "kind": "page",
+  "url": "https://iticket.uz/en/events/sport",
+  "links": "/events/sport/[a-z0-9-]+",
+  "sport": "все виды",
+  "city": "вся страна"
+ },
+ {
+  "name": "Ассоциация кураша",
+  "kind": "page",
+  "url": "https://kurash-ika.org/home/competitions/calendar/",
+  "links": "competition",
+  "sport": "кураш",
+  "city": "вся страна"
+ }
+]

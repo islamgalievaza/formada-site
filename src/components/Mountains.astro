@@ -1,0 +1,105 @@
+---
+// 24.12.2026: страница «Горы» — Амирсой, Чимган, Бельдерсай: цены, прокат, уроки, дорога. Цифры — src/data/gory.json, сверять раз в неделю с amirsoy.com.
+import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
+import g from '../data/gory.json';
+import { som, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const s = (n: number) => som(lang, n);
+const need = g.skipass[0].adult[0] + g.rent[0].from + g.rent[1].from + g.rent[2].from + g.card;
+const needWe = need - g.skipass[0].adult[0] + g.skipass[0].adult[1];
+const d = new Date(g.checked + 'T00:00:00Z');
+const MON = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+const upd = ru ? d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/\s*г\.$/, '').replace(/ /g, '\u00a0') : `${d.getUTCFullYear()}-yil ${d.getUTCDate()}-${MON[d.getUTCMonth()]}`;
+const L = ru ? {
+  cr: 'Горы', title: 'Амирсой 2026/27: цены на ски-пасс, прокат, уроки, как доехать', desc: `Ски-пасс в Амирсое — от ${s(g.skipass[0].adult[0])} в будни, лыжи или сноуборд напрокат — от ${s(g.rent[0].from)}. Вечернее катание, уроки, тюбинг, дорога из Ташкента, Чимган и Бельдерсай.`,
+  h1: 'Горы под Ташкентом: лыжи и сноуборд', lead: `Амирсой работает: день на всех трассах — ${s(g.skipass[0].adult[0])} в будни и ${s(g.skipass[0].adult[1])} в выходные. Если своего снаряжения нет, закладывайте от ${s(need)} на взрослого.`,
+  upd: `цены проверены ${upd}`, buy: 'Купить ски-пасс', cams: 'Веб-камеры', cap: 'Склон Амирсоя, март 2026',
+  sum: 'Сколько стоит день без своего снаряжения', sumT: `Ски-пасс, лыжи или сноуборд, ботинки, шлем и магнитная карта: от ${s(need)} в будни и от ${s(needWe)} в выходные. Куртка и штаны напрокат — ещё от ${s(g.rent[3].from + g.rent[4].from)}. Дорога и еда отдельно.`,
+  pass: 'Ски-пасс Амирсоя', tar: 'Тариф', ad: 'Взрослые 14+', ch: 'Дети 7–14', days: 'будни / выходные', passN: `Детям до 7 лет бесплатно. Магнитная карта — ${s(g.card)}, оплачивается отдельно. Для пенсионеров своя цена, на кассе.`,
+  ev: 'Вечернее катание', evT: 'С 18:00 до 22:00 на трассе Oscar, при хорошей погоде. Билет продают до 21:00. Открыта ли трасса сегодня, курорт пишет в своём Telegram-канале.', tg: 'Канал курорта',
+  rent: 'Прокат', rentN: 'Цена за день, самая низкая в каталоге курорта. Для проката возьмите документ.', les: 'Уроки', lesN: 'Прокат и ски-пасс — отдельно. Одному взрослому часовой урок дают с 16:00 до 17:00.', lesB: 'Выбрать время урока',
+  tub: 'Без лыж: тюбинг', tubT: `Горка с 9:00 до 16:00. Взрослые — ${s(g.tubing.adult[0])} в будни и ${s(g.tubing.adult[1])} в выходные, дети от 4 лет — ${s(g.tubing.child[0])} и ${s(g.tubing.child[1])}, младше — бесплатно.`,
+  road: 'Как доехать', roadL: ['Около полутора часов на машине от Ташкента, Бостанлыкский район.', 'Бесплатная парковка — внизу, у гондолы Amirsoy Express. Верхняя: 150 000 сум в будни, 200 000 в выходные.', 'Подъёмники работают до 16:00, кассы закрываются за полчаса до последнего подъёма.', `Телефон курорта: ${g.phone}. Лыжный патруль: +998 95 003-22-44.`],
+  chim: 'Чимган и Бельдерсай', chimT: 'Оба места в 80–85 км от Ташкента. Чимган чаще выбирают для первых спусков, санок и прогулок, Бельдерсай — для длинных спусков с опытом. Официальных цен на этот сезон мы не нашли, поэтому не публикуем чужие прошлогодние цифры. Перед поездкой позвоните туда и спросите, какой подъёмник работает сегодня.', chCap: 'Трасса в Чимгане, архивное фото',
+  org: 'Проводите соревнования, лагерь или выезд в горы? Бесплатно добавим в афишу.', orgB: 'Добавить событие', back: 'Вся афиша', src: 'Источник', ph: 'Фото',
+} : {
+  cr: 'Togʻlar', title: 'Amirsoy 2026/27: ski-pass narxi, ijara, darslar va yoʻl', desc: `Amirsoyda ski-pass ish kunlari ${s(g.skipass[0].adult[0])}dan, changʻi yoki snoubord ijarasi ${s(g.rent[0].from)}dan. Kechki uchish, darslar, tyubing, Toshkentdan yoʻl, Chimyon va Beldersoy.`,
+  h1: 'Toshkent yaqinidagi togʻlar: changʻi va snoubord', lead: `Amirsoy ishlayapti: barcha trassalarda bir kun — ish kunlari ${s(g.skipass[0].adult[0])}, dam olish kunlari ${s(g.skipass[0].adult[1])}. Oʻz anjomingiz boʻlmasa, bir kattaga ${s(need)}dan hisoblang.`,
+  upd: `narxlar ${upd} kuni tekshirildi`, buy: 'Ski-pass olish', cams: 'Veb-kameralar', cap: 'Amirsoy yonbagʻri, 2026-yil mart',
+  sum: 'Anjomsiz bir kun qancha turadi', sumT: `Ski-pass, changʻi yoki snoubord, botinka, shlem va magnit karta: ish kunlari ${s(need)}dan, dam olish kunlari ${s(needWe)}dan. Kurtka va shim ijarasi — yana ${s(g.rent[3].from + g.rent[4].from)}dan. Yoʻl va ovqat alohida.`,
+  pass: 'Amirsoy ski-passi', tar: 'Tarif', ad: 'Kattalar 14+', ch: 'Bolalar 7–14', days: 'ish / dam olish kunlari', passN: `7 yoshgacha bolalarga bepul. Magnit karta — ${s(g.card)}, alohida toʻlanadi. Nafaqaxoʻrlar uchun narx kassada boshqacha.`,
+  ev: 'Kechki uchish', evT: 'Ob-havo yaxshi boʻlsa, Oscar trassasida 18:00 dan 22:00 gacha. Chipta 21:00 gacha sotiladi. Trassa bugun ochiqmi — kurort Telegram kanalida yozadi.', tg: 'Kurort kanali',
+  rent: 'Ijara', rentN: 'Bir kunlik narx, kurort katalogidagi eng pasti. Ijara uchun hujjat oling.', les: 'Darslar', lesN: 'Ijara va ski-pass alohida. Bir kattaga bir soatlik dars 16:00–17:00 da boʻladi.', lesB: 'Dars vaqtini tanlash',
+  tub: 'Changʻisiz: tyubing', tubT: `Tepalik 9:00 dan 16:00 gacha. Kattalar — ish kunlari ${s(g.tubing.adult[0])}, dam olish kunlari ${s(g.tubing.adult[1])}; 4 yoshdan bolalar — ${s(g.tubing.child[0])} va ${s(g.tubing.child[1])}, kichiklarga bepul.`,
+  road: 'Qanday borish mumkin', roadL: ['Toshkentdan mashinada bir yarim soatcha, Boʻstonliq tumani.', 'Bepul avtoturargoh — pastda, Amirsoy Express gondolasi yonida. Yuqoridagisi: ish kunlari 150 000 soʻm, dam olish kunlari 200 000 soʻm.', 'Koʻtargichlar 16:00 gacha ishlaydi, kassalar oxirgi koʻtarilishdan yarim soat oldin yopiladi.', `Kurort telefoni: ${g.phone}. Changʻi patruli: +998 95 003-22-44.`],
+  chim: 'Chimyon va Beldersoy', chimT: 'Ikkalasi ham Toshkentdan 80–85 km. Chimyonni koʻproq birinchi tushishlar, chana va sayr uchun, Beldersoyni tajribalilar uzun tushishlar uchun tanlaydi. Bu mavsum uchun rasmiy narxlarni topmadik, shuning uchun oʻtgan yilgi raqamlarni yozmaymiz. Borishdan oldin qoʻngʻiroq qilib, bugun qaysi koʻtargich ishlayotganini soʻrang.', chCap: 'Chimyondagi trassa, arxiv surati',
+  org: 'Togʻda musobaqa, lager yoki sayohat oʻtkazasizmi? Afishaga bepul qoʻshamiz.', orgB: 'Tadbir qoʻshish', back: 'Barcha tadbirlar', src: 'Manba', ph: 'Surat',
+};
+const items = [{ name: 'Formada', url: `/${lang}/` }, { name: ru ? 'Афиша' : 'Afisha', url: `/${lang}/afisha/` }, { name: L.cr }];
+const T = g.photos.trassa, C = g.photos.chimgan;
+const ld = { '@context': 'https://schema.org', '@type': 'SkiResort', name: 'Amirsoy Resort', url: 'https://amirsoy.com/', telephone: g.phone, image: `https://formada.uz${T.src}.jpg`, address: { '@type': 'PostalAddress', addressRegion: ru ? 'Ташкентская область' : 'Toshkent viloyati', addressLocality: ru ? 'Бостанлыкский район' : 'Boʻstonliq tumani', addressCountry: 'UZ' } };
+---
+<Base lang={lang} title={L.title} description={L.desc} route="gory" alts={['ru', 'uz']} jsonld={[ld]} image={`${T.src}.jpg`}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>{L.h1}</h1>
+    <p class="lead">{L.lead}</p>
+    <span class="hand">{L.upd}</span>
+  </section>
+  <figure class="evp-cover"><img src={`${T.src}.jpg`} srcset={`${T.src}-800.jpg 800w, ${T.src}.jpg 1600w`} sizes="(max-width: 860px) 100vw, 1200px" alt={L.cap} width="1600" height="900" fetchpriority="high" /><figcaption>{L.cap} · {L.ph}: <a href={T.url} rel="nofollow noopener">{T.author}</a>, {T.license}</figcaption></figure>
+  <p class="gr-act"><a class="btn" href={g.buy} rel="nofollow noopener">{L.buy}</a> <a class="chip" href={g.cams} rel="nofollow noopener">{L.cams}</a> <a class="chip" href={g.telegram} rel="nofollow noopener">{L.tg}</a></p>
+
+  <section><h2>{L.sum}</h2><p>{L.sumT}</p></section>
+
+  <section id="ski-pass">
+    <h2>{L.pass}</h2>
+    <div class="gr-t"><table>
+      <thead><tr><th>{L.tar}</th><th>{L.ad}<small>{L.days}</small></th><th>{L.ch}<small>{L.days}</small></th></tr></thead>
+      <tbody>{g.skipass.map((x) => <tr><td>{x[lang]}</td><td>{s(x.adult[0])}<br />{s(x.adult[1])}</td><td>{x.child ? <>{s(x.child[0])}<br />{s(x.child[1])}</> : '—'}</td></tr>)}</tbody>
+    </table></div>
+    <p class="note">{L.passN}</p>
+  </section>
+
+  <section id="vecher"><h2>{L.ev}</h2><p>{L.evT}</p></section>
+
+  <section id="prokat">
+    <h2>{L.rent}</h2>
+    <div class="gr-t"><table><tbody>{g.rent.map((x) => <tr><td>{x[lang]}</td><td>{ru ? `от ${s(x.from)}` : `${s(x.from)}dan`}</td></tr>)}</tbody></table></div>
+    <p class="note">{L.rentN}</p>
+  </section>
+
+  <section id="uroki">
+    <h2>{L.les}</h2>
+    <div class="gr-t"><table>
+      <thead><tr><th></th><th><small>{L.days}</small></th></tr></thead>
+      <tbody>{g.lessons.map((x) => <tr><td>{x[lang]}</td><td>{s(x.p[0])}<br />{s(x.p[1])}</td></tr>)}</tbody>
+    </table></div>
+    <p class="note">{L.lesN}</p>
+    <a class="chip" href={g.lessons_url} rel="nofollow noopener">{L.lesB}</a>
+  </section>
+
+  <section><h2>{L.tub}</h2><p>{L.tubT}</p></section>
+  <section id="doroga"><h2>{L.road}</h2><ul class="kit-rules">{L.roadL.map((x) => <li>{x}</li>)}</ul></section>
+
+  <section id="chimgan">
+    <h2>{L.chim}</h2>
+    <p>{L.chimT}</p>
+    <figure class="evp-cover"><img src={`${C.src}.jpg`} srcset={`${C.src}-800.jpg 800w, ${C.src}.jpg 1600w`} sizes="(max-width: 860px) 100vw, 1200px" alt={L.chCap} width="1600" height="900" loading="lazy" /><figcaption>{L.chCap} · {L.ph}: <a href={C.url} rel="nofollow noopener">{C.author}</a>, {C.license}</figcaption></figure>
+  </section>
+
+  <p class="note">{L.src}: <a href={g.source} rel="nofollow noopener">amirsoy.com</a>, {upd}. <a href={`/${lang}/afisha/`}>{L.back}</a></p>
+  <aside class="cta"><p>{L.org}</p><a class="btn" href={`/${lang}/afisha/dobavit/`}>{L.orgB}</a></aside>
+</Base>
+<style>
+  .gr-act{display:flex;flex-wrap:wrap;gap:var(--sp-3);align-items:center;margin:0}
+  .gr-t{overflow-x:auto;max-width:820px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md)}
+  .gr-t table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  .gr-t th,.gr-t td{padding:var(--sp-3) var(--sp-4);text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  .gr-t tr:last-child td{border-bottom:0}
+  .gr-t td:not(:first-child),.gr-t th:not(:first-child){white-space:nowrap}
+  .gr-t small{display:block;font-weight:400;color:var(--muted)}
+  section[id]{scroll-margin-top:88px}
+</style>

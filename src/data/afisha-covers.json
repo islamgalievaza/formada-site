@@ -104,5 +104,21 @@
    "license": "CC0",
    "url": "https://commons.wikimedia.org/wiki/File:Ice_skating_rink_-_Rockefeller_center.jpg"
   }
+ ],
+ "ski": [
+  {
+   "src": "/images/zhurnal/gory-amirsoy-trassa-800.jpg",
+   "author": "Iplossusvulpes19",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Вид_с_горнолыжного_комплекса_\"Амирсой\"_27.jpg",
+   "place": "амирсой|amirsoy"
+  },
+  {
+   "src": "/images/zhurnal/gory-chimgan-800.jpg",
+   "author": "TwoWings",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Chimgan_ski.JPG",
+   "place": "чимган|chimyon|chimgan"
+  }
  ]
 }

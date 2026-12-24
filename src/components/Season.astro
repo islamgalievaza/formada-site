@@ -1,0 +1,36 @@
+---
+// 24.12.2026 (Азамат): спорт по сезону. Декабрь–март — горы: четыре карточки над событиями на главной и в афише. Цены — src/data/gory.json.
+import g from '../data/gory.json';
+import { som, type Lang } from '../i18n';
+import { todayTash } from '../data/events';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const on = g.months.includes(+todayTash().slice(5, 7));
+const p = (n: number) => (ru ? `от ${som('ru', n)}` : `${som('uz', n)}dan`);
+const u = `/${lang}/gory/`;
+const cards = [
+  { h: u, ph: g.photos.trassa, tag: ru ? 'Амирсой' : 'Amirsoy', t: ru ? 'День на лыжах или сноуборде' : 'Changʻi yoki snoubordda bir kun', m: ru ? 'Ски-пасс, 9:00–16:00' : 'Ski-pass, 9:00–16:00', c: p(g.skipass[0].adult[0]) },
+  { h: `${u}#vecher`, ph: g.photos.vecher, tag: ru ? 'Амирсой' : 'Amirsoy', t: ru ? 'Вечернее катание' : 'Kechki uchish', m: ru ? 'Трасса Oscar, 18:00–22:00' : 'Oscar trassasi, 18:00–22:00', c: p(g.skipass[4].adult[0]) },
+  { h: `${u}#uroki`, ph: g.photos.charlie, tag: ru ? 'Новичкам' : 'Yangilarga', t: ru ? 'Первый урок с инструктором' : 'Instruktor bilan birinchi dars', m: ru ? 'Час один на один, прокат отдельно' : 'Bir soat yakka, ijara alohida', c: p(g.lessons[0].p[0]) },
+  { h: `${u}#chimgan`, ph: g.photos.chimgan, tag: ru ? 'Чимган' : 'Chimyon', t: ru ? 'Чимган и Бельдерсай' : 'Chimyon va Beldersoy', m: ru ? '80 км от Ташкента' : 'Toshkentdan 80 km', c: ru ? 'что важно знать' : 'nimani bilish kerak' },
+];
+---
+{on && (
+  <section class="af-top season">
+    <div class="sp-head"><h2>{ru ? 'Сезон гор: лыжи и сноуборд' : 'Togʻ mavsumi: changʻi va snoubord'}</h2><a class="more" href={u}>{ru ? 'Цены, прокат, дорога' : 'Narxlar, ijara, yoʻl'}</a></div>
+    <div class="wk-grid">
+      {cards.map((x) => (
+        <a class="wk wk-pic" href={x.h} style="--tc:#0d8f8a">
+          <span class="wk-img"><img src={`${x.ph.src}-800.jpg`} width="800" height="530" alt="" loading="lazy" decoding="async" /></span>
+          <span class="wk-body">
+            <span class="wk-tags"><span class="ev-type">{x.tag}</span></span>
+            <strong>{x.t}</strong>
+            <span class="wk-meta">{x.m}</span>
+            <span class="wk-price">{x.c}</span>
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
