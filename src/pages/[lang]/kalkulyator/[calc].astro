@@ -101,6 +101,30 @@ const tables: Record<string, { h2: string; intro: string; head: string[]; rows: 
       head: ru ? ['Время', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг'] : ['Vaqt', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg'],
       rows: [15, 30, 45, 60, 90].map((t) => [`${t} ${ru ? 'мин' : 'daq.'}`, ...[50, 60, 70, 80, 90].map((w) => `${fx((6 * w * t) / 60)} ${KC}`)]) },
   ],
+  // 24.12 SEO: дефицит — запросы «рассчитать дефицит калорий для похудения», «какой дефицит нужен на 1 кг в неделю», «на сколько похудеть за месяц». Формула та же, что в калькуляторе: 7700 ккал на 1 кг, не ниже 1200 ккал.
+  'deficit-kalorii': [
+    { h2: ru ? 'Сколько есть в день, чтобы похудеть: таблица' : 'Ozish uchun kuniga qancha yeyish kerak: jadval', intro: ru ? 'Норма калорий минус дефицит. 1 кг жира — около 7700 ккал, поэтому темп 0,5 кг в неделю требует дефицита 550 ккал в день. Меньше 1200 ккал без врача не опускаемся.' : 'Kaloriya meʼyori minus kamomad. 1 kg yogʻ — taxminan 7700 kkal, shuning uchun haftasiga 0,5 kg surʼat kuniga 550 kkal kamomad talab qiladi. Shifokorsiz 1200 kkaldan pastga tushmaymiz.',
+      head: ru ? ['Ваша норма', '−0,25 кг в неделю', '−0,5 кг в неделю', '−0,75 кг в неделю'] : ['Meʼyoringiz', 'Haftasiga −0,25 kg', 'Haftasiga −0,5 kg', 'Haftasiga −0,75 kg'],
+      rows: [1800, 2000, 2200, 2400, 2600, 2800, 3000].map((k) => [`${fx(k)} ${KC}`, ...[0.25, 0.5, 0.75].map((v) => `${fx(Math.max(1200, Math.round((k - (v * 7700) / 7) / 10) * 10))} ${KC}`)]) },
+    { h2: ru ? 'На сколько можно похудеть за месяц на дефиците калорий' : 'Kaloriya kamomadida bir oyda qancha ozish mumkin', intro: ru ? 'Сколько жира уходит за 30 дней при постоянном дефиците. В первые недели весы покажут больше: уходит ещё и вода.' : 'Doimiy kamomadda 30 kunda qancha yogʻ ketadi. Dastlabki haftalarda tarozi koʻproq koʻrsatadi: suv ham ketadi.',
+      head: ru ? ['Дефицит в день', 'За неделю', 'За месяц', 'За 3 месяца'] : ['Kunlik kamomad', 'Haftada', 'Oyda', '3 oyda'],
+      rows: [300, 500, 750, 1000].map((d) => [`${fx(d)} ${KC}`, ...[7, 30, 90].map((n) => `${fx((d * n) / 7700, 1)} ${ru ? 'кг' : 'kg'}`)]),
+      after: ru ? 'Какой дефицит нужен, чтобы худеть на 1 кг в неделю? Около 1100 ккал в день: при норме 2200 ккал это 1100 ккал еды, слишком мало для большинства. Безопасный темп — 0,25–0,75 кг в неделю, дефицит 10–20% от нормы. Расчёт не заменяет врача.' : 'Haftasiga 1 kg ozish uchun qancha kamomad kerak? Kuniga taxminan 1100 kkal: meʼyor 2200 kkal boʻlsa, bu 1100 kkal ovqat, koʻpchilik uchun juda kam. Xavfsiz surʼat — haftasiga 0,25–0,75 kg, meʼyorning 10–20% kamomadi. Hisob shifokor oʻrnini bosmaydi.' },
+  ],
+  // 24.12 SEO: процент жира — «процент жира у женщин», «норма процента жира у женщин». Категории — American Council on Exercise (ACE).
+  'protsent-zhira': [
+    { h2: ru ? 'Норма процента жира у женщин и мужчин: таблица' : 'Ayollar va erkaklarda yogʻ foizi meʼyori: jadval', intro: ru ? 'Категории Американского совета по физическим упражнениям (ACE) для взрослых.' : 'Kattalar uchun Amerika jismoniy mashqlar kengashi (ACE) toifalari.',
+      head: ru ? ['Категория', 'Женщины', 'Мужчины'] : ['Toifa', 'Ayollar', 'Erkaklar'],
+      rows: ru ? [['Необходимый жир (ниже опасно)', '10–13%', '2–5%'], ['Спортсмены', '14–20%', '6–13%'], ['Хорошая форма', '21–24%', '14–17%'], ['Средний уровень', '25–31%', '18–24%'], ['Ожирение', '32% и больше', '25% и больше']]
+        : [['Zarur yogʻ (pastrogʻi xavfli)', '10–13%', '2–5%'], ['Sportchilar', '14–20%', '6–13%'], ['Yaxshi shakl', '21–24%', '14–17%'], ['Oʻrtacha daraja', '25–31%', '18–24%'], ['Semizlik', '32% va undan koʻp', '25% va undan koʻp']],
+      after: ru ? 'У женщин нормальный процент жира выше, чем у мужчин, на 8–10 пунктов: этот жир нужен для гормонов. С возрастом процент жира обычно растёт даже при том же весе, поэтому следите за талией, а не только за весами. Оценка не заменяет врача.' : 'Ayollarda meʼyoriy yogʻ foizi erkaklarnikidan 8–10 punkt yuqori: bu yogʻ gormonlar uchun kerak. Yosh oʻtgan sari vazn oʻzgarmasa ham yogʻ foizi odatda oshadi, shuning uchun faqat tarozini emas, belni ham kuzating. Baho shifokor oʻrnini bosmaydi.' },
+  ],
+  // 24.12 SEO: ходьба — «сколько калорий сжигает час ходьбы», «2 часа ходьбы сколько калорий». Формула та же, что в калькуляторе: 4 MET, 110 шагов в минуту.
+  'kalorii-hodby': [
+    { h2: ru ? 'Сколько калорий сжигает ходьба: таблица по весу и времени' : 'Yurish qancha kaloriya yoqadi: vazn va vaqt boʻyicha jadval', intro: ru ? 'Быстрая ходьба, около 5,5 км/ч. Прогулочным шагом калорий примерно на треть меньше.' : 'Tez yurish, soatiga taxminan 5,5 km. Sayr qadamida kaloriya taxminan uchdan bir kam.',
+      head: ru ? ['Время', 'Шагов', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг', 'Вес 100 кг'] : ['Vaqt', 'Qadam', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg', '100 kg'],
+      rows: [15, 30, 45, 60, 90, 120].map((t) => [t < 60 ? `${t} ${ru ? 'мин' : 'daq.'}` : `${fx(t / 60, 1)} ${ru ? 'ч' : 'soat'}`, fx(t * 110), ...[50, 60, 70, 80, 90, 100].map((w) => `${fx((4 * w * t) / 60)} ${KC}`)]) },
+  ],
 };
 const tbl = tables[c.slug] ?? [];
 const others = CALCS.filter((o) => o.slug !== c.slug);
@@ -201,9 +225,9 @@ const ui = {
         if (m) { if (wa - n <= 0) return; bf = 495 / (1.0324 - 0.19077 * Math.log10(wa - n) + 0.15456 * Math.log10(h)) - 450; }
         else { if (wa + hi - n <= 0) return; bf = 495 / (1.29579 - 0.35004 * Math.log10(wa + hi - n) + 0.221 * Math.log10(h)) - 450; }
         bf = Math.max(3, Math.min(60, bf));
-        const lean = m ? 20 : 28, high = m ? 25 : 32;
-        set(0, `${nf(bf, 1)}%`); set(1, bf <= lean ? (bf < (m ? 10 : 18) ? W.lean : W.ok) : bf <= high ? W.over : W.high);
-        set(2, m ? '10–20%' : '18–28%');
+        // 24.12: шкала ACE, как в таблице на странице: подтянутая форма < 18/25%, норма до 24/31%, с 25/32% — выше нормы
+        set(0, `${nf(bf, 1)}%`); set(1, bf < (m ? 18 : 25) ? W.lean : bf < (m ? 25 : 32) ? W.ok : W.high);
+        set(2, m ? '14–24%' : '21–31%');
       },
       zhim() {
         const w = v('lift'), r = Math.min(12, Math.max(1, v('reps'))); if (!w) return;
