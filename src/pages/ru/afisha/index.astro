@@ -4,7 +4,9 @@ import Crumbs from '../../../components/Crumbs.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
-import { upcoming, TYPES, LEVEL, price, type SportEvent } from '../../../data/events';
+import { upcoming, TYPES, LEVEL, price, type SportEvent, isOn, mixed, repeatDays } from '../../../data/events';
+import SportPlaces from '../../../components/SportPlaces.astro';
+import EventTile from '../../../components/EventTile.astro';
 import { coverFor } from '../../../data/covers';
 import { articles } from '../../../articles';
 const live = new Set((await articles('ru')).map((a) => a.data.slug));
@@ -25,11 +27,13 @@ const fmtDay = (iso: string) => {
   return { num: d.getDate(), mon: d.toLocaleDateString('ru-RU', { month: 'long' }).replace(/^./, (c) => c), wd: d.toLocaleDateString('ru-RU', { weekday: 'long' }), dow: d.getDay() };
 };
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Афиша' }];
+// 24.12: наверху витрина — события с фото и известной ценой, разовые вперёд, фото не повторяются
+const top = mixed([...list].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e)), 4, (e) => coverFor(e)!.src);
 // Полоска дней: сегодня и 6 дней вперёд, сколько событий в каждый день
 const week = Array.from({ length: 7 }, (_, i) => {
   const iso = new Date(Date.parse(today + 'T00:00:00Z') + i * 864e5).toISOString().slice(0, 10);
   const dd = new Date(iso + 'T00:00:00Z');
-  return { iso, n: list.filter((e) => e.date <= iso && (e.end_date ?? e.date) >= iso).length, num: dd.getUTCDate(), wd: i === 0 ? 'сегодня' : i === 1 ? 'завтра' : dd.toLocaleDateString('ru-RU', { weekday: 'short', timeZone: 'UTC' }) };
+  return { iso, n: list.filter((e) => isOn(e, iso)).length, num: dd.getUTCDate(), wd: i === 0 ? 'сегодня' : i === 1 ? 'завтра' : dd.toLocaleDateString('ru-RU', { weekday: 'short', timeZone: 'UTC' }) };
 });
 // SEO-завод 22.12: ответ на «какие спортивные мероприятия на этой неделе», забеги с регистрацией на Begaem.uz, частые вопросы — всё из данных афиши
 const weekEnd = week[6].iso;
@@ -71,6 +75,13 @@ const ld = list.map((e) => ({
 
   <AdSlot slot="afisha" />
 
+  {top.length >= 2 && (
+    <section class="af-top">
+      <div class="sp-head"><h2>Не пропустите</h2><a class="more" href="#mesta">Куда прийти в любой день</a></div>
+      <div class="wk-grid">{top.map((e) => <EventTile e={e} lang="ru" />)}</div>
+    </section>
+  )}
+
   <div class="filters" role="group" aria-label="Фильтры афиши">
     <button type="button" class="chip on" data-f="all">Все</button>
     <button type="button" class="chip" data-f="weekend">На выходных</button>
@@ -92,7 +103,7 @@ const ld = list.map((e) => ({
              : <div class="day-head"><span class="day-num now">идёт</span><span><b>сейчас</b><br />уже начались</span></div>}
           <div class="day-list">
             {evs.map((e) => (
-              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-days={e.repeat && !e.end_date ? repeatDays(e.repeat).join('') : undefined} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
                 {coverFor(e) && <img class="ev-img" src={coverFor(e)!.src} alt="" width="160" height="160" loading="lazy" decoding="async" />}
                 <div class="ev-top">
                   <span class="ev-type">{TYPES[e.type]?.ru ?? e.type}</span>
@@ -117,6 +128,8 @@ const ld = list.map((e) => ({
     })}
   </div>
   <p class="empty" id="empty" hidden>По этому фильтру событий нет. Попробуйте «Все».</p>
+
+  <div id="mesta"><SportPlaces lang="ru" /></div>
 
   {begaem.length > 0 && (
     <section class="afisha-more">
@@ -146,10 +159,11 @@ const ld = list.map((e) => ({
     let filter = 'all';
     function apply() {
       let shown = 0;
+      document.getElementById('days')!.classList.toggle('one-day', filter.startsWith('d-'));
       for (const e of evs) {
         const { type, date = '', end = '', free } = e.dataset;
         const past = end < today;
-        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}` || (filter.startsWith('d-') && date <= filter.slice(2) && end >= filter.slice(2));
+        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}` || (filter.startsWith('d-') && date <= filter.slice(2) && (end >= filter.slice(2) || (e.dataset.days ?? '').includes(String(new Date(filter.slice(2) + 'T00:00:00Z').getUTCDay()))));
         e.hidden = past || !ok;
         if (!e.hidden) shown++;
       }
@@ -164,7 +178,8 @@ const ld = list.map((e) => ({
       }),
     );
     const h = location.hash.slice(1);
-    const pre = h && document.querySelector<HTMLButtonElement>(`.filters .chip[data-f="${h}"]`);
+    const pre = h && document.querySelector<HTMLButtonElement>(`.filters .chip[data-f="${h}"], .wkdays .chip[data-f="${h}"]`);
+    document.querySelectorAll<HTMLElement>('.af-top [data-ev-end]').forEach((x) => (x.hidden = x.dataset.evEnd! < today));
     if (pre) pre.click(); else apply();
   </script>
 </Base>

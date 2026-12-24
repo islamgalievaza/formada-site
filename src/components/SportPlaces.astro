@@ -1,0 +1,27 @@
+---
+// 24.12.2026: «Куда прийти в любой день» — виды спорта с фото, числом мест и ценой месяца. Афиша и главная.
+import Icon from './Icon.astro';
+import type { Lang } from '../i18n';
+import { som } from '../i18n';
+import { CAT_SHORT, catIcon, minMonth, plMest, sportCats, sportCount, sportRows } from '../data/sportList';
+interface Props { lang: Lang; city?: string; max?: number }
+const { lang, city = 'tashkent', max = 8 } = Astro.props;
+const ru = lang === 'ru';
+const MONTHLY = ['gym', 'pool', 'martial', 'yoga', 'dance']; // где бывает месячный абонемент
+const WANT = ['gym', 'pool', 'ice', 'tennis', 'martial', 'yoga', 'football', 'dance'];
+const tiles = WANT.filter((k) => sportCats(city).includes(k)).slice(0, max).map((k) => ({ k, n: sportCount(city, k), min: MONTHLY.includes(k) ? minMonth(city, k) : null }));
+---
+<section class="sp">
+  <div class="sp-head">
+    <h2>{ru ? 'Куда прийти в любой день' : 'Istalgan kuni borish mumkin'}</h2>
+    <a class="more" href={`/${lang}/sport/${city}/`}>{ru ? `Все ${plMest(sportCount(city), lang)} Ташкента` : `Toshkentdagi barcha ${plMest(sportCount(city), lang)}`}</a>
+  </div>
+  <div class="sp-grid">
+    {tiles.map((x) => (
+      <a class="sp-tile" href={`/${lang}/sport/${city}/${x.k}/`}>
+        <span class="sp-i"><Icon name={catIcon(x.k)} size={28} stroke={2} /></span>
+        <span class="sp-b"><strong>{CAT_SHORT[x.k][lang]}</strong><span>{plMest(x.n, lang)}</span>{x.min && <span class="sp-p">{ru ? `от ${som('ru', x.min)} в месяц` : `oyiga ${som('uz', x.min)}dan`}</span>}</span>
+      </a>
+    ))}
+  </div>
+</section>

@@ -1231,3 +1231,29 @@ section>h2{letter-spacing:.01em;font-size:clamp(20px,2.3vw,25px)}
 .lyudi-nav{margin:0 0 24px}
 .lyudi-group{margin:0 0 36px}
 .lyudi-group h2{margin:0 0 14px}
+
+/* 24.12.2026: афиша — витрина событий и места на любой день */
+.sp-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--sp-2) var(--sp-4)}
+.sp-head h2{margin:0}
+.wk-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-4)}
+.wk-grid .wk{width:auto}
+.wk[hidden]{display:none}
+.af-top,.sp{display:grid;gap:var(--sp-4)}
+#mesta{scroll-margin-top:88px}
+.sp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-3)}
+.sp-tile{display:flex;align-items:center;gap:var(--sp-3);min-width:0;padding:var(--sp-4);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);color:var(--fg);text-decoration:none;transition:border-color .15s}
+.sp-tile:hover{border-color:var(--accent)}
+.sp-i{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:var(--r-md);background:var(--ink);color:var(--lime)}
+.sp-b{display:grid;gap:2px;min-width:0;font-size:var(--t-sm);line-height:var(--lh-snug);color:var(--muted)}
+.sp-b strong{font-size:var(--t-md);color:var(--fg)}
+.sp-p{color:var(--accent);font-weight:700}
+.days.one-day .day-head{display:none}
+.days.one-day .day{grid-template-columns:minmax(0,1fr)}
+@media (max-width:1000px){.wk-grid,.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){
+  .wk-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:var(--sp-3)}
+  .wk-grid .wk{width:240px}
+  .sp-grid{gap:var(--sp-2)}
+  .sp-tile{flex-direction:column;align-items:flex-start;padding:var(--sp-3)}
+  .sp-i{width:44px;height:44px}
+}

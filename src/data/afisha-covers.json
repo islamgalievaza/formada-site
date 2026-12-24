@@ -10,13 +10,15 @@
    "src": "/images/zhurnal/gde-begat-v-tashkente-800.jpg",
    "author": "Ella's page",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Eco_Park_in_Tashkent.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Eco_Park_in_Tashkent.jpg",
+   "place": "экопарк|ekopark|ecopark"
   },
   {
    "src": "/images/zhurnal/zabeg-8-dekabrya-botanicheskiy-sad-800.jpg",
    "author": "MinaUktamova",
    "license": "CC BY 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Tashkent_Botanical_garden.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Tashkent_Botanical_garden.jpg",
+   "place": "ботаническ|botanika"
   }
  ],
  "tennis": [

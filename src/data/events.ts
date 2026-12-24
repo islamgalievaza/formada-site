@@ -53,3 +53,12 @@ export const uzOf = (e: SportEvent): SportEvent | null => {
   return { ...e, title: u.title, place: u.place, desc: u.desc, repeat: e.repeat ? u.repeat ?? e.repeat : undefined, price_note: u.price_note ?? null };
 };
 export const hasUz = (id: string) => id in UZ;
+
+/** Идёт ли событие в этот день: разовое, длинное или повторяющееся («каждый вторник и четверг»). */
+export const isOn = (e: SportEvent, iso: string) => (e.end_date ?? e.date) >= iso && e.date <= iso ? true : !e.end_date && e.date <= iso && repeatDays(e.repeat).includes(new Date(iso + 'T00:00:00Z').getUTCDay());
+/** Подборка: сначала по одному событию на каждый ключ (вид спорта или фото), потом остальные по дате. */
+export const mixed = (list: SportEvent[], n: number, key: (e: SportEvent) => string = (e) => e.type) => {
+  const seen = new Set<string>();
+  const first = list.filter((e) => (seen.has(key(e)) ? false : (seen.add(key(e)), true)));
+  return [...first, ...list.filter((e) => !first.includes(e))].slice(0, n).sort((a, b) => a.date.localeCompare(b.date));
+};

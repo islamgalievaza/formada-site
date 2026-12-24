@@ -3,7 +3,9 @@ import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
-import { upcoming, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, type SportEvent } from '../../../data/events';
+import { upcoming, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, type SportEvent, isOn, mixed, repeatDays } from '../../../data/events';
+import SportPlaces from '../../../components/SportPlaces.astro';
+import EventTile from '../../../components/EventTile.astro';
 import { coverFor } from '../../../data/covers';
 import { articles } from '../../../articles';
 const live = new Set((await articles('uz')).map((a) => a.data.slug));
@@ -27,11 +29,13 @@ const fmtDay = (iso: string) => {
   return { num: d.getUTCDate(), mon: MON[d.getUTCMonth()], wd: WDL[d.getUTCDay()], dow: d.getUTCDay() };
 };
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Afisha' }];
+// 24.12: наверху витрина — события с фото и известной ценой, разовые вперёд, фото не повторяются
+const top = mixed([...list].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e)), 4, (e) => coverFor(e)!.src);
 // Полоска дней: сегодня и 6 дней вперёд, сколько событий в каждый день
 const week = Array.from({ length: 7 }, (_, i) => {
   const iso = new Date(Date.parse(today + 'T00:00:00Z') + i * 864e5).toISOString().slice(0, 10);
   const dd = new Date(iso + 'T00:00:00Z');
-  return { iso, n: list.filter((e) => e.date <= iso && (e.end_date ?? e.date) >= iso).length, num: dd.getUTCDate(), wd: i === 0 ? 'bugun' : i === 1 ? 'ertaga' : WD[dd.getUTCDay()] };
+  return { iso, n: list.filter((e) => isOn(e, iso)).length, num: dd.getUTCDate(), wd: i === 0 ? 'bugun' : i === 1 ? 'ertaga' : WD[dd.getUTCDay()] };
 });
 const ld = list.map((e) => ({
   '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
@@ -51,6 +55,13 @@ const ld = list.map((e) => ({
   </section>
 
   
+  {top.length >= 2 && (
+    <section class="af-top">
+      <div class="sp-head"><h2>Oʻtkazib yubormang</h2><a class="more" href="#mesta">Istalgan kuni borish mumkin</a></div>
+      <div class="wk-grid">{top.map((e) => <EventTile e={e} lang="uz" />)}</div>
+    </section>
+  )}
+
   <div class="filters" role="group" aria-label="Afisha filtrlari">
     <button type="button" class="chip on" data-f="all">Hammasi</button>
     <button type="button" class="chip" data-f="weekend">Dam olish kunlari</button>
@@ -72,7 +83,7 @@ const ld = list.map((e) => ({
              : <div class="day-head"><span class="day-num now">hozir</span><span><b>davom etmoqda</b><br />allaqachon boshlangan</span></div>}
           <div class="day-list">
             {evs.map((e) => (
-              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-days={e.repeat && !e.end_date ? repeatDays(e.repeat).join('') : undefined} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
                 {coverFor(e) && <img class="ev-img" src={coverFor(e)!.src} alt="" width="160" height="160" loading="lazy" decoding="async" />}
                 <div class="ev-top">
                   <span class="ev-type">{TYPES_UZ[e.type] ?? e.type}</span>
@@ -97,6 +108,8 @@ const ld = list.map((e) => ({
   </div>
   <p class="empty" id="empty" hidden>Bu filtr boʻyicha tadbir yoʻq. «Hammasi»ni tanlang.</p>
 
+  <div id="mesta"><SportPlaces lang="uz" /></div>
+
   <aside class="cta">
     <p>Toshkentda yugurish, turnir yoki ochiq mashgʻulot oʻtkazasizmi? Eʼlonni yuboring — afishaga bepul qoʻshamiz.</p>
     <a class="btn" href={INBOX} rel="noopener">Eʼlon yuborish</a>
@@ -112,10 +125,11 @@ const ld = list.map((e) => ({
     let filter = 'all';
     function apply() {
       let shown = 0;
+      document.getElementById('days')!.classList.toggle('one-day', filter.startsWith('d-'));
       for (const e of evs) {
         const { type, date = '', end = '', free } = e.dataset;
         const past = end < today;
-        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}` || (filter.startsWith('d-') && date <= filter.slice(2) && end >= filter.slice(2));
+        const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}` || (filter.startsWith('d-') && date <= filter.slice(2) && (end >= filter.slice(2) || (e.dataset.days ?? '').includes(String(new Date(filter.slice(2) + 'T00:00:00Z').getUTCDay()))));
         e.hidden = past || !ok;
         if (!e.hidden) shown++;
       }
@@ -130,7 +144,8 @@ const ld = list.map((e) => ({
       }),
     );
     const h = location.hash.slice(1);
-    const pre = h && document.querySelector<HTMLButtonElement>(`.filters .chip[data-f="${h}"]`);
+    const pre = h && document.querySelector<HTMLButtonElement>(`.filters .chip[data-f="${h}"], .wkdays .chip[data-f="${h}"]`);
+    document.querySelectorAll<HTMLElement>('.af-top [data-ev-end]').forEach((x) => (x.hidden = x.dataset.evEnd! < today));
     if (pre) pre.click(); else apply();
   </script>
 </Base>
