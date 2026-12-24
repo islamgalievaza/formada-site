@@ -7314,7 +7314,7 @@
     "close": "24:00"
    }
   ],
-  "phone": "+998 93 624 13 23",
+  "phone": "+998 65 505 55 53",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/sahidzarafshonuzbekistan/",
   "prices": [
@@ -9090,7 +9090,30 @@
   "phone": "+998 91 054 77 00",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/gym_prime_fit/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/gym_prime_fit/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "через день",
+     "uz": "kunora"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 25000,
+    "source": "https://www.instagram.com/gym_prime_fit/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "один день",
+     "uz": "bir kunlik"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/namangan/studios/178-gym-prime-fit",
    "checked": "2026-12-14"
@@ -9100,6 +9123,10 @@
    "lat": 41.24483,
    "lon": 71.547468,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Клуб работает с 9:00 до 23:00. Открыт ли зал в воскресенье, уточняйте по телефону.",
+   "uz": "Klub 9:00 dan 23:00 gacha ishlaydi. Yakshanba kuni ochiqligini telefon orqali aniqlang."
   }
  },
  {
@@ -9238,7 +9265,7 @@
   "hours": [],
   "phone": "+998 99 616 05 55",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/uzbminifutbol/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/namangan/studios/206-sport-complex-shishaki",
