@@ -3,6 +3,8 @@ export type SportEvent = {
   id: string; title: string; type: string; date: string; end_date: string | null; time: string | null;
   place: string; address: string | null; district: string | null; price_uzs: number | null; price_note: string | null;
   level: string; desc: string; reg_url: string | null; source_url: string; source: string; article?: string | null; repeat?: string;
+  /** Город латиницей (ключ CITY). Нет поля — Ташкент. */ city?: string;
+  /** Дни недели повтора: у узбекской версии текст repeat переведён, дни берём из русского. */ days?: number[];
 };
 export const TYPES: Record<string, { ru: string; color: string; bot?: string }> = {
   run: { ru: 'Бег', color: '#2459d6', bot: 'Подготовь меня к забегу' },
@@ -50,15 +52,24 @@ export const priceUz = (e: SportEvent) => (e.price_uzs === 0 ? 'bepul' : e.price
 /** Событие с узбекским текстом или null, если перевода ещё нет. */
 export const uzOf = (e: SportEvent): SportEvent | null => {
   const u = UZ[e.id]; if (!u) return null;
-  return { ...e, title: u.title, place: u.place, desc: u.desc, repeat: e.repeat ? u.repeat ?? e.repeat : undefined, price_note: u.price_note ?? null };
+  return { ...e, days: repeatDays(e.repeat), title: u.title, place: u.place, desc: u.desc, repeat: e.repeat ? u.repeat ?? e.repeat : undefined, price_note: u.price_note ?? null };
 };
 export const hasUz = (id: string) => id in UZ;
 
 /** Идёт ли событие в этот день: разовое, длинное или повторяющееся («каждый вторник и четверг»). */
-export const isOn = (e: SportEvent, iso: string) => (e.end_date ?? e.date) >= iso && e.date <= iso ? true : !e.end_date && e.date <= iso && repeatDays(e.repeat).includes(new Date(iso + 'T00:00:00Z').getUTCDay());
+export const isOn = (e: SportEvent, iso: string) => (e.end_date ?? e.date) >= iso && e.date <= iso ? true : !e.end_date && e.date <= iso && (e.days ?? repeatDays(e.repeat)).includes(new Date(iso + 'T00:00:00Z').getUTCDay());
 /** Подборка: сначала по одному событию на каждый ключ (вид спорта или фото), потом остальные по дате. */
 export const mixed = (list: SportEvent[], n: number, key: (e: SportEvent) => string = (e) => e.type) => {
   const seen = new Set<string>();
   const first = list.filter((e) => (seen.has(key(e)) ? false : (seen.add(key(e)), true)));
   return [...first, ...list.filter((e) => !first.includes(e))].slice(0, n).sort((a, b) => a.date.localeCompare(b.date));
 };
+
+/** Города афиши: 24.12 афиша стала общей для всего Узбекистана. */
+export const CITY: Record<string, { ru: string; uz: string }> = {
+  tashkent: { ru: 'Ташкент', uz: 'Toshkent' }, samarkand: { ru: 'Самарканд', uz: 'Samarqand' }, bukhara: { ru: 'Бухара', uz: 'Buxoro' },
+  namangan: { ru: 'Наманган', uz: 'Namangan' }, andijan: { ru: 'Андижан', uz: 'Andijon' }, fergana: { ru: 'Фергана', uz: 'Fargʻona' }, kokand: { ru: 'Коканд', uz: 'Qoʻqon' },
+  khiva: { ru: 'Хива', uz: 'Xiva' }, urgench: { ru: 'Ургенч', uz: 'Urganch' }, nukus: { ru: 'Нукус', uz: 'Nukus' }, karshi: { ru: 'Карши', uz: 'Qarshi' }, termez: { ru: 'Термез', uz: 'Termiz' },
+  navoi: { ru: 'Навои', uz: 'Navoiy' }, jizzakh: { ru: 'Джизак', uz: 'Jizzax' }, gulistan: { ru: 'Гулистан', uz: 'Guliston' }, zaamin: { ru: 'Зомин', uz: 'Zomin' }, mountains: { ru: 'Горы под Ташкентом', uz: 'Toshkent togʻlari' },
+};
+export const cityOf = (e: SportEvent) => (e.city && CITY[e.city] ? e.city : 'tashkent');

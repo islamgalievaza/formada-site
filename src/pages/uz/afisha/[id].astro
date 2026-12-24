@@ -5,7 +5,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import Icon from '../../../components/Icon.astro';
 import { INBOX } from '../../../i18n';
 import { districts } from '../../../data';
-import { events as allEvents, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, repeatDays, type SportEvent } from '../../../data/events';
+import { events as allEvents, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, repeatDays, type SportEvent, CITY, cityOf } from '../../../data/events';
 const events = allEvents.map(uzOf).filter((x): x is SportEvent => !!x);
 import { articles } from '../../../articles';
 import { coverFor } from '../../../data/covers';
@@ -25,7 +25,7 @@ const WDL = ['yakshanba', 'dushanba', 'seshanba', 'chorshanba', 'payshanba', 'ju
 const d = (iso: string, o: Intl.DateTimeFormatOptions) => { const x = new Date(iso + 'T00:00:00Z'); const dm = `${x.getUTCDate()}-${MON[x.getUTCMonth()]}`; return o.weekday ? `${dm}, ${WDL[x.getUTCDay()]}` : o.month === 'short' ? `${x.getUTCDate()}-${MON[x.getUTCMonth()].slice(0, 3)}` : dm; };
 const when = e.end_date ? `${d(e.date, { day: 'numeric', month: 'long' })} — ${d(e.end_date, { day: 'numeric', month: 'long' })}` : d(e.date, { weekday: 'long', day: 'numeric', month: 'long' });
 const short = d(e.date, { day: 'numeric', month: 'long' });
-const title = `${e.title} — ${short}${e.time ? `, ${e.time}` : ''} · Toshkent | Formada`;
+const title = `${e.title} — ${short}${e.time ? `, ${e.time}` : ''} · ${CITY[cityOf(e)].uz} | Formada`;
 const description = `${e.title}: ${when}${e.time ? `, boshlanishi ${e.time} da` : ''}, ${e.place}. ${priceUz(e)[0].toUpperCase() + priceUz(e).slice(1)}. ${e.desc}`.slice(0, 200);
 const more = events.filter((x) => x.id !== e.id && x.type === e.type && (x.end_date ?? x.date) >= today).slice(0, 3);
 const others = more.length ? more : events.filter((x) => x.id !== e.id && (x.end_date ?? x.date) >= today).slice(0, 3);
@@ -33,7 +33,7 @@ const ld = [{
   '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
   startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
   eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-  location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.address ?? e.place, addressLocality: 'Toshkent', addressCountry: 'UZ' } },
+  location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.address ?? e.place, addressLocality: CITY[cityOf(e)].uz, addressCountry: 'UZ' } },
   ...(e.price_uzs !== null ? { offers: { '@type': 'Offer', price: String(e.price_uzs), priceCurrency: 'UZS', url: e.reg_url ?? e.source_url, availability: 'https://schema.org/InStock' } } : {}),
   organizer: { '@type': 'Organization', name: e.source, url: e.source_url },
   url: `https://formada.uz/uz/afisha/${e.id}/`,
@@ -49,10 +49,10 @@ const tStart = e.time ? `DTSTART;TZID=Asia/Tashkent:${ymd(e.date)}T${e.time.repl
 const tEnd = e.time
   ? `DTEND;TZID=Asia/Tashkent:${ymd(e.end_date ?? e.date)}T${String(Math.min(23, +e.time.slice(0, 2) + 2)).padStart(2, '0')}${e.time.slice(3)}00`
   : `DTEND;VALUE=DATE:${ymd(addDay(e.end_date ?? e.date, 1))}`;
-const rrule = (() => { const m: Record<number, string> = { 0: 'SU', 1: 'MO', 2: 'TU', 3: 'WE', 4: 'TH', 5: 'FR', 6: 'SA' }; const ds = repeatDays(e.repeat); return ds.length ? `RRULE:FREQ=WEEKLY;BYDAY=${ds.map((x) => m[x]).join(',')}` : ''; })();
-const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Formada//afisha//UZ', 'BEGIN:VEVENT', `UID:${e.id}@formada.uz`, `DTSTAMP:${ymd(today)}T000000Z`, tStart, tEnd, rrule, `SUMMARY:${esc(e.title)}`, `LOCATION:${esc([e.place, e.address, 'Toshkent'].filter(Boolean).join(', '))}`, `DESCRIPTION:${esc(e.desc + ' https://formada.uz/uz/afisha/' + e.id + '/')}`, 'BEGIN:VALARM', 'TRIGGER:-PT2H', 'ACTION:DISPLAY', `DESCRIPTION:${esc(e.title)}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].filter(Boolean).join('\r\n');
+const rrule = (() => { const m: Record<number, string> = { 0: 'SU', 1: 'MO', 2: 'TU', 3: 'WE', 4: 'TH', 5: 'FR', 6: 'SA' }; const ds = e.days ?? repeatDays(e.repeat); return ds.length ? `RRULE:FREQ=WEEKLY;BYDAY=${ds.map((x) => m[x]).join(',')}` : ''; })();
+const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Formada//afisha//UZ', 'BEGIN:VEVENT', `UID:${e.id}@formada.uz`, `DTSTAMP:${ymd(today)}T000000Z`, tStart, tEnd, rrule, `SUMMARY:${esc(e.title)}`, `LOCATION:${esc([e.place, e.address, CITY[cityOf(e)].uz].filter(Boolean).join(', '))}`, `DESCRIPTION:${esc(e.desc + ' https://formada.uz/uz/afisha/' + e.id + '/')}`, 'BEGIN:VALARM', 'TRIGGER:-PT2H', 'ACTION:DISPLAY', `DESCRIPTION:${esc(e.title)}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].filter(Boolean).join('\r\n');
 const icsHref = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
-const mapHref = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent([allEvents.find((x) => x.id === e.id)!.place, e.address].filter(Boolean).join(', ') + ', Ташкент');
+const mapHref = 'https://yandex.uz/maps/10335/tashkent/?text=' + encodeURIComponent([allEvents.find((x) => x.id === e.id)!.place, e.address].filter(Boolean).join(', ') + ', ' + CITY[cityOf(e)].ru);
 const line = [e.end_date ? when : d(e.date, { weekday: 'short', day: 'numeric', month: 'long' }), e.time, dname && `${dname}`, priceUz(e)].filter(Boolean).join(' · ');
 ---
 <Base lang="uz" title={title} description={description} route={`afisha/${e.id}`} image={`/og/ev-uz-${e.id}.png`} alts={['ru', 'uz']} noindex={past} jsonld={ld}>
@@ -75,7 +75,7 @@ const line = [e.end_date ? when : d(e.date, { weekday: 'short', day: 'numeric', 
       <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `ev:${e.id}`, t: e.title, u: `/uz/afisha/${e.id}/`, k: 'Afisha' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>Saqlash</span></button>
     </div>
     <dl class="evp-facts">
-      <div><dt>Qayerda</dt><dd>{e.place}{e.address && `, ${e.address}`}{dname && ` · ${dname} tumani`}</dd></div>
+      <div><dt>Qayerda</dt><dd>{cityOf(e) !== 'tashkent' && `${CITY[cityOf(e)].uz}, `}{e.place}{e.address && `, ${e.address}`}{dname && ` · ${dname} tumani`}</dd></div>
       <div><dt>Narx</dt><dd>{priceUz(e)}{e.price_note && ` · ${e.price_note}`}</dd></div>
       <div><dt>Daraja</dt><dd>{LEVEL_UZ[e.level] ?? 'hamma uchun'}</dd></div>
       <div><dt>Manba</dt><dd><a href={e.source_url} rel="nofollow noopener">{e.source}</a>{e.article && live.has(e.article) && <> · <a href={`/uz/zhurnal/${e.article}/`}>Formada materiali</a></>}</dd></div>

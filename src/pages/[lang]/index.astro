@@ -12,6 +12,7 @@ import Reading from '../../components/Reading.astro';
 import { cafes, allCafeDishes } from '../../data/cafes';
 import { ACTIVITIES } from '../../data/activities';
 import { upcoming, TYPES, price } from '../../data/events';
+import HomeAfisha from '../../components/HomeAfisha.astro';
 import SportHome from '../../components/SportHome.astro';
 import Matchboard from '../../components/Matchboard.astro';
 import KcalDuel from '../../components/KcalDuel.astro';
@@ -126,6 +127,7 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
   {uzLead ? (
     <>
       <h1 class="sr-only">{c.title}</h1>
+      <HomeAfisha lang="uz" />
       <section class="today">
         <p class="today-date"><span class="hand">{c.hand}</span></p>
         <div class="today-grid">
@@ -133,9 +135,6 @@ const SHOW_HEROES = false; // рубрика «Что я ем за неделю�
           <div class="today-side">{uzBoards.map((m) => <Matchboard m={m} lang="uz" />)}{uzSide.map((a) => <PhotoStory a={a} size="m" lang={lang} />)}</div>
         </div>
       </section>
-      <nav class="kinds" aria-label={c.tools}>
-        {uzKinds.map((k) => <a href={k.u} style={`--kc:${k.c}`}><span class="kinds-i"><Icon name={k.i} size={30} /></span><span>{k.t}</span></a>)}
-      </nav>
       <CalBanner lang="uz" />
       {uzMosaic.length >= 2 && (
         <section class="mosaic mosaic-long">

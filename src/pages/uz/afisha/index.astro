@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import { botLink, BOT_ON, INBOX } from '../../../i18n';
 import { districts } from '../../../data';
-import { upcoming, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, type SportEvent, isOn, mixed, repeatDays } from '../../../data/events';
+import { upcoming, TYPES, TYPES_UZ, LEVEL_UZ, priceUz, uzOf, type SportEvent, isOn, mixed, repeatDays, CITY, cityOf } from '../../../data/events';
 import SportPlaces from '../../../components/SportPlaces.astro';
 import EventTile from '../../../components/EventTile.astro';
 import { coverFor } from '../../../data/covers';
@@ -20,6 +20,8 @@ for (const e of list) {
 }
 const order = [...byDate.keys()].sort((x, y) => (x === NOW ? -1 : y === NOW ? 1 : x.localeCompare(y)));
 const types = [...new Set(list.map((e) => e.type))];
+// города: самый частый первым
+const cities = [...new Set(list.map(cityOf))].map((c) => ({ c, n: list.filter((e) => cityOf(e) === c).length })).sort((a, b) => b.n - a.n);
 const dname = (slug: string | null) => districts.find((d) => d.slug === slug)?.uz;
 const MON = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
 const WDL = ['yakshanba', 'dushanba', 'seshanba', 'chorshanba', 'payshanba', 'juma', 'shanba'];
@@ -41,7 +43,7 @@ const ld = list.map((e) => ({
   '@context': 'https://schema.org', '@type': 'SportsEvent', name: e.title, description: e.desc,
   startDate: e.time ? `${e.date}T${e.time}:00+05:00` : e.date, ...(e.end_date ? { endDate: e.end_date } : {}),
   eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-  location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.address ?? e.place, addressLocality: 'Toshkent', addressCountry: 'UZ' } },
+  location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.address ?? e.place, addressLocality: CITY[cityOf(e)].uz, addressCountry: 'UZ' } },
   ...(e.price_uzs !== null ? { offers: { '@type': 'Offer', price: String(e.price_uzs), priceCurrency: 'UZS', url: e.reg_url ?? e.source_url } } : {}),
   url: e.reg_url ?? e.source_url,
 }));
@@ -69,6 +71,13 @@ const ld = list.map((e) => ({
     {types.map((t) => <button type="button" class="chip" data-f={`t-${t}`}><span class="ldot" style={`background:${TYPES[t]?.color}`}></span>{TYPES_UZ[t] ?? t}</button>)}
   </div>
 
+  {cities.length > 1 && (
+    <div class="filters cities" role="group" aria-label="Shahar">
+      <button type="button" class="chip on" data-c="all">Butun Oʻzbekiston</button>
+      {cities.map((x) => <button type="button" class="chip" data-c={x.c}>{CITY[x.c].uz} · {x.n}</button>)}
+    </div>
+  )}
+
   <div class="wkdays" role="group" aria-label="Hafta kunlari">
     {week.map((w) => <button type="button" class="wkd chip" data-f={`d-${w.iso}`} disabled={w.n === 0}><span class="wkd-wd">{w.wd}</span><b>{w.num}</b><span class="wkd-n">{w.n ? `${w.n} ta` : 'yoʻq'}</span></button>)}
   </div>
@@ -83,7 +92,7 @@ const ld = list.map((e) => ({
              : <div class="day-head"><span class="day-num now">hozir</span><span><b>davom etmoqda</b><br />allaqachon boshlangan</span></div>}
           <div class="day-list">
             {evs.map((e) => (
-              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-date={e.date} data-end={e.end_date ?? e.date} data-days={e.repeat && !e.end_date ? repeatDays(e.repeat).join('') : undefined} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
+              <article class:list={['ev', { 'ev-pic': coverFor(e) }]} data-type={e.type} data-city={cityOf(e)} data-date={e.date} data-end={e.end_date ?? e.date} data-days={e.repeat && !e.end_date ? (e.days ?? repeatDays(e.repeat)).join('') : undefined} data-free={e.price_uzs === 0 ? '1' : '0'} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`}>
                 {coverFor(e) && <img class="ev-img" src={coverFor(e)!.src} alt="" width="160" height="160" loading="lazy" decoding="async" />}
                 <div class="ev-top">
                   <span class="ev-type">{TYPES_UZ[e.type] ?? e.type}</span>
@@ -93,7 +102,7 @@ const ld = list.map((e) => ({
                 </div>
                 <h2><a class="ev-link" href={`/uz/afisha/${e.id}/`}>{e.title}</a></h2>
                 <p>{e.desc}</p>
-                <p class="ev-place">{e.place}{e.address && `, ${e.address}`}{dname(e.district) && ` · ${dname(e.district)}`}{e.end_date && ` · ${fmtDay(e.end_date).num}-${fmtDay(e.end_date).mon}gacha`}</p>
+                <p class="ev-place">{cityOf(e) !== 'tashkent' && <b>{CITY[cityOf(e)].uz} · </b>}{e.place}{e.address && `, ${e.address}`}{dname(e.district) && ` · ${dname(e.district)}`}{e.end_date && ` · ${fmtDay(e.end_date).num}-${fmtDay(e.end_date).mon}gacha`}</p>
                 <div class="ev-actions">
                   {e.reg_url && <a class="btn" href={e.reg_url} rel="nofollow noopener">Roʻyxatdan oʻtish</a>}
                                     {e.article && live.has(e.article) && <a class="chip" href={`/uz/zhurnal/${e.article}/`}>Batafsil</a>}
@@ -111,8 +120,8 @@ const ld = list.map((e) => ({
   <div id="mesta"><SportPlaces lang="uz" /></div>
 
   <aside class="cta">
-    <p>Toshkentda yugurish, turnir yoki ochiq mashgʻulot oʻtkazasizmi? Eʼlonni yuboring — afishaga bepul qoʻshamiz.</p>
-    <a class="btn" href={INBOX} rel="noopener">Eʼlon yuborish</a>
+    <p>Oʻzbekistonda yugurish, turnir yoki ochiq mashgʻulot oʻtkazasizmi? Afishaga bepul qoʻshamiz.</p>
+    <a class="btn" href="/uz/afisha/dobavit/">Tadbir qoʻshish</a>
   </aside>
 
   <script>
@@ -123,6 +132,7 @@ const ld = list.map((e) => ({
     const sun = new Date(d0.getTime() + (toSat + 1) * 864e5).toISOString().slice(0, 10);
     const evs = [...document.querySelectorAll<HTMLElement>('.ev')];
     let filter = 'all';
+    let city = 'all';
     function apply() {
       let shown = 0;
       document.getElementById('days')!.classList.toggle('one-day', filter.startsWith('d-'));
@@ -130,16 +140,23 @@ const ld = list.map((e) => ({
         const { type, date = '', end = '', free } = e.dataset;
         const past = end < today;
         const ok = filter === 'all' || (filter === 'free' && free === '1') || (filter === 'weekend' && date <= sun && end >= sat) || filter === `t-${type}` || (filter.startsWith('d-') && date <= filter.slice(2) && (end >= filter.slice(2) || (e.dataset.days ?? '').includes(String(new Date(filter.slice(2) + 'T00:00:00Z').getUTCDay()))));
-        e.hidden = past || !ok;
+        e.hidden = past || !ok || (city !== 'all' && e.dataset.city !== city);
         if (!e.hidden) shown++;
       }
       document.querySelectorAll<HTMLElement>('.day').forEach((d) => (d.hidden = !d.querySelector('.ev:not([hidden])')));
       (document.getElementById('empty') as HTMLElement).hidden = shown > 0;
     }
-    document.querySelectorAll<HTMLButtonElement>('.filters .chip, .wkdays .chip').forEach((b) =>
+    document.querySelectorAll<HTMLButtonElement>('.filters .chip[data-f], .wkdays .chip').forEach((b) =>
       b.addEventListener('click', () => {
         filter = b.classList.contains('on') && b.classList.contains('wkd') ? 'all' : b.dataset.f ?? 'all';
-        document.querySelectorAll('.filters .chip, .wkdays .chip').forEach((x) => x.classList.toggle('on', x.getAttribute('data-f') === filter));
+        document.querySelectorAll('.filters .chip[data-f], .wkdays .chip').forEach((x) => x.classList.toggle('on', x.getAttribute('data-f') === filter));
+        apply();
+      }),
+    );
+    document.querySelectorAll<HTMLButtonElement>('.cities .chip').forEach((b) =>
+      b.addEventListener('click', () => {
+        city = b.dataset.c ?? 'all';
+        document.querySelectorAll('.cities .chip').forEach((x) => x.classList.toggle('on', x === b));
         apply();
       }),
     );

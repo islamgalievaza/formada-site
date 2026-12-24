@@ -1257,3 +1257,6 @@ section>h2{letter-spacing:.01em;font-size:clamp(20px,2.3vw,25px)}
   .sp-tile{flex-direction:column;align-items:flex-start;padding:var(--sp-3)}
   .sp-i{width:44px;height:44px}
 }
+
+.go{gap:var(--sp-5)}.go-h{font-size:var(--t-2xl);line-height:var(--lh-tight)}
+.go-org{margin:0;font-size:var(--t-sm)}

@@ -1,0 +1,50 @@
+---
+// 24.12.2026: страница для организаторов — как бесплатно попасть в афишу. Приём анонсов — личка канала, без формы.
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { INBOX } from '../../../i18n';
+const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Афиша', url: '/ru/afisha/' }, { name: 'Добавить событие' }];
+const steps = ["Вы присылаете анонс в Telegram — можно просто ссылкой на свой пост.", "Мы сверяем дату, место и цену.", "Событие появляется в афише на русском и узбекском.", "Перенесли или отменили — напишите, исправим."];
+const tpl = `Событие:
+Вид спорта:
+Город и место:
+Дата и время:
+Кто может участвовать:
+Цена:
+Ссылка на регистрацию:
+Контакт организатора:`;
+---
+<Base lang="ru" title="Добавить спортивное событие в афишу — бесплатно | Formada" description="Проводите забег, турнир, матч или открытую тренировку в Узбекистане? Пришлите дату, место и ссылку на регистрацию — бесплатно добавим в спортивную афишу Formada." route="afisha/dobavit" alts={['ru', 'uz']}>
+  <section class="page-head">
+    <Crumbs items={items} />
+    <h1>Добавьте своё событие в афишу</h1>
+    <p class="lead">Забег, турнир, матч, открытая тренировка — в любом городе Узбекистана. Это бесплатно: у события будет своя страница с датой, местом, ценой и ссылкой на вашу регистрацию.</p>
+    <a class="btn" href={INBOX} rel="noopener">Прислать в Telegram</a>
+  </section>
+  <section>
+    <h2>Как это работает</h2>
+    <ol class="kit-rules">{steps.map((x) => <li>{x}</li>)}</ol>
+  </section>
+  <section>
+    <h2>Что прислать</h2>
+    <p>Скопируйте и заполните. Чего нет — пропустите.</p>
+    <pre class="ad-tpl" id="tpl">{tpl}</pre>
+    <button type="button" class="chip" id="copy" data-ok="Скопировано">Скопировать</button>
+  </section>
+  <section>
+    <h2>Что берём</h2>
+    <ul class="kit-rules"><li>Спорт и активный отдых: от дворового турнира до чемпионата страны.</li><li>Есть точная дата, место и открытая ссылка или контакт организатора.</li><li>Место в списке не продаём: события идут по датам.</li></ul>
+  </section>
+  <aside class="cta">
+    <p>Хотите больше, чем строчку в афише? Есть платные форматы — они всегда подписаны «Реклама».</p>
+    <a class="btn" href="/ru/reklama/">Форматы рекламы</a>
+  </aside>
+  <script>
+    const b = document.getElementById('copy') as HTMLButtonElement;
+    b.addEventListener('click', async () => { await navigator.clipboard.writeText(document.getElementById('tpl')!.textContent ?? ''); b.textContent = b.dataset.ok!; });
+  </script>
+</Base>
+<style>
+  .page-head .btn,#copy{justify-self:start;align-self:start;width:max-content;max-width:100%}
+  .ad-tpl{white-space:pre-wrap;font:inherit;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--sp-4);margin:0 0 var(--sp-3);max-width:640px}
+</style>

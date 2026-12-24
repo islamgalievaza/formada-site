@@ -9,6 +9,7 @@ import covers from '../data/afisha-covers.json';
 import reels from '../data/reels.json';
 import live from '../data/live.json';
 import { upcoming, TYPES, price } from '../data/events';
+import HomeAfisha from './HomeAfisha.astro';
 import sport from '../data/sport.json';
 import type { Article } from '../articles';
 interface Props { lead?: Article; pool?: Article[] }
@@ -53,6 +54,8 @@ const stripC = strip.map((e) => ({ e, c: coverOf(e) }));
 const medalColor: Record<string, string> = { gold: '#e6b400', silver: '#9aa5ad', bronze: '#c26b2c' };
 const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short' });
 ---
+<HomeAfisha lang="ru" />
+
 <section class="today">
   <p class="today-date"><span id="today-date"></span><span class="hand">спорт и здоровье Узбекистана</span></p>
   <div class="today-grid">
@@ -65,9 +68,7 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
   </div>
 </section>
 
-<nav class="kinds" aria-label="Виды спорта">
-  {kinds.map((k) => <a href={k.u} style={`--kc:${k.c}`}><span class="kinds-i"><Icon name={k.i} size={30} /></span><span>{k.t}</span></a>)}
-</nav>
+
 
 <AdSlot slot="home" />
 
@@ -79,26 +80,6 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
 )}
 
 <slot name="reading" />
-
-{strip.length > 0 && (
-  <section class="week">
-    <h2>Куда пойти на этой неделе</h2>
-    <div class="week-strip">
-      {stripC.map(({ e, c }) => (
-        <a class:list={['wk', { 'wk-pic': c }]} href={`/ru/afisha/${e.id}/`} style={`--tc:${TYPES[e.type]?.color ?? '#5b6961'}`} data-start={e.date} data-end={e.end_date ?? e.date}>
-          {c && <span class="wk-img"><img src={c.src} width="800" height="530" alt="" loading="lazy" decoding="async" /></span>}
-          <span class="wk-body">
-            <span class="wk-tags"><span class="wk-when" data-when>{fmtD(e.date)}</span><span class="ev-type">{TYPES[e.type]?.ru ?? e.type}</span></span>
-            <strong>{e.title}</strong>
-            <span class="wk-meta">{e.time && `${e.time} · `}{e.place}</span>
-            {e.price_uzs !== null ? <span class:list={['wk-price', { free: e.price_uzs === 0 }]}>{price(e)}</span> : e.repeat && <span class="wk-price muted">{e.repeat}</span>}
-          </span>
-        </a>
-      ))}
-      <a class="wk wk-all" href="/ru/afisha/"><strong>Вся афиша</strong><span>забеги, турниры, йога и открытые тренировки</span></a>
-    </div>
-  </section>
-)}
 
 {results.length > 0 && (
   <section class="medals">

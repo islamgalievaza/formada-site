@@ -1,0 +1,35 @@
+---
+// 24.12.2026, решение Азамата: афиша — первый экран главной. Дни недели, четыре события с фото, места на любой день.
+import { upcoming, isOn, mixed, todayTash, uzOf, type SportEvent } from '../data/events';
+import { coverFor } from '../data/covers';
+import EventTile from './EventTile.astro';
+import SportPlaces from './SportPlaces.astro';
+import type { Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const t0 = todayTash();
+const all = (ru ? upcoming() : upcoming().map(uzOf).filter(Boolean)) as SportEvent[];
+const WD_UZ = ['yak', 'du', 'se', 'chor', 'pay', 'ju', 'sha'];
+const days = Array.from({ length: 7 }, (_, i) => {
+  const iso = new Date(Date.parse(t0 + 'T00:00:00Z') + i * 864e5).toISOString().slice(0, 10);
+  const d = new Date(iso + 'T00:00:00Z');
+  const n = all.filter((e) => isOn(e, iso)).length;
+  const wd = i === 0 ? (ru ? 'сегодня' : 'bugun') : i === 1 ? (ru ? 'завтра' : 'ertaga') : ru ? d.toLocaleDateString('ru-RU', { weekday: 'short', timeZone: 'UTC' }) : WD_UZ[d.getUTCDay()];
+  return { iso, num: d.getUTCDate(), wd, n: n ? (ru ? `${n} соб.` : `${n} ta`) : ru ? 'нет' : 'yoʻq' };
+});
+// разовые вперёд, фото не повторяются
+const go = mixed([...all].sort((a, b) => Number(!!a.repeat) - Number(!!b.repeat)).filter((e) => e.price_uzs !== null && coverFor(e)), 4, (e) => coverFor(e)!.src);
+const c = ru
+  ? { h: 'Спортивная афиша Узбекистана', all: 'Вся афиша', days: 'Афиша по дням', org: 'Проводите турнир или забег? Добавьте бесплатно' }
+  : { h: 'Oʻzbekiston sport afishasi', all: 'Barcha tadbirlar', days: 'Kunlar boʻyicha afisha', org: 'Turnir yoki yugurish oʻtkazyapsizmi? Bepul qoʻshing' };
+---
+<section class="af-top go">
+  <div class="sp-head"><h2 class="go-h">{c.h}</h2><a class="more" href={`/${lang}/afisha/`}>{c.all}</a></div>
+  <nav class="wkdays" aria-label={c.days}>
+    {days.map((d) => <a class="wkd chip" href={`/${lang}/afisha/#d-${d.iso}`}><span class="wkd-wd">{d.wd}</span><b>{d.num}</b><span class="wkd-n">{d.n}</span></a>)}
+  </nav>
+  <div class="wk-grid">{go.map((e) => <EventTile e={e} lang={lang} />)}</div>
+  <p class="go-org"><a href={`/${lang}/afisha/dobavit/`}>{c.org}</a></p>
+</section>
+<SportPlaces lang={lang} />
