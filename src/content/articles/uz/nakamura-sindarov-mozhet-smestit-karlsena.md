@@ -23,7 +23,7 @@ draft: false
 
 ## Nakamura nima dedi
 
-UPL.UZ maʼlumotiga koʻra, amerikalik grossmeyster Xikaru Nakamura Sindarov va Karlsen oʻrtasidagi raqobat haqida fikr bildirdi. U oʻzbekistonlik norvegiyalikni reytingdagi birinchi oʻrindan siqib chiqarishi mumkin va bu ssenariy real, deb hisoblaydi.
+UPL.UZ maʼlumotiga koʻra, amerikalik grossmeyster Xikaru Nakamura Sindarov va Karlsen oʻrtasidagi raqobat haqida fikr bildirdi. Nakamura Sindarov Karlsenni reytingdagi birinchi oʻrindan siqib chiqarishi mumkin va bu ssenariy real, deb hisoblaydi.
 
 Nakamuraning fikricha, Sindarov 2820–2850 ballga yetsa, tarixdagi eng kuchli shaxmatchilar darajasiga yaqinlashadi — Karlsen eng yaxshi yillarida shu darajada oʻynagan.
 

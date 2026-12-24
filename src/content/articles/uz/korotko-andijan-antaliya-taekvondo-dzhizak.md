@@ -22,9 +22,9 @@ draft: false
 
 Yetti hafta ichida toʻqqizta nazorat oʻyini. «Andijon» Turkiyadagi yigʻinda shuncha uchrashuv oʻtkazmoqchi.
 
-**Antaliyada tayyorgarlik.** Klub 2027-yilgi chempionatga tayyorgarlik dasturini eʼlon qildi. «Burgutlar» Antaliyaga boradi. Yigʻin ikki bosqich: 6–30-yanvar va 3–24-fevral. Jami 9 ta nazorat oʻyini* rejalashtirilgan, raqiblar nomini klub hali aytmadi, «tez orada» deb va'da berdi.
+**Antaliyada tayyorgarlik.** Klub 2027-yilgi chempionatga tayyorgarlik dasturini eʼlon qildi. «Burgutlar» Antaliyaga boradi. Yigʻin ikki bosqich: 6–30-yanvar va 3–24-fevral. Jami 9 ta nazorat oʻyini* rejalashtirilgan, raqiblar nomini klub hali aytmadi, «tez orada» deb vaʼda berdi.
 
-**Jizzaxda taekvondo.** Viloyat kattalar oʻrtasida taekvondo WT* boʻyicha Oʻzbekiston chempionatiga mezbonlik qilmoqda. Milliy olimpiya qoʻmitasi maʼlumotiga koʻra (23-dekabrdagi post), oldingi kuni sportchilar 9 ta vazn toifasida medallar uchun kurashdi. Gʻolib va sovrindorlar roʻyxati postdagi rasmlarda, matnda ismlar yoʻq, shuning uchun biz ularni keltirmaymiz. Turnir necha kun davom etishini qoʻmita aytmadi.
+**Jizzaxda taekvondo.** Jizzax kattalar oʻrtasida taekvondo WT** boʻyicha Oʻzbekiston chempionatiga mezbonlik qilmoqda. Milliy olimpiya qoʻmitasi maʼlumotiga koʻra (23-dekabrdagi post), oldingi kuni sportchilar 9 ta vazn toifasida medallar uchun kurashdi. Gʻolib va sovrindorlar roʻyxati postdagi rasmlarda, matnda ismlar yoʻq, shuning uchun biz ularni keltirmaymiz. Turnir necha kun davom etishini qoʻmita aytmadi.
 
 ## Nimani yana tekshiramiz
 
@@ -32,4 +32,4 @@ Ikki savol ochiq. «Andijon» Antaliyada kim bilan oʻynashini klubning keyingi 
 
 <i>* NAZORAT OʻYINI — musobaqa hisobiga kirmaydigan mashq uchrashuvi.</i>
 
-<i>* WT — Jahon taekvondo federatsiyasi, Olimpiya oʻyinlari uning qoidalari boʻyicha oʻtadi.</i>
+<i>** WT — Jahon taekvondo federatsiyasi, Olimpiya oʻyinlari uning qoidalari boʻyicha oʻtadi.</i>

@@ -31,13 +31,13 @@ Oʻzbekiston ayollar futbol terma jamoasi bosh murabbiysiz qoldi. Litvalik mutax
 
 ## Kulbite nimalarga erishdi
 
-Ikki yillik ish davomida jamoa 23 yildan beri birinchi marta Osiyo kubogining final bosqichiga chiqdi va turnir tarixida birinchi marta chorak finalga yetdi. Jamoa shuningdek jahon chempionati saralashining pley-offida ham oʻynadi.
+Ikki yillik ish davomida jamoa 23 yildan beri birinchi marta Osiyo kubogining final bosqichiga chiqdi va turnir tarixida birinchi marta chorak finalga yetdi. Jamoa shuningdek jahon chempionati saralash turining pley-offida ham oʻynadi.
 
 2026-yilgi Osiyo oʻyinlarida Kulbite shogirdlari Osiyoning eng kuchli ayollar terma jamoalaridan biri — Xitoy bilan durang oʻynadi. Murabbiy milliy jamoaga yosh futbolchi qizlarni faol jalb qilib, tarkibni yangiladi.
 
 ## Jamoani kim boshqaradi
 
-Oʻzbekiston futbol assotsiatsiyasi litvalik mutaxassisga ishi va erishilgan natijalar uchun minnatdorchilik bildirdi. Terma jamoani kim boshqarishi hozircha maʼlum emas. Dekabr boshida jamoa JARga 0:3 hisobida yutqazib, 2027-yilgi jahon chempionatiga chiqa olmagan edi: [oʻyin tahlili shu yerda](/uz/zhurnal/zhenskaya-sbornaya-ne-vyshla-na-chm-2027). Oʻzbek ayollar jamoalari haqida [sport](/uz/sport/) boʻlimida ham yozamiz.
+Oʻzbekiston futbol assotsiatsiyasi litvalik mutaxassisga ishi va erishilgan natijalar uchun minnatdorchilik bildirdi. Terma jamoani kim boshqarishi hozircha maʼlum emas. Dekabr boshida jamoa Janubiy Afrika jamoasiga 0:3 hisobida yutqazib, 2027-yilgi jahon chempionatiga chiqa olmagan edi: [oʻyin tahlili shu yerda](/uz/zhurnal/zhenskaya-sbornaya-ne-vyshla-na-chm-2027/). Oʻzbek ayollar jamoalari haqida [sport](/uz/sport/) boʻlimida ham yozamiz.
 
 ## Murabbiy muvaffaqiyatsizlikdan keyin ketmayapti
 
