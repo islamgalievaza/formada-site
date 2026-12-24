@@ -3,10 +3,10 @@ lang: uz
 slug: zhenskaya-sbornaya-kulbite-ushla
 title: "Oʻzbekiston ayollar futbol terma jamoasi bosh murabbiysiz qoldi"
 seo_title: "Kulbite Oʻzbekiston ayollar futbol terma jamoasidan ketdi"
-description: "Litvalik mutaxassis Katrina Kulbite shartnoma muddati tugagani sababli lavozimni tark etdi. Oʻrniga kim kelishi hozircha maʼlum emas."
+description: "Litvalik mutaxassis Kotrina Kulbite shartnoma muddati tugagani sababli lavozimni tark etdi. Oʻrniga kim kelishi hozircha maʼlum emas."
 kicker: "Murabbiy"
 summary:
-  - "Katrina Kulbite shartnoma muddati tugagani uchun ayollar terma jamoasi bosh murabbiyi lavozimini tark etdi"
+  - "Kotrina Kulbite shartnoma muddati tugagani uchun ayollar terma jamoasi bosh murabbiyi lavozimini tark etdi"
   - "Ikki yilda jamoa 23 yildan beri birinchi marta Osiyo kubogi final bosqichiga chiqdi va chorak finalga yetdi"
   - "Oʻzbekiston futbol assotsiatsiyasi murabbiyga ishi uchun minnatdorchilik bildirdi"
   - "Terma jamoani kim boshqarishi hozircha maʼlum emas"
@@ -27,7 +27,7 @@ sources:
 draft: true
 ---
 
-Oʻzbekiston ayollar futbol terma jamoasi bosh murabbiysiz qoldi. Litvalik mutaxassis Katrina Kulbite shartnoma muddati tugagani sababli lavozimni tark etdi. Bu haqda Podrobno.uz xabar bermoqda.
+Oʻzbekiston ayollar futbol terma jamoasi bosh murabbiysiz qoldi. Litvalik mutaxassis Kotrina Kulbite shartnoma muddati tugagani sababli lavozimni tark etdi. Bu haqda Podrobno.uz xabar bermoqda.
 
 ## Kulbite nimalarga erishdi
 
