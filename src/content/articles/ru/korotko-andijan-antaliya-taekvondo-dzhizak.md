@@ -17,7 +17,7 @@ sources:
     url: https://www.instagram.com/p/DhUc6cWIpNB/
   - title: "НОК Узбекистана (Instagram): чемпионат по таэквондо WT в Джизаке"
     url: https://www.instagram.com/p/DhUkBDbjL2e/
-draft: true
+draft: false
 ---
 
 Девять контрольных матчей за семь недель: столько игр «Андижан» запланировал на сборах в Турции.

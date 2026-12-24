@@ -17,7 +17,7 @@ sources:
     url: https://www.instagram.com/p/DhUc6cWIpNB/
   - title: "Oʻzbekiston Milliy olimpiya qoʻmitasi (Instagram): Jizzaxda taekvondo chempionati"
     url: https://www.instagram.com/p/DhUkBDbjL2e/
-draft: true
+draft: false
 ---
 
 Yetti hafta ichida toʻqqizta nazorat oʻyini. «Andijon» Turkiyadagi yigʻinda shuncha uchrashuv oʻtkazmoqchi.
