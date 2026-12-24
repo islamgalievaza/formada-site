@@ -17,6 +17,8 @@ const { e } = Astro.props as { e: Exercise };
 const s = t[lang];
 const x = e[lang];
 const g = groupById[e.group];
+// 24.12 SEO: троеборье ссылается на страницу пауэрлифтинга (запрос «пауэрлифтинг», 6-е место)
+const PL = ['prisedaniya-so-shtangoy-na-spine', 'zhim-shtangi-lezha', 'stanovaya-tyaga-klassicheskaya'];
 const sim = e.similar.map((sl) => exBySlug[sl]).filter(Boolean);
 const L = lang === 'ru'
   ? { hub: 'Упражнения', main: 'Основные мышцы', extra: 'Помогают', equip: 'Инвентарь', level: 'Уровень', where: 'Где', homeY: 'Дома и в зале', homeN: 'В зале', how: 'Техника выполнения', mistakes: 'Частые ошибки', tips: 'Советы', sets: 'Сколько делать', women: 'Девушкам и новичкам', variants: 'Варианты', faq: 'Частые вопросы', similar: 'Похожие упражнения', all: 'Все упражнения на', cta: 'Тренер Formada запомнит ваши веса в этом упражнении и подскажет, когда прибавлять', note: 'Если есть боль в суставах или спине, травмы или болезни — сначала покажитесь врачу.' }
@@ -87,6 +89,7 @@ const ld = [
       <p><a href={href(lang, 'uprazhneniya', e.group)}>{lang === 'ru' ? `Все ${g?.ru.h1.toLowerCase()}` : `${L.all} ${g?.uz.name.toLowerCase()}`} →</a></p>
     </section>}
   </article>
+  {PL.includes(e.slug) && <section class="ex" style="margin-top:8px"><p>{lang === 'ru' ? <>Это одно из трёх соревновательных движений: <a href="/ru/silovye/pauerlifting/">пауэрлифтинг в Узбекистане</a> — правила, турниры и атлеты.</> : <>Bu uchta musobaqa harakatidan biri: <a href="/uz/silovye/pauerlifting/">Oʻzbekistonda pauerlifting</a> — qoidalar, musobaqalar va sportchilar.</>}</p></section>}
   <CalcLinks lang={lang} pick={['imt', 'protsent-zhira', 'belok', 'pulsovye-zony', 'zhim', 'deficit-kalorii']} />
   <WorkoutBar lang={lang} />
 </Base>

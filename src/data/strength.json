@@ -99,6 +99,56 @@
      "member": "World Para Powerlifting (IPC)",
      "source": "https://lex.uz/docs/6845429"
     }
+   ],
+   "seo_title": {
+    "ru": "Пауэрлифтинг: что это, правила, турниры в Узбекистане",
+    "uz": "Pauerlifting: bu nima, qoidalar, Oʻzbekistondagi musobaqalar"
+   },
+   "seo_desc": {
+    "ru": "Пауэрлифтинг — присед, жим лёжа и становая тяга, побеждает большая сумма. Федерация, правила, итоги турниров и атлеты Узбекистана.",
+    "uz": "Pauerlifting — oʻtirib turish, yotib siqish va oʻlik tortish, yigʻindisi koʻp boʻlgan gʻolib. Oʻzbekiston federatsiyasi, qoidalar, natijalar va sportchilar."
+   },
+   "faq": [
+    {
+     "q": {
+      "ru": "Что такое пауэрлифтинг?",
+      "uz": "Pauerlifting nima?"
+     },
+     "a": {
+      "ru": "Силовой вид спорта из трёх движений со штангой: присед, жим лёжа и становая тяга. В каждом у атлета три попытки, лучшие складываются в сумму. Побеждает самая большая сумма в своей весовой категории.",
+      "uz": "Shtanga bilan uchta harakatdan iborat kuch sporti: oʻtirib turish, yotib siqish va oʻlik tortish. Har birida sportchiga uchta urinish beriladi, eng yaxshilari qoʻshiladi. Oʻz vazn toifasida eng katta yigʻindi gʻolib boʻladi."
+     }
+    },
+    {
+     "q": {
+      "ru": "Чем пауэрлифтинг отличается от тяжёлой атлетики?",
+      "uz": "Pauerlifting ogʻir atletikadan nimasi bilan farq qiladi?"
+     },
+     "a": {
+      "ru": "В тяжёлой атлетике два движения — рывок и толчок, штангу поднимают над головой, и это олимпийский вид. В пауэрлифтинге — присед, жим лёжа и становая тяга, на Олимпиаде его нет. На Паралимпийских играх есть парапауэрлифтинг — только жим лёжа.",
+      "uz": "Ogʻir atletikada ikki harakat bor — siltab koʻtarish va dast koʻtarish, shtanga bosh ustiga koʻtariladi, bu olimpiya turi. Pauerliftingda — oʻtirib turish, yotib siqish va oʻlik tortish, Olimpiadada yoʻq. Paralimpiya oʻyinlarida parapauerlifting bor — faqat yotib siqish."
+     }
+    },
+    {
+     "q": {
+      "ru": "Где заниматься пауэрлифтингом в Ташкенте?",
+      "uz": "Toshkentda pauerlifting bilan qayerda shugʻullanish mumkin?"
+     },
+     "a": {
+      "ru": "Нужен зал со штангами, стойками для приседа и помостом. Залы Ташкента с часами работы и ценами — в разделе «Залы» на Formada; цены абонементов по городу — в индексе цен фитнеса.",
+      "uz": "Shtangalar, oʻtirib turish uchun stoykalar va pomost bor zal kerak. Toshkent zallari ish vaqti va narxlari bilan — Formada «Zallar» boʻlimida; shahar boʻyicha abonement narxlari — fitnes narxlari indeksida."
+     }
+    },
+    {
+     "q": {
+      "ru": "Когда чемпионат Азии по пауэрлифтингу в Ташкенте?",
+      "uz": "Toshkentda pauerlifting boʻyicha Osiyo chempionati qachon?"
+     },
+     "a": {
+      "ru": "По календарю IPF — в декабре 2027 года, среди взрослых и мастеров (ветеранов). Точные даты появятся в календаре на этой странице.",
+      "uz": "IPF taqvimiga koʻra — 2027-yil dekabrda, kattalar va veteranlar oʻrtasida. Aniq sanalar shu sahifadagi taqvimda paydo boʻladi."
+     }
+    }
    ]
   },
   {

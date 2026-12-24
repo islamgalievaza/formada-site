@@ -21,9 +21,9 @@ const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join
 const name = tr(s.name, lang); const isArmS = s.id === 'armwrestling'; const SX = SEC(s.id); const selfUrl = isArmS ? href(lang, 'armrestling') : href(lang, 'silovye', s.slug);
 const items = isArmS ? [{ name: 'Formada', url: href(lang) }, { name }] : [{ name: 'Formada', url: href(lang) }, { name: ru ? 'Силовые' : 'Kuch sporti', url: href(lang, 'silovye') }, { name }];
 ---
-<Base lang={lang} title={ru ? `${name} в Узбекистане: турниры, итоги, атлеты и правила | Formada` : `Oʻzbekistonda ${name.toLowerCase()}: musobaqalar, natijalar, sportchilar | Formada`}
-  description={tr(s.lead, lang) + (ru ? ` Федерация, календарь, итоги ${ev.length} турниров, ${atAll.length} атлетов.` : ` Federatsiya, taqvim, ${ev.length} ta musobaqa natijalari, ${atAll.length} sportchi.`)}
-  route={isArmS ? 'armrestling' : `silovye/${s.slug}`} image={sportPhoto(s.id)?.src} jsonld={[crumbsLd(Astro.site!, items, selfUrl)]}>
+<Base lang={lang} title={ru ? (s.seo_title?.ru ?? `${name} в Узбекистане: турниры, итоги, атлеты и правила`) + ' | Formada' : `Oʻzbekistonda ${name.toLowerCase()}: musobaqalar, natijalar, sportchilar | Formada`}
+  description={s.seo_desc ? tr(s.seo_desc, lang) : tr(s.lead, lang) + (ru ? ` Федерация, календарь, итоги ${ev.length} турниров, ${atAll.length} атлетов.` : ` Federatsiya, taqvim, ${ev.length} ta musobaqa natijalari, ${atAll.length} sportchi.`)}
+  route={isArmS ? 'armrestling' : `silovye/${s.slug}`} image={sportPhoto(s.id)?.src} jsonld={[crumbsLd(Astro.site!, items, selfUrl), ...(s.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faq.map((f) => ({ '@type': 'Question', name: tr(f.q, lang), acceptedAnswer: { '@type': 'Answer', text: tr(f.a, lang) } })) }] : [])]}>
   <Crumbs items={items.slice(0, -1)} />
   <Hero p={sportPhoto(s.id)} lang={lang} kicker={ru ? 'Узбекистан' : 'Oʻzbekiston'} title={ru ? `${name} в Узбекистане` : `Oʻzbekistonda ${name.toLowerCase()}`} lead={tr(s.lead, lang)}
     stats={[{ n: atAll.length, t: ru ? 'атлетов' : 'sportchi' }, { n: ev.length, t: ru ? 'турниров с итогами' : 'natijali musobaqa' }, { n: cats.length, t: ru ? 'категорий' : 'toifa' }]} />
@@ -83,5 +83,6 @@ const items = isArmS ? [{ name: 'Formada', url: href(lang) }, { name }] : [{ nam
     </section>
   )}
 
+  {s.faq?.length ? <section class="st-sec"><h2>{ru ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2><div class="st-prose">{s.faq.map((f) => <><p><b>{tr(f.q, lang)}</b></p><p>{tr(f.a, lang)}</p></>)}</div></section> : null}
   <div class="st-sec"><AthleteForm lang={lang} sport={s.id} /></div>
 </Base>

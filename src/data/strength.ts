@@ -4,7 +4,7 @@ import photos from './strength-photos.json';
 import { href, type Lang } from '../i18n';
 
 export type L = { ru: string; uz: string };
-export type Sport = { id: string; slug: string; name: L; short: L; lead: L; about: L[]; federations: { name: L; short?: string; head?: L; site?: string; tg?: string; ig?: string; member?: string; source: string }[] };
+export type Sport = { id: string; slug: string; name: L; short: L; lead: L; about: L[]; seo_title?: L; seo_desc?: L; faq?: { q: L; a: L }[]; federations: { name: L; short?: string; head?: L; site?: string; tg?: string; ig?: string; member?: string; source: string }[] };
 export type Winner = { name: string; slug?: string | null; category: string; category_uz?: string; place: number | string; result?: string | null; result_uz?: string | null; hand?: string | null };
 export type Lift = [number, boolean][] | null;
 export type PEntry = { name: string; slug: string; sex: string; class: string; class_uz: string; bw?: number | null; bench: Lift; fourth?: any; best?: number | null; total?: number | null; place?: number | null; place_total?: number | null; division?: string | null; sub_places?: { div: string; place?: number | null; place_total?: number | null }[] | null; record?: string | null };
