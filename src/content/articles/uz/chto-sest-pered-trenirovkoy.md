@@ -27,12 +27,13 @@ sources:
     url: https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0189-4
   - title: "USDA FoodData Central — mahsulotlarning ozuqaviy qiymati"
     url: https://fdc.nal.usda.gov/
+updated: 2026-12-24
 draft: false
 ---
 
-Zaldan oldin eng koʻp beriladigan savol — «och qoringa borsa boʻladimi?», ikkinchisi — «tushlikdan keyin darhol borsa boʻladimi?». Ikkalasiga javob: mumkin, lekin mashgʻulot yomonroq oʻtadi. Och qoringa oxirgi yondashuvlarga kuch yetmaydi, toʻq qoringa esa nafas olish qiyin va uyqu bosadi.
+Zaldan oldin hamma bir narsani soraydi. «Och qoringa borsa boʻladimi?» va «tushlikdan keyin darhol borsa boʻladimi?». Ikkalasi ham mumkin, lekin mashgʻulot yomonroq oʻtadi. Och qoringa oxirgi yondashuvlarga kuch yetmaydi. Toʻq qoringa nafas olish qiyin boʻladi va uyqu bosadi.
 
-Qoʻlingizda sport ozuqasi emas, «Korzinka» va bozordagi oddiy mahsulotlar boʻlsa, mashgʻulotdan oldin nima va qancha vaqt oldin yeyishni koʻrib chiqdik. Kaloriya va oqsil-yogʻ-uglevodlar — USDA bazasi boʻyicha, porsiyalar — oddiy uy porsiyasi boʻyicha bizning baholashimiz.
+Qoʻlingizda sport ozuqasi emas, «Korzinka» va bozordagi oddiy mahsulotlar boʻlsa, mashgʻulotdan oldin nima va qancha vaqt oldin yeyishni koʻrib chiqdik. Kaloriya va oqsil-yogʻ-uglevodlar USDA bazasidan olingan, porsiyalarni oddiy uy likopchasiga qarab oʻzimiz baholadik.
 
 ## Asosiy qoida: mashgʻulotdan qancha oldin
 
@@ -43,13 +44,13 @@ Qoʻlingizda sport ozuqasi emas, «Korzinka» va bozordagi oddiy mahsulotlar bo�
 | 15–30 daqiqa oldin | Faqat tez uglevodlar, ozgina | Ikki dona finik, bir hovuch mayiz, yarim banan |
 | Keyin | Oqsil + uglevod, bir-ikki soat ichida | Tovuq va guruch, tvorog, qatiq va non |
 
-Nega shunday. Yuklamadan oldin organizmga birinchi navbatda uglevodlar kerak — bu mushaklar uchun tez yoqilgʻi. Amerika sport shifokorlari (ACSM) va dietologlarning pozitsiyasiga koʻra, mashgʻulotdan 1–4 soat oldin har kilogramm vaznga 1–4 g uglevod tavsiya etiladi: startga qanchalik yaqin boʻlsa, porsiya shunchalik kichik. Yogʻ, kletchatka va koʻp oqsil uzoq hazm boʻladi, shuning uchun zal oldidan ularga toʻyib olmagan maʼqul.
+Nega shunday. Yuklamadan oldin organizmga birinchi navbatda uglevodlar kerak, ular mushaklar uchun tez yoqilgʻi. Amerika sport shifokorlari (ACSM) va dietologlar mashgʻulotdan 1–4 soat oldin har kilogramm vaznga 1–4 g uglevod tavsiya etadi. Startga qanchalik yaqin boʻlsa, porsiya shunchalik kichik. Yogʻ, kletchatka va koʻp oqsil uzoq hazm boʻladi, shuning uchun zal oldidan ularga toʻyib olmagan maʼqul.
 
-Haftasiga 3 marta zalga boradigan oddiy odamga aniq grammlar shart emas. Bizning baholashimizcha, bitta qoida yetarli: **toʻyib — 2–3 soat oldin, tamaddi — bir soat oldin**.
+Haftasiga 3 marta zalga boradigan oddiy odamga aniq grammlar shart emas. Bizningcha bitta qoida yetarli. **Toʻyib 2–3 soat oldin, tamaddi bir soat oldin.**
 
 ## 30–60 daqiqa oldin tez tamaddi
 
-Bular yogʻi kam uglevodlar — tez hazm boʻladi va xalaqit bermaydi.
+Yogʻi kam uglevodlarni tanlang. Ular tez hazm boʻladi va xalaqit bermaydi.
 
 | Mahsulot | Porsiya | kkal | Uglevod | Oqsil |
 |---|---|---|---|---|
@@ -60,11 +61,11 @@ Bular yogʻi kam uglevodlar — tez hazm boʻladi va xalaqit bermaydi.
 | Mayiz | hovuch (30 g) | 90 | 24 g | 1,0 g |
 | Tandir non | ¼ non (≈60 g) | 182 | 32 g | 6,0 g |
 
-Banan — eng qulay variant: pishirish shart emas, sumkada turadi va arzon. Finik va mayiz uglevodga eng boy: ikkita finik butun banandan koʻproq uglevod beradi. Mashgʻulot ertalab boʻlsa va umuman ovqat yegingiz kelmasa, yarim banan yoki ikkita finik yetarli.
+Banan eng qulay variant. Uni pishirish shart emas, sumkada turadi va arzon. Finik va mayiz uglevodga boyroq: ikkita finik butun banandan koʻproq uglevod beradi. Mashgʻulot ertalab boʻlsa va umuman ovqat yegingiz kelmasa, yarim banan yoki ikkita finik yetarli.
 
 ## 2–3 soat oldin: uglevod + oqsil
 
-Bu yerda toʻliq ovqatlansa boʻladi. Yaxshi sxema — likopchaning yarmi garnir, choragi oqsil, ozgina sabzavot.
+Bu yerda toʻliq ovqatlansa boʻladi. Yaxshi sxema: likopchaning yarmi garnir, choragi oqsil, ozgina sabzavot. Qisqasi, oddiy tushlik.
 
 | Mahsulot | Porsiya | kkal | Uglevod | Oqsil |
 |---|---|---|---|---|
@@ -78,24 +79,23 @@ Bu yerda toʻliq ovqatlansa boʻladi. Yaxshi sxema — likopchaning yarmi garnir
 | Tvorog 2% | 100 g | 81 | 4,8 g | 10,4 g |
 | Qatiq | stakan (250 ml) | 158 | 12 g | 9,1 g |
 
-Uchta tayyor variant:
+Uchta tayyor variant. Bir stakan grechka va yarim tovuq koʻkragi taxminan 300 kkal, 33 g uglevod va 33 g oqsil beradi. Bir likopcha suli boʻtqasi, banan va 100 g tvorog taxminan 350 kkal, 60 g uglevod va 18 g oqsil beradi. Eng toʻyimli variant: chorak non, bir stakan qatiq va 2 ta tuxum, taxminan 500 kkal, 45 g uglevod, 28 g oqsil. U ishdan keyin zalga uzoq yoʻl yuradiganlar uchun.
 
-1. **Tovuqli grechka.** Bir stakan grechka + yarim koʻkrak — taxminan 300 kkal, 33 g uglevod va 33 g oqsil.
-2. **Banan va tvorogli suli boʻtqasi.** Bir likopcha boʻtqa + banan + 100 g tvorog — taxminan 350 kkal, 60 g uglevod, 18 g oqsil.
-3. **Qatiq va tuxumli non.** Chorak non + bir stakan qatiq + 2 ta tuxum — taxminan 500 kkal, 45 g uglevod, 28 g oqsil. Ishdan keyin zalga uzoq yoʻl yuradiganlar uchun toʻyimliroq variant.
-
-Noʻxat — oqsil va uglevodning yaxshi manbai, lekin unda kletchatka koʻp. Baʼzilarda mashgʻulotdan oldin ogʻirlik va qorin dam boʻlishi mumkin, shuning uchun uni ogʻir oyoq mashgʻuloti oldidan emas, oddiy kunda oʻzingizda sinab koʻring.
+Noʻxat ham oqsil, ham uglevod beradi, lekin unda kletchatka koʻp. Baʼzilarda undan keyin ogʻirlik va qorin dam boʻlishi mumkin, shuning uchun uni ogʻir oyoq mashgʻuloti oldidan emas, oddiy kunda oʻzingizda sinab koʻring.
 
 ## Zal oldidan nimani yemaslik kerak
 
-- **Palov, somsa, shashlik, manti.** Yogʻli va toʻyimli taomlar uzoq hazm boʻladi. Tushlikda palov yegan boʻlsangiz — bizning baholashimizcha, mashgʻulot 3 soatdan keyin. Palov va boshqa taomlar kaloriyasi — [«Kaloriyalar» boʻlimida](/uz/kaloriya/).
-- **Bir vaqtda koʻp kletchatka.** Yugurishdan bir soat oldin katta kosa loviya yoki xom sabzavot — qorinda ogʻirlikning keng tarqalgan sababi.
-- **Litrlab shirin gazli ichimlik va energetiklar.** Ularda uglevod bor, lekin bir martada koʻp shakar va och qoringa kofein koʻpchilikda avval kuch, keyin holsizlik beradi.
-- **Yangi narsa yemang.** Muhim mashgʻulot yoki musobaqa oldidan oʻzingizda sinab koʻrgan narsani yeng.
+Zal oldidan palov, somsa, shashlik va mantini yemang. Yogʻli va toʻyimli taomlar uzoq hazm boʻladi. Tushlikda palov yegan boʻlsangiz, bizningcha mashgʻulot 3 soatdan keyin boʻlgani maʼqul. Palov va boshqa taomlar kaloriyasi [«Kaloriyalar» boʻlimida](/uz/kaloriya/).
+
+Kletchatkadan ehtiyot boʻling. Yugurishdan bir soat oldin katta kosa loviya yoki xom sabzavot koʻpincha qorinda ogʻirlik beradi.
+
+Litrlab shirin gazli ichimlik va energetiklar ham yaxshi tanlov emas. Ularda uglevod bor, lekin bir martada koʻp shakar va och qoringa kofein koʻpchilikda avval kuch, keyin holsizlik beradi.
+
+Va eng muhimi, yangi narsa yemang. Muhim mashgʻulot yoki musobaqa oldidan oʻzingizda sinab koʻrgan narsani yeng.
 
 ## Mashgʻulot ertalab och qoringa boʻlsa
 
-Sokin mashgʻulot — yengil yugurish, piyoda yurish, choʻzilish — uchun, agar odatlangan boʻlsangiz va oʻzingizni yaxshi his qilsangiz, och qoringa ham mumkin. Ogʻir vaznli kuch mashgʻuloti yoki intervallar uchun nimadir yegan maʼqul: 20–30 daqiqa oldin banan yoki ikkita finik va suv.
+Sokin mashgʻulotni (yengil yugurish, piyoda yurish, choʻzilish) odatlangan va oʻzingizni yaxshi his qilsangiz, och qoringa ham qilish mumkin. Ogʻir vaznli kuch mashgʻuloti yoki intervallar oldidan nimadir yegan maʼqul. 20–30 daqiqa oldin banan yoki ikkita finik va suv yetarli.
 
 ## Mashgʻulotdan keyin
 
@@ -103,6 +103,6 @@ Yuklamadan keyin mushaklarni tiklash uchun oqsil va zaxiralarni toʻldirish uchu
 
 ## Agar ozayotgan boʻlsangiz
 
-Mashgʻulot oldidan tamaddi «ortiqcha» kaloriya emas, balki kunlik meʼyorning bir qismi. Zaldan bir soat oldin yeyilgan banan, umumiy hisobga kiritilsa, defitsitga (sarflaganingizdan kam yeyish) bemalol sigʻadi. Ovqatsiz mashgʻulot koʻpincha sustroq oʻtadi, kechqurun esa koʻproq yegisi keladi. Defitsitni qanday hisoblash — «[Kaloriya defitsiti: qancha kerak](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/)» qoʻllanmasida.
+Mashgʻulot oldidan tamaddi kunlik meʼyorga kiradi, ortiqcha kaloriya boʻlmaydi. Zaldan bir soat oldin yeyilgan banan umumiy hisobga kiritilsa, defitsitga (sarflaganingizdan kam yeyish) bemalol sigʻadi. Ovqatsiz mashgʻulot koʻpincha sustroq oʻtadi, kechqurun esa koʻproq yegisi keladi. Defitsitni qanday hisoblash «[Kaloriya defitsiti: qancha kerak](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/)» qoʻllanmasida yozilgan.
 
-Zalga endi qatnay boshlagan boʻlsangiz — nimadan boshlash kerakligi «[Yangi boshlovchilar uchun zalda mashgʻulotlar](/uz/zhurnal/trenirovki-v-zale-dlya-nachinayushchih/)» qoʻllanmasida.
+Zalga endi qatnay boshlaganmisiz? Nimadan boshlash kerakligi «[Yangi boshlovchilar uchun zalda mashgʻulotlar](/uz/zhurnal/trenirovki-v-zale-dlya-nachinayushchih/)» qoʻllanmasida.

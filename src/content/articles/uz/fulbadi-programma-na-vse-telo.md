@@ -17,17 +17,17 @@ sources:
     url: https://doi.org/10.1249/MSS.0b013e3181915670
   - title: "WHO — Physical activity: fact sheet"
     url: https://www.who.int/news-room/fact-sheets/detail/physical-activity
+updated: 2026-12-24
 draft: false
 ---
 
-Fulbadi (inglizcha full body — «butun tana») — bitta mashgʻulotda barcha yirik mushaklarni ishlatish: oyoq, orqa, koʻkrak, yelka va press. Bu format zalga haftasiga 2–3 marta borib, ikki soatlik mashgʻulotlarsiz natija istagan koʻpchilikka mos. Quyida u qanday tuzilgani, ikki tayyor mashgʻulot va jadval.
+Fulbadi (inglizcha full body, «butun tana») bitta mashgʻulotda barcha yirik mushaklarni ishlatish demak: oyoq, orqa, koʻkrak, yelka va press. Bu format zalga haftasiga 2–3 marta borib, ikki soatlik mashgʻulotlarsiz natija istagan koʻpchilikka mos. Quyida u qanday tuzilgani, ikki tayyor mashgʻulot va jadvalni koʻrasiz.
 
 ## Fulbadi kimga mos
 
-- **Yangi boshlovchilarga.** Amerika sport tibbiyoti kolleji (ACSM) yangi boshlovchilarga aynan haftasiga 2–3 marta butun tana mashgʻulotini tavsiya qiladi.
-- **Band odamlarga.** Ish yoki safar tufayli mashgʻulotni oʻtkazib yuborsangiz, splitdagidek biror mushak butun hafta yuklamasiz qolmaydi.
-- **Ozayotganlarga.** Yirik koʻp boʻgʻimli mashqlar koʻproq energiya sarflaydi va kaloriya tanqisligida mushaklarni saqlaydi.
-- **Kuch va massa istaganlarga**, lekin zalga faqat 2–3 marta bora oladiganlarga. Fulbadi har bir mushakka haftasiga ikki-uch marta yuklama beradi.
+Yangi boshlovchilarga fulbadi eng mos. Amerika sport tibbiyoti kolleji (ACSM) aynan haftasiga 2–3 marta butun tana mashgʻulotini tavsiya qiladi. Band odamlarga ham qulay. Ish yoki safar tufayli mashgʻulotni oʻtkazib yuborsangiz, splitdagidek biror mushak butun hafta yuklamasiz qolmaydi.
+
+Ozayotganlarga yirik koʻp boʻgʻimli mashqlar kerak, chunki ular koʻproq energiya sarflaydi va kaloriya tanqisligida mushaklarni saqlaydi. Kuch va massa istasangiz-u, zalga faqat 2–3 marta bora olsangiz, fulbadi har bir mushakka haftasiga ikki-uch marta yuklama beradi.
 
 Katta hajmda ishlaydigan tajribali sportchilarga baʼzan split qulayroq: bitta mashgʻulotga har mushakka 6–8 yondashuvni sigʻdirish qiyin. Lekin dastlabki 1–2 yil uchun fulbadi deyarli hammasini qoplaydi.
 
@@ -41,7 +41,7 @@ Katta hajmda ishlaydigan tajribali sportchilarga baʼzan split qulayroq: bitta m
 | Mashgʻulot davomiyligi | 50–70 daq | 45–75 daq |
 | Kimga | yangi boshlovchi, oʻrta daraja, bandlar | tajribalilar, vaqti borlar |
 
-Tadqiqotlar koʻrsatadiki, haftadagi yondashuvlar soni bir xil boʻlsa, ikkala usulda ham mushaklar taxminan bir xil oʻsadi. Shuning uchun hayotingizga qulayroq sigʻadiganini tanlang. Barqaror ravishda faqat 3 marta bora olsangiz — bu fulbadi.
+Tadqiqotlar koʻrsatadiki, haftadagi yondashuvlar soni bir xil boʻlsa, ikkala usulda ham mushaklar taxminan bir xil oʻsadi. Hayotingizga qulayroq sigʻadiganini tanlang. Barqaror ravishda faqat 3 marta bora olsangiz, bu fulbadi.
 
 ## A mashgʻuloti
 
@@ -67,13 +67,13 @@ Tadqiqotlar koʻrsatadiki, haftadagi yondashuvlar soni bir xil boʻlsa, ikkala u
 | [Blokda arqon bilan qoʻllarni yozish](/uz/uprazhnenie/razgibanie-ruk-na-bloke-s-kanatom/) | 2 × 10–12 | 60 soniya |
 | [Yon planka](/uz/uprazhnenie/bokovaya-planka/) | 2 × 30 soniya har tomonga | 45 soniya |
 
-Mashgʻulot ichidagi tartib muhim: avval kuch bor paytda ogʻir koʻp boʻgʻimli mashqlar, oxirida — izolyatsiya va press. Birinchi mashqdan oldin 5–10 daqiqa qizishish va 2–3 yengil yondashuv.
+Mashgʻulot ichidagi tartib muhim. Avval kuch bor paytda ogʻir koʻp boʻgʻimli mashqlar, oxirida izolyatsiya va press. Birinchi mashqdan oldin 5–10 daqiqa qizishish va 2–3 yengil yondashuv kerak.
 
 Shtanga boʻlmasa yoki u bilan oʻtirib-turishdan qoʻrqsangiz, A mashgʻulotida oʻtirib-turishni goblet bilan, yotib jimni [gantel bilan yotib jim](/uz/uprazhnenie/zhim-ganteley-lezha/) bilan almashtirish mumkin. Jihozsiz uy uchun alohida [4 haftalik dastur](/uz/zhurnal/trenirovki-doma-bez-inventarya-4-nedeli/) bor.
 
 ## 2 va 3 kunlik jadval
 
-**Haftasiga 3 marta** — mashgʻulotlar navbatlashadi, har hafta tartib oʻzgaradi:
+**Haftasiga 3 marta.** Mashgʻulotlar navbatlashadi, har hafta tartib oʻzgaradi.
 
 | Hafta | Du | Chor | Ju |
 |---|---|---|---|
@@ -82,39 +82,36 @@ Shtanga boʻlmasa yoki u bilan oʻtirib-turishdan qoʻrqsangiz, A mashgʻulotida
 | 3 | A | B | A |
 | 4 | B | A | B |
 
-**Haftasiga 2 marta** — har hafta A va B, masalan seshanba va shanba. Hajm tushib ketmasligi uchun har mashqqa bittadan yondashuv qoʻshish mumkin.
+**Haftasiga 2 marta.** Har hafta A va B, masalan seshanba va shanba. Hajm tushib ketmasligi uchun har mashqqa bittadan yondashuv qoʻshing.
 
-Mashgʻulotlar orasida kamida bir kun dam. Dam kunlari yurish, suzish, velosiped foydali: yengil faollik tiklanishni tezlashtiradi.
+Mashgʻulotlar orasida kamida bir kun dam. Dam kunlari yurish, suzish, velosiped foydali, yengil faollik tiklanishni tezlashtiradi.
 
 ## Vaznni qanday oshirish kerak
 
-Yuklama asta-sekin oshirilmasa, tana moslashadi va oʻzgarishdan toʻxtaydi. Eng oddiy usul — ikki bosqichli progressiya:
+Yuklama asta-sekin oshirilmasa, tana moslashadi va oʻzgarishdan toʻxtaydi. Eng oddiy usul ikki bosqichli progressiya deyiladi.
 
 1. Har mashqda oraliq bor, masalan 8–12.
 2. Barcha yondashuvlarda 12 ni bajarmaguningizcha bitta vazn bilan ishlaysiz.
 3. Keyingi safar eng kichik qadamni qoʻshasiz (shtangaga 2,5 kg, gantelga 1–2 kg) va yana 8 dan boshlaysiz.
 
-Kuch boʻyicha moʻljal: yondashuv oxirida «zaxirada» 1–3 takror qoladi. Juda yengil yondashuvlar kam beradi, oʻtirib-turish va tortishda butunlay charchaguncha qilish — ortiqcha xavf. Turli maqsadlar uchun qancha qilish haqida batafsil — [yondashuv va takrorlar](/uz/zhurnal/skolko-podhodov-i-povtoreniy-delat/) qoʻllanmasida. Jimdagi ish vaznlarini [jim kalkulyatorida](/uz/kalkulyator/zhim/) taxmin qilish qulay.
+Kuch boʻyicha moʻljal shunday: yondashuv oxirida «zaxirada» 1–3 takror qoladi. Juda yengil yondashuvlar kam beradi, oʻtirib-turish va tortishda butunlay charchaguncha qilish ortiqcha xavf tugʻdiradi. Turli maqsadlar uchun qancha qilish haqida [yondashuv va takrorlar](/uz/zhurnal/skolko-podhodov-i-povtoreniy-delat/) qoʻllanmasida batafsil yozilgan. Jimdagi ish vaznlarini [jim kalkulyatorida](/uz/kalkulyator/zhim/) taxmin qilish qulay.
 
 ## Massa va ozish uchun fulbadi
 
-Dastur bitta, farq — ovqatlanishda.
+Dastur bitta, farq ovqatlanishda.
 
-- **Massa uchun:** meʼyordan 200–400 kkal koʻp yeng, oqsil har kg vaznga 1,6–2 g. Ikki yondashuvli mashqlarga uchinchisini qoʻshish mumkin.
-- **Ozish uchun:** meʼyordan 300–500 kkal kam yeng, oqsil xuddi shunday yuqori. Vaznlarni saqlashga harakat qiling — shunda yogʻ ketadi, mushaklar qoladi.
+Massa uchun meʼyordan 200–400 kkal koʻp yeng, oqsil har kg vaznga 1,6–2 g. Ikki yondashuvli mashqlarga uchinchisini qoʻshish mumkin. Ozish uchun meʼyordan 300–500 kkal kam yeng, oqsil xuddi shunday yuqori boʻlsin. Vaznlarni saqlashga harakat qiling, shunda yogʻ ketadi, mushaklar qoladi.
 
-Kaloriya meʼyorini [kaloriya kalkulyatori](/uz/kalkulyator/kalorii/), oqsilni — [oqsil kalkulyatori](/uz/kalkulyator/belok/) hisoblaydi. Oʻzbek dasturxoni ikkala variantga ham yaxshi mos keladi, gap faqat porsiyada: lagʻmon, shoʻrva, palov, kabob — raqamlarga sigʻsa, hammasi mumkin.
+Kaloriya meʼyorini [kaloriya kalkulyatori](/uz/kalkulyator/kalorii/), oqsilni [oqsil kalkulyatori](/uz/kalkulyator/belok/) hisoblaydi. Oʻzbek dasturxoni ikkala variantga ham yaxshi mos keladi, gap faqat porsiyada. Lagʻmon, shoʻrva, palov, kabob, raqamlarga sigʻsa, hammasi mumkin.
 
 ## Fulbadidagi koʻp uchraydigan xatolar
 
-- **Juda koʻp mashq.** Bir mashgʻulotda 10–12 mashq uni ikki soatga choʻzadi va oxirgilari yarim kuch bilan bajariladi. 6–8 ta yetarli.
-- **Bir kunda ogʻir oʻtirib-turish va ogʻir stanovaya.** Ikkalasi ham belga yuk beradi. Shuning uchun dasturda ular ajratilgan: A da oʻtirib-turish, ikkinchi yarmida yengil rumincha tortish.
-- **Progressiya yoʻq.** Oylab bir xil vazn — bir xil natija.
-- **Oyoqni «keyinga» qoldirish.** Oyoq birinchi turadi, chunki bu eng yirik mushaklar va eng ogʻir mashqlar.
-- **Damdan voz kechish.** Ketma-ket uch kun fulbadi deyarli har doim charchoq va qotib qolgan vaznlar bilan tugaydi.
+Eng koʻp uchraydigan xato: juda koʻp mashq. Bir mashgʻulotda 10–12 mashq uni ikki soatga choʻzadi va oxirgilari yarim kuch bilan bajariladi. 6–8 ta yetarli. Ikkinchi xato, bir kunda ogʻir oʻtirib-turish va ogʻir stanovaya, ikkalasi ham belga yuk beradi. Shuning uchun dasturda ular ajratilgan, A da oʻtirib-turish, ikkinchi yarmida yengil rumincha tortish.
+
+Progressiyasiz natija oʻzgarmaydi. Oylab bir xil vazn bir xil natija beradi. Oyoqni «keyinga» qoldirmang. Oyoq birinchi turadi, chunki bu eng yirik mushaklar va eng ogʻir mashqlar. Damdan ham voz kechmang. Ketma-ket uch kun fulbadi deyarli har doim charchoq va qotib qolgan vaznlar bilan tugaydi.
 
 ## Dasturni qancha ushlab turish kerak
 
-8–12 hafta — normal muddat. Vaznlar oʻsishda davom etsa, hech narsani oʻzgartirish kerak emas: progress bor ekan, dastur ishlaydi. Toʻxtab qolsangiz — avval uyqu, ovqatni tekshiring va yengil hafta qiling. Bu ham yordam bermasa, mashqlarni almashtiring yoki 4 kunlik splitga oʻting.
+8–12 hafta normal muddat hisoblanadi. Vaznlar oʻsayotgan boʻlsa, hech narsani oʻzgartirish kerak emas, progress bor ekan, dastur ishlaydi. Toʻxtab qolsangiz, avval uyqu va ovqatni tekshiring va yengil hafta qiling. Bu ham yordam bermasa, mashqlarni almashtiring yoki 4 kunlik splitga oʻting.
 
-Jarohat, bel yoki tizza ogʻrigʻi, gipertoniya yoki boshqa surunkali kasalliklar boʻlsa — dasturni shifokor bilan kelishing va yengil vaznlardan boshlang.
+Jarohat, bel yoki tizza ogʻrigʻi, gipertoniya yoki boshqa surunkali kasalliklar boʻlsa, dasturni shifokor bilan kelishing va yengil vaznlardan boshlang.
