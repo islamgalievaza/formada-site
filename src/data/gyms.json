@@ -6827,11 +6827,81 @@
    "ru": "Бухара Сити, напротив ТУРОН",
    "uz": "Buxoro, Buxara Siti, naprotiv TURON"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 50 017 07 77",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/musclefit_uz/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "по акции 360 000",
+     "uz": "aksiyada 360 000"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/musclefit_uz/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "по акции 960 000",
+     "uz": "aksiyada 960 000"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/musclefit_uz/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "по акции 1 620 000",
+     "uz": "aksiyada 1 620 000"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/musclefit_uz/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "по акции 2 400 000",
+     "uz": "aksiyada 2 400 000"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/musclefit_uz/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "за день",
+     "uz": "bir kunlik"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/bukhara/studios/321-muscle-fit",
    "checked": "2026-12-14"
@@ -6848,7 +6918,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены и часы из профиля клуба в Instagram, могли измениться. Акция — скидка 40% на первый месяц, действует ли она сейчас, уточняйте в клубе.",
+   "uz": "Narxlar va ish vaqti klubning Instagram sahifasidan olingan, oʻzgargan boʻlishi mumkin. Aksiya — birinchi oyga 40% chegirma, hozir amal qilishini klubdan aniqlang."
+  }
  },
  {
   "slug": "miss-fitness",
