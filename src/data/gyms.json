@@ -23418,25 +23418,25 @@
     }
    },
    {
-    "kind": "trainer",
+    "kind": "other",
     "amount": 300000,
     "source": "https://www.instagram.com/golfacademy_uz/",
     "checked": "2026-12-23",
     "byClub": true,
     "note": {
-     "ru": "30 минут",
-     "uz": "30 daqiqa"
+     "ru": "занятие с тренером, 30 минут",
+     "uz": "murabbiy bilan, 30 daqiqa"
     }
    },
    {
-    "kind": "trainer",
+    "kind": "other",
     "amount": 500000,
     "source": "https://www.instagram.com/golfacademy_uz/",
     "checked": "2026-12-23",
     "byClub": true,
     "note": {
-     "ru": "1 час",
-     "uz": "1 soat"
+     "ru": "занятие с тренером, 1 час",
+     "uz": "murabbiy bilan, 1 soat"
     }
    },
    {

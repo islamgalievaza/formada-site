@@ -16,8 +16,8 @@ for g in gs:
             p("month", 2200000, "тариф B, включено 5 игр Screen Golf", "B tarifi, 5 marta Screen Golf kiritilgan"),
             p("6m", 9000000),
             p("year", 16000000, "шкаф бесплатно", "shkaf bepul"),
-            p("trainer", 300000, "30 минут", "30 daqiqa"),
-            p("trainer", 500000, "1 час", "1 soat"),
+            p("other", 300000, "занятие с тренером, 30 минут", "murabbiy bilan, 30 daqiqa"),
+            p("other", 500000, "занятие с тренером, 1 час", "murabbiy bilan, 1 soat"),
             p("other", 100000, "Screen Golf, 9 полей, с человека", "Screen Golf, 9 maydon, bir kishi uchun"),
             p("other", 150000, "Screen Golf, 18 полей, с человека", "Screen Golf, 18 maydon, bir kishi uchun")]
         g["priceNote"] = {"ru": "Личный шкаф — 120 000 сум в месяц.",
