@@ -835,13 +835,17 @@
   "prices": [],
   "source": {
    "url": "https://chekhov.uz/clubs/underground",
-   "checked": "2026-12-03"
+   "checked": "2026-12-24"
   },
   "confidence": "high",
   "geo": {
    "lat": 41.328739,
    "lon": 69.323359,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Первое занятие бесплатно. Цены клуб не публикует, но тарифы известны: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00.",
+   "uz": "Birinchi mashgʻulot bepul. Klub narxlarni eʼlon qilmaydi, lekin tariflar maʼlum: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00."
   }
  },
  {
@@ -1668,14 +1672,15 @@
   "prices": [],
   "source": {
    "url": "https://chekhov.uz/clubs/sagban",
-   "checked": "2026-12-03"
+   "checked": "2026-12-24"
   },
   "confidence": "high",
   "geo": {
    "lat": 41.344128,
    "lon": 69.232432,
    "exact": true
-  }
+  },
+  "phone2": "+998 55 514 77 88"
  },
  {
   "slug": "befit-sky",
@@ -14438,17 +14443,35 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, улица Кушбеги, 46",
-   "uz": "Toshkent, Kushbegi koʻchasi, 46, Qoʻshimcha kontekst uchun maydon nomi: address_details"
+   "ru": "Ташкент, улица Кушбеги, 46, цокольный этаж",
+   "uz": "Toshkent, Qushbegi koʻchasi, 46, yertoʻla qavati"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 97 188 14 00",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "from": true,
+    "source": "https://2gis.uz/tashkent/search/Fitness%20Planet",
+    "checked": "2026-12-24"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/72-fitness-planet",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -14462,7 +14485,8 @@
    "ac",
    "shower",
    "water"
-  ]
+  ],
+  "phone2": "+998 99 816 14 00"
  },
  {
   "slug": "b7gym",
@@ -15933,14 +15957,24 @@
    "ru": "Ташкент, проспект Бунёдкор, 64/1",
    "uz": "Toshkent, Bunyodkor prospekti, 64/1"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 33 766 33 33",
   "bookingUrl": null,
   "instagram": null,
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/138-level-gym",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -21360,7 +21394,17 @@
    "ru": "Ташкент, улица Фурката, 27",
    "uz": "Toshkent, Furkat koʻchasi, 27"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sh"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 90 345 00 54",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/wellness_fitness_gym/",
@@ -21488,7 +21532,7 @@
   ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1709-wellness-fitness",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -21503,7 +21547,8 @@
   "priceNote": {
    "ru": "Цены из прайса клуба в Instagram (опубликован около августа 2026) — могли измениться, уточняйте у клуба.",
    "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil avgust atrofida) — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
-  }
+  },
+  "phone2": "+998 71 245 90 60"
  },
  {
   "slug": "trenajerniy-zal-cutler",
@@ -21813,10 +21858,18 @@
   "phone": "+998 90 936 22 22",
   "bookingUrl": null,
   "instagram": null,
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 300000,
+    "from": true,
+    "source": "https://2gis.uz/tashkent/firm/70000001036790880",
+    "checked": "2026-12-24"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1746-freedom-gym",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -28560,17 +28613,27 @@
    "dance"
   ],
   "address": {
-   "ru": "Ташкент, улица Нукус, 27А",
-   "uz": "Toshkent, Nukus koʻchasi, 27A"
+   "ru": "Ташкент, улица Нукус, 27А, 3 этаж",
+   "uz": "Toshkent, Nukus koʻchasi, 27A, 3-qavat"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Tu-Sa",
+    "days": {
+     "ru": "Вт–Сб",
+     "uz": "Se–Sh"
+    },
+    "open": "07:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 93 474 03 70",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ladyonly_fitnes/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2227-lady-only",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -28578,7 +28641,8 @@
    "lon": 69.263029,
    "exact": true
   },
-  "women": true
+  "women": true,
+  "phone2": "+998 99 805 22 99"
  },
  {
   "slug": "horse-arena",
@@ -29454,17 +29518,27 @@
    "ice"
   ],
   "address": {
-   "ru": "Ташкент, улица Нодиры, 4",
-   "uz": "Toshkent, Nodira koʻchasi, 4"
+   "ru": "Ташкент, улица Нодиры, 4, ТЦ Riviera, 3 этаж",
+   "uz": "Toshkent, Nodira koʻchasi, 4, Riviera savdo markazi, 3-qavat"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:30",
+    "close": "21:20"
+   }
+  ],
   "phone": "+998 77 404 11 75",
   "bookingUrl": null,
   "instagram": null,
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2323-ледовый-каток-riviera-mall",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {

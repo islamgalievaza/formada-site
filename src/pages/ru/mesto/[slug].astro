@@ -4,10 +4,10 @@ import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../crumbs';
-import { places, CITIES, CATS, distKm, rich, type Place } from '../../../data/places';
+import { places, placePages, CITIES, CATS, distKm, rich, type Place } from '../../../data/places';
 import { placeIndexable } from '../../../data/seo';
 import { districts, tashkentGyms } from '../../../data';
-export function getStaticPaths() { return places.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+export function getStaticPaths() { return placePages.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
 const { p } = Astro.props as { p: Place };
 const C = CITIES[p.city]; const K = CATS[p.category];
 const near = places.filter((q) => q.slug !== p.slug).map((q) => ({ q, d: distKm(p, q) })).filter((x) => x.d < 5).sort((a, b) => a.d - b.d).slice(0, 6);
@@ -32,6 +32,7 @@ const sum = (v: number) => v.toLocaleString('ru-RU').replace(/\u00a0/g, ' ');
 const desc0 = `${p.name.ru} — ${K.ru.toLowerCase()} ${where}`;
 const desc = dGyms.length >= 2 ? `${desc0}${dist ? `, район ${dist.ru}` : ''}${p.address ? `, ${p.address}` : ''}. Адрес на карте и ближайшие фитнес-залы с ценами: абонемент от ${sum(Math.min(...mins))} сум в месяц.` : `${p.name.ru} — ${K.ru.toLowerCase()} ${where}${p.address ? `, ${p.address}` : ''}. Адрес на карте${p.opening_hours ? ', часы работы' : ''}${p.phone ? ', телефон' : ''} и что рядом.`;
 const X = p.extra;
+if (p.gone) ld.length = 1; // закрытое место не размечаем как работающее
 const xFaq = X?.faq?.ru ?? [];
 if (xFaq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: xFaq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } as any);
 ---

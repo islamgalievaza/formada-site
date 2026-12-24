@@ -25,6 +25,8 @@ export type Gym = {
   phone2?: string;
   /** 14.12: карточка в Google Картах (ссылка, рейтинг), закрыт навсегда / временно */
   gmaps?: { url: string; title?: string; rating?: number; reviews?: number; checked?: string }; closed?: boolean; tempClosed?: boolean;
+  /** 24.12: клуб закрылся, но страницу люди ищут — оставляем её с честной пометкой и залами рядом; в списках не показываем. Дата проверки */
+  gone?: string;
 };
 type Extra = { hours?: Gym['hours']; website?: string; phone?: string; closed?: boolean; gmaps?: Gym['gmaps']; prices?: Gym['prices'] };
 /** 14.12: наложение из открытых источников (Google Карты, сайты клубов) — gyms.json не трогаем.
@@ -52,7 +54,7 @@ export const allAreas = districtsRaw as District[];
 export const districts = allAreas.filter((d) => !d.city);
 /** Демо-зал виден только при разработке и никогда не попадает в сборку для сайта. */
 export const gymPages = [...(gymsRaw as Gym[]).map(mergeExtra), ...(gymsGmaps as Gym[])].filter((g) => (import.meta.env.DEV || !g.demo) && !g.closed);
-export const gyms = gymPages.filter((g) => !g.duplicateOf);
+export const gyms = gymPages.filter((g) => !g.duplicateOf && !g.gone);
 export const MIN_GYMS = 3;
 export const gymsIn = (d: string) => gyms.filter((g) => g.district === d);
 export const cityOf = (g: Gym) => g.city ?? 'tashkent';

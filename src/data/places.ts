@@ -7,6 +7,7 @@ export type Place = {
   lat: number; lon: number; address?: string | null; phone?: string | null; website?: string | null; instagram?: string | null; telegram?: string | null;
   opening_hours?: string | null; sports?: string[]; source: string;
   extra?: PlaceExtra; // 23.12 SEO-завод: проверенные цены, FAQ и свой title — только из открытого источника с датой
+  gone?: string; // 24.12: место закрылось (дата проверки): страница остаётся с пометкой, в списках не показываем
   near?: string | null; // ориентир по координатам OSM (обратный геокодинг), если нет адреса; на индексацию не влияет
 };
 export const CITIES: Record<string, { ru: string; in: string; uz: string }> = {
@@ -37,7 +38,8 @@ export const CATS: Record<string, { ru: string; many: string; icon: string; colo
   shop: { ru: 'Спорттовары', many: 'Магазины спорттоваров', icon: 'barbell', color: '#5b6961' },
   other_sport: { ru: 'Спорт', many: 'Другие спортивные места', icon: 'run', color: '#5b6961' },
 };
-export const places = (raw as Place[]).filter((p) => p.slug && p.name?.ru && CITIES[p.city] && CATS[p.category]);
+export const placePages = (raw as Place[]).filter((p) => p.slug && p.name?.ru && CITIES[p.city] && CATS[p.category]);
+export const places = placePages.filter((p) => !p.gone);
 export const inCity = (c: string) => places.filter((p) => p.city === c);
 export const cityCats = (c: string) => Object.keys(CATS).filter((k) => places.some((p) => p.city === c && p.category === k));
 export const MIN_LIST = 2; // список «категория в городе» индексируем от 2 мест

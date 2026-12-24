@@ -10972,19 +10972,39 @@
   "city": "tashkent",
   "lat": 41.285274,
   "lon": 69.262833,
-  "address": "Damariq ko'chasi, 1A",
+  "address": "ул. Дамарик, 1А",
   "phone": null,
-  "website": "http://Worldgym.uz",
+  "website": null,
   "instagram": null,
   "telegram": null,
-  "opening_hours": "Mo-Su 07:00-22:00",
+  "opening_hours": null,
   "sports": [
    "gym",
    "fitness",
    "crossfit"
   ],
   "source": "OpenStreetMap",
-  "district": "yakkasaroy"
+  "district": "yakkasaroy",
+  "gone": "2026-12-24",
+  "extra": {
+   "title": {
+    "ru": "World Gym на Дамарик закрылся: какие залы работают рядом",
+    "uz": "World Gym (Damariq) yopilgan: yaqin atrofda qaysi zallar ishlaydi"
+   },
+   "desc": {
+    "ru": "Клуб World Gym на Дамарик в Ташкенте больше не работает. Показываем действующие залы рядом: цены, часы, расстояние.",
+    "uz": "Toshkentdagi Damariq koʻchasidagi World Gym endi ishlamaydi. Yaqin atrofdagi ishlayotgan zallar: narxlar, ish vaqti, masofa."
+   },
+   "lead": {
+    "ru": "Клуб больше не работает: на Яндекс Картах он отмечен как закрытый. Проверили 24.12.2026. Ниже — действующие залы рядом.",
+    "uz": "Klub endi ishlamaydi: Yandex Xaritada yopilgan deb belgilangan. 24.12.2026 kuni tekshirildi. Quyida — yaqin atrofdagi ishlayotgan zallar."
+   },
+   "src": {
+    "name": "Яндекс Карты",
+    "url": "https://yandex.uz/maps/?text=World%20Gym%20Ташкент",
+    "checked": "2026-12-24"
+   }
+  }
  },
  {
   "slug": "wut-sports-hall-food-court-tashkent",
@@ -13761,7 +13781,22 @@
   "opening_hours": null,
   "sports": [],
   "source": "OpenStreetMap",
-  "district": "uchtepa"
+  "district": "uchtepa",
+  "extra": {
+   "title": {
+    "ru": "Фитнес-зал на улице Ширин, Учтепа: адрес и залы рядом с ценами",
+    "uz": "Shirin koʻchasidagi fitnes zal, Uchtepa: manzil va yaqin zallar narxi"
+   },
+   "lead": {
+    "ru": "На карте здесь отмечен тренажёрный зал без названия и телефона, поэтому перед визитом лучше выбрать запасной вариант. На этой же улице работает Green Gym: Ширин, 54, ежедневно 15:00–23:00, +998 97 764 24 57.",
+    "uz": "Xaritada bu yerda nomi va telefoni koʻrsatilmagan trenajyor zali belgilangan, shuning uchun borishdan oldin zaxira variant tanlagan maʼqul. Shu koʻchada Green Gym ishlaydi: Shirin, 54, har kuni 15:00–23:00, +998 97 764 24 57."
+   },
+   "src": {
+    "name": "Яндекс Карты",
+    "url": "https://yandex.uz/maps/org/green_gym/232390036020/",
+    "checked": "2026-12-24"
+   }
+  }
  },
  {
   "slug": "trenazhernyy-zal-tashkent",

@@ -4,10 +4,10 @@ import Base from '../../../layouts/Base.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { crumbsLd } from '../../../crumbs';
-import { places, CITIES, CATS, CATS_UZ, cityInUz, distKm, rich, placeNameUz, type Place } from '../../../data/places';
+import { places, placePages, CITIES, CATS, CATS_UZ, cityInUz, distKm, rich, placeNameUz, type Place } from '../../../data/places';
 import { placeIndexable } from '../../../data/seo';
 import { districts, tashkentGyms } from '../../../data';
-export function getStaticPaths() { return places.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+export function getStaticPaths() { return placePages.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
 const { p } = Astro.props as { p: Place };
 const C = CITIES[p.city]; const K = CATS[p.category]; const KU = CATS_UZ[p.category];
 const name = placeNameUz(p);
@@ -34,6 +34,7 @@ const hoursShort = p.opening_hours ? (p.opening_hours.trim() === '24/7' ? 'kecha
 const title = dist ? `${name} — ${dist.uz} tumani, Toshkent | Formada` : `${name} — ${where} ${KU.one.toLowerCase()} | Formada`;
 const desc = `${name} — ${where} ${KU.one.toLowerCase()}${dist ? `, ${dist.uz} tumani` : ''}${p.address ? `, ${p.address}` : ''}.${hoursShort ? ` Ish vaqti: ${hoursShort}.` : ''}${dGyms.length >= 2 ? ` Yaqin zallarda oylik abonement ${sum(Math.min(...mins))} soʻmdan.` : ` Xaritadagi manzil${p.phone ? ', telefon' : ''} va yaqin atrofdagi joylar.`}`;
 const X = p.extra;
+if (p.gone) ld.length = 1; // закрытое место не размечаем как работающее
 const xFaq = X?.faq?.uz ?? [];
 if (xFaq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: xFaq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } as any);
 ---

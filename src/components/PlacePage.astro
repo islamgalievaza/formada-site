@@ -20,7 +20,7 @@ const onMap = `https://yandex.uz/maps/?pt=${p.lon},${p.lat}&z=17&l=map`;
 const type = ru ? CATS[p.category].ru : CATS_UZ[p.category].one;
 const cityName = p.city !== 'other' ? CITIES[p.city][lang] : '';
 const dist = p.city === 'tashkent' ? districts.find((d) => d.slug === (p as any).district) : undefined;
-const open = osmHours(p.opening_hours);
+const open = p.gone ? undefined : osmHours(p.opening_hours);
 const twin = twinOf(p);
 const far = (m: number) => (m < 1000 ? `${Math.round(m / 10) * 10} ${ru ? 'м' : 'm'}` : `${(m / 1000).toFixed(1).replace('.', ',')} ${ru ? 'км' : 'km'}`);
 // рядом: сначала залы с ценами того же вида, потом другие места
@@ -42,10 +42,10 @@ const back = p.city !== 'other' ? `/${lang}/sport/${p.city}/${p.category}/` : `/
     {X?.lead && <p>{X.lead[lang]}</p>}
     {X?.prices && <h2 class="sr-only">{ru ? 'Цены' : 'Narxlar'}</h2>}
     {X?.prices && <div class="gp-prices">{X.prices.map((r) => <div class="gp-tile"><span>{r.what[lang]}</span><span><b>{fmt(lang, r.amount)}</b> {ru ? 'сум' : 'soʻm'}</span></div>)}</div>}
-    {X && <p class="g-meta">{ru ? 'Часы и цены' : 'Ish vaqti va narxlar'}: <a href={X.src.url} rel="nofollow noopener">{X.src.name}</a>, {X.src.checked.split('-').reverse().join('.')}</p>}
+    {X && !p.gone && <p class="g-meta">{ru ? 'Часы и цены' : 'Ish vaqti va narxlar'}: <a href={X.src.url} rel="nofollow noopener">{X.src.name}</a>, {X.src.checked.split('-').reverse().join('.')}</p>}
     <div class="gp-acts">
       {p.phone && <a class="gp-a" href={`tel:${p.phone.split(/[;,]/)[0].replace(/[^+\d]/g, '')}`}>{ru ? 'Позвонить' : 'Qoʻngʻiroq'}</a>}
-      <a class="gp-a" href={route} rel="nofollow noopener" target="_blank"><Icon name="route" size={20} stroke={2} />{ru ? 'Маршрут' : 'Yoʻnalish'}</a>
+      {!p.gone && <a class="gp-a" href={route} rel="nofollow noopener" target="_blank"><Icon name="route" size={20} stroke={2} />{ru ? 'Маршрут' : 'Yoʻnalish'}</a>}
     </div>
     {hours && <h2 class="g-sub">{ru ? 'Часы работы' : 'Ish vaqti'}</h2>}
     {hours && <dl class="gp-week">{hours.split('; ').map((h) => { const m = h.match(/^(\D+?) (\d.*)$/); return <div><dt>{m ? m[1] : ru ? 'Каждый день' : 'Har kuni'}</dt><dd>{m ? m[2] : h}</dd></div>; })}</dl>}

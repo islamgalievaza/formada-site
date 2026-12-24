@@ -80,16 +80,20 @@ if (branches.length) faq.push(ru ? { q: `Сколько филиалов у ${gy
 const faqLd = faq.length >= 2 ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
 // SEO-завод 22.12.2026: title обещает только то, что есть в карточке (нет цен — нет «цены»); описание — сами часы, цена и адрес
 const hoursTxt = gym.hours.map((h) => `${h.days[lang]} ${h.open}–${h.close}`).join(', ');
-const street = gym.address[lang].split(', ').slice(-2).join(', ');
+// 24.12: без города и района (они уже названы), но с улицей, даже если в адресе есть этаж
+const street = gym.address[lang].split(', ').filter((x) => ![d[lang], 'Ташкент', 'Toshkent', 'Tashkent'].includes(x) && !/ (район|tumani)$/.test(x)).slice(-3).join(', ') || gym.address[lang];
 const title = gym.prices.length
   ? (ru ? `${name}: цены, часы работы, адрес — Formada` : `${name}: narxlar, ish vaqti, manzil — Formada`)
   : (ru ? `${name}, ${d.ru}${inTash && d.ru !== 'Ташкент' ? ' (Ташкент)' : ''}: часы работы, адрес${gym.phone ? ', телефон' : gym.instagram ? ', Instagram' : ''}` : `${name}, ${d.uz}${inTash && d.uz !== 'Toshkent' ? ' (Toshkent)' : ''}: ish vaqti, manzil${gym.phone ? ', telefon' : gym.instagram ? ', Instagram' : ''}`);
 const descParts = ru
   ? [`${name} — ${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
   : [`${name} — ${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
-const desc = descParts.filter(Boolean).join(' ');
+const goneDate = gym.gone ? date(lang, gym.gone).replace(/\.$/, '') : '';
+const goneTxt = gym.gone ? (ru ? `${name} больше не работает: на Яндекс Картах клуб отмечен как закрытый. Проверили ${goneDate}. Ниже — действующие залы рядом.` : `${name} endi ishlamaydi: Yandex Xaritada klub yopilgan deb belgilangan. Tekshirilgan sana: ${goneDate}. Quyida — yaqin atrofdagi ishlayotgan zallar.`) : null;
+const pageTitle = gym.gone ? (ru ? `${name} закрылся: какие залы работают рядом, ${d.ru}` : `${name} yopilgan: yaqin atrofda qaysi zallar ishlaydi, ${d.uz}`) : title;
+const desc = goneTxt ?? descParts.filter(Boolean).join(' ');
 ---
-<Base lang={lang} title={title} description={desc} route={`zal/${gym.slug}`} image={`/og/gym-${lang}-${gym.slug}.png`} noindex={!gymIndexable(gym)} jsonld={gym.demo || gym.duplicateOf ? [] : [crumbsLd(Astro.site!, items, here), ld, ...(faqLd ? [faqLd] : [])]}>
+<Base lang={lang} title={pageTitle} description={desc} route={`zal/${gym.slug}`} image={gym.gone ? '/og/default.png' : `/og/gym-${lang}-${gym.slug}.png`} noindex={!gymIndexable(gym)} jsonld={gym.demo || gym.duplicateOf ? [] : gym.gone ? [crumbsLd(Astro.site!, items, here)] : [crumbsLd(Astro.site!, items, here), ld, ...(faqLd ? [faqLd] : [])]}>
   {gym.demo && <p class="demo">{c.demo}</p>}
   <Crumbs items={items} />
   <section class="gp">
@@ -106,6 +110,8 @@ const desc = descParts.filter(Boolean).join(' ');
       <p>{gym.address[lang]}<br /><a href={href(lang, 'zallar', d.city ? (CITIES[d.city]?.topic ?? d.city) : d.slug)}>{ru ? `Все залы: ${d.ru}` : `Barcha zallar: ${d.uz}`}</a></p>
       {gym.tempClosed && <p class="g-open">{ru ? 'В Google Картах место отмечено как временно закрытое. Уточните перед визитом.' : 'Google Xaritada vaqtincha yopiq deb belgilangan. Borishdan oldin aniqlang.'}</p>}
 
+      {goneTxt && <p><b>{goneTxt}</b></p>}
+      {!gym.gone && <>
       <h2 class="sr-only">{c.prices}</h2>
       {tiles.length > 0 ? (
         <div class="gp-prices">{tiles.map((x) => <div class="gp-tile"><span>{s.priceKinds[x.kind] ?? x.kind}</span><span>{x.from && ru ? 'от ' : ''}<b>{fmt(lang, x.amount)}</b> {ru ? 'сум' : x.from ? 'soʻmdan' : 'soʻm'}</span>{x.note?.[lang] && <span class="g-meta">{x.note[lang]}</span>}</div>)}</div>
@@ -131,6 +137,7 @@ const desc = descParts.filter(Boolean).join(' ');
         <button type="button" class="btn-o fav" data-fav={JSON.stringify({ id: `gym:${gym.slug}`, t: name, u: here, k: ru ? 'Залы' : 'Zallar' })} aria-pressed="false"><Icon name="heart" size={18} stroke={2} /><span>{ru ? 'В избранное' : 'Saqlash'}</span></button>
       </div>
       {!gym.demo && <PriceReport lang={lang} slug={gym.slug} gym={gym.name.ru} known={gym.prices.length > 0} />}
+      </>}
     </div>
     {gym.geo && (
       <div class="gp-map">
@@ -148,7 +155,7 @@ const desc = descParts.filter(Boolean).join(' ');
     </section>
   )}
 
-  {faq.length >= 2 && (
+  {!gym.gone && faq.length >= 2 && (
     <section>
       <h2>{ru ? 'Частые вопросы' : 'Koʻp soʻraladigan savollar'}</h2>
       <div class="faq">{faq.map((x) => <details><summary>{x.q}</summary><p>{x.a}</p></details>)}</div>

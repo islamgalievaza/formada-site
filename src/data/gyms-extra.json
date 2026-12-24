@@ -2034,54 +2034,7 @@
    "title": "Level GYM",
    "dist": 7,
    "checked": "2026-12-14"
-  },
-  "prices": [
-   {
-    "kind": "month_day",
-    "amount": 550000,
-    "from": false,
-    "note": {
-     "ru": "VIP Half Day 07:00–15:00 (предпродажа, данные сайта)",
-     "uz": "VIP Half Day 07:00–15:00 (oldindan sotuv)"
-    },
-    "source": "https://levelgym.uz/",
-    "checked": "2026-12-14"
-   },
-   {
-    "kind": "month",
-    "amount": 770000,
-    "from": false,
-    "note": {
-     "ru": "VIP Full Day 07:00–23:00 (предпродажа)",
-     "uz": "VIP Full Day 07:00–23:00 (oldindan sotuv)"
-    },
-    "source": "https://levelgym.uz/",
-    "checked": "2026-12-14"
-   },
-   {
-    "kind": "year",
-    "amount": 3500000,
-    "from": false,
-    "note": {
-     "ru": "VIP Annual (предпродажа)",
-     "uz": "VIP Annual (oldindan sotuv)"
-    },
-    "source": "https://levelgym.uz/",
-    "checked": "2026-12-14"
-   }
-  ],
-  "hours": [
-   {
-    "code": "Mo-Su",
-    "days": {
-     "ru": "Пн–Вс",
-     "uz": "Du–Ya"
-    },
-    "open": "07:00",
-    "close": "23:00"
-   }
-  ],
-  "website": "https://levelgym.uz/"
+  }
  },
  "barq-gym": {
   "gmaps": {

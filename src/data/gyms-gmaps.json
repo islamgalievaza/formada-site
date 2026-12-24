@@ -27,7 +27,7 @@
   ],
   "phone": "+998 97 420 94 40",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=FS%20Women&query_place_id=ChIJA6xma_30rjgRTZZcKo5SowA",
@@ -592,7 +592,7 @@
   ],
   "phone": "+998 99 883 17 71",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Athletica%20Fitness%20Complex&query_place_id=ChIJ4UMjdF70rjgRcFypgzg9mRo",
@@ -745,7 +745,7 @@
   ],
   "phone": "",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Platinum%20Fitness&query_place_id=ChIJZaaAFhb1rjgRulJagK--b9A",
@@ -831,7 +831,7 @@
   ],
   "phone": "+998 90 359 80 30",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=MEGA%20FITNESS&query_place_id=ChIJLZwuQ0f1rjgRDBtKAO7eVv0",
@@ -1340,7 +1340,7 @@
   ],
   "phone": "+998 90 176 48 20",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Victory%20Fitness%20club&query_place_id=ChIJg5bD7KGNrjgR7-FUXRbzMj8",
@@ -1388,7 +1388,7 @@
   ],
   "phone": "+998 71 241 13 00",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=%22ORANGE%22%20%D0%A4%D0%98%D0%A2%D0%9D%D0%95%D0%A1-%D0%9A%D0%9B%D0%A3%D0%91&query_place_id=ChIJGX6JqWuLrjgRCR2rBRolGLk",
@@ -1417,27 +1417,20 @@
   },
   "district": "olmazor",
   "types": [
-   "gym"
+   "gym",
+   "group",
+   "stretching"
   ],
   "address": {
-   "ru": "Yangi Olmazor ko'chasi 51, Toshkent",
-   "uz": "Yangi Olmazor ko'chasi 51, Toshkent"
+   "ru": "Ташкент, улица Янги Алмазар, 51Б/1",
+   "uz": "Toshkent, Yangi Olmazor koʻchasi, 51B/1"
   },
   "hours": [
    {
-    "code": "Mo-We",
+    "code": "Mo-Su",
     "days": {
-     "ru": "Пн–Ср",
-     "uz": "Du–Ch"
-    },
-    "open": "06:00",
-    "close": "23:59"
-   },
-   {
-    "code": "Th-Su",
-    "days": {
-     "ru": "Чт–Вс",
-     "uz": "Pa–Ya"
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
     },
     "open": "06:00",
     "close": "24:00"
@@ -1446,10 +1439,18 @@
   "phone": "",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/caslfit.uz?igsh=MTlkbW84am9nZTduYQ==",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 250000,
+    "from": true,
+    "source": "https://2gis.uz/tashkent/firm/70000001116683676",
+    "checked": "2026-12-24"
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=CASL%20FIT&query_place_id=ChIJr5CkKgCNrjgRzn5dnpRVitA",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -1901,7 +1902,7 @@
   ],
   "phone": "",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Fitness%20club%20Abbos&query_place_id=ChIJzbFKVECMrjgRgyB658rDp0o",
@@ -2827,7 +2828,7 @@
   ],
   "phone": "+998 95 707 00 35",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Diva%20fitness&query_place_id=ChIJpXJmeiNhrjgR5EpxulByQac",
@@ -3379,27 +3380,17 @@
    "gym"
   ],
   "address": {
-   "ru": "Tashkent",
-   "uz": "Tashkent"
+   "ru": "Ташкент, улица Саида Барака, 16Г",
+   "uz": "Toshkent, Said Baraka koʻchasi, 16G"
   },
-  "hours": [
-   {
-    "code": "Mo-Sa",
-    "days": {
-     "ru": "Пн–Сб",
-     "uz": "Du–Sh"
-    },
-    "open": "09:00",
-    "close": "22:00"
-   }
-  ],
-  "phone": "+998 71 254 58 56",
+  "hours": [],
+  "phone": null,
   "bookingUrl": null,
   "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=World%20Gym&query_place_id=ChIJq6qqqqqLrjgR8KRc0gykYQk",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -3413,7 +3404,8 @@
    "rating": 3.8,
    "reviews": 10,
    "checked": "2026-12-14"
-  }
+  },
+  "gone": "2026-12-24"
  },
  {
   "slug": "power-house-gym",
@@ -3824,7 +3816,7 @@
   ],
   "phone": "+998 98 277 11 66",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=CrossFit%20998%20in%20Tashkent&query_place_id=ChIJ_dNFppeKrjgREGmZciAZHfU",
@@ -3967,7 +3959,7 @@
   ],
   "phone": "+998 71 283 44 18",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Sport%20Line&query_place_id=ChIJ9Q35ZVD1rjgR77xV0wiENTI",
@@ -4015,7 +4007,7 @@
   ],
   "phone": "+998 71 237 06 44",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=VOLNA&query_place_id=ChIJN7FkHND0rjgRXacYmfU0VO8",
@@ -4063,7 +4055,7 @@
   ],
   "phone": "+998 71 253 62 70",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Afina&query_place_id=ChIJLfijN1uKrjgRcedOcdotbMg",
@@ -4293,7 +4285,7 @@
   ],
   "phone": "+998 98 313 09 13",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=%D0%A6%D0%B5%D0%BD%D1%82%D1%80%20%D1%81%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8F%20Studio13&query_place_id=ChIJZ16B5wmLrjgR9QQ2BZS7ZXo",
@@ -4407,7 +4399,7 @@
   ],
   "phone": "+998 90 318 24 98",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%B5%D0%B6%D0%B2%D1%83%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81&query_place_id=ChIJc1eoS1j1rjgRRBqwpF0TRB4",
@@ -4685,11 +4677,12 @@
   },
   "district": "mirobod",
   "types": [
-   "gym"
+   "gym",
+   "boxing"
   ],
   "address": {
-   "ru": "8 проезд Мироншаха, дом16, Tashkent",
-   "uz": "8 проезд Мироншаха, дом16, Tashkent"
+   "ru": "Ташкент, 8-й проезд Мироншаха, 16",
+   "uz": "Toshkent, Mironshoh 8-tor koʻchasi, 16"
   },
   "hours": [
    {
@@ -4717,7 +4710,7 @@
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=IBA%20Fit&query_place_id=ChIJo_uWMbGLrjgRIiDlo8W4q6Y",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -6642,11 +6635,12 @@
   },
   "district": "yunusobod",
   "types": [
-   "gym"
+   "martial",
+   "kids"
   ],
   "address": {
-   "ru": "Tashkent",
-   "uz": "Tashkent"
+   "ru": "Ташкент, улица Козитарнов, 21",
+   "uz": "Toshkent, Qozitarnov koʻchasi, 21"
   },
   "hours": [
    {
@@ -6660,12 +6654,27 @@
    }
   ],
   "phone": "+998 90 999 67 27",
-  "bookingUrl": null,
+  "bookingUrl": "https://kaizenjiujitsu.uz/",
   "instagram": "https://instagram.com/kaizen_jiujitsu_academy?igshid=OGQ5ZDc2ODk2ZA==",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": false,
+    "source": "https://kaizenjiujitsu.uz/",
+    "checked": "2026-12-24"
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "from": false,
+    "source": "https://kaizenjiujitsu.uz/",
+    "checked": "2026-12-24"
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Kaizen%20Jiu%20Jitsu%20Academy&query_place_id=ChIJi8nScJ6LrjgRwGBcNkq0CsI",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -6679,6 +6688,10 @@
    "rating": null,
    "reviews": null,
    "checked": "2026-12-14"
+  },
+  "priceNote": {
+   "ru": "Первая тренировка бесплатно. Занятия в понедельник, среду и пятницу: дети 6–14 лет — 17:00–18:00, взрослые начинающие — 19:30–20:30, опытные — 20:30–21:30.",
+   "uz": "Birinchi mashgʻulot bepul. Mashgʻulotlar dushanba, chorshanba va juma kunlari: 6–14 yoshli bolalar — 17:00–18:00, yangi boshlagan kattalar — 19:30–20:30, tajribalilar — 20:30–21:30."
   }
  },
  {
@@ -6738,11 +6751,12 @@
   },
   "district": "yashnobod",
   "types": [
-   "gym"
+   "gym",
+   "crossfit"
   ],
   "address": {
-   "ru": "72 avtobus oxiri, Toshkent",
-   "uz": "72 avtobus oxiri, Toshkent"
+   "ru": "Ташкент, улица Авиасозлар, 128, 3 этаж",
+   "uz": "Toshkent, Aviasozlar koʻchasi, 128, 3-qavat"
   },
   "hours": [
    {
@@ -6757,11 +6771,19 @@
   ],
   "phone": "+998 93 877 66 55",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
-  "prices": [],
+  "instagram": "https://www.instagram.com/plaza_fcc/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 400000,
+    "from": true,
+    "source": "https://2gis.uz/tashkent/firm/70000001063816379",
+    "checked": "2026-12-24"
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=PLAZA%20FCC&query_place_id=ChIJqz7VER_1rjgRxmrGSdl3R-o",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -6775,6 +6797,10 @@
    "rating": null,
    "reviews": null,
    "checked": "2026-12-14"
+  },
+  "priceNote": {
+   "ru": "Площадь клуба — 1300 м², из них 400 м² — отдельный женский зал.",
+   "uz": "Klub maydoni — 1300 m², shundan 400 m² — alohida ayollar zali."
   }
  },
  {
@@ -7979,7 +8005,7 @@
   "hours": [],
   "phone": "",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Aziya%20Sport&query_place_id=ChIJ5ST1mF_1rjgR8MQwPQZnnjM",
@@ -8456,7 +8482,7 @@
   ],
   "phone": "+998 78 120 34 04",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=GRAND%20SPORT%20CLUB&query_place_id=ChIJzzEYcrWNrjgRH8jfdiBLoFI",
@@ -8694,11 +8720,13 @@
   },
   "district": "yunusobod",
   "types": [
-   "gym"
+   "gym",
+   "pool",
+   "boxing"
   ],
   "address": {
-   "ru": "Город Ташкент, Шайхантахурский район, КХАЙ, ул. Анхор буйи, 57А, Tashkent",
-   "uz": "Город Ташкент, Шайхантахурский район, КХАЙ, ул. Анхор буйи, 57А, Tashkent"
+   "ru": "Ташкент, набережная Анхора, 57А",
+   "uz": "Toshkent, Anhor boʻyi koʻchasi, 57A"
   },
   "hours": [
    {
@@ -8731,11 +8759,11 @@
   ],
   "phone": "+998 90 018 15 51",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/bukafit_mi/",
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Buka%20Fit%20Minor&query_place_id=ChIJB3lr6s-LrjgRtJkTN6BNQoM",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -8749,6 +8777,14 @@
    "rating": 3.6,
    "reviews": 7,
    "checked": "2026-12-14"
+  },
+  "amenities": [
+   "sauna"
+  ],
+  "phone2": "+998 90 018 33 34",
+  "priceNote": {
+   "ru": "Клуб только для мужчин. Тариф Full Time — на весь день, Half Time — по будням 07:00–16:00, в выходные 09:00–16:00. В абонемент входят зал, кардио, два бассейна, финская сауна, хаммам и зона бокса.",
+   "uz": "Klub faqat erkaklar uchun. Full Time tarifi — kun boʻyi, Half Time — ish kunlari 07:00–16:00, dam olish kunlari 09:00–16:00. Abonementga zal, kardio, ikkita basseyn, fin saunasi, hammom va boks zonasi kiradi."
   }
  },
  {
@@ -10847,8 +10883,8 @@
    "gym"
   ],
   "address": {
-   "ru": "Buxoro, Buxoro Viloyati",
-   "uz": "Buxoro, Buxoro Viloyati"
+   "ru": "Бухара, махалля Бехиштиён",
+   "uz": "Buxoro, Behishtiyon mahallasi"
   },
   "hours": [
    {
@@ -10867,7 +10903,7 @@
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=CASL%20FIT&query_place_id=ChIJz4-UNAAFUD8RpiyxipG0ohw",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -11745,27 +11781,38 @@
  },
  {
   "slug": "sauna-delfin",
-  "brand": "Сауна ДЕЛФИН",
+  "brand": "Сауна «Дельфин»",
   "name": {
-   "ru": "Сауна ДЕЛФИН",
-   "uz": "Сауна ДЕЛФИН"
+   "ru": "Сауна «Дельфин»",
+   "uz": "«Delfin» saunasi"
   },
   "district": "namangan-sh",
   "types": [
-   "gym"
+   "spa",
+   "pool"
   ],
   "address": {
-   "ru": "Namangan, Наманганская область",
-   "uz": "Namangan, Наманганская область"
+   "ru": "Наманган, 1-й микрорайон, 65",
+   "uz": "Namangan, 1-mikrorayon, 65"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "01:00"
+   }
+  ],
   "phone": "+998 95 300 79 93",
   "bookingUrl": "https://sauna-delfin.netlify.app/",
   "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B0%D1%83%D0%BD%D0%B0%20%D0%94%D0%95%D0%9B%D0%A4%D0%98%D0%9D&query_place_id=ChIJu1pig7NLuzgR0iiwcq5d6Q4",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -12557,8 +12604,8 @@
    "gym"
   ],
   "address": {
-   "ru": "Andijon, Andijon Viloyati",
-   "uz": "Andijon, Andijon Viloyati"
+   "ru": "Андижан, махалля Урикзор",
+   "uz": "Andijon, Oʻrikzor mahallasi"
   },
   "hours": [
    {
@@ -12577,7 +12624,7 @@
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=CASL%20FIT&query_place_id=ChIJ4b3WOwDtvDgRt_2scxdnpnI",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "confidence": "medium",
   "geo": {
@@ -12959,7 +13006,7 @@
   "hours": [],
   "phone": "+998 93 804 23 22",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Nangoor%20Yoga%20and%20Ayurveda&query_place_id=ChIJj2yLfNOLrjgRHEAdiaYsAwI",
@@ -13055,7 +13102,7 @@
   ],
   "phone": "+998 90 953 44 00",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/ozsport.uz/",
+  "instagram": null,
   "prices": [],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Yoga%20Federation%20of%20Uzbekistan&query_place_id=ChIJfbi0P3z1rjgRRJe_CEib0c0",
