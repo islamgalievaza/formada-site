@@ -9085,7 +9085,17 @@
    "ru": "Наманган, улица Мемор, 103E, напротив Халк та'лим булими",
    "uz": "Namangan, Memor koʻchasi, 103E, Xalq ta’lim boʻlimi roʻparasida"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 91 054 77 00",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/gym_prime_fit/",
@@ -9099,6 +9109,17 @@
     "note": {
      "ru": "через день",
      "uz": "kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/gym_prime_fit/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
     }
    },
    {
@@ -9122,10 +9143,6 @@
    "lat": 41.24483,
    "lon": 71.547468,
    "exact": true
-  },
-  "priceNote": {
-   "ru": "Клуб работает с 9:00 до 23:00. Открыт ли зал в воскресенье, уточняйте по телефону.",
-   "uz": "Klub 9:00 dan 23:00 gacha ishlaydi. Yakshanba kuni ochiqligini telefon orqali aniqlang."
   }
  },
  {
@@ -12728,11 +12745,88 @@
    "ru": "Ташкентская обл., Зангиатинский район, улица Амира Темура, 66",
    "uz": "Toshkent viloyati, Zangiatinskiy rayon, Amir Temur koʻchasi, 66"
   },
-  "hours": [],
-  "phone": "+998 87 311 09 99",
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": "+998 88 646 88 88",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/championclub.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/championclub.uz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "верховая езда, 40 минут",
+     "uz": "ot minish, 40 daqiqa"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 200000,
+    "source": "https://www.instagram.com/championclub.uz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "верховая езда, 1 час",
+     "uz": "ot minish, 1 soat"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/championclub.uz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "курс верховой езды",
+     "uz": "ot minish kursi"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/championclub.uz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "стрельба из лука, 30 минут",
+     "uz": "kamondan otish, 30 daqiqa"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/championclub.uz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "курс стрельбы из лука",
+     "uz": "kamondan otish kursi"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "source": "https://www.instagram.com/championclub.uz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "фотосессия, 1 час",
+     "uz": "fotosessiya, 1 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/9-champion-horses",
    "checked": "2026-12-14"
@@ -12746,7 +12840,12 @@
   "amenities": [
    "parking",
    "shower"
-  ]
+  ],
+  "phone2": "+998 87 311 09 99",
+  "priceNote": {
+   "ru": "В клубе можно и ездить верхом, и стрелять из лука. Как проехать, подскажут по телефону: клуб называет ориентиром Бузсув, после рынка.",
+   "uz": "Klubda ot minish ham, kamondan otish ham bor. Yoʻlni telefon orqali aytib berishadi: klub moʻljal sifatida Boʻzsuvni, bozordan oʻtgandagi joyni aytadi."
+  }
  },
  {
   "slug": "feel-by-istora-tur-mirzo-ulugbek",
