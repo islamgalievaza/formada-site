@@ -4772,7 +4772,8 @@
   "city": "bukhara",
   "types": [
    "gym",
-   "group"
+   "group",
+   "yoga"
   ],
   "address": {
    "ru": "Бухара, ул. Намозгох, 86",
@@ -4781,8 +4782,53 @@
   "hours": [],
   "phone": "+998 97 306 46 70",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/_bodywork__/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/_bodywork__/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "фитнес-микс и тренажёры, группа, 12 тренировок",
+     "uz": "fitnes-miks va trenajyorlar, guruh, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 650000,
+    "source": "https://www.instagram.com/_bodywork__/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "месяц в мини-группе 6–10 человек, 12 тренировок",
+     "uz": "6–10 kishilik mini-guruhda bir oy, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 450000,
+    "source": "https://www.instagram.com/_bodywork__/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "оздоровительная гормональная йога, месяц, группа, 12 занятий",
+     "uz": "sogʻlomlashtiruvchi gormonal yoga, bir oy, guruh, 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/_bodywork__/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "гормональная йога и гвоздестояние, мини-группа, месяц, 12 занятий",
+     "uz": "gormonal yoga va mixda turish, mini-guruh, bir oy, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/bodywork/30907025865/",
    "checked": "2026-12-14"
@@ -4792,6 +4838,10 @@
    "lat": 39.774226,
    "lon": 64.439753,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Клуб только для женщин. Занятия строго по расписанию. Фитнес: Пн, Ср, Пт — 10:00 и 11:30 (мини-группы), 15:30, 18:20, 19:40; Вт, Чт, Сб — 18:20. Йога: Вт, Чт, Сб — 9:00 и 20:00 (мини-группа). Абонемент не замораживается и не передаётся другому человеку. Есть первая пробная тренировка, цену уточняйте в клубе.",
+   "uz": "Klub faqat ayollar uchun. Mashgʻulotlar qatʼiy jadval boʻyicha. Fitnes: Du, Chor, Ju — 10:00 va 11:30 (mini-guruhlar), 15:30, 18:20, 19:40; Se, Pay, Sha — 18:20. Yoga: Se, Pay, Sha — 9:00 va 20:00 (mini-guruh). Abonement muzlatilmaydi va boshqa odamga oʻtkazilmaydi. Birinchi sinov mashgʻuloti bor, narxini klubdan aniqlang."
   }
  },
  {
@@ -7125,17 +7175,74 @@
   "city": "bukhara",
   "district": "buxoro-sh",
   "types": [
-   "gym"
+   "gym",
+   "pool",
+   "spa"
   ],
   "address": {
    "ru": "Бухара, улица Мухаммада Икбала, 7, гостиница Sahid Zaravshan",
    "uz": "Buxoro, Muhammad Iqbol koʻchasi, 7, Sahid Zaravshan mehmonxonasi"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 93 624 13 23",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/sahidzarafshonuzbekistan/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 60000,
+    "source": "https://www.instagram.com/sahidzarafshonuzbekistan/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "бассейн, 1 час",
+     "uz": "hovuz, 1 soat"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 30000,
+    "source": "https://www.instagram.com/sahidzarafshonuzbekistan/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "детский бассейн, 2–12 лет, 1 час",
+     "uz": "bolalar hovuzi, 2–12 yosh, 1 soat"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 100000,
+    "source": "https://www.instagram.com/sahidzarafshonuzbekistan/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "сауна и бассейн, 1 час, с человека",
+     "uz": "sauna va hovuz, 1 soat, bir kishi uchun"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 899000,
+    "source": "https://www.instagram.com/sahidzarafshonuzbekistan/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "SPA-пакет на компанию 3–5 человек, 3 часа",
+     "uz": "3–5 kishilik kompaniya uchun SPA-paket, 3 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/bukhara/studios/2169-sahid-zarafshon",
    "checked": "2026-12-14"
@@ -7151,7 +7258,12 @@
    "music",
    "parking",
    "hairdryer"
-  ]
+  ],
+  "phone2": "+998 65 505 55 53",
+  "priceNote": {
+   "ru": "Спа-комплекс Aquamarine при отеле, можно приходить без проживания. Цены по зимней акции, действуют до 28 февраля 2027 года. В SPA-пакет входят сауна, бассейн, фрукты, напитки и полотенца. Цену входа в тренажёрный зал уточняйте по телефону.",
+   "uz": "Mehmonxona qoshidagi Aquamarine spa-majmuasi, mehmonxonada yashamasdan ham kirish mumkin. Narxlar qishki aksiya boʻyicha, 2027-yil 28-fevralgacha amal qiladi. SPA-paketga sauna, hovuz, meva, ichimliklar va sochiqlar kiradi. Trenajyor zaliga kirish narxini telefon orqali aniqlang."
+  }
  },
  {
   "slug": "soglom-turmush-tarzi-markazi",
@@ -27336,7 +27448,17 @@
    "ru": "Ташкент, улица Чимкент, 17",
    "uz": "Toshkent, Chimkent koʻchasi, 17-uy"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "17:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 90 359 66 65",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/funky.sketchers/",
