@@ -24,10 +24,10 @@ Soʻnggi sutkadagi ikki voqea haqida qisqacha. Ikkalasi ham tashkilotlarning oʻ
 
 **Marushich «Neftchi»da qoladi.** Fargʻona klubi jamoa hujumchisi, serbiyalik Zoran Marushich amaldagi shartnomasini uzaytirganini maʼlum qildi. Yangi kelishuvning muddati va shartlari postda keltirilmagan. Klub uni jamoaning soʻnggi gʻalabalarida muhim rol oʻynagan tajribali hujumchi deb taʼriflaydi. Video post 1600 dan ortiq «yoqdi» belgisini yigʻdi.
 
-**Dzyudo chempionati — Termizda.** Oʻzbekiston dzyudo federatsiyasi maʼlumotiga koʻra, Termizda kattalar oʻrtasida Oʻzbekiston chempionati boshlanadi (postda «ertaga» deyilgan; post 23-dekabr sanasi bilan chiqqan, demak start — 24-dekabr; federatsiya jadvali boʻyicha aniqlashtiramiz). Federatsiya uni yilning oxirgi musobaqasi deb atadi. Bundan oldin murabbiy va hakamlar uchun amaliy seminar oʻtkazildi: ularga amaldagi yangi qoidalar eslatilib, amalda koʻrib chiqildi. Ishtirokchilar roʻyxati va jadval postda yoʻq.
+**Dzyudo chempionati Termizda.** Oʻzbekiston dzyudo federatsiyasi maʼlumotiga koʻra, Termizda kattalar oʻrtasida Oʻzbekiston chempionati boshlanadi (postda «ertaga» deyilgan; post 23-dekabr sanasi bilan chiqqan, demak start 24-dekabrda; federatsiya jadvali boʻyicha aniqlashtiramiz). Federatsiya uni yilning oxirgi musobaqasi deb atadi. Bundan oldin murabbiy va hakamlar uchun amaliy seminar oʻtkazildi: ularga amaldagi yangi qoidalar eslatilib, amalda koʻrib chiqildi. Ishtirokchilar roʻyxati va jadval postda yoʻq.
 
-## Keyin nima boʻladi
+## Natijalarni qachon bilamiz
 
-Marushichning shartnomasini uzaytirish — «Neftchi»ning yangi mavsum oldidan asosiy tarkibni saqlab qolish yoʻlidagi yana bir qadami; muddat va summani bilmaganimiz uchun hozircha katta baho berish erta. Dzyudo uchun Termizdagi chempionat yil finali, hakamlar seminari esa federatsiya bahsli qarorlardan qochmoqchi ekanini koʻrsatadi. Natijalarni federatsiya eʼlon qilgach, chop etamiz.
+Marushichning shartnomasini uzaytirish «Neftchi»ning yangi mavsum oldidan asosiy tarkibni saqlab qolish yoʻlidagi yana bir qadami boʻldi; muddat va summani bilmaganimiz uchun hozircha katta baho berish erta. Dzyudo uchun Termizdagi chempionat yil finali boʻladi, hakamlar seminari esa federatsiya bahsli qarorlardan qochmoqchi ekanini koʻrsatadi. Natijalarni federatsiya eʼlon qilgach, chop etamiz.
 
-Oʻqing: [Axadov — Dushanbe «Masters» sovrindori](/uz/zhurnal/ahadov-prizer-dzyudo-masters-dushanbe-2026/) va [Neʼmatov «Neftchi»da](/uz/zhurnal/nematov-neftchi-perehod-vratar-2026/).
+Oʻqing: [Axadov, Dushanbe «Masters» sovrindori](/uz/zhurnal/ahadov-prizer-dzyudo-masters-dushanbe-2026/) va [Neʼmatov «Neftchi»da](/uz/zhurnal/nematov-neftchi-perehod-vratar-2026/).
