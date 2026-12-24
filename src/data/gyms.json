@@ -11572,11 +11572,54 @@
    "ru": "Самарканд, Джамбай",
    "uz": "Samarqand, Djambay"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 94 241 00 40",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/pride.fitness_club/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/pride.fitness_club/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "для мужчин и женщин",
+     "uz": "erkaklar va ayollar uchun"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 45000,
+    "source": "https://www.instagram.com/pride.fitness_club/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "за день",
+     "uz": "bir kunlik"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/pride.fitness_club/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "акция до 31 декабря 2026 года",
+     "uz": "aksiya, 2026-yil 31-dekabrgacha"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/2127-pride-fitness-club",
    "checked": "2026-12-14"
@@ -11593,7 +11636,12 @@
    "music",
    "shower",
    "water"
-  ]
+  ],
+  "phone2": "+998 77 231 99 99",
+  "priceNote": {
+   "ru": "Зал общий для мужчин и женщин, женщинам делают скидку: размер уточняйте в клубе. Цена за год — акция из профиля клуба.",
+   "uz": "Zal erkaklar va ayollar uchun umumiy, ayollarga chegirma bor: miqdorini klubdan aniqlang. Yillik narx — klub profilidagi aksiya."
+  }
  },
  {
   "slug": "shamil-fighting-club",
@@ -23389,7 +23437,7 @@
     "close": "22:00"
    }
   ],
-  "phone": "+998 78 113 87 88",
+  "phone": "+998 93 100 88 42",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/golfacademy_uz/",
   "prices": [
@@ -23529,7 +23577,7 @@
    "ru": "Личный шкаф — 120 000 сум в месяц.",
    "uz": "Shaxsiy shkaf — oyiga 120 000 soʻm."
   },
-  "phone2": "+998 93 100 88 42"
+  "phone2": "+998 88 100 88 42"
  },
  {
   "slug": "shoot-club-ice-city",
