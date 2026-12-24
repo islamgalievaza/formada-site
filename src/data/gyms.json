@@ -8489,11 +8489,40 @@
    "ru": "Фергана, улица Бурхониддин Маргилоний, 21",
    "uz": "Fargʻona, Burxoniddin Margiloniy koʻchasi, 21"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 97 114 07 02",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/komil_fit/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/komil_fit/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "один день",
+     "uz": "bir kunlik"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 600000,
+    "source": "https://www.instagram.com/komil_fit/",
+    "checked": "2026-12-24",
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/fergana/studios/244-komil-fit",
    "checked": "2026-12-14"
@@ -8503,6 +8532,10 @@
    "lat": 40.381706,
    "lon": 71.782308,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Круглосуточный режим указан в профиле зала в Instagram. Цену на месяц уточняйте по телефону.",
+   "uz": "Kechayu kunduz ishlashi zalning Instagram sahifasida yozilgan. Oylik narxni telefon orqali aniqlang."
   }
  },
  {
@@ -11396,14 +11429,234 @@
    "gym"
   ],
   "address": {
-   "ru": "Самарканд, улица Гагарина, 87Б, г. Самарканд, ул. Гагарина, 78v",
-   "uz": "Samarqand, Gagarina koʻchasi, 87B, g. Samarkand, ul. Gagarina, 78v"
+   "ru": "Самарканд, улица Гагарина, 87В",
+   "uz": "Samarqand, Gagarin koʻchasi, 87V"
   },
-  "hours": [],
-  "phone": "+998 99 079 00 03",
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
+  "phone": "+998 91 123 00 03",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/pandagymuz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал",
+     "uz": "erkaklar zali"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал",
+     "uz": "ayollar zali"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, через день",
+     "uz": "erkaklar zali, kunora"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, через день",
+     "uz": "erkaklar zali, kunora"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, через день",
+     "uz": "erkaklar zali, kunora"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, через день",
+     "uz": "erkaklar zali, kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, VIP",
+     "uz": "erkaklar zali, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, VIP",
+     "uz": "erkaklar zali, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, VIP",
+     "uz": "erkaklar zali, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "мужской зал, VIP",
+     "uz": "erkaklar zali, VIP"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, через день",
+     "uz": "ayollar zali, kunora"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, через день",
+     "uz": "ayollar zali, kunora"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, через день",
+     "uz": "ayollar zali, kunora"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, через день",
+     "uz": "ayollar zali, kunora"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, VIP",
+     "uz": "ayollar zali, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, VIP",
+     "uz": "ayollar zali, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2800000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, VIP",
+     "uz": "ayollar zali, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "женский зал, VIP",
+     "uz": "ayollar zali, VIP"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 800000,
+    "source": "https://www.instagram.com/pandagymuz/",
+    "checked": "2026-12-24",
+    "byClub": true,
+    "note": {
+     "ru": "месяц, очно, для любителей",
+     "uz": "bir oy, offline, havaskorlar uchun"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/158-panda-gym",
    "checked": "2026-12-14"
@@ -11413,6 +11666,11 @@
    "lat": 39.666738,
    "lon": 66.939316,
    "exact": true
+  },
+  "phone2": "+998 99 079 00 03",
+  "priceNote": {
+   "ru": "Мужской и женский залы раздельные. Клуб открыт круглосуточно. Что входит в VIP, уточняйте в клубе.",
+   "uz": "Erkaklar va ayollar zali alohida. Klub kechayu kunduz ochiq. VIP abonementga nima kirishini klubdan soʻrang."
   }
  },
  {
