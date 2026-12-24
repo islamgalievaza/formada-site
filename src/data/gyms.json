@@ -11563,11 +11563,102 @@
    "ru": "Самарканд, улица Ибн Холдуна, 5",
    "uz": "Samarqand, Ibn Xolduna koʻchasi, 5"
   },
-  "hours": [],
-  "phone": "+998 90 461 74 74",
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
+  "phone": "+998 92 062 10 14",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/oxygen__women/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "через день",
+     "uz": "kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "через день",
+     "uz": "kunora"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "через день",
+     "uz": "kunora"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "через день",
+     "uz": "kunora"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5500000,
+    "source": "https://www.instagram.com/oxygen__women/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/281-oxygen-woman",
    "checked": "2026-12-14"
@@ -11578,7 +11669,12 @@
    "lon": 66.926275,
    "exact": true
   },
-  "women": true
+  "women": true,
+  "phone2": "+998 90 461 74 74",
+  "priceNote": {
+   "ru": "Женский клуб. Цены и часы из профиля клуба в Instagram, прайс осени 2026 года, могли измениться. Разовое посещение уточняйте по телефону.",
+   "uz": "Ayollar klubi. Narxlar va ish vaqti klubning Instagram sahifasidan, 2026-yil kuzidagi narxlar, oʻzgargan boʻlishi mumkin. Bir martalik tashrif narxini telefon orqali aniqlang."
+  }
  },
  {
   "slug": "bouling",
@@ -11629,11 +11725,52 @@
    "ru": "Самарканд, улица Амира Темура, 152",
    "uz": "Samarqand, Amira Temura koʻchasi, 152"
   },
-  "hours": [],
-  "phone": "+998 90 461 74 74",
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "24:00"
+   }
+  ],
+  "phone": "+998 97 027 28 11",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/oxygen.boxing/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/oxygen.boxing/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "одна секция через день: бокс, MMA, муай-тай, BJJ или дзюдо",
+     "uz": "bitta seksiya, kunora: boks, MMA, muay-tay, BJJ yoki dzyudo"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/oxygen.boxing/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "групповые занятия каждый день",
+     "uz": "guruh mashgʻulotlari har kuni"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/oxygen.boxing/",
+    "checked": "2026-12-24",
+    "note": {
+     "ru": "индивидуальные тренировки, месяц",
+     "uz": "individual mashgʻulotlar, bir oy"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/306-oxygen-boxing",
    "checked": "2026-12-14"
@@ -11643,6 +11780,11 @@
    "lat": 39.647292,
    "lon": 66.933961,
    "exact": true
+  },
+  "phone2": "+998 90 461 74 74",
+  "priceNote": {
+   "ru": "Цены и часы из профиля клуба в Instagram, прайс осени 2026 года, могли измениться. Группы идут утром, днём и вечером; расписание своей секции уточняйте в клубе.",
+   "uz": "Narxlar va ish vaqti klubning Instagram sahifasidan, 2026-yil kuzidagi narxlar, oʻzgargan boʻlishi mumkin. Guruhlar ertalab, kunduzi va kechqurun; seksiya jadvalini klubdan aniqlang."
   }
  },
  {
