@@ -17,7 +17,7 @@ sources:
     url: https://www.instagram.com/reel/DhSsaDggtJn/
   - title: "Федерация дзюдо Узбекистана (Instagram): семинар для тренеров и судей"
     url: https://www.instagram.com/p/DhTimu5Hy5d/
-draft: true
+draft: false
 ---
 
 Коротко о двух сюжетах последних суток, по сообщениям самих организаций в Instagram.

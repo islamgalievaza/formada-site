@@ -24,7 +24,7 @@ author: "Formada tahririyati"
 sources:
   - title: "Podrobno.uz: Женская сборная Узбекистана по футболу осталась без главного тренера"
     url: https://podrobno.uz/cat/sport/zhenskaya-sbornaya-uzbekistana-po-futbolu-ostalas-bez-glavnogo-trenera/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston ayollar futbol terma jamoasi bosh murabbiysiz qoldi. Litvalik mutaxassis Kotrina Kulbite shartnoma muddati tugagani sababli lavozimni tark etdi. Bu haqda Podrobno.uz xabar bermoqda.

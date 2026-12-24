@@ -23,7 +23,7 @@ date: 2026-12-24
 sources:
   - title: "Podrobno.uz: Женская сборная Узбекистана по футболу осталась без главного тренера"
     url: https://podrobno.uz/cat/sport/zhenskaya-sbornaya-uzbekistana-po-futbolu-ostalas-bez-glavnogo-trenera/
-draft: true
+draft: false
 ---
 
 Женская сборная Узбекистана по футболу осталась без главного тренера. Литовский специалист Котрина Кулбите покинула пост: контракт истёк. Об этом сообщает Podrobno.uz.

@@ -17,7 +17,7 @@ sources:
     url: https://www.instagram.com/reel/DhSsaDggtJn/
   - title: "Oʻzbekiston dzyudo federatsiyasi (Instagram): murabbiy va hakamlar seminari"
     url: https://www.instagram.com/p/DhTimu5Hy5d/
-draft: true
+draft: false
 ---
 
 Soʻnggi sutkadagi ikki voqea haqida qisqacha. Ikkalasi ham tashkilotlarning oʻz Instagram postlariga asoslangan.
