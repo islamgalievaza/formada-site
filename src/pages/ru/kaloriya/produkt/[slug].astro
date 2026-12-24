@@ -21,7 +21,7 @@ const p1 = x.portions[0];
 const sizes = sizePortions(x);
 const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
 // 24.12 SEO: напитки ищут «на 100 мл» и «в бутылке» (виски: «калорийность виски на 100 мл» — 10-е место). Плотность берём из порции в мл/л.
-const mlOf = (t: string) => { const m = t.match(/(\d+(?:,\d+)?)\s*(мл|л)\b/); return m ? parseFloat(m[1].replace(',', '.')) * (m[2] === 'л' ? 1000 : 1) : 0; };
+const mlOf = (t: string) => { const m = t.match(/(\d+(?:,\d+)?)\s*(мл|л)(?![а-яё])/); return m ? parseFloat(m[1].replace(',', '.')) * (m[2] === 'л' ? 1000 : 1) : 0; };
 const mlP = x.group === 'Напитки' ? x.portions.find((p) => mlOf(p.ru) > 0) : undefined;
 const dens = mlP ? mlP.g / mlOf(mlP.ru) : 0;
 const g100ml = dens ? Math.round(dens * 1000) / 10 : 0;
@@ -47,7 +47,7 @@ const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории', url: 
 const faq = [
   { q: `Сколько калорий в 100 г — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(x.kcal)} ккал. Белки — ${n(x.p)} г, жиры — ${n(x.f)} г, углеводы — ${n(x.c)} г.` },
   ...(dens ? [{ q: `Сколько калорий в 100 мл — ${x.name_ru.toLowerCase()}?`, a: `Около ${kcal100ml} ккал: 100 мл весят примерно ${n(g100ml)} г, а в 100 г — ${Math.round(x.kcal)} ккал.` }] : []),
-  ...(bottles.length && x.kcal >= 5 ? [{ q: `Сколько калорий в бутылке — ${x.name_ru.toLowerCase()}?`, a: bottles.map((p) => `${cap(p.ru)} — около ${kcalPortion(x, p.g)} ккал`).join(', ') + '.' }] : []),
+  ...(bottles.length && x.kcal >= 5 ? [{ q: `Сколько калорий в бутылке — ${x.name_ru.toLowerCase()}?`, a: cap(bottles.map((p) => `${p.ru} — около ${kcalPortion(x, p.g)} ккал`).join(', ')) + '.' }] : []),
   ...(p1 && p1.ru.startsWith('1 шт') ? [{ q: `Сколько калорий в 1 шт. — ${x.name_ru.toLowerCase()}?`, a: `Около ${kcalPortion(x, p1.g)} ккал: одна штука весит примерно ${p1.g} г, в 100 г — ${Math.round(x.kcal)} ккал.` }] : []),
   ...(p1 && !p1.ru.startsWith('1 шт') ? [{ q: `Сколько калорий в ${p1.ru.replace(/^1 /, 'одной ').replace(/^стакан/, 'стакане').replace(/^рюмка/, 'рюмке').replace(/^стопка/, 'стопке').replace(/^банка/, 'банке').replace(/^бутылка/, 'бутылке')}?`, a: `Около ${kcalPortion(x, p1.g)} ккал, если ${p1.ru} весит примерно ${p1.g} г.` }] : []),
   { q: `${x.name_ru} БЖУ — сколько белков, жиров и углеводов?`, a: `На 100 г: белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г, всего ${Math.round(x.kcal)} ккал.` },
