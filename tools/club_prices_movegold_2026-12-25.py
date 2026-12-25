@@ -9,7 +9,8 @@ def p(kind, amount, note=None):
 gs = json.load(open(P)); g = next(x for x in gs if x["slug"] == "fitness-club-movegoldgym")
 g["instagram"] = IG
 g["address"] = L("Ташкент, улица Дустлик, 2", "Toshkent, Doʻstlik koʻchasi, 2")
-g["hours"] = [{"code": "Mo-Su", "days": L("Пн–Вс", "Du–Ya"), "open": "09:00", "close": "23:00"}]
+g["hours"] = [{"code": "Mo-Sa", "days": L("Пн–Сб", "Du–Sha"), "open": "09:00", "close": "23:00"},
+  {"code": "Su", "days": L("Вс", "Ya"), "open": "10:00", "close": "22:00"}]  # воскресенье — ответ клуба 25.12, 17:20
 g["prices"] = [p("single", 35000, ("для женщин", "ayollar uchun")), p("single", 40000, ("для мужчин", "erkaklar uchun")),
   p("month", 300000, ("12 занятий", "12 mashgʻulot")), p("month", 400000, ("VIP", "VIP")),
   p("3m", 1000000), p("6m", 1800000), p("year", 2800000)]
