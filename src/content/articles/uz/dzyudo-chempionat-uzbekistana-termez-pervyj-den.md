@@ -17,7 +17,7 @@ sources:
     url: https://www.instagram.com/p/DhX_eeLn62f/
   - title: "Oʻzbekiston MOQ (Instagram): Termizdagi dastlabki gʻoliblar"
     url: https://www.instagram.com/p/DhXAd69DLJC/
-draft: true
+draft: false
 ---
 
 Dzyudo boʻyicha kattalar oʻrtasidagi Oʻzbekiston chempionati oʻtayotgan Termizda dastlabki chempionlar aniqlandi. Oʻzbekiston dzyudo federatsiyasi maʼlumotiga koʻra, birinchi kuni erkaklar 60 va 66 kg, ayollar esa 48, 52 va 57 kg vazn toifalarida tatamiga chiqdi.
