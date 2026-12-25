@@ -1,6 +1,7 @@
 ---
 lang: uz
 slug: sindarov-gukesh-vozmozhnyj-revansh-chennai-total-chess
+seo_title: "Chennai 2027 Total Chess: Sindarov ishtirok etadi"
 title: "Chennai 2027-yil mart oyida Total Chess WCT bosqichini oʻtkazadi: Sindarov tasdiqlangan, Gukesh — mumkin boʻlganlar orasida"
 description: "Yangi Total Chess World Championship Tourning birinchi bosqichi 2027-yil mart oyida Chennaida boʻladi. Javohir Sindarovning ishtiroki tasdiqlangan, Gukesh ham oʻynashi mumkin."
 kicker: "Shaxmat"
@@ -17,7 +18,7 @@ sources:
 draft: false
 ---
 
-Hindistonning Chennai shahri Norway Chess tashkilotchilarining yangi Total Chess World Championship Tour turnirining birinchi bosqichini qabul qiladi. U 2027-yil mart oyida boʻladi, deb xabar bermoqda Daryo.
+Hindistonning Chennai shahri Norway Chess tashkilotchilarining yangi Total Chess World Championship Tour turnirining birinchi bosqichiga mezbonlik qiladi. Daryo xabar berishicha, u 2027-yil mart oyida boʻladi.
 
 **Maʼlum boʻlgani.** Tashkilotchilar Tamilnad shtati hukumati bilan kelishdi: 2027-yildan boshlab Chennai uch yil davomida bosqichlardan birini oʻtkazadi. Moliyaviy shartlar oshkor etilmagan. Sinov turniri oʻtgan oy Budapeshtda boʻlib oʻtgan. Chennaida 24 shaxmatchi oʻynaydi. Amaldagi jahon chempioni Javohir Sindarovning ishtiroki tasdiqlangan, shuningdek Magnus Karlsen, Fabiano Karuana, Hikaru Nakamura va Anish Giri kutilmoqda. Hindistonliklardan Gukesh Dommaraju, Arjun Erigaysi, Pragnanandha, Vaishali va Nihal Sarin ishtirok etishi mumkin.
 
@@ -27,4 +28,4 @@ Hindistonning Chennai shahri Norway Chess tashkilotchilarining yangi Total Chess
 
 ## Bu nimani anglatadi
 
-«Revansh match» sarlavhasi manbadagidan koʻproq va’da beradi: bu 24 oʻyinchilik umumiy turnir, tojga qayta oʻynaladigan match emas. Sindarovning Gukesh bilan uchrashuvi mumkin, lekin kafolatlanmagan. Sindarov uchun muhimi boshqa: turnir Nomzodlar turniriga yoʻllanma beradi, tasdiqlangan ishtirok esa chempion yangi sikl uchun oʻynayotganini koʻrsatadi. Roʻyxatni kuzatamiz.
+«Revansh match» sarlavhasi manbadagidan koʻproq vaʼda beradi: bu 24 oʻyinchilik umumiy turnir, tojga qayta oʻynaladigan match emas. Sindarovning Gukesh bilan uchrashuvi mumkin, lekin kafolatlanmagan. Sindarov uchun muhimi boshqa: turnir Nomzodlar turniriga yoʻllanma beradi, tasdiqlangan ishtirok esa chempion yangi sikl uchun oʻynayotganini koʻrsatadi. Roʻyxatni kuzatamiz.

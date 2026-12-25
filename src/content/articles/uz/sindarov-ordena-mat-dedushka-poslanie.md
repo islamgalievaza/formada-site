@@ -28,9 +28,9 @@ Javohir Sindarov «Buyuk xizmatlari uchun» ordeni bilan taqdirlandi. Onasi Hafi
 
 ## Chempion soʻzlari va «toj»
 
-Sindarov Shveytsariyadagi 20 kun uning uchun eng ogʻir va hayajonli kunlar boʻlganini aytdi va shaxmat tojini imkon qadar uzoq Oʻzbekistonda saqlashga va'da berdi. Gazeta.uz maʼlumotiga koʻra, uning aytishicha, Oʻzbekistonda jonli efirni har kuni kamida 200 ming kishi, soʻnggi kuni esa yarim million kishi koʻrgan. Jenevadan olib kelingan «toj»ni (kubokni) u Prezidentga topshirdi.
+Sindarov Shveytsariyadagi 20 kun uning uchun eng ogʻir va hayajonli kunlar boʻlganini aytdi va shaxmat tojini imkon qadar uzoq Oʻzbekistonda saqlashga vaʼda berdi. Gazeta.uz maʼlumotiga koʻra, uning aytishicha, Oʻzbekistonda jonli efirni har kuni kamida 200 ming kishi, soʻnggi kuni esa yarim million kishi koʻrgan. Jenevadan olib kelingan «toj»ni (kubokni) u Prezidentga topshirdi.
 
-Bu yerda manbalar farq qiladi. Gazeta.uz Prezident mudofaa vaziri Botir Qudratxoʻjayevga murojaat qilib, «buni butun kuchingiz bilan qoʻriqlashingiz kerak» deganini yozadi. Podrobno.uz esa kubokni qoʻriqlashni Ichki ishlar vazirligiga topshirilgani haqida yozadi. Qaysi variant toʻgʻriligini bilmaymiz va birortasini ham aniq fakt deb olmaymiz.
+Bu yerda manbalar farq qiladi. Gazeta.uz Prezident mudofaa vaziri Botir Qudratxoʻjayevga murojaat qilib, «buni butun kuchingiz bilan qoʻriqlashingiz kerak» deganini yozadi. Podrobno.uz esa kubokni qoʻriqlash Ichki ishlar vazirligiga topshirilganini yozadi. Qaysi variant toʻgʻriligini bilmaymiz va birortasini ham aniq fakt deb olmaymiz.
 
 ## Keyingi qadam
 
