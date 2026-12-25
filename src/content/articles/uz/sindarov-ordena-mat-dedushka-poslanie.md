@@ -17,7 +17,7 @@ sources:
     url: https://www.gazeta.uz/ru/2026/12/25/javokhir-sindarov/
   - title: "Podrobno.uz: Мирзиёев наградил Синдарова, его мать и дедушку государственными орденами"
     url: https://podrobno.uz/cat/politic/mirziyeev-nagradil-sindarova-ego-mat-i-dedushku-gosudarstvennymi-ordenami-video/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston Prezidenti Shavkat Mirziyoyev 25-dekabr kuni Oliy Majlisga va xalqqa Murojaatnoma chogʻida shaxmat boʻyicha jahon chempioni Javohir Sindarov va uning oilasiga davlat mukofotlarini topshirdi. Bu haqda Gazeta.uz va Podrobno.uz xabar bermoqda.

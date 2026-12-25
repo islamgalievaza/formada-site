@@ -15,7 +15,7 @@ date: 2026-12-25
 sources:
   - title: "Gazeta.uz: Президент предложил построить в Новом Ташкенте шахматную школу имени Жавохира Синдарова"
     url: https://www.gazeta.uz/ru/2026/12/25/sindarov-school/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston Prezidenti Shavkat Mirziyoyev 25-dekabr kuni parlament va xalqqa Murojaatnomasining birinchi qismini jahon chempioni Javohir Sindarovga bagʻishladi. Bu haqda Gazeta.uz xabar berdi. Davlat rahbari zalga Sindarov va uning onasi bilan birga kirdi.

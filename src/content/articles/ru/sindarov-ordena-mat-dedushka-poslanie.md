@@ -17,7 +17,7 @@ sources:
     url: https://www.gazeta.uz/ru/2026/12/25/javokhir-sindarov/
   - title: "Podrobno.uz: Мирзиёев наградил Синдарова, его мать и дедушку государственными орденами"
     url: https://podrobno.uz/cat/politic/mirziyeev-nagradil-sindarova-ego-mat-i-dedushku-gosudarstvennymi-ordenami-video/
-draft: true
+draft: false
 ---
 
 Президент Узбекистана Шавкат Мирзиёев 25 декабря во время послания Олий Мажлису и народу вручил государственные награды чемпиону мира по шахматам Жавохиру Синдарову и его семье. Об этом сообщают Gazeta.uz и Podrobno.uz.
