@@ -13307,8 +13307,81 @@
   "hours": [],
   "phone": "+998 77 000 05 28",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/feel_by_istoratur/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 100000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "8 тренировок, стандартный: одна группа",
+     "uz": "8 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок, стандартный: одна группа",
+     "uz": "12 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2400000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "36 тренировок, стандартный: одна группа",
+     "uz": "36 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1100000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок, единый: разные направления",
+     "uz": "12 mashgʻulot, yagona: turli yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "36 тренировок, единый: разные направления",
+     "uz": "36 mashgʻulot, yagona: turli yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1800000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "FEEL PRO, 28 тренировок",
+     "uz": "FEEL PRO, 28 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/10-feel-by-istora-tur-мирзо-улугбек",
    "checked": "2026-12-14"
@@ -13319,7 +13392,11 @@
    "lon": 69.314643,
    "exact": true
   },
-  "women": true
+  "women": true,
+  "priceNote": {
+   "ru": "Цены с сайта клуба — могли измениться, уточняйте у клуба. На направление LIBDO отдельные цены: 8 или 12 тренировок — 1 500 000 сум.",
+   "uz": "Narxlar klub saytidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. LIBDO yoʻnalishi narxi alohida: 8 yoki 12 mashgʻulot — 1 500 000 soʻm."
+  }
  },
  {
   "slug": "fitness-embassy-qibray",
@@ -13376,11 +13453,78 @@
    "ru": "Ташкент, улица Шокирарык, 114-114А",
    "uz": "Toshkent, Shokiraryk koʻchasi, 114-114A"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 99 811 78 43",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/xalima_nfit/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 100000,
+    "source": "https://www.instagram.com/xalima_nfit/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/xalima_nfit/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "3 раза в неделю",
+     "uz": "haftada 3 marta"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/xalima_nfit/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "3 раза в неделю",
+     "uz": "haftada 3 marta"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2100000,
+    "source": "https://www.instagram.com/xalima_nfit/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "3 раза в неделю",
+     "uz": "haftada 3 marta"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/xalima_nfit/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "8 месяцев, 3 раза в неделю",
+     "uz": "8 oy, haftada 3 marta"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3600000,
+    "source": "https://www.instagram.com/xalima_nfit/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "3 раза в неделю",
+     "uz": "haftada 3 marta"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/13-xaliman-fitness-club",
    "checked": "2026-12-14"
@@ -13394,7 +13538,12 @@
   "metro_near": true,
   "amenities": [
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  },
+  "women": true
  },
  {
   "slug": "gantel-fitness-yunusabad",
@@ -13692,8 +13841,69 @@
   "hours": [],
   "phone": "+998 97 768 94 96",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/imperia_gym_club/",
+  "prices": [
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/imperia_gym_club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP, со скидкой",
+     "uz": "erkaklar, VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/imperia_gym_club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP, со скидкой",
+     "uz": "erkaklar, VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/imperia_gym_club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP, со скидкой",
+     "uz": "erkaklar, VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/imperia_gym_club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP, со скидкой",
+     "uz": "ayollar, VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/imperia_gym_club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP, со скидкой",
+     "uz": "ayollar, VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/imperia_gym_club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP, со скидкой",
+     "uz": "ayollar, VIP, chegirma bilan"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/19-imperia-gym",
    "checked": "2026-12-14"
@@ -13710,7 +13920,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Без скидки: мужчины 1 500 000, 3 000 000 и 4 000 000, женщины 1 200 000, 2 200 000 и 3 500 000 сум. Часы в профиле: 06:00–00:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Chegirmasiz: erkaklar 1 500 000, 3 000 000 va 4 000 000, ayollar 1 200 000, 2 200 000 va 3 500 000 soʻm. Sahifada ish vaqti 06:00–00:00, kunlari koʻrsatilmagan."
+  }
  },
  {
   "slug": "solo-gym",
@@ -13724,14 +13938,25 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, улица Чукуркуприк, 26",
-   "uz": "Toshkent, Chukurkuprik koʻchasi, 26"
+   "ru": "Ташкент, улица Чукуркуприк, 24",
+   "uz": "Toshkent, Chukurkuprik koʻchasi, 24"
   },
   "hours": [],
   "phone": "+998 97 388 85 85",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/solo_gym.uz/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/solo_gym.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "по акции, декабрь 2026",
+     "uz": "aksiya narxi, 2026-yil dekabr"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/20-solo-gym",
    "checked": "2026-12-14"
@@ -13748,7 +13973,12 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Часы в профиле: 09:00–00:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Sahifada ish vaqti 09:00–00:00, kunlari koʻrsatilmagan."
+  },
+  "phone2": "+998 90 054 70 70"
  },
  {
   "slug": "fit-time",
@@ -13768,7 +13998,7 @@
   "hours": [],
   "phone": "+998 90 370 26 26",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/fittime_uz/",
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/21-fit-time",
@@ -13788,7 +14018,8 @@
    "ac",
    "hairdryer",
    "parking"
-  ]
+  ],
+  "phone2": "+998 94 755 99 00"
  },
  {
   "slug": "power-gym",
@@ -14495,11 +14726,182 @@
    "ru": "Ташкент, 10-й квартал, 1Б",
    "uz": "Toshkent, 10-chi kvartal, 1B"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 93 227 26 02",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/amirpro.gym/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "00:00–16:00",
+     "uz": "00:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "дневной, 00:00–16:00, 12 посещений в месяц",
+     "uz": "kunduzgi, 00:00–16:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 899000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "дневной, 00:00–16:00, 12 посещений в месяц",
+     "uz": "kunduzgi, 00:00–16:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1399000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "дневной, 00:00–16:00, 12 посещений в месяц",
+     "uz": "kunduzgi, 00:00–16:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 1899000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "дневной, 00:00–16:00, 12 посещений в месяц",
+     "uz": "kunduzgi, 00:00–16:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "16:00–00:00",
+     "uz": "16:00–00:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 599000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "вечерний, 16:00–00:00, 12 посещений в месяц",
+     "uz": "kechki, 16:00–00:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1199000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "вечерний, 16:00–00:00, 12 посещений в месяц",
+     "uz": "kechki, 16:00–00:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1849000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "вечерний, 16:00–00:00, 12 посещений в месяц",
+     "uz": "kechki, 16:00–00:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2399000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "вечерний, 16:00–00:00, 12 посещений в месяц",
+     "uz": "kechki, 16:00–00:00, oyiga 12 marta"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 649000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, круглосуточно, без ограничений",
+     "uz": "VIP, kechayu kunduz, cheksiz"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1499000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, круглосуточно, без ограничений",
+     "uz": "VIP, kechayu kunduz, cheksiz"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2099000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, круглосуточно, без ограничений",
+     "uz": "VIP, kechayu kunduz, cheksiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2699000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, круглосуточно, без ограничений",
+     "uz": "VIP, kechayu kunduz, cheksiz"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 500000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок в месяц",
+     "uz": "oyiga 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/amirpro.gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, тренировка при каждом посещении",
+     "uz": "VIP, har tashrifda mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/36-amirprofit",
    "checked": "2026-12-14"
@@ -14516,7 +14918,11 @@
    "ac",
    "music",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. В декабре 2026 клуб объявил скидку 40% на абонементы на 6 и 12 месяцев: например, год VIP — 1 619 400 сум.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. 2026-yil dekabrda klub 6 va 12 oylik abonementlarga 40% chegirma eʼlon qilgan: masalan, yillik VIP — 1 619 400 soʻm."
+  }
  },
  {
   "slug": "mind-key-women-club",
@@ -14611,8 +15017,41 @@
   "hours": [],
   "phone": "+998 99 057 16 13",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/artgravity.tashkent/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 180000,
+    "source": "https://alfagravity.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "single",
+    "amount": 230000,
+    "source": "https://alfagravity.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 1200000,
+    "source": "https://alfagravity.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "8 занятий",
+     "uz": "8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1400000,
+    "source": "https://alfagravity.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/44-artgravity",
    "checked": "2026-12-14"
@@ -14628,7 +15067,11 @@
    "ac",
    "hairdryer",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены с сайта клуба — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klub saytidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "olymp",
@@ -15199,7 +15642,7 @@
   ],
   "address": {
    "ru": "Ташкент, проспект Амира Темура, 135А",
-   "uz": "Toshkent, Amir Temur prospekti, 135A, Qoʻshimcha kontekst uchun maydon nomi: address_details"
+   "uz": "Toshkent, Amir Temur prospekti, 135A"
   },
   "hours": [],
   "phone": "+998 97 771 74 31",
@@ -15428,11 +15871,188 @@
    "ru": "Ташкент, 1-й квартал, 40А",
    "uz": "Toshkent, 1-chi kvartal, 40A"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 77 109 77 77",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/b7gym_/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, 13:00–18:00",
+     "uz": "trenajyor zali, 13:00–18:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, 13:00–18:00",
+     "uz": "trenajyor zali, 13:00–18:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, 06:00–15:00",
+     "uz": "trenajyor zali, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1250000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, 06:00–15:00",
+     "uz": "trenajyor zali, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2200000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, 06:00–15:00",
+     "uz": "trenajyor zali, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3900000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, 06:00–15:00",
+     "uz": "trenajyor zali, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, весь день",
+     "uz": "trenajyor zali, kun boʻyi"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, весь день",
+     "uz": "trenajyor zali, kun boʻyi"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, весь день",
+     "uz": "trenajyor zali, kun boʻyi"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5500000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "тренажёрный зал, весь день",
+     "uz": "trenajyor zali, kun boʻyi"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP: зал и кроссфит",
+     "uz": "VIP: zal va krossfit"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP: зал и кроссфит",
+     "uz": "VIP: zal va krossfit"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 4500000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP: зал и кроссфит",
+     "uz": "VIP: zal va krossfit"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 7500000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP: зал и кроссфит",
+     "uz": "VIP: zal va krossfit"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "кроссфит, весь день",
+     "uz": "krossfit, kun boʻyi"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 800000,
+    "source": "https://www.instagram.com/b7gym_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "10 занятий",
+     "uz": "10 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/73-b7gym",
    "checked": "2026-12-14"
@@ -15451,7 +16071,11 @@
    "ac",
    "hairdryer",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "pro-fit-gym",
@@ -15466,7 +16090,7 @@
   ],
   "address": {
    "ru": "Ташкент, Большая кольцевая дорога, 6А",
-   "uz": "Toshkent, Katta halqa yoʻli, 6A, Qoʻshimcha kontekst uchun maydon nomi: address_details"
+   "uz": "Toshkent, Katta halqa yoʻli, 6A"
   },
   "hours": [],
   "phone": "+998 93 352 30 35",
@@ -15648,8 +16272,8 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, 7-й проезд Хасанбой, 3, address_details",
-   "uz": "Toshkent, Hasanboy 7-yoʻl, 3, address_details"
+   "ru": "Ташкент, 7-й проезд Хасанбой, 3",
+   "uz": "Toshkent, Hasanboy 7-yoʻl, 3"
   },
   "hours": [],
   "phone": "+998 95 017 57 55",
@@ -16752,8 +17376,81 @@
   "hours": [],
   "phone": "+998 77 000 05 28",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/feel_by_istoratur/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 100000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "8 тренировок, стандартный: одна группа",
+     "uz": "8 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок, стандартный: одна группа",
+     "uz": "12 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2400000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "36 тренировок, стандартный: одна группа",
+     "uz": "36 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1100000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок, единый: разные направления",
+     "uz": "12 mashgʻulot, yagona: turli yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "36 тренировок, единый: разные направления",
+     "uz": "36 mashgʻulot, yagona: turli yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1800000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "FEEL PRO, 28 тренировок",
+     "uz": "FEEL PRO, 28 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/130-feel-by-istora-tur-юнусабад",
    "checked": "2026-12-14"
@@ -16764,7 +17461,11 @@
    "lon": 69.270628,
    "exact": true
   },
-  "women": true
+  "women": true,
+  "priceNote": {
+   "ru": "Цены с сайта клуба — могли измениться, уточняйте у клуба. На направление LIBDO отдельные цены: 8 или 12 тренировок — 1 500 000 сум.",
+   "uz": "Narxlar klub saytidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. LIBDO yoʻnalishi narxi alohida: 8 yoki 12 mashgʻulot — 1 500 000 soʻm."
+  }
  },
  {
   "slug": "fit-pro-gym-beruni",
@@ -18172,7 +18873,7 @@
   ],
   "address": {
    "ru": "Ташкент, 16-й квартал, 24/1",
-   "uz": "Toshkent, 16-mavze, 24/1, Qoʻshimcha kontekst uchun maydon nomi: address_details"
+   "uz": "Toshkent, 16-mavze, 24/1"
   },
   "hours": [],
   "phone": "+998 91 076 88 55",
@@ -25228,7 +25929,7 @@
   ],
   "address": {
    "ru": "Ташкент, махаллинский сход граждан Бешагач",
-   "uz": "Toshkent, Beshagʻach mahallasining fuqarolar yigʻini, Qoʻshimcha kontekst uchun maydon nomi: address_details"
+   "uz": "Toshkent, Beshagʻach mahallasining fuqarolar yigʻini"
   },
   "hours": [],
   "phone": "+998 99 511 79 97",
@@ -30185,8 +30886,81 @@
   "hours": [],
   "phone": "+998 77 000 05 28",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/feel_by_istoratur/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 100000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "8 тренировок, стандартный: одна группа",
+     "uz": "8 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 900000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок, стандартный: одна группа",
+     "uz": "12 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2400000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "36 тренировок, стандартный: одна группа",
+     "uz": "36 mashgʻulot, standart: bitta guruh"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1100000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок, единый: разные направления",
+     "uz": "12 mashgʻulot, yagona: turli yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3000000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "36 тренировок, единый: разные направления",
+     "uz": "36 mashgʻulot, yagona: turli yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1800000,
+    "source": "https://feelclub.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "FEEL PRO, 28 тренировок",
+     "uz": "FEEL PRO, 28 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2275-feel-by-istora-tur",
    "checked": "2026-12-14"
@@ -30197,7 +30971,11 @@
    "lon": 69.285569,
    "exact": true
   },
-  "women": true
+  "women": true,
+  "priceNote": {
+   "ru": "Цены с сайта клуба — могли измениться, уточняйте у клуба. На направление LIBDO отдельные цены: 8 или 12 тренировок — 1 500 000 сум.",
+   "uz": "Narxlar klub saytidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. LIBDO yoʻnalishi narxi alohida: 8 yoki 12 mashgʻulot — 1 500 000 soʻm."
+  }
  },
  {
   "slug": "panda-tennis-shkola-157",
