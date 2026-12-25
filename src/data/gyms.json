@@ -5647,14 +5647,35 @@
    "pool"
   ],
   "address": {
-   "ru": "Андижан, населённый пункт Ташлак",
-   "uz": "Andijon, Tashlak aholi punkti"
+   "ru": "Андижанская область, Избасканский район, кишлак Яккатут",
+   "uz": "Andijon viloyati, Izboskan tumani, Yakkatut qishlogʻi"
   },
   "hours": [],
   "phone": "+998 99 828 31 91",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/labi.hovuz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 35000,
+    "source": "https://www.instagram.com/p/DgaJN-zRVPB/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "взрослые",
+     "uz": "kattalar"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/p/DgaJN-zRVPB/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "дети",
+     "uz": "bolalar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/andijan/studios/82-labihovuz",
    "checked": "2026-12-14"
@@ -5671,7 +5692,11 @@
    "sauna",
    "parking",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "В пятницу до 15:00 бассейн работает только для женщин. В профиле бассейна указаны часы 10:00–23:00.",
+   "uz": "Juma kuni 15:00 gacha basseyn faqat ayollar uchun. Basseyn profilida ish vaqti 10:00–23:00 deb koʻrsatilgan."
+  }
  },
  {
   "slug": "impulse-fitness",
