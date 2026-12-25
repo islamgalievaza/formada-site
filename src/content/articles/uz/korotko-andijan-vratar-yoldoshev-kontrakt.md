@@ -1,6 +1,7 @@
 ---
 lang: uz
 slug: korotko-andijan-vratar-yoldoshev-kontrakt
+seo_title: "«Andijon» darvozabon Yoʻldoshev bilan 1,5 yilga shartnoma tuzdi"
 title: "«Andijon» darvozabon Shukron Yoʻldoshev bilan 1,5 yillik shartnoma imzoladi"
 description: "«Andijon» futbol klubi darvozabonlar chizigʻini kuchaytirdi: 24 yoshli Shukron Yoʻldoshev «Navbahor»dan oʻtdi. Shartnoma 1,5 yilga moʻljallangan."
 kicker: "Transfer"
@@ -21,10 +22,10 @@ draft: true
 
 «Andijon» yangi mavsum oldidan darvozabonni jamoaga qoʻshdi: klub Instagramda Shukron Yoʻldoshev bilan kelishuvga erishilganini eʼlon qildi.
 
-**Maʼlum boʻlgani.** Klub maʼlumotiga koʻra, Yoʻldoshev 2002-yil 21-aprelda tugʻilgan. U «Paxtakor», «Olimpik», «Lokomotiv» va «Navbahor» safida oʻynagan, oxirgi ikki yilni namanganliklar tarkibida oʻtkazgan. Faoliyati davomida 56 ta oʻyin oʻtkazgan, 15 tasida darvozasini daxlsiz saqlagan. «Andijon» bilan shartnoma 1,5 yilga moʻljallangan. Bitim shartlarini klub oshkor qilmadi.
+**Maʼlum boʻlgani.** Klub maʼlumotiga koʻra, Yoʻldoshev 2002-yil 21-aprelda tugʻilgan. U «Paxtakor», «Olimpik», «Lokomotiv» va «Navbahor» safida oʻynagan, oxirgi ikki yilni namanganliklar tarkibida oʻtkazgan ([«Navbahor» ekipirovkasi haqida](/uz/zhurnal/korotko-navbahor-puma-ekipirovka)). Faoliyati davomida 56 ta oʻyin oʻtkazgan, 15 tasida darvozasini daxlsiz saqlagan. «Andijon» bilan shartnoma 1,5 yilga moʻljallangan. Bitim shartlarini klub oshkor qilmadi.
 
-**Keyingi qadam.** Alohida klub qishki yigʻin Antaliyada 6-yanvardan 24-fevralgacha oʻtishini eʼlon qildi. Muddatlarga qaraganda, darvozabon yigʻinga jamoa safida boradi.
+**Keyingi qadam.** Alohida klub [qishki yigʻin](/uz/zhurnal/korotko-andijan-antaliya-taekvondo-dzhizak) Antaliyada 6-yanvardan 24-fevralgacha oʻtishini eʼlon qildi. Muddatlarga qaraganda, darvozabon yigʻinga jamoa safida boradi.
 
-## Bu nimani anglatadi
+## «Andijon» uchun nimani oʻzgartiradi
 
 «Andijon» uchun bu mantiqiy qadam: Turkiyadagi yigʻin oldidan darvozabonlar oʻrtasida raqobat kerak. Raqamlar klub maʼlumoti, biz ularni mustaqil tekshirmadik. Yoʻldoshev asosiy tarkibda chiqadimi — Antaliyadagi oʻyinlardan maʼlum boʻladi.

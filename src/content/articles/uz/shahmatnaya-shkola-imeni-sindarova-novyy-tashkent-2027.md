@@ -30,6 +30,6 @@ U yana millionlab bolalar chempionga qarab shaxmat taxtasi oldiga oʻtirmoqchi e
 
 Xabarlarda maktab manzili, byudjeti va ochilish sanasi yoʻq. Rasmiy manbalarda maʼlumot paydo boʻlishi bilanoq qoʻshamiz. Chempionning qaytishi haqida [bu maqolada](/uz/zhurnal/sindarov-vernulsya-v-tashkent-vstrecha) oʻqing.
 
-## Bu nimani anglatadi
+## Bolalar uchun nimani anglatadi
 
-Maktab — bu bino, shaxmat esa bolada murabbiy va taxta oldida joy boʻlgan tumanlarda oʻsadi. Bizningcha, eʼlondagi asosiy narsa — faqat poytaxtda emas, barcha tumanlarda isteʼdod izlash dasturi. Unda aniq raqamlar chiqishini kuzatamiz: nechta oʻrin, nechta murabbiy, qanday muddat.
+Maktab — bu bino. Shaxmat esa ([bu haqda avval yozgan edik](/uz/zhurnal/shahmaty-posle-sindarova-nuzhna-sekciya-v-kazhdoy-mahalle)) bolada murabbiy va taxta oldida joy boʻlgan tumanlarda oʻsadi. Bizningcha, eʼlondagi asosiy narsa — faqat poytaxtda emas, barcha tumanlarda isteʼdod izlash dasturi. Unda aniq raqamlar chiqishini kuzatamiz: nechta oʻrin, nechta murabbiy, qanday muddat.

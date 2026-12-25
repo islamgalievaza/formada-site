@@ -24,7 +24,7 @@ Oʻzbekiston Prezidenti Shavkat Mirziyoyev 25-dekabr kuni Oliy Majlisga va xalqq
 
 ## Kim nima bilan mukofotlandi
 
-Javohir Sindarov «Buyuk xizmatlari uchun» ordeni bilan taqdirlandi. Onasi Hafiza Sindarova yangi «Ziyoli ona» ordenining birinchi sohibasi boʻldi: marosimda aytilishicha, oʻgʻlining tarixiy gʻalabasiga qoʻshgan hissasi va tarbiyasi uchun. Bobosi Komil Sindarov birinchi «Hayot daraxti» ordenini oldi. U Oʻzbekiston shaxmati tarixi haqidagi kitobni tugatganini aytib, uning birinchi nusxasini Prezidentga topshirishga ruxsat soʻradi.
+Javohir Sindarov «Buyuk xizmatlari uchun» ordeni bilan taqdirlandi. Onasi Hafiza Sindarova ([avval unga nishon topshirilgan edi](/uz/zhurnal/mat-sindarova-nagrudnyj-znak-motabar-ayol)) yangi «Ziyoli ona» ordenining birinchi sohibasi boʻldi: marosimda aytilishicha, oʻgʻlining tarixiy gʻalabasiga qoʻshgan hissasi va tarbiyasi uchun. Bobosi Komil Sindarov birinchi «Hayot daraxti» ordenini oldi. U Oʻzbekiston shaxmati tarixi haqidagi kitobni tugatganini aytib, uning birinchi nusxasini Prezidentga topshirishga ruxsat soʻradi.
 
 ## Chempion soʻzlari va «toj»
 
@@ -32,6 +32,6 @@ Sindarov Shveytsariyadagi 20 kun uning uchun eng ogʻir va hayajonli kunlar boʻ
 
 Bu yerda manbalar farq qiladi. Gazeta.uz Prezident mudofaa vaziri Botir Qudratxoʻjayevga murojaat qilib, «buni butun kuchingiz bilan qoʻriqlashingiz kerak» deganini yozadi. Podrobno.uz esa kubokni qoʻriqlashni Ichki ishlar vazirligiga topshirilgani haqida yozadi. Qaysi variant toʻgʻriligini bilmaymiz va birortasini ham aniq fakt deb olmaymiz.
 
-## Bu nimani anglatadi
+## Keyingi qadam
 
-Oʻzbekiston shaxmati uchun bu Sindarov gʻalabasi shaxsiy muvaffaqiyat emas, davlat ishi sifatida tan olinganining belgisi. Bizningcha, keyingi tekshiriladigan qadam — Prezident shu kuni eʼlon qilgan uning nomidagi shaxmat maktabi: mukofotlar bolalar uchun oʻrinlarga aynan shu yerda aylanadi.
+Oʻzbekiston shaxmati uchun bu Sindarov gʻalabasi shaxsiy muvaffaqiyat emas, davlat ishi sifatida tan olinganining belgisi. Bizningcha, keyingi tekshiriladigan qadam — Prezident shu kuni eʼlon qilgan uning [nomidagi shaxmat maktabi](/uz/zhurnal/shahmatnaya-shkola-imeni-sindarova-novyy-tashkent-2027): mukofotlar bolalar uchun oʻrinlarga aynan shu yerda aylanadi.
