@@ -7,6 +7,8 @@ export type Food = {
   portions: Portion[]; usda_id: number; usda_name: string; aliases?: string[]; analog?: boolean; note?: string | null;
   /** английское название, если его ищут латиницей (tilapia calories) */
   name_en?: string;
+  /** 25.12 SEO: падежи для вопросов «как ищут» — родительный («коньяка»), «в чём» («в коньяке»), «в одном …» («в одном яйце») */
+  name_gen?: string; name_loc?: string; name_one?: string;
   /** тот же продукт после готовки без масла (USDA), для сравнения «сырой → готовый» */
   cooked?: { ru: string; kcal: number; p: number; f: number; c: number; usda_id: number; usda_name: string };
 };

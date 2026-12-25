@@ -30,7 +30,7 @@ Qohirada 7 yoshdan 17 yoshgacha oʻgʻil va qizlar oʻrtasida rapid va blits* bo
 - Xusnoraxon Xusnitdinova (11 yoshgacha qizlar);
 - Nilufarxon Imomqoziyeva (17 yoshgacha qizlar).
 
-Kumush: Javohir Bozorov, Ruqiya Olimova, Oriyat Obidjonov, Lazizabonu Komiljonova, Qumushoy Uzoqova, Farzona Gʻulomova. Bronza: Asrorjon Omonov, Abdumajid Botiraliyev, Sarvinoz Begmuratova, Aminabonu Zohirova, Afruza Hamdamova.
+Kumush: Javohir Bozorov, Ruqiya Olimova, Oriyat Obidjonov, Lazizabonu Komiljonova, Qumushoy Uzoqova, Farzona Gʻulomova. Bronza: Asrorjon Omonov, Abdumajid Botiraliyev, Sarvinoz Begmuratova, Aminabonu Zohirova, [Afruza Hamdamova](/uz/lyudi/afruza-khamdamova/).
 
 Ismlar Sport vazirligi xabaridagidek berildi; rapid haqidagi oldingi materiallarda familiyalar boshqacha yozilgan boʻlishi mumkin.
 

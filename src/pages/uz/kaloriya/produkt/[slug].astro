@@ -37,12 +37,16 @@ const pShort = p1 ? (p1.uz!.startsWith('1 dona') ? '1 dona' : p1.uz!.split(',')[
 const title = `${name} kaloriyasi: 100 g da ${Math.round(x.kcal)} kkal${p1 ? `, ${pShort} — ${kcalPortion(x, p1.g)} kkal` : ''}, OYU | Formada`;
 const description = `${p1 ? `${cap(p1.uz!)} (${p1.g} g) — ${kcalPortion(x, p1.g)} kkal, 100 g da — ${Math.round(x.kcal)} kkal.` : `100 g da — ${Math.round(x.kcal)} kkal.`} Oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g. Gramm va dona boʻyicha jadval, USDA maʼlumoti.`.slice(0, 200);
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Kaloriya', url: '/uz/kaloriya/' }, { name: 'Mahsulotlar', url: '/uz/kaloriya/produkty/' }, { name }];
+const dona = !!p1 && p1.uz!.startsWith('1 dona');
+const lc = name[0].toLowerCase() + name.slice(1);
 const faq = [
   { q: `${name}: 100 g da necha kaloriya bor?`, a: `${Math.round(x.kcal)} kkal. Oqsil — ${n(x.p)} g, yogʻ — ${n(x.f)} g, uglevod — ${n(x.c)} g.` },
-  ...(p1 ? [{ q: `${p1.uz}: necha kaloriya?`, a: `Taxminan ${kcalPortion(x, p1.g)} kkal, agar ${p1.uz} ${p1.g} g boʻlsa.` }] : []),
+  // 25.12 SEO: «1 dona qaynatilgan tuxum — necha kaloriya» — odamlar shunday qidiradi; oʻlchamlar va oqsil shu yerda
+  ...(p1 && dona ? [{ q: `1 dona ${lc} — necha kaloriya?`, a: sizes.length >= 2 ? sizes.map((p) => `${cap(p.uzSize)} (${p.g} g) — ${kcalPortion(x, p.g)} kkal`).join(', ') + `. 100 g da — ${Math.round(x.kcal)} kkal.` : `Taxminan ${kcalPortion(x, p1.g)} kkal, agar ${p1.uz} ${p1.g} g boʻlsa.` }, ...(x.p >= 3 ? [{ q: `1 dona ${lc} — qancha oqsil bor?`, a: `${sizes.length >= 2 ? sizes.map((p) => `${cap(p.uzSize)} (${p.g} g) — ${n(r1((x.p * p.g) / 100))} g`).join(', ') : `Taxminan ${n(r1((x.p * p1.g) / 100))} g`} oqsil. 100 g da — ${n(x.p)} g.` }] : [])] : []),
+  ...(p1 && !dona ? [{ q: `${p1.uz}: necha kaloriya?`, a: `Taxminan ${kcalPortion(x, p1.g)} kkal, agar ${p1.uz} ${p1.g} g boʻlsa.` }] : []),
   { q: `${name} — oqsil, yogʻ va uglevod qancha?`, a: `100 g da: oqsil ${n(x.p)} g, yogʻ ${n(x.f)} g, uglevod ${n(x.c)} g, jami ${Math.round(x.kcal)} kkal.` },
   { q: `${name}: 50, 150 va 200 g da necha kaloriya?`, a: `50 g — ${Math.round(x.kcal * 0.5)} kkal, 150 g — ${Math.round(x.kcal * 1.5)} kkal, 200 g — ${Math.round(x.kcal * 2)} kkal.` },
-  ...(sizes.length >= 2 ? [{ q: `${name}: bitta donasida necha kaloriya bor?`, a: sizes.map((p) => `${cap(p.uzSize)} (${p.g} g) — ${kcalPortion(x, p.g)} kkal`).join(', ') + '.' }] : []),
+  ...(sizes.length >= 2 && !dona ? [{ q: `${name}: bitta donasida necha kaloriya bor?`, a: sizes.map((p) => `${cap(p.uzSize)} (${p.g} g) — ${kcalPortion(x, p.g)} kkal`).join(', ') + '.' }] : []),
   ...(diet ? [{ q: `100 kkal ga qancha ${name.toLowerCase()} toʻgʻri keladi?`, a: `Taxminan ${g100} g. 200 kkal ga — taxminan ${g200} g.` }] : []),
   { q: 'Bu koʻpmi yoki ozmi?', a: `Bizning svetoforda bu — ${zone}: 100 g da 120 kkal dan kam — yashil, 120–250 — sariq, 250 dan koʻp — qizil zona. Svetofor kaloriya zichligini koʻrsatadi, «foydali — zararli»ni emas.` },
 ];

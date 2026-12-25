@@ -44,17 +44,31 @@ const pShort = p1 ? (p1.ru.startsWith('1 шт') ? '1 шт.' : p1.ru.split(',')[0
 const title = dens && x.kcal >= 5 ? `${x.name_ru}: ${kcal100ml} ккал в 100 мл${p1 ? `, ${pShort} — ${kcalPortion(x, p1.g)} ккал` : ''}, БЖУ | Formada` : x.name_en ? `${x.name_ru} (${x.name_en}): ${Math.round(x.kcal)} ккал на 100 г${ck ? `, готовая ${Math.round(ck.kcal)}` : ''}, БЖУ | Formada` : `${x.name_ru}: ${Math.round(x.kcal)} ккал на 100 г${p1 ? `, ${pShort} — ${kcalPortion(x, p1.g)} ккал` : ''}, БЖУ | Formada`;
 const description = dens && x.kcal >= 5 ? `В 100 мл — ${kcal100ml} ккал (100 г — ${Math.round(x.kcal)} ккал).${p1 ? ` ${cap(p1.ru)} — ${kcalPortion(x, p1.g)} ккал.` : ''}${bottles.length ? ` ${cap(bottles[bottles.length - 1].ru)} — ${kcalPortion(x, bottles[bottles.length - 1].g)} ккал.` : ''} БЖУ и таблица по порциям, данные USDA.`.slice(0, 200) : ck ? `${x.name_en ? cap(x.name_en) + ' calories. ' : ''}В 100 г сырой — ${Math.round(x.kcal)} ккал, готовой — ${Math.round(ck.kcal)} ккал и ${n(r1(ck.p))} г белка.${p1 ? ` ${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Данные USDA.`.slice(0, 200) : `${p1 ? `${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал, в 100 г — ${Math.round(x.kcal)} ккал.` : `В 100 г — ${Math.round(x.kcal)} ккал.`} Белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г. Таблица по граммам и штукам, данные USDA.`.slice(0, 200);
 const items = [{ name: 'Formada', url: '/ru/' }, { name: 'Калории', url: '/ru/kaloriya/' }, { name: 'Продукты', url: '/ru/kaloriya/produkty/' }, { name: x.name_ru }];
+// 25.12 SEO: если знаем падежи — вопросы так, как их ищут («сколько калорий в рюмке коньяка», «сколько сахара в энергетике»), а не «в 100 г — коньяк»
+const gen = x.name_gen, loc = x.name_loc;
+const of = (t: string) => (gen ? `${t} ${gen}` : `${t} — ${x.name_ru.toLowerCase()}`);
+const unit = p1 && (p1.ru.startsWith('1 шт') || /^1 яйцо/.test(p1.ru));
+const sugarAns = x.sugar != null && loc && x.group === 'Напитки' ? (() => {
+  const big = [...x.portions].filter((p) => mlOf(p.ru) >= 250 || /банк|бутылк|стакан/.test(p.ru)).sort((a, b) => a.g - b.g).slice(0, 2);
+  const per = big.map((p) => `${p.ru} — около ${Math.round((x.sugar! * p.g) / 100)} г`).join(', ');
+  const max = big.length ? (x.sugar! * big[big.length - 1].g) / 100 : 0;
+  if (x.sugar! < 0.5) return `${n(x.sugar!)} г на 100 г: по данным USDA, сахара в нём практически нет${x.kcal >= 100 ? ' — калории дают не сахар, а спирт' : ''}.`;
+  return `${n(x.sugar!)} г на 100 г${dens ? ` (около ${n(r1((x.sugar! * g100ml) / 100))} г на 100 мл)` : ''}${per ? `: ${per}` : ''}.${max >= 10 ? ' ВОЗ советует взрослым не больше 50 г добавленного сахара в день, а лучше до 25 г (около 6 чайных ложек).' : ''}`;
+})() : '';
 const faq = [
-  { q: `Сколько калорий в 100 г — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(x.kcal)} ккал. Белки — ${n(x.p)} г, жиры — ${n(x.f)} г, углеводы — ${n(x.c)} г.` },
-  ...(dens ? [{ q: `Сколько калорий в 100 мл — ${x.name_ru.toLowerCase()}?`, a: `Около ${kcal100ml} ккал: 100 мл весят примерно ${n(g100ml)} г, а в 100 г — ${Math.round(x.kcal)} ккал.` }] : []),
-  ...(bottles.length && x.kcal >= 5 ? [{ q: `Сколько калорий в бутылке — ${x.name_ru.toLowerCase()}?`, a: cap(bottles.map((p) => `${p.ru} — около ${kcalPortion(x, p.g)} ккал`).join(', ')) + '.' }] : []),
-  ...(p1 && p1.ru.startsWith('1 шт') ? [{ q: `Сколько калорий в 1 шт. — ${x.name_ru.toLowerCase()}?`, a: `Около ${kcalPortion(x, p1.g)} ккал: одна штука весит примерно ${p1.g} г, в 100 г — ${Math.round(x.kcal)} ккал.` }] : []),
-  ...(p1 && !p1.ru.startsWith('1 шт') ? [{ q: `Сколько калорий в ${p1.ru.replace(/^1 /, 'одной ').replace(/^стакан/, 'стакане').replace(/^рюмка/, 'рюмке').replace(/^стопка/, 'стопке').replace(/^банка/, 'банке').replace(/^бутылка/, 'бутылке')}?`, a: `Около ${kcalPortion(x, p1.g)} ккал, если ${p1.ru} весит примерно ${p1.g} г.` }] : []),
-  { q: `${x.name_ru} БЖУ — сколько белков, жиров и углеводов?`, a: `На 100 г: белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г, всего ${Math.round(x.kcal)} ккал.` },
+  ...(loc ? [{ q: `Сколько калорий ${loc}?`, a: `${dens && x.kcal >= 5 ? `Около ${kcal100ml} ккал в 100 мл и ${Math.round(x.kcal)} ккал в 100 г.` : `${Math.round(x.kcal)} ккал в 100 г.`}${p1 ? ` ${cap(p1.ru)} (${n(p1.g)} г) — около ${kcalPortion(x, p1.g)} ккал.` : ''} Белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г на 100 г.` }] : []),
+  { q: `Сколько калорий ${of('в 100 г')}?`, a: `${Math.round(x.kcal)} ккал. Белки — ${n(x.p)} г, жиры — ${n(x.f)} г, углеводы — ${n(x.c)} г.` },
+  ...(dens ? [{ q: `Сколько калорий ${of('в 100 мл')}?`, a: `Около ${kcal100ml} ккал: 100 мл весят примерно ${n(g100ml)} г, а в 100 г — ${Math.round(x.kcal)} ккал.` }] : []),
+  ...(bottles.length && x.kcal >= 5 ? [{ q: `Сколько калорий ${of('в бутылке')}?`, a: cap(bottles.map((p) => `${p.ru} — около ${kcalPortion(x, p.g)} ккал`).join(', ')) + '.' }] : []),
+  ...(unit && x.name_one ? [{ q: `Сколько калорий ${x.name_one}?`, a: `${sizes.length ? sizes.map((p) => `${cap(sizeName(p.ru))} (${p.g} г) — около ${kcalPortion(x, p.g)} ккал`).join(', ') + '.' : `Около ${kcalPortion(x, p1!.g)} ккал: одна штука весит примерно ${p1!.g} г.`} В 100 г — ${Math.round(x.kcal)} ккал.` }, { q: `Сколько белка ${x.name_one}?`, a: `${sizes.length ? sizes.map((p) => `${cap(sizeName(p.ru))} (${p.g} г) — ${n(r1((x.p * p.g) / 100))} г`).join(', ') : `Около ${n(r1((x.p * p1!.g) / 100))} г`} белка. В 100 г — ${n(x.p)} г.` }] : []),
+  ...(p1 && p1.ru.startsWith('1 шт') && !x.name_one ? [{ q: `Сколько калорий в 1 шт. — ${x.name_ru.toLowerCase()}?`, a: `Около ${kcalPortion(x, p1.g)} ккал: одна штука весит примерно ${p1.g} г, в 100 г — ${Math.round(x.kcal)} ккал.` }] : []),
+  ...(p1 && !unit ? [{ q: `Сколько калорий в ${p1.ru.replace(/^1 /, 'одной ').replace(/^стакан/, 'стакане').replace(/^рюмка/, 'рюмке').replace(/^стопка/, 'стопке').replace(/^банка/, 'банке').replace(/^бутылка/, 'бутылке').replace(/^бокал/, 'бокале')}${gen ? ` ${gen}` : ''}?`, a: `Около ${kcalPortion(x, p1.g)} ккал, если ${p1.ru} весит примерно ${n(p1.g)} г.` }] : []),
+  ...(sugarAns ? [{ q: `Сколько сахара ${loc}?`, a: sugarAns }] : []),
+  { q: gen ? `БЖУ ${gen}: сколько белков, жиров и углеводов?` : `${x.name_ru} БЖУ — сколько белков, жиров и углеводов?`, a: `На 100 г: белки ${n(x.p)} г, жиры ${n(x.f)} г, углеводы ${n(x.c)} г, всего ${Math.round(x.kcal)} ккал.` },
   ...(p1 && p1.ru.startsWith('1 шт') && p1.g >= 20 ? [{ q: `Сколько калорий в 2, 3 и 5 штуках — ${x.name_ru.toLowerCase()}?`, a: [2, 3, 5].map((k) => `${k} шт. (${Math.round(p1.g * k)} г) — ${kcalPortion(x, p1.g * k)} ккал`).join(', ') + `, считая одну штуку за ${p1.g} г.` }] : []),
-  { q: `Сколько калорий в 50, 150 и 200 г — ${x.name_ru.toLowerCase()}?`, a: `50 г — ${Math.round(x.kcal * 0.5)} ккал, 150 г — ${Math.round(x.kcal * 1.5)} ккал, 200 г — ${Math.round(x.kcal * 2)} ккал.` },
-  ...(sizes.length ? [{ q: `${x.name_ru} разного размера: сколько калорий в одной штуке?`, a: sizes.map((p) => `${cap(sizeName(p.ru))} (${p.g} г) — ${kcalPortion(x, p.g)} ккал`).join(', ') + '.' }] : []),
-  ...(diet ? [{ q: `Сколько можно съесть на 100 ккал — ${x.name_ru.toLowerCase()}?`, a: `Около ${g100} г. На 200 ккал — около ${g200} г.` }] : []),
+  { q: `Сколько калорий ${of('в 50, 150 и 200 г')}?`, a: `50 г — ${Math.round(x.kcal * 0.5)} ккал, 150 г — ${Math.round(x.kcal * 1.5)} ккал, 200 г — ${Math.round(x.kcal * 2)} ккал.` },
+  ...(sizes.length && !x.name_one ? [{ q: `${x.name_ru} разного размера: сколько калорий в одной штуке?`, a: sizes.map((p) => `${cap(sizeName(p.ru))} (${p.g} г) — ${kcalPortion(x, p.g)} ккал`).join(', ') + '.' }] : []),
+  ...(diet ? [{ q: gen ? `Сколько граммов ${gen} в 100 ккал?` : `Сколько можно съесть на 100 ккал — ${x.name_ru.toLowerCase()}?`, a: `Около ${g100} г. На 200 ккал — около ${g200} г.` }] : []),
   ...(ck ? [{ q: `Сколько калорий в приготовленной — ${x.name_ru.toLowerCase()}?`, a: `${Math.round(ck.kcal)} ккал на 100 г, если готовить без масла (${ck.ru}). Белки — ${n(r1(ck.p))} г, жиры — ${n(r1(ck.f))} г. Калорий больше, чем в сыром виде, потому что при готовке уходит вода, а не потому что добавляется энергия.` }] : []),
   { q: 'Это много или мало?', a: `По нашему светофору это ${zone.toLowerCase()}: меньше 120 ккал на 100 г — зелёная зона, 120–250 — жёлтая, больше 250 — красная. Светофор показывает плотность калорий, а не «полезно — вредно».` },
 ];
@@ -67,7 +81,7 @@ const ld = [
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <span class="eyebrow">{x.group}{x.state ? ` · ${x.state}` : ''}</span>
-    <h1>{x.name_ru}{x.name_en && ` (${x.name_en})`}: {dens && x.kcal >= 5 ? 'калорийность 100 мл и БЖУ' : p1 && p1.ru.startsWith('1 шт') ? 'калорийность 1 шт. и 100 г, БЖУ' : 'калорийность и БЖУ'}</h1>
+    <h1>{gen && !x.name_en ? `Калорийность ${gen}: ${dens && x.kcal >= 5 ? '100 мл, порция и БЖУ' : unit ? '1 шт. и 100 г, БЖУ' : 'на 100 г и БЖУ'}` : <>{x.name_ru}{x.name_en && ` (${x.name_en})`}: {dens && x.kcal >= 5 ? 'калорийность 100 мл и БЖУ' : p1 && p1.ru.startsWith('1 шт') ? 'калорийность 1 шт. и 100 г, БЖУ' : 'калорийность и БЖУ'}</>}</h1>
     <p class="lead">{dens && x.kcal >= 5 ? `В 100 мл — ${kcal100ml} ккал, в 100 г — ${Math.round(x.kcal)} ккал.` : `В 100 г — ${Math.round(x.kcal)} ккал.`}{sizes.length ? ` Одна штука: ${sizes.map((p) => `${sizeName(p.ru)} — ${kcalPortion(x, p.g)} ккал`).join(', ')}.` : p1 ? ` ${cap(p1.ru)} (${p1.g} г) — ${kcalPortion(x, p1.g)} ккал.` : ''} Белки {n(x.p)} г, жиры {n(x.f)} г, углеводы {n(x.c)} г на 100 г.</p>
   </section>
 
