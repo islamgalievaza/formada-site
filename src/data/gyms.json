@@ -22148,11 +22148,117 @@
    "ru": "Ташкент, г. Ташкент, Сергелийский район, массив  Сергели-V, 6A",
    "uz": "Toshkent, g. Tashkent, Sergeliyskiy rayon, Sergeli-V massivi, 6A"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 94 996 00 08",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/gazzzzgym/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "дневной, 07:00–16:00",
+     "uz": "kunduzgi, 07:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "дневной, 07:00–16:00",
+     "uz": "kunduzgi, 07:00–16:00"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 1250000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "дневной, 07:00–16:00",
+     "uz": "kunduzgi, 07:00–16:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1700000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3200000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5000000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/352-gazzzzgym",
    "checked": "2026-12-14"
@@ -22171,7 +22277,11 @@
    "ac",
    "hairdryer",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из прайса клуба для мужчин. Стоимость для женщин уточняйте в клубе.",
+   "uz": "Narxlar klubning erkaklar uchun narxnomasidan. Ayollar uchun narxni klubdan soʻrang."
+  }
  },
  {
   "slug": "assotsiatsiya-boevix-iskusstv-xap-ki-do-topex-texnikum",
