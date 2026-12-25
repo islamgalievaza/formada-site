@@ -1855,9 +1855,9 @@
     "close": "23:00"
    }
   ],
-  "phone": "+998 95 513 00 17",
+  "phone": "+998 99 858 00 17",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/bukagym/",
   "prices": [],
   "source": {
    "url": "https://www.goldenpages.uz/company/?Id=89910",
@@ -2155,8 +2155,19 @@
   ],
   "phone": "+998 90 136 88 33",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/lemonfit.one/",
+  "prices": [
+   {
+    "kind": "year",
+    "amount": 4800000,
+    "source": "https://www.instagram.com/lemonfit.one/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "обычная цена",
+     "uz": "odatdagi narx"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.goldenpages.uz/company/?Id=108063",
    "checked": "2026-12-03"
@@ -2174,7 +2185,11 @@
    "parking",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цена из поста клуба в Instagram (декабрь 2026) — могла измениться, уточняйте у клуба. По новогодней акции до 25 декабря год стоил 3 360 000 сум.",
+   "uz": "Narx klubning Instagram'idagi postdan (2026-yil dekabr) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. 25-dekabrgacha boʻlgan yangi yil aksiyasida yillik abonement 3 360 000 soʻm edi."
+  }
  },
  {
   "slug": "nero-fit",
@@ -12974,13 +12989,13 @@
    "spa"
   ],
   "address": {
-   "ru": "Самарканд",
-   "uz": "Samarqand"
+   "ru": "Самарканд, улица Туракула Зехни, сбоку от нового базара (Янги бозор)",
+   "uz": "Samarqand, Toʻraqul Zehniy koʻchasi, Yangi bozor yonida"
   },
   "hours": [],
   "phone": "+998 95 509 77 77",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/bogishamol_hotel_samarkand/",
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/2491-bogishamol-hotel",
