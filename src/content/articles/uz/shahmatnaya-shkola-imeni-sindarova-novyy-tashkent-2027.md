@@ -1,7 +1,7 @@
 ---
 lang: uz
 slug: shahmatnaya-shkola-imeni-sindarova-novyy-tashkent-2027
-title: "Yangi Toshkentda 2027-yilda Sindarov nomidagi shaxmat maktabi quriladi"
+title: "Yangi Toshkentda Sindarov nomidagi shaxmat maktabini qurish taklif qilindi"
 seo_title: "Sindarov nomidagi shaxmat maktabi: prezident nimani taklif qildi"
 description: "Mirziyoyev parlamentga Murojaatnomada Yangi Toshkentda jahon chempioni Javohir Sindarov nomidagi shaxmat maktabini qurishni taklif qildi."
 kicker: "Shaxmat"
