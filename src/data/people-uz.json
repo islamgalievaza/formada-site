@@ -75,6 +75,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/nodirbek-yakubboev/",
+    "t": "Nodirbek Yoqubboyev"
    }
   ]
  },
@@ -150,6 +154,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/nodirbek-yakubboev/",
+    "t": "Nodirbek Yoqubboyev"
    }
   ]
  },
@@ -304,6 +312,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/eldor-shomurodov/",
+    "t": "Eldor Shomurodov"
    }
   ]
  },
@@ -1240,8 +1252,8 @@
   "sport": "Futbol",
   "line": "Oʻzbekiston terma jamoasi sardori va uning tarixidagi eng yaxshi bombardiri.",
   "why": "Oʻzbekiston terma jamoasi sardori va tarixidagi eng koʻp gol urgan futbolchi, UEFA kubogini yutgan birinchi oʻzbek («Roma» bilan Konferensiyalar ligasi 2022).",
-  "seo_title": "Eldor Shomurodov: Oʻzbekiston terma jamoasi sardori",
-  "seo_desc": "Eldor Shomurodov — Oʻzbekiston terma jamoasining eng yaxshi bombardiri (47 gol), «Roma» bilan Konferensiyalar ligasi gʻolibi. Boʻyi 190 sm, 31 yosh.",
+  "seo_title": "Eldor Shomurodov: biografiya, klublari, gollari, yoshi",
+  "seo_desc": "Eldor Shomurodov — terma jamoa rekordchisi: 98 oʻyinda 47 gol. Klublari va yillar boʻyicha gollari jadvalda. Boʻyi 190 sm, 31 yosh.",
   "bio": [
    "Eldor Shomurodov — Turkiyaning «İstanbul Başakşehir» klubi hujumchisi va Oʻzbekiston terma jamoasi sardori. Terma jamoa safida 47 ta gol urgan — bu mamlakat tarixidagi rekord. Maksim Shatskixning rekordini u 2023-yilda CAFA kubogida yangilagan.",
    "1995-yil 29-iyunda Termiz yaqinidagi Jarqoʻrgʻonda tugʻilgan. Olti yoshidan futbol bilan shugʻullangan, oʻn bir yoshida «Mashʼal» akademiyasiga kelgan. Keyin «Bunyodkor», «Rostov», Italiyaning «Genoa» va «Roma» klublari boʻldi — «Roma» 2021-yilda uning uchun 17,5 mln yevro toʻlagan. Joze Mourinyo boshchiligidagi «Roma» bilan 2021/22-yilgi Konferensiyalar ligasini yutib, UEFA kubogini qoʻlga kiritgan birinchi oʻzbek futbolchisi boʻldi.",
@@ -1307,14 +1319,176 @@
     "a": "2025-yil iyulidan Turkiyaning «İstanbul Başakşehir» klubida. Avval «Roma»dan ijarada edi, 2026-yil aprelida klub uni sotib oldi."
    },
    {
+    "q": "Eldor Shomurodov qaysi klublarda oʻynagan?",
+    "a": "«Mashʼal», «Bunyodkor», «Rostov», «Genoa», «Roma», ijarada «Spezia» va «Cagliari», 2025-yildan — «İstanbul Başakşehir». Har bir klubdagi oʻyin va gollar yuqoridagi jadvalda."
+   },
+   {
     "q": "Shomurodov qayerdan?",
     "a": "Surxondaryodagi Jarqoʻrgʻondan, Termiz yaqinidan. Amakilari Ilhom va Otabek Shomurodovlar ham futbolchi boʻlgan."
+   },
+   {
+    "q": "Shomurodov qaysi yili terma jamoada eng koʻp gol urgan?",
+    "a": "2019-yilda: 14 oʻyinda 13 gol. 2022-yilda 10 oʻyinda 11 gol urgan (inglizcha Vikipediya)."
    }
   ],
   "links": [
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Shomurodovning klublari: oʻyinlar va gollar",
+    "head": [
+     "Klub",
+     "Mavsumlar",
+     "Liga",
+     "Liga: oʻyin / gol",
+     "Barcha turnirlar: oʻyin / gol"
+    ],
+    "rows": [
+     [
+      "Mashʼal",
+      "2014",
+      "Oʻzbekiston superligasi",
+      "9 / 0",
+      "9 / 0"
+     ],
+     [
+      "Bunyodkor",
+      "2015–2017",
+      "Oʻzbekiston superligasi",
+      "66 / 18",
+      "97 / 24"
+     ],
+     [
+      "Rostov",
+      "2017–2020",
+      "Rossiya premyer-ligasi",
+      "80 / 16",
+      "91 / 18"
+     ],
+     [
+      "Genoa",
+      "2020–2021",
+      "A seriya",
+      "31 / 8",
+      "32 / 8"
+     ],
+     [
+      "Roma",
+      "2021–2025",
+      "A seriya",
+      "61 / 7",
+      "85 / 13"
+     ],
+     [
+      "Spezia (ijara)",
+      "2023",
+      "A seriya",
+      "15 / 1",
+      "16 / 1"
+     ],
+     [
+      "Cagliari (ijara)",
+      "2023–2024",
+      "A seriya",
+      "22 / 3",
+      "24 / 3"
+     ],
+     [
+      "İstanbul Başakşehir (ijara)",
+      "2025–2026",
+      "Turkiya superligasi",
+      "34 / 22",
+      "44 / 23"
+     ],
+     [
+      "İstanbul Başakşehir",
+      "2026–2027",
+      "Turkiya superligasi",
+      "16 / 9",
+      "19 / 10"
+     ]
+    ],
+    "note": "inglizcha Vikipediya, 2026-yil 22-dekabr holatiga"
+   },
+   {
+    "title": "Shomurodovning terma jamoadagi gollari yillar boʻyicha",
+    "head": [
+     "Yil",
+     "Oʻyinlar",
+     "Gollar"
+    ],
+    "rows": [
+     [
+      "2015",
+      2,
+      1
+     ],
+     [
+      "2016",
+      12,
+      3
+     ],
+     [
+      "2017",
+      7,
+      2
+     ],
+     [
+      "2018",
+      7,
+      0
+     ],
+     [
+      "2019",
+      14,
+      13
+     ],
+     [
+      "2020",
+      1,
+      1
+     ],
+     [
+      "2021",
+      8,
+      2
+     ],
+     [
+      "2022",
+      10,
+      11
+     ],
+     [
+      "2023",
+      8,
+      5
+     ],
+     [
+      "2024",
+      9,
+      3
+     ],
+     [
+      "2025",
+      10,
+      2
+     ],
+     [
+      "2026",
+      10,
+      4
+     ],
+     [
+      "Jami",
+      98,
+      47
+     ]
+    ],
+    "note": "inglizcha Vikipediya, 2026-yil 12-noyabr holatiga"
    }
   ]
  },
@@ -1398,6 +1572,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/eldor-shomurodov/",
+    "t": "Eldor Shomurodov"
    }
   ]
  },
@@ -1477,6 +1655,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/eldor-shomurodov/",
+    "t": "Eldor Shomurodov"
    }
   ]
  },
@@ -1556,6 +1738,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/eldor-shomurodov/",
+    "t": "Eldor Shomurodov"
    }
   ]
  },
@@ -2438,6 +2624,89 @@
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
+  ],
+  "tables": [
+   {
+    "title": "Yoqubboyevning asosiy natijalari yillar boʻyicha",
+    "head": [
+     "Yil",
+     "Turnir",
+     "Natija"
+    ],
+    "rows": [
+     [
+      "2016",
+      "14 yoshgacha oʻsmirlar oʻrtasida jahon chempionati",
+      "bronza"
+     ],
+     [
+      "2016",
+      "Oʻzbekiston chempionati",
+      "1-oʻrin"
+     ],
+     [
+      "2017",
+      "16 yoshgacha oʻsmirlar oʻrtasida Osiyo chempionati",
+      "1-oʻrin"
+     ],
+     [
+      "2017",
+      "Unvon",
+      "xalqaro usta"
+     ],
+     [
+      "2018",
+      "Oʻzbekiston chempionati",
+      "1-oʻrin"
+     ],
+     [
+      "2019",
+      "Unvon",
+      "grossmeyster"
+     ],
+     [
+      "2020",
+      "Oʻzbekiston chempionati",
+      "1-oʻrin"
+     ],
+     [
+      "2022",
+      "Shaxmat olimpiadasi, Chennai",
+      "jamoada oltin, 2-doskada shaxsiy bronza (11 dan 8)"
+     ],
+     [
+      "2023",
+      "Qatar Masters",
+      "1-oʻrin (Abdusattorov bilan tay-breykda)"
+     ],
+     [
+      "2024",
+      "UzChess Cup Masters",
+      "1-oʻrin"
+     ],
+     [
+      "2024",
+      "Abu-Dabi ustalar turniri",
+      "1-oʻrin"
+     ],
+     [
+      "2025",
+      "Oʻzbekiston chempionati",
+      "1-oʻrin"
+     ],
+     [
+      "2025",
+      "FIDE Jahon kubogi",
+      "4-oʻrin (yarim final)"
+     ],
+     [
+      "2026",
+      "FIDE reytingi",
+      "eng yuqorisi — 2712 (oktabr), 2026-yil 21-dekabrda 2698"
+     ]
+    ],
+    "note": "Vikipediya «Nodirbek Yakubboev» (en, ru), ratings.fide.com"
+   }
   ]
  },
  "shamsiddin-vokhidov": {
@@ -2512,6 +2781,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/nodirbek-yakubboev/",
+    "t": "Nodirbek Yoqubboyev"
    }
   ]
  },
@@ -2591,6 +2864,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/nodirbek-yakubboev/",
+    "t": "Nodirbek Yoqubboyev"
    }
   ]
  },
@@ -3069,6 +3346,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/eldor-shomurodov/",
+    "t": "Eldor Shomurodov"
    }
   ]
  },
@@ -5691,6 +5972,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/nodirbek-yakubboev/",
+    "t": "Nodirbek Yoqubboyev"
    }
   ]
  },
