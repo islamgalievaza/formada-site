@@ -2,6 +2,7 @@
 lang: uz
 slug: novogodniy-stol-skolko-kaloriy
 title: "Yangi yil dasturxoni: palov, kabob va tortda qancha kaloriya bor va nima bilan almashtirish mumkin"
+seo_title: "Yangi yil dasturxonida kaloriya: palov, kabob, tort"
 description: "Bayram dasturxoni porsiyalarini kaloriya bazamiz boʻyicha hisoblaymiz: palov, kabob, somsa, vino, tort. Ortiqcha yemaslik uchun nimani qoldirish va nimani almashtirish."
 kicker: "2555 kkal"
 summary:
@@ -20,12 +21,13 @@ sources:
     url: https://formada.uz/uz/kaloriya/
   - title: "USDA FoodData Central"
     url: https://fdc.nal.usda.gov/
+updated: 2026-12-25
 draft: false
 ---
 
-Yangi yilgacha uch hafta qoldi, dasturxon esa hammasini hal qiladi: bitta salat emas, kechqurun yegan hamma narsaning yigʻindisi. Raqamlarni kaloriya bazamizdan oldik. Hamma raqam koʻrsatilgan porsiya uchun, bu moʻljal: uy palovining yogʻliligi har xil, likopcha oʻlchami ham har kimda boshqa. Kaloriya*, oqsil, yogʻ va uglevodlar har bir mahsulot sahifasida bor.
+Yangi yilgacha uch hafta qoldi, hammasini esa dasturxon hal qiladi: bitta salat emas, kechqurun yegan narsangizning yigʻindisi. Raqamlarni kaloriya bazamizdan oldik. Hammasi koʻrsatilgan porsiya uchun va moʻljal vazifasini oʻtaydi, chunki uy palovining yogʻliligi har xil, likopcha ham har kimda boshqa. Kaloriya*, oqsil, yogʻ va uglevodlar har bir mahsulot sahifasida bor.
 
-## Asosiy taomlar: porsiyada qancha
+## Asosiy taomlar va porsiyalar
 
 | Taom | Porsiya | kkal |
 |---|---|---|
@@ -38,7 +40,7 @@ Yangi yilgacha uch hafta qoldi, dasturxon esa hammasini hal qiladi: bitta salat 
 | [Non](/uz/kaloriya/non/) | 100 g | 280 |
 | [Achchiq-chuchuk](/uz/kaloriya/achichuk/) | 150 g | ~38 |
 
-Uy palovi bilan kafe palovi orasidagi farq bitta likopchada deyarli 175 kkal. Bu xuddi shu likopcha, faqat moyi koʻproq.
+Uy palovi bilan kafe palovi orasida deyarli 175 kkal farq bor. Likopcha bir xil, faqat moyi koʻproq.
 
 ## Gazaklar, shirinlik va ichimliklar
 
@@ -54,30 +56,30 @@ Uy palovi bilan kafe palovi orasidagi farq bitta likopchada deyarli 175 kkal. Bu
 | [Mandarin](/uz/kaloriya/produkt/mandarin/) | 1 dona, 88 g | ~47 |
 | [Xurmo](/uz/kaloriya/produkt/hurma/) | 1 dona, 168 g | ~118 |
 
-Salatdagi ikki qoshiq mayonez taxminan 190 kkal, bu bitta mandarin va xurmodan birga olganda ham koʻproq. Bir stakan yongʻoq esa yaxshi tushlikdek: deyarli 800 kkal, uni hovuchlab yeyishadi va sanamaydi.
+Salatdagi ikki qoshiq mayonez taxminan 190 kkal beradi. Bu mandarin va xurmoning yigʻindisidan ham koʻp. Bir stakan yongʻoq deyarli 800 kkal, yaxshi tushlik bilan teng, lekin uni hovuchlab yeyishadi va sanashmaydi.
 
 ## Oqshomning ikki ssenariysi
 
-**Ogʻir.** Kafe palovi likopchasi (875), qoʻy kabobi porsiyasi (520), somsa (384), tort boʻlagi (537) va bir qadah desert vino (239) — jami taxminan 2555 kkal. Bizning bahomizcha, bu koʻp odamga butun kunga kerak boʻlganidan koʻp. Bunda gazak, salat va ichimliklar hisobga olinmagan.
+**Ogʻir oqshom.** Kafe palovi likopchasi (875), qoʻy kabobi (520), somsa (384), tort boʻlagi (537) va bir qadah desert vino (239) jami 2555 kkal boʻladi. Bizning bahomizcha, koʻp odamga bu butun kunga yetadi. Gazak, salat va ichimliklar bunga kirmagan.
 
-**Yengil.** Achchiq-chuchuk (38), tovuq kabobi (380) va yarim non (140) — taxminan 558 kkal. Mandarin va bir qadah quruq vino qoʻshsangiz ham 750 kkaldan kam, dasturxon esa xuddi oʻsha.
+**Yengil oqshom.** Achchiq-chuchuk (38), tovuq kabobi (380) va yarim non (140) taxminan 558 kkal beradi. Mandarin va bir qadah quruq vino qoʻshsangiz ham 750 kkaldan oshmaydi, dasturxon esa hamma bilan bir xil.
 
 ## Nima bilan almashtirish
 
-- Kabobda qoʻy goʻshtini tovuqqa: 200 g da 140 kkal kam.
-- Desert vinoni quruqqa: qadahda 112 kkal kam.
-- Kolani kola zeroga: stakanda 109 kkal kam.
-- Tortni mandarin va xurmoga: dona uchun 47 kkaldan, tort boʻlagida esa 537.
-- Salatlardagi mayonezni yarim porsiyaga yoki grek yogurtiga.
-- Yongʻoqni likopchada hovuchlab, idishda emas.
+- Kabobda qoʻy goʻshtini tovuqqa almashtiring, 200 g da 140 kkal kam.
+- Desert vinoni quruqqa, qadahda 112 kkal kam.
+- Kolani kola zeroga, stakanda 109 kkal kam.
+- Tortni mandarin va xurmoga, dona uchun 47 kkaldan, tort boʻlagida esa 537.
+- Salatdagi mayonezni yarim porsiyaga yoki grek yogurtiga.
+- Yongʻoqni idishda emas, likopchada hovuchlab bering.
 
 ## Dasturxon qoidalari
 
-1. Achchiq-chuchuk va salatdan boshlang: sabzavot likopchada oʻrin egallaydi.
-2. Palov porsiyasini «togʻ qilib» emas, bir-ikki musht deb oling.
+1. Achchiq-chuchuk va salatdan boshlang, sabzavot likopchada oʻrin egallaydi.
+2. Palov porsiyasini togʻ qilib emas, bir-ikki musht qilib oling.
 3. Shirinlikni tanaffusdan keyin yeng, shu zahoti emas.
-4. Dasturxondan oldin kun boʻyi och yurmang: kechqurun tejaganingizdan koʻp yeysiz.
+4. Dasturxondan oldin kun boʻyi och yurmang. Kechqurun tejaganingizdan koʻp yeysiz.
 
-Oʻz ratsioningiz va kunlik meʼyorni [kaloriya tanqisligi kalkulyatorida](/uz/kalkulyator/deficit-kalorii/) hisoblash mumkin. Bayram mashgʻulotni bekor qilmaydi, toza havoda sayr esa ortiqchani sarflashning yaxshi yoʻli.
+Oʻz ratsioningiz va kunlik meʼyorni [kaloriya tanqisligi kalkulyatorida](/uz/kalkulyator/deficit-kalorii/) hisoblash mumkin. Bayram mashgʻulotni bekor qilmaydi, toza havoda sayr esa ortiqchani sarflashga yordam beradi.
 
 <small>* KALORIYA — ovqat bergan energiya miqdori; raqam qancha katta boʻlsa, sarflanmasa vazn shuncha tez oshadi.</small>
