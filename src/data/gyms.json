@@ -12300,8 +12300,89 @@
   "hours": [],
   "phone": "+998 90 689 44 44",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/balancepadel.club/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "корт за час, 06:00–11:00",
+     "uz": "kort soatiga, 06:00–11:00"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 230000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "корт за час, 11:00–17:00",
+     "uz": "kort soatiga, 11:00–17:00"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 400000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "корт за час, 17:00–23:00",
+     "uz": "kort soatiga, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 300000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "персонально, взрослые, 1 час",
+     "uz": "shaxsiy, kattalar, 1 soat"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 450000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "вдвоём, взрослые, 1 час",
+     "uz": "ikki kishi, kattalar, 1 soat"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 280000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "персонально, дети 8–16 лет, 1 час",
+     "uz": "shaxsiy, 8–16 yosh, 1 soat"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 140000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "детская группа 4–6 человек, 1 час, за ребёнка",
+     "uz": "bolalar guruhi, 4–6 kishi, 1 soat, bir bola uchun"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/balancepadel.club/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "абонемент для детей 6–16 лет, утро, 3 раза в неделю",
+     "uz": "6–16 yosh bolalar abonementi, ertalab, haftasiga 3 marta"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/samarkand/studios/331-balance-padel-club-парк-узбекистанская",
    "checked": "2026-12-14"
@@ -12311,6 +12392,10 @@
    "lat": 39.642075,
    "lon": 66.949208,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из прайса клуба в Instagram (опубликован в октябре 2026) — могли измениться, уточняйте у клуба. Ракетка и три мяча к аренде корта — по 30 000 сум, в занятия с тренером инвентарь включён. У клуба есть второй адрес: 4-я Гулистан, 17.",
+   "uz": "Narxlar klubning Instagram'idagi prays-varaqdan (2026-yil oktabr) — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Kort ijarasiga raketka va uchta toʻp — 30 000 soʻmdan, murabbiy bilan mashgʻulotga inventar kiradi. Klubning ikkinchi manzili: Guliston 4, 17."
   }
  },
  {
