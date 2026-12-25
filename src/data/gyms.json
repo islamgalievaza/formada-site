@@ -22196,25 +22196,14 @@
     "byClub": true
    },
    {
-    "kind": "month",
+    "kind": "month_day",
     "amount": 550000,
     "source": "https://www.instagram.com/gazzzzgym/",
     "checked": "2026-12-25",
     "byClub": true,
     "note": {
-     "ru": "дневной, 07:00–16:00",
-     "uz": "kunduzgi, 07:00–16:00"
-    }
-   },
-   {
-    "kind": "month",
-    "amount": 700000,
-    "source": "https://www.instagram.com/gazzzzgym/",
-    "checked": "2026-12-25",
-    "byClub": true,
-    "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "мужчины, дневной 07:00–16:00",
+     "uz": "erkaklar, kunduzgi 07:00–16:00"
     }
    },
    {
@@ -22224,19 +22213,8 @@
     "checked": "2026-12-25",
     "byClub": true,
     "note": {
-     "ru": "дневной, 07:00–16:00",
-     "uz": "kunduzgi, 07:00–16:00"
-    }
-   },
-   {
-    "kind": "2m",
-    "amount": 1250000,
-    "source": "https://www.instagram.com/gazzzzgym/",
-    "checked": "2026-12-25",
-    "byClub": true,
-    "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "мужчины, дневной 07:00–16:00",
+     "uz": "erkaklar, kunduzgi 07:00–16:00"
     }
    },
    {
@@ -22246,8 +22224,30 @@
     "checked": "2026-12-25",
     "byClub": true,
     "note": {
-     "ru": "дневной, 07:00–16:00",
-     "uz": "kunduzgi, 07:00–16:00"
+     "ru": "мужчины, дневной 07:00–16:00",
+     "uz": "erkaklar, kunduzgi 07:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 1250000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
     }
    },
    {
@@ -22257,8 +22257,8 @@
     "checked": "2026-12-25",
     "byClub": true,
     "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
     }
    },
    {
@@ -22268,8 +22268,8 @@
     "checked": "2026-12-25",
     "byClub": true,
     "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
     }
    },
    {
@@ -22279,8 +22279,96 @@
     "checked": "2026-12-25",
     "byClub": true,
     "note": {
-     "ru": "VIP",
-     "uz": "VIP"
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 500000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, дневной 07:00–16:00",
+     "uz": "ayollar, kunduzgi 07:00–16:00"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 750000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, дневной 07:00–16:00",
+     "uz": "ayollar, kunduzgi 07:00–16:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, дневной 07:00–16:00",
+     "uz": "ayollar, kunduzgi 07:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.instagram.com/gazzzzgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
     }
    }
   ],
@@ -22304,8 +22392,8 @@
    "parking"
   ],
   "priceNote": {
-   "ru": "Цены из прайса клуба для мужчин. Стоимость для женщин уточняйте в клубе.",
-   "uz": "Narxlar klubning erkaklar uchun narxnomasidan. Ayollar uchun narxni klubdan soʻrang."
+   "ru": "Дневной абонемент действует с 07:00 до 16:00. Разовое посещение стоит одинаково для мужчин и женщин. Воскресенье выходной.",
+   "uz": "Kunduzgi abonement 07:00 dan 16:00 gacha amal qiladi. Bir martalik tashrif erkaklar va ayollar uchun bir xil narxda. Yakshanba dam olish kuni."
   }
  },
  {
