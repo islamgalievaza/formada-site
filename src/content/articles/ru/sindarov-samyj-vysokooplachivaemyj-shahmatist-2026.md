@@ -16,7 +16,7 @@ author: "Редакция Formada"
 sources:
   - title: "Kun.uz: Жавохир Синдаров стал самым высокооплачиваемым шахматистом года"
     url: https://kun.uz/ru/news/2026/12/25/zhavokhir-sindarov-stal-samym-vysokooplachivaemym-shakhmatistom-goda-66396
-draft: true
+draft: false
 ---
 
 По данным платформы World Chess, на которую ссылается Kun.uz, Жавохир Синдаров стал самым высокооплачиваемым шахматистом 2026 года. Призовых он заработал 2 039 061 доллар.

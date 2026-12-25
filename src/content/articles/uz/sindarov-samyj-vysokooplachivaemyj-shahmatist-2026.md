@@ -16,7 +16,7 @@ author: "Formada tahririyati"
 sources:
   - title: "Kun.uz: Javohir Sindarov yilning eng koʻp daromad qilgan shaxmatchisi boʻldi"
     url: https://kun.uz/ru/news/2026/12/25/zhavokhir-sindarov-stal-samym-vysokooplachivaemym-shakhmatistom-goda-66396
-draft: true
+draft: false
 ---
 
 World Chess platformasi maʼlumotiga koʻra (Kun.uz keltirgan), Javohir Sindarov 2026-yilning eng koʻp daromad qilgan shaxmatchisi boʻldi. U mukofotlarda 2 039 061 dollar ishladi.
