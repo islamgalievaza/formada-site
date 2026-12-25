@@ -2,7 +2,7 @@
 lang: uz
 slug: sindarov-ordena-mat-dedushka-poslanie
 title: "Sindarov, onasi va bobosi Murojaatnomada davlat mukofotlarini oldi"
-seo_title: "Sindarov «Buyuk xizmatlari uchun» ordenini oldi: yana kimlar mukofotlandi"
+seo_title: "Sindarov «Buyuk xizmatlari uchun» ordenini oldi: yana kim mukofotlandi"
 description: "Oliy Majlisga Murojaatnoma chogʻida Mirziyoyev Javohir Sindarovga «Buyuk xizmatlari uchun», onasiga «Ziyoli ona», bobosiga «Hayot daraxti» ordenini topshirdi."
 kicker: "Shaxmat"
 summary:
