@@ -13,7 +13,7 @@ date: 2026-12-25
 sources:
   - title: "«Navbahor» FK (Instagram): yangi mavsum — yangi brend"
     url: https://www.instagram.com/reel/DhV5K_PCPTt/
-draft: true
+draft: false
 ---
 
 «Navbahor» forma yetkazib beruvchini almashtirdi: klub Instagramda PUMA bilan hamkorlik boshlanganini eʼlon qildi.

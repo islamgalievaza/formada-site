@@ -13,7 +13,7 @@ date: 2026-12-25
 sources:
   - title: "ФК «Навбахор» (Instagram): новый сезон — новый бренд"
     url: https://www.instagram.com/reel/DhV5K_PCPTt/
-draft: true
+draft: false
 ---
 
 «Навбахор» сменил поставщика формы: клуб в Instagram объявил о сотрудничестве с PUMA.
