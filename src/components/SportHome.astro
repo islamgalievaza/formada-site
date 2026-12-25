@@ -6,7 +6,6 @@ import Icon from './Icon.astro';
 import AdSlot from './AdSlot.astro';
 import PhotoStory from './PhotoStory.astro';
 import covers from '../data/afisha-covers.json';
-import reels from '../data/reels.json';
 import live from '../data/live.json';
 import { upcoming, TYPES, price } from '../data/events';
 import HomeAfisha from './HomeAfisha.astro';
@@ -92,21 +91,6 @@ const fmtD = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('ru
             <span class="md-top">{r.medal ? <span class={`md-medal ${r.medal}`}>{medalName[r.medal]}</span> : r.score && <span class="md-sc">{r.score}</span>}<span>{r.sport} · {fmtD(r.date)}</span></span>
             <strong>{r.title}</strong>
           </span>
-        </a>
-      ))}
-    </div>
-  </section>
-)}
-
-{reels.length > 0 && (
-  <section class="reels">
-    <div class="reels-head"><h2>Formada за минуту</h2><a href="https://www.instagram.com/formada.uz/" rel="noopener" target="_blank">Все ролики в Instagram</a></div>
-    <div class="reels-strip">
-      {reels.map((r) => (
-        <a class="reel" href={r.url} rel="noopener" target="_blank" data-reel={r.id}>
-          <img src={r.cover} width="480" height="854" alt="" loading="lazy" decoding="async" />
-          <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
-          <span class="reel-t">{r.title}</span>
         </a>
       ))}
     </div>

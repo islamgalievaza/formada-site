@@ -769,13 +769,6 @@ a.pp:hover img{transform:scale(1.04)}
 .md-ring{position:relative}.md-ring img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .md-ring{line-height:0;font-size:0}.md-ring svg,.md-ring .icon{display:block;width:30px;height:30px;font-size:30px;line-height:1}
 .md-body{display:flex;flex-direction:column;gap:6px;min-width:0}
-.reels-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.reels-head a{font-weight:700;color:var(--accent);text-decoration:none;font-size:15px;display:inline-flex;align-items:center;min-height:44px}
-.reels-strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 8px;scrollbar-width:thin}
-.reel{flex:none;width:clamp(150px,18vw,200px);aspect-ratio:9/16;position:relative;border-radius:18px;overflow:hidden;scroll-snap-align:start;background:var(--ink);color:#fff;text-decoration:none}
-.reel img{width:100%;height:100%;object-fit:cover}
-.reel-play{position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);color:#14201a;display:grid;place-items:center}
-.reel-t{position:absolute;inset:auto 0 0 0;padding:48px 12px 12px;background:linear-gradient(transparent,rgba(5,20,13,.92));font-family:var(--display);font-weight:700;font-size:14px;line-height:1.2}
 .feed-short{grid-template-columns:1fr}
 .feed-short .newsbox h2{display:none}
 @media (min-width:821px){.feed-short .newsbox ul{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}.feed-short .newsbox li:nth-last-child(2) a{border-bottom:0}}
