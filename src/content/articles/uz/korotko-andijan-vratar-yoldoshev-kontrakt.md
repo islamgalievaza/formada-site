@@ -14,6 +14,8 @@ date: 2026-12-24
 sources:
   - title: "«Andijon» FK (Instagram): Shukron Yoʻldoshev «Andijon»da"
     url: https://www.instagram.com/p/DhV3i_XiA_N/
+  - title: "«Andijon» Instagram: Antaliyadagi qishki yigʻin"
+    url: https://www.instagram.com/p/DhUc6cWIpNB/
 draft: true
 ---
 
@@ -21,8 +23,8 @@ draft: true
 
 **Maʼlum boʻlgani.** Klub maʼlumotiga koʻra, Yoʻldoshev 2002-yil 21-aprelda tugʻilgan. U «Paxtakor», «Olimpik», «Lokomotiv» va «Navbahor» safida oʻynagan, oxirgi ikki yilni namanganliklar tarkibida oʻtkazgan. Faoliyati davomida 56 ta oʻyin oʻtkazgan, 15 tasida darvozasini daxlsiz saqlagan. «Andijon» bilan shartnoma 1,5 yilga moʻljallangan. Bitim shartlarini klub oshkor qilmadi.
 
-**Keyingi qadam.** Klubning aytishicha, oʻyinchi ikki bosqichdan oʻtgan. Muddatlarga qaraganda, 6-yanvardan 24-fevralgacha davom etadigan Antaliya yigʻinida darvozabon jamoa safida boʻladi.
+**Keyingi qadam.** Alohida klub qishki yigʻin Antaliyada 6-yanvardan 24-fevralgacha oʻtishini eʼlon qildi. Muddatlarga qaraganda, darvozabon yigʻinga jamoa safida boradi.
 
 ## Bu nimani anglatadi
 
-«Andijon» uchun bu mantiqiy qadam: Turkiyadagi toʻqqizta nazorat oʻyini oldidan darvozabonlar oʻrtasida raqobat kerak. Raqamlar klub maʼlumoti, biz ularni mustaqil tekshirmadik. Yoʻldoshev asosiy tarkibda chiqadimi — Antaliyadagi oʻyinlardan maʼlum boʻladi.
+«Andijon» uchun bu mantiqiy qadam: Turkiyadagi yigʻin oldidan darvozabonlar oʻrtasida raqobat kerak. Raqamlar klub maʼlumoti, biz ularni mustaqil tekshirmadik. Yoʻldoshev asosiy tarkibda chiqadimi — Antaliyadagi oʻyinlardan maʼlum boʻladi.
