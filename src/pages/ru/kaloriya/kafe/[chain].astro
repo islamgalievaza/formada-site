@@ -29,20 +29,31 @@ const cheap = byP[0], dear = byP[byP.length - 1];
 const combos = byP.filter((i) => /комбо|сет|box/i.test(i.cat));
 const money = (x: number) => String(x).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
 const checked = m ? new Date((m as unknown as { checked: string }).checked).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-const faq = m && cheap ? [
+const faq: { q: string; a: string }[] = m && cheap ? [
   { q: `Какие цены в ${c.chain}?`, a: `По сайту сети на ${checked}: от ${money(cheap.p)} сум (${cheap.n}) до ${money(dear.p)} сум (${dear.n}) без напитков и соусов, всего ${mn} позиций.` },
   ...(combos.length ? [{ q: `Сколько стоит комбо в ${c.chain}?`, a: `От ${money(combos[0].p)} сум (${combos[0].n}) до ${money(combos[combos.length - 1].p)} сум (${combos[combos.length - 1].n}).` }] : []),
   { q: `Что самое калорийное в меню ${c.chain}?`, a: `${heaviest.name} — ${heaviest.kcal} ккал. Самое лёгкое — ${lightest.name}, ${lightest.kcal} ккал.` },
   { q: `Где посмотреть меню ${c.chain}?`, a: `Полное меню с ценами — ниже на этой странице, источник — ${new URL((m as unknown as { url: string }).url).hostname}. Цены в зале и у доставки могут отличаться.` },
 ] : [];
-const title = m ? `Меню ${c.chain} (menu): цены 2026 и калории, Ташкент` : `Калорийность меню ${c.chain} в Ташкенте: ${c.dishes.length} блюд с КБЖУ`;
-const desc = (m && cheap ? `Меню ${c.chain} в Ташкенте: ${mn} позиций, цены от ${money(cheap.p)} до ${money(dear.p)} сум. Калории, белки, жиры и углеводы: от ${lightest.kcal} ккал (${lightest.name.toLowerCase()}) до ${heaviest.kcal} ккал (${heaviest.name.toLowerCase()}).` : `Сколько калорий в блюдах ${c.chain}: ${c.dishes.length} позиций с весом, белками, жирами и углеводами. Самое лёгкое — ${lightest.name.toLowerCase()} (${lightest.kcal} ккал), самое тяжёлое — ${heaviest.name.toLowerCase()} (${heaviest.kcal} ккал).`).slice(0, 200);
+const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein / b.kcal - a.protein / a.kcal).slice(0, 3);
+// 25.12 SEO-завод: у сетей без меню с ценами (KFC, Evos, Safia…) не было FAQ — вопросы из поиска «сколько калорий в кфс», «кфс кбжу», «твистер/шефбургер»
+const ALIAS: Record<string, string> = { kfc: 'КФС', evos: 'Эвос' };
+const alias = ALIAS[c.slug] ? ` (${ALIAS[c.slug]})` : '';
+const est = official > 0 ? '' : ' Это оценка редакции по составу и весу: сеть калорийность не публикует.';
+const main3 = [...c.dishes].filter((d) => d.grams >= 150).slice(0, 3);
+const avg = Math.round(c.dishes.reduce((s, d) => s + d.kcal, 0) / c.dishes.length);
+if (!faq.length) faq.push(
+  { q: `Сколько калорий в ${c.chain}${alias}?`, a: `Блюда ${c.chain} в Ташкенте — от ${lightest.kcal} ккал (${lightest.name}) до ${heaviest.kcal} ккал (${heaviest.name}), в среднем ${avg} ккал за позицию.${est}` },
+  ...main3.map((d) => ({ q: `${d.name} ${c.chain} — сколько калорий?`, a: `${d.name}: ${d.kcal} ккал на ${d.grams} г, белки ${d.protein} г, жиры ${d.fat} г, углеводы ${d.carbs} г — ${Math.round(d.kcal / 18)}% дневной нормы в 1800 ккал.${est}` })),
+  { q: `Что взять в ${c.chain} на диете?`, a: easy.length ? `До 500 ккал и с белком: ${easy.map((x) => `${x.name} (${x.kcal} ккал, белка ${x.protein} г)`).join(', ')}. Сладкие напитки и соусы добавляют ещё 100–250 ккал.` : `Самое лёгкое — ${lightest.name}, ${lightest.kcal} ккал.` },
+);
+const title = m ? `Меню ${c.chain} (menu): цены 2026 и калории, Ташкент` : `Калорийность ${c.chain}${alias}: КБЖУ меню, ${c.dishes.length} блюд, Ташкент`;
+const desc = (m && cheap ? `Меню ${c.chain} в Ташкенте: ${mn} позиций, цены от ${money(cheap.p)} до ${money(dear.p)} сум. Калории, белки, жиры и углеводы: от ${lightest.kcal} ккал (${lightest.name.toLowerCase()}) до ${heaviest.kcal} ккал (${heaviest.name.toLowerCase()}).` : `Сколько калорий в ${c.chain}${alias}: ${c.dishes.length} позиций с весом, белками, жирами и углеводами. Самое лёгкое — ${lightest.name.toLowerCase()} (${lightest.kcal} ккал), самое тяжёлое — ${heaviest.name.toLowerCase()} (${heaviest.kcal} ккал).`).slice(0, 200);
 const others = cafes.chains.filter((x) => x.slug !== c.slug);
 // «Чем заменить»: внутри одного вида блюда (первое слово названия) — самое тяжёлое → самое лёгкое
 const groups = new Map<string, typeof c.dishes>();
 for (const d of c.dishes) { const k = d.name.split(/[\s,]/)[0].toLowerCase(); groups.set(k, [...(groups.get(k) ?? []), d]); }
 const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ from: g[g.length - 1], to: g[0], save: g[g.length - 1].kcal - g[0].kcal })).filter((x) => x.save >= 100).sort((a, b) => b.save - a.save).slice(0, 3);
-const easy = [...c.dishes].filter((x) => x.kcal <= 500).sort((a, b) => b.protein / b.kcal - a.protein / a.kcal).slice(0, 3);
 ---
 <Base lang="ru" title={`${title} — Formada`} description={desc} route={`kaloriya/kafe/${c.slug}`} alts={['ru', 'uz']} jsonld={[crumbsLd(Astro.site!, items, here), ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])]}>
   <section class="page-head">

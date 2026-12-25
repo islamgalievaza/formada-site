@@ -557,7 +557,7 @@
   "sport": "Shaxmat",
   "line": "2004-yilgi FIDE jahon chempioni va Oʻzbekiston shaxmat terma jamoasi bosh murabbiyi.",
   "why": "2004-yilgi FIDE jahon chempioni, Anand va Karuana sekundanti, 2025-yildan Oʻzbekiston terma jamoasi bosh murabbiyi — 2026-yilgi olimpiada chempioni.",
-  "seo_title": "Rustam Qosimjonov: FIDE jahon chempioni, murabbiy",
+  "seo_title": "Rustam Qosimjonov (Kasimdzhanov): jahon chempioni, murabbiy",
   "seo_desc": "Rustam Qosimjonov — 2004-yilgi FIDE jahon chempioni, Anand va Karuana sekundanti, 2025-yildan terma jamoa bosh murabbiyi, Olimpiada-2026 oltini.",
   "bio": [
    "Rustam Qosimjonov (Rustam Kasimdzhanov) — toshkentlik grossmeyster, 2004-yilgi FIDE jahon chempioni. Tripolidagi oʻsha nokaut-chempionat shov-shuvga aylangan: turnirdan oldin u reyting roʻyxatida atigi 54-oʻrinda edi, ammo yoʻlda Ivanchuk, Grishchuk va Topalovni chiqarib yubordi, finalda esa tay-breykda ingliz Maykl Adamsni yengdi.",
@@ -624,6 +624,74 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Qosimjonov: unvonlar va murabbiylik",
+    "head": [
+     "Yil",
+     "Nima",
+     "Natija"
+    ],
+    "rows": [
+     [
+      "1997",
+      "Grossmeyster unvoni",
+      "—"
+     ],
+     [
+      "1998",
+      "Osiyo chempionati",
+      "1-oʻrin"
+     ],
+     [
+      "2002",
+      "FIDE Jahon kubogi",
+      "final"
+     ],
+     [
+      "2004",
+      "Tripolidagi FIDE jahon chempionati",
+      "chempion, finalda Maykl Adams"
+     ],
+     [
+      "2008, 2010, 2012",
+      "Vishvanatan Anandning jahon chempionligi oʻyinlarida sekundant",
+      "Anandning uch gʻalabasi"
+     ],
+     [
+      "2010",
+      "Osiyo oʻyinlari, rapid",
+      "oltin"
+     ],
+     [
+      "2011",
+      "Germaniya terma jamoasi, Yevropa jamoaviy chempionati (murabbiy)",
+      "1-oʻrin"
+     ],
+     [
+      "2015",
+      "Eng yuqori FIDE reytingi",
+      "2715"
+     ],
+     [
+      "2018",
+      "Karlsen bilan oʻyinda Fabiano Karuana jamoasi",
+      "sekundant"
+     ],
+     [
+      "2025",
+      "Oʻzbekiston terma jamoasi bosh murabbiyi",
+      "oktabrdan"
+     ],
+     [
+      "2026",
+      "Samarqanddagi shaxmat olimpiadasi (terma jamoa murabbiyi)",
+      "oltin"
+     ]
+    ],
+    "note": "Vikipediya (ingliz, rus), kun.uz"
    }
   ]
  },
@@ -2082,8 +2150,8 @@
   "sport": "Erkin kurash",
   "line": "2024-yilda Rossiya terma jamoasidan Oʻzbekistonga oʻtib, oʻsha yili Olimpiadada gʻolib boʻlgan kurashchi.",
   "why": "Parij-2024 Olimpiadasi chempioni, erkin kurash (74 kg), Oʻzbekiston terma jamoasi.",
-  "seo_title": "Razambek Jamalov (Zhamalov): 2024 Olimpiada chempioni",
-  "seo_desc": "Razambek Jamalov — Parij-2024 Olimpiadasi chempioni, erkin kurash (74 kg), Oʻzbekiston. Yoshi 28 da, boʻyi 170 sm, unvonlari va tarjimai holi.",
+  "seo_title": "Razambek Jamalov: boyi, yoshi, 2024 Olimpiada chempioni",
+  "seo_desc": "Razambek Jamalov (Zhamalov) — boʻyi 170 sm, 28 yosh, 74 kg vazn toifasi. Parij-2024 Olimpiadasi chempioni, erkin kurash. Yillar boʻyicha unvonlari.",
   "bio": [
    "Razambek Jamalov (Razambek Zhamalov) — erkin kurash boʻyicha 2024-yilgi Olimpiada chempioni, 74 kg vazn toifasi. Parijda u Oʻzbekiston nomidan chiqdi, undan oldin esa butun faoliyati davomida Rossiya terma jamoasida kurashgan.",
    "Jamalov 1998-yil 1-iyunda Dogʻistonning Xasavyurt tumanidagi Petrakovskoye qishlogʻida tugʻilgan, millati chechen. U Xasavyurtdagi aka-uka Saitiyevlar maktabida Adam Saitiyev va Muso Saydulbatalov qoʻlida shugʻullanadi. Rossiya nomidan 23 yoshgacha boʻlganlar oʻrtasida jahon va Yevropa chempioni (2019), 2020-yilgi individual Jahon kubogi gʻolibi va ikki karra Rossiya chempioni (2020, 2022) boʻlgan.",
@@ -2133,6 +2201,10 @@
   ],
   "faq": [
    {
+    "q": "Razambek Jamalovning boʻyi qancha?",
+    "a": "170 sm (ingliz Vikipediyasida — 5 fut 7 dyuym). U 74 kg vazn toifasida kurashadi, 2019-yil kuzigacha 70 kg da chiqqan."
+   },
+   {
     "q": "Razambek Jamalov necha yoshda?",
     "a": "U 1998-yil 1-iyunda tugʻilgan, 2026-yil dekabrida 28 yoshda. Ingliz Vikipediyasida 1-iyul yozilgan, lekin rus Vikipediyasi va Dogʻiston kurash federatsiyasi sayti 1-iyun deb koʻrsatadi."
    },
@@ -2153,6 +2225,59 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Jamalovning yillar boʻyicha asosiy natijalari",
+    "head": [
+     "Yil",
+     "Turnir",
+     "Natija"
+    ],
+    "rows": [
+     [
+      "2019",
+      "23 yoshgacha Yevropa chempionati",
+      "oltin"
+     ],
+     [
+      "2019",
+      "Rossiya chempionati",
+      "kumush (finalda David Bayevga yutqazgan)"
+     ],
+     [
+      "2019",
+      "23 yoshgacha jahon chempionati, 74 kg",
+      "oltin"
+     ],
+     [
+      "2020",
+      "Rossiya chempionati",
+      "oltin"
+     ],
+     [
+      "2020",
+      "Individual Jahon kubogi",
+      "oltin"
+     ],
+     [
+      "2022",
+      "Rossiya chempionati",
+      "oltin"
+     ],
+     [
+      "2024",
+      "Budapeshtdagi reyting turniri (Oʻzbekiston nomidan)",
+      "oltin, Olimpiadaga yoʻllanma"
+     ],
+     [
+      "2024",
+      "Parij Olimpiadasi, 74 kg",
+      "oltin, finalda Daichi Takatanini tushda yengdi"
+     ]
+    ],
+    "note": "Vikipediya (ingliz, rus), United World Wrestling, wrestdag.ru"
    }
   ]
  },
