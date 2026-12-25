@@ -6433,8 +6433,29 @@
   "hours": [],
   "phone": "+998 77 301 00 44",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/vostok_fitness_andijon/",
+  "prices": [
+   {
+    "kind": "women_month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/vostok_fitness_andijon/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "через день",
+     "uz": "kunora"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/vostok_fitness_andijon/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/andijan/studios/2381-vostok-life-fitness",
    "checked": "2026-12-14"
@@ -6447,7 +6468,13 @@
   },
   "amenities": [
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Только для женщин. Часы в профиле: Пн–Пт 07:00–20:00, Сб 07:00–17:00, зимой до 17:00.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Faqat ayollar uchun. Sahifada ish vaqti: Du–Ju 07:00–20:00, Sha 07:00–17:00, qishda 17:00 gacha."
+  },
+  "women": true,
+  "phone2": "+998 88 474 11 41"
  },
  {
   "slug": "limon-fit",
@@ -11684,8 +11711,8 @@
   },
   "phone2": "+998 99 079 00 03",
   "priceNote": {
-   "ru": "Мужской и женский залы раздельные. Клуб открыт круглосуточно. Что входит в VIP, уточняйте в клубе.",
-   "uz": "Erkaklar va ayollar zali alohida. Klub kechayu kunduz ochiq. VIP abonementga nima kirishini klubdan soʻrang."
+   "ru": "Мужской и женский залы раздельные. Клуб открыт круглосуточно. С VIP можно приходить каждый день, один раз в сутки. Во все абонементы входят бесплатный план питания и неделя начальных тренировок с тренером.",
+   "uz": "Erkaklar va ayollar zali alohida. Klub kechayu kunduz ochiq. VIP bilan har kuni, sutkasiga bir marta kelish mumkin. Barcha abonementlarga bepul ovqatlanish dasturi va murabbiy bilan bir haftalik boshlangʻich mashgʻulot kiradi."
   }
  },
  {
@@ -16608,8 +16635,129 @@
   "hours": [],
   "phone": "+998 77 733 11 33",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/azza_fitt/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–12:00",
+     "uz": "VIP, 07:00–12:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 900000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–12:00",
+     "uz": "VIP, 07:00–12:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–12:00",
+     "uz": "VIP, 07:00–12:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–12:00",
+     "uz": "VIP, 07:00–12:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 12:00–17:00",
+     "uz": "VIP, 12:00–17:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1050000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 12:00–17:00",
+     "uz": "VIP, 12:00–17:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1900000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 12:00–17:00",
+     "uz": "VIP, 12:00–17:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 12:00–17:00",
+     "uz": "VIP, 12:00–17:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–23:00",
+     "uz": "VIP, 07:00–23:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–23:00",
+     "uz": "VIP, 07:00–23:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2300000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–23:00",
+     "uz": "VIP, 07:00–23:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/azza_fitt/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 07:00–23:00",
+     "uz": "VIP, 07:00–23:00"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/97-azza-fit",
    "checked": "2026-12-14"
@@ -16626,7 +16774,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Тренер оплачивается отдельно.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Trener alohida toʻlanadi."
+  }
  },
  {
   "slug": "sky-padel",
@@ -19019,8 +19171,29 @@
   "hours": [],
   "phone": "+998 99 832 82 87",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/pingpong.community/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 50000,
+    "source": "https://www.instagram.com/pingpong.community/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "стол за час, 11:00–18:00",
+     "uz": "stol soatiga, 11:00–18:00"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 60000,
+    "source": "https://www.instagram.com/pingpong.community/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "стол за час, 18:00–02:00",
+     "uz": "stol soatiga, 18:00–02:00"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/240-ping-pong-community",
    "checked": "2026-12-14"
@@ -19038,7 +19211,11 @@
    "ac",
    "music",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "shakti",
@@ -19061,8 +19238,41 @@
   "hours": [],
   "phone": "+998 92 098 16 16",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/shakti_uz/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 140000,
+    "source": "https://www.instagram.com/shakti_uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "single",
+    "amount": 180000,
+    "source": "https://www.instagram.com/shakti_uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/shakti_uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "8 занятий, все направления",
+     "uz": "8 mashgʻulot, barcha yoʻnalishlar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1400000,
+    "source": "https://www.instagram.com/shakti_uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 занятий, все направления",
+     "uz": "12 mashgʻulot, barcha yoʻnalishlar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/255-shakti",
    "checked": "2026-12-14"
@@ -19079,7 +19289,11 @@
    "music",
    "ac",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "mava-studio",
@@ -19165,11 +19379,128 @@
    "ru": "Ташкент, г. Ташкент, Сергелийский район, махалля КутБарака, массив Алишера Навои, 1",
    "uz": "Toshkent, g. Tashkent, Sergeliyskiy rayon, maxallya KutBaraka, Alishera Navoi massivi, 1"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 70 502 43 33",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 900000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2100000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 400000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "05:00–16:00",
+     "uz": "05:00–16:00"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "школьники 14–18 лет, 11:00–16:00",
+     "uz": "14–18 yoshli oʻquvchilar, 11:00–16:00"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/262-alpha-sport-sergeli-fit",
    "checked": "2026-12-14"
@@ -19188,7 +19519,11 @@
    "ac",
    "hairdryer",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "padel-keles",
@@ -20313,8 +20648,45 @@
   "hours": [],
   "phone": "+998 97 021 23 23",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/proform_dinamo/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 120000,
+    "source": "https://proformdinamo.com/ru/abonement",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://proformdinamo.com/ru/abonement",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 12 посещений",
+     "uz": "erkaklar, 12 tashrif"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 400000,
+    "source": "https://proformdinamo.com/ru/abonement",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, 12 посещений",
+     "uz": "ayollar, 12 tashrif"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://proformdinamo.com/ru/abonement",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "без ограничений",
+     "uz": "cheksiz"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/313-proform-dinamo-combat-arena",
    "checked": "2026-12-14"
@@ -20324,6 +20696,10 @@
    "lat": 41.333359,
    "lon": 69.330777,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены с сайта клуба — могли измениться, уточняйте у клуба. Это цены зала единоборств без тренера; групповые тренировки оплачиваются отдельно.",
+   "uz": "Narxlar klub saytidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Bu yakkakurash zalining trenersiz narxlari; guruh mashgʻulotlari alohida toʻlanadi."
   }
  },
  {
@@ -20709,8 +21085,75 @@
   "hours": [],
   "phone": "+998 95 003 38 33",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/olympiaf1t/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 230000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 дней",
+     "uz": "12 kun"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 290000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "16 дней",
+     "uz": "16 kun"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 30 дней",
+     "uz": "VIP, 30 kun"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 722500,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, со скидкой",
+     "uz": "VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1232500,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, со скидкой",
+     "uz": "VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2167500,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, со скидкой",
+     "uz": "VIP, chegirma bilan"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/334-olympia-fitness-ахангаран",
    "checked": "2026-12-14"
@@ -20720,7 +21163,12 @@
    "lat": 40.902658,
    "lon": 69.643958,
    "exact": true
-  }
+  },
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. VIP без скидки: 3 месяца 850 000, 6 месяцев 1 450 000, год 2 550 000 сум.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. VIP chegirmasiz: 3 oy 850 000, 6 oy 1 450 000, yil 2 550 000 soʻm."
+  },
+  "phone2": "+998 93 222 99 22"
  },
  {
   "slug": "top-gym-sergeli",
@@ -20873,8 +21321,329 @@
   "hours": [],
   "phone": "+998 90 911 01 80",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/highfit_tashkent/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "06:00–17:00",
+     "uz": "06:00–17:00"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "17:00–23:00",
+     "uz": "17:00–23:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, дневной, 06:00–17:00",
+     "uz": "erkaklar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 900000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, дневной, 06:00–17:00",
+     "uz": "erkaklar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, дневной, 06:00–17:00",
+     "uz": "erkaklar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2400000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, дневной, 06:00–17:00",
+     "uz": "erkaklar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, дневной, 06:00–17:00",
+     "uz": "erkaklar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, вечерний, 17:00–23:00",
+     "uz": "erkaklar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, вечерний, 17:00–23:00",
+     "uz": "erkaklar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, вечерний, 17:00–23:00",
+     "uz": "erkaklar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, вечерний, 17:00–23:00",
+     "uz": "erkaklar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, вечерний, 17:00–23:00",
+     "uz": "erkaklar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 1400000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, дневной, 06:00–17:00",
+     "uz": "ayollar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 750000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, дневной, 06:00–17:00",
+     "uz": "ayollar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, дневной, 06:00–17:00",
+     "uz": "ayollar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, дневной, 06:00–17:00",
+     "uz": "ayollar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3400000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, дневной, 06:00–17:00",
+     "uz": "ayollar, kunduzgi, 06:00–17:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 550000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, вечерний, 17:00–23:00",
+     "uz": "ayollar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 850000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, вечерний, 17:00–23:00",
+     "uz": "ayollar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, вечерний, 17:00–23:00",
+     "uz": "ayollar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2300000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, вечерний, 17:00–23:00",
+     "uz": "ayollar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3800000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, вечерний, 17:00–23:00",
+     "uz": "ayollar, kechki, 17:00–23:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "2m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1700000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP, предпродажа",
+     "uz": "erkaklar, VIP, oldindan sotuv"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/highfit_tashkent/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP, предпродажа",
+     "uz": "ayollar, VIP, oldindan sotuv"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/337-highfit",
    "checked": "2026-12-14"
@@ -20894,7 +21663,11 @@
    "wifi",
    "hairdryer",
    "sauna"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Обычная цена годового VIP: мужчины 6 000 000, женщины 5 000 000 сум. Часы в профиле: 06:00–23:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Yillik VIPning odatiy narxi: erkaklar 6 000 000, ayollar 5 000 000 soʻm. Sahifada ish vaqti 06:00–23:00, kunlari koʻrsatilmagan."
+  }
  },
  {
   "slug": "7-padel-oybek",
@@ -20915,8 +21688,49 @@
   "hours": [],
   "phone": "+998 70 022 00 22",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/7padel.uzb/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 400000,
+    "source": "https://www.instagram.com/7padel.uzb/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "корт за час, до 4 человек",
+     "uz": "kort soatiga, 4 kishigacha"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 25000,
+    "source": "https://www.instagram.com/7padel.uzb/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "аренда ракетки, 1 час",
+     "uz": "raketka ijarasi, 1 soat"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/7padel.uzb/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "дети, 12 групповых занятий по 60 минут",
+     "uz": "bolalar, 60 daqiqalik 12 guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/7padel.uzb/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "взрослые, 12 групповых занятий по 60 минут",
+     "uz": "kattalar, 60 daqiqalik 12 guruh mashgʻuloti"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/341-7-padel-ойбек",
    "checked": "2026-12-14"
@@ -20926,7 +21740,12 @@
    "lat": 41.299582,
    "lon": 69.27312,
    "exact": true
-  }
+  },
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Часы в профиле: 07:00–22:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Sahifada ish vaqti: 07:00–22:00, kunlari koʻrsatilmagan."
+  },
+  "phone2": "+998 71 500 00 08"
  },
  {
   "slug": "top-gym-tashkent-siti",
@@ -21080,8 +21899,29 @@
   "hours": [],
   "phone": "+998 95 222 00 02",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/7padel.uzb/",
+  "prices": [
+   {
+    "kind": "other",
+    "amount": 400000,
+    "source": "https://www.instagram.com/7padel.uzb/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "корт за час, до 4 человек",
+     "uz": "kort soatiga, 4 kishigacha"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 25000,
+    "source": "https://www.instagram.com/7padel.uzb/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "аренда ракетки, 1 час",
+     "uz": "raketka ijarasi, 1 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/343-7-padel-аэропорт",
    "checked": "2026-12-14"
@@ -21091,7 +21931,12 @@
    "lat": 41.274157,
    "lon": 69.261392,
    "exact": true
-  }
+  },
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Часы в профиле: 07:00–23:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Sahifada ish vaqti: 07:00–23:00, kunlari koʻrsatilmagan."
+  },
+  "phone2": "+998 71 500 00 08"
  },
  {
   "slug": "afiya-fitness",
@@ -23480,17 +24325,75 @@
    "ru": "Ташкент, улица Мукими, 142/1",
    "uz": "Toshkent, Muqimiy koʻchasi, 142/1"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ],
   "phone": "+998 90 936 22 22",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/freedomgym_/",
   "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://freedom-gym-clubuz.lovable.app/",
+    "checked": "2026-12-25"
+   },
    {
     "kind": "month",
     "amount": 300000,
-    "from": true,
-    "source": "https://2gis.uz/tashkent/firm/70000001036790880",
-    "checked": "2026-12-24"
+    "source": "https://freedom-gym-clubuz.lovable.app/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок",
+     "uz": "12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://freedom-gym-clubuz.lovable.app/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, без ограничений",
+     "uz": "VIP, cheksiz"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 400000,
+    "source": "https://freedom-gym-clubuz.lovable.app/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "месяц, базовый тренер",
+     "uz": "oylik, bazaviy trener"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 600000,
+    "source": "https://freedom-gym-clubuz.lovable.app/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "месяц, тренировки и диета",
+     "uz": "oylik, mashgʻulot va dieta"
+    }
    }
   ],
   "source": {
@@ -23512,7 +24415,11 @@
    "wifi",
    "hairdryer",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены с сайта клуба — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klub saytidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "trenajerniy-zal-power-gym",
@@ -23641,8 +24548,57 @@
   "hours": [],
   "phone": "+998 77 443 24 50",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/just.sense.it/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 90000,
+    "source": "https://www.instagram.com/just.sense.it/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "single",
+    "amount": 180000,
+    "source": "https://www.instagram.com/just.sense.it/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 900000,
+    "source": "https://www.instagram.com/just.sense.it/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "8 занятий",
+     "uz": "8 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/just.sense.it/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/just.sense.it/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 24 занятия",
+     "uz": "VIP, 24 mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 8000000,
+    "source": "https://www.instagram.com/just.sense.it/",
+    "checked": "2026-12-25"
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1767-just-sense-it",
    "checked": "2026-12-14"
@@ -23663,7 +24619,12 @@
    "hairdryer",
    "shower",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Абонемент действует 29 дней.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Abonement 29 kun amal qiladi."
+  },
+  "women": true
  },
  {
   "slug": "hero-park-eco-park",
@@ -25689,8 +26650,29 @@
   "hours": [],
   "phone": "+998 77 745 34 34",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/shootclub_uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/shootclub_uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "10 выстрелов",
+     "uz": "10 ta oʻq uzish"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/shootclub_uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 посещений по 30 выстрелов",
+     "uz": "12 tashrif, har biri 30 ta oʻq uzish"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1884-shootclub-ice-city",
    "checked": "2026-12-14"
@@ -25704,7 +26686,12 @@
   "metro_near": true,
   "amenities": [
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  },
+  "phone2": "+998 90 994 85 85"
  },
  {
   "slug": "shoot-club-sergeli",
@@ -25801,11 +26788,128 @@
    "ru": "Ташкент, Сергелийский район, массив Сергели-III",
    "uz": "Toshkent, Sergeli tumani, Sergeli-III massivi"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "00:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 98 305 43 33",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 900000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2100000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 400000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "05:00–16:00",
+     "uz": "05:00–16:00"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/alpha_sport_sergeli_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "школьники 14–18 лет, 11:00–16:00",
+     "uz": "14–18 yoshli oʻquvchilar, 11:00–16:00"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1891-alpha-sport-sergeli-gym",
    "checked": "2026-12-14"
@@ -25824,7 +26928,11 @@
    "ac",
    "shower",
    "wifi"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang."
+  }
  },
  {
   "slug": "reforma",
@@ -27989,8 +29097,45 @@
   "hours": [],
   "phone": "+998 90 120 28 77",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/stone.force_mma/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/stone.force_mma/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/stone.force_mma/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок",
+     "uz": "12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/stone.force_mma/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/stone.force_mma/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 персональных тренировок",
+     "uz": "12 shaxsiy mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1999-stone-force",
    "checked": "2026-12-14"
@@ -28000,7 +29145,12 @@
    "lat": 41.28382,
    "lon": 69.223167,
    "exact": true
-  }
+  },
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Группы: дети 5–12, юниоры 12–18, взрослые 18+.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Guruhlar: bolalar 5–12, oʻsmirlar 12–18, kattalar 18+."
+  },
+  "phone2": "+998 90 992 81 83"
  },
  {
   "slug": "real-qomat-tinchlik",
@@ -31466,8 +32616,75 @@
   "hours": [],
   "phone": "+998 95 003 38 33",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/olympiaf1t/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 230000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 дней",
+     "uz": "12 kun"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 290000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "16 дней",
+     "uz": "16 kun"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, 30 дней",
+     "uz": "VIP, 30 kun"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 722500,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, со скидкой",
+     "uz": "VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1232500,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, со скидкой",
+     "uz": "VIP, chegirma bilan"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2167500,
+    "source": "https://www.instagram.com/olympiaf1t/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP, со скидкой",
+     "uz": "VIP, chegirma bilan"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2353-olympia-fitness-нурафшан",
    "checked": "2026-12-14"
@@ -31480,7 +32697,12 @@
   },
   "amenities": [
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. VIP без скидки: 3 месяца 850 000, 6 месяцев 1 450 000, год 2 550 000 сум.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. VIP chegirmasiz: 3 oy 850 000, 6 oy 1 450 000, yil 2 550 000 soʻm."
+  },
+  "phone2": "+998 93 222 99 22"
  },
  {
   "slug": "zufa-fitness",
@@ -31654,8 +32876,155 @@
   "hours": [],
   "phone": "+998 94 691 66 44",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/air_gym_fitness/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 12 посещений, 07:00–16:00",
+     "uz": "erkaklar, 12 tashrif, 07:00–16:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 12 посещений, 07:00–00:00",
+     "uz": "erkaklar, 12 tashrif, 07:00–00:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 36 посещений",
+     "uz": "erkaklar, 36 tashrif"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 850000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1900000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1600000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2900000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 450000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 посещений, 07:00–16:00",
+     "uz": "12 tashrif, 07:00–16:00"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 посещений, весь день",
+     "uz": "12 tashrif, kun boʻyi"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 750000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/air_gym_fitness/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "студенты, 36 посещений",
+     "uz": "talabalar, 36 tashrif"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2372-air-gym",
    "checked": "2026-12-14"
@@ -31665,6 +33034,10 @@
    "lat": 41.319569,
    "lon": 69.353108,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Студентам нужен студенческий билет. Часы в прайсе: 07:00–00:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Talabalarga talabalik guvohnomasi kerak. Narxlar roʻyxatida ish vaqti 07:00–00:00, kunlari koʻrsatilmagan."
   }
  },
  {
@@ -32129,8 +33502,55 @@
   "hours": [],
   "phone": "+998 88 432 67 11",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/volnauz.club_/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 250000,
+    "source": "https://www.instagram.com/volnauz.club_/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 840000,
+    "source": "https://www.instagram.com/volnauz.club_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "09:00–17:00, 10 занятий, акция −30%, обычно 1 200 000",
+     "uz": "09:00–17:00, 10 mashgʻulot, −30% aksiya, odatda 1 200 000"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1015000,
+    "source": "https://www.instagram.com/volnauz.club_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "09:00–17:00, без ограничений, акция −30%, обычно 1 450 000",
+     "uz": "09:00–17:00, cheksiz, −30% aksiya, odatda 1 450 000"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1015000,
+    "source": "https://www.instagram.com/volnauz.club_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "09:00–20:30, 10 занятий, акция −30%, обычно 1 450 000",
+     "uz": "09:00–20:30, 10 mashgʻulot, −30% aksiya, odatda 1 450 000"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1260000,
+    "source": "https://www.instagram.com/volnauz.club_/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "09:00–20:30, без ограничений, акция −30%, обычно 1 800 000",
+     "uz": "09:00–20:30, cheksiz, −30% aksiya, odatda 1 800 000"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2398-volnauz",
    "checked": "2026-12-14"
@@ -32151,7 +33571,12 @@
    "hairdryer",
    "shower",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Новогодняя акция, декабрь 2026. Пилатес на реформере в абонемент не входит: 250 000 сум за занятие.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Yangi yil aksiyasi, 2026-yil dekabr. Reformerda pilates abonementga kirmaydi: bir mashgʻulot 250 000 soʻm."
+  },
+  "women": true
  },
  {
   "slug": "body-balance",
@@ -33037,8 +34462,165 @@
   "hours": [],
   "phone": "+998 95 100 00 20",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/fitza_gym/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 60000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–15:00",
+     "uz": "erkaklar, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–15:00",
+     "uz": "erkaklar, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–15:00",
+     "uz": "erkaklar, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3200000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–15:00",
+     "uz": "erkaklar, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP, 06:00–15:00",
+     "uz": "erkaklar, VIP, 06:00–15:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–23:00",
+     "uz": "erkaklar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–23:00",
+     "uz": "erkaklar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2300000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–23:00",
+     "uz": "erkaklar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3700000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, 06:00–23:00",
+     "uz": "erkaklar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP, 06:00–23:00",
+     "uz": "erkaklar, VIP, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, 06:00–23:00",
+     "uz": "ayollar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1100000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, 06:00–23:00",
+     "uz": "ayollar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, 06:00–23:00",
+     "uz": "ayollar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2800000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, 06:00–23:00",
+     "uz": "ayollar, 06:00–23:00"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/fitza_gym/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "женщины, VIP",
+     "uz": "ayollar, VIP"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2455-fitza",
    "checked": "2026-12-14"
@@ -33058,7 +34640,11 @@
    "wifi",
    "hairdryer",
    "sauna"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Часы в профиле: 06:00–23:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Sahifada ish vaqti: 06:00–23:00, kunlari koʻrsatilmagan."
+  }
  },
  {
   "slug": "grand-gym",
@@ -34171,8 +35757,79 @@
   "hours": [],
   "phone": "+998 93 606 10 49",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/massagym_fc/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/massagym_fc/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 650000,
+    "source": "https://www.instagram.com/massagym_fc/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1560000,
+    "source": "https://www.instagram.com/massagym_fc/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2730000,
+    "source": "https://www.instagram.com/massagym_fc/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4290000,
+    "source": "https://www.instagram.com/massagym_fc/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 70000,
+    "source": "https://www.instagram.com/massagym_fc/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "разовое занятие",
+     "uz": "bir martalik mashgʻulot"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 600000,
+    "source": "https://www.instagram.com/massagym_fc/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 занятий в месяц",
+     "uz": "oyiga 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2518-massa-gym",
    "checked": "2026-12-14"
@@ -34182,7 +35839,12 @@
    "lat": 40.867002,
    "lon": 69.585961,
    "exact": true
-  }
+  },
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Пн, Ср, Пт 06:00–12:00 — женское время. Другие тарифы уточняйте в клубе. Часы в профиле: 06:00–00:00, дни не указаны.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Du, Ch, Ju 06:00–12:00 — ayollar vaqti. Boshqa tariflarni klubdan soʻrang. Sahifada ish vaqti 06:00–00:00, kunlari koʻrsatilmagan."
+  },
+  "phone2": "+998 98 140 60 02"
  },
  {
   "slug": "embassy-woman-yunusobod",

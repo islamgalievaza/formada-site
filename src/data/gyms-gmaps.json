@@ -1245,7 +1245,28 @@
   "phone": "+998 50 751 00 03",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/albatros.family.pool?igsh=cnhpc3c4YWdyeDRz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 120000,
+    "source": "https://www.instagram.com/albatros.family.pool/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "взрослые, лето 2026",
+     "uz": "kattalar, 2026-yil yozi"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/albatros.family.pool/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "дети 3–12 лет, лето 2026",
+     "uz": "3–12 yoshli bolalar, 2026-yil yozi"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%20%D0%B1%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B0%D1%82%D1%80%D0%BE%D1%81&query_place_id=ChIJV0AkMC5ZrjgRljBCUhcQvjo",
    "checked": "2026-12-14"
@@ -1262,6 +1283,10 @@
    "rating": null,
    "reviews": null,
    "checked": "2026-12-14"
+  },
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Дети до 3 лет бесплатно. Аренда кабинки 300 000 сум.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. 3 yoshgacha bolalar bepul. Kabina ijarasi 300 000 soʻm."
   }
  },
  {
@@ -9982,7 +10007,54 @@
   "phone": "+998 95 194 51 15",
   "bookingUrl": null,
   "instagram": "http://instagram.com/genesis_gym.uz",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/genesis_gym.uz/",
+    "checked": "2026-12-25"
+   },
+   {
+    "kind": "pack",
+    "amount": 420000,
+    "source": "https://www.instagram.com/genesis_gym.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "12 тренировок, 2 месяца",
+     "uz": "12 mashgʻulot, 2 oy"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 720000,
+    "source": "https://www.instagram.com/genesis_gym.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "24 тренировки, 4 месяца",
+     "uz": "24 mashgʻulot, 4 oy"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/genesis_gym.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "150 тренировок",
+     "uz": "150 mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 240000,
+    "source": "https://www.instagram.com/genesis_gym.uz/",
+    "checked": "2026-12-25",
+    "note": {
+     "ru": "пенсионеры, 16 тренировок, 2 месяца, днём",
+     "uz": "nafaqaxoʻrlar, 16 mashgʻulot, 2 oy, kunduzi"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Genesis%20Gym&query_place_id=ChIJCwZF1hnjrjgRnafEiGBo1nw",
    "checked": "2026-12-14"
@@ -10000,7 +10072,11 @@
    "reviews": 13,
    "checked": "2026-12-14"
   },
-  "city": "tashkent-region"
+  "city": "tashkent-region",
+  "priceNote": {
+   "ru": "Цены из профиля клуба в Instagram — могли измениться, уточняйте у клуба. Пенсионерам днём разовое посещение 25 000 сум. Людям с инвалидностью вход бесплатный.",
+   "uz": "Narxlar klubning Instagram sahifasidan — oʻzgargan boʻlishi mumkin, klubdan aniqlang. Nafaqaxoʻrlarga kunduzi bir martalik tashrif 25 000 soʻm. Nogironligi bor odamlarga kirish bepul."
+  }
  },
  {
   "slug": "sportzal",
