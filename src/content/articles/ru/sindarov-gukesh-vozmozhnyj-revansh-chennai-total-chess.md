@@ -14,7 +14,7 @@ date: 2026-12-25
 sources:
   - title: "Daryo: Между Жавохиром Синдаровым и Гукешем может пройти матч-реванш"
     url: https://daryo.uz/ru/2026/12/25/mejdu-javoxirom-sindarovim-i-gukeshem-mojet-proyti-match-revansh/
-draft: true
+draft: false
 ---
 
 Индийский Ченнаи примет первый этап нового турнира Total Chess World Championship Tour от организаторов Norway Chess. Он пройдёт в марте 2027 года, сообщает Daryo.

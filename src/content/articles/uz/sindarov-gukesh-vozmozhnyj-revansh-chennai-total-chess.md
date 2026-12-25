@@ -14,7 +14,7 @@ date: 2026-12-25
 sources:
   - title: "Daryo: Между Жавохиром Синдаровым и Гукешем может пройти матч-реванш"
     url: https://daryo.uz/ru/2026/12/25/mejdu-javoxirom-sindarovim-i-gukeshem-mojet-proyti-match-revansh/
-draft: true
+draft: false
 ---
 
 Hindistonning Chennai shahri Norway Chess tashkilotchilarining yangi Total Chess World Championship Tour turnirining birinchi bosqichini qabul qiladi. U 2027-yil mart oyida boʻladi, deb xabar bermoqda Daryo.
