@@ -13900,14 +13900,89 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, улица Фараби, 448А, Зал Two Friends находится на 2-м этаже сбоку здания Oqtepa Lavash. Вход по наружной лестнице сверху.",
-   "uz": "Toshkent, Farabi koʻchasi, 448A, Two Friends zali Oqtepa Lavash binosining yon tomonida 2-nchi qavatda joylashgan. Kirish tashqi zinapoya orqali yuqoridan."
+   "ru": "Ташкент, улица Фараби, 448А, 2-й этаж сбоку здания Oqtepa Lavash, вход по наружной лестнице. Ориентир — новый ТашМИ, Makro",
+   "uz": "Toshkent, Farobiy koʻchasi, 448A, Oqtepa Lavash binosining yon tomonida, 2-qavat, kirish tashqi zinapoyadan. Moʻljal — yangi ToshMI, Makro"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "14:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 20 028 33 38",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/twofriendsgym/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/twofriendsgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "один день",
+     "uz": "bir kunlik"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/twofriendsgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений",
+     "uz": "12 marta"
+    }
+   },
+   {
+    "kind": "student_month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/twofriendsgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений, для студентов",
+     "uz": "12 marta, talabalar uchun"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/twofriendsgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 300000,
+    "source": "https://www.instagram.com/twofriendsgym/",
+    "checked": "2026-12-25",
+    "byClub": true,
+    "note": {
+     "ru": "в месяц, отдельно от абонемента",
+     "uz": "oyiga, abonementdan alohida"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/28-two-friends",
    "checked": "2026-12-14"
