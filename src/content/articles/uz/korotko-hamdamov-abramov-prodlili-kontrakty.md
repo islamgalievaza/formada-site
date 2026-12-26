@@ -16,12 +16,12 @@ sources:
     url: https://www.instagram.com/p/DhYXdsKBew2/
   - title: "Professional futbol ligasi (Instagram): Abramov «Dinamo» bilan kelishuvni uzaytirdi"
     url: https://www.instagram.com/p/DhX6qUzgNGf/
-draft: true
+draft: false
 ---
 
 Superliganing ikki klubi yangi mavsum oldidan oʻyinchilarini mustahkamladi.
 
-**«Paxtakor» — Hamdamov.** Klub Instagramda Doston Hamdamov yangi kelishuv imzolaganini va 2030-yil yoziga qadar «Paxtakor»da oʻynashini maʼlum qildi. Klub uni jamoaning eng barqaror futbolchilaridan biri deb atadi; «Paxtakor» safida u besh marta chempion boʻlgan. Avvalroq [Hamdamovning 2026-yil mavsumi](/uz/zhurnal/hamdamov-luchshiy-bombardir-pahtakora-2026) haqida yozgan edik.
+**«Paxtakor» — Hamdamov.** Klub Instagramda Doston Hamdamov yangi kelishuv imzolaganini va 2030-yil yoziga qadar «Paxtakor»da oʻynashini maʼlum qildi. Klub uni jamoaning eng barqaror futbolchilaridan biri deb atadi; «Paxtakor» safida u besh marta chempion boʻlgan.
 
 **«Dinamo» — Abramov.** Professional futbol ligasi maʼlumotiga koʻra, Vadim Abramov Samarqand «Dinamo»si bilan kelishuvni uzaytirdi. Muddat va shartlar postda koʻrsatilmagan; liga uning klubdagi statistikasini eʼlon qildi.
 
