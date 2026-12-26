@@ -31066,8 +31066,129 @@
   "hours": [],
   "phone": "+998 90 167 16 76",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/leras.berry_dance/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 75000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "пробная тренировка",
+     "uz": "sinov mashgʻuloti"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповое занятие",
+     "uz": "guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: стретчинг фит",
+     "uz": "guruhda: stretching fit"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: зумба",
+     "uz": "guruhda: zumba"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: ЛФК",
+     "uz": "guruhda: davolovchi jismoniy tarbiya"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: стрип-дэнс",
+     "uz": "guruhda: strip dance"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: тюбетейка микс",
+     "uz": "guruhda: tyubeteyka mix"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 600000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: стрип-пластика на стуле и пилон, Вт и Чт",
+     "uz": "guruhda: stulda strip-plastika va pilon, Se va Pa"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 650000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: дэнс-микс",
+     "uz": "guruhda: dance mix"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 650000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые: пилон",
+     "uz": "guruhda: pilon"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 250000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "индивидуально, одно занятие",
+     "uz": "yakka tartibda, bitta mashgʻulot"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/leras.berry_dance/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "индивидуально, 12 занятий",
+     "uz": "yakka tartibda, 12 mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2098-leras-berry",
    "checked": "2026-12-14"
@@ -31081,7 +31202,11 @@
   "amenities": [
    "wifi",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Студия для девушек. Прайс из Instagram студии, действует с 1 февраля 2026 года. Срок абонемента на групповые занятия в нём не указан, уточните в студии.",
+   "uz": "Qizlar uchun studiya. Narxlar studiyaning Instagram sahifasidan, 2026-yil 1-fevraldan amal qiladi. Guruh abonementi muddati koʻrsatilmagan, studiyadan aniqlang."
+  }
  },
  {
   "slug": "funky-sketchers",
@@ -32695,8 +32820,39 @@
   "hours": [],
   "phone": "+998 90 174 19 02",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/fabrika_pohudeniya/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 2000000,
+    "source": "https://hudey.uz/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "групповые занятия",
+     "uz": "guruh mashgʻulotlari"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://hudey.uz/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "одно групповое занятие",
+     "uz": "bitta guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 600000,
+    "source": "https://hudey.uz/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "персонально с автором метода, одна тренировка",
+     "uz": "metod muallifi bilan yakka mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2263-фабрика-похудения",
    "checked": "2026-12-14"
@@ -32716,7 +32872,11 @@
    "hairdryer",
    "water",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены с сайта клуба hudey.uz. Расписание занятий уточните по телефону.",
+   "uz": "Narxlar klubning hudey.uz saytidan. Mashgʻulotlar jadvalini telefon orqali aniqlang."
+  }
  },
  {
   "slug": "mubina-fitness",
