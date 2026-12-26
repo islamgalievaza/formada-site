@@ -7752,17 +7752,159 @@
   "district": "buxoro-sh",
   "types": [
    "pool",
+   "gym",
    "spa"
   ],
   "address": {
-   "ru": "Бухара",
-   "uz": "Buxoro"
+   "ru": "Бухара, улица Ибрагима Муминова, напротив городского военкомата, ориентир — ресторан «Фатхобод»",
+   "uz": "Buxoro, Ibrohim Moʻminov koʻchasi, shahar harbiy komissariyati qarshisida, moʻljal — Fatxobod restorani"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 91 401 80 80",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/atlantispool.uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 60000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "взрослые, будни, 1 час",
+     "uz": "kattalar, ish kunlari, 1 soat"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "дети, будни, 1 час",
+     "uz": "bolalar, ish kunlari, 1 soat"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "взрослые, будни, 2 часа",
+     "uz": "kattalar, ish kunlari, 2 soat"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "дети, будни, 2 часа",
+     "uz": "bolalar, ish kunlari, 2 soat"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "взрослые, выходные, 1 час",
+     "uz": "kattalar, dam olish kunlari, 1 soat"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "дети, выходные, 1 час",
+     "uz": "bolalar, dam olish kunlari, 1 soat"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 120000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "взрослые, выходные, 2 часа",
+     "uz": "kattalar, dam olish kunlari, 2 soat"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 80000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "дети, выходные, 2 часа",
+     "uz": "bolalar, dam olish kunlari, 2 soat"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 300000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "бассейн + зал + сауна, 5 посещений по 3 часа",
+     "uz": "basseyn + zal + sauna, 3 soatdan 5 marta"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 400000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "бассейн + зал + сауна, 8 посещений по 3 часа",
+     "uz": "basseyn + zal + sauna, 3 soatdan 8 marta"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 500000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "бассейн + зал + сауна, 15 посещений по 3 часа",
+     "uz": "basseyn + zal + sauna, 3 soatdan 15 marta"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "бассейн + зал + сауна, 30 посещений без ограничения времени",
+     "uz": "basseyn + zal + sauna, 30 marta, vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4500000,
+    "source": "https://www.instagram.com/p/DbdEHpQsEgd/",
+    "checked": "2026-12-26",
+    "note": {
+     "ru": "бассейн + зал + сауна, без ограничения времени",
+     "uz": "basseyn + zal + sauna, vaqt cheklovisiz"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/bukhara/studios/2342-atlantis-pool",
    "checked": "2026-12-14"
@@ -7779,7 +7921,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "С 9:00 до 11:00 два часа стоят как один. VIP на весь день: в будни 130 000 сумов взрослым и 90 000 детям, в выходные 160 000 и 110 000. Цены из поста бассейна в Instagram от 31.07.2026, перед визитом лучше уточнить.",
+   "uz": "9:00 dan 11:00 gacha ikki soat bir soat narxida. Kun boʻyi VIP: ish kunlari kattalarga 130 000 soʻm, bolalarga 90 000, dam olish kunlari 160 000 va 110 000. Narxlar basseynning Instagramdagi 31.07.2026 postidan, borishdan oldin aniqlab oling."
+  }
  },
  {
   "slug": "boks-klubi",
