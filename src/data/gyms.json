@@ -11133,14 +11133,47 @@
    "martial"
   ],
   "address": {
-   "ru": "Навои, махаллинский сход граждан Фаровон",
-   "uz": "Navoiy, Farovon mahallasining fuqarolar yigʻini"
+   "ru": "Навои, улица Махмуда Тароби, 130А",
+   "uz": "Navoiy, Mahmud Tarobiy koʻchasi, 130A"
   },
-  "hours": [],
-  "phone": "+998 90 618 50 53",
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "18:00",
+    "close": "20:00"
+   }
+  ],
+  "phone": "+998 90 665 19 93",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/zairov_karate_klubi/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 280000,
+    "source": "https://www.instagram.com/zairov_karate_klubi/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "старшая группа, 8–16 лет",
+     "uz": "katta guruh, 8–16 yosh"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/zairov_karate_klubi/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "младшая группа, 4–7 лет",
+     "uz": "kichik guruh, 4–7 yosh"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/navoi/studios/2324-zairov-team",
    "checked": "2026-12-14"
@@ -11150,6 +11183,10 @@
    "lat": 40.112155,
    "lon": 65.388554,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Старшая группа занимается в понедельник, среду и пятницу, младшая — во вторник, четверг и субботу. Воскресенье — выходной. Тренер — Джалолиддин Зойиров.",
+   "uz": "Katta guruh dushanba, chorshanba va juma kunlari, kichik guruh seshanba, payshanba va shanba kunlari shugʻullanadi. Yakshanba — dam olish kuni. Murabbiy — Jaloliddin Zoyirov."
   }
  },
  {
