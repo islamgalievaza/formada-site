@@ -20686,14 +20686,91 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, улица Майкурган",
-   "uz": "Toshkent, Maykurgan koʻchasi"
+   "ru": "Ташкент, Юнусабадский район, улица Мойкурган, 48",
+   "uz": "Toshkent, Yunusobod tumani, Moyqoʻrgʻon koʻchasi, 48"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "00:00"
+   }
+  ],
   "phone": "+998 70 505 37 37",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/nextfit.uz/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/nextfit.uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "тренажёрный зал",
+     "uz": "trenajyor zali"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/nextfit.uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, до 30 посещений в месяц",
+     "uz": "VIP, oyiga 30 martagacha"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/nextfit.uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik kirish"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/nextfit.uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "без скидки",
+     "uz": "chegirmasiz"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 3600000,
+    "source": "https://www.instagram.com/nextfit.uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "без скидки",
+     "uz": "chegirmasiz"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 7800000,
+    "source": "https://www.instagram.com/nextfit.uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "без скидки",
+     "uz": "chegirmasiz"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/307-next-fit",
    "checked": "2026-12-14"
@@ -20710,7 +20787,11 @@
    "shower",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Сейчас в клубе новогодние скидки: 3 месяца — 1 440 000, 6 месяцев — 2 520 000, год — 3 900 000 сумов. Дату окончания клуб не назвал, уточните перед покупкой. До 15:00 в клубе есть женское время, дни уточните у администратора.",
+   "uz": "Hozir klubda yangi yil chegirmalari bor: 3 oy — 1 440 000, 6 oy — 2 520 000, yil — 3 900 000 soʻm. Tugash sanasini klub aytmagan, xariddan oldin aniqlang. Soat 15:00 gacha ayollar vaqti bor, kunlarini administratordan soʻrang."
+  }
  },
  {
   "slug": "fitza-kushbegi",
