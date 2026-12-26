@@ -2,6 +2,7 @@
 lang: uz
 slug: pravilnoe-pitanie-menyu-na-nedelyu
 title: "Toʻgʻri ovqatlanish: Toshkentdagi oddiy mahsulotlardan haftalik menyu"
+seo_title: "Toʻgʻri ovqatlanish: haftalik menyu, Toshkent mahsulotlari"
 description: "Bozor va Korzinka mahsulotlaridan 7 kunlik toʻgʻri ovqatlanish menyusi: nonushta, tushlik, kechki ovqat, gazak, xaridlar roʻyxati va porsiyani moslash."
 kicker: "7 kun"
 summary:
@@ -11,6 +12,7 @@ summary:
   - "Porsiyani moslash oson: garnir va nonni olib tashlang yoki qoʻshing"
 rubric: guide
 date: 2026-12-05
+updated: 2026-12-26
 author: "Formada tahririyati"
 sources:
   - title: "JSST: sogʻlom ovqatlanish (axborot byulleteni)"
@@ -20,18 +22,15 @@ sources:
 draft: false
 ---
 
-Internetda «toʻgʻri ovqatlanish» koʻpincha avokado, kinoa va qizil baliq koʻrinishida boʻladi — qimmat va Toshkentga toʻgʻri kelmaydi. Normal ratsion har qanday bozor va Korzinkada bor narsalardan yigʻiladi: tovuq, mol goʻshti, tuxum, tvorog, qatiq, grechka, guruch, mosh, sabzavotlar va mavsumiy mevalar. Quyida haftalik menyu, oddiy qoidalar va xaridlar roʻyxati.
+Internetda «toʻgʻri ovqatlanish» koʻpincha avokado, kinoa va qizil baliq degani, ya’ni qimmat va Toshkentga toʻgʻri kelmaydi. Normal ratsion har qanday bozor va Korzinkada bor narsalardan yigʻiladi: tovuq, mol goʻshti, tuxum, tvorog, qatiq, grechka, guruch, mosh, sabzavotlar va mavsumiy mevalar. Quyida haftalik menyu, oddiy qoidalar va xaridlar roʻyxati.
 
-Menyu kuniga taxminan 1400–1800 kkal ga moʻljallangan — bu koʻp ayollar uchun ozish yoki boʻyi past va kam harakatlilar uchun vaznni saqlash. Oʻz raqamingizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang va porsiyalarni moslang.
+Menyu kuniga taxminan 1400–1800 kkal ga moʻljallangan. Koʻp ayollar uchun bu ozish, boʻyi past va kam harakatli odamlar uchun vaznni saqlash. Oʻz raqamingizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang va porsiyalarni moslang.
 
-## Menyu tayangan qoidalar
+## Menyu nimaga tayanadi
 
-JSST ratsionni sabzavot, meva, dukkaklilar va butun donli yormalar atrofida qurishni, qoʻshilgan shakar va tuzni cheklashni maslahat beradi. Amalda bu toʻrtta qoida:
+JSST ratsionni sabzavot, meva, dukkaklilar va butun donli yormalar atrofida qurishni, qoʻshilgan shakar va tuzni cheklashni maslahat beradi. Oshxonada bu toʻrtta qoidaga aylanadi.
 
-1. **Har ovqatda oqsil.** Kaftdek goʻsht, baliq, 2–3 ta tuxum, bir quti tvorog yoki bir porsiya dukkakli.
-2. **Tushlik va kechki ovqatda likopchaning yarmi sabzavot.** Qishda — karam, sabzi, lavlagi, turp, qovoq, issiqxona bodring va pomidorlari.
-3. **Garnir — likopchaning choragi.** Grechka, guruch, mosh, kartoshka, bir boʻlak non.
-4. **Yogʻni qoshiq bilan oʻlchang.** Bir osh qoshiq yogʻ — taxminan 120 kkal. Uy ovqatida yogʻ koʻpincha tuyulganidan koʻp boʻladi.
+Birinchisi, har ovqatda oqsil boʻlsin: kaftdek goʻsht, baliq, 2–3 ta tuxum, bir quti tvorog yoki bir porsiya dukkakli. Ikkinchisi, tushlik va kechki ovqatda likopchaning yarmi sabzavot boʻlsin. Qishda bu karam, sabzi, lavlagi, turp, qovoq, issiqxona bodring va pomidorlari. Uchinchisi, garnir likopchaning choragini egallaydi (grechka, guruch, mosh, kartoshka yoki bir boʻlak non). Toʻrtinchisi, yogʻni qoshiq bilan oʻlchang. Bir osh qoshiq yogʻda taxminan 120 kkal bor, uy ovqatida esa yogʻ koʻpincha tuyulganidan koʻp boʻladi.
 
 ## Haftalik menyu
 
@@ -47,13 +46,13 @@ Garnir grammlari — pishgan holda.
 | Sh | 200 g tvorog, yarimta anor | 250 g uy [palovi](/uz/kaloriya/plov/) + katta likopcha achchiq-chuchuk | sabzavotli 3 tuxumli omlet, 50 g non | 2 ta mandarin |
 | Ya | yogʻsiz tovada tvorogli sirniki, 3 dona | 200 g tovuq shashlik, achchiq-chuchuk, 50 g non | sabzavot va qatiq bilan 150 g pishgan noʻxat | 250 ml kefir |
 
-Shanba kuni palov — ataylab. 250 g uy palovi — taxminan 500 kkal. Katta likopcha achchiq-chuchuk bilan va nonsiz u kunga bemalol sigʻadi.
+Shanba kuni palov menyuda ataylab turibdi. 250 g uy palovi — taxminan 500 kkal. Katta likopcha achchiq-chuchuk bilan va nonsiz u kunga bemalol sigʻadi.
 
 ## Bu qancha kaloriya
 
 Ortiqcha yogʻsiz pishirsangiz, har kuni taxminan 1400–1800 kkal va 80–130 g oqsil chiqadi. Aniq hisob goʻshtning yogʻliligi, yogʻ va porsiya hajmiga bogʻliq.
 
-Bazamizdan moʻljallar (USDA):
+Bazamizdagi moʻljallar (USDA) jadvalda.
 
 | Mahsulot | 100 g da kkal | 100 g da oqsil |
 |---|---|---|
@@ -69,10 +68,7 @@ Bazamizdan moʻljallar (USDA):
 
 ## Menyuni oʻzingizga qanday moslash
 
-- **1400 kkal kerak:** tushlikdagi nonni va kechki garnirning yarmini olib tashlang.
-- **2000–2200 kkal kerak** (erkaklar, faollar): tushlik va kechki ovqatga 100–150 g garnir, bir boʻlak non va bir porsiya yongʻoq qoʻshing.
-- **Ogʻirlik bilan mashq qilasiz:** oqsil qoʻshing — kuniga yana 100 g tovuq yoki tvorog. Sizga qanchasi kerakligini [oqsil kalkulyatori](/uz/kalkulyator/belok/) koʻrsatadi.
-- **Goʻsht yemaysiz:** tuxum, tvorog, mosh, noʻxat, loviya bilan almashtiring. Dukkaklilarda 100 g ga oqsil kamroq, porsiyalar kattaroq boʻladi.
+1400 kkal kerak boʻlsa, tushlikdagi nonni va kechki garnirning yarmini olib tashlang. 2000–2200 kkal kerak boʻlsa (erkaklar va koʻp harakat qiladiganlar), tushlik va kechki ovqatga 100–150 g garnir, bir boʻlak non va bir porsiya yongʻoq qoʻshing. Ogʻirlik bilan mashq qilsangiz, oqsilni kuniga yana 100 g tovuq yoki tvorog bilan oshiring, aniq miqdorni [oqsil kalkulyatori](/uz/kalkulyator/belok/) koʻrsatadi. Goʻsht yemasangiz, uni tuxum, tvorog, mosh, noʻxat va loviya bilan almashtiring. Dukkaklilarda 100 g ga oqsil kamroq, shuning uchun porsiyalar kattaroq boʻladi.
 
 ## Bir kishi uchun haftalik xaridlar roʻyxati
 
@@ -84,28 +80,22 @@ Bazamizdan moʻljallar (USDA):
 
 ## Osonroq pishirish uchun
 
-- **2–3 kunga pishiring.** Yakshanba kuni hafta boshi uchun tovuqni pishiring va grechka qaynating, chorshanba kuni — takror.
-- **Mosh va noʻxatni kechqurun ivitib qoʻying** — tezroq pishadi.
-- **Shoʻrvalarni katta qozonda qiling.** Shoʻrva va mastava muzlatkichda 2–3 kun turadi.
-- **Qovurish oʻrniga pishiring.** Duxovka yoki qopqoqli tova — 1–2 qoshiq yogʻ kamroq.
+2–3 kunga birdan pishiring. Yakshanba kuni hafta boshi uchun tovuqni pishirib, grechka qaynating, chorshanba kuni takrorlang. Mosh va noʻxatni kechqurun ivitib qoʻying, shunda tezroq pishadi. Shoʻrvalarni katta qozonda qiling, shoʻrva va mastava muzlatkichda 2–3 kun turadi. Qovurish oʻrniga pishiring: duxovka yoki qopqoqli tova 1–2 qoshiq yogʻni tejaydi.
 
 ## Mehmonda va toʻyda qanday buzilmaslik
 
 Hafta zoʻr oʻtishi mumkin, keyin esa toʻy, tugʻilgan kun yoki ota-onanikida yakshanba palovi boʻladi. Bu normal, menyu bundan buzilmaydi.
 
-- **Salat va goʻshtdan boshlang.** Toʻyda dasturxonda doim achchiq-chuchuk, koʻkat, qaynatilgan goʻsht bor — palovdan oldin ular bilan toʻyish mumkin.
-- **Palov — bitta porsiya**, qoʻshimchasiz va nonsiz.
-- **Shirinlik — haqiqatan xohlaganingiz bitta.** Hammasidan «bir boʻlakdan» tatib koʻrmang.
-- **Ertasiga — odatiy menyu.** «Jazo» sifatida och kun kerak emas: bir kechadagi ortiqcha oylik natijaga deyarli taʼsir qilmaydi.
+Salat va goʻshtdan boshlang. Toʻyda dasturxonda doim achchiq-chuchuk, koʻkat va qaynatilgan goʻsht bor, palovdan oldin ular bilan toʻyish mumkin. Palovdan bitta porsiya oling, qoʻshimchasiz va nonsiz. Shirinlikdan haqiqatan xohlaganingiz bittasini tanlang, hammasidan «bir boʻlakdan» tatib koʻrmang. Ertasiga odatiy menyuga qayting. «Jazo» sifatida och kun kerak emas, chunki bir kechadagi ortiqcha oylik natijaga deyarli taʼsir qilmaydi.
 
 Toʻy va mehmonlar har dam olish kuni boʻlsa, haftaga oldindan bitta erkin ovqatni qoʻshib, ish kunlari garnirni biroz kamaytirgan osonroq.
 
 ## Koʻp beriladigan savollar
 
-**Non yeyish mumkinmi?** Ha. 50 g boʻlak — taxminan 140 kkal. Muammo har ovqatga yarim non ketganda boshlanadi.
+**Non yeyish mumkinmi?** Ha. 50 g boʻlak taxminan 140 kkal beradi. Muammo har ovqatga yarim non ketganda boshlanadi.
 
-**Shirinlik-chi?** Choyga bir-ikkita konfet yoki kuniga bir boʻlak holva, agar hisoblasangiz, sigʻadi. Choydagi shakarni asta-sekin olib tashlagan maʼqul: piyolaga ikki qoshiq — taxminan 40 kkal.
+**Shirinlik-chi?** Choyga bir-ikkita konfet yoki kuniga bir boʻlak holva, agar hisoblasangiz, sigʻadi. Choydagi shakarni asta-sekin olib tashlagan maʼqul: piyolaga ikki qoshiq taxminan 40 kkal beradi.
 
-**Nima ichish kerak?** Suv, shakarsiz choy, qahva. Sharbat va gazli ichimliklar toʻydirmaydigan kaloriyalar.
+**Nima ichish kerak?** Suv, shakarsiz choy, qahva. Sharbat va gazli ichimliklar toʻydirmaydigan kaloriyalarni beradi.
 
 **Oltidan keyin yeyish mumkinmi?** Vaqt kunlik umumiy miqdorchalik muhim emas. Qachon qulay boʻlsa, shunda kechki ovqat qiling.
