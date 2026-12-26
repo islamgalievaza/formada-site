@@ -15,7 +15,7 @@ date: 2026-12-26
 sources:
   - title: "UzDaily: “Partizan” Oʻzbekiston terma jamoasi yarim himoyachisiga qiziqdi (Eurasia Football va Sport Klub boʻyicha)"
     url: https://www.uzdaily.uz/ru/partizan-zainteresovalsia-poluzashchitnikom-sbornoi-uzbekistana/
-draft: true
+draft: false
 ---
 
 Belgraddagi “Partizan” “Buxoro”da oʻynaydigan, Oʻzbekiston terma jamoasi yarim himoyachisi Sherzod Esanovni jalb etish imkoniyatini oʻrganmoqda. Bu haqida 26-dekabr kuni UzDaily Eurasia Football havolasi bilan xabar berdi, u esa serb Sport Klub nashriga tayangan.

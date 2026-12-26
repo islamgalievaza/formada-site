@@ -15,7 +15,7 @@ date: 2026-12-26
 sources:
   - title: "UzDaily: «Партизан» заинтересовался полузащитником сборной Узбекистана (по Eurasia Football и Sport Klub)"
     url: https://www.uzdaily.uz/ru/partizan-zainteresovalsia-poluzashchitnikom-sbornoi-uzbekistana/
-draft: true
+draft: false
 ---
 
 Белградский «Партизан» изучает возможность подписать полузащитника сборной Узбекистана Шерзода Эсанова, который играет за «Бухару». Об этом 26 декабря сообщил UzDaily со ссылкой на Eurasia Football, который, в свою очередь, ссылается на сербский Sport Klub.
