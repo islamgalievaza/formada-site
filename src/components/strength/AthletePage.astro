@@ -24,7 +24,7 @@ const initials = (n: string) => n.split(/\s+/).slice(0, 2).map((w) => w[0]).join
 const items = [{ name: 'Formada', url: href(lang) }, ROOT(a.sport, lang), ...(isArmA ? [] : [{ name: tr(s.name, lang), url: href(lang, 'silovye', s.slug) }]), { name: a.name }];
 const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'atlet', a.slug)), { '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@type': 'Person', name: a.name, ...(a.name_lat ? { alternateName: a.name_lat } : {}), jobTitle: ru ? 'Спортсмен' : 'Sportchi', nationality: { '@type': 'Country', name: 'Uzbekistan' }, ...(a.photo ? { image: `https://formada.uz${a.photo.src}` } : {}), url: `https://formada.uz${href(lang, SX, 'atlet', a.slug)}`, ...(st.g ? { award: evs.filter((e) => e.winners.some((w) => w.slug === a.slug && w.place === 1)).map((e) => `${tr(e.name, 'ru')} — 1 место`) } : {}), ...(a.instagram ? { sameAs: [`https://www.instagram.com/${a.instagram}/`] } : {}) } }];
 ---
-<Base lang={lang} title={ru ? `${a.name}: ${tr(s.short, 'ru').toLowerCase()}, титулы и результаты | Formada` : `${a.name}: ${tr(s.short, 'uz').toLowerCase()}, unvonlar va natijalar | Formada`}
+<Base lang={lang} title={ru ? `${a.name}: биография и результаты, ${tr(s.short, 'ru').toLowerCase()} | Formada` : `${a.name_lat || a.name}: tarjimai holi va natijalari, ${tr(s.short, 'uz').toLowerCase()} | Formada`}
   description={`${a.name}${a.name_lat && a.name_lat !== a.name ? ` (${a.name_lat})` : ''} — ${tr(s.short, lang).toLowerCase()}, ${tr(a.category, lang)}. ${a.titles.slice(0, 2).map((t) => tr(t, lang)).join('; ')}`.slice(0, 200)}
   route={`${SX}/atlet/${a.slug}`} image={a.photo?.src} jsonld={ld}>
   <Crumbs items={items.slice(0, -1)} />
@@ -36,6 +36,9 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'atlet', a.slug)), { '@c
       <span class="pp-k">{tr(s.short, lang)}{a.para ? (ru ? ' · параспорт' : ' · parasport') : ''}</span>
       <h1>{a.name}</h1>
       {a.name_lat && a.name_lat !== a.name && <p class="note">{a.name_lat}</p>}
+      <p class="lead">{ru
+        ? `${a.name} — ${a.sex === 'f' ? 'спортсменка' : 'спортсмен'} из Узбекистана, ${tr(s.short, 'ru').toLowerCase()}${a.para ? ' (параспорт)' : ''}, категория: ${tr(a.category, 'ru')}.${a.titles[0] && tr(a.titles[0], 'ru') ? ` ${tr(a.titles[0], 'ru').replace(/\.$/, '')}.` : ''}${st.starts > 0 ? ` Призовых стартов в наших итогах турниров: ${st.starts}, золотых медалей: ${st.g}.` : ''}`
+        : `${a.name_lat || a.name} — Oʻzbekiston sportchisi, ${tr(s.short, 'uz').toLowerCase()}${a.para ? ' (parasport)' : ''}, toifa: ${tr(a.category, 'uz')}.${st.starts > 0 ? ` Musobaqa natijalarimizdagi sovrinli startlar: ${st.starts}, oltin medallar: ${st.g}.` : ''}`}</p>
       <ul class="who-facts">
         <li><b>{tr(a.category, lang)}</b><span>{ru ? 'категория' : 'toifa'}</span></li>
         {a.city && <li><b>{tr(a.city, lang)}</b><span>{ru ? 'город' : 'shahar'}</span></li>}

@@ -7,6 +7,7 @@ import { t, href, LANGS, type Lang } from '../../../i18n';
 import { crumbsLd } from '../../../crumbs';
 import { CALCS, type Calc } from '../../../calcs';
 import { questionsOf } from '../../../questions';
+import FOODS from '../../../data/foods.json';
 
 export const getStaticPaths = () =>
   LANGS.flatMap((lang) => CALCS.map((c) => ({ params: { lang, calc: c.slug }, props: { c } })));
@@ -27,6 +28,14 @@ const ld = [
 const ru = lang === 'ru';
 const fx = (n: number, d = 0) => n.toLocaleString('ru-RU', { maximumFractionDigits: d, minimumFractionDigits: d });
 const KC = ru ? 'ккал' : 'kkal';
+// 26.12 SEO: «калькулятор белка в день» — белок в обычной порции, цифры из foods.json (USDA)
+const PROT: [string, number][] = [['kurinaya-grudka-varenaya', 95], ['govyadina-prigotovlennaya', 150], ['yayco-varenoe', 44], ['chechevica-varenaya', 198], ['nut-varenyy', 164], ['mash-varenyy', 202], ['katyk', 259]];
+const protRows = PROT.map(([slug, g]) => {
+  const f = (FOODS as { slug: string; name_ru: string; name_uz: string; p: number; portions: { ru: string; g: number }[] }[]).find((x) => x.slug === slug)!;
+  const por = f.portions.find((pp) => Math.round(pp.g) === g)!;
+  const porUz = por.ru.replace('½ грудка', '½ koʻkrak').replace('1 шт., средний', '1 dona, oʻrtacha').replace('1 стакан (240 мл)', '1 stakan (240 ml)').replace('стакан 250 мл', 'stakan 250 ml').replace('порция', 'porsiya');
+  return [ru ? f.name_ru : f.name_uz, `${ru ? por.ru : porUz} (${Math.round(g)} ${ru ? 'г' : 'g'})`, `${fx(f.p * g / 100)} ${ru ? 'г' : 'g'}`];
+});
 const hs = [150, 155, 160, 165, 170, 175, 180, 185, 190, 195];
 const devine = (h: number, m: boolean) => (m ? 50 : 45.5) + 2.3 * (h / 2.54 - 60);
 const tables: Record<string, { h2: string; intro: string; head: string[]; rows: (string | number)[][]; after?: string }[]> = {
@@ -75,6 +84,9 @@ const tables: Record<string, { h2: string; intro: string; head: string[]; rows: 
     { h2: ru ? 'Сколько белка в день по весу: таблица' : 'Vaznga koʻra kuniga qancha oqsil: jadval', intro: ru ? 'Граммы белка в день. Без тренировок — 1,2 г на кг, с тренировками 2–3 раза в неделю — 1,6 г, при похудении с тренировками — 1,8 г.' : 'Kuniga oqsil grammlari. Mashqsiz — kg ga 1,2 g, haftasiga 2–3 marta mashq bilan — 1,6 g, mashq bilan ozishda — 1,8 g.',
       head: ru ? ['Вес', 'Без тренировок', 'С тренировками', 'Похудение + тренировки'] : ['Vazn', 'Mashqsiz', 'Mashq bilan', 'Ozish + mashq'],
       rows: [50, 55, 60, 65, 70, 75, 80, 85, 90, 100, 110].map((w) => [`${w} ${ru ? 'кг' : 'kg'}`, `${fx(w * 1.2)} ${ru ? 'г' : 'g'}`, `${fx(w * 1.6)} ${ru ? 'г' : 'g'}`, `${fx(w * 1.8)} ${ru ? 'г' : 'g'}`]) },
+    { h2: ru ? 'Сколько белка в обычной порции' : 'Oddiy porsiyada qancha oqsil', intro: ru ? 'Чтобы перевести норму в еду: белок в одной привычной порции готового продукта. Данные USDA, как на наших страницах продуктов.' : 'Meʼyorni ovqatga aylantirish uchun: tayyor mahsulotning bitta odatiy porsiyasidagi oqsil. USDA maʼlumotlari, mahsulot sahifalarimizdagidek.',
+      head: ru ? ['Продукт', 'Порция', 'Белок'] : ['Mahsulot', 'Porsiya', 'Oqsil'], rows: protRows,
+      after: ru ? 'Пример: женщине 60 кг с тренировками 2–3 раза в неделю нужно около 96 г белка. Это половинка варёной грудки, порция говядины и два яйца, а остальное доберут хлеб, крупы и молочное.' : 'Misol: haftasiga 2–3 marta mashq qiladigan 60 kg ayolga kuniga taxminan 96 g oqsil kerak. Bu yarimta qaynatilgan tovuq koʻkragi, bir porsiya mol goʻshti va ikkita tuxum, qolganini non, yorma va sut mahsulotlari toʻldiradi.' },
   ],
   voda: [
     { h2: ru ? 'Норма воды в день по весу: таблица' : 'Vaznga koʻra kunlik suv meʼyori: jadval', intro: ru ? 'Базовая норма — 30 мл на кг веса. На каждый час тренировки добавьте 0,5 л, в жару — ещё 0,5 л.' : 'Asosiy meʼyor — vaznning har kg iga 30 ml. Har bir soat mashqqa 0,5 l, issiqda yana 0,5 l qoʻshing.',
