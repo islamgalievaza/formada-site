@@ -23,13 +23,13 @@ sources:
 draft: false
 ---
 
-Boʻyi 170 sm erkak qancha vazn tortishi kerak? Uch usulga savol beramiz. Devin formulasi 66,2 kg deydi. Xamvi formulasi 67,8 kg. Tana massasi indeksi* esa 53,5 dan 72 kg gacha hammasini norma deb hisoblaydi. Farq deyarli 19 kg, lekin birortasi xato emas.
+Boʻyi 170 sm erkak qancha vazn tortishi kerak? Uchta usuldan soʻraymiz. Devin formulasi 66,2 kg deydi. Xamvi formulasi 67,8 kg. Tana massasi indeksi* esa 53,5 dan 72 kg gacha hammasini norma deb hisoblaydi. Farq deyarli 19 kg, lekin birortasi xato emas.
 
 Raqamlar bizniki, quyidagi formulalar boʻyicha hisoblandi.
 
 ## «Ideal vazn»ni kim oʻylab topgan
 
-Bu atamani 1974-yilda amerikalik farmatsevt Ben Devin kiritgan. Unga goʻzallik emas, dori dozasi kerak edi: semiz bemorlarda ayrim dorilarning klirensi* haqiqiy emas, «ideal» vaznga bogʻliq. Keyin formula internetga chiqib, «menga qancha vazn kerak» savoliga aylandi.
+Bu atamani 1974-yilda amerikalik farmatsevt Ben Devin kiritgan. Unga goʻzallik emas, dori dozasi kerak edi: semiz bemorlarda ayrim dorilarning klirensi** haqiqiy emas, «ideal» vaznga bogʻliq. Keyin formula internetga chiqib, «menga qancha vazn kerak» savoliga aylandi.
 
 Boʻyi 152 sm dan baland kattalar uchun:
 
@@ -69,6 +69,6 @@ Formula ham, BMI ham vazn nimadan iboratligini koʻrmaydi. Boʻyi 175 sm, vazni 
 
 Shuning uchun sport bilan shugʻullanuvchilarga bel aylanasi, oʻzini his qilish, kuch dinamikasi va tahlillarga qarashni maslahat beramiz. BMI koridori birinchi tekshiruv, umr boʻyi maqsad emas. Oqsil qancha kerakligini [alohida hisobladik](/uz/zhurnal/skolko-belka-nuzhno-v-den-po-vesu/).
 
-Biz yagona «ideal» raqam ortidan quvmaslik kerak deb hisoblaymiz. Koridorni tanlang, oʻzingiz qayerdaligingizni koʻring va shifokor bilan tekshiring. Maqola shifokor maslahatini almashtirmaydi.
+Yagona «ideal» raqam ortidan quvishning keragi yoʻq, deb oʻylaymiz. Koridorni tanlang, oʻzingiz qayerdaligingizni koʻring va shifokor bilan tekshiring. Maqola shifokor maslahatini almashtirmaydi.
 
-<small>* BMI — vazn (kg) boʻyning metrdagi kvadratiga boʻlinadi.<br>* KLIRENS — organizm dorini qondan chiqarish tezligi.</small>
+<small>* BMI — vazn (kg) boʻyning metrdagi kvadratiga boʻlinadi.<br>** KLIRENS — organizm dorini qondan chiqarish tezligi.</small>

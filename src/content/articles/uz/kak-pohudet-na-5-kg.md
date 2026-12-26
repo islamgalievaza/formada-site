@@ -5,13 +5,13 @@ title: "5 kg ozish: 6–10 haftalik real reja (raqamlar bilan)"
 description: "5 kg ozish uchun qancha vaqt kerak, kaloriya tanqisligi qancha boʻlishi, nima yeyish va qancha harakatlanish kerak. Oʻzbek taomlaridan kaloriyali menyu namunasi."
 kicker: "6–10 haftada −5 kg"
 summary:
-  - "Xavfsiz sur'at — haftasiga 0,5–1 kg: 5 kg ozish 6–10 hafta oladi, «7 kunda» emas"
+  - "Xavfsiz surʼat — haftasiga 0,5–1 kg: 5 kg ozish 6–10 hafta oladi, «7 kunda» emas"
   - "Buning uchun kuniga taxminan 500 kkal tanqislik kerak: bu baho, uni 2–3 haftadan keyin tarozi bilan solishtiring"
   - "Ishlaydigan sxema: har ovqatda oqsil, likopchaning yarmi sabzavot, kamroq yogʻ va shirin ichimlik, 7–10 ming qadam"
-  - "Maqola maʼlumot uchun va vrach yoki dietolog maslahatini almashtirmaydi"
+  - "Maqola maʼlumot uchun va shifokor yoki dietolog maslahatini almashtirmaydi"
 rubric: guide
 date: 2026-12-09
-author: "Редакция Formada"
+author: "Formada tahririyati"
 sources:
   - title: "JSST: sogʻlom ovqatlanish (axborot varaqasi)"
     url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
@@ -25,21 +25,21 @@ updated: 2026-12-21
 draft: false
 ---
 
-«5 kg qanday ozish mumkin» — vazn haqidagi eng koʻp qidiriladigan savollardan biri. Yaxshi xabar shuki, 5 kg ga och qolmasdan va «moʻjizaviy choy»larsiz erishsa boʻladi. Yomoni, bir haftada boʻlmaydi, va'da berishsa ham bu asosan suv, u qaytib keladi.
+«5 kg qanday ozish mumkin» — vazn haqidagi eng koʻp qidiriladigan savollardan biri. Yaxshi xabar: 5 kg ni och qolmasdan va «moʻjizaviy choy»siz ozsa boʻladi. Yomon xabar: bir haftada ozib boʻlmaydi. Vaʼda qilishsa ham, ketgani asosan suv, u qaytib keladi.
 
 Quyida xotirjam reja bor: qancha vaqt kerak, qancha kaloriya tanqisligi* hisoblash, nima yeyish va qanday harakatlanish. Mahsulotlar boʻyicha raqamlar saytimizdagi «[Kaloriya](/uz/kaloriya/)» boʻlimidan olingan.
 
 ## 5 kg ozish qancha vaqt oladi
 
-AQSh Kasalliklarni nazorat qilish markazlari (CDC) xavfsiz sur'at deb haftasiga 0,5–1 kg ni koʻrsatadi. Hisob oddiy.
+AQSh Kasalliklarni nazorat qilish markazlari (CDC) xavfsiz surʼat deb haftasiga 0,5–1 kg ni koʻrsatadi. Hisob oddiy.
 
-| Sur'at | 5 kg ga ketadigan vaqt | Kimga mos |
+| Surʼat | 5 kg ga ketadigan vaqt | Kimga mos |
 |---|---|---|
 | Haftasiga 0,5 kg | 10 hafta | koʻpchilikka, eng qulayi |
 | Haftasiga 0,75 kg | taxminan 7 hafta | faol turmush tarzida |
 | Haftasiga 1 kg | 5 hafta | yuqori chegara, vazn koʻp boʻlsa |
 
-Agar maqsad bayramga yoki toʻyga boʻlib, ikki hafta qolgan boʻlsa, halol javob shu: 5 kg ketmaydi. Real natija 1–2 kg va kamroq shish, yogʻning bunga aloqasi yoʻq.
+Agar bayram yoki toʻyga ikki hafta qolgan boʻlsa, halol javob shu: 5 kg ketmaydi. Real natija 1–2 kg va kamroq shish, yogʻning bunga aloqasi yoʻq.
 
 <i>* KALORIYA TANQISLIGI — kun davomida sarflaganingizdan kamroq energiya yeyishingiz.</i>
 
@@ -49,8 +49,8 @@ Agar maqsad bayramga yoki toʻyga boʻlib, ikki hafta qolgan boʻlsa, halol javo
 
 Hisoblash tartibi shunday.
 
-1. Oʻz me'yoringizni [kaloriya kalkulyatori](/uz/kalkulyator/kalorii/)da bilib oling — formula boʻy, vazn, yosh va faollikni hisobga oladi.
-2. Undan 400–500 kkal ayiring, bu kunlik maqsadingiz. Vrach nazoratisiz ayollarda 1200 kkaldan, erkaklarda 1500 kkaldan pastga tushmang.
+1. Oʻz meʼyoringizni [kaloriya kalkulyatori](/uz/kalkulyator/kalorii/)da bilib oling — formula boʻy, vazn, yosh va faollikni hisobga oladi.
+2. Undan 400–500 kkal ayiring, bu kunlik maqsadingiz. Shifokor nazoratisiz ayollarda 1200 kkaldan, erkaklarda 1500 kkaldan pastga tushmang.
 3. 2–3 haftadan keyin tarozi bilan solishtiring. Vazn ketmasa, yana 100–150 kkal kamaytiring yoki qadamlarni qoʻshing. Haftasiga 1 kg dan tez ketsa, ovqatni qoʻshing.
 
 Hisoblash haqida batafsil «[Kaloriya tanqisligi: qancha kerak va qanday hisoblash](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/)» maqolasida.
@@ -71,7 +71,7 @@ Palovning oʻzini hech kim taqiqlamaydi. Agar u yakshanba rejasida boʻlsa, oʻs
 
 ## Likopchada nima boʻlishi kerak
 
-Oqsil boshqa oziq moddalarga qaraganda koʻproq toʻyintiradi va ozayotganda mushaklarni saqlashga yordam beradi. Bir ovqatga 25–40 g oqsil yetadi, ya'ni tovuq, kurka, baliq, tuxum, tvorog yoki yasmiq. Likopchaning yarmini sabzavotga ajrating: bodring, pomidor, karam, sabzi kaloriyani deyarli qoʻshmaydi, lekin hajm beradi.
+Oqsil boshqa oziq moddalarga qaraganda koʻproq toʻyintiradi va ozayotganda mushaklarni saqlashga yordam beradi. Bir ovqatga 25–40 g oqsil yetadi, yaʼni tovuq, kurka, baliq, tuxum, tvorog yoki yasmiq. Likopchaning yarmini sabzavotga ajrating: bodring, pomidor, karam, sabzi kaloriyani deyarli qoʻshmaydi, lekin hajm beradi.
 
 Sizga kuniga qancha oqsil kerakligini [oqsil kalkulyatori](/uz/kalkulyator/belok/) hisoblab beradi.
 
@@ -88,15 +88,15 @@ Raqamlar USDA jadvallari va taomlar boʻyicha oʻz baholarimiz; porsiyalar taxmi
 | Ichimlik va yogʻ | shakarsiz choy, 1 choy qoshiq yogʻ | taxminan 40 | 0 |
 | Jami | | taxminan 1260 | taxminan 103 |
 
-Meva, kefir yoki kichik shirinlik uchun taxminan 200–250 kkal zaxira qoladi — shunda kunlik ratsion 1500 kkal atrofida boʻladi. Me'yorni qanday ovqat boʻlsa ham toʻldirmang, toʻyimli va sizga yoqadigan narsani qoʻshing.
+Meva, kefir yoki kichik shirinlik uchun taxminan 200–250 kkal zaxira qoladi — shunda kunlik ratsion 1500 kkal atrofida boʻladi. Meʼyorni qanday ovqat boʻlsa ham toʻldirmang, toʻyimli va sizga yoqadigan narsani qoʻshing.
 
 Kechki payt uchun gʻoyalar «[Ozish uchun kechki ovqatga nima yeyish kerak](/uz/zhurnal/chto-sest-na-uzhin-pri-pohudenii/)».
 
 ## Qancha harakat qilish kerak
 
-Qadamlardan boshlang: kuniga 7–10 ming, buning uchun zal shart emas. Haftada 2–3 marta kuch mashqlari qoʻshing, ular yogʻ ketayotganda mushaklarni saqlashga yordam beradi. Mashqlarni «[Mashqlar](/uz/uprazhneniya/)» boʻlimidan tanlang, yaqin atrofdagi zalni «[Zallar](/uz/sport/)» katalogidan toping. Uchinchisi — haftasiga 150 daqiqa kardio (JSSTning kattalar uchun tavsiyasi): tez yurish, yugurish, suzish, velosiped.
+Qadamlardan boshlang: kuniga 7–10 ming, buning uchun zal shart emas. Haftada 2–3 marta kuch mashqlari qoʻshing, ular yogʻ ketayotganda mushaklarni saqlashga yordam beradi. Mashqlarni «[Mashqlar](/uz/uprazhneniya/)» boʻlimidan tanlang, yaqin atrofdagi zalni «[Zallar](/uz/sport/)» katalogidan toping. Yana haftasiga 150 daqiqa kardio qiling (JSSTning kattalar uchun tavsiyasi): tez yurish, yugurish, suzish, velosiped.
 
-Sport yoqadigan kaloriya koʻrinadiganidan kam. 30 daqiqa yugurish taxminan 250–350 kkal beradi, ya'ni bir dona somsa. Asosiy ish ovqatlanishda boʻladi, harakat esa natijani mustahkamlaydi va kayfiyatni yaxshilaydi.
+Sport yoqadigan kaloriya koʻrinadiganidan kam. 30 daqiqa yugurish taxminan 250–350 kkal beradi, yaʼni bir dona somsa. Asosiy ish ovqatlanishda boʻladi, harakat esa natijani mustahkamlaydi va kayfiyatni yaxshilaydi.
 
 ## Vazn nega turib qoladi
 
@@ -113,7 +113,7 @@ Odatda beshta xato bor. Birinchisi, kaloriyani minimumgacha kesish: ikki haftada
 
 ## Natijani qanday saqlash kerak
 
-5 kg ni «parhez oʻtirganlar» emas, ikki-uch odatni oʻzgartirganlar saqlaydi. Maqsaddan keyin vazn tushishdan toʻxtaguncha haftasiga 100–150 kkal qoʻshing — bu yangi me'yoringiz. Qadam va kuch mashqlarini davom ettiring, haftada bir marta tortiling va agar muhim boʻlsa, «yakshanba palovi»ni saqlab qoling.
+5 kg ni «parhez oʻtirganlar» emas, ikki-uch odatni oʻzgartirganlar saqlaydi. Maqsaddan keyin vazn tushishdan toʻxtaguncha haftasiga 100–150 kkal qoʻshing — bu yangi meʼyoringiz. Qadam va kuch mashqlarini davom ettiring, haftada bir marta tortiling va agar muhim boʻlsa, «yakshanba palovi»ni saqlab qoling.
 
 ## Toʻgʻri yoʻldaligingizni qanday bilish mumkin
 
@@ -122,10 +122,10 @@ Odatda beshta xato bor. Birinchisi, kaloriyani minimumgacha kesish: ikki haftada
 - bosh aylanib, och uygʻonmayapsiz;
 - kiyim kengroq boʻlmoqda, bel hajmi esa tarozidan yaxshiroq yordamchi. Yaxshi boshlanish nuqtasi — [tana massasi indeksi](/uz/kalkulyator/imt/), kilogrammdagi maqsadni esa [boʻyga qarab ideal vazn](/uz/kalkulyator/idealnyy-ves/) kalkulyatori aytadi.
 
-## Vrach qachon kerak
+## Shifokor qachon kerak
 
-Maqola maʼlumot uchun va vrach yoki dietolog maslahatini almashtirmaydi. Boshlashdan oldin mutaxassisga murojaat qiling, agar sizda diabet, qalqonsimon bez, buyrak yoki oshqozon kasalliklari boʻlsa, homilador boʻlsangiz yoki emizsangiz, dori ichsangiz yoki ortiqcha vazn koʻp boʻlsa (TMI 30 dan yuqori). Sababsiz vazn yoʻqotsangiz, albatta vrachga boring.
+Maqola maʼlumot uchun va shifokor yoki dietolog maslahatini almashtirmaydi. Boshlashdan oldin mutaxassisga murojaat qiling, agar sizda diabet, qalqonsimon bez, buyrak yoki oshqozon kasalliklari boʻlsa, homilador boʻlsangiz yoki emizsangiz, dori ichsangiz yoki ortiqcha vazn koʻp boʻlsa (tana massasi indeksi 30 dan yuqori). Sababsiz vazn yoʻqotsangiz, albatta shifokorga boring.
 
 ## 5 kg ozish bir xulosada
 
-5 kg ozish 6–10 hafta oladi: taxminan 400–500 kkal tanqislik, likopchada oqsil va sabzavot, shirin ichimlik va yogʻni cheklash, 7–10 ming qadam va haftasiga 2–3 kuch mashgʻuloti. Oʻz me'yoringizni [kalkulyator](/uz/kalkulyator/kalorii/)da hisoblang va natijani ikki haftada bir tekshiring.
+5 kg ozish 6–10 hafta oladi: taxminan 400–500 kkal tanqislik, likopchada oqsil va sabzavot, shirin ichimlik va yogʻni cheklash, 7–10 ming qadam va haftasiga 2–3 kuch mashgʻuloti. Oʻz meʼyoringizni [kalkulyator](/uz/kalkulyator/kalorii/)da hisoblang va natijani ikki haftada bir tekshiring.

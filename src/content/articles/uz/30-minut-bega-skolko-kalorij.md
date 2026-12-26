@@ -24,13 +24,13 @@ Soatingiz yarim soatlik yugurish uchun 400 kkal koʻrsatdi, siz esa shoshilmay y
 
 Compendium of Physical Activities (energiya sarfining ochiq jadvali)da har bir yugurish turida MET* koeffitsiyenti bor. Sarf shunday hisoblanadi: MET × vazn (kg) × vaqt (soat). 30 daqiqa uchun vaqt 0,5.
 
-Jadvalda yugurishga uchta qiymat mos: soatiga taxminan 5 mil (≈8 km/soat) uchun 8,5 MET, 6–6,3 mil (≈10 km/soat) uchun 9,3 MET, 7,5 mil (≈12 km/soat) uchun 11,8 MET. Milni kilometrga oʻgirish bizniki.
+Jadvalda yugurishga uchta qiymat mos: soatiga taxminan 5 mil (≈8 km/soat) uchun 8,5 MET, 6–6,3 mil (≈10 km/soat) uchun 9,3 MET, 7,5 mil (≈12 km/soat) uchun 11,8 MET. Milni kilometrga oʻzimiz aylantirdik.
 
 <i>* MET — tinch oʻtirgandagidan necha marta koʻp energiya sarflashingiz.</i>
 
 ## 30 daqiqalik jadval
 
-Yuqoridagi formula bilan hisoblab, 5 kkal gacha yaxlitladik.
+Yuqoridagi formula bilan hisoblab, 5 kkal aniqlikda yaxlitladik.
 
 | Vazn | 8 km/soat | 10 km/soat | 12 km/soat |
 |---|---|---|---|
@@ -52,4 +52,4 @@ Tez hisob uchun qoida: har kilogramm vaznga har kilometrga taxminan 1 kkal. 70 k
 
 Boshqa mashqlardagi sarf [kaloriya sarfi sahifasida](/uz/kaloriya/rashod/) yigʻilgan, kunlik meʼyorni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang. Bu raqamni qanday ishlatishni [kaloriya tanqisligi](/uz/zhurnal/defitsit-kaloriy-skolko-nuzhno/) maqolasi tushuntiradi.
 
-Jadval 17.12.2026 da Compendium boʻyicha tekshirilgan.
+Jadval 2026-yil 17-dekabrda Compendium boʻyicha tekshirilgan.

@@ -22,7 +22,7 @@ sources:
 draft: false
 ---
 
-Internetda «toʻgʻri ovqatlanish» koʻpincha avokado, kinoa va qizil baliq degani, ya’ni qimmat va Toshkentga toʻgʻri kelmaydi. Normal ratsion har qanday bozor va Korzinkada bor narsalardan yigʻiladi: tovuq, mol goʻshti, tuxum, tvorog, qatiq, grechka, guruch, mosh, sabzavotlar va mavsumiy mevalar. Quyida haftalik menyu, oddiy qoidalar va xaridlar roʻyxati.
+Internetda «toʻgʻri ovqatlanish» koʻpincha avokado, kinoa va qizil baliq degani, yaʼni qimmat va Toshkentga toʻgʻri kelmaydi. Normal ratsion har qanday bozor va Korzinkada bor narsalardan yigʻiladi: tovuq, mol goʻshti, tuxum, tvorog, qatiq, grechka, guruch, mosh, sabzavotlar va mavsumiy mevalar. Quyida haftalik menyu, oddiy qoidalar va xaridlar roʻyxati.
 
 Menyu kuniga taxminan 1400–1800 kkal ga moʻljallangan. Koʻp ayollar uchun bu ozish, boʻyi past va kam harakatli odamlar uchun vaznni saqlash. Oʻz raqamingizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang va porsiyalarni moslang.
 
@@ -30,7 +30,7 @@ Menyu kuniga taxminan 1400–1800 kkal ga moʻljallangan. Koʻp ayollar uchun bu
 
 JSST ratsionni sabzavot, meva, dukkaklilar va butun donli yormalar atrofida qurishni, qoʻshilgan shakar va tuzni cheklashni maslahat beradi. Oshxonada bu toʻrtta qoidaga aylanadi.
 
-Birinchisi, har ovqatda oqsil boʻlsin: kaftdek goʻsht, baliq, 2–3 ta tuxum, bir quti tvorog yoki bir porsiya dukkakli. Ikkinchisi, tushlik va kechki ovqatda likopchaning yarmi sabzavot boʻlsin. Qishda bu karam, sabzi, lavlagi, turp, qovoq, issiqxona bodring va pomidorlari. Uchinchisi, garnir likopchaning choragini egallaydi (grechka, guruch, mosh, kartoshka yoki bir boʻlak non). Toʻrtinchisi, yogʻni qoshiq bilan oʻlchang. Bir osh qoshiq yogʻda taxminan 120 kkal bor, uy ovqatida esa yogʻ koʻpincha tuyulganidan koʻp boʻladi.
+Birinchisi, har ovqatda oqsil boʻlsin: kaftdek goʻsht, baliq, 2–3 ta tuxum, bir quti tvorog yoki bir porsiya dukkakli. Ikkinchisi, tushlik va kechki ovqatda likopchaning yarmi sabzavot boʻlsin. Qishda bu karam, sabzi, lavlagi, turp, qovoq, issiqxona bodring va pomidor. Uchinchisi, garnir likopchaning choragini egallaydi (grechka, guruch, mosh, kartoshka yoki bir boʻlak non). Toʻrtinchisi, yogʻni qoshiq bilan oʻlchang. Bir osh qoshiq yogʻda taxminan 120 kkal bor, uy ovqatida esa yogʻ koʻpincha tuyulganidan koʻp boʻladi.
 
 ## Haftalik menyu
 
@@ -88,7 +88,7 @@ Hafta zoʻr oʻtishi mumkin, keyin esa toʻy, tugʻilgan kun yoki ota-onanikida 
 
 Salat va goʻshtdan boshlang. Toʻyda dasturxonda doim achchiq-chuchuk, koʻkat va qaynatilgan goʻsht bor, palovdan oldin ular bilan toʻyish mumkin. Palovdan bitta porsiya oling, qoʻshimchasiz va nonsiz. Shirinlikdan haqiqatan xohlaganingiz bittasini tanlang, hammasidan «bir boʻlakdan» tatib koʻrmang. Ertasiga odatiy menyuga qayting. «Jazo» sifatida och kun kerak emas, chunki bir kechadagi ortiqcha oylik natijaga deyarli taʼsir qilmaydi.
 
-Toʻy va mehmonlar har dam olish kuni boʻlsa, haftaga oldindan bitta erkin ovqatni qoʻshib, ish kunlari garnirni biroz kamaytirgan osonroq.
+Toʻy va mehmonlar har dam olish kuni boʻlsa, haftaga oldindan bitta erkin ovqat qoʻshib, ish kunlari garnirni biroz kamaytiring — shunda yengilroq boʻladi.
 
 ## Koʻp beriladigan savollar
 
@@ -98,4 +98,4 @@ Toʻy va mehmonlar har dam olish kuni boʻlsa, haftaga oldindan bitta erkin ovqa
 
 **Nima ichish kerak?** Suv, shakarsiz choy, qahva. Sharbat va gazli ichimliklar toʻydirmaydigan kaloriyalarni beradi.
 
-**Oltidan keyin yeyish mumkinmi?** Vaqt kunlik umumiy miqdorchalik muhim emas. Qachon qulay boʻlsa, shunda kechki ovqat qiling.
+**Oltidan keyin yeyish mumkinmi?** Vaqt kunlik umumiy miqdordan muhimroq emas. Qachon qulay boʻlsa, shunda kechki ovqat qiling.
