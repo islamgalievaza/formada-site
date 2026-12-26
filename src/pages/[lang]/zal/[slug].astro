@@ -82,8 +82,11 @@ const faqLd = faq.length >= 2 ? { '@context': 'https://schema.org', '@type': 'FA
 const hoursTxt = gym.hours.map((h) => `${h.days[lang]} ${h.open}–${h.close}`).join(', ');
 // 24.12: без города и района (они уже названы), но с улицей, даже если в адресе есть этаж
 const street = gym.address[lang].split(', ').filter((x) => ![d[lang], 'Ташкент', 'Toshkent', 'Tashkent'].includes(x) && !/ (район|tumani)$/.test(x)).slice(-3).join(', ') || gym.address[lang];
+// 26.12: люди ищут «<сеть> <район>», «<сеть> tashkent» — у карточки с ценами в title район (у сетей филиалы различаются); длинное имя — без района
+const pricedWhat = ru ? 'цены, часы работы, адрес' : 'narxlar, ish vaqti, manzil';
+const pricedFull = name.toLowerCase().includes(d[lang].toLowerCase()) ? `${name}: ${pricedWhat}` : `${name}, ${d[lang]}: ${pricedWhat}`;
 const title = gym.prices.length
-  ? (ru ? `${name}: цены, часы работы, адрес — Formada` : `${name}: narxlar, ish vaqti, manzil — Formada`)
+  ? (pricedFull.length <= 60 ? pricedFull : `${name}: ${pricedWhat}`)
   : (ru ? `${name}, ${d.ru}${inTash && d.ru !== 'Ташкент' ? ' (Ташкент)' : ''}: часы работы, адрес${gym.phone ? ', телефон' : gym.instagram ? ', Instagram' : ''}` : `${name}, ${d.uz}${inTash && d.uz !== 'Toshkent' ? ' (Toshkent)' : ''}: ish vaqti, manzil${gym.phone ? ', telefon' : gym.instagram ? ', Instagram' : ''}`);
 const descParts = ru
   ? [`${name} — ${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]

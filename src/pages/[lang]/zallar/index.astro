@@ -77,7 +77,8 @@ const sundays = real.filter(sunday);
 const c = ru
   ? {
       title: `Тренажёрные залы Ташкента: цены абонементов, адреса, часы — ${real.length} ${plural(real.length)}`,
-      desc: `${real.length} тренажёрных ${real.length % 10 === 1 && real.length % 100 !== 11 ? 'зал' : 'залов'} Ташкента в ${districtsWith} районах: цены абонемента на месяц и разового посещения, часы работы, бассейн, групповые. Дата проверки у каждого зала.`,
+      // 26.12: «залы рядом» — 6 показов; кнопка «Рядом со мной» уже есть, называем её в описании; согласование «301 тренажёрный зал»
+      desc: `${real.length} ${plural(real.length) === 'зал' ? 'тренажёрный' : 'тренажёрных'} ${plural(real.length)} Ташкента в ${districtsWith} районах: цены абонемента на месяц и разового, часы работы. Кнопка «Рядом со мной» покажет ближайшие.`,
       h1: 'Тренажёрные залы и секции Ташкента: цены и адреса',
     }
   : {
@@ -108,6 +109,11 @@ const faq = [
     q: ru ? 'Какие залы работают в воскресенье?' : 'Qaysi zallar yakshanba kuni ishlaydi?',
     a: (ru ? `По опубликованным часам работы — ${sundays.length} залов, например: ` : `Eʼlon qilingan ish vaqti boʻyicha — ${sundays.length} ta zal, masalan: `) + sundays.slice(0, 6).map((g) => g.name[lang]).join(', ') + '.',
   }] : []),
+  {
+    q: ru ? 'Как найти зал рядом со мной?' : 'Menga yaqin zalni qanday topsam boʻladi?',
+    a: ru ? `Нажмите «Рядом со мной» над списком и разрешите браузеру определить место: залы встанут по расстоянию от вас. Или выберите район — их ${districtsWith}, у каждого своя страница с ценами. Фильтр «Открыто сейчас» оставит только работающие залы.`
+         : `Roʻyxat ustidagi «Menga yaqin» tugmasini bosing va brauzerga joylashuvni aniqlashga ruxsat bering: zallar sizdan masofa boʻyicha tartiblanadi. Yoki tumanni tanlang — ${districtsWith} ta, har birida narxlar bilan alohida sahifa bor. «Hozir ochiq» filtri faqat ishlayotgan zallarni qoldiradi.`,
+  },
   {
     q: ru ? 'Откуда цены и насколько они свежие?' : 'Narxlar qayerdan olingan va qanchalik yangi?',
     a: ru ? 'Берём с сайта клуба, его страниц в соцсетях или из открытых справочников — источник и дата проверки указаны у каждого зала. Цены в клубах меняются, перед покупкой уточняйте у администратора.'
