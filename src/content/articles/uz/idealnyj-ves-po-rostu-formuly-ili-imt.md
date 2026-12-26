@@ -61,7 +61,7 @@ Ayollarda ikkala formula deyarli mos tushadi, erkaklarda 190 sm da Xamvi Devinda
 
 JSST «ideal» raqam bermaydi. Kattalar uchun chegaralar: BMI 25 va undan yuqori ortiqcha vazn, 30 va undan yuqori semizlik. Orasi norma, bu koridor.
 
-Hisoblash oson: vaznni boʻyning metrdagi kvadratiga boʻlamiz. 170 sm uchun kvadrat 2,89, uni 18,5 va 24,9 ga koʻpaytirsak, 53,5 va 72,0 chiqadi. Qoʻlda hisoblamoqchi boʻlmasangiz, [BMI kalkulyatorimiz](/uz/kalkulyator/imt/) bor. Bolalar uchun bu jadval ishlamaydi, ularning chegaralari boshqa, biz buni [alohida yozganmiz](/uz/zhurnal/imt-u-detej-kak-chitat-who-5-19-let/).
+Hisoblash oson: vaznni boʻyning metrdagi kvadratiga boʻlamiz. 170 sm uchun kvadrat 2,89, uni 18,5 va 24,9 ga koʻpaytirsak, 53,5 va 72,0 chiqadi. Qoʻlda hisoblamoqchi boʻlmasangiz, [BMI kalkulyatorimiz](/uz/kalkulyator/imt/) bor, yoshga tuzatilgan oraliqlar esa [boʻy va yoshga qarab ideal vazn](/uz/kalkulyator/idealnyy-ves/) kalkulyatorida. Bolalar uchun bu jadval ishlamaydi, ularning chegaralari boshqa, biz buni [alohida yozganmiz](/uz/zhurnal/imt-u-detej-kak-chitat-who-5-19-let/).
 
 ## Formula kimga yolgʻon aytadi
 

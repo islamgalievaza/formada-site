@@ -98,7 +98,7 @@ Jihozsiz orqani yuklash eng qiyini, tortish uchun nimanidir ushlash kerak. Yoʻl
 
 ## Uy mashgʻuloti qancha kaloriya yoqadi
 
-Aniq raqamni hech kim aytmaydi, u vazn, temp va pulsga bogʻliq. 30–40 daqiqalik aylana mashgʻuloti uchun moʻljal taxminan 150–300 kkal. Bu bitta somsa yoki bir boʻlak non atrofida. Shuning uchun maqsad ozish boʻlsa, asosiysi ovqatdagi kaloriya tanqisligi, mashgʻulotlar esa mushak va shaklni saqlaydi. Meʼyoringizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang, [TVI (tana vazni indeksi)](/uz/kalkulyator/imt/) esa umuman ortiqcha vazn bor-yoʻqligini tushunishga yordam beradi.
+Aniq raqamni hech kim aytmaydi, u vazn, temp va pulsga bogʻliq (oʻz [yogʻ yoqish pulsingizni](/uz/kalkulyator/pulsovye-zony/) yosh boʻyicha hisoblash mumkin). 30–40 daqiqalik aylana mashgʻuloti uchun moʻljal taxminan 150–300 kkal. Bu bitta somsa yoki bir boʻlak non atrofida. Shuning uchun maqsad ozish boʻlsa, asosiysi ovqatdagi kaloriya tanqisligi, mashgʻulotlar esa mushak va shaklni saqlaydi. Meʼyoringizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) hisoblang, [TVI (tana vazni indeksi)](/uz/kalkulyator/imt/) esa umuman ortiqcha vazn bor-yoʻqligini tushunishga yordam beradi.
 
 ## Natijani hal qiladigan oltita mayda gap
 

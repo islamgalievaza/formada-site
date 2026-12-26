@@ -73,11 +73,13 @@ if (topic === 'basseyn') {
 } else {
   const osm = places.filter((p) => (city === 'tashkent-region' ? ['angren', 'chirchiq', 'almalyk', 'yangiyul', 'ohangaron', 'nurafshon'].includes(p.city) : p.city === city) && p.category === 'gym' && !inCityG.some((g) => g.name.ru === p.name.ru || (g.geo && distM(g.geo, p) < 150)));
   cfg = { main: inCityG, osm,
-    title: ru ? `Тренажёрные залы ${CN.ru}: цены абонементов и адреса` : `${CN.uz}dagi trenajyor zallari: abonement narxlari va manzillar`,
-    h1: ru ? `Тренажёрные залы ${CN.ru}` : `${CN.uz}dagi trenajyor zallari`,
-    desc: ru ? `Фитнес-клубы и тренажёрные залы ${CN.in}: адреса, часы работы, телефоны и цены абонементов, где они опубликованы.` : `${CN.uz}dagi fitnes klublar va trenajyor zallari: manzil, ish vaqti, telefon va narxlar.`,
+    // 26.12 SEO: запросы «gym samarkand», «fitness club», «sport zal», «trenajor zal» (Самарканд, место 9–10): в title число залов и год, в описании — цена от
+    title: ru ? `Спортзалы и фитнес ${CN.in} (gym): ${inCityG.length + osm.length} ${pl(inCityG.length + osm.length, 'зал', 'зала', 'залов')}, цены 2026` : `${CN.uz}dagi sport zallari (gym): ${inCityG.length + osm.length} ta zal, narxlar 2026`,
+    h1: ru ? `Тренажёрные залы и фитнес-клубы ${CN.ru}` : `${CN.uz}dagi sport va trenajyor zallari`,
+    desc: ru ? `${inCityG.length + osm.length} ${pl(inCityG.length + osm.length, 'спортзал', 'спортзала', 'спортзалов')} и фитнес-клубов ${CN.in}: адреса, часы работы, телефоны.${range(inCityG) || ' Цены абонементов — где клуб их публикует.'}` : `${CN.uz}dagi ${inCityG.length + osm.length} ta sport zali va fitnes klub: manzil, ish vaqti, telefon.${range(inCityG) || ' Abonement narxlari — klub eʼlon qilgan joyda.'}`,
     lead: (ru ? `${inCityG.length + osm.length} ${pl(inCityG.length + osm.length, 'зал', 'зала', 'залов')} ${CN.in}.` : `${CN.uz}da ${inCityG.length + osm.length} ta zal.`) + range(inCityG),
-    faq: [{ q: ru ? `Сколько стоит абонемент в зал ${CN.in}?` : `${CN.uz}da zal abonementi qancha turadi?`, a: range(inCityG).trim() || (ru ? 'Клубы редко публикуют цены — уточняйте по телефону, мы добавляем цены по мере проверки.' : 'Klublar narxni kam eʼlon qiladi — telefon orqali aniqlang.') }],
+    faq: [{ q: ru ? `Сколько стоит абонемент в зал ${CN.in}?` : `${CN.uz}da zal abonementi qancha turadi?`, a: range(inCityG).trim() || (ru ? 'Клубы редко публикуют цены — уточняйте по телефону, мы добавляем цены по мере проверки.' : 'Klublar narxni kam eʼlon qiladi — telefon orqali aniqlang.') },
+      ...(inCityG.length ? [{ q: ru ? `Какие спортзалы есть ${CN.in}?` : `${CN.uz}da qanday sport zallari bor?`, a: names(inCityG) + (inCityG.length > 8 ? (ru ? ` и ещё ${inCityG.length - 8} — полный список с адресами ниже.` : ` va yana ${inCityG.length - 8} ta — manzillar bilan toʻliq roʻyxat pastda.`) : '.') }] : [])],
     empty: ru ? 'Проверяем залы этого города.' : 'Bu shahar zallarini tekshiryapmiz.' };
 }
 const here = href(lang, 'zallar', topic);

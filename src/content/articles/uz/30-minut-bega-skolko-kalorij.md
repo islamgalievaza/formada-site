@@ -44,7 +44,7 @@ Yuqoridagi formula bilan hisoblab, 5 kkal gacha yaxlitladik.
 
 ## Soat nega boshqa raqam koʻrsatadi
 
-MET qiymatlari odamlar guruhi boʻyicha oʻrtachalangan. Relyef, shamol, texnika va tayyorgarlik natijani har ikki tomonga bir necha oʻn foizga siljitadi, bu bizning izohimiz, manbadagi raqam emas. Soatlar esa puls va ishlab chiqaruvchi formulasi boʻyicha hisoblaydi, shuning uchun 70 kg uchun 325 oʻrniga 400 xato emas, boshqa model.
+MET qiymatlari odamlar guruhi boʻyicha oʻrtachalangan. Relyef, shamol, texnika va tayyorgarlik natijani har ikki tomonga bir necha oʻn foizga siljitadi, bu bizning izohimiz, manbadagi raqam emas. Soatlar esa puls va ishlab chiqaruvchi formulasi boʻyicha hisoblaydi, shuning uchun 70 kg uchun 325 oʻrniga 400 xato emas, boshqa model. Yengil yugurish uchun yoshingizga mos zonani [yogʻ yoqish uchun puls kalkulyatori](/uz/kalkulyator/pulsovye-zony/) koʻrsatadi.
 
 Tez hisob uchun qoida: har kilogramm vaznga har kilometrga taxminan 1 kkal. 70 kg odam 10 km/soatda 5 km yugursa, taxminan 350 kkal oladi, jadval shu yarim soatga 325 beradi. Farq kichik, bizning bahomizcha qoida taxminiy hisob uchun yaraydi.
 

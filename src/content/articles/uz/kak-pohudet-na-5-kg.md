@@ -120,7 +120,7 @@ Odatda beshta xato bor. Birinchisi, kaloriyani minimumgacha kesish: ikki haftada
 - vazn oʻrtacha haftasiga 0,3–1 kg ga tushmoqda;
 - mashgʻulotlarda kuch kamaymayapti;
 - bosh aylanib, och uygʻonmayapsiz;
-- kiyim kengroq boʻlmoqda, bel hajmi esa tarozidan yaxshiroq yordamchi. Yaxshi boshlanish nuqtasi — [tana massasi indeksi](/uz/kalkulyator/imt/).
+- kiyim kengroq boʻlmoqda, bel hajmi esa tarozidan yaxshiroq yordamchi. Yaxshi boshlanish nuqtasi — [tana massasi indeksi](/uz/kalkulyator/imt/), kilogrammdagi maqsadni esa [boʻyga qarab ideal vazn](/uz/kalkulyator/idealnyy-ves/) kalkulyatori aytadi.
 
 ## Vrach qachon kerak
 
