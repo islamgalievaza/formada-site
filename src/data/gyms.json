@@ -30313,14 +30313,47 @@
    "spa"
   ],
   "address": {
-   "ru": "Ташкент, махалля Тирсакобод",
-   "uz": "Toshkent, mahalla Tirsakobod"
+   "ru": "Ташкент, Чиланзарский район, улица Гавхар, 163",
+   "uz": "Toshkent, Chilonzor tumani, Gavhar koʻchasi, 163"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "00:00"
+   }
+  ],
   "phone": "+998 99 726 88 88",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/marmarishotels_uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/marmarishotels_uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "1 час в общем бассейне с человека, фитнес-зал входит",
+     "uz": "umumiy basseynda 1 soat, 1 kishiga, fitnes zali narxga kiradi"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "source": "https://www.instagram.com/marmarishotels_uz/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "1 час, весь бассейн для компании до 10 человек",
+     "uz": "1 soat, butun basseyn 10 kishigacha boʻlgan davraga"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2013-marmaris-hotel",
    "checked": "2026-12-14"
@@ -30337,7 +30370,11 @@
    "shower",
    "wifi",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Мужское время в бассейне с 9:00 до 22:00, женское с 22:00 до 00:00. Сауну включают, если пришли пять человек и больше. В ресторане и мини-баре к счёту добавляют 10% за обслуживание.",
+   "uz": "Basseynda erkaklar vaqti 9:00 dan 22:00 gacha, ayollar vaqti 22:00 dan 00:00 gacha. Sauna besh va undan koʻp kishi kelganda yoqiladi. Restoran va mini-barda hisobga 10% xizmat haqi qoʻshiladi."
+  }
  },
  {
   "slug": "lacus-fit",
@@ -33679,11 +33716,55 @@
    "ru": "Ташкент, махаллинский сход граждан Янги Умид",
    "uz": "Toshkent, Yangi Umid mahallasining fuqarolar yigʻini"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 91 967 91 30",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/zufa_fitness/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/zufa_fitness/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik kirish"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 450000,
+    "source": "https://www.instagram.com/zufa_fitness/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "14 занятий",
+     "uz": "14 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 500000,
+    "source": "https://www.instagram.com/zufa_fitness/",
+    "checked": "2026-12-26",
+    "byClub": true,
+    "note": {
+     "ru": "женские группы Mix Fit с тренером, Пн, Ср, Пт",
+     "uz": "ayollar uchun Mix Fit guruhi, trener bilan, Du, Chor, Ju"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2355-zufa-fitness",
    "checked": "2026-12-14"
@@ -33704,7 +33785,11 @@
    "hairdryer",
    "shower",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "До 31 декабря 2026 года абонемент на 14 занятий по акции стоит 300 000 сумов. Женское время: понедельник, среда и пятница с 5:30 до 11:00 и с 15:00 до 17:00, мужчин в эти часы не пускают. Тренер для мужчин оплачивается отдельно.",
+   "uz": "2026-yil 31-dekabrgacha 14 ta mashgʻulotli abonement aksiyada 300 000 soʻm. Ayollar vaqti: dushanba, chorshanba va juma 5:30–11:00 va 15:00–17:00, bu soatlarda erkaklar kiritilmaydi. Erkaklar uchun trener alohida toʻlanadi."
+  }
  },
  {
   "slug": "ksk-fazo-tulpor",
