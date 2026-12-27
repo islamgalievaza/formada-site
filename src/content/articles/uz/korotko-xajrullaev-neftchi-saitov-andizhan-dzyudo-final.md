@@ -21,7 +21,7 @@ sources:
     url: https://www.instagram.com/p/DhdAGLKgO57/
   - title: "Oʻzbekiston NOK (Instagram): dzyudo chempionatining yakkalik bahslari yakuni"
     url: https://www.instagram.com/p/DhcYZx1DOvK/
-draft: true
+draft: false
 ---
 
 **«Neftchi» va Xayrullayev.** Fargʻona klubi Oʻzbekiston U-23 terma jamoasi aʼzosi, yarim himoyachi Ravshan Xayrullayevning jamoaga qoʻshilganini eʼlon qildi. Futbolchi 2005-yilda tugʻilgan, oʻtgan mavsumda «Buxoro»da oʻynagan: Superligada 20 ta uchrashuv, 1541 daqiqa, bitta gol. Bitim shartlarini klub oshkor qilmadi.
@@ -30,7 +30,7 @@ draft: true
 
 **Stadionlar.** Professional futbol ligasi qoshida stadionlar boʻyicha ishchi guruh tashkil etilganini maʼlum qildi. Tarkibi va vazifalari postda koʻrsatilmagan.
 
-**Dzyudo.** Oʻzbekiston NOK maʼlumotiga koʻra, Termizda Oʻzbekiston chempionatining yakkalik bahslari yakunlandi: oxirgi kuni ogʻir vazn toifalari kurashdi. Medalchilar nomlari postdagi suratlarda, matnda yoʻq. Oldingi kunni [alohida yozgan edik](/uz/zhurnal/chempionat-uzbekistana-dzyudo-termiz-2026-vtoroj-den/).
+**Dzyudo.** Oʻzbekiston NOK maʼlumotiga koʻra, Termizda Oʻzbekiston chempionatining yakkalik bahslari yakunlandi: oxirgi kuni ogʻir vazn toifalari kurashdi. Medalchilar nomlari postdagi suratlarda, matnda yoʻq. Oldingi kunni alohida yozgan edik.
 
 ## Bu nimani anglatadi
 

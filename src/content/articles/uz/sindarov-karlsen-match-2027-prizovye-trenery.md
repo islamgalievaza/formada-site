@@ -9,7 +9,7 @@ summary:
   - "Sindarov 2027-yilda Magnus Karlsen bilan alohida match oʻtkazish mumkinligini inkor etmadi: uning aytishicha, qiziqqan tashkilotchilar bilan allaqachon gaplashgan"
   - "U oʻz imkoniyatini klassikada ham, tezkor shaxmatda ham 30% dan yuqori emas deb baholaydi"
   - "Gukesh bilan match uchun olingan 1,45 mln dollarning 30–40% i murabbiylar jamoasiga toʻlovlar uchun moʻljallangan"
-draft: true
+draft: false
 rubric: sport
 date: 2026-12-27
 sources:
@@ -23,7 +23,7 @@ Shaxmat boʻyicha jahon chempioni Javohir Sindarov Lolazor podkastiga bergan int
 
 ## Karlsen bilan match
 
-Sindarovning aytishicha, u bunday uchrashuvni tashkil etishga jiddiy qiziqqan odamlar bilan allaqachon gaplashgan. Besh karra jahon chempioniga qarshi gʻalaba qozonish imkoniyatini u klassik ham, tezkor shaxmatda ham 30% dan yuqori emas deb baholadi. Uning fikricha, 10 mln dollarlik mukofot jamgʻarmasi ham norvegiyalik bilan klassik match uchun yetarli boʻlmasligi mumkin. U ilgari ham [Karlsen bilan matchga tayyorligini](/uz/zhurnal/sindarov-gotov-sygrat-match-s-karlsenom/) aytgan edi. Sindarov Karlsenni tarixdagi eng kuchli shaxmatchi deb hisoblaydi va nega shunday oʻylashini tushuntirdi.
+Sindarovning aytishicha, u bunday uchrashuvni tashkil etishga jiddiy qiziqqan odamlar bilan allaqachon gaplashgan. Besh karra jahon chempioniga qarshi gʻalaba qozonish imkoniyatini u klassik ham, tezkor shaxmatda ham 30% dan yuqori emas deb baholadi. Uning fikricha, 10 mln dollarlik mukofot jamgʻarmasi ham norvegiyalik bilan klassik match uchun yetarli boʻlmasligi mumkin. U ilgari ham Karlsen bilan matchga tayyorligini aytgan edi. Sindarov Karlsenni tarixdagi eng kuchli shaxmatchi deb hisoblaydi va nega shunday oʻylashini tushuntirdi.
 
 ## Murabbiylarga pul
 
