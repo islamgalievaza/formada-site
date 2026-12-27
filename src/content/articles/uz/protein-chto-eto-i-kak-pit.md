@@ -11,6 +11,7 @@ summary:
   - "Bir oʻlchov qoshiqda odatda 20–25 g oqsil boʻladi; aniq raqam yorliqda"
 rubric: guide
 date: 2026-12-05
+updated: 2026-12-27
 author: "Formada tahririyati"
 sources:
   - title: "NIH Office of Dietary Supplements — Dietary Supplements for Exercise and Athletic Performance"
@@ -61,22 +62,17 @@ Odatiy mahsulotlarda qancha oqsil bor (taxminan, USDA maʼlumotlari boʻyicha):
 
 Kuniga 100 g oqsil yigʻish mumkin: nonushtaga tvorog, tushlikka tovuq yoki mol goʻshti, kechqurun tuxum va qatiq. Taomlar kaloriyasi — [kaloriya jadvalida](/uz/kaloriya/).
 
-Protein qachon asqotadi:
-
-- goʻsht va tvorogni yoqtirmasang yoki pishirishga vaqting boʻlmasa;
-- vazning katta, oqsil meʼyori esa 150 g va undan koʻp boʻlsa;
-- goʻsht yemasang va ratsionda oqsil kam boʻlsa;
-- zaldan keyin tez gazak kerak, kechki ovqat esa hali uzoq boʻlsa.
+Ovqatdan oqsil yigʻish qiyin boʻlganda protein asqotadi. Masalan, goʻsht va tvorogni yoqtirmasang yoki pishirishga vaqting boʻlmasa. Yoki vazning katta, oqsil meʼyori esa 150 g va undan koʻp boʻlsa. Goʻsht yemaydiganlarga ham mos, ratsionda oqsil kam boʻladi. Zaldan keyin tez gazak kerak, kechki ovqat esa hali uzoq boʻlganda ham.
 
 ## Proteinni qanday ichish kerak
 
-**Bir martada qancha.** Odatda bir oʻlchov qoshiq — 25–30 g kukun, unda 20–25 g oqsil. Har bir bankada har xil, shuning uchun yorliqdagi jadvalni koʻr. Bir qabulda 20–40 g oqsil koʻpchilik uchun meʼyoriy porsiya.
+Bir martaga odatda bitta oʻlchov qoshiq yetadi, bu 25–30 g kukun va 20–25 g oqsil. Har bir bankada har xil, shuning uchun yorliqdagi jadvalni koʻr. Bir qabulda 20–40 g oqsil koʻpchilik uchun meʼyoriy porsiya.
 
-**Nima bilan aralashtirish.** Suv bilan — kaloriya kamroq, sut bilan — mazaliroq va toʻyimliroq (bir stakan sut taxminan 8 g oqsil va 120–150 kkal qoʻshadi). Boʻtqa, tvorog yoki banan bilan smuziga ham qoʻshsa boʻladi.
+Suv bilan aralashtirsang kaloriya kamroq. Sut bilan mazaliroq va toʻyimliroq, bir stakan sut taxminan 8 g oqsil va 120–150 kkal qoʻshadi. Boʻtqa, tvorog yoki banan bilan smuziga ham qoʻshsa boʻladi.
 
-**Qachon ichish.** Eng muhimi — kun davomida qancha oqsil yeganing, kokteyl vaqti emas. Qulay paytlar: mashqdan keyin, ertalab ishtaha boʻlmasa nonushtada yoki ovqatlar orasida gazak sifatida. Zaldan keyingi 30 daqiqalik «oqsil oynasi» — mubolagʻa: mashqdan bir-ikki soat oldin yoki keyin ovqatlansang, hammasi joyida.
+Kokteyl vaqtidan koʻra kun davomida qancha oqsil yeganing muhimroq. Qulay paytlar: mashqdan keyin, ertalab ishtaha boʻlmasa nonushtada yoki ovqatlar orasida gazak sifatida. Zaldan keyingi 30 daqiqalik «oqsil oynasi» mubolagʻa. Mashqdan bir-ikki soat oldin yoki keyin ovqatlansang, hammasi joyida.
 
-**Kuniga necha marta.** Odatda 1–2 kokteyl yetadi. Asosiy oqsil baribir ovqatdan kelsin: unda kletchatka, temir, kalsiy va vitaminlar bor, kukunda esa yoʻq.
+Odatda kuniga 1–2 kokteyl yetadi. Asosiy oqsil baribir ovqatdan kelsin, unda kletchatka, temir, kalsiy va vitaminlar bor, kukunda esa yoʻq.
 
 ## Protein buyrakka zararmi?
 
@@ -86,20 +82,16 @@ Koʻp uchraydigan noqulaylik — qorin dam boʻlishi. Odatda zardob konsentratid
 
 ## Proteinni qanday tanlash
 
-Protein Toshkentdagi sportpit doʻkonlarida va Uzum Market kabi marketpleyslarda sotiladi. Brendlar koʻp, reklama esa har xil vaʼda beradi. Oddiy narsalarga qara:
+Protein Toshkentdagi sportpit doʻkonlarida va Uzum Market kabi marketpleyslarda sotiladi. Brendlar koʻp, reklama esa har xil vaʼda beradi, shuning uchun oddiy narsalarga qara.
 
-- **Porsiyadagi oqsil.** Yaxshi moʻljal — kukunda 70% dan ortiq oqsil, yaʼni 30 g porsiyada 20 g dan koʻp.
-- **Tarkib.** Qancha qisqa boʻlsa, shuncha yaxshi: oqsil, aromatizator, shirinlashtiruvchi. «Maxfiy komplekslar» narxni oshiradi, foydani emas.
-- **Shakar.** Oddiy proteinda u kam. Porsiyada uglevod 10 g dan koʻp boʻlsa, bu gaynerga yaqinroq.
-- **Sotuvchi.** Qoʻshimchalar dorilarga qaraganda sustroq nazorat qilinadi. Qalbakisiga duch kelmaslik uchun ishonchli sotuvchidan ol va mahsulotning mustaqil sifat tekshiruvi bor-yoʻqligini koʻr.
+Birinchisi, porsiyadagi oqsil. Yaxshi moʻljal kukunda 70% dan ortiq oqsil, yaʼni 30 g porsiyada 20 g dan koʻp. Ikkinchisi, tarkib: qancha qisqa boʻlsa, shuncha yaxshi, oqsil, aromatizator va shirinlashtiruvchi yetadi. «Maxfiy komplekslar» narxni oshiradi, foydani emas. Uchinchisi, shakar. Oddiy proteinda u kam, porsiyada uglevod 10 g dan koʻp boʻlsa, bu gaynerga yaqinroq. Toʻrtinchisi, sotuvchi. Qoʻshimchalar dorilarga qaraganda sustroq nazorat qilinadi, shuning uchun ishonchli sotuvchidan ol va mahsulotning mustaqil sifat tekshiruvi bor-yoʻqligini koʻr.
 
 ## Koʻp uchraydigan xatolar
 
-- **Ovqat oʻrniga protein ichish.** Nonushtaga kokteyl, tushlikka kokteyl — va ratsion kambagʻallashadi. Protein ovqatni toʻldiradi, uning oʻrnini bosmaydi.
-- **Qancha koʻp boʻlsa, shuncha yaxshi deb oʻylash.** Meʼyordan ortiq oqsil qoʻshimcha mushakka aylanmaydi, shunchaki kaloriya beradi.
-- **Hisoblamay sotib olish.** Koʻpchilik banka oladi, keyin esa tvorog, tovuq va tuxum meʼyorni allaqachon yopib turgani maʼlum boʻladi.
-- **Kaloriyani unutish.** Sut, banan va yeryongʻoq pastasi bilan protein — bu allaqachon 400–500 kkal. Maqsad ozish boʻlsa, buni hisobga ol.
+Eng keng tarqalgan xato ovqat oʻrniga protein ichish. Nonushtaga kokteyl, tushlikka kokteyl, va ratsion kambagʻallashadi. Protein ovqatni toʻldiradi, uning oʻrnini bosmaydi.
+
+Ikkinchi xato, qancha koʻp boʻlsa shuncha yaxshi deb oʻylash. Meʼyordan ortiq oqsil qoʻshimcha mushakka aylanmaydi, shunchaki kaloriya beradi. Uchinchisi, hisoblamay sotib olish: koʻpchilik banka oladi, keyin esa tvorog, tovuq va tuxum meʼyorni allaqachon yopib turgani maʼlum boʻladi. Toʻrtinchisi, kaloriyani unutish. Sut, banan va yeryongʻoq pastasi bilan protein allaqachon 400–500 kkal, maqsad ozish boʻlsa buni hisobga ol.
 
 ## Qisqasi
 
-Protein — qulay shakldagi ovqat. Ratsionda oqsil yetarli boʻlsa, kukun kerak emas. Yetmasa va pishirishga vaqt boʻlmasa, kuniga 1–2 kokteyl meʼyorni yopishga yordam beradi. Avval sanab chiq: senga qancha oqsil kerak va hozir qanchasini yeyapsan. Ehtimol, qoʻshimcha deyarli kerak emasligi maʼlum boʻladi.
+Protein qulay shakldagi ovqat. Ratsionda oqsil yetarli boʻlsa, kukun kerak emas. Yetmasa va pishirishga vaqt boʻlmasa, kuniga 1–2 kokteyl meʼyorni yopishga yordam beradi. Avval sanab chiq: senga qancha oqsil kerak va hozir qanchasini yeyapsan. Ehtimol, qoʻshimcha deyarli kerak emasligi maʼlum boʻladi.
