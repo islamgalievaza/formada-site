@@ -18,7 +18,7 @@ sources:
 draft: false
 ---
 
-Oʻzbekiston Prezidenti Shavkat Mirziyoyev 25-dekabr kuni parlament va xalqqa Murojaatnomasining birinchi qismini jahon chempioni Javohir Sindarovga bagʻishladi. Bu haqda Gazeta.uz xabar berdi. Davlat rahbari zalga Sindarov va uning onasi bilan birga kirdi.
+Oʻzbekiston Prezidenti Shavkat Mirziyoyev 25-dekabr kuni parlament va xalqqa Murojaatnomasining birinchi qismini jahon chempioni Javohir Sindarovga bagʻishladi. Bu haqda Gazeta.uz xabar berdi. Davlat rahbari zalga Sindarov va uning onasi bilan birga kirdi; [Xafiza Sindarova](/uz/zhurnal/mat-sindarova-nagrudnyj-znak-motabar-ayol/) shu kuni «Ziyoli ona» ordenini oldi.
 
 ## Prezident nimani taklif qildi
 

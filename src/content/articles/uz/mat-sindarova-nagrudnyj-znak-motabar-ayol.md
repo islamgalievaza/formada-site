@@ -2,8 +2,8 @@
 lang: uz
 slug: mat-sindarova-nagrudnyj-znak-motabar-ayol
 title: "Javohir Sindarovning onasi «Moʻtabar ayol» koʻkrak nishoni bilan taqdirlandi"
-seo_title: "Xafiza Sindarova «Moʻtabar ayol» nishonini oldi: kimlar taqdirlandi"
-description: "Xafiza Sindarova va yana 6 ayol 17.12.2026 da «Moʻtabar ayol» nishonini oldi: ular kim, kimning onasi, orasida Shohidbek Jamoliddinovning onasi ham bor."
+seo_title: "Xafiza Sindarova: «Moʻtabar ayol» nishoni va «Ziyoli ona» ordeni"
+description: "Xafiza Sindarova — jahon chempioni Javohir Sindarovning onasi: 17.12 «Moʻtabar ayol» nishoni, 25.12 birinchi «Ziyoli ona» ordeni. Yana kimlar taqdirlandi."
 kicker: "Sport odamlari"
 summary:
   - "Shaxmat boʻyicha jahon chempioni onasi Xafiza Sindarova «Moʻtabar ayol» nishoni bilan taqdirlandi"
@@ -11,10 +11,12 @@ summary:
   - "Marosim «Yilning ayoli — 2026» tanlovi doirasida oʻtdi; xabarni Oila va xotin-qizlar qoʻmitasi tarqatdi"
 rubric: news
 date: 2026-12-17
-updated: 2026-12-22
+updated: 2026-12-27
 sources:
   - title: "Kun.uz: Мать Жавохира Синдарова награждена нагрудным знаком «Мўътабар аёл»"
     url: https://kun.uz/ru/news/2026/12/17/mat-zhavokhira-sindarova-nagrazhdena-nagrudnym-znakom-motabar-ayol-65201
+  - title: "Podrobno.uz: Мирзиёев наградил Синдарова, его мать и дедушку государственными орденами"
+    url: https://podrobno.uz/cat/politic/mirziyeev-nagradil-sindarova-ego-mat-i-dedushku-gosudarstvennymi-ordenami-video/
 draft: false
 ---
 
@@ -42,6 +44,13 @@ Roʻyxat Oila va xotin-qizlar qoʻmitasiga tayangan Kun.uz xabaridan:
 
 Xafiza Sindarova — 2026 yilda Gukeshni yengib, [shaxmat boʻyicha jahon chempioni](/uz/zhurnal/sindarov-chempion-mira-2026/) boʻlgan Javohir Sindarovning onasi. Rasmiy xabarda u grossmeyster onasi sifatida tilga olingan, boshqa maʼlumot (yoshi, kasbi) berilmagan. Javohirning yoʻli [uning sahifasida](/uz/lyudi/javokhir-sindarov/) jamlangan.
 
+**Yangilanish, 25-dekabr.** Sakkiz kundan keyin Xafiza Sindarova davlat mukofotini ham oldi: Prezident Murojaatnomasi chogʻida u yangi «Ziyoli ona» ordenining birinchi sohibasi boʻldi. Marosimda aytilishicha, mukofot oʻgʻlining tarixiy gʻalabasiga qoʻshgan hissasi va tarbiyasi uchun berildi. Shu kuni Javohir «Buyuk xizmatlari uchun», bobosi Komil Sindarov esa birinchi «Hayot daraxti» ordenini oldi ([batafsil](/uz/zhurnal/sindarov-ordena-mat-dedushka-poslanie/)).
+
+| Sana | Mukofot | Kim berdi |
+|---|---|---|
+| 17.12.2026 | «Moʻtabar ayol» koʻkrak nishoni | «Yilning ayoli — 2026» tanlovi, Oila va xotin-qizlar qoʻmitasi xabari |
+| 25.12.2026 | «Ziyoli ona» ordeni (birinchi sohibasi) | Prezident, Oliy Majlisga Murojaatnoma chogʻida |
+
 ## Shohidbek Jamoliddinov
 
 Nishonni Shohidbek Jamoliddinovning onasi Dilrabo Mingboyeva ham oldi. Kun.uz maʼlumotiga koʻra, Shohidbek Kolumbiya universitetidagi xalqaro olimpiadada matematika boʻyicha kumush medal, matematika va ingliz tili boʻyicha Osiyo xalqaro olimpiadasida oltin medal olgan. Kun.uz uni marhum deb ataydi; qachon va nima sababdan vafot etgani xabarda aytilmagan.
@@ -49,6 +58,8 @@ Nishonni Shohidbek Jamoliddinovning onasi Dilrabo Mingboyeva ham oldi. Kun.uz ma
 ## Koʻp soʻraladigan savollar
 
 **Xafiza Sindarova kim?** Shaxmat boʻyicha 19-jahon chempioni Javohir Sindarovning onasi. 2026 yil dekabrida «Moʻtabar ayol» koʻkrak nishoni bilan taqdirlandi.
+
+**Xafiza Sindarova qanday orden oldi?** «Ziyoli ona» ordenini: 25-dekabr kuni Prezident uni Murojaatnoma chogʻida topshirdi, Xafiza Sindarova bu ordenning birinchi sohibasi.
 
 **Shohidbek Jamoliddinov kim?** Xalqaro olimpiadalar sovrindori: Kolumbiya universitetidagi olimpiadada matematikadan kumush, Osiyo olimpiadasida oltin. Nishonni uning onasi Dilrabo Mingboyeva oldi.
 

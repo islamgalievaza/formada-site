@@ -147,6 +147,24 @@ const tables: Record<string, { h2: string; intro: string; head: string[]; rows: 
       head: ru ? ['Время', 'Шагов', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг', 'Вес 100 кг'] : ['Vaqt', 'Qadam', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg', '100 kg'],
       rows: [15, 30, 45, 60, 90, 120].map((t) => [t < 60 ? `${t} ${ru ? 'мин' : 'daq.'}` : `${fx(t / 60, 1)} ${ru ? 'ч' : 'soat'}`, fx(t * 110), ...[50, 60, 70, 80, 90, 100].map((w) => `${fx((4 * w * t) / 60)} ${KC}`)]) },
   ],
+  // 27.12 SEO: таблицы для трёх калькуляторов без таблиц. Формулы те же, что в скрипте: велосипед 8 MET (17 км/ч), силовая 3,5 MET, йога 3 MET.
+  'kalorii-velosipeda': [
+    { h2: ru ? 'Сколько калорий сжигает велосипед: таблица по весу и времени' : 'Velosiped qancha kaloriya yoqadi: vazn va vaqt boʻyicha jadval', intro: ru ? 'Езда в умеренном темпе, около 17 км/ч. Калории = 8 × вес в кг × время в часах.' : 'Oʻrtacha surʼatda haydash, soatiga taxminan 17 km. Kaloriya = 8 × vazn kg × vaqt soatda.',
+      head: ru ? ['Время', 'Километров', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг', 'Вес 100 кг'] : ['Vaqt', 'Kilometr', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg', '100 kg'],
+      rows: [15, 30, 45, 60, 90, 120].map((t) => [t < 60 ? `${t} ${ru ? 'мин' : 'daq.'}` : `${fx(t / 60, 1)} ${ru ? 'ч' : 'soat'}`, fx((t * 17) / 60, 1), ...[50, 60, 70, 80, 90, 100].map((w) => `${fx((8 * w * t) / 60)} ${KC}`)]),
+      after: ru ? 'Пример: человек весом 70 кг за 30 минут поездки по городу тратит около 280 ккал — почти столько же, сколько в 100 г тандырной лепёшки (291 ккал). В горку и против ветра цифры выше, в прогулочном темпе — ниже. Расчёт не заменяет врача.' : 'Misol: 70 kg vaznli odam shahar boʻylab 30 daqiqa yurishda taxminan 280 kkal sarflaydi — bu 100 g tandir nonidagi kaloriyaga (291 kkal) deyarli teng. Tepalikka va shamolga qarshi raqamlar yuqori, sayr surʼatida — past. Hisob shifokor oʻrnini bosmaydi.' },
+  ],
+  'kalorii-silovoy': [
+    { h2: ru ? 'Сколько калорий сжигает силовая тренировка: таблица' : 'Kuch mashgʻuloti qancha kaloriya yoqadi: jadval', intro: ru ? 'Обычная тренировка в зале с отдыхом между подходами (3,5 MET). Калории = 3,5 × вес в кг × время в часах.' : 'Yondashuvlar orasida dam bilan zaldagi oddiy mashgʻulot (3,5 MET). Kaloriya = 3,5 × vazn kg × vaqt soatda.',
+      head: ru ? ['Время', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг', 'Вес 100 кг'] : ['Vaqt', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg', '100 kg'],
+      rows: [30, 45, 60, 75, 90].map((t) => [`${t} ${ru ? 'мин' : 'daq.'}`, ...[50, 60, 70, 80, 90, 100].map((w) => `${fx((3.5 * w * t) / 60)} ${KC}`)]),
+      after: ru ? 'Силовая тратит меньше калорий за час, чем бег или велосипед, но сохраняет мышцы при похудении, а мышцы тратят энергию и в покое. Лучший вариант для похудения — силовая 2–3 раза в неделю плюс шаги каждый день.' : 'Kuch mashgʻuloti soatiga yugurish yoki velosipeddan kamroq kaloriya sarflaydi, lekin ozishda mushaklarni saqlaydi, mushaklar esa tinch holatda ham energiya sarflaydi. Ozish uchun eng yaxshisi — haftasiga 2–3 marta kuch mashgʻuloti va har kuni qadam.' },
+  ],
+  'kalorii-yogi': [
+    { h2: ru ? 'Сколько калорий сжигает йога: таблица' : 'Yoga qancha kaloriya yoqadi: jadval', intro: ru ? 'Спокойная йога (хатха), около 3 MET. Калории = 3 × вес в кг × время в часах.' : 'Sokin yoga (xatxa), taxminan 3 MET. Kaloriya = 3 × vazn kg × vaqt soatda.',
+      head: ru ? ['Время', 'Вес 50 кг', 'Вес 60 кг', 'Вес 70 кг', 'Вес 80 кг', 'Вес 90 кг'] : ['Vaqt', '50 kg', '60 kg', '70 kg', '80 kg', '90 kg'],
+      rows: [20, 30, 45, 60, 90].map((t) => [`${t} ${ru ? 'мин' : 'daq.'}`, ...[50, 60, 70, 80, 90].map((w) => `${fx((3 * w * t) / 60)} ${KC}`)]) },
+  ],
 };
 const tbl = tables[c.slug] ?? [];
 const others = CALCS.filter((o) => o.slug !== c.slug);

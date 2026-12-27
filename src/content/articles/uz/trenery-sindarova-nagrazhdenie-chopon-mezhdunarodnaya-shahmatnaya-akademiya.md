@@ -27,7 +27,7 @@ Federatsiya maʼlumotiga koʻra, marosimda Oʻzbekiston sport vaziri va shaxmat 
 
 Federatsiya xabaridagi yana bir tafsilot — marosimda 2028-yilda boʻladigan shaxmat tojini himoya qilishga tayyorgarlikda hamkorlikni davom ettirish va yangi marralarni zabt etish muhimligi taʼkidlandi. Murabbiylardan aynan kimlar taqdirlangani va bu davlat mukofotimi yoki xotira sovgʻasimi — manbalarda aytilmagan, biz oʻzimizdan toʻqimaymiz, tafsilotlar paydo boʻlsa, materialni yangilaymiz.
 
-Eslatib oʻtamiz, Sindarov Gukeshni [yutib jahon chempioni boʻldi](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/), soʻng Speed Chess Championshipda Fabiano Karuanani magʻlub etib chorak finalga chiqdi ([tahlil](/uz/zhurnal/sindarov-karuana-speed-chess-13-5-8-5/)).
+Eslatib oʻtamiz, Sindarov Gukeshni [yutib jahon chempioni boʻldi](/uz/zhurnal/sindarov-poluchil-koronu-v-zheneve/), soʻng Speed Chess Championshipda Fabiano Karuanani magʻlub etib chorak finalga chiqdi ([tahlil](/uz/zhurnal/sindarov-karuana-speed-chess-13-5-8-5/)). Xuddi shu kuni chempionning onasi [Xafiza Sindarova «Moʻtabar ayol» nishonini oldi](/uz/zhurnal/mat-sindarova-nagrudnyj-znak-motabar-ayol/).
 
 ## Nega 2028-yil muhim
 
