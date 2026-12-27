@@ -3,7 +3,7 @@ lang: uz
 slug: sindarov-prizovye-2026-reyting-world-chess
 title: "Sindarov 2026-yilda $2,04 mln yutdi — shaxmatda eng ko‘p"
 seo_title: "Sindarov mukofot reytingida birinchi: $2,04 mln"
-description: "World Chess ma’lumotiga ko‘ra, Jahongir Sindarov 24-dekabrgacha 16 turnirda $2 039 061 yutib, dunyo mukofot reytingida birinchi o‘rinni egalladi. Gukesh — $1,09 mln, Karlsen — $573 ming."
+description: "World Chess ma’lumotiga ko‘ra, Javohir Sindarov 24-dekabrgacha 16 turnirda $2 039 061 yutib, dunyo mukofot reytingida birinchi o‘rinni egalladi. Gukesh — $1,09 mln, Karlsen — $573 ming."
 kicker: "Shaxmat"
 summary:
   - "World Chess: Sindarov 24-dekabrgacha 16 turnirda $2 039 061 yutdi — $2 mlndan oshgan yagona o‘yinchi"
