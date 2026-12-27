@@ -6788,11 +6788,110 @@
    "ru": "Бухара, махаллинский сход граждан Шарк Юлдузи, напротив ресторана \"DARXAN\"",
    "uz": "Buxoro, Shark Yulduzi mahallasining fuqarolar yigʻini, \"DARXAN\" restoranining roʻparasida"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 88 296 77 77",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/mamont.fitness/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 480000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, 30 дней",
+     "uz": "VIP, 30 kun"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "Lite, 15 дней",
+     "uz": "Lite, 15 kun"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, 90 дней",
+     "uz": "VIP, 90 kun"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 900000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "Lite, 45 дней",
+     "uz": "Lite, 45 kun"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2220000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, 180 дней",
+     "uz": "VIP, 180 kun"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1700000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "Lite, 90 дней",
+     "uz": "Lite, 90 kun"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3100000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, 364 дня",
+     "uz": "VIP, 364 kun"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2650000,
+    "source": "https://www.instagram.com/mamont.fitness/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "Lite, 182 дня",
+     "uz": "Lite, 182 kun"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/bukhara/studios/116-mamont-fitness",
    "checked": "2026-12-14"
@@ -6810,7 +6909,11 @@
    "ac",
    "parking",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Сауна и кроссфит входят в абонемент. Компании от 5 человек дают скидку 10%, от 10 человек 15%, от 20 человек 25%.",
+   "uz": "Sauna va krossfit abonementga kiradi. 5 kishidan boshlab 10%, 10 kishidan 15%, 20 kishidan 25% chegirma bor."
+  }
  },
  {
   "slug": "avelin-fitness",
@@ -30191,8 +30294,31 @@
   "hours": [],
   "phone": "+998 33 363 80 08",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/lady_fit_uz/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "абонемент на месяц",
+     "uz": "1 oylik abonement"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 120000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik kirish"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2004-lady-fit-beruniy",
    "checked": "2026-12-14"
@@ -33733,8 +33859,8 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, махаллинский сход граждан Янги Умид",
-   "uz": "Toshkent, Yangi Umid mahallasining fuqarolar yigʻini"
+   "ru": "Ташкент, Янгихаётский район, махалля Янги Умид, спортивный центр, 2-й этаж, ориентир Evos",
+   "uz": "Toshkent, Yangihayot tumani, Yangi Umid mahallasi, Sport markazi, 2-qavat, moʻljal Evos"
   },
   "hours": [
    {
@@ -36399,14 +36525,169 @@
    "stretching"
   ],
   "address": {
-   "ru": "Ташкент, махаллинский сход граждан Маданият",
-   "uz": "Toshkent, Madaniyat mahalla fuqarolar yigʻini"
+   "ru": "Ташкент, массив Куйлюк-5, между домами 7 и 8, здание Havas",
+   "uz": "Toshkent, Qoʻyliq-5 massivi, 7- va 8-uylar orasida, Havas binosi"
   },
   "hours": [],
   "phone": "+998 94 676 56 72",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/10x_gym_/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "с 8:00 до 17:00",
+     "uz": "8:00 dan 17:00 gacha"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "с 17:00 до 23:00",
+     "uz": "17:00 dan 23:00 gacha"
+    }
+   },
+   {
+    "kind": "month_day",
+    "amount": 200000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений, с 8:00 до 17:00",
+     "uz": "12 marta, 8:00 dan 17:00 gacha"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений, с 17:00 до 23:00",
+     "uz": "12 marta, 17:00 dan 23:00 gacha"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, в любое время",
+     "uz": "VIP, istalgan vaqtda"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 650000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "по 12 посещений в месяц, с 8:00 до 23:00",
+     "uz": "oyiga 12 marta, 8:00 dan 23:00 gacha"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 200000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "женский абонемент",
+     "uz": "ayollar uchun abonement"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 400000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "женский абонемент",
+     "uz": "ayollar uchun abonement"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 700000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "женский абонемент, VIP",
+     "uz": "ayollar uchun abonement, VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "женский абонемент, VIP",
+     "uz": "ayollar uchun abonement, VIP"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 50000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "одна тренировка с тренером",
+     "uz": "murabbiy bilan bitta mashgʻulot"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 600000,
+    "source": "https://www.instagram.com/10x_gym_/",
+    "checked": "2026-12-27",
+    "byClub": true,
+    "note": {
+     "ru": "тренер на месяц",
+     "uz": "murabbiy, 1 oyga"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2501-10x-gym",
    "checked": "2026-12-14"
@@ -36424,7 +36705,11 @@
    "ac",
    "parking",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Проданные абонементы клуб не возвращает. Полотенце нужно приносить своё.",
+   "uz": "Sotilgan abonementlar qaytarib olinmaydi. Sochiqni oʻzingiz bilan olib kelish kerak."
+  }
  },
  {
   "slug": "fitness-embassy-qorasuv",
