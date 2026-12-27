@@ -15,7 +15,7 @@ date: 2026-12-27
 sources:
   - title: "UPL.UZ: Sraz pyat inostrannyx futbolistov poluchili grajdanstvo Uzbekistana"
     url: https://upl.uz/sport/69349-news.html
-draft: true
+draft: false
 ---
 
 Bu rasman tasdiqlanmagan mish-mish. Biz UPL.UZ xabarini qayta aytib beryapmiz, oʻzimizdan qoʻshmaymiz.

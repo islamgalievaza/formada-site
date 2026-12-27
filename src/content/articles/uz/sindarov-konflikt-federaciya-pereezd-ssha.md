@@ -10,7 +10,7 @@ summary:
   - "2018-yilgi yoshlar olimpiadasi oltinidan soʻng jamoadoshlari mukofotlanganini televizordan koʻrgan, uni va Sitora Saparovani taklif qilishmagan"
   - "2021-yilgi federatsiyani almashtirish haqidagi bayonot oʻyin emas edi: xorijdan takliflar boʻlgan, oila AQShni jiddiy koʻrib chiqqan"
   - "Hozir, uning aytishicha, gina yoʻq — u buni «qoʻyib yuborgan»"
-draft: true
+draft: false
 rubric: sport
 date: 2026-12-27
 sources:

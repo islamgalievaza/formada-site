@@ -15,7 +15,7 @@ date: 2026-12-27
 sources:
   - title: "UPL: Сборная Узбекистана U-20 разгромно проиграла японцам со счётом 0:5"
     url: https://upl.uz/sport/69353-news.html
-draft: true
+draft: false
 ---
 
 Oʻzbekiston yoshlar terma jamoasi (20 yoshgacha) Yaponiyadagi yigʻinda Kanto universiteti U-21 jamoasiga 0:5 hisobida yutqazdi. Bu haqda UPL xabar bermoqda. Uchrashuv nashr chiqishidan bir kun oldin, 26-dekabr kuni oʻtgan.
