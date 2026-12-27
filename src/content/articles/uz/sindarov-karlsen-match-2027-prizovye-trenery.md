@@ -23,11 +23,11 @@ Shaxmat boʻyicha jahon chempioni Javohir Sindarov Lolazor podkastiga bergan int
 
 ## Karlsen bilan match
 
-Sindarovning aytishicha, u bunday uchrashuvni tashkil etishga jiddiy qiziqqan odamlar bilan allaqachon gaplashgan. Besh karra jahon chempioniga qarshi gʻalaba qozonish imkoniyatini u klassik ham, tezkor shaxmatda ham 30% dan yuqori emas deb baholadi. Uning fikricha, 10 mln dollarlik mukofot jamgʻarmasi ham norvegiyalik bilan klassik match uchun yetarli boʻlmasligi mumkin. Sindarov Karlsenni tarixdagi eng kuchli shaxmatchi deb hisoblaydi va nega shunday oʻylashini tushuntirdi.
+Sindarovning aytishicha, u bunday uchrashuvni tashkil etishga jiddiy qiziqqan odamlar bilan allaqachon gaplashgan. Besh karra jahon chempioniga qarshi gʻalaba qozonish imkoniyatini u klassik ham, tezkor shaxmatda ham 30% dan yuqori emas deb baholadi. Uning fikricha, 10 mln dollarlik mukofot jamgʻarmasi ham norvegiyalik bilan klassik match uchun yetarli boʻlmasligi mumkin. U ilgari ham [Karlsen bilan matchga tayyorligini](/uz/zhurnal/sindarov-gotov-sygrat-match-s-karlsenom/) aytgan edi. Sindarov Karlsenni tarixdagi eng kuchli shaxmatchi deb hisoblaydi va nega shunday oʻylashini tushuntirdi.
 
 ## Murabbiylarga pul
 
-Hindistonlik Dommaraju Gukesh bilan matchda gʻalaba uchun Sindarov 1,45 mln dollar oldi. Uning soʻzlariga koʻra, bu summaning 30–40% i jamoasiga toʻlovlar uchun moʻljallangan: bu 435 mingdan 580 ming dollargacha. Bonuslar oldindan kelishiladi va shartnomalarda yozilgan. Qaysi murabbiy qancha olishini u aytmadi.
+Hindistonlik Dommaraju Gukesh bilan matchda gʻalaba uchun Sindarov 1,45 mln dollar oldi ([mukofot qanday boʻlingani](/uz/zhurnal/raschet-1450000-sindarov-chek/)). Uning soʻzlariga koʻra, bu summaning 30–40% i jamoasiga toʻlovlar uchun moʻljallangan: bu 435 mingdan 580 ming dollargacha. Bonuslar oldindan kelishiladi va shartnomalarda yozilgan. Qaysi murabbiy qancha olishini u aytmadi.
 
 Matchga tayyorgarlikni ukrainalik Roman Vidonyak boshqargan. Debyut repertuari ustida Yan Nepomnyashchiyga ilgari yordam bergan Nikita Vityugov ishlagan, jamoada yana Kirill Shevchenko, yunon Nikolas Teodoru hamda oʻzbekistonlik Muhiddin Madaminov va Saidakbar Saydaliyev bor edi.
 
