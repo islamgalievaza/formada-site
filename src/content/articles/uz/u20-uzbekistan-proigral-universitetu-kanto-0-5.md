@@ -2,6 +2,7 @@
 lang: uz
 slug: u20-uzbekistan-proigral-universitetu-kanto-0-5
 title: "Oʻzbekiston U-20 Yaponiyada Kanto universiteti terma jamoasiga 0:5 hisobida yutqazdi"
+seo_title: "Oʻzbekiston U-20 Kanto universitetiga 0:5 yutqazdi"
 description: "Oʻzbekiston yoshlar terma jamoasi (U-20) Yaponiyadagi yigʻinda Kanto universiteti U-21 jamoasiga 0:5 hisobida yutqazdi, deb xabar bermoqda UPL."
 kicker: "Futbol"
 summary:

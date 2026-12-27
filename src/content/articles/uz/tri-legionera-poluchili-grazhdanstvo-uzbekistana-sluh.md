@@ -2,7 +2,7 @@
 lang: uz
 slug: tri-legionera-poluchili-grazhdanstvo-uzbekistana-sluh
 title: "Kuao, Siger va Marushich Oʻzbekiston fuqaroligini oldi — mish-mish"
-seo_title: "Kuao, Siger, Marushich: Oʻzbekiston fuqaroligi va legionerlar limiti"
+seo_title: "Kuao, Siger, Marushich: fuqarolik va legionerlar limiti"
 description: "Insayderlar maʼlumotiga koʻra, chempion klub legionerlarga fuqarolik oldirgan. Klub va rasmiylar tasdiqlamagan."
 kicker: "Mish-mish"
 summary:

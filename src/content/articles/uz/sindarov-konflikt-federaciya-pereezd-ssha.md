@@ -2,7 +2,7 @@
 lang: uz
 slug: sindarov-konflikt-federaciya-pereezd-ssha
 title: "Sindarov avvalgi federatsiyadan ginasi va AQShda oʻqish taklifi haqida gapirdi"
-seo_title: "Sindarov shaxmat federatsiyasi bilan nizo va AQShga koʻchish haqida"
+seo_title: "Sindarov federatsiya bilan nizo va AQShga koʻchish haqida"
 description: "Jahon chempioni Javohir Sindarov Lolazor podkastida 2018-yilgi ginani esladi, 2021-yilgi bayonotini tushuntirdi va oila AQShni jiddiy oʻylaganini aytdi."
 kicker: "Intervyu"
 summary:
