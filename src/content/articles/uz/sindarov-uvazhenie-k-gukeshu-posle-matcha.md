@@ -10,7 +10,7 @@ summary:
   - "Sababi — 6-may kuni Varshavada Gukeshning gʻalabadan soʻng tomoshabinlarga mushtini siqib koʻrsatgani"
   - "Match davomida, uning aytishicha, Gukeshda «sharafli inson»ni koʻrdi va undan, ayniqsa, magʻlubiyatdagi oʻzini tutishni oʻrgandi"
   - "Kelajakda doʻstlashish va birga ishlashni Sindarov «ancha ehtimolli» deb baholaydi"
-draft: true
+draft: false
 rubric: sport
 date: 2026-12-27
 sources:
@@ -18,7 +18,7 @@ sources:
     url: https://www.gazeta.uz/ru/2026/12/27/sindarov-gukesh/
 ---
 
-Shaxmat boʻyicha jahon chempioni Javohir Sindarov Lolazor podkastida Jenevadagi jahon chempionligi matchidan keyin hind grandmasteri Dommaraju Gukeshga munosabati qanday oʻzgargani haqida gapirdi. Buni Gazeta.uz xabar qilgan, quyidagi iqtiboslar uning bayoni boʻyicha keltirilgan. Shu intervyuning [boshqa qismi](/uz/zhurnal/sindarov-konflikt-federaciya-pereezd-ssha/) haqida ham yozgan edik, matchning oʻzi esa [Jeneva bahsi haqidagi maqolada](/uz/zhurnal/sindarov-gukesh-match/) tahlil qilingan.
+Shaxmat boʻyicha jahon chempioni Javohir Sindarov Lolazor podkastida Jenevadagi jahon chempionligi matchidan keyin hind grandmasteri Dommaraju Gukeshga munosabati qanday oʻzgargani haqida gapirdi. Buni Gazeta.uz xabar qilgan, quyidagi iqtiboslar uning bayoni boʻyicha keltirilgan. Shu intervyuning [boshqa qismi](/uz/zhurnal/sindarov-konflikt-federaciya-pereezd-ssha/) haqida ham yozgan edik, matchning oʻzi esa [Jeneva matchining 12-partiyasi haqidagi maqolada](/uz/zhurnal/sindarov-gukesh-12-partiya/) tahlil qilingan.
 
 ## Matchgacha nima boʻlgan
 
