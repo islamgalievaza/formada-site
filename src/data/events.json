@@ -1443,5 +1443,23 @@
  "reg_url": null,
  "source_url": "https://t.me/utfuz/3818",
  "source": "Федерация тенниса Узбекистана"
-}
+},
+ {
+  "id": "padel-klch-cup-2027",
+  "title": "3-й зимний Кубок КЛЧ по паделу для корпоративных команд",
+  "type": "tennis",
+  "date": "2027-01-30",
+  "end_date": "2027-02-06",
+  "time": null,
+  "place": "Sfera Padel",
+  "address": "ул. Бабура, 75",
+  "district": null,
+  "price_uzs": null,
+  "price_note": null,
+  "level": "all",
+  "desc": "Два игровых дня — 30 января и 6 февраля: групповой этап и плей-офф. Заявки команд принимает организатор CoSports.",
+  "reg_url": "https://t.me/CoSports_UZ",
+  "source_url": "https://t.me/cosportsuz",
+  "source": "CoSports / Корпоративная лига чемпионов"
+ }
 ]
