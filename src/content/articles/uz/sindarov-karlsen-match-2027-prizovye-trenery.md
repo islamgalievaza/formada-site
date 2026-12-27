@@ -31,6 +31,6 @@ Hindistonlik Dommaraju Gukesh bilan matchda gʻalaba uchun Sindarov 1,45 mln dol
 
 Matchga tayyorgarlikni ukrainalik Roman Vidonyak boshqargan. Debyut repertuari ustida Yan Nepomnyashchiyga ilgari yordam bergan Nikita Vityugov ishlagan, jamoada yana Kirill Shevchenko, yunon Nikolas Teodoru hamda oʻzbekistonlik Muhiddin Madaminov va Saidakbar Saydaliyev bor edi.
 
-## Bu nimani anglatadi
+## Muallif fikri — murabbiylar puli va Karlsen bilan match
 
 Murabbiylar uchun summani biz Sindarovning soʻzlariga koʻra (1,45 mln dan 30–40%) hisobladik: aniq raqamni u aytmagan. Karlsen bilan match haqidagi gaplar hozircha faqat gap: tashkilotchi ham, sana ham, format ham yoʻq, Sindarovning oʻzi esa imkoniyatlarini xolis baholaydi. Bizningcha, bunday match klassikaga qaraganda tezkor shaxmatda ehtimolroq, klassikada esa gap pulga taqaladi.

@@ -24,6 +24,6 @@ Asosiy tarkibda darvozabon Ibrohim Shokirov, Shorahim Shorahmedov, Muhammad Haki
 
 Yaponiyadagi yigʻin 21–29-dekabr kunlari davom etadi. Avval eʼlon qilingan rejaga koʻra, jamoa 24 va 26-dekabr kunlari Yaponiya U-20 bilan oʻynashi kerak edi; UPL maʼlumotiga koʻra, bu uchrashuvdagi raqib talabalar terma jamoasi boʻlgan. Gol muallifleri manbada keltirilmagan.
 
-## Bu nimani anglatadi
+## Muallif fikri — yutqazish nimani koʻrsatadi
 
-Bu yigʻindagi doʻstona oʻyin, talabalar jamoasiga qarshi bitta katta hisob Osiyo kubogidagi darajani koʻrsatmaydi. Bizningcha, murabbiylar shtabi uchun aybdor izlashdan koʻra himoyadagi xatolarni tahlil qilish muhimroq. Bu — bizning fikrimiz.
+Yigʻindagi doʻstona oʻyin va talabalar jamoasiga qarshi bitta katta hisob Osiyo kubogidagi darajani koʻrsatmaydi. Bizningcha, murabbiylar shtabi uchun aybdor izlashdan koʻra himoyadagi xatolarni tahlil qilish muhimroq. Bu — bizning fikrimiz.

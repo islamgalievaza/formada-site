@@ -30,6 +30,6 @@ Qaytgach unga, uning soʻzlariga koʻra, kutilgandek oʻynamaganini aytishgan. �
 
 2021-yil yanvarida 15 yoshli Sindarov federatsiyani ochiq tanqid qilib, munosabat oʻzgarmasa, boshqa mamlakat uchun oʻynashi mumkinligini aytgan. Uning soʻzlariga koʻra, bu eʼtibor jalb qilish uchun boʻlmagan: «Odamlar uyimizga kelib: Amerikaga oʻqishga kelsin, keyin biz uchun oʻynasa — xursand boʻlamiz, deyishgan». Oila bu variantni «juda jiddiy» koʻrib chiqqan. U gap butun jamoaga adolatli munosabat haqida ketganini taʼkidlaydi. Hozir, deydi Sindarov, bu ginani «qoʻyib yuborgan».
 
-## Bu nimani anglatadi
+## Muallif fikri — bu voqeadan qanday saboq chiqadi
 
 Biz shunday hisoblaymiz: bu voqeaning asosiy mohiyati eski daʼvolarni sanash emas, tizim uchun saboqdir: bugun butun mamlakat tabriklayotgan jahon chempioni 12 yoshida marosimga taklif qilinmagani uchun federatsiyaga ishonchini deyarli yoʻqotgan. Bu tahririyat fikri, intervyudagi fakt emas. Sindarov gʻazabsiz gapirgani yaxshi, lekin kelajak chempionlar uchun muhimi boshqa: jamoaviy natija uchun mukofot va eʼtirof butun jamoaga tegishli boʻlishi kerak.

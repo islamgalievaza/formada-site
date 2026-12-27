@@ -58,7 +58,7 @@ Achchiq-chuchuk deyarli hech narsa qoʻshmaydi, pomidor va piyoz salati palovnin
 
 Dasturxonning qolgani bilan solishtirsak, 120 g [somsa](/uz/kaloriya/samsa/) taxminan 384 kkal beradi, 200 g [shashlik](/uz/kaloriya/shashlyk/) esa qoʻy goʻshti va dumbadan 520 kkal, tovuqdan 380 kkal.
 
-## Kunlik me’yor uchun bu nimani anglatadi
+## Kunlik me’yorga qanchalik taʼsir qiladi
 
 Aynan sizga qancha kerakligi boʻyi, vazni va yuklamaga bogʻliq, buni [kaloriya kalkulyatori](/uz/kalkulyator/kalorii/) hisoblaydi. Yuklamasi kam koʻp ayollar uchun me’yor kuniga taxminan 1 800–2 000 kkal. Unda choyxonadagi 1 200 kkalli tushlik bir ovqatda kunning yarmidan koʻpini oladi.
 

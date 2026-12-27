@@ -22,7 +22,7 @@ Soatingiz yarim soatlik yugurish uchun 400 kkal koʻrsatdi, siz esa shoshilmay y
 
 ## Yugurish kaloriyasi qayerdan keladi
 
-Compendium of Physical Activities (energiya sarfining ochiq jadvali)da har bir yugurish turida MET* koeffitsiyenti bor. Sarf shunday hisoblanadi: MET × vazn (kg) × vaqt (soat). 30 daqiqa uchun vaqt 0,5.
+Compendium of Physical Activities (energiya sarfining ochiq jadvali)da har bir yugurish turida MET* koeffitsiyenti bor. Sarfni shunday hisoblash mumkin: MET × vazn (kg) × vaqt (soat). 30 daqiqa uchun vaqt 0,5.
 
 Jadvalda yugurishga uchta qiymat mos: soatiga taxminan 5 mil (≈8 km/soat) uchun 8,5 MET, 6–6,3 mil (≈10 km/soat) uchun 9,3 MET, 7,5 mil (≈12 km/soat) uchun 11,8 MET. Milni kilometrga oʻzimiz aylantirdik.
 
