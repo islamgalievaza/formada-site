@@ -5,7 +5,7 @@ import type { Lang } from '../i18n';
 interface Props { lang: Lang; pick?: string[] }
 const { lang, pick = ['imt', 'idealnyy-ves', 'deficit-kalorii', 'belok', 'pulsovye-zony', 'voda'] } = Astro.props;
 const T: Record<string, Record<Lang, string>> = {
-  imt: { ru: 'Калькулятор ИМТ', uz: 'TVI kalkulyatori' },
+  imt: { ru: 'Калькулятор ИМТ', uz: 'TVI hisoblash' },
   'idealnyy-ves': { ru: 'Идеальный вес по росту', uz: 'Boʻyga koʻra ideal vazn' },
   'deficit-kalorii': { ru: 'Дефицит калорий для похудения', uz: 'Ozish uchun kaloriya kamomadi' },
   belok: { ru: 'Калькулятор белка в день', uz: 'Kuniga qancha oqsil kerak' },

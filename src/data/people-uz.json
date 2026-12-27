@@ -231,6 +231,10 @@
   ],
   "links": [
    {
+    "u": "/uz/lyudi/tulkin-kilichev/",
+    "t": "Murabbiy — Toʻlqin Qilichev"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -769,6 +773,10 @@
   ],
   "links": [
    {
+    "u": "/uz/lyudi/tulkin-kilichev/",
+    "t": "Murabbiy — Toʻlqin Qilichev"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -927,6 +935,10 @@
   ],
   "links": [
    {
+    "u": "/uz/lyudi/tulkin-kilichev/",
+    "t": "Murabbiy — Toʻlqin Qilichev"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -997,6 +1009,10 @@
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/tulkin-kilichev/",
+    "t": "Murabbiy — Toʻlqin Qilichev"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
@@ -1156,6 +1172,10 @@
   ],
   "links": [
    {
+    "u": "/uz/lyudi/tulkin-kilichev/",
+    "t": "Murabbiy — Toʻlqin Qilichev"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -1234,6 +1254,10 @@
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/tulkin-kilichev/",
+    "t": "Murabbiy — Toʻlqin Qilichev"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
@@ -6598,7 +6622,7 @@
   "sport": "Boks",
   "line": "Uning davrida oʻzbek bokschilari Parijda beshta Olimpiada oltinini qoʻlga kiritgan murabbiy.",
   "why": "2022-yildan Oʻzbekiston boks terma jamoasi bosh murabbiyi: Parij-2024 Olimpiadasida beshta oltin medal — barcha mamlakatlar ichida eng yaxshi natija.",
-  "seo_title": "Toʻlqin Qilichev: Oʻzbekiston boks terma jamoasi murabbiyi",
+  "seo_title": "Toʻlqin Qilichev: boks terma jamoasi bosh murabbiyi",
   "seo_desc": "Toʻlqin Qilichev — 2022-yildan Oʻzbekiston boks terma jamoasi bosh murabbiyi, Parij-2024 da 5 oltin, 2024-yil Osiyoning eng yaxshi murabbiyi. 43 yosh.",
   "bio": [
    "Toʻlqin Qilichev Jizzax viloyatining Zafarobod tumanida tugʻilgan. Chirchiqdagi Respublika olimpiya zaxiralari bilim yurtida oʻqigan, Armiya markaziy sport klubida xizmat qilgan, Oʻzbekiston davlat jismoniy tarbiya institutini tamomlagan. 2005–2006-yillarda professional boksda chiqqan: BoxRec maʼlumotlariga koʻra, sakkizta jang — beshta gʻalaba, ikkita magʻlubiyat va bitta durang. 2009-yilda bel jarohati tufayli sportni tark etgan.",
@@ -6663,8 +6687,64 @@
   ],
   "links": [
    {
+    "u": "/uz/lyudi/hasanboy-dusmatov/",
+    "t": "Hasanboy Doʻsmatov"
+   },
+   {
+    "u": "/uz/lyudi/abdumalik-khalokov/",
+    "t": "Abdumalik Xaloqov"
+   },
+   {
+    "u": "/uz/lyudi/asadkhuja-muydinkhujaev/",
+    "t": "Asadxoʻja Moʻydinxoʻjayev"
+   },
+   {
+    "u": "/uz/lyudi/bakhodir-jalolov/",
+    "t": "Bahodir Jalolov"
+   },
+   {
+    "u": "/uz/lyudi/murodjon-akhmadaliev/",
+    "t": "Murodjon Axmadaliyev"
+   },
+   {
+    "u": "/uz/lyudi/israil-madrimov/",
+    "t": "Israil Madrimov"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Qilichev davrida Parij-2024 Olimpiada chempionlari",
+    "head": [
+     "Bokschi",
+     "Vazn toifasi"
+    ],
+    "rows": [
+     [
+      "Hasanboy Doʻsmatov",
+      "51 kg gacha"
+     ],
+     [
+      "Abdumalik Xaloqov",
+      "57 kg gacha"
+     ],
+     [
+      "Asadxoʻja Moʻydinxoʻjayev",
+      "71 kg gacha"
+     ],
+     [
+      "Lazizbek Mullojonov",
+      "92 kg gacha"
+     ],
+     [
+      "Bahodir Jalolov",
+      "92 kg dan ogʻir"
+     ]
+    ],
+    "note": "Vikipediya «Киличев, Тулкин Махмурович», Olympics.com"
    }
   ]
  },
