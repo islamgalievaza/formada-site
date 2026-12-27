@@ -14,7 +14,10 @@ export const wres = (w: Winner, lang: Lang) => (lang === 'uz' && w.result_uz ? w
 export type Event = { id: string; sport: string; name: L; date: string; date_end?: string; city: L; country: L; level: string; para?: boolean; winners: Winner[]; note?: L; sources: string[]; protocol?: PEntry[]; medal_table?: { rank?: number; g: number; s: number; b: number; athletes?: number; countries?: number } | null; total_format?: string };
 export type Planned = { sport: string; name: L; date: string; when?: L | null; city: L; country: L; source: string };
 export type Athlete = { slug: string; sport: string; name: string; category: L; city?: L | null; titles: L[]; instagram?: string | null; name_lat?: string | null; para?: boolean; photo?: { src: string; author: string; license: string; url: string } | null; sources: string[]; sex?: string | null; opl?: OplEntry[]; opl_url?: string; note?: { ru: string; uz: string; source: string } };
-export type Category = { slug: string; sport: string; name: L; who: L; judged: L; limits?: L | null; source: string; gender?: string; federation?: string; outfit?: L; poses?: L; source_note?: L | string; source_extra?: string[] };
+export type Category = { slug: string; sport: string; name: L; who: L; judged: L; limits?: L | null; source: string; gender?: string; federation?: string; outfit?: L; poses?: L; source_note?: L | string; source_extra?: string[];
+  // 27.12 SEO-завод: свои title/описание/H1/ответ сверху, доп. вопросы, сравнение похожих категорий (одна group — одна таблица)
+  seo_title?: L; seo_desc?: L; h1?: L; lead?: L; faq_extra?: { q: L; a: L }[]; see_also?: string[];
+  compare?: { group: string; since: number; look: L; classes: L; outfit: L; final: L } };
 export type Rule = { sport: string; title: L; text: L; source: string };
 
 export const CHECKED: string = data.checked;

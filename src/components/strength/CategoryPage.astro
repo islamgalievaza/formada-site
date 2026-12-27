@@ -20,15 +20,19 @@ const faq = [
   { q: ru ? 'Что оценивают судьи?' : 'Hakamlar nimani baholaydi?', a: tr(c.judged, lang) },
   ...(c.outfit ? [{ q: ru ? 'В чём выступают?' : 'Nimada chiqishadi?', a: tr(c.outfit, lang) }] : []),
   ...(c.limits ? [{ q: ru ? 'Есть ли ограничения по росту и весу?' : 'Boʻy va vazn boʻyicha cheklovlar bormi?', a: tr(c.limits, lang) }] : []),
+  ...(c.faq_extra ?? []).map((f) => ({ q: tr(f.q, lang), a: tr(f.a, lang) })),
 ];
+// 27.12: таблица сравнения категорий одной группы (бикини / велнес / бодифитнес / фит-модель) — со ссылками друг на друга
+const cmp = c.compare ? categories.filter((x) => x.compare?.group === c.compare!.group) : [];
+const seeAlso = (c.see_also ?? []).map((sl) => categories.find((x) => x.slug === sl)).filter(Boolean) as Category[];
 const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'kategoriya', c.slug)), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<Base lang={lang} title={ru ? `${name}: что это за категория, кто выступает и как судят | Formada` : `${name}: bu qanday toifa, kimlar chiqadi va qanday baholanadi | Formada`}
-  description={`${name}. ${tr(c.who, lang)}`.slice(0, 200)} route={`${SX}/kategoriya/${c.slug}`} jsonld={ld}>
+<Base lang={lang} title={c.seo_title ? tr(c.seo_title, lang) : ru ? `${name}: что это за категория, кто выступает и как судят | Formada` : `${name}: bu qanday toifa, kimlar chiqadi va qanday baholanadi | Formada`}
+  description={c.seo_desc ? tr(c.seo_desc, lang) : `${name}. ${tr(c.who, lang)}`.slice(0, 200)} route={`${SX}/kategoriya/${c.slug}`} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
-    <h1>{ru ? `Категория «${name}»` : `«${name}» toifasi`}</h1>
-    <p class="lead">{tr(c.who, lang)}</p>
+    <h1>{c.h1 ? tr(c.h1, lang) : ru ? `Категория «${name}»` : `«${name}» toifasi`}</h1>
+    <p class="lead">{c.lead ? tr(c.lead, lang) : tr(c.who, lang)}</p>
   </section>
   {catPhoto(c.slug) && <figure class="st-cover"><img class="st-catimg" src={catPhoto(c.slug)!.src} alt={name} width="1200" height="675" /><figcaption>{ru ? 'Фото' : 'Surat'}: {catPhoto(c.slug)!.credit}{catPhoto(c.slug)!.license && catPhoto(c.slug)!.license !== 'источник' ? `, ${catPhoto(c.slug)!.license}` : ''} · <a href={catPhoto(c.slug)!.url} rel="nofollow noopener">{host(catPhoto(c.slug)!.url)}</a></figcaption></figure>}
   {(c.gender || c.federation) && <dl class="st-facts">
@@ -37,6 +41,7 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'kategoriya', c.slug)), 
     <div><dt>{ru ? 'Вид спорта' : 'Sport turi'}</dt><dd>{tr(s.name, lang)}</dd></div>
   </dl>}
   <div class="st-prose">
+    {c.lead && <><h2>{ru ? 'Кто выступает' : 'Kimlar chiqadi'}</h2><p>{tr(c.who, lang)}</p></>}
     <h2>{ru ? 'Что оценивают судьи' : 'Hakamlar nimani baholaydi'}</h2>
     <p>{tr(c.judged, lang)}</p>
     {c.poses && <><h2>{ru ? 'Позы и раунды' : 'Pozalar va raundlar'}</h2><p>{tr(c.poses, lang)}</p></>}
@@ -44,6 +49,23 @@ const ld = [crumbsLd(Astro.site!, items, href(lang, SX, 'kategoriya', c.slug)), 
     {c.limits && <><h2>{ru ? 'Классы по росту, весу и возрасту' : 'Boʻy, vazn va yosh boʻyicha sinflar'}</h2><p>{tr(c.limits, lang)}</p></>}
     <p class="st-src">{ru ? `Источник (${categoryRulebook(c)})` : `Manba (${categoryRulebook(c)})`}: <a href={c.source} rel="nofollow noopener">{host(c.source)}</a>. {c.source_note && <>({typeof c.source_note === 'string' ? c.source_note : tr(c.source_note, lang)}) </>}{c.source_extra?.length ? <>{ru ? 'Ещё: ' : 'Yana: '}{c.source_extra.map((u, i) => <>{i > 0 && ', '}<a href={u} rel="nofollow noopener">{host(u)}</a></>)}. </> : ''}{ru ? 'Перед стартом сверяйтесь с положением конкретного турнира.' : 'Musobaqadan oldin aniq turnir nizomini tekshiring.'}</p>
   </div>
+  {cmp.length > 1 && (
+    <section class="st-sec">
+      <h2>{ru ? 'Сравнение женских категорий IFBB' : 'IFBB ayollar toifalarini solishtirish'}</h2>
+      <div class="tbl"><table class="st-win">
+        <thead><tr><th>{ru ? 'Категория' : 'Toifa'}</th><th>{ru ? 'С какого года' : 'Qaysi yildan'}</th><th>{ru ? 'Фигура' : 'Qomat'}</th><th>{ru ? 'Классы по росту' : 'Boʻy boʻyicha sinflar'}</th><th>{ru ? 'Форма' : 'Kiyim'}</th><th>{ru ? 'Финал' : 'Final'}</th></tr></thead>
+        <tbody>{cmp.map((x) => <tr><td>{x.slug === c.slug ? <strong>{tr(x.name, lang)}</strong> : <a href={href(lang, SX, 'kategoriya', x.slug)}>{tr(x.name, lang)}</a>}</td><td>{x.compare!.since}</td><td>{tr(x.compare!.look, lang)}</td><td>{tr(x.compare!.classes, lang)}</td><td>{tr(x.compare!.outfit, lang)}</td><td>{tr(x.compare!.final, lang)}</td></tr>)}</tbody>
+      </table></div>
+      <p class="st-src">{ru ? 'По правилам IFBB 2024–2026 (ссылки — на страницах категорий).' : 'IFBB 2024–2026 qoidalari boʻyicha (havolalar — toifa sahifalarida).'}</p>
+    </section>
+  )}
+  {c.faq_extra?.length && (
+    <section class="st-sec st-prose">
+      <h2>{ru ? 'Частые вопросы' : 'Koʻp beriladigan savollar'}</h2>
+      {c.faq_extra.map((f) => <><h3>{tr(f.q, lang)}</h3><p>{tr(f.a, lang)}</p></>)}
+    </section>
+  )}
+  {seeAlso.length > 0 && <p class="st-sec">{ru ? 'Похожая категория в другой федерации: ' : 'Boshqa federatsiyadagi oʻxshash toifa: '}{seeAlso.map((x, i) => <>{i > 0 && ', '}<a href={href(lang, SX, 'kategoriya', x.slug)}>{tr(x.name, lang)}</a></>)}.</p>}
   {ours.length > 0 && (
     <section class="st-sec">
       <h2>{ru ? 'Атлеты Узбекистана в этой категории' : 'Bu toifadagi Oʻzbekiston sportchilari'}</h2>

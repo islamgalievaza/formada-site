@@ -76,21 +76,29 @@ const inTash = cityOf(gym) === 'tashkent';
 faq.push(ru ? { q: `Где находится ${name}?`, a: `${d.ru}${inTash && d.ru !== 'Ташкент' ? ', Ташкент' : ''}: ${gym.address.ru}.` } : { q: `${name} qayerda joylashgan?`, a: `${d.uz}${inTash && d.uz !== 'Toshkent' ? ', Toshkent' : ''}: ${gym.address.uz}.` });
 if (gym.phone) faq.push(ru ? { q: `Какой номер телефона у ${name}?`, a: `${gym.phone}.` } : { q: `${name} telefon raqami qanday?`, a: `${gym.phone}.` });
 else if (gym.instagram) faq.push(ru ? { q: `Какой номер телефона у ${name}?`, a: 'Телефона в открытых данных клуба нет. Быстрее всего написать клубу в Instagram, ссылка выше.' } : { q: `${name} telefon raqami qanday?`, a: 'Klubning ochiq maʼlumotlarida telefon yoʻq. Klubga Instagram orqali yozish mumkin, havola yuqorida.' });
+// 27.12 (SEO-завод): «есть ли душ/сауна» — ответ из удобств карточки (источник тот же, что у карточки)
+const am = [...new Set((gym.amenities ?? []).map((k) => AMENITY[k]?.[lang]).filter(Boolean))];
+if (am.length >= 3) faq.push(ru ? { q: `Какие удобства есть в ${name}?`, a: `По данным карточки: ${am.join(', ')}.` } : { q: `${name}da qanday qulayliklar bor?`, a: `Karta maʼlumotiga koʻra: ${am.join(', ')}.` });
 if (branches.length) faq.push(ru ? { q: `Сколько филиалов у ${gym.brand}?`, a: `У нас на сайте ${branches.length + 1}: ${[gym, ...branches].map((x) => (x.name.ru === gym.brand ? `${gym.brand} (${districts.find((z) => z.slug === x.district)?.ru ?? x.district})` : x.name.ru.replace(gym.brand + ', ', ''))).join(', ')}.` } : { q: `${gym.brand} filiallari nechta?`, a: `Saytimizda ${branches.length + 1} ta: ${[gym, ...branches].map((x) => (x.name.uz === gym.brand ? `${gym.brand} (${districts.find((z) => z.slug === x.district)?.uz ?? x.district})` : x.name.uz.replace(gym.brand + ', ', ''))).join(', ')}.` });
 const faqLd = faq.length >= 2 ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
 // SEO-завод 22.12.2026: title обещает только то, что есть в карточке (нет цен — нет «цены»); описание — сами часы, цена и адрес
 const hoursTxt = gym.hours.map((h) => `${h.days[lang]} ${h.open}–${h.close}`).join(', ');
 // 24.12: без города и района (они уже названы), но с улицей, даже если в адресе есть этаж
-const street = gym.address[lang].split(', ').filter((x) => ![d[lang], 'Ташкент', 'Toshkent', 'Tashkent'].includes(x) && !/ (район|tumani)$/.test(x)).slice(-3).join(', ') || gym.address[lang];
+const street = gym.address[lang].split(', ').filter((x) => ![d[lang], 'Ташкент', 'Toshkent', 'Tashkent'].includes(x) && !/ (район|tumani)$/.test(x)).slice(-3).join(', ')
+  // 27.12: если в адресе только город и район — не повторять город («Navoiy, Navoiy, …»)
+  || gym.address[lang].split(', ').filter((x) => x !== d[lang]).join(', ') || gym.address[lang];
+// 27.12 (SEO-завод): у карточки без часов title не обещает «часы работы» — вместо них вид занятий («Единоборства»)
+const kind0 = gym.types.length ? (t[lang].gymTypes[gym.types[0]] ?? '') : '';
+const kind = kind0 === kind0.toUpperCase() ? kind0 : kind0.toLowerCase();
 // 26.12: люди ищут «<сеть> <район>», «<сеть> tashkent» — у карточки с ценами в title район (у сетей филиалы различаются); длинное имя — без района
 const pricedWhat = ru ? 'цены, часы работы, адрес' : 'narxlar, ish vaqti, manzil';
 const pricedFull = name.toLowerCase().includes(d[lang].toLowerCase()) ? `${name}: ${pricedWhat}` : `${name}, ${d[lang]}: ${pricedWhat}`;
 const title = gym.prices.length
   ? (pricedFull.length <= 60 ? pricedFull : `${name}: ${pricedWhat}`)
-  : (ru ? `${name}, ${d.ru}${inTash && d.ru !== 'Ташкент' ? ' (Ташкент)' : ''}: часы работы, адрес${gym.phone ? ', телефон' : gym.instagram ? ', Instagram' : ''}` : `${name}, ${d.uz}${inTash && d.uz !== 'Toshkent' ? ' (Toshkent)' : ''}: ish vaqti, manzil${gym.phone ? ', telefon' : gym.instagram ? ', Instagram' : ''}`);
+  : (ru ? `${name}, ${d.ru}${inTash && d.ru !== 'Ташкент' ? ' (Ташкент)' : ''}: ${gym.hours.length ? 'часы работы' : kind ? kind : 'адрес'}${gym.hours.length || kind ? ', адрес' : ''}${gym.phone ? ', телефон' : gym.instagram ? ', Instagram' : ''}` : `${name}, ${d.uz}${inTash && d.uz !== 'Toshkent' ? ' (Toshkent)' : ''}: ${gym.hours.length ? 'ish vaqti' : kind ? kind : 'manzil'}${gym.hours.length || kind ? ', manzil' : ''}${gym.phone ? ', telefon' : gym.instagram ? ', Instagram' : ''}`);
 const descParts = ru
-  ? [`${name} — ${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
-  : [`${name} — ${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
+  ? [`${name} — ${!gym.hours.length && kind ? kind + ', ' : ''}${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
+  : [`${name} — ${!gym.hours.length && kind ? kind + ', ' : ''}${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
 const goneDate = gym.gone ? date(lang, gym.gone).replace(/\.$/, '') : '';
 const goneTxt = gym.gone ? (ru ? `${name} больше не работает: на Яндекс Картах клуб отмечен как закрытый. Проверили ${goneDate}. Ниже — действующие залы рядом.` : `${name} endi ishlamaydi: Yandex Xaritada klub yopilgan deb belgilangan. Tekshirilgan sana: ${goneDate}. Quyida — yaqin atrofdagi ishlayotgan zallar.`) : null;
 const pageTitle = gym.gone ? (ru ? `${name} закрылся: какие залы работают рядом, ${d.ru}` : `${name} yopilgan: yaqin atrofda qaysi zallar ishlaydi, ${d.uz}`) : title;

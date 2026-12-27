@@ -49986,7 +49986,27 @@
    "source_extra": [
     "https://ifbb.com/wp-content/uploads/2024/08/01-IFBB-General-Rules-2024-edition-1.pdf"
    ],
-   "source_note": "IFBB Women's Bikini 2024: ст. 1, 4, 6, 8, 10; классы — IFBB General Rules 2024, п. 11.20–11.22"
+   "source_note": "IFBB Women's Bikini 2024: ст. 1, 4, 6, 8, 10; классы — IFBB General Rules 2024, п. 11.20–11.22",
+   "compare": {
+    "group": "ifbb-women",
+    "since": 2010,
+    "look": {
+     "ru": "подтянутая, «мягкая» фигура без рельефа",
+     "uz": "relyefsiz tarang, «yumshoq» qomat"
+    },
+    "classes": {
+     "ru": "8: до 158, 160, 162, 164, 166, 169, 172 см и выше",
+     "uz": "8 ta: 158, 160, 162, 164, 166, 169, 172 sm gacha va undan yuqori"
+    },
+    "outfit": {
+     "ru": "раздельный купальник, низ — от 1/3 ягодиц; каблук",
+     "uz": "ikki qismli suzish kiyimi, pastki qismi dumbaning 1/3 qismidan; poshna"
+    },
+    "final": {
+     "ru": "I-walking",
+     "uz": "I-walking"
+    }
+   }
   },
   {
    "slug": "velnes-fitnes",
@@ -50021,7 +50041,78 @@
    "source_extra": [
     "https://ifbb.com/wp-content/uploads/2024/08/01-IFBB-General-Rules-2024-edition-1.pdf"
    ],
-   "source_note": "IFBB Women's Wellness 2024: ст. 1, 4, 6, 10; классы — IFBB General Rules 2024, п. 11.23–11.25"
+   "source_note": "IFBB Women's Wellness 2024: ст. 1, 4, 6, 10; классы — IFBB General Rules 2024, п. 11.23–11.25",
+   "compare": {
+    "group": "ifbb-women",
+    "since": 2016,
+    "look": {
+     "ru": "больше массы в бёдрах, ягодицах и ногах, без жёсткого рельефа",
+     "uz": "son, dumba va oyoqlarda massa koʻproq, qattiq relyefsiz"
+    },
+    "classes": {
+     "ru": "4: до 158, 163, 168 см и выше",
+     "uz": "4 ta: 158, 163, 168 sm gacha va undan yuqori"
+    },
+    "outfit": {
+     "ru": "раздельный купальник, низ — от 1/2 ягодиц; каблук",
+     "uz": "ikki qismli suzish kiyimi, pastki qismi dumbaning yarmidan; poshna"
+    },
+    "final": {
+     "ru": "I-walking",
+     "uz": "I-walking"
+    }
+   },
+   "seo_title": {
+    "ru": "Категория велнес (Wellness) в бодибилдинге: рост и правила",
+    "uz": "Velnes (Wellness) toifasi bodibildingda: boʻy va qoidalar"
+   },
+   "seo_desc": {
+    "ru": "Велнес-фитнес — женская категория IFBB с 2016 года: больше массы в бёдрах и ягодицах, 4 класса по росту (до 158, 163, 168 см и выше). Отличия от бикини.",
+    "uz": "Velnes-fitnes — 2016-yildan IFBB ayollar toifasi: son va dumbada massa koʻproq, boʻy boʻyicha 4 sinf (158, 163, 168 sm gacha va yuqori). Bikinidan farqi."
+   },
+   "h1": {
+    "ru": "Категория велнес (Women's Wellness) в бодибилдинге",
+    "uz": "Bodibildingda velnes toifasi (Women's Wellness)"
+   },
+   "lead": {
+    "ru": "Велнес-фитнес (Women's Wellness) — женская категория бодибилдинга IFBB с 2016 года для спортсменок с более развитыми бёдрами, ягодицами и ногами. Жёсткий рельеф не нужен: судьи смотрят на тонус, упругость и низкий процент жира. Классов по росту четыре: до 158, до 163, до 168 и свыше 168 см.",
+    "uz": "Velnes-fitnes (Women's Wellness) — 2016-yildan beri IFBB bodibildingidagi ayollar toifasi: son, dumba va oyoqlari rivojlangan sportchilar uchun. Qattiq relyef shart emas: hakamlar tana tonusi, tarangligi va yogʻ kamligiga qaraydi. Boʻy boʻyicha toʻrt sinf bor: 158, 163, 168 sm gacha va 168 sm dan yuqori."
+   },
+   "faq_extra": [
+    {
+     "q": {
+      "ru": "Чем велнес отличается от фитнес-бикини?",
+      "uz": "Velnes fitnes-bikinidan nimasi bilan farq qiladi?"
+     },
+     "a": {
+      "ru": "В велнесе больше массы в бёдрах, ягодицах и ногах, а в бикини фигура «мягче и глаже», без выраженных мышц. Классов по росту в велнесе 4, в бикини 8. Низ купальника в велнесе закрывает не меньше половины ягодиц, в бикини — не меньше трети.",
+      "uz": "Velnesda son, dumba va oyoqlarda massa koʻproq, bikinida esa qomat «yumshoqroq va silliqroq», muskullar bilinmaydi. Velnesda boʻy boʻyicha 4 sinf, bikinida 8 ta. Velnesda suzish kiyimining pastki qismi dumbaning kamida yarmini, bikinida kamida uchdan birini yopadi."
+     }
+    },
+    {
+     "q": {
+      "ru": "С какого года есть категория велнес?",
+      "uz": "Velnes toifasi qaysi yildan beri bor?"
+     },
+     "a": {
+      "ru": "В IFBB — с 2016 года. Бикини появилось в 2010-м, бодифитнес — в 2002-м.",
+      "uz": "IFBBda — 2016-yildan. Bikini 2010-yilda, bodifitnes 2002-yilda paydo boʻlgan."
+     }
+    },
+    {
+     "q": {
+      "ru": "Велнес-фитнес и велнес-физик — одно и то же?",
+      "uz": "Velnes-fitnes va velnes-fizik bir xilmi?"
+     },
+     "a": {
+      "ru": "Нет. Велнес-фитнес — категория IFBB с 4 ростовыми классами. Велнес-физик (Women's Wellness Physique) — категория другой федерации, WBPF: на чемпионате мира 2026 она шла одной открытой категорией.",
+      "uz": "Yoʻq. Velnes-fitnes — boʻy boʻyicha 4 sinfli IFBB toifasi. Velnes-fizik (Women's Wellness Physique) — boshqa federatsiya, WBPF toifasi: 2026-yilgi jahon chempionatida bitta ochiq toifa boʻlgan."
+     }
+    }
+   ],
+   "see_also": [
+    "velnes-fizik-wbpf"
+   ]
   },
   {
    "slug": "bodifitnes",
@@ -50056,7 +50147,27 @@
    "source_extra": [
     "https://ifbb.com/wp-content/uploads/2024/08/01-IFBB-General-Rules-2024-edition-1.pdf"
    ],
-   "source_note": "IFBB Women's Bodyfitness 2024: введение, ст. 4, ст. 10, абсолютное первенство; классы — IFBB General Rules 2024, п. 11.17–11.19"
+   "source_note": "IFBB Women's Bodyfitness 2024: введение, ст. 4, ст. 10, абсолютное первенство; классы — IFBB General Rules 2024, п. 11.17–11.19",
+   "compare": {
+    "group": "ifbb-women",
+    "since": 2002,
+    "look": {
+     "ru": "атлетичная: округлые упругие мышцы, без глубокого рельефа",
+     "uz": "atletik: dumaloq tarang muskullar, chuqur relyefsiz"
+    },
+    "classes": {
+     "ru": "4: до 158, 163, 168 см и выше",
+     "uz": "4 ta: 158, 163, 168 sm gacha va undan yuqori"
+    },
+    "outfit": {
+     "ru": "раздельный купальник; каблук",
+     "uz": "ikki qismli suzish kiyimi; poshna"
+    },
+    "final": {
+     "ru": "I-walking",
+     "uz": "I-walking"
+    }
+   }
   },
   {
    "slug": "fitnes-model-zhenshchiny",
@@ -50091,7 +50202,27 @@
    "source_extra": [
     "https://ifbb.com/wp-content/uploads/2024/08/01-IFBB-General-Rules-2024-edition-1.pdf"
    ],
-   "source_note": "IFBB Women's Fit-Model 2026: ст. 1, 4, 6, 13, приложение 4; классы — IFBB General Rules 2024, п. 11.35–11.37"
+   "source_note": "IFBB Women's Fit-Model 2026: ст. 1, 4, 6, 13, приложение 4; классы — IFBB General Rules 2024, п. 11.35–11.37",
+   "compare": {
+    "group": "ifbb-women",
+    "since": 2015,
+    "look": {
+     "ru": "фигура в движении: грация, походка, харизма",
+     "uz": "harakatdagi qomat: nafosat, yurish, xarizma"
+    },
+    "classes": {
+     "ru": "5: до 160, 164, 168, 172 см и выше",
+     "uz": "5 ta: 160, 164, 168, 172 sm gacha va undan yuqori"
+    },
+    "outfit": {
+     "ru": "вечернее платье и слитный купальник",
+     "uz": "kechki koʻylak va bir qismli suzish kiyimi"
+    },
+    "final": {
+     "ru": "V-walking",
+     "uz": "V-walking"
+    }
+   }
   },
   {
    "slug": "fitnes-muzhchiny",
@@ -50333,7 +50464,10 @@
    "source": "https://www.wbpsf.org/PDF/17th-WBPF-2026/Final-Entry-Form-17th-WBPF-Championships-2026.pdf",
    "gender": "f",
    "federation": "WBPF",
-   "source_note": "Final Entry Form 17-го ЧМ WBPF 2026, с. 6, п. 49"
+   "source_note": "Final Entry Form 17-го ЧМ WBPF 2026, с. 6, п. 49",
+   "see_also": [
+    "velnes-fitnes"
+   ]
   },
   {
    "slug": "pauerlifting-muzhchiny",

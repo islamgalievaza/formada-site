@@ -10880,14 +10880,27 @@
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/navoi/studios/2147-wolves-club",
-   "checked": "2026-12-14"
+   "checked": "2026-12-27"
   },
   "confidence": "medium",
   "geo": {
    "lat": 40.139242,
    "lon": 65.393549,
    "exact": true
-  }
+  },
+  "amenities": [
+   "shower",
+   "sauna",
+   "parking",
+   "water",
+   "wifi",
+   "hairdryer",
+   "tea",
+   "music",
+   "towels",
+   "fitobar",
+   "kids_ok"
+  ]
  },
  {
   "slug": "karmana-sport-maktabi",
@@ -16074,7 +16087,7 @@
   ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/72-fitness-planet",
-   "checked": "2026-12-24"
+   "checked": "2026-12-27"
   },
   "confidence": "medium",
   "geo": {
@@ -16087,7 +16100,14 @@
    "music",
    "ac",
    "shower",
-   "water"
+   "water",
+   "sauna",
+   "towels",
+   "tea",
+   "fitobar",
+   "kids_ok",
+   "bathrobes",
+   "prayer_room"
   ],
   "phone2": "+998 99 816 14 00"
  },
