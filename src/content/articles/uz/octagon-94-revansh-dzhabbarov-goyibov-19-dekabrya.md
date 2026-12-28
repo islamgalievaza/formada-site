@@ -68,11 +68,11 @@ Afisha eʼlon qilgan Jonibek Jabborov va Anvar Goyibov revanshi Olmaotadagi turn
 
 2025-yil 19-dekabrda Humo Arenada Jonibek Jabborov Anvarjon Goyibovga qarshi chiqdi va uch raunddan soʻng sudyalarning bir ovozdan qarori bilan gʻalaba qozondi. Sherdog bayonnomasida bu jang kechaning sakkizinchi jangi sifatida, yarim yengil vaznda yozilgan. Shu shanba, 2026-yil 19-dekabrda ular xuddi shu zalda yana uchrashadi.
 
-Afisha.uz maʼlumotiga koʻra, revansh OCTAGON 94: Final Chapter turnirida eʻlon qilingan. Afisha «Anvar Goyubov» deb yozadi, 2025-yilda Sherdog esa «Anvarjon Goyibov» deb yozgan edi. Bizningcha, bular oʻsha ikki jangchi, lekin tashkilotchi tasdiqlamagan, shuning uchun ikkala yozuvga tayanib yozdik.
+Afisha.uz maʼlumotiga koʻra, revansh OCTAGON 94: Final Chapter turnirida eʼlon qilingan. Afisha «Anvar Goyubov» deb yozadi, 2025-yilda Sherdog esa «Anvarjon Goyibov» deb yozgan edi. Bizningcha, bular oʻsha ikki jangchi, lekin tashkilotchi tasdiqlamagan, shuning uchun ikkala yozuvga tayanib yozdik.
 
 ## Kartada yana kimlar bor
 
-Kechaning bosh jangini tashkilotchilar titul jangi deb atashadi, ammo ismlarni hozircha eʻlon qilishmagan. Yana ikkita jang maʼlum:
+Kechaning bosh jangini tashkilotchilar titul jangi deb atashadi, ammo ismlarni hozircha eʼlon qilishmagan. Yana ikkita jang maʼlum:
 
 - Mahir Mamedov (Qozogʻiston) va Shohasan Mirzamatov (Oʻzbekiston): afisha bu jangni trilogiyaning yakuni deydi.
 - Dastan Malik (Qozogʻiston) va Xikmatillo Abdullayev (Oʻzbekiston): yarim yengil vazndagi titul poygasida jang.

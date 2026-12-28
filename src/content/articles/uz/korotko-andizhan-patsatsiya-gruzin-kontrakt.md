@@ -25,4 +25,4 @@ draft: false
 
 ## Bu nimani anglatadi
 
-Tahririyat fikricha, «Andijon» gruziyalik yoʻnalishni ongli ravishda yigʻmoqda: Gruziya ligasi darajasi Superligaga yaqin, yarim himoyachi uchun mavsumda 7 gol va 3 assist yaxshi koʻrsatkich. Barcha raqamlar — klub maʼlumoti, biz ularni mustaqil tekshirmadik. Jamoani qanchalik kuchaytirishi Antaliyadagi sparringlardan keyin maʼlum boʻladi.
+Tahririyat fikricha, «Andijon» gruziyalik yoʻnalishni ataylab yigʻmoqda: Gruziya ligasi darajasi Superligaga yaqin, yarim himoyachi uchun mavsumda 7 gol va 3 assist yaxshi koʻrsatkich. Barcha raqamlar — klub maʼlumoti, biz ularni mustaqil tekshirmadik. Jamoani qanchalik kuchaytirishi Antaliyadagi sparringlardan keyin maʼlum boʻladi.

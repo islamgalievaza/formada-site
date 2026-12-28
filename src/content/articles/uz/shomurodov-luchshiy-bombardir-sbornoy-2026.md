@@ -27,4 +27,4 @@ Terma jamoa [Osiyo kubogi 2027](/uz/zhurnal/kubok-azii-2027-uzbekistan/) ga tayy
 
 ## Bu nimani anglatadi
 
-Yil boʻyi eng yaxshi bombardirning toʻrtta goli kamtarona raqam: koʻrinishidan, terma jamoa gollari bir nechta futbolchi oʻrtasida taqsimlangan, bitta hujumchiga tayanmaydi. Bizningcha, 2027-yilda asosiy savol — kim koʻproq gol urishi emas, Shomurodov yonida goldan yana bir barqaror manba paydo boʻladimi. Bu — bizning fikrimiz, UFA maʼlumotidan chiqarilgan xulosa emas.
+Yil boʻyi eng yaxshi bombardirning toʻrtta goli kamtarona raqam: koʻrinishidan, terma jamoa gollari bir nechta futbolchi oʻrtasida taqsimlangan, bitta hujumchiga tayanmaydi. Bizningcha, 2027-yilda asosiy savol — kim koʻproq gol urishi emas, Shomurodov yonida gol urishning yana bir barqaror manbai paydo boʻladimi. Bu — bizning fikrimiz, UFA maʼlumotidan chiqarilgan xulosa emas.

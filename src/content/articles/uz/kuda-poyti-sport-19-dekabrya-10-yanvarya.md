@@ -26,25 +26,25 @@ sources:
 draft: false
 ---
 
-Afisha'dan 10-yanvargacha tomosha qilish yoki qatnashish mumkin boʻlgan narsalarni yigʻdik. Maʼlumotlar tashkilotchilardan olingan, shuning uchun uydan chiqishdan oldin tadbir sahifasida vaqt va joyni tekshirib oling: ular oʻzgargan boʻlishi mumkin. Filtrli toʻliq roʻyxat — [sport afishasida](/uz/afisha/).
+Afishadan 10-yanvargacha tomosha qilish yoki qatnashish mumkin boʻlgan narsalarni yigʻdik. Maʼlumotlar tashkilotchilardan olingan, shuning uchun uydan chiqishdan oldin tadbir sahifasida vaqt va joyni tekshirib oling: ular oʻzgargan boʻlishi mumkin. Filtrli toʻliq roʻyxat — [sport afishasida](/uz/afisha/).
 
 ## Shanba, 19-dekabr
 
 Afisha.uz maʼlumotiga koʻra, soat 17:00 da Humo Arenada OCTAGON 94: Final Chapter boshlanadi (sanani faqat afisha boʻyicha tekshirdik). Bu OCTAGON ligasi mavsumining finali: unvon uchun jang va Mamedov bilan Mirzamatovning uchinchi jangi. Chiptalar 50 000 dan 700 000 soʻmgacha, 12 yoshdan kiritiladi. [Tadbir sahifasi](/uz/afisha/octagon-94/). 28-dekabrda yangiladik, turnir Olmaotaga koʻchirildi va 26-dekabrda oʻtdi, bosh jang durang bilan tugadi. [OCTAGON 94 natijalari va barcha janglar](/uz/zhurnal/octagon-94-revansh-dzhabbarov-goyibov-19-dekabrya/).
 
-Kechqurun «Meridian» (Beshqoʻrgʻon) va Smash Tennis Academy'da tennis havaskorlari oʻynaydi. Bu arizalar boʻyicha yopiq turnirlar: oldindan yozilganlargina qatnasha oladi.
+Kechqurun «Meridian» (Beshqoʻrgʻon) va Smash Tennis Academyda tennis havaskorlari oʻynaydi. Bu arizalar boʻyicha yopiq turnirlar: oldindan yozilganlargina qatnasha oladi.
 
 ## Yakshanba, 20-dekabr
 
-Sindarov Chess Academy shaxmat turniri Yunusobod gallereyasida (Yunusobod-4, 84) boʻladi. U Jovohir Sindarovning jahon chempionatidagi gʻalabasi sharafiga oʻtkaziladi, bolalar ham, kattalar ham oʻynaydi, sovrin jamgʻarmasi 5 mln soʻm. Qatnashish roʻyxatdan oʻtish orqali, tashkilotchi aloqasi [afisha sahifasida](/uz/afisha/chess-sindarov-academy-yunusabad-20dec/). Boshlanish vaqtini tashkilotchilar aytmagan.
+Sindarov Chess Academy shaxmat turniri Yunusobod gallereyasida (Yunusobod-4, 84) boʻladi. U Javohir Sindarovning jahon chempionatidagi gʻalabasi sharafiga oʻtkaziladi, bolalar ham, kattalar ham oʻynaydi, sovrin jamgʻarmasi 5 mln soʻm. Qatnashish roʻyxatdan oʻtish orqali, tashkilotchi aloqasi [afisha sahifasida](/uz/afisha/chess-sindarov-academy-yunusabad-20dec/). Boshlanish vaqtini tashkilotchilar aytmagan.
 
-RTShOR'da (Yalangach massivi) tennis: 17:00 da havaskor erkaklar yakkalik turniri, 12:00 da aralash juftliklar uchun yangi yil mikst-amerikanosi*. Badal 400 000 va 350 000 soʻm, tashkilotchining oʻziga toʻlanadi, qatnashishni ham u tasdiqlaydi. [Yakkalik](/uz/afisha/tennis-men-singles-rtshor-20dec/), [mikst](/uz/afisha/tennis-americano-mix-rtshor-20dec/).
+RTShORda (Yalangach massivi) tennis: 17:00 da havaskor erkaklar yakkalik turniri, 12:00 da aralash juftliklar uchun yangi yil mikst-amerikanosi*. Badal 400 000 va 350 000 soʻm, tashkilotchining oʻziga toʻlanadi, qatnashishni ham u tasdiqlaydi. [Yakkalik](/uz/afisha/tennis-men-singles-rtshor-20dec/), [mikst](/uz/afisha/tennis-americano-mix-rtshor-20dec/).
 
 ## Bayramlar oraligʻida
 
 23-dekabr, chorshanba kuni 20:00 dan 23:00 gacha «Meridian»da kechki mini-turnir oʻtadi. PlayOn maʼlumotiga koʻra, 18-dekabr holatiga oltita oʻrinning hammasi band.
 
-27-dekabr, yakshanba kuni RTShOR'da soat 12:00 da yillik yakuniy juftlik turniri: har oʻyinchidan 375 000 soʻm ([batafsil](/uz/afisha/tennis-final-doubles-rtshor-27dec/)). Shu kuni 16:00 da «Meridian»da «Masters 4.5+» yakkalik turniri rejalashtirilgan edi, tashkilotchi uni bekor qildi ([batafsil](/uz/afisha/tennis-masters-singles-meridian-27dec/)).
+27-dekabr, yakshanba kuni RTShORda soat 12:00 da yillik yakuniy juftlik turniri: har oʻyinchidan 375 000 soʻm ([batafsil](/uz/afisha/tennis-final-doubles-rtshor-27dec/)). Shu kuni 16:00 da «Meridian»da «Masters 4.5+» yakkalik turniri rejalashtirilgan edi, tashkilotchi uni bekor qildi ([batafsil](/uz/afisha/tennis-masters-singles-meridian-27dec/)).
 
 ## Yangi yilni yugurib kutib olish
 
