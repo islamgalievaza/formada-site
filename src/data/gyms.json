@@ -19151,11 +19151,44 @@
    "ru": "Ташкентская обл., Бостанлыкский район, улица Янгикурган Йули, 276",
    "uz": "Toshkent viloyati, Bostanlikskiy rayon, Yangikurgan Yuli koʻchasi, 276"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "07:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 55 902 99 99",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/gulkam.resort/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/gulkam.resort/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "бассейн на 2 часа, с человека",
+     "uz": "hovuz, 2 soat, bir kishi uchun"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 50000,
+    "source": "https://www.instagram.com/gulkam.resort/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "бассейн, дети до 6 лет",
+     "uz": "hovuz, 6 yoshgacha bolalar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/201-gulkam-resort",
    "checked": "2026-12-14"
@@ -19165,6 +19198,10 @@
    "lat": 41.558546,
    "lon": 70.072273,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "В бассейн можно прийти, не заселяясь в отель. Заранее позвоните.",
+   "uz": "Hovuzga mehmonxonada turmasdan ham kirish mumkin. Oldindan qoʻngʻiroq qiling."
   }
  },
  {
