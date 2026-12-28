@@ -14,14 +14,14 @@ date: 2026-12-28
 sources:
   - title: "«Andijon» FK (Instagram): Tsotne Patsatsia «Andijon»da"
     url: https://www.instagram.com/p/DhdWp4SCypD/
-draft: true
+draft: false
 ---
 
 «Andijon» qishki transferlarni davom ettirmoqda: klub Instagramda gruziyalik yarim himoyachi Tsotne Patsatsia bilan kelishuvga erishilganini eʼlon qildi.
 
 **Maʼlum boʻlgani.** Klub maʼlumotiga koʻra, futbolchi 2000-yil 28-martda tugʻilgan, hujumkor yarim himoyachi. Oxirgi marta Gruziya Erovnuli ligasidagi «Meshaxte» safida oʻynagan. Avval «Merani Martvili», «Gagra», «Shukura», «Dinamo» (Batumi), «Torpedo» (Kutaisi) va «Tirana» formasini kiygan. Yakunlangan mavsumda Patsatsia 26 ta oʻyinda 7 ta gol urdi va 3 ta assist berdi. Faoliyati davomida — 179 oʻyin, 29 gol va 26 assist. 2023-yilda «Dinamo» (Batumi) bilan Gruziya chempioni boʻlgan. «Andijon» bilan shartnoma 1,5 yilga moʻljallangan, shartlar oshkor qilinmagan.
 
-**Kontekst.** Patsatsia bu qishda «Andijon»ning ikkinchi gruziyalik legioneri: ungacha jamoaga Giorgi Beridze qoʻshilgan. Ilgari «Andijon» [darvozabon Yoʻldoshevni ham olgan](/uz/zhurnal/korotko-andijan-vratar-yoldoshev-kontrakt), yigʻin Antaliyada oʻtadi.
+**Kontekst.** Patsatsia bu qishda «Andijon»ning ikkinchi gruziyalik legioneri: ungacha jamoaga Giorgi Beridze qoʻshilgan. Ilgari «Andijon» darvozabon Yoʻldoshevni ham olgan, yigʻin Antaliyada oʻtadi.
 
 ## Bu nimani anglatadi
 
