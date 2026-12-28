@@ -14,7 +14,7 @@ date: 2026-12-27
 sources:
   - title: "UFA (Instagram): 2026-yilda terma jamoaning eng yaxshi bombardirlari"
     url: https://www.instagram.com/p/DhdZbzIRHfQ/
-draft: true
+draft: false
 ---
 
 Oʻzbekiston Futbol assotsiatsiyasi (UFA) Instagramda terma jamoaning 2026-yildagi gollari boʻyicha yakunni eʼlon qildi. Yilning eng yaxshi bombardiri kapitan Eldor Shomurodov boʻldi — uning hisobida 4 gol. Undan keyin Husain Norchayev va Sherzod Esanov, ikkalasi 3 tadan gol urgan.
