@@ -9,7 +9,7 @@ summary:
   - "Samarqandda 1-son sport maktabi qoshidagi tennis markazi rekonstruksiyadan keyin ochildi"
   - "Markazda beshta ochiq tennis korti va zamonaviy yopiq sport majmuasi bor"
   - "Majmua bir vaqtda 120 nafar sportchi shugʻullanishi uchun moʻljallangan"
-  - "Ochilishda viloyat hokimi Adiz Boboyev va Iroda Toʻlaganova ishtirok etdi"
+  - "Ochilishda viloyat hokimi Adiz Boboyev va tennis federatsiyasi vakillari qatnashdi"
 rubric: news
 date: 2026-12-28
 sources:
@@ -22,6 +22,8 @@ Samarqandda 1-son sport maktabiga qarashli tennis markazi toʻliq rekonstruksiya
 
 **Nimalar maʼlum.** Ochilish marosimida viloyat hokimi Adiz Boboyev, Oʻzbekiston Tennis federatsiyasi raisi oʻrinbosari, Respublika Olimpiya zaxiralari tennis maktabi direktori, taniqli tennischi Iroda Toʻlaganova, sport jamoatchiligi vakillari va yosh sportchilar qatnashdi. Markaz tarkibida beshta ochiq tennis korti va zamonaviy yopiq sport majmuasi bor. Majmua bir vaqtning oʻzida 120 nafar sportchi shugʻullanishi uchun moʻljallangan. Vazirlik maʼlumotiga koʻra, yosh sportchilar mahoratini oshirish va kelajakda xalqaro musobaqalarda ishtirok etadigan sportchilarni tayyorlashga alohida eʼtibor qaratiladi.
 
-## Bu nimani anglatadi
+## Bolalar tennisi uchun yetarlimi
 
 Tahririyat fikricha, beshta kort va yopiq zal viloyatdagi bolalar tennisi uchun yaxshi asos, ayniqsa qishda. Foydasini esa natija koʻrsatadi: markaz terma jamoaga va xalqaro turnirlarga nechta yosh tennischi yetkazishi. Bu yangilikdagi raqamlar vazirlik maʼlumoti, biz ularni mustaqil tekshirmadik.
+
+Yanvarda kortga chiqadigan oʻzbekistonlik tennischilar haqida [Australian Open-2027 maqolasida](/uz/zhurnal/tri-tennisistki-uzbekistana-australian-open-2027/) oʻqing, yaqin sport tadbirlari esa [afishada](/uz/zhurnal/kuda-poyti-sport-19-dekabrya-10-yanvarya/).
