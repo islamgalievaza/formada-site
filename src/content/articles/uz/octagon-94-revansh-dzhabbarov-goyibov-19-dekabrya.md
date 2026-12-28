@@ -41,7 +41,7 @@ Afisha.uz 19-dekabrga Humo Arenada eʼlon qilgan turnir bir haftadan keyin, shan
 |---|---|---|
 | Mahir Mamedov (KAZ) — Shohasan Mirzamatov (UZB), oʻrta vazn kamari | durang | 5 raund, sudyalar qarori |
 | Jasulan Meyrmanov (KAZ) — Jamoliddin Rahmonjonov (UZB), titul jangi | Rahmonjonov | nokaut, 3-raund, 2:12 |
-| Islom Baltayev (UZB) — Pedro Enrike | Baltayev | hakam toʻxtatdi, 2-raund |
+| Islom Baltayev (UZB) — Pedro Enrike | Baltayev | hakam 2-daqiqada toʻxtatdi |
 | Timur Seriquli (KAZ) — Qaynar Azimbayev (KGZ) | Seriquli | nokaut, 3-raund |
 | Teymur Japarov (KAZ) — Jahongir Najmeddinov (UZB) | Najmeddinov | sudyalarning ajralgan qarori |
 | Aybek Ermetov (KAZ) — Shohboz Ortiqov (UZB) | Ortiqov | «gilyotina» boʻgʻish usuli, 2-raund |
