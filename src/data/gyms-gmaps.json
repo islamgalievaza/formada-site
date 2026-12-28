@@ -6715,8 +6715,8 @@
    "checked": "2026-12-14"
   },
   "priceNote": {
-   "ru": "Первая тренировка бесплатно. Занятия в понедельник, среду и пятницу: дети 6–14 лет — 17:00–18:00, взрослые начинающие — 19:30–20:30, опытные — 20:30–21:30.",
-   "uz": "Birinchi mashgʻulot bepul. Mashgʻulotlar dushanba, chorshanba va juma kunlari: 6–14 yoshli bolalar — 17:00–18:00, yangi boshlagan kattalar — 19:30–20:30, tajribalilar — 20:30–21:30."
+   "ru": "Бразильское джиу-джитсу (BJJ): в кимоно (Gi) и без него (No-Gi), для детей и взрослых, подготовка не нужна. Первая тренировка бесплатно, приходить за 15 минут. Занятия в понедельник, среду и пятницу: дети 6–14 лет — 17:00–18:00, взрослые начинающие — 19:30–20:30, опытные — 20:30–21:30.",
+   "uz": "Braziliya jiu-jitsusi (BJJ): kimonoda (Gi) va kimonosiz (No-Gi), bolalar va kattalar uchun, maxsus tayyorgarlik shart emas. Birinchi mashgʻulot bepul, 15 daqiqa oldin keling. Mashgʻulotlar dushanba, chorshanba va juma kunlari: 6–14 yoshli bolalar — 17:00–18:00, yangi boshlagan kattalar — 19:30–20:30, tajribalilar — 20:30–21:30."
   }
  },
  {
@@ -10328,7 +10328,7 @@
    "ru": "CASL FIT",
    "uz": "CASL FIT"
   },
-  "district": "margilon-sh",
+  "district": "fargona-sh",
   "types": [
    "gym"
   ],
@@ -10368,7 +10368,7 @@
    "reviews": 50,
    "checked": "2026-12-14"
   },
-  "city": "margilan"
+  "city": "fergana"
  },
  {
   "slug": "fitness-club-2",
@@ -10514,7 +10514,7 @@
    "ru": "Body Sculptor",
    "uz": "Body Sculptor"
   },
-  "district": "margilon-sh",
+  "district": "fargona-sh",
   "types": [
    "gym"
   ],
@@ -10544,7 +10544,7 @@
    "reviews": 5,
    "checked": "2026-12-14"
   },
-  "city": "margilan"
+  "city": "fergana"
  },
  {
   "slug": "sparta-fitness-club",
@@ -14119,7 +14119,7 @@
    "ru": "Бассейн",
    "uz": "Бассейн"
   },
-  "district": "margilon-sh",
+  "district": "fargona-sh",
   "types": [
    "pool"
   ],
@@ -14159,7 +14159,7 @@
    "reviews": 15,
    "checked": "2026-12-14"
   },
-  "city": "margilan"
+  "city": "fergana"
  },
  {
   "slug": "basseyn-choyhona",

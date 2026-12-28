@@ -21,18 +21,40 @@ const ld = [crumbsLd(Astro.site!, items, `/ru/sport/${city}/${cat}/`), { '@conte
 // SEO-завод 22.12.2026: ответ первой строкой — сколько мест и где они (адрес или ориентир), то же в описании
 const where = (r: (typeof list)[number]) => (r.g ? r.g.address.ru : placeWhere(r.p!, 'ru'));
 const named = list.slice(0, 4).map((p) => (where(p) ? `${p.name.ru} (${where(p)})` : p.name.ru));
-const desc = `${K.many} ${C.in} на карте: ${list.length}. ${named.join(', ')}${list.length > 4 ? ' и другие' : ''}. Адрес, часы и маршрут.`.slice(0, 200);
+const desc0 = `${K.many} ${C.in} на карте: ${list.length}. ${named.join(', ')}${list.length > 4 ? ' и другие' : ''}. Адрес, часы и маршрут.`.slice(0, 200);
+// SEO-завод 28.12.2026: «gym near me», «тренажёрный зал» в городах — короткий title, ответ с оценками Google, FAQ из данных
+const rated = list.filter((r) => r.g?.gmaps?.rating && r.g.gmaps.rating >= 4 && (r.g.gmaps.reviews ?? 0) >= 5).sort((a, b) => b.g!.gmaps!.rating! - a.g!.gmaps!.rating! || (b.g!.gmaps!.reviews ?? 0) - (a.g!.gmaps!.reviews ?? 0)).slice(0, 3);
+const r1 = (r: (typeof list)[number]) => `${r.name.ru} — ${String(r.g!.gmaps!.rating).replace('.', ',')} (${r.g!.gmaps!.reviews} отз.)`;
+const withHours = list.filter((r) => r.g?.hours.length || r.p?.opening_hours).length;
+const wom = list.filter((r) => r.g?.women);
+const h24n = list.filter((r) => r.g?.h24 || r.p?.opening_hours === '24/7').length;
+const isGym = cat === 'gym';
+const title = isGym && city !== 'tashkent' ? `Gym и тренажёрные залы ${C.in}: ${list.length} на карте, оценки` : `${K.many} ${C.in}: ${list.length} на карте — адреса и маршрут`;
+const desc = isGym && rated.length ? `${K.many} ${C.in}: ${list.length} на карте. Лучшие оценки в Google: ${rated.map(r1).join(', ')}. Адрес, часы, телефон.`.slice(0, 200) : desc0;
+const faq = list.length >= MIN_LIST ? [
+  { q: `Сколько ${isGym ? 'тренажёрных залов' : 'мест'} ${C.in}?`, a: `У нас на карте ${plMest(list.length, 'ru')} ${C.in} (раздел «${K.many}»)${withHours ? `, у ${withHours} указаны часы работы` : ''}. Реальное число может быть больше: мы добавляем места по мере проверки.` },
+  ...(rated.length ? [{ q: `Какой ${isGym ? 'зал' : 'клуб'} ${C.in} с лучшими отзывами?`, a: `По оценкам в Google (от 5 отзывов): ${rated.map(r1).join('; ')}. Оценки меняются, перед визитом проверьте сами.` }] : []),
+  ...(min ? [{ q: `Сколько стоит абонемент ${C.in}?`, a: `Самый дешёвый месячный абонемент из известных нам — от ${som('ru', min)}. У большинства мест цену подскажут по телефону, он есть в карточке.` }] : []),
+  ...(wom.length ? [{ q: `Есть ли ${C.in} женский фитнес-клуб?`, a: `Да, для женщин: ${wom.slice(0, 4).map((r) => r.name.ru).join(', ')}${wom.length > 4 ? ` и ещё ${wom.length - 4}` : ''}. В каталоге включите фильтр «Для женщин».` }] : []),
+  ...(h24n ? [{ q: `Есть ли ${C.in} круглосуточный зал?`, a: `Да, мест с режимом 24/7 у нас на карте: ${h24n}. Это указано в их карточках.` }] : []),
+  { q: `Как найти ${isGym ? 'зал' : 'место'} рядом со мной?`, a: `Нажмите «Рядом со мной» в каталоге: список отсортируется по расстоянию от вас. Кнопка «Маршрут» в карточке откроет дорогу в картах.` },
+] : [];
+if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } as any);
 ---
-<Base lang="ru" title={`${K.many} ${C.in}: ${list.length} на карте — адреса и маршрут`} description={desc} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
+<Base lang="ru" title={title} description={desc} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
     <h1>{K.many} {C.in}</h1>
-    <p class="lead">{plMest(list.length, 'ru')}{min ? `, абонемент — от ${som('ru', min)} в месяц` : ''}. Адрес, часы и маршрут — в карточке.</p>
+    <p class="lead">{plMest(list.length, 'ru')}{min ? `, абонемент — от ${som('ru', min)} в месяц` : ''}.{isGym && rated.length > 0 && ` Лучшие оценки в Google: ${rated.map(r1).join(', ')}.`} Адрес, часы и маршрут — в карточке.</p>
   </section>
   <SportCatalog lang="ru" city={city} cat={cat} />
   {byDist.length > 0 && <section>
     <h2>{K.many} по районам Ташкента</h2>
     <p class="gchips">{byDist.map(({ d, n }) => <a href={`/ru/zallar/${d.slug}/`}>{d.ru} · {n}</a>)}</p>
+  </section>}
+  {faq.length > 0 && <section class="faq">
+    <h2>Частые вопросы</h2>
+    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </section>}
   <AdSlot slot="article" />
   <p class="note">Данные: © участники OpenStreetMap (лицензия ODbL). Нашли ошибку или хотите добавить своё место — <a href="https://t.me/formada_uzb?direct">напишите нам</a>.</p>
