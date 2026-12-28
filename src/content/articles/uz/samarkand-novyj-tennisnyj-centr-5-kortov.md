@@ -15,7 +15,7 @@ date: 2026-12-28
 sources:
   - title: "Oʻzbekiston Sport vazirligi (Telegram): Samarqandda tennis markazi ochildi"
     url: https://t.me/Minsportuz/100144
-draft: true
+draft: false
 ---
 
 Samarqandda 1-son sport maktabiga qarashli tennis markazi toʻliq rekonstruksiyadan soʻng foydalanishga topshirildi. Bu haqda Oʻzbekiston Sport vazirligi xabar berdi.
