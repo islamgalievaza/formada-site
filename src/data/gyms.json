@@ -32209,11 +32209,62 @@
    "ru": "Чирчик, улица Маданият, 13",
    "uz": "Chirchiq, Madaniyat koʻchasi, 13"
   },
-  "hours": [],
+  "hours": [
+   {
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "code": "Mo-Su",
+    "open": "07:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 91 780 88 11",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/neogym.uz/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/neogym.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik kirish"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 330000,
+    "source": "https://www.instagram.com/neogym.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "12 посещений, действует 2 месяца",
+     "uz": "12 ta tashrif, 2 oy amal qiladi"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 600000,
+    "source": "https://www.instagram.com/neogym.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "24 тренировки, действует 3 месяца",
+     "uz": "24 ta mashgʻulot, 3 oy amal qiladi"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 800000,
+    "source": "https://www.instagram.com/neogym.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "36 тренировок, действует 4 месяца",
+     "uz": "36 ta mashgʻulot, 4 oy amal qiladi"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2192-neo-gym",
    "checked": "2026-12-14"
@@ -32223,6 +32274,10 @@
    "lat": 41.472139,
    "lon": 69.580147,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены мужского зала из прайса клуба за декабрь 2026 года. Людей с ограниченными возможностями пускают бесплатно.",
+   "uz": "Erkaklar zali narxlari, klubning 2026-yil dekabr narxnomasidan. Imkoniyati cheklangan kishilar bepul kiradi."
   }
  },
  {
@@ -32437,11 +32492,122 @@
    "ru": "Чирчик, 9-й микрорайон, 31",
    "uz": "Chirchiq, 9-mikrorayon, 31"
   },
-  "hours": [],
+  "hours": [
+   {
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "code": "Mo-Su",
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 99 664 61 08",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/ritmix.chirchik/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 60000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "групповое занятие: джампинг, йога, растяжка, зумба, восточные танцы",
+     "uz": "guruh mashgʻuloti: jamping, yoga, choʻzilish, zumba, sharq raqslari"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 210000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "4 групповых занятия",
+     "uz": "4 ta guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 370000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "8 групповых занятий",
+     "uz": "8 ta guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 450000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "12 групповых занятий",
+     "uz": "12 ta guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 870000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "24 групповых занятия",
+     "uz": "24 ta guruh mashgʻuloti"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 300000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "детская гимнастика, 12 занятий (разовое 50 000)",
+     "uz": "bolalar gimnastikasi, 12 ta mashgʻulot (bir martalik 50 000)"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 120000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "личная тренировка, от 120 000 до 160 000 в зависимости от направления",
+     "uz": "shaxsiy mashgʻulot, yoʻnalishga qarab 120 000 dan 160 000 gacha"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1056000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "джампинг, 3 месяца, 36 занятий",
+     "uz": "jamping, 3 oy, 36 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2040000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "джампинг, 6 месяцев, 72 занятия",
+     "uz": "jamping, 6 oy, 72 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3840000,
+    "source": "https://ritmix.uz/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "джампинг, год, 144 занятия",
+     "uz": "jamping, 1 yil, 144 ta mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2220-ritmix",
    "checked": "2026-12-14"
@@ -32451,6 +32617,10 @@
    "lat": 41.458037,
    "lon": 69.556575,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Студия для женщин. Первое занятие бесплатно, если купить абонемент.",
+   "uz": "Ayollar uchun studiya. Abonement olsangiz, birinchi mashgʻulot bepul."
   }
  },
  {
