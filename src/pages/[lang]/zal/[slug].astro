@@ -93,12 +93,18 @@ const kind = kind0 === kind0.toUpperCase() ? kind0 : kind0.toLowerCase();
 // 26.12: люди ищут «<сеть> <район>», «<сеть> tashkent» — у карточки с ценами в title район (у сетей филиалы различаются); длинное имя — без района
 const pricedWhat = ru ? 'цены, часы работы, адрес' : 'narxlar, ish vaqti, manzil';
 const pricedFull = name.toLowerCase().includes(d[lang].toLowerCase()) ? `${name}: ${pricedWhat}` : `${name}, ${d[lang]}: ${pricedWhat}`;
-const title = gym.prices.length
+// 28.12 (SEO-завод): в регионах город ищут латиницей («casl fit buxoro») — в ru-title рядом узбекское имя города, если влезает в 60 знаков
+const latCity = ru && !inTash && d.uz && d.uz !== d.ru && !/[а-яё]/i.test(d.uz) ? ` (${d.uz.replace(/[ʻʼ‘’']/g, '')})` : '';
+const title0 = gym.prices.length
   ? (pricedFull.length <= 60 ? pricedFull : `${name}: ${pricedWhat}`)
   : (ru ? `${name}, ${d.ru}${inTash && d.ru !== 'Ташкент' ? ' (Ташкент)' : ''}: ${gym.hours.length ? 'часы работы' : kind ? kind : 'адрес'}${gym.hours.length || kind ? ', адрес' : ''}${gym.phone ? ', телефон' : gym.instagram ? ', Instagram' : ''}` : `${name}, ${d.uz}${inTash && d.uz !== 'Toshkent' ? ' (Toshkent)' : ''}: ${gym.hours.length ? 'ish vaqti' : kind ? kind : 'manzil'}${gym.hours.length || kind ? ', manzil' : ''}${gym.phone ? ', telefon' : gym.instagram ? ', Instagram' : ''}`);
+// 28.12 (SEO-завод): у зала с несколькими видами (зал + бассейн + бокс) описание называет их все — «buka fit minor» ищут как клуб с бассейном
+const kinds = gym.types.length >= 2 ? gym.types.slice(0, 3).map((x) => t[lang].gymTypes[x] ?? '').filter(Boolean).map((x) => (x === x.toUpperCase() ? x : x.toLowerCase())).join(', ') : '';
+const kindTxt = kinds || (!gym.hours.length && kind ? kind : '');
+const title = !gym.prices.length && latCity && title0.length + latCity.length <= 60 ? title0.replace(`${name}, ${d.ru}:`, `${name}, ${d.ru}${latCity}:`) : title0;
 const descParts = ru
-  ? [`${name} — ${!gym.hours.length && kind ? kind + ', ' : ''}${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
-  : [`${name} — ${!gym.hours.length && kind ? kind + ', ' : ''}${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
+  ? [`${name} — ${kindTxt ? kindTxt + ', ' : ''}${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
+  : [`${name} — ${kindTxt ? kindTxt + ', ' : ''}${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
 const goneDate = gym.gone ? date(lang, gym.gone).replace(/\.$/, '') : '';
 const goneTxt = gym.gone ? (ru ? `${name} больше не работает: на Яндекс Картах клуб отмечен как закрытый. Проверили ${goneDate}. Ниже — действующие залы рядом.` : `${name} endi ishlamaydi: Yandex Xaritada klub yopilgan deb belgilangan. Tekshirilgan sana: ${goneDate}. Quyida — yaqin atrofdagi ishlayotgan zallar.`) : null;
 const pageTitle = gym.gone ? (ru ? `${name} закрылся: какие залы работают рядом, ${d.ru}` : `${name} yopilgan: yaqin atrofda qaysi zallar ishlaydi, ${d.uz}`) : title;

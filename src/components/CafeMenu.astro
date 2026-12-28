@@ -7,17 +7,26 @@ const { slug, chain, lang = 'ru' } = Astro.props;
 const ru = lang === 'ru';
 const menu = (raw as unknown as { menus: Record<string, { url: string; checked: string; sections: { cat: string; items: Item[] }[] }> }).menus[slug];
 const UZ: Record<string, string> = { 'Бургеры': 'Burgerlar', 'Гарниры': 'Garnirlar', 'Горячие напитки': 'Issiq ichimliklar', 'Десерты': 'Desertlar', 'На десерт!': 'Desertlar', 'Детское меню': 'Bolalar menyusi', 'Детское Меню': 'Bolalar menyusi', 'Детям': 'Bolalarga', 'Донеры': 'Donerlar', 'Другое': 'Boshqa', 'Закуски': 'Gazaklar', 'Снеки': 'Gazaklar', 'Комбо': 'Kombo', 'Комбо-сеты': 'Kombo-setlar', 'Сеты': 'Setlar', 'Курочка': 'Tovuq', 'Лаваш': 'Lavash', 'Напитки': 'Ichimliklar', 'Холодные напитки': 'Salqin ichimliklar', 'Пиде и Лаваш': 'Pide va lavash', 'Пицца': 'Pitsa', 'Салаты': 'Salatlar', 'Соус': 'Souslar', 'Соусы': 'Souslar', 'Сэндвичи': 'Sendvichlar', 'Сэндвич': 'Sendvichlar', 'Хагги': 'Haggi', 'Хот-доги': 'Hot-doglar', 'Хот-дог': 'Hot-doglar', 'Лонгеры/Хот-дог': 'Longer va hot-dog', 'Шаурма': 'Shaurma', 'Лестеры': 'Lesterlar', 'Бокс на компанию': 'Davra uchun box', 'Мини Box': 'Mini box' };
-const DR = /напитк|соус/i;
+const DR = /напитк|соус|ichimlik/i;
 const money = (x: number) => String(x).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
 const cur = ru ? 'сум' : 'soʻm';
 const kk = ru ? 'ккал' : 'kkal';
 const secs = menu ? [...menu.sections].sort((a, b) => Number(DR.test(a.cat)) - Number(DR.test(b.cat))) : [];
+// 28.12 SEO-завод: сводка «раздел — сколько позиций — от/до» отвечает на «<сеть> меню цены» одной таблицей
+const sum = secs.filter((s) => s.items.some((i) => i.p > 0)).map((s) => { const ps = s.items.map((i) => i.p).filter((x) => x > 0); return { cat: ru ? s.cat : (UZ[s.cat] ?? s.cat), n: s.items.length, lo: Math.min(...ps), hi: Math.max(...ps) }; });
 const date = menu ? new Date(menu.checked).toLocaleDateString(ru ? 'ru-RU' : 'uz-Latn-UZ', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
 ---
 {menu && (
   <section class="cmenu" id="menu">
     <h2>{ru ? `Меню ${chain} с ценами` : `${chain} menyusi va narxlari`}</h2>
     <p class="cmenu-d">{ru ? `Цены с сайта сети на ${date}, Ташкент. В зале и у служб доставки могут отличаться.` : `Narxlar tarmoq saytidan, ${date} holatiga, Toshkent. Zalda va yetkazib berishda farq qilishi mumkin.`} <a href={menu.url} rel="nofollow noopener">{new URL(menu.url).hostname}</a></p>
+    {sum.length > 1 && (
+      <table class="cm-sum">
+        <caption>{ru ? `Цены ${chain} по разделам меню` : `${chain}: menyu boʻlimlari boʻyicha narxlar`}</caption>
+        <thead><tr><th>{ru ? 'Раздел' : 'Boʻlim'}</th><th>{ru ? 'Позиций' : 'Pozitsiya'}</th><th>{ru ? 'Цена, сум' : 'Narx, soʻm'}</th></tr></thead>
+        <tbody>{sum.map((x) => <tr><td>{x.cat}</td><td>{x.n}</td><td>{x.lo === x.hi ? money(x.lo) : `${money(x.lo)} – ${money(x.hi)}`}</td></tr>)}</tbody>
+      </table>
+    )}
     <div class="cmenu-g">
       {secs.map((s) => (
         <details open={!DR.test(s.cat)}>
@@ -38,6 +47,10 @@ const date = menu ? new Date(menu.checked).toLocaleDateString(ru ? 'ru-RU' : 'uz
 <style>
   .cmenu { margin: 40px 0; }
   .cmenu-d { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+  .cm-sum { width: 100%; border-collapse: collapse; margin: 0 0 24px; font-size: 15px; }
+  .cm-sum caption { text-align: left; font-weight: 700; padding: 0 0 8px; }
+  .cm-sum th, .cm-sum td { text-align: left; padding: 7px 8px 7px 0; border-top: 1px solid var(--line); }
+  .cm-sum td:last-child, .cm-sum th:last-child { text-align: right; white-space: nowrap; }
   .cmenu-g { columns: 2; column-gap: 32px; }
   .cmenu details { break-inside: avoid-column; margin: 0 0 20px; border-top: 2px solid var(--fg); }
   .cmenu summary { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; cursor: pointer; }
