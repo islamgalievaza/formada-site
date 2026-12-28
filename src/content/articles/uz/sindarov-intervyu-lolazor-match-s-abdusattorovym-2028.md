@@ -30,13 +30,13 @@ Abdusattorov va Nodirbek Yakubboyev tayyorgarlikda sparring-sherik bo‘lib yord
 
 ## Pul masalasi
 
-Sekundantlarga* u o‘z mukofotlaridan to‘lagan, ayrim murabbiylar esa bir davrda bepul ishlagan. Normal to‘lash imkoniyati yil oxiriga, Jahon kubogidan keyin paydo bo‘lgan. Asosiy murabbiy ishiga O‘zbekiston shaxmat federatsiyasi yordam bergan. Jenevadagi matchdan murabbiylarga 30–40 foiz bonus haqida [alohida yozgan edik](/uz/zhurnal/trenery-sindarova-nagrazhdenie-chopon-mezhdunarodnaya-shahmatnaya-akademiya).
+Sekundantlarga* u o‘z mukofotlaridan to‘lagan, ayrim murabbiylar esa bir davrda bepul ishlagan. Normal to‘lash imkoniyati yil oxiriga, Jahon kubogidan keyin paydo bo‘lgan. Sindarovning Gukesh ustidan g‘alabalari qancha turishini [alohida hisoblaganmiz](/uz/zhurnal/600-tysyach-dollarov-sindarov-tri-pobedy/). Asosiy murabbiy ishiga O‘zbekiston shaxmat federatsiyasi yordam bergan. Jenevadagi matchdan murabbiylarga 30–40 foiz bonus haqida [alohida yozgan edik](/uz/zhurnal/trenery-sindarova-nagrazhdenie-chopon-mezhdunarodnaya-shahmatnaya-akademiya).
 
 ## Shevchenko va «ikkinchi imkoniyat»
 
 Sindarov FIDE 2024-yildagi voqea uchun uch yilga (bir yili shartli) diskvalifikatsiya qilgan Kirill Shevchenkoni jamoaga olganini himoya qildi. U qilmishni oqlamaydi, lekin xatosini anglagan odam qaytishga haqli, deb hisoblaydi. Shevchenkoni jalb qilganidan afsuslanmasligini aytdi.
 
-## Bu nimani anglatadi
+## Bizning baho
 
 Bizningcha, ikki o‘zbekistonlikning jahon shohi uchun match orzusi har qanday reklamadan kuchli: mamlakatda do‘stlar o‘rtasidagi final paydo bo‘lishi mumkin. Lekin 2028-yilgacha Abdusattorov Nomzodlar turnirini yutishi kerak, bu bizning bahomiz, va’da emas. Shevchenko masalasi esa bahsli bo‘lib qoladi: tomoshabinlarning bir qismi halol o‘yin buzilishini kechirishga tayyor emas. Bu tahririyat fikri.
 
