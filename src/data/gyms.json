@@ -7325,8 +7325,20 @@
   "hours": [],
   "phone": "+998 91 822 71 71",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/garden_plaza_bukhara/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/garden_plaza_bukhara/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "бассейн, 1 час",
+     "uz": "basseyn, 1 soat"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/bukhara/studios/2155-garden-plaza",
    "checked": "2026-12-14"
@@ -36528,7 +36540,26 @@
    "ru": "Ташкент, массив Куйлюк-5, между домами 7 и 8, здание Havas",
    "uz": "Toshkent, Qoʻyliq-5 massivi, 7- va 8-uylar orasida, Havas binosi"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "09:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 94 676 56 72",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/10x_gym_/",
@@ -36707,8 +36738,8 @@
    "music"
   ],
   "priceNote": {
-   "ru": "Проданные абонементы клуб не возвращает. Полотенце нужно приносить своё.",
-   "uz": "Sotilgan abonementlar qaytarib olinmaydi. Sochiqni oʻzingiz bilan olib kelish kerak."
+   "ru": "Сейчас действует акция 2+1: при покупке двух абонементов третий дают в подарок. Проданные абонементы клуб не возвращает. Полотенце нужно приносить своё.",
+   "uz": "Hozir 2+1 aksiyasi bor: ikkita abonement olsangiz, uchinchisi sovgʻa. Sotilgan abonementlar qaytarib olinmaydi. Sochiqni oʻzingiz bilan olib kelish kerak."
   }
  },
  {
