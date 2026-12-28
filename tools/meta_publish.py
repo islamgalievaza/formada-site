@@ -14,7 +14,7 @@
 Instagram берёт картинку только по публичной ссылке, поэтому photo в Instagram — через страницу Facebook (картинка
 сначала грузится туда скрытно, ссылка на неё отдаётся Instagram).
 """
-import json, re, sys, time, uuid, pathlib, urllib.request, urllib.parse, urllib.error
+import calendar, json, re, sys, time, uuid, pathlib, urllib.request, urllib.parse, urllib.error
 
 V = "v21.0"
 G = f"https://graph.facebook.com/{V}"
@@ -93,16 +93,95 @@ def ig_wait(cid):
     raise SystemExit("Instagram слишком долго обрабатывает файл")
 
 
-def ig_finish(cid):
+class IgUnsure(SystemExit):
+    """28.12: на media_publish пришла ошибка, и узнать у Instagram, вышел ли пост, не удалось. Повторно НЕ выкладывать."""
+
+
+PENDING = lambda info: None   # main() подставляет запись «публикация начата» в Опубликовано.json (info=None — снять отметку)
+
+
+def ig_find(caption, since):
+    """Наш пост с такой же подписью, вышедший не раньше since (unix) → {"id", "permalink"} или None."""
+    norm = lambda t: " ".join((t or "").split())[:150]
+    for m in get(f"{IG}/media", {"fields": "id,permalink,timestamp,caption", "limit": 10}).get("data", []):
+        at = calendar.timegm(time.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S"))
+        if at >= since - 60 and norm(m.get("caption")) == norm(caption):
+            return m
+    return None
+
+
+def ig_outcome(cid, caption, since, tries=4):
+    """Что стало с контейнером: ("вышел", ссылка) | ("нет", статус) | ("неясно", причина).
+    «нет» — только если Instagram все разы ответил, что контейнер не опубликован и поста в ленте нет."""
+    why = ""
+    for i in range(tries):
+        if i:
+            time.sleep(15)
+        try:
+            m = ig_find(caption, since)
+            if m:
+                print(f"ig_media_id: {m['id']}")
+                return "вышел", m.get("permalink") or f"ig_media_id:{m['id']}"
+            st = get(cid, {"fields": "status_code"}).get("status_code")
+            why = f"контейнер {st}" if st == "PUBLISHED" or not st else ""
+            if st in ("ERROR", "EXPIRED"):
+                return "нет", st
+        except MetaLimit as e:
+            return "неясно", str(e)[:120]
+        except (Exception, SystemExit) as e:
+            why = str(e)[:120]
+    return ("неясно", why) if why else ("нет", "FINISHED")
+
+
+def ig_publish(cid, caption, since=None):
+    """Публикует готовый контейнер ровно один раз.
+    28.12: Meta ответила «code 2, retry later», а ролик вышел; повтор дал дубль (Эсанов). Теперь после любой ошибки сначала
+    спрашиваем Instagram. Повтор — только того же контейнера и только если поста точно нет."""
+    if since is None:
+        since = time.time()
+        PENDING({"cid": cid, "since": int(since), "caption": caption})
+    for attempt in (1, 2):
+        try:
+            mid = post(f"{IG}/media_publish", {"creation_id": cid})["id"]
+        except (Exception, SystemExit) as e:
+            print(f"instagram: ответ на публикацию — {str(e)[:160]}; проверяю, вышел ли пост")
+            state, info = ig_outcome(cid, caption, since)
+            if state == "вышел":
+                print("instagram: пост вышел, несмотря на ошибку — повтор не нужен")
+                return info
+            if state == "нет" and info == "FINISHED" and attempt == 1 and not isinstance(e, MetaLimit):
+                print("instagram: поста точно нет — публикую тот же контейнер ещё раз")
+                continue
+            if state == "нет" and info != "FINISHED":
+                PENDING(None)
+                raise SystemExit(f"Instagram не опубликовал: контейнер {info}")
+            raise IgUnsure(f"IG НЕ ПОДТВЕРЖДЁН: {info}. В этот запуск НЕ повторять: отметка сохранена, следующий запуск сам проверит и доделает")
+        # 15.12: ролик вышел, а запрос ссылки упал на лимите — запуск считал «не вышло» и выложил дубль (surxon-98).
+        # После успешного media_publish пост считается вышедшим при любой ошибке; id медиа печатаем для comments.py first.
+        print(f"ig_media_id: {mid}")
+        try:
+            return get(mid, {"fields": "permalink"}).get("permalink") or f"ig_media_id:{mid}"
+        except (Exception, SystemExit):
+            return f"ig_media_id:{mid}"
+
+
+def ig_resume(p):
+    """Прошлый запуск начал публикацию и не узнал итог. Ссылка — если вышел или доделали; None — выкладывать заново."""
+    print("instagram: прошлый запуск не подтвердил публикацию — сначала проверяю её")
+    state, info = ig_outcome(p["cid"], p["caption"], p["since"], tries=2)
+    if state == "вышел":
+        return info
+    if state == "неясно":
+        raise IgUnsure(f"IG НЕ ПОДТВЕРЖДЁН: {info}. Ничего не выкладываю, проверю в следующий запуск")
+    if info == "FINISHED":
+        return ig_publish(p["cid"], p["caption"], p["since"])
+    PENDING(None)
+    return None
+
+
+def ig_finish(cid, caption):
     ig_wait(cid)
-    mid = post(f"{IG}/media_publish", {"creation_id": cid})["id"]
-    # 15.12: ролик вышел, а запрос ссылки упал на лимите — запуск считал «не вышло» и выложил дубль (surxon-98).
-    # Теперь после media_publish ролик считается вышедшим при любой ошибке; id медиа печатаем для comments.py first.
-    print(f"ig_media_id: {mid}")
-    try:
-        return get(mid, {"fields": "permalink"}).get("permalink") or f"ig_media_id:{mid}"
-    except SystemExit:
-        return f"ig_media_id:{mid}"
+    return ig_publish(cid, caption)
 
 
 def media_url(video):
@@ -174,7 +253,7 @@ def ig_reel(video, caption, cover=None, collab=None):
         # 15.12: ролики с 12.12 — 1,5–3 мин; прямая загрузка на таких всегда падает (ProcessingFailedError, см. 08.12)
         # и тратила лишний контейнер + опросы. Длинные сразу по ссылке.
         f.pop("upload_type"); f["video_url"] = media_url(video)
-        return ig_finish(post(f"{IG}/media", f)["id"])
+        return ig_finish(post(f"{IG}/media", f)["id"], caption)
     c = post(f"{IG}/media", f)
     data = video.read_bytes()
     try:
@@ -184,20 +263,20 @@ def ig_reel(video, caption, cover=None, collab=None):
             raise
         print("instagram: загрузка ответила ProcessingFailedError — проверяю статус контейнера")
     try:
-        return ig_finish(c["id"])
-    except MetaLimit:
+        return ig_finish(c["id"], caption)
+    except (MetaLimit, IgUnsure):   # 28.12: итог публикации неизвестен — грузить по ссылке нельзя, будет дубль
         raise
     except SystemExit as e:
         # 08.12: прямая загрузка обрабатывает видео синхронно и рвётся через ~30 с — ролики длиннее ~45 с не проходили.
         # По ссылке Instagram качает и обрабатывает сам, без этого лимита (проверено: оба ролика про Синдарова вышли).
         print(f"instagram: прямая загрузка не прошла ({str(e)[:80]}) — гружу по ссылке")
         f.pop("upload_type"); f["video_url"] = media_url(video)
-        return ig_finish(post(f"{IG}/media", f)["id"])
+        return ig_finish(post(f"{IG}/media", f)["id"], caption)
 
 
 def ig_photo(url, caption, collab=None):
     c = post(f"{IG}/media", {"image_url": url, "caption": caption, **({"collaborators": json.dumps(collab)} if collab else {})})
-    return ig_finish(c["id"])
+    return ig_finish(c["id"], caption)
 
 
 def fb_video(video, caption, cover=None):
@@ -238,11 +317,22 @@ def main():
         return
     log = json.loads(LOG.read_text()) if LOG.exists() else {}
     done = log.setdefault(key, {})
+
+    def pending(info):
+        done.pop("ig_pending", None)
+        if info:
+            done["ig_pending"] = info
+        LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1))
+    global PENDING
+    PENDING = pending
     for w in where:
         if w in done:
             print(f"{w}: уже вышло — {done[w]}")
             continue
-        if kind == "reel":
+        old = ig_resume(done["ig_pending"]) if w == "ig" and done.get("ig_pending") else None
+        if old:
+            done[w] = old
+        elif kind == "reel":
             done[w] = ig_reel(src, ig_cap, cover, collab) if w == "ig" else fb_video(src, cap, cover)
         elif kind == "photo":
             if w == "fb":
@@ -252,6 +342,8 @@ def main():
                 done[w] = ig_photo(url, ig_cap, collab)
         else:
             raise SystemExit("вид: reel или photo")
+        if w == "ig":
+            done.pop("ig_pending", None)
         done[f"{w}_time"] = time.strftime("%Y-%m-%d %H:%M")
         if w == "ig" and collab:
             done["ig_collab"] = collab
