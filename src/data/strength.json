@@ -50006,7 +50006,10 @@
      "ru": "I-walking",
      "uz": "I-walking"
     }
-   }
+   },
+   "see_also": [
+    "fitnes-model-zhenshchiny"
+   ]
   },
   {
    "slug": "velnes-fitnes",
@@ -50111,6 +50114,7 @@
     }
    ],
    "see_also": [
+    "fitnes-model-zhenshchiny",
     "velnes-fizik-wbpf"
    ]
   },
@@ -50167,7 +50171,10 @@
      "ru": "I-walking",
      "uz": "I-walking"
     }
-   }
+   },
+   "see_also": [
+    "fitnes-model-zhenshchiny"
+   ]
   },
   {
    "slug": "fitnes-model-zhenshchiny",
@@ -50222,7 +50229,58 @@
      "ru": "V-walking",
      "uz": "V-walking"
     }
-   }
+   },
+   "seo_title": {
+    "ru": "Что значит быть фит-моделью: категория IFBB, рост и правила",
+    "uz": "Fit-model nima: IFBB toifasi, boʻy va qoidalar"
+   },
+   "seo_desc": {
+    "ru": "Фит-модель — женская категория IFBB с 2015 года: выход в вечернем платье и слитном купальнике, проходка V-walking, 5 классов по росту (до 160–172 см и выше).",
+    "uz": "Fit-model — 2015-yildan IFBB ayollar toifasi: kechki koʻylak va bir qismli suzish kiyimida chiqish, V-walking yurishi, boʻy boʻyicha 5 sinf (160–172 sm gacha va yuqori)."
+   },
+   "h1": {
+    "ru": "Фит-модель (Women's Fit-Model): что это за категория",
+    "uz": "Fit-model (Women's Fit-Model): bu qanday toifa"
+   },
+   "lead": {
+    "ru": "Быть фит-моделью — значит выступать в женской категории IFBB, где фигуру оценивают в движении, а не в позах. Спортсменка выходит дважды: в вечернем платье в пол и в слитном купальнике, в финале — проходка «V-walking». Судьи смотрят на походку, грацию и харизму. Категория есть в IFBB с 2015 года, классов по росту пять: до 160, 164, 168, 172 см и выше.",
+    "uz": "Fit-model boʻlish — IFBBning ayollar toifasida chiqish demak: bu yerda qomat pozada emas, harakatda baholanadi. Sportchi ikki marta chiqadi: polgacha kechki koʻylakda va bir qismli suzish kiyimida, finalda — «V-walking» yurishi. Hakamlar yurish, nafosat va xarizmaga qaraydi. Toifa IFBBda 2015-yildan bor, boʻy boʻyicha besh sinf: 160, 164, 168, 172 sm gacha va undan yuqori."
+   },
+   "faq_extra": [
+    {
+     "q": {
+      "ru": "Что значит быть фит-моделью?",
+      "uz": "Fit-model boʻlish nimani anglatadi?"
+     },
+     "a": {
+      "ru": "Выступать в категории Women's Fit-Model федерации IFBB. Здесь не нужен большой объём мышц: оценивают подтянутую фигуру в движении, походку, элегантность, жесты и умение держаться на сцене.",
+      "uz": "IFBB federatsiyasining Women's Fit-Model toifasida chiqish. Bu yerda katta muskul hajmi shart emas: harakatdagi tarang qomat, yurish, nafislik, imo-ishora va sahnada oʻzini tutish baholanadi."
+     }
+    },
+    {
+     "q": {
+      "ru": "Чем фит-модель отличается от фитнес-бикини?",
+      "uz": "Fit-model fitnes-bikinidan nimasi bilan farq qiladi?"
+     },
+     "a": {
+      "ru": "В фит-модели два наряда — вечернее платье и слитный купальник, в бикини — раздельный купальник. В финале фит-модели идут «V-walking», бикини — «I-walking». Классов по росту в фит-модели 5, в бикини 8.",
+      "uz": "Fit-modelda ikki kiyim — kechki koʻylak va bir qismli suzish kiyimi, bikinida — ikki qismli suzish kiyimi. Finalda fit-modellar «V-walking», bikini — «I-walking» yuradi. Fit-modelda boʻy boʻyicha 5 sinf, bikinida 8 ta."
+     }
+    },
+    {
+     "q": {
+      "ru": "Какой рост нужен для категории фит-модель?",
+      "uz": "Fit-model toifasi uchun qanday boʻy kerak?"
+     },
+     "a": {
+      "ru": "Любой: спортсменок делят на 5 классов — до 160, до 164, до 168, до 172 и свыше 172 см. Юниорки 16–23 лет и мастера 35+ выступают одной открытой категорией без деления по росту.",
+      "uz": "Har qanday: sportchilar 5 sinfga boʻlinadi — 160, 164, 168, 172 sm gacha va 172 sm dan yuqori. 16–23 yoshli yoshlar va 35+ veteranlar boʻy boʻyicha boʻlinmasdan bitta ochiq toifada chiqadi."
+     }
+    }
+   ],
+   "see_also": [
+    "velnes-fitnes"
+   ]
   },
   {
    "slug": "fitnes-muzhchiny",

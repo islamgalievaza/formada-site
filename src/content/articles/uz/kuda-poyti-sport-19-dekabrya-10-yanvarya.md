@@ -30,7 +30,7 @@ Afisha'dan 10-yanvargacha tomosha qilish yoki qatnashish mumkin boʻlgan narsala
 
 ## Shanba, 19-dekabr
 
-Afisha.uz maʼlumotiga koʻra, soat 17:00 da Humo Arenada OCTAGON 94: Final Chapter boshlanadi (sanani faqat afisha boʻyicha tekshirdik). Bu OCTAGON ligasi mavsumining finali: unvon uchun jang va Mamedov bilan Mirzamatovning uchinchi jangi. Chiptalar 50 000 dan 700 000 soʻmgacha, 12 yoshdan kiritiladi. [Tadbir sahifasi](/uz/afisha/octagon-94/).
+Afisha.uz maʼlumotiga koʻra, soat 17:00 da Humo Arenada OCTAGON 94: Final Chapter boshlanadi (sanani faqat afisha boʻyicha tekshirdik). Bu OCTAGON ligasi mavsumining finali: unvon uchun jang va Mamedov bilan Mirzamatovning uchinchi jangi. Chiptalar 50 000 dan 700 000 soʻmgacha, 12 yoshdan kiritiladi. [Tadbir sahifasi](/uz/afisha/octagon-94/). 28-dekabrda yangiladik, turnir Olmaotaga koʻchirildi va 26-dekabrda oʻtdi, bosh jang durang bilan tugadi. [OCTAGON 94 natijalari va barcha janglar](/uz/zhurnal/octagon-94-revansh-dzhabbarov-goyibov-19-dekabrya/).
 
 Kechqurun «Meridian» (Beshqoʻrgʻon) va Smash Tennis Academy'da tennis havaskorlari oʻynaydi. Bu arizalar boʻyicha yopiq turnirlar: oldindan yozilganlargina qatnasha oladi.
 

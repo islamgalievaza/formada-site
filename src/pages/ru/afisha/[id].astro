@@ -62,7 +62,7 @@ const line = [e.end_date ? when : d(e.date, { weekday: 'short', day: 'numeric', 
     </div>
     <h1>{e.title}</h1>
     {e.cancelled && <p class="evp-past">Организатор отменил это событие. Другие — в <a href="/ru/afisha/">афише</a>.</p>}
-    {past && !e.cancelled && <p class="evp-past">Это событие уже прошло. Ближайшие — в <a href="/ru/afisha/">афише</a>.</p>}
+    {past && !e.cancelled && <p class="evp-past">Это событие уже прошло.{e.article && live.has(e.article) && <> Итоги — в <a href={`/ru/zhurnal/${e.article}/`}>материале Formada</a>.</>} Ближайшие — в <a href="/ru/afisha/">афише</a>.</p>}
     <p class="evp-line"><b>{line}</b></p>
     <p class="evp-desc">{e.desc}</p>
     <div class="evp-actions">
