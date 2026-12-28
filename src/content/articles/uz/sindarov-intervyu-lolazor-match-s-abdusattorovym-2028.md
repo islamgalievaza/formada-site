@@ -15,7 +15,7 @@ date: 2026-12-28
 sources:
   - title: "Gazeta.uz: Javohir Sindarov — mukofotlar, Abdusattorov bilan munosabat, murabbiylar va kelajak rejalari haqida"
     url: https://www.gazeta.uz/ru/2026/12/28/sindarov/
-draft: true
+draft: false
 ---
 
 Jahon chempioni Javohir Sindarov Lolazor podkastiga katta intervyu berdi. Uning bayonini 28-dekabr kuni Gazeta.uz e’lon qildi. Asosiysi: u Nodirbek Abdusattorov bilan jahon shohi uchun match o‘tkazishni orzu qiladi.
