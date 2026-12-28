@@ -1,6 +1,7 @@
 ---
 lang: uz
 slug: sindarov-presskonferenciya-chempion-ne-predel
+seo_title: "Sindarov Jenevada matbuot anjumani: 13-partiya, 66.f4"
 title: "Sindarov matbuot anjumanida: «Keyingi partiyaga tayyorlana boshlagandim — f4 yurishidan keyingina yutqazmasligimni angladim»"
 description: "Jenevadagi matbuot anjumanida Sindarov 13-partiyada mag‘lubiyatga yaqin bo‘lganini tan oldi, so‘nggi kunlar og‘ir kechganini aytdi va unvon — chegara emasligini bildirdi."
 kicker: "Matbuot anjumani"
@@ -22,25 +23,26 @@ sources:
     url: https://uza.uz/ru/posts/javoxir-sindarov-ya-zavoeval-chempionskiy-titul-no-eto-esche-ne-predel_957273
   - title: "Kun.uz: «Navbatdagi partiyaga tayyorlana boshlagandim»"
     url: https://kun.uz/news/2026/12/11/navbatdagi-partiyaga-tayyorlana-boshlagandim-sindarov-13-partiyada-maglubiyatga-yaqin-bolganini-tan-oldi-64382
+updated: 2026-12-28
 draft: false
 ---
 
-Javohir Sindarov Jenevadagi yakuniy matbuot anjumanida uni jahon chempioniga aylantirgan 13-partiya qanday kechganini gapirib berdi. Buni UzA va Kun.uz xabar qilmoqda; barcha iqtiboslar ularning bayoni bo‘yicha.
+Javohir Sindarov Jenevadagi yakuniy matbuot anjumanida tan oldi: uni jahon chempioniga aylantirgan 13-partiyada u allaqachon ongida keyingi partiyaga tayyorlana boshlagan edi. Buni UzA va Kun.uz xabar qilmoqda, quyidagi iqtiboslar ularning bayoni bo‘yicha.
 
-## Qo‘rqinchli lahza
+## 66.f4 yurishidan keyin xotirjamlik keldi
 
-Sindarovning aytishicha, bunday pozitsiyada oq donalarda juda tez yutqazish mumkin. «Bir payt keyingi o‘yinga tayyorlana boshlagandim — faqat f4 yurishidan keyin bu uchrashuvda yutqazmasligimni his qildim», — dedi u. Kun.uz bu 66.f4 yurishi ekanini aniqlashtiradi. Undan oldin, uning so‘zlariga ko‘ra, u faqat yagona to‘g‘ri yurishlar bilan himoyalangan. Shuningdek, Gukesh 56-yurishda filni f8 ga yurganida, katta muammolarga duch kelishini tan oldi.
+Oq donalarda bunday pozitsiyada juda tez yutqazish mumkin, deydi Sindarov. «Bir payt keyingi o‘yinga tayyorlana boshlagandim, faqat f4 yurishidan keyin bu uchrashuvda yutqazmasligimni his qildim», — dedi u. Kun.uz bu 66.f4 yurishi ekanini aniqlashtiradi. Undan oldin Sindarov himoyalangan va «yagona to‘g‘ri yurishlar»ni qilgan. Gukesh 56-yurishda filni f8 ga yurganida esa jiddiy yutqazishi mumkin edi.
 
-## Asablar va uyqu
+## Uyqusiz kunlar
 
-Chempionning aytishicha, so‘nggi 3–4 kun nihoyatda og‘ir bo‘lgan: «marra yaqinlashgani sari hammasini xayolingdan o‘tkazaverasan». U «qora donalarda ikki marta durang o‘ynay olamanmi» kabi fikrlar va uyqu bilan bog‘liq muammolarni tilga oldi — bunday tajriba unda avval bo‘lmagan.
+So‘nggi 3–4 kunni chempion nihoyatda og‘ir deb atadi. «Marra yaqinlashgani sari hammasini xayolingdan o‘tkazaverasan», — dedi u. Xayolida «qora donalarda ikki marta durang o‘ynay olamanmi» degan savol aylangan, uyqu bilan muammolar bo‘lgan, avval bunday bo‘lmagan.
 
-## Himoya, jamoa va rejalar
+## 60 partiya, to‘rtta mag‘lubiyat
 
-Sindarov Nomzodlar turnirdan so‘ng murabbiy bilan himoyaga urg‘u berganlarini aytdi. Uning so‘zlariga ko‘ra, bir yilda 60 dan ortiq klassik partiya o‘ynab, faqat to‘rttasida yutqazgan. U Nodirbek Abdusattorov, Nodirbek Yakubboyev, terma jamoa, oila va murabbiyga minnatdorchilik bildirdi. Uning ma’lumotiga ko‘ra, bahsni jonli efirda bir vaqtning o‘zida taxminan 200 ming kishi kuzatgan. Gukesh haqida u mehribon va samimiy inson ekanini, undan o‘rganadigan narsa borligini aytdi. 2026-yilni karyerasidagi eng yaxshi yil, «lekin bu chegara emas» deb atadi: maqsad — dunyoning eng kuchli shaxmatchisiga aylanish.
+Nomzodlar turnirdan so‘ng Sindarov murabbiy bilan himoyaga urg‘u berdi. Uning so‘zlariga ko‘ra, bir yilda 60 dan ortiq klassik partiya o‘ynab, faqat to‘rttasida yutqazgan. U Nodirbek Abdusattorov, Nodirbek Yakubboyev, terma jamoa, oila va murabbiyga minnatdorchilik bildirdi. Uning ma’lumotiga ko‘ra, bahsni jonli efirda bir vaqtning o‘zida taxminan 200 ming kishi kuzatgan. Gukesh haqida mehribon va samimiy inson ekanini, undan o‘rganadigan narsa borligini aytdi. 2026-yilni karyerasidagi eng yaxshi yil deb atadi, lekin bu chegara emas: u dunyoning eng kuchli shaxmatchisi bo‘lmoqchi.
 
-## Bu nimani anglatadi
+## Bu himoya nega muhim
 
-Bu so‘zlardagi eng qimmatli narsa — samimiylik: chempion o‘zini ishonchli ko‘rsatmaydi, mag‘lubiyatdan bir qadam uzoqda bo‘lganini tan oladi. Biz shunday himoya — 12-partiyadan keyin «Terminator»* deb atalgani — unvonni olib kelgan deb hisoblaymiz. «Dunyoning eng kuchli shaxmatchisi bo‘lish» maqsadi jiddiy da’vo: endi Sindarovni kutilmagan chempion emas, o‘yinning bosh siymosi sifatida baholashadi, kelgusi mavsum bu so‘zlarning sinovi bo‘ladi.
+Chempion o‘zini ishonchli ko‘rsatmaydi, mag‘lubiyatdan bir qadam uzoqda bo‘lganini tan oladi. Biz unvonni aynan shunday himoya olib keldi deb hisoblaymiz. 12-partiyadan keyin Sindarovni «Terminator»* deb atashdi, bu laqab haqida [Rozman tahlilida](/uz/zhurnal/rozman-sindarov-terminator-12-partiya/) o‘qing. «Eng kuchli shaxmatchi» maqsadi jiddiy da’vo: endi Sindarovni kutilmagan chempion emas, o‘yinning bosh siymosi sifatida baholashadi, kelgusi mavsum bu so‘zlarni sinaydi. Chempionlik haqida batafsil — [yangi chempion haqidagi maqolada](/uz/zhurnal/sindarov-chempion-mira-2026/).
 
 *Terminator — yutqazish mumkin bo‘lgan pozitsiyalarda omon qolish qobiliyati uchun laqab.
