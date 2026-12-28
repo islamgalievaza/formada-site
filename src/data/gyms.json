@@ -18966,8 +18966,20 @@
   "hours": [],
   "phone": "+998 99 619 77 99",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/sabur_team/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/sabur_team/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "таэквондо, месяц",
+     "uz": "taekvondo, 1 oy"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/187-sabur-team-29-maktab",
    "checked": "2026-12-14"
@@ -18977,6 +18989,10 @@
    "lat": 41.358173,
    "lon": 69.184034,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Старшая и младшая группы занимаются по понедельникам, средам и пятницам в 18:30 одновременно, у каждой свой тренер. Второй зал клуба на улице Фараби, 37, там же группа для малышей с 4 лет.",
+   "uz": "Katta va kichik guruh dushanba, chorshanba va juma kunlari 18:30 da bir vaqtda shugʻullanadi, har birining oʻz murabbiyi bor. Klubning ikkinchi zali Farobiy koʻchasi, 37 da, 4 yoshdan kichkintoylar guruhi ham oʻsha yerda."
   }
  },
  {
@@ -19264,14 +19280,75 @@
    "horse"
   ],
   "address": {
-   "ru": "Ташкент, проспект Бунёдкор, 156",
-   "uz": "Toshkent, Bunyodkor shoh koʻchasi, 156"
+   "ru": "Ташкент, проспект Бунёдкор, 156, ипподром, конюшня 10",
+   "uz": "Toshkent, Bunyodkor shoh koʻchasi, 156, ippodrom, 10-otxona"
   },
   "hours": [],
   "phone": "+998 77 702 33 00",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/barlas.horseclub/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://eminent-ride-pure-pro.base44.app/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "катание верхом, 45 минут",
+     "uz": "ot minish, 45 daqiqa"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://eminent-ride-pure-pro.base44.app/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "катание верхом, 2 часа",
+     "uz": "ot minish, 2 soat"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 200000,
+    "source": "https://eminent-ride-pure-pro.base44.app/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "урок верховой езды с тренером, 45 минут",
+     "uz": "murabbiy bilan ot minish darsi, 45 daqiqa"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://eminent-ride-pure-pro.base44.app/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "конкур, прыжки через препятствия, 45 минут",
+     "uz": "konkur, toʻsiqlardan sakrash, 45 daqiqa"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://eminent-ride-pure-pro.base44.app/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "скачки, тренировка на скорость, 45 минут",
+     "uz": "poyga, tezlik mashgʻuloti, 45 daqiqa"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://eminent-ride-pure-pro.base44.app/",
+    "checked": "2026-12-28",
+    "note": {
+     "ru": "пробег от 40 км с проводником, еда и вода включены",
+     "uz": "40 km va undan uzoq yoʻl, yoʻlboshchi bilan, ovqat va suv kiradi"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/218-barlas-horse-club",
    "checked": "2026-12-14"
@@ -19281,6 +19358,10 @@
    "lat": 41.251851,
    "lon": 69.170484,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "Цены с сайта клуба, перед поездкой уточните их по телефону. Снаряжение для безопасности дают на месте.",
+   "uz": "Narxlar klub saytidan olingan, borishdan oldin telefon orqali aniqlashtiring. Xavfsizlik jihozlari joyida beriladi."
   }
  },
  {
@@ -36932,8 +37013,20 @@
   "hours": [],
   "phone": "+998 99 619 77 99",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/sabur_team/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/sabur_team/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "таэквондо, месяц",
+     "uz": "taekvondo, 1 oy"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2508-sabur-team",
    "checked": "2026-12-14"
@@ -36948,7 +37041,11 @@
    "ac",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Малыши с 4 лет занимаются по вторникам, четвергам и субботам в 17:00, дети постарше в 18:30. Второй зал клуба на улице Шифокорлар, 21/1.",
+   "uz": "4 yoshdan kichkintoylar seshanba, payshanba va shanba kunlari 17:00 da, kattaroq bolalar 18:30 da shugʻullanadi. Klubning ikkinchi zali Shifokorlar koʻchasi, 21/1 da."
+  }
  },
  {
   "slug": "troya-gym",
