@@ -7322,7 +7322,17 @@
    "ru": "Бухара, проспект Абу Али ибн Сины, 3/2",
    "uz": "Buxoro, Abu Ali ibn Sino prospekti, 3/2"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 91 822 71 71",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/garden_plaza_bukhara/",
@@ -30504,13 +30514,13 @@
    },
    {
     "kind": "trainer",
-    "amount": 500000,
+    "amount": 700000,
     "source": "https://www.instagram.com/lady_fit_uz/",
     "checked": "2026-12-28",
     "byClub": true,
     "note": {
-     "ru": "услуги тренера, от 500 000",
-     "uz": "murabbiy xizmati, 500 000 dan"
+     "ru": "личный тренер",
+     "uz": "shaxsiy murabbiy"
     }
    }
   ],
@@ -33177,8 +33187,42 @@
   "hours": [],
   "phone": "+998 99 401 93 38",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/delfin_fitness/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/delfin_fitness/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "тренировки каждый день",
+     "uz": "har kuni mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/delfin_fitness/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "тренировки через день",
+     "uz": "kun ora mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/delfin_fitness/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "разовая тренировка",
+     "uz": "bir martalik mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2248-delphin-fitness",
    "checked": "2026-12-14"
@@ -33188,6 +33232,11 @@
    "lat": 41.017112,
    "lon": 70.089444,
    "exact": true
+  },
+  "women": true,
+  "priceNote": {
+   "ru": "Женский фитнес. Пробная тренировка бесплатно. Занятия в 9:00–11:00, 16:00–18:00 и 18:00–20:00.",
+   "uz": "Ayollar fitnesi. Sinov mashgʻuloti bepul. Mashgʻulotlar 9:00–11:00, 16:00–18:00 va 18:00–20:00 da."
   }
  },
  {
@@ -36377,7 +36426,7 @@
   "hours": [],
   "phone": "+998 94 697 72 75",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/mergan_kamon_klub/",
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2465-mergan",
@@ -36395,7 +36444,11 @@
    "wifi",
    "music",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Зимой клуб закрыт, откроется весной 2027 года.",
+   "uz": "Klub qishda yopiq, 2027-yil bahorida ochiladi."
+  }
  },
  {
   "slug": "fitcity-sergeli",
