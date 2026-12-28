@@ -14,7 +14,7 @@ date: 2026-12-28
 sources:
   - title: "UzDaily: Жавохир Синдаров рассказал о планах жениться на Бибисаре Асаубаевой"
     url: https://www.uzdaily.uz/ru/zhavokhir-sindarov-rasskazal-o-planakh-zhenitsia-na-bibisare-asaubaevoi/
-draft: true
+draft: false
 ---
 
 Klassik shaxmat boʻyicha jahon chempioni Javohir Sindarov qozogʻistonlik shaxmatchi Bibisara Asaubayeva bilan 2027-yilda turmush qurmoqchiligini maʼlum qildi. UzDaily maʼlumotiga koʻra, u bu haqda Lolazor podkastiga bergan intervyusida aytgan.

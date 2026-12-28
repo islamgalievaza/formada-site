@@ -14,7 +14,7 @@ date: 2026-12-28
 sources:
   - title: "UzDaily: Жавохир Синдаров рассказал о планах жениться на Бибисаре Асаубаевой"
     url: https://www.uzdaily.uz/ru/zhavokhir-sindarov-rasskazal-o-planakh-zhenitsia-na-bibisare-asaubaevoi/
-draft: true
+draft: false
 ---
 
 Чемпион мира по классическим шахматам Жавохир Синдаров сообщил, что намерен жениться на казахстанской шахматистке Бибисаре Асаубаевой в 2027 году. Об этом, по данным UzDaily, он рассказал в интервью подкасту Lolazor.
