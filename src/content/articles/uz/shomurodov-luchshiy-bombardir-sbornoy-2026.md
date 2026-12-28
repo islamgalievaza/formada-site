@@ -23,6 +23,8 @@ UFA kartochkasida Shomurodovning Atlantadagi (AQSH) 27.06.2026 sanali uchrashuvd
 
 Bu seriyaning ikkinchi kartochkasi: bir kun oldin UFA 2026-yilda terma jamoa safida maydonda eng koʻp boʻlgan futbolchilarni koʻrsatgan edi.
 
+Terma jamoa [Osiyo kubogi 2027](/uz/zhurnal/kubok-azii-2027-uzbekistan/) ga tayyorlanmoqda; darvozabon haqida esa [Nematovning «Neftchi»ga oʻtishi](/uz/zhurnal/nematov-neftchi-perehod-vratar-2026/) maqolasida yozgan edik.
+
 ## Bu nimani anglatadi
 
 Yil boʻyi eng yaxshi bombardirning toʻrtta goli kamtarona raqam: koʻrinishidan, terma jamoa gollari bir nechta futbolchi oʻrtasida taqsimlangan, bitta hujumchiga tayanmaydi. Bizningcha, 2027-yilda asosiy savol — kim koʻproq gol urishi emas, Shomurodov yonida goldan yana bir barqaror manba paydo boʻladimi. Bu — bizning fikrimiz, UFA maʼlumotidan chiqarilgan xulosa emas.
