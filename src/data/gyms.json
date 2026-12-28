@@ -30384,7 +30384,17 @@
    "ru": "Ташкент, улица Хиромий, 1А, Lady Dance 1-й этаж / Lady Fit 3-й этаж",
    "uz": "Toshkent, Xiromiy koʻchasi, 1A, Lady Dance 1-qavat / Lady Fit 3-qavat"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 33 363 80 08",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/lady_fit_uz/",
@@ -30393,22 +30403,77 @@
     "kind": "month",
     "amount": 600000,
     "source": "https://www.instagram.com/lady_fit_uz/",
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "byClub": true,
     "note": {
-     "ru": "абонемент на месяц",
-     "uz": "1 oylik abonement"
+     "ru": "«Бронза», 12 посещений",
+     "uz": "«Bronza», 12 tashrif"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 850000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "«Сильвер», 24 посещения",
+     "uz": "«Silver», 24 tashrif"
     }
    },
    {
     "kind": "single",
     "amount": 120000,
     "source": "https://www.instagram.com/lady_fit_uz/",
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "byClub": true,
     "note": {
-     "ru": "разовое посещение",
-     "uz": "bir martalik kirish"
+     "ru": "одно занятие",
+     "uz": "bir martalik mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "«Голд», 36 посещений",
+     "uz": "«Gold», 36 tashrif"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 2800000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "«Платинум», 72 посещения",
+     "uz": "«Platinum», 72 tashrif"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 4900000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, 144 посещения",
+     "uz": "VIP, 144 tashrif"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 500000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-28",
+    "byClub": true,
+    "note": {
+     "ru": "услуги тренера, от 500 000",
+     "uz": "murabbiy xizmati, 500 000 dan"
     }
    }
   ],
@@ -30430,7 +30495,11 @@
    "hairdryer",
    "ac",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены для женщин, филиал Беруни. Воскресенье выходной.",
+   "uz": "Ayollar uchun narxlar, Beruniy filiali. Yakshanba dam olish kuni."
+  }
  },
  {
   "slug": "aslan-horse-club",
