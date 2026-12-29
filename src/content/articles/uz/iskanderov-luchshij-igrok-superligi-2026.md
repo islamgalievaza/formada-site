@@ -1,0 +1,33 @@
+---
+lang: uz
+slug: iskanderov-luchshij-igrok-superligi-2026
+title: "Jamshid Iskanderov Superliga-2026 ning eng yaxshi futbolchisi deb topildi"
+description: "Professional futbol ligasi Jamshid Iskanderovni 2026-yil mavsumining eng yaxshi futbolchisi deb atadi. “Neftchi” hujumchisi 10 gol va 11 assist qildi — jami 21 samarali harakat."
+kicker: "Superliga"
+summary:
+  - "PFL Jamshid Iskanderovni Superliga-2026 ning eng yaxshi futbolchisi deb atadi"
+  - "U “Neftchi”da 10 gol urdi va 11 assist qildi"
+  - "Jami 21 samarali harakat — shaxsiy rekord"
+rubric: sport
+date: 2026-12-29
+sources:
+  - title: "Professional futbol ligasi Instagram sahifasi"
+    url: https://www.instagram.com/p/DhiDN1TAKUO/
+  - title: "“Neftchi” (Fargʻona) Instagram sahifasi"
+    url: https://www.instagram.com/p/DhiEQIEAUrY/
+draft: true
+---
+
+Professional futbol ligasi (PFL) Jamshid Iskanderovni Superliga-2026 ning eng yaxshi futbolchisi deb atadi. Liga bu haqda 29-dekabr kuni Instagram sahifasida xabar berdi.
+
+## Mavsum raqamlari
+
+“Neftchi” Instagramda yozishicha, Iskanderov uchun bu faoliyatidagi eng samarali yil boʻldi. Fargʻona klubida u 10 ta gol urdi va 11 ta assist berdi. Jami Superligada 21 ta golli harakat — oʻyinchining shaxsiy rekordi.
+
+## Keyingi qadam
+
+PFL mavsum yakunlarini nominatsiyalar boʻyicha eʼlon qilmoqda: oldin liga Proliga ramziy jamoasini va shu divizionning eng yaxshi futbolchisini ham nomladi.
+
+## Bu nimani anglatadi
+
+Biz mukofotni oʻrinli deb hisoblaymiz: 21 samarali harakat hujumni ham yakunlaydigan, ham yaratadigan futbolchining koʻrsatkichi. “Neftchi” uchun bu yangi mavsum oldidan jamoa yetakchisi bilan muzokaralarda yaxshi dalil. Liga eng yaxshi futbolchini qanday tanlaganini eʼlonda aytmagan.
