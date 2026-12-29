@@ -32,6 +32,8 @@ Hozircha Karlsen, Hikaru Nakamura, Fabiano Karuana, Yan-Krishtof Duda va Ramesba
 
 «Lolazor» podkastida Sindarov MOVE Cupda oʻynashni istashini aytdi. Tayyorgarlik uchun u Niderlandiyadagi Tata Steel Chess turnirini rad etgan. Ishtirokchilar roʻyxatida u hozircha yoʻq, aniqlik toʻliq roʻyxat eʻlon qilingach paydo boʻladi.
 
+Shuningdek oʻqing: [Karlsen Sindarov bilan 50 mln oʻyinni rad etdi](/uz/zhurnal/karlsen-oprovergl-match-s-sindarovym-50-mln/) va [Sindarovning 0/8 dan chempionlikkacha yoʻli](/uz/zhurnal/0-8-sindarov-pervyy-turnir-do-chempiona/).
+
 ## Bu nimani anglatadi
 
 Bu hozircha ishtirok istagi, tasdiqlangan yangilik emas. Bizningcha, tashkilotchilar uchun yangi jahon chempionini taklif qilish foydali. Sindarov bu turnir uchun Tata Steel’dan voz kechgani uchun taklif olish ehtimolini «ehtimol ha» deb baholaymiz. Tasdiqni toʻliq roʻyxat bilan kutamiz.
