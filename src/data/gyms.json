@@ -15925,7 +15925,17 @@
    "ru": "Ташкент, улица Шерози, 41, Мужской зал 2-й этаж, вход слева / Женский зал 3-й этаж, вход с лицевой стороны здания",
    "uz": "Toshkent, Sherozi koʻchasi, 41, Erkaklar zali 2-qavat, kirish chap tomondan / Ayollar zali 3-qavat, kirish binoning old tomonidan"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "06:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 33 760 80 08",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/mensfit_uz/",
@@ -15962,6 +15972,39 @@
      "ru": "услуги тренера",
      "uz": "murabbiy xizmati"
     }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "Men's Fit, дневной",
+     "uz": "Men's Fit, kunduzgi"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "Men's Fit, вечерний",
+     "uz": "Men's Fit, kechki"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
+    }
    }
   ],
   "source": {
@@ -15983,8 +16026,8 @@
    "music"
   ],
   "priceNote": {
-   "ru": "Цены женского зала. Абонемент на 3 дня в неделю, дни выбираете сами. Зал работает с 08:00 до 21:00. Цены мужского зала уточняем.",
-   "uz": "Ayollar zali narxlari. Abonement haftada 3 kunga, kunlarni oʻzingiz tanlaysiz. Zal 08:00 dan 21:00 gacha ishlaydi. Erkaklar zali narxlarini aniqlashtiryapmiz."
+   "ru": "Мужской зал работает с 06:00 до 23:00, женский с 08:00 до 21:00. Воскресенье выходной. Абонемент женского зала на 3 дня в неделю, дни выбираете сами.",
+   "uz": "Erkaklar zali 06:00 dan 23:00 gacha, ayollar zali 08:00 dan 21:00 gacha ishlaydi. Yakshanba dam olish kuni. Ayollar zali abonementi haftada 3 kunga, kunlarni oʻzingiz tanlaysiz."
   }
  },
  {
@@ -20309,7 +20352,17 @@
    "ru": "Ташкент, улица Шарафабад, 15, ЖК Imperial, блок Б2, цокольный этаж",
    "uz": "Toshkent, Sharafabad koʻchasi, 15, Imperial turar joy majmuasi, B2 blok, sokol qavati"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 90 829 95 93",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/soulme.uz/",
@@ -25717,14 +25770,48 @@
    "martial"
   ],
   "address": {
-   "ru": "Ташкент, улица Лабзак, 94",
-   "uz": "Toshkent, Labzak koʻchasi, 94"
+   "ru": "Ташкент, улица Лабзак, 95",
+   "uz": "Toshkent, Labzak koʻchasi, 95"
   },
   "hours": [],
   "phone": "+998 99 840 24 74",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/underground__gym/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/underground__gym/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "абонемент на месяц",
+     "uz": "bir oylik abonement"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/underground__gym/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3000000,
+    "source": "https://www.instagram.com/underground__gym/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "годовой абонемент с тренером",
+     "uz": "murabbiy bilan yillik abonement"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1774-underground-gym-лабзак",
    "checked": "2026-12-14"
