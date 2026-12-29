@@ -79,6 +79,10 @@
    {
     "u": "/uz/lyudi/nodirbek-yakubboev/",
     "t": "Nodirbek Yoqubboyev"
+   },
+   {
+    "u": "/uz/lyudi/shamsiddin-vokhidov/",
+    "t": "Shamsiddin Vohidov: biografiyasi"
    }
   ]
  },
@@ -158,6 +162,10 @@
    {
     "u": "/uz/lyudi/nodirbek-yakubboev/",
     "t": "Nodirbek Yoqubboyev"
+   },
+   {
+    "u": "/uz/lyudi/shamsiddin-vokhidov/",
+    "t": "Shamsiddin Vohidov: biografiyasi"
    }
   ]
  },
@@ -245,10 +253,10 @@
   "sport": "Futbol",
   "line": "«Manchester Siti» va Oʻzbekiston terma jamoasi himoyachisi, APLdagi birinchi oʻzbek.",
   "why": "Angliya Premyer-ligasidagi birinchi oʻzbek futbolchisi: 2025-yil yanvarida «Manchester Siti»ga oʻtgan.",
-  "seo_title": "Abduqodir Xusanov: «Manchester Siti» himoyachisi",
-  "seo_desc": "Abduqodir Xusanov — APLdagi birinchi oʻzbek: 2025-yildan «Manchester Siti» himoyachisi, shartnoma 2031-yilgacha. Boʻyi 186 sm, 22 yosh, JCH-2026.",
+  "seo_title": "Abduqodir Xusanov: boyi 186 sm, yoshi, «Manchester Siti»",
+  "seo_desc": "Abduqodir Xusanovning boʻyi — 186 sm (1,86 m), 22 yoshda. 2025-yildan «Manchester Siti» himoyachisi, APLdagi birinchi oʻzbek, shartnoma 2031-yilgacha.",
   "bio": [
-   "Abduqodir Xusanov — toshkentlik markaziy himoyachi. 2025-yil 20-yanvarda u «Manchester Siti»ga oʻtdi va Angliya Premyer-ligasidagi birinchi oʻzbek futbolchisi boʻldi. OAV maʼlumotlariga koʻra, transfer summasi taxminan 40 mln yevro. 2026-yil yozida klub u bilan shartnomani 2031-yilgacha uzaytirdi.",
+   "Abduqodir Xusanov — toshkentlik markaziy himoyachi, boʻyi 186 sm (1,86 m), 2004-yil 29-fevralda tugʻilgan. 2025-yil 20-yanvarda u «Manchester Siti»ga oʻtdi va Angliya Premyer-ligasidagi birinchi oʻzbek futbolchisi boʻldi. OAV maʼlumotlariga koʻra, transfer summasi taxminan 40 mln yevro. 2026-yil yozida klub u bilan shartnomani 2031-yilgacha uzaytirdi.",
    "Xusanov — «Bunyodkor» tarbiyalanuvchisi. Kattalar faoliyatini 2022-yilda Belarusning «Energetik-BGU» klubida boshlagan va darhol chempionatning ramziy jamoasiga kirgan. 2023-yilda Fransiyaning «Lans» klubiga oʻtib, Liga 1 dagi birinchi oʻzbek, keyin esa Chempionlar ligasidagi eng yosh oʻzbek boʻldi.",
    "Oʻzbekiston terma jamoasida 2023-yildan beri oʻynaydi: 2023-yilgi Osiyo kubogida qatnashgan, jamoaga tarixda birinchi marta jahon chempionatiga chiqishga yordam bergan va JCH-2026 da maydonga tushgan. «Siti» bilan 2025/26 mavsumida Angliya kubogi va Liga kubogini yutgan."
   ],
@@ -301,7 +309,11 @@
    },
    {
     "q": "Xusanovning boʻyi qancha?",
-    "a": "186 sm — inglizcha va ruscha Vikipediyada shunday koʻrsatilgan."
+    "a": "186 sm, yaʼni 1,86 m — inglizcha va ruscha Vikipediyada shunday koʻrsatilgan. Vaznini klub ham, Vikipediya ham eʼlon qilmagan."
+   },
+   {
+    "q": "Xusanov Oʻzbekiston terma jamoasidagi eng baland futbolchimi?",
+    "a": "Yoʻq. Formadadagi terma jamoa oʻyinchilaridan faqat Eldor Shomurodov baland (190 sm). Himoyachi Rustam Ashurmatovning boʻyi ham 186 sm, Umar Eshmurodov va darvozabon Oʻtkir Yusupovniki — 185 sm, Abbosbek Fayzullayevniki — 167 sm."
    },
    {
     "q": "Abduqodir Xusanov uylanganmi?",
@@ -320,6 +332,10 @@
    {
     "u": "/uz/lyudi/eldor-shomurodov/",
     "t": "Eldor Shomurodov"
+   },
+   {
+    "u": "/uz/lyudi/rustam-ashurmatov/",
+    "t": "Rustam Ashurmatov"
    }
   ]
  },
@@ -1427,6 +1443,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/abdukodir-khusanov/",
+    "t": "Abduqodir Xusanov: boʻyi, klubi"
    }
   ],
   "tables": [
@@ -1668,6 +1688,10 @@
    {
     "u": "/uz/lyudi/eldor-shomurodov/",
     "t": "Eldor Shomurodov"
+   },
+   {
+    "u": "/uz/lyudi/abdukodir-khusanov/",
+    "t": "Abduqodir Xusanov: boʻyi, klubi"
    }
   ]
  },
@@ -1751,6 +1775,10 @@
    {
     "u": "/uz/lyudi/eldor-shomurodov/",
     "t": "Eldor Shomurodov"
+   },
+   {
+    "u": "/uz/lyudi/abdukodir-khusanov/",
+    "t": "Abduqodir Xusanov: boʻyi, klubi"
    }
   ]
  },
@@ -1834,6 +1862,10 @@
    {
     "u": "/uz/lyudi/eldor-shomurodov/",
     "t": "Eldor Shomurodov"
+   },
+   {
+    "u": "/uz/lyudi/abdukodir-khusanov/",
+    "t": "Abduqodir Xusanov: boʻyi, klubi"
    }
   ]
  },
@@ -2776,6 +2808,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/shamsiddin-vokhidov/",
+    "t": "Shamsiddin Vohidov: biografiyasi"
    }
   ],
   "tables": [
@@ -2867,10 +2903,10 @@
   "sport": "Shaxmat",
   "line": "16 yoshida Karlsenni yutgan grossmeyster, 2023-yilgi Osiyo chempioni.",
   "why": "Grossmeyster, 16 yoshida 2018-yilgi tezkor shaxmat boʻyicha jahon chempionatida Magnus Karlsenni yutgan, 2023-yilgi Osiyo chempioni, 2022-yilgi Olimpiada chempioni (Oʻzbekiston terma jamoasi tarkibida).",
-  "seo_title": "Shamsiddin Vohidov (Vokhidov): grossmeyster, shaxmat",
-  "seo_desc": "Shamsiddin Vohidov — grossmeyster, 16 yoshida Karlsenni yutgan, 2023-yilgi Osiyo chempioni, 2022-yilgi Olimpiada chempioni. Yoshi, reytingi.",
+  "seo_title": "Shamsiddin Vohidov: grossmeyster biografiyasi, FIDE reytingi",
+  "seo_desc": "Shamsiddin Vohidov, 24 yosh: 2020-yildan grossmeyster, 16 yoshida Karlsenni yutgan, 2023-yilgi Osiyo va 2022-yilgi Olimpiada chempioni. FIDE reytingi 2627.",
   "bio": [
-   "Shamsiddin Vohidov (Shamsiddin Vokhidov) — oʻzbekistonlik shaxmatchi, 2020-yildan grossmeyster. Xalqaro usta unvonini 2016-yilda olgan, undan bir yil oldin, 2015-yilda, 14 yoshgacha boʻlganlar oʻrtasida jahon chempioni boʻlgan.",
+   "Shamsiddin Vohidov (Shamsiddin Vokhidov) — oʻzbekistonlik shaxmatchi, 2002-yil 11-yanvarda tugʻilgan, 2020-yildan grossmeyster. Xalqaro usta unvonini 2016-yilda olgan, undan bir yil oldin, 2015-yilda, 14 yoshgacha boʻlganlar oʻrtasida jahon chempioni boʻlgan.",
    "U haqida eng koʻp 2018-yilda gapirishdi: tezkor shaxmat boʻyicha jahon chempionatida 16 yoshli Vohidov jahon chempioni Magnus Karlsenni yutgan. 2021-yilda onlayn Osiyo chempionatida gʻolib chiqib, Jahon kubogiga yoʻl olgan: birinchi bosqichda Luka Paychadzeni yenggan, ikkinchisida Sergey Karyakinga yutqazgan.",
    "2022-yilda Vohidov Chennaydagi Shaxmat olimpiadasida gʻolib boʻlgan Oʻzbekiston terma jamoasi tarkibida edi, 2022-yilgi Osiyo oʻyinlarida esa jamoa bronza olgan. 2023-yilda Olmaotada Osiyo chempioni boʻlgan. 2026-yil iyunida UzChess Cup Masters turnirida Muhiddin Madaminov bilan birinchi oʻrinni boʻlishgan, ammo blits pley-offda 0:2 hisobida yutqazib, ikkinchi boʻlgan."
   ],
@@ -2918,6 +2954,10 @@
   ],
   "faq": [
    {
+    "q": "Shamsiddin Vohidov biografiyasi qisqacha",
+    "a": "2002 — 11-yanvarda tugʻilgan. 2015 — 14 yoshgacha boʻlganlar oʻrtasida jahon chempioni. 2016 — xalqaro usta. 2018 — 16 yoshida tezkor shaxmat jahon chempionatida Magnus Karlsenni yutgan. 2020 — grossmeyster. 2021 — onlayn Osiyo chempioni, Jahon kubogi. 2022 — terma jamoa bilan Olimpiada oltini. 2023 — Olmaotada Osiyo chempioni. 2026 — UzChess Cup Mastersda ikkinchi oʻrin."
+   },
+   {
     "q": "Shamsiddin Vohidov necha yoshda?",
     "a": "Inglizcha Vikipediyaga koʻra, u 2002-yil 11-yanvarda tugʻilgan, 2026-yil dekabr holatiga 24 yoshda."
    },
@@ -2928,6 +2968,10 @@
    {
     "q": "Shamsiddin Vohidovning qanday unvonlari bor?",
     "a": "Grossmeyster (2020), 14 yoshgacha jahon chempioni (2015), 2023-yilgi Osiyo chempioni, 2022-yilgi Olimpiada chempioni (Oʻzbekiston terma jamoasi tarkibida)."
+   },
+   {
+    "q": "Vohidov 2026-yilda qancha mukofot puli ishlagan?",
+    "a": "World Chess mukofotlar reytingiga koʻra (Gazeta.uz maʼlumoti), 2026-yil 24-dekabr holatiga — 19 551 dollar, dunyoda 95-oʻrin. Homiylik shartnomalari hisobga olinmagan."
    }
   ],
   "links": [
@@ -2938,6 +2982,10 @@
    {
     "u": "/uz/lyudi/nodirbek-yakubboev/",
     "t": "Nodirbek Yoqubboyev"
+   },
+   {
+    "u": "/uz/lyudi/mukhiddin-madaminov/",
+    "t": "Muhiddin Madaminov"
    }
   ]
  },
@@ -3021,6 +3069,10 @@
    {
     "u": "/uz/lyudi/nodirbek-yakubboev/",
     "t": "Nodirbek Yoqubboyev"
+   },
+   {
+    "u": "/uz/lyudi/shamsiddin-vokhidov/",
+    "t": "Shamsiddin Vohidov: biografiyasi"
    }
   ]
  },
@@ -6106,6 +6158,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/shamsiddin-vokhidov/",
+    "t": "Shamsiddin Vohidov: biografiyasi"
    }
   ]
  },
@@ -7041,6 +7097,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/abdukodir-khusanov/",
+    "t": "Abduqodir Xusanov: boʻyi, klubi"
    }
   ],
   "sport": "Futbol"
@@ -7254,6 +7314,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/abdukodir-khusanov/",
+    "t": "Abduqodir Xusanov: boʻyi, klubi"
    }
   ],
   "sport": "Futbol"
