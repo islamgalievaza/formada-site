@@ -4487,6 +4487,28 @@
      "ru": "цена от, с ограничением по времени посещения",
      "uz": "boshlangʻich narx, tashrif vaqti cheklangan"
     }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/xfit_samarkand/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "без ограничения по времени",
+     "uz": "vaqt cheklovisiz"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/xfit_samarkand/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
+    }
    }
   ],
   "source": {
@@ -4506,8 +4528,8 @@
    "shower"
   ],
   "priceNote": {
-   "ru": "Абонементы от 500 000 сум. Есть зал с грушами и разовые занятия, групповых нет. Воскресенье выходной.",
-   "uz": "Abonementlar 500 000 soʻmdan. Boks qoplari bor zal va bir martalik mashgʻulotlar bor, guruh mashgʻulotlari yoʻq. Yakshanba dam olish kuni."
+   "ru": "Есть зал с грушами, групповых занятий нет. Воскресенье выходной.",
+   "uz": "Boks qoplari bor zal bor, guruh mashgʻulotlari yoʻq. Yakshanba dam olish kuni."
   }
  },
  {
@@ -16026,8 +16048,8 @@
    "music"
   ],
   "priceNote": {
-   "ru": "Мужской зал работает с 06:00 до 23:00, женский с 08:00 до 21:00. Воскресенье выходной. Абонемент женского зала на 3 дня в неделю, дни выбираете сами.",
-   "uz": "Erkaklar zali 06:00 dan 23:00 gacha, ayollar zali 08:00 dan 21:00 gacha ishlaydi. Yakshanba dam olish kuni. Ayollar zali abonementi haftada 3 kunga, kunlarni oʻzingiz tanlaysiz."
+   "ru": "В мужской зал звоните по номеру 98 300 80 08, в женский 33 760 80 08. Мужской зал работает с 06:00 до 23:00, женский с 08:00 до 21:00. Воскресенье выходной. Абонемент женского зала на 3 дня в неделю, дни выбираете сами.",
+   "uz": "Erkaklar zali telefoni 98 300 80 08, ayollar zali telefoni 33 760 80 08. Erkaklar zali 06:00 dan 23:00 gacha, ayollar zali 08:00 dan 21:00 gacha ishlaydi. Yakshanba dam olish kuni. Ayollar zali abonementi haftada 3 kunga, kunlarni oʻzingiz tanlaysiz."
   }
  },
  {
@@ -37307,12 +37329,21 @@
     "close": "21:00"
    },
    {
-    "code": "Tu,Th,Sa",
+    "code": "Tu,Th",
     "days": {
-     "ru": "Вт, Чт, Сб",
-     "uz": "Se, Pa, Sha"
+     "ru": "Вт, Чт",
+     "uz": "Se, Pa"
     },
     "open": "16:30",
+    "close": "22:00"
+   },
+   {
+    "code": "Sa",
+    "days": {
+     "ru": "Сб",
+     "uz": "Sha"
+    },
+    "open": "18:30",
     "close": "22:00"
    }
   ],
@@ -37347,8 +37378,8 @@
    "shower"
   ],
   "priceNote": {
-   "ru": "Детей берут с 4 лет. Пн, Ср, Пт: борьба 15:00–16:30 и 19:00–21:00, MMA 16:30–18:30. Вт, Чт, Сб: MMA 16:30–18:30 и 20:00–22:00, детская MMA 18:30–20:00. Воскресенье выходной.",
-   "uz": "Bolalarni 4 yoshdan qabul qilishadi. Du, Cho, Ju: kurash 15:00–16:30 va 19:00–21:00, MMA 16:30–18:30. Se, Pa, Sha: MMA 16:30–18:30 va 20:00–22:00, bolalar MMA 18:30–20:00. Yakshanba dam olish kuni."
+   "ru": "Детей берут с 4 лет. Пн, Ср, Пт: детская борьба 15:00–16:30, MMA 16:30–18:30, борьба 19:00–21:00. Вт, Чт: MMA 16:30–18:30 и 20:00–22:00, детская MMA 18:30–20:00. Сб: детская MMA 18:30–20:00, MMA 20:00–22:00. Телефоны тренеров: MMA 90 346 89 29 и 90 799 90 00, борьба 99 864 31 13, детская MMA 93 513 09 99.",
+   "uz": "Bolalarni 4 yoshdan qabul qilishadi. Du, Cho, Ju: bolalar kurashi 15:00–16:30, MMA 16:30–18:30, kurash 19:00–21:00. Se, Pa: MMA 16:30–18:30 va 20:00–22:00, bolalar MMA 18:30–20:00. Sha: bolalar MMA 18:30–20:00, MMA 20:00–22:00. Murabbiylar telefoni: MMA 90 346 89 29 va 90 799 90 00, kurash 99 864 31 13, bolalar MMA 93 513 09 99."
   }
  },
  {
@@ -37402,6 +37433,17 @@
     }
    },
    {
+    "kind": "month",
+    "amount": 800000,
+    "source": "https://www.instagram.com/venom_gym1/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, можно ходить каждый день",
+     "uz": "VIP, har kuni kelish mumkin"
+    }
+   },
+   {
     "kind": "single",
     "amount": 100000,
     "source": "https://www.instagram.com/venom_gym1/",
@@ -37429,11 +37471,7 @@
    "ac",
    "music",
    "hairdryer"
-  ],
-  "priceNote": {
-   "ru": "Есть и абонемент за 800 000 сумов. Чем он отличается, уточните в клубе.",
-   "uz": "800 000 soʻmlik abonement ham bor. Farqini klubdan aniqlashtiring."
-  }
+  ]
  },
  {
   "slug": "fitness-embassy-yunusobod",

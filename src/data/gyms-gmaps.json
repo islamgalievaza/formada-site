@@ -4561,24 +4561,58 @@
    "gym"
   ],
   "address": {
-   "ru": "Chehov ko'chasi 10, Toshkent",
-   "uz": "Chehov ko'chasi 10, Toshkent"
+   "ru": "Ташкент, улица Фидокор, 10",
+   "uz": "Toshkent, Fidokor koʻchasi, 10"
   },
   "hours": [
    {
-    "code": "Mo-Sa",
+    "code": "Mo,We,Fr",
     "days": {
-     "ru": "Пн–Сб",
-     "uz": "Du–Sh"
+     "ru": "Пн, Ср, Пт",
+     "uz": "Du, Cho, Ju"
     },
     "open": "09:00",
     "close": "21:00"
    }
   ],
-  "phone": "+998 99 008 32 23",
+  "phone": "+998 77 012 38 23",
   "bookingUrl": null,
-  "instagram": "https://instagram.com/anneta_pump?igshid=i2qpvhmptu60",
-  "prices": [],
+  "instagram": "https://www.instagram.com/anneta_pump/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/anneta_pump/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "12 занятий",
+     "uz": "12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 150000,
+    "source": "https://www.instagram.com/anneta_pump/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "разовое занятие",
+     "uz": "bir martalik mashgʻulot"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 250000,
+    "source": "https://www.instagram.com/anneta_pump/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "индивидуальное занятие",
+     "uz": "individual mashgʻulot"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Anneta%20Pump%20Studio&query_place_id=ChIJVWeIIgqLrjgRAVdzZyPWKyo",
    "checked": "2026-12-14"
@@ -4595,6 +4629,10 @@
    "rating": null,
    "reviews": null,
    "checked": "2026-12-14"
+  },
+  "priceNote": {
+   "ru": "Тренировки начинаются в 9:00, 10:00, 12:00, 13:00, 18:00, 19:00 и 20:00. Есть группы Body Pump и для начинающих.",
+   "uz": "Mashgʻulotlar 9:00, 10:00, 12:00, 13:00, 18:00, 19:00 va 20:00 da boshlanadi. Body Pump va yangi boshlovchilar guruhlari bor."
   }
  },
  {
