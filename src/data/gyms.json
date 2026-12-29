@@ -5960,7 +5960,30 @@
   "phone": "+998 93 630 26 04",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/and_2_son_sport_maktab_press/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/and_2_son_sport_maktab_press/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "занятия с тренером, от 300 000 до 450 000",
+     "uz": "murabbiy bilan mashgʻulotlar, 300 000 dan 450 000 gacha"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 25000,
+    "source": "https://www.instagram.com/and_2_son_sport_maktab_press/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "разовый вход, от 25 000 до 30 000",
+     "uz": "bir martalik kirish, 25 000 dan 30 000 gacha"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/andijan/studios/2042-бассейн-дельфин-спортивной-школы-2-гандижан",
    "checked": "2026-12-14"
@@ -5972,8 +5995,8 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "С 06:00 до 20:00 идут занятия, по разовой оплате пускают с 20:00 до 22:00. Летом разовый вход открыт весь день. Возраст: от 6 лет.",
-   "uz": "06:00 dan 20:00 gacha mashgʻulotlar oʻtadi, bir martalik toʻlov bilan 20:00 dan 22:00 gacha kirish mumkin. Yozda bir martalik kirish kun davomida ochiq. Yosh: 6 yoshdan."
+   "ru": "С 06:00 до 20:00 идут занятия, по разовой оплате пускают с 20:00 до 22:00. Летом разовый вход открыт весь день. Возраст: от 6 лет. Без тренера месяц стоит по-другому, сумму подскажут в школе.",
+   "uz": "06:00 dan 20:00 gacha mashgʻulotlar oʻtadi, bir martalik toʻlov bilan 20:00 dan 22:00 gacha kirish mumkin. Yozda bir martalik kirish kun davomida ochiq. Yosh: 6 yoshdan. Murabbiysiz oylik toʻlov boshqacha, summasini maktabda aytishadi."
   }
  },
  {
@@ -15903,10 +15926,44 @@
    "uz": "Toshkent, Sherozi koʻchasi, 41, Erkaklar zali 2-qavat, kirish chap tomondan / Ayollar zali 3-qavat, kirish binoning old tomonidan"
   },
   "hours": [],
-  "phone": "+998 98 300 80 08",
+  "phone": "+998 33 760 80 08",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/mensfit_uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "Lady Fit, дневной, вход с 08:00 до 16:00",
+     "uz": "Lady Fit, kunduzgi, kirish 08:00 dan 16:00 gacha"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 650000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "Lady Fit, вход с 08:00 до 21:00",
+     "uz": "Lady Fit, kirish 08:00 dan 21:00 gacha"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 800000,
+    "source": "https://www.instagram.com/lady_fit_uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "услуги тренера",
+     "uz": "murabbiy xizmati"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/61-mens-fit-lady-fit",
    "checked": "2026-12-14"
@@ -15924,7 +15981,11 @@
    "ac",
    "shower",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цены женского зала. Абонемент на 3 дня в неделю, дни выбираете сами. Зал работает с 08:00 до 21:00. Цены мужского зала уточняем.",
+   "uz": "Ayollar zali narxlari. Abonement haftada 3 kunga, kunlarni oʻzingiz tanlaysiz. Zal 08:00 dan 21:00 gacha ishlaydi. Erkaklar zali narxlarini aniqlashtiryapmiz."
+  }
  },
  {
   "slug": "xonsaroy-fitness",
