@@ -37324,14 +37324,56 @@
    "gym"
   ],
   "address": {
-   "ru": "Ташкент, улица Авлиё-Ота",
-   "uz": "Toshkent, Avliyo-Ota koʻchasi"
+   "ru": "Ташкент, улица Мирабад, 39Б",
+   "uz": "Toshkent, Mirobod koʻchasi, 39B"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   },
+   {
+    "code": "Su",
+    "days": {
+     "ru": "Вс",
+     "uz": "Ya"
+    },
+    "open": "10:00",
+    "close": "20:00"
+   }
+  ],
   "phone": "+998 91 225 55 24",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/venom_gym1/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/venom_gym1/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "12 занятий в месяц",
+     "uz": "oyiga 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 100000,
+    "source": "https://www.instagram.com/venom_gym1/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2497-venom-gym",
    "checked": "2026-12-14"
@@ -37348,7 +37390,11 @@
    "ac",
    "music",
    "hairdryer"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Есть и абонемент за 800 000 сумов. Чем он отличается, уточните в клубе.",
+   "uz": "800 000 soʻmlik abonement ham bor. Farqini klubdan aniqlashtiring."
+  }
  },
  {
   "slug": "fitness-embassy-yunusobod",
