@@ -17,7 +17,7 @@ sources:
     url: https://upl.uz/sport/69378-news.html
   - title: "Upl.uz: Получит ли Бибисара Асаубаева гражданство Узбекистана? Синдаров ответил на этот вопрос"
     url: https://upl.uz/sport/69371-news.html
-draft: true
+draft: false
 ---
 
 Oʻzbekistonlik shaxmatchi Nilufarxon Imomquziyeva Istanbuldagi rapid (tezkor shaxmat: bir partiyaga taxminan 15 daqiqa beriladi) jahon chempionatining uchinchi turida blits boʻyicha uch karra jahon chempioni Bibisara Asaubayevani yutdi. Bu haqda Upl.uz xabar beradi; uning maʼlumotiga koʻra, Imomquziyevaga 16 yosh.
@@ -34,4 +34,4 @@ Upl.uz jahon chempioni Javohir Sindarovning soʻzlarini ham keltiradi. U Asaubay
 
 ## Xulosamiz
 
-Imomquziyeva uchun bu turnirdagi hozirgacha eng yaxshi partiya: 360 punkt kuchli raqibni yutdi va jadvalda uni quvib yetdi. Bizningcha, bitta gʻalaba karyera uchun bashorat emas, ammo bunday partiyalar koʻzga tashlanadi va bu ismga eʼtibor berish kerak. Sindarovning fuqarolik haqidagi soʻzlari pozitsiya, oʻtish haqidagi yangilik emas. Hozircha bu Asaubayevaning shaxsiy ishi. Abdusattorovning turnirdagi natijasi [alohida maqolada](/uz/articles/abdusattorov-4-mesto-chm-rapid-2026), Sindarovning toʻy rejalari [bu yerda](/uz/articles/sindarov-planiruet-zhenitsya-na-asaubaevoy-2027).
+Imomquziyeva uchun bu turnirdagi hozirgacha eng yaxshi partiya: 360 punkt kuchli raqibni yutdi va jadvalda uni quvib yetdi. Bizningcha, bitta gʻalaba karyera uchun bashorat emas, ammo bunday partiyalar koʻzga tashlanadi va bu ismga eʼtibor berish kerak. Sindarovning fuqarolik haqidagi soʻzlari pozitsiya, oʻtish haqidagi yangilik emas. Hozircha bu Asaubayevaning shaxsiy ishi. Abdusattorovning turnirdagi natijasi alohida maqolada, Sindarovning toʻy rejalari [bu yerda](/uz/zhurnal/sindarov-planiruet-zhenitsya-na-asaubaevoy-2027).
