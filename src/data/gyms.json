@@ -26072,8 +26072,119 @@
   "hours": [],
   "phone": "+998 93 520 85 85",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/gladiatorgym.uz/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 06:00 до 16:00",
+     "uz": "kirish 06:00 dan 16:00 gacha"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 16:00 до 00:00",
+     "uz": "kirish 16:00 dan 00:00 gacha"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 700000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 06:00 до 16:00",
+     "uz": "kirish 06:00 dan 16:00 gacha"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 850000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 16:00 до 00:00",
+     "uz": "kirish 16:00 dan 00:00 gacha"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 06:00 до 16:00",
+     "uz": "kirish 06:00 dan 16:00 gacha"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1400000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 16:00 до 00:00",
+     "uz": "kirish 16:00 dan 00:00 gacha"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2200000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 06:00 до 16:00",
+     "uz": "kirish 06:00 dan 16:00 gacha"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "вход с 16:00 до 00:00",
+     "uz": "kirish 16:00 dan 00:00 gacha"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 450000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, вход с 06:00 до 16:00",
+     "uz": "VIP, kirish 06:00 dan 16:00 gacha"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 550000,
+    "source": "https://www.instagram.com/gladiatorgym.uz/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "VIP, вход с 16:00 до 00:00",
+     "uz": "VIP, kirish 16:00 dan 00:00 gacha"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1791-тренажерный-зал-gladiator",
    "checked": "2026-12-14"
@@ -26093,7 +26204,11 @@
    "shower",
    "hairdryer",
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Цена зависит от времени посещения: до 16:00 дешевле.",
+   "uz": "Narx tashrif vaqtiga bogʻliq: 16:00 gacha arzonroq."
+  }
  },
  {
   "slug": "sevora-centre",
