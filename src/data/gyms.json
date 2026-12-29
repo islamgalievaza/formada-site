@@ -33631,8 +33631,19 @@
     "checked": "2026-12-29",
     "byClub": true,
     "note": {
-     "ru": "занятия с тренером",
-     "uz": "murabbiy bilan mashgʻulotlar"
+     "ru": "12 тренировок с тренером",
+     "uz": "murabbiy bilan 12 mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/anteyfit/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "разовое посещение",
+     "uz": "bir martalik tashrif"
     }
    }
   ],
