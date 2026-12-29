@@ -4456,18 +4456,39 @@
   "city": "samarkand",
   "types": [
    "gym",
-   "boxing",
-   "group"
+   "boxing"
   ],
   "address": {
    "ru": "Самарканд, ул. Алишера Навои, 33",
    "uz": "Samarqand, Alisher Navoiy koʻchasi, 33"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Sa",
+    "days": {
+     "ru": "Пн–Сб",
+     "uz": "Du–Sha"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 93 999 03 43",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/xfit_samarkand/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/xfit_samarkand/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "цена от",
+     "uz": "boshlangʻich narx"
+    }
+   }
+  ],
   "source": {
    "url": "https://yandex.uz/maps/org/xakimov_fit/98815487253/",
    "checked": "2026-12-14"
@@ -4483,7 +4504,11 @@
    "hairdryer",
    "music",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Абонементы от 500 000 сум. Есть зал с грушами и разовые занятия, групповых нет. Воскресенье выходной.",
+   "uz": "Abonementlar 500 000 soʻmdan. Boks qoplari bor zal va bir martalik mashgʻulotlar bor, guruh mashgʻulotlari yoʻq. Yakshanba dam olish kuni."
+  }
  },
  {
   "slug": "arya-fitness-samarkand",
@@ -14995,10 +15020,20 @@
    "ru": "Ташкент, улица Аль-Хорезми, 66/9",
    "uz": "Toshkent, Al-Xorazmiy koʻchasi, 66/9"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "11:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 94 994 47 07",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/pingpong_dev/",
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/32-ping-pong-dev",
@@ -15013,7 +15048,11 @@
   "amenities": [
    "parking",
    "music"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Есть занятия с тренером и с роботом. Турнир для любителей раз в две недели. На Новый год клуб закрыт.",
+   "uz": "Murabbiy va robot bilan mashgʻulotlar bor. Havaskorlar musobaqasi ikki haftada bir oʻtadi. Yangi yilda klub yopiq."
+  }
  },
  {
   "slug": "ayub-team-sergeli",
@@ -33235,8 +33274,8 @@
   },
   "women": true,
   "priceNote": {
-   "ru": "Женский фитнес. Пробная тренировка бесплатно. Занятия в 9:00–11:00, 16:00–18:00 и 18:00–20:00.",
-   "uz": "Ayollar fitnesi. Sinov mashgʻuloti bepul. Mashgʻulotlar 9:00–11:00, 16:00–18:00 va 18:00–20:00 da."
+   "ru": "Женский фитнес. Пробная тренировка бесплатно. Занятия в 9:00–11:00, 16:00–18:00 и 18:00–20:00. Воскресенье выходной.",
+   "uz": "Ayollar fitnesi. Sinov mashgʻuloti bepul. Mashgʻulotlar 9:00–11:00, 16:00–18:00 va 18:00–20:00 da. Yakshanba dam olish kuni."
   }
  },
  {
@@ -33559,11 +33598,44 @@
    "ru": "Ташкентская обл., Янгибазар, улица Мустакиллик, 80",
    "uz": "Toshkent viloyati, Yangibazar, Mustaqillik koʻchasi, 80"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "24:00"
+   }
+  ],
   "phone": "+998 93 260 64 14",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/anteyfit/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/anteyfit/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "12 посещений",
+     "uz": "12 tashrif"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/anteyfit/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "занятия с тренером",
+     "uz": "murabbiy bilan mashgʻulotlar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2273-antey-fit",
    "checked": "2026-12-14"
@@ -33573,6 +33645,10 @@
    "lat": 41.313704,
    "lon": 69.530825,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "С 1 января 2027 года клуб работает без выходных.",
+   "uz": "2027-yil 1-yanvardan klub dam olish kunlarisiz ishlaydi."
   }
  },
  {
