@@ -5946,10 +5946,20 @@
    "ru": "Андижан, улица Нодира, 40",
    "uz": "Andijon, Nodira koʻchasi, 40"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "06:00",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 93 630 26 04",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/and_2_son_sport_maktab_press/",
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/andijan/studios/2042-бассейн-дельфин-спортивной-школы-2-гандижан",
@@ -5960,6 +5970,10 @@
    "lat": 40.746206,
    "lon": 72.336869,
    "exact": true
+  },
+  "priceNote": {
+   "ru": "С 06:00 до 20:00 идут занятия, по разовой оплате пускают с 20:00 до 22:00. Летом разовый вход открыт весь день. Возраст: от 6 лет.",
+   "uz": "06:00 dan 20:00 gacha mashgʻulotlar oʻtadi, bir martalik toʻlov bilan 20:00 dan 22:00 gacha kirish mumkin. Yozda bir martalik kirish kun davomida ochiq. Yosh: 6 yoshdan."
   }
  },
  {
