@@ -15,7 +15,7 @@ date: 2026-12-29
 sources:
   - title: "Daryo: Синдаров и Карлсен могут встретиться на турнире в Барселоне"
     url: https://daryo.uz/ru/2026/12/29/sindarov-i-karlsen-mogut-vstretitsya-na-turnire-v-barselone/
-draft: true
+draft: false
 ---
 
 Магнус Карлсен сыграет на турнире MOVE Cup в Барселоне. Жавохир Синдаров тоже хочет там выступить, но по данным Daryo его участие пока официально не подтверждено.

@@ -2,7 +2,7 @@
 lang: uz
 slug: korotko-andizhan-boake-chalasan-proliga-29-12
 title: "Qisqacha: «Andijon» Boake bilan xayrlashdi, Chalasan — muxlislar tanlovida eng yaxshi"
-seo_title: "«Andijon»: Boake ketdi, Chalasan muxlislar ovozida 2026-yil eng yaxshisi"
+seo_title: "«Andijon»: Boake ketdi, Chalasan — 2026-yilning eng yaxshisi"
 description: "28–29-dekabr futbol yangiliklari: «Andijon» hujumchi Martin Boake bilan shartnomani yakunladi, muxlislar Nemanya Chalasanni tanladi, Pro-liga eng yaxshi futbolchini aytdi."
 kicker: "Futbol"
 summary:

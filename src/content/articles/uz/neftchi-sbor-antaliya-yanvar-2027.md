@@ -15,7 +15,7 @@ date: 2026-12-29
 sources:
   - title: "«Neftchi» PFK (Instagram): Antalya yigʻini"
     url: https://www.instagram.com/p/DhhZMF3gPoU/
-draft: true
+draft: false
 ---
 
 Fargʻonaning «Neftchi» klubi Turkiyaning Antalya shahrida oʻquv-mashgʻulot yigʻinini oʻtkazadi. Klub Instagramda xabar berishicha, yigʻin 6-yanvardan 31-yanvargacha davom etadi.
@@ -24,7 +24,7 @@ Shu vaqt ichida beshta nazorat uchrashuvi rejalashtirilgan. «Neftchi» 16-yanva
 
 Klub maʼlumotiga koʻra, yigʻin yangi mavsumga hamda AFK Elita Chempionlar ligasidagi «Al-Ahli» (9-fevral) va «Al-Qodisiya» (15-fevral) bilan oʻyinlarga tayyorgarlikning muhim bosqichi hisoblanadi. Biz klub postini qayta aytib beryapmiz, oʻzimizdan hech narsa qoʻshmayapmiz.
 
-Oʻqing: [«Neftchi» Nihad Pejkovichni jamoaga oldi](/uz/zhurnal/neftchi-pejkovich-trener-vratarey/) va [Martin Magister](/uz/zhurnal/neftchi-magister-pomoschnik-ismoilova/).
+Oʻqing: [Martin Magister](/uz/zhurnal/neftchi-magister-pomoschnik-ismoilova/).
 
 ## Tahririyat xulosasi
 
