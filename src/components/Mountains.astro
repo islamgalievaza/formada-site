@@ -9,7 +9,7 @@ const { lang } = Astro.props;
 const ru = lang === 'ru';
 const s = (n: number) => som(lang, n);
 const need = g.skipass[0].adult[0] + g.rent[0].from + g.rent[1].from + g.rent[2].from + g.card;
-const needWe = need - g.skipass[0].adult[0] + g.skipass[0].adult[1];
+const needWe = g.skipass[0].adult[1] + g.rent[0].we + g.rent[1].we + g.rent[2].we + g.card;   // 29.12: в выходные прокат тоже дороже
 const d = new Date(g.checked + 'T00:00:00Z');
 const MON = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
 const upd = ru ? d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/\s*г\.$/, '').replace(/ /g, '\u00a0') : `${d.getUTCFullYear()}-yil ${d.getUTCDate()}-${MON[d.getUTCMonth()]}`;
@@ -17,10 +17,10 @@ const L = ru ? {
   cr: 'Горы', title: 'Амирсой 2026/27: цены на ски-пасс, прокат, уроки, как доехать', desc: `Ски-пасс в Амирсое — от ${s(g.skipass[0].adult[0])} в будни, лыжи или сноуборд напрокат — от ${s(g.rent[0].from)}. Вечернее катание, уроки, тюбинг, дорога из Ташкента, Чимган и Бельдерсай.`,
   h1: 'Горы под Ташкентом: лыжи и сноуборд', lead: `Амирсой работает: день на всех трассах — ${s(g.skipass[0].adult[0])} в будни и ${s(g.skipass[0].adult[1])} в выходные. Если своего снаряжения нет, закладывайте от ${s(need)} на взрослого.`,
   upd: `цены проверены ${upd}`, buy: 'Купить ски-пасс', cams: 'Веб-камеры', cap: 'Склон Амирсоя, март 2026',
-  sum: 'Сколько стоит день без своего снаряжения', sumT: `Ски-пасс, лыжи или сноуборд, ботинки, шлем и магнитная карта: от ${s(need)} в будни и от ${s(needWe)} в выходные. Куртка и штаны напрокат — ещё от ${s(g.rent[3].from + g.rent[4].from)}. Дорога и еда отдельно.`,
+  sum: 'Сколько стоит день без своего снаряжения', sumT: `Ски-пасс, лыжи или сноуборд, ботинки, шлем и магнитная карта: от ${s(need)} в будни и от ${s(needWe)} в выходные. Куртка и штаны напрокат — ещё от ${s(g.rent[3].from + g.rent[4].from)} в будни и от ${s(g.rent[3].we + g.rent[4].we)} в выходные. Дорога и еда отдельно.`,
   pass: 'Ски-пасс Амирсоя', tar: 'Тариф', ad: 'Взрослые 14+', ch: 'Дети 7–14', days: 'будни / выходные', passN: `Детям до 7 лет бесплатно. Магнитная карта — ${s(g.card)}, оплачивается отдельно. Для пенсионеров своя цена, на кассе.`,
   ev: 'Вечернее катание', evT: 'С 18:00 до 22:00 на трассе Oscar, при хорошей погоде. Билет продают до 21:00. Открыта ли трасса сегодня, курорт пишет в своём Telegram-канале.', tg: 'Канал курорта',
-  rent: 'Прокат', rentN: 'Цена за день, самая низкая в каталоге курорта. Для проката возьмите документ.', les: 'Уроки', lesN: 'Прокат и ски-пасс — отдельно. Одному взрослому часовой урок дают с 16:00 до 17:00.', lesB: 'Выбрать время урока',
+  rent: 'Прокат', rentN: 'Цена за день в будни, самая низкая в каталоге курорта; в выходные дороже. Для проката возьмите документ.', les: 'Уроки', lesN: 'Прокат и ски-пасс — отдельно. Одному взрослому часовой урок дают с 16:00 до 17:00.', lesB: 'Выбрать время урока',
   tub: 'Без лыж: тюбинг', tubT: `Горка с 9:00 до 16:00. Взрослые — ${s(g.tubing.adult[0])} в будни и ${s(g.tubing.adult[1])} в выходные, дети от 4 лет — ${s(g.tubing.child[0])} и ${s(g.tubing.child[1])}, младше — бесплатно.`,
   road: 'Как доехать', roadL: ['Около полутора часов на машине от Ташкента, Бостанлыкский район.', 'Бесплатная парковка — внизу, у гондолы Amirsoy Express. Верхняя: 150 000 сум в будни, 200 000 в выходные.', 'Подъёмники работают до 16:00, кассы закрываются за полчаса до последнего подъёма.', `Телефон курорта: ${g.phone}. Лыжный патруль: +998 95 003-22-44.`],
   chim: 'Чимган и Бельдерсай', chimT: 'Оба места в 80–85 км от Ташкента. Чимган чаще выбирают для первых спусков, санок и прогулок, Бельдерсай — для длинных спусков с опытом. Официальных цен на этот сезон мы не нашли, поэтому не публикуем чужие прошлогодние цифры. Перед поездкой позвоните туда и спросите, какой подъёмник работает сегодня.', chCap: 'Трасса в Чимгане, архивное фото',
@@ -29,7 +29,7 @@ const L = ru ? {
   cr: 'Togʻlar', title: 'Amirsoy 2026/27: ski-pass narxi, ijara, darslar va yoʻl', desc: `Amirsoyda ski-pass ish kunlari ${s(g.skipass[0].adult[0])}dan, changʻi yoki snoubord ijarasi ${s(g.rent[0].from)}dan. Kechki uchish, darslar, tyubing, Toshkentdan yoʻl, Chimyon va Beldersoy.`,
   h1: 'Toshkent yaqinidagi togʻlar: changʻi va snoubord', lead: `Amirsoy ishlayapti: barcha trassalarda bir kun — ish kunlari ${s(g.skipass[0].adult[0])}, dam olish kunlari ${s(g.skipass[0].adult[1])}. Oʻz anjomingiz boʻlmasa, bir kattaga ${s(need)}dan hisoblang.`,
   upd: `narxlar ${upd} kuni tekshirildi`, buy: 'Ski-pass olish', cams: 'Veb-kameralar', cap: 'Amirsoy yonbagʻri, 2026-yil mart',
-  sum: 'Anjomsiz bir kun qancha turadi', sumT: `Ski-pass, changʻi yoki snoubord, botinka, shlem va magnit karta: ish kunlari ${s(need)}dan, dam olish kunlari ${s(needWe)}dan. Kurtka va shim ijarasi — yana ${s(g.rent[3].from + g.rent[4].from)}dan. Yoʻl va ovqat alohida.`,
+  sum: 'Anjomsiz bir kun qancha turadi', sumT: `Ski-pass, changʻi yoki snoubord, botinka, shlem va magnit karta: ish kunlari ${s(need)}dan, dam olish kunlari ${s(needWe)}dan. Kurtka va shim ijarasi — yana ish kunlari ${s(g.rent[3].from + g.rent[4].from)}dan, dam olish kunlari ${s(g.rent[3].we + g.rent[4].we)}dan. Yoʻl va ovqat alohida.`,
   pass: 'Amirsoy ski-passi', tar: 'Tarif', ad: 'Kattalar 14+', ch: 'Bolalar 7–14', days: 'ish / dam olish kunlari', passN: `7 yoshgacha bolalarga bepul. Magnit karta — ${s(g.card)}, alohida toʻlanadi. Nafaqaxoʻrlar uchun narx kassada boshqacha.`,
   ev: 'Kechki uchish', evT: 'Ob-havo yaxshi boʻlsa, Oscar trassasida 18:00 dan 22:00 gacha. Chipta 21:00 gacha sotiladi. Trassa bugun ochiqmi — kurort Telegram kanalida yozadi.', tg: 'Kurort kanali',
   rent: 'Ijara', rentN: 'Bir kunlik narx, kurort katalogidagi eng pasti. Ijara uchun hujjat oling.', les: 'Darslar', lesN: 'Ijara va ski-pass alohida. Bir kattaga bir soatlik dars 16:00–17:00 da boʻladi.', lesB: 'Dars vaqtini tanlash',

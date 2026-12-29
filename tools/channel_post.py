@@ -2,6 +2,7 @@
 Запуск: python3 -I tools/channel_post.py "<очередь.json>" [--only id1,id2] [--dry] [--edit — заменить вышедшие посты с полем "edit": message_id]
 Каждый пост: {"id", "text" (HTML Telegram), "photo": путь к картинке или null, "pin": true/false}.
 Видео (23.12): "youtube": ссылка на официальное видео — играет плеером в посте, вместо картинки; "video_key": ключ из Канал/tools/video.py (ig:… | tg:…) — файл скачается в момент выхода.
+Альбом (29.12): "photos": [2–10 путей] вместо "photo" — фото уходят одним постом, текст под ними. "vid": фото | три фото | карточки | заголовок — вид картинки, по нему novosti.py следит за чередованием.
 Опрос (23.12): "poll": {"q": вопрос, "options": [2–10 ответов], "correct": номер с нуля и "explain" — только у викторины}. Рядом с "text" — опрос уходит ответом под пост; без "text" — отдельным постом.
 Звук (23.12): всё уходит тихо; "loud": true — со звуком, не больше 3 в день; "rubric": "срочно" — всегда со звуком; с 23 до 8 — тихо.
 С 07.12 (v1.2, Азамат: «нужно как раньше с картинками», образец — пост про змеиное мясо) пост БЕЗ картинки не уходит:
@@ -35,6 +36,21 @@ def call(method, fields, file=None, field="photo"):
     r = json.load(urllib.request.urlopen(req, timeout=180 if field == "video" else 60))
     if not r.get("ok"):
         raise SystemExit(f"{method}: {r.get('description')}")
+    return r["result"]
+
+def album(fields, files):
+    """Несколько фото одним постом (sendMediaGroup). Подпись — у первого: так Telegram показывает её под всем альбомом. Возвращает список сообщений."""
+    if not 2 <= len(files) <= 10: raise SystemExit(f"в альбоме {len(files)} фото — можно от 2 до 10")
+    media = [{"type": "photo", "media": f"attach://p{i}", **({"caption": fields["caption"], "parse_mode": "HTML"} if i == 0 else {})} for i in range(len(files))]
+    b = uuid.uuid4().hex; body = b""
+    for k, v in {"chat_id": fields["chat_id"], "disable_notification": fields["disable_notification"], "media": json.dumps(media, ensure_ascii=False)}.items():
+        body += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    for i, data in enumerate(files):
+        ext, mime = ("png", "image/png") if data[:4] == b"\x89PNG" else ("jpg", "image/jpeg")
+        body += f'--{b}\r\nContent-Disposition: form-data; name="p{i}"; filename="p{i}.{ext}"\r\nContent-Type: {mime}\r\n\r\n'.encode() + data + b"\r\n"
+    req = urllib.request.Request(API + "sendMediaGroup", data=body + f"--{b}--\r\n".encode(), headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    r = json.load(urllib.request.urlopen(req, timeout=180))
+    if not r.get("ok"): raise SystemExit(f"sendMediaGroup: {r.get('description')}")
     return r["result"]
 
 def strip(t):
@@ -107,7 +123,7 @@ def main():
             continue
         if dry:
             print("DRY", p["id"], len(p.get("text", ""))); continue
-        still = quiet(p, sent); mark = {"rubric": p.get("rubric"), **({} if still else {"loud": True})}
+        still = quiet(p, sent); mark = {"rubric": p.get("rubric"), **({"vid": p["vid"]} if p.get("vid") else {}), **({} if still else {"loud": True})}
         if p.get("poll") and not p.get("text"):   # опрос отдельным постом
             msg = send_poll(p, still)
             sent[p["id"]] = {"message_id": msg["message_id"], "date": msg["date"], "poll_id": msg["message_id"], **mark}
@@ -120,6 +136,9 @@ def main():
             msg = call("sendMessage", {"chat_id": CHAT, "text": cap, "parse_mode": "HTML", "disable_notification": still, "link_preview_options": {"url": p["youtube"], "prefer_large_media": True, "show_above_text": True}})
         elif p.get("video_key"):
             msg = call("sendVideo", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "supports_streaming": "true", "disable_notification": str(still).lower()}, video_file(p["video_key"]), field="video")
+        elif p.get("photos"):
+            msgs = album({"chat_id": CHAT, "caption": cap, "disable_notification": str(still).lower()}, [(ROOT / x).read_bytes() for x in p["photos"]])
+            msg = msgs[0]; mark["ids"] = [m["message_id"] for m in msgs]   # снять альбом = удалить все номера
         else:
             photo = ensure_photo(p)
             msg = call("sendPhoto", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "disable_notification": str(still).lower()}, (ROOT / photo).read_bytes())
