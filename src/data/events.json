@@ -1552,5 +1552,41 @@
   "reg_url": "https://playon.uz/tournaments/cmy756zt6001l01nwf9ze7c7m",
   "source_url": "https://playon.uz/tournaments/cmy756zt6001l01nwf9ze7c7m",
   "source": "PlayOn"
+ },
+ {
+  "id": "new-year-marathon-tashkent-2027",
+  "title": "Второй Ташкентский новогодний марафон",
+  "type": "run",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "11:00",
+  "place": "Аллея ЦУМа, Ташкент",
+  "address": null,
+  "district": null,
+  "price_uzs": 360000,
+  "price_note": "по данным Afisha.uz; организатор объявил закрытие регистрации 28 декабря, уточняйте наличие мест; выдача стартовых 30 декабря 14:00–18:00 на стадионе «Ёшлик»",
+  "level": "all",
+  "desc": "Дистанции 2027 м, 5, 10, 21 и 42 км; массовый старт в 11:00. Каждый финишер получает медаль.",
+  "reg_url": "https://prorun.uz/competition-detail-present/84",
+  "source_url": "https://t.me/marathon_challenge_runclub/453",
+  "source": "ProRun / Afisha.uz"
+ },
+ {
+  "id": "men-golib-run-2027",
+  "title": "Men G‘olib Run: военно-патриотический забег",
+  "type": "run",
+  "date": "2027-01-17",
+  "end_date": null,
+  "time": null,
+  "place": "Ботанический сад имени Ф. Н. Русанова, Ташкент",
+  "address": null,
+  "district": null,
+  "price_uzs": null,
+  "price_note": "цена и дистанции пока не объявлены",
+  "level": "all",
+  "desc": "Забег к 35-летию Вооружённых Сил: на старт выходят военнослужащие, сотрудники силовых структур и все желающие.",
+  "reg_url": "https://prorun.uz/competition-detail-present/87",
+  "source_url": "https://t.me/prorunuz/2905",
+  "source": "ProRun"
  }
 ]
