@@ -7,14 +7,26 @@ import { crumbsLd } from '../../../crumbs';
 import { questionsOf } from '../../../questions';
 
 export const getStaticPaths = langPaths;
+// 29.12 (SEO-завод): ответ сверху, таблица нормы по весу и FAQ — цифры той же формулой, что и в калькуляторе ниже
+const kcal = (sex: 'm' | 'w', w: number, act: number, h = sex === 'm' ? 178 : 165, age = 30) => {
+  const keep = Math.round(((10 * w + 6.25 * h - 5 * age + (sex === 'm' ? 5 : -161)) * act) / 10) * 10;
+  return { keep, lose: Math.max(sex === 'm' ? 1500 : 1200, Math.round((keep * 0.85) / 10) * 10) };
+};
+const nfk = (n: number) => new Intl.NumberFormat('ru-RU').format(n);
+const W = kcal('w', 65, 1.375), M = kcal('m', 80, 1.375);
+const rows = (sex: 'm' | 'w', ws: number[]) => ws.map((w) => ({ w, sit: kcal(sex, w, 1.2).keep, sport: kcal(sex, w, 1.375).keep, lose: kcal(sex, w, 1.375).lose }));
+const tables = [
+  { sex: 'w' as const, rows: rows('w', [55, 60, 65, 70, 80, 90, 100]) },
+  { sex: 'm' as const, rows: rows('m', [65, 70, 80, 90, 100, 110, 120]) },
+];
 const lang = Astro.params.lang as Lang;
 const s = t[lang];
-const c = {
+const c0 = {
   ru: {
     title: 'Калькулятор калорий для похудения: норма в день — Formada',
-    desc: 'Посчитайте, сколько калорий нужно в день, чтобы держать вес или худеть. Формула Миффлина — Сан Жеора, учёт активности, норма белка.',
+    desc: `Женщине 65 кг нужно около ${nfk(W.keep)} ккал в день, мужчине 80 кг — ${nfk(M.keep)}. Для похудения — на 15% меньше. Калькулятор и таблица по весу.`,
     h1: 'Калькулятор калорий: сколько нужно в день',
-    lead: 'Введите пол, возраст, рост, вес и активность. Калькулятор покажет, сколько калорий держит ваш вес и сколько есть, чтобы спокойно худеть.',
+    lead: `Женщине 30 лет ростом 165 см и весом 65 кг при спорте 1–3 раза в неделю нужно около ${nfk(W.keep)} ккал в день, мужчине 178 см и 80 кг — около ${nfk(M.keep)}. Чтобы худеть, ешьте на 15% меньше: ${nfk(W.lose)} и ${nfk(M.lose)} ккал. Введите свои пол, возраст, рост, вес и активность — калькулятор посчитает точнее.`,
     sex: 'Пол', m: 'Мужчина', w: 'Женщина', age: 'Возраст, лет', height: 'Рост, см', weight: 'Вес, кг', act: 'Активность',
     acts: ['Сидячая работа, без спорта', 'Спорт 1–3 раза в неделю', 'Спорт 3–5 раз в неделю', 'Тяжёлые тренировки почти каждый день'],
     keep: 'Держать вес', lose: 'Худеть', protein: 'Белок в день', perDay: 'ккал в день', g: 'г',
@@ -26,9 +38,9 @@ const c = {
   },
   uz: {
     title: 'Ozish uchun kaloriya kalkulyatori: kunlik meʼyor — Formada',
-    desc: 'Vaznni saqlash yoki ozish uchun kuniga qancha kaloriya kerakligini hisoblang. Mifflin — San Jeor formulasi, faollik va oqsil meʼyori.',
+    desc: `65 kg ayolga kuniga taxminan ${nfk(W.keep)} kkal, 80 kg erkakka ${nfk(M.keep)} kkal kerak. Ozish uchun 15% kamroq. Kalkulyator va vazn boʻyicha jadval.`,
     h1: 'Kaloriya kalkulyatori: kuniga qancha kerak',
-    lead: 'Jinsingiz, yoshingiz, boʻyingiz, vazningiz va faolligingizni kiriting. Kalkulyator vaznni saqlash va xotirjam ozish uchun qancha yeyish kerakligini koʻrsatadi.',
+    lead: `Boʻyi 165 sm, vazni 65 kg, 30 yoshli ayolga haftasiga 1–3 marta sport bilan kuniga taxminan ${nfk(W.keep)} kkal kerak, 178 sm va 80 kg erkakka — ${nfk(M.keep)} kkal. Ozish uchun 15% kamroq yeng: ${nfk(W.lose)} va ${nfk(M.lose)} kkal. Jinsingiz, yoshingiz, boʻyingiz, vazningiz va faolligingizni kiriting — kalkulyator aniqroq hisoblaydi.`,
     sex: 'Jinsi', m: 'Erkak', w: 'Ayol', age: 'Yosh', height: 'Boʻy, sm', weight: 'Vazn, kg', act: 'Faollik',
     acts: ['Oʻtirib ishlash, sportsiz', 'Haftasiga 1–3 marta sport', 'Haftasiga 3–5 marta sport', 'Deyarli har kuni ogʻir mashgʻulot'],
     keep: 'Vaznni saqlash', lose: 'Ozish', protein: 'Kunlik oqsil', perDay: 'kkal kuniga', g: 'g',
@@ -38,7 +50,21 @@ const c = {
     warn: 'Bu sogʻlom kattalar uchun taxminiy hisob. Kasallik, homiladorlik va oʻsmirlik davrida meʼyorni shifokor belgilaydi.',
     crumb: 'Kaloriya kalkulyatori',
   },
-}[lang];
+};
+const c = c0[lang];
+const ru = lang === 'ru';
+const faq = ru ? [
+  { q: 'Сколько калорий нужно есть в день?', a: `Зависит от пола, веса, роста, возраста и движения. Ориентир при спорте 1–3 раза в неделю: женщине 165 см и 65 кг — около ${nfk(W.keep)} ккал, мужчине 178 см и 80 кг — около ${nfk(M.keep)} ккал. Без спорта — примерно на 13% меньше.` },
+  { q: 'Сколько калорий есть, чтобы похудеть?', a: `На 15% меньше нормы: для тех же женщины и мужчины — ${nfk(W.lose)} и ${nfk(M.lose)} ккал в день. Ниже 1 200 ккал женщине и 1 500 ккал мужчине без врача не опускайтесь.` },
+  { q: 'Сколько калорий в день, чтобы похудеть на 10 кг?', a: `Те же ${nfk(W.lose)}–${nfk(M.lose)} ккал: дефицит ${nfk(W.keep - W.lose)}–${nfk(M.keep - M.lose)} ккал в день даёт около 0,25–0,35 кг в неделю, 10 кг уходят примерно за 7–9 месяцев. Быстрее — если добавить ходьбу и тренировки. Безопасным NHS считает темп 0,5–1 кг в неделю.` },
+  { q: 'По какой формуле считает калькулятор?', a: 'По формуле Миффлина — Сан Жеора, она точнее старой формулы Харриса — Бенедикта для современных людей. Результат умножаем на коэффициент активности от 1,2 до 1,725.' },
+] : [
+  { q: 'Kuniga qancha kaloriya yeyish kerak?', a: `Jins, vazn, boʻy, yosh va harakatga bogʻliq. Haftasiga 1–3 marta sport bilan: 165 sm va 65 kg ayolga taxminan ${nfk(W.keep)} kkal, 178 sm va 80 kg erkakka ${nfk(M.keep)} kkal. Sportsiz — taxminan 13% kamroq.` },
+  { q: 'Ozish uchun qancha kaloriya yeyish kerak?', a: `Meʼyordan 15% kam: oʻsha ayol va erkak uchun kuniga ${nfk(W.lose)} va ${nfk(M.lose)} kkal. Shifokorsiz ayollar 1 200 kkal, erkaklar 1 500 kkal dan pastga tushmasin.` },
+  { q: '10 kg ozish uchun kuniga qancha kaloriya kerak?', a: `Xuddi shu ${nfk(W.lose)}–${nfk(M.lose)} kkal: kuniga ${nfk(W.keep - W.lose)}–${nfk(M.keep - M.lose)} kkal kamomad haftasiga taxminan 0,25–0,35 kg beradi, 10 kg taxminan 7–9 oyda ketadi. Yurish va mashgʻulot qoʻshsangiz tezroq. NHS xavfsiz surʼat deb haftasiga 0,5–1 kg ni hisoblaydi.` },
+  { q: 'Kalkulyator qaysi formula bilan hisoblaydi?', a: 'Mifflin — San Jeor formulasi bilan, u hozirgi odamlar uchun eski Xarris — Benedikt formulasidan aniqroq. Natija 1,2 dan 1,725 gacha faollik koeffitsiyentiga koʻpaytiriladi.' },
+];
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) };
 const items = [{ name: s.crumbs.home, url: href(lang) }, { name: c.crumb }];
 const here = href(lang, 'kalkulyator', 'kalorii');
 const appLd = {
@@ -47,7 +73,7 @@ const appLd = {
 };
 const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g: c.g, plov: c.plovNote('{n}'), locale: 'ru-RU' };
 ---
-<Base lang={lang} title={c.title} description={c.desc} route="kalkulyator/kalorii" jsonld={[crumbsLd(Astro.site!, items, here), appLd]}>
+<Base lang={lang} title={c.title} description={c.desc} route="kalkulyator/kalorii" jsonld={[crumbsLd(Astro.site!, items, here), appLd, faqLd]}>
   <section>
     <Crumbs items={items} />
     <h1>{c.h1}</h1>
@@ -81,6 +107,26 @@ const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g
   </section>
 
   <BotCta lang={lang} tag="calc_kcal" text={s.cta.calc} />
+
+  <section>
+    <h2>{ru ? 'Норма калорий в день: таблица по весу' : 'Kunlik kaloriya meʼyori: vazn boʻyicha jadval'}</h2>
+    <p>{ru ? 'Возраст 30 лет, рост женщины 165 см, мужчины 178 см. Старше на 10 лет — примерно минус 60–70 ккал, выше на 10 см — плюс 75–85 ккал.' : '30 yosh, ayolning boʻyi 165 sm, erkakniki 178 sm. 10 yosh katta boʻlsa — taxminan minus 60–70 kkal, 10 sm baland boʻlsa — plyus 75–85 kkal.'}</p>
+    {tables.map((tb) => (
+      <div class="tbl"><table>
+        <caption>{tb.sex === 'w' ? (ru ? 'Женщины' : 'Ayollar') : ru ? 'Мужчины' : 'Erkaklar'}</caption>
+        <thead><tr><th>{ru ? 'Вес' : 'Vazn'}</th><th>{ru ? 'Без спорта' : 'Sportsiz'}</th><th>{ru ? 'Спорт 1–3 раза в неделю' : 'Haftasiga 1–3 marta sport'}</th><th>{ru ? 'Чтобы худеть' : 'Ozish uchun'}</th></tr></thead>
+        <tbody>{tb.rows.map((r) => <tr><td>{r.w} {ru ? 'кг' : 'kg'}</td><td>{nfk(r.sit)}</td><td>{nfk(r.sport)}</td><td>{nfk(r.lose)}</td></tr>)}</tbody>
+      </table></div>
+    ))}
+    <p class="note">{ru ? 'Ккал в день. «Чтобы худеть» — минус 15% от нормы при спорте 1–3 раза в неделю.' : 'Kunlik kkal. «Ozish uchun» — haftasiga 1–3 marta sportdagi meʼyordan minus 15%.'}</p>
+  </section>
+
+  <section>
+    <h2>{ru ? 'Частые вопросы' : 'Koʻp beriladigan savollar'}</h2>
+    {faq.map((x) => <><h3>{x.q}</h3><p>{x.a}</p></>)}
+    <p>{ru ? 'Сколько есть при дефиците, посчитает ' : 'Kamomadda qancha yeyishni '}<a href={href(lang, 'kalkulyator', 'deficit-kalorii')}>{ru ? 'калькулятор дефицита калорий' : 'kaloriya kamomadi kalkulyatori'}</a>{ru ? ', а нормален ли вес — ' : ' hisoblaydi, vazn meʼyordami — '}<a href={href(lang, 'kalkulyator', 'imt')}>{ru ? 'калькулятор ИМТ' : 'TVI kalkulyatori'}</a>{ru ? '.' : ' koʻrsatadi.'}</p>
+    <p class="note">{ru ? 'Источники: ' : 'Manbalar: '}<a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="noopener" target="_blank">Mifflin M. D. et al., Am J Clin Nutr, 1990</a>; <a href="https://www.nhs.uk/conditions/obesity/" rel="noopener" target="_blank">NHS: Obesity</a>. {ru ? 'Расчёт не заменяет врача.' : 'Hisob shifokor maslahatini almashtirmaydi.'}</p>
+  </section>
 
   <section>
     <h2>{c.how}</h2>
@@ -139,4 +185,11 @@ const ui = { keep: c.keep, lose: c.lose, protein: c.protein, perDay: c.perDay, g
     $('calc').addEventListener('submit', (e) => e.preventDefault());
     run();
   </script>
+  <style>
+    .tbl{overflow-x:auto;margin:0 0 1rem}
+    .tbl table{width:100%;border-collapse:collapse;font-size:.95rem}
+    .tbl caption{text-align:left;font-weight:600;padding:8px 10px}
+    .tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+    .tbl th{font-weight:600;white-space:normal}
+  </style>
 </Base>

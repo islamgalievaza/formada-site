@@ -91,7 +91,8 @@ const street = gym.address[lang].split(', ').filter((x) => ![d[lang], 'Ташк�
 const kind0 = gym.types.length ? (t[lang].gymTypes[gym.types[0]] ?? '') : '';
 const kind = kind0 === kind0.toUpperCase() ? kind0 : kind0.toLowerCase();
 // 26.12: люди ищут «<сеть> <район>», «<сеть> tashkent» — у карточки с ценами в title район (у сетей филиалы различаются); длинное имя — без района
-const pricedWhat = ru ? 'цены, часы работы, адрес' : 'narxlar, ish vaqti, manzil';
+// 29.12 (SEO-завод): нет часов в карточке — title с ценами их не обещает (Hero Park: «narxlar, ish vaqti» без часов)
+const pricedWhat = gym.hours.length ? (ru ? 'цены, часы работы, адрес' : 'narxlar, ish vaqti, manzil') : ru ? `цены, адрес${gym.phone ? ', телефон' : ''}` : `narxlar, manzil${gym.phone ? ', telefon' : ''}`;
 const pricedFull = name.toLowerCase().includes(d[lang].toLowerCase()) ? `${name}: ${pricedWhat}` : `${name}, ${d[lang]}: ${pricedWhat}`;
 // 28.12 (SEO-завод): в регионах город ищут латиницей («casl fit buxoro») — в ru-title рядом узбекское имя города, если влезает в 60 знаков
 const latCity = ru && !inTash && d.uz && d.uz !== d.ru && !/[а-яё]/i.test(d.uz) ? ` (${d.uz.replace(/[ʻʼ‘’']/g, '')})` : '';
@@ -101,7 +102,10 @@ const title0 = gym.prices.length
 // 28.12 (SEO-завод): у зала с несколькими видами (зал + бассейн + бокс) описание называет их все — «buka fit minor» ищут как клуб с бассейном
 const kinds = gym.types.length >= 2 ? gym.types.slice(0, 3).map((x) => t[lang].gymTypes[x] ?? '').filter(Boolean).map((x) => (x === x.toUpperCase() ? x : x.toLowerCase())).join(', ') : '';
 const kindTxt = kinds || (!gym.hours.length && kind ? kind : '');
-const title = !gym.prices.length && latCity && title0.length + latCity.length <= 60 ? title0.replace(`${name}, ${d.ru}:`, `${name}, ${d.ru}${latCity}:`) : title0;
+const title1 = !gym.prices.length && latCity && title0.length + latCity.length <= 60 ? title0.replace(`${name}, ${d.ru}:`, `${name}, ${d.ru}${latCity}:`) : title0;
+// 29.12 (SEO-завод): длинное имя («Chekhov Underground (Чехов Андеграунд)») — без района, чтобы title не резался после 60 знаков
+const short = (ru ? `${name}: ${gym.hours.length ? 'часы работы' : kind ? kind : 'адрес'}${gym.hours.length || kind ? ', адрес' : ''}` : `${name}: ${gym.hours.length ? 'ish vaqti' : kind ? kind : 'manzil'}${gym.hours.length || kind ? ', manzil' : ''}`);
+const title = !gym.prices.length && title1.length > 60 && short.length <= 60 ? short : title1;
 const descParts = ru
   ? [`${name} — ${kindTxt ? kindTxt + ', ' : ''}${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
   : [`${name} — ${kindTxt ? kindTxt + ', ' : ''}${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];

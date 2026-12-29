@@ -97,7 +97,7 @@ const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ fro
   )}
   <BotCta lang="ru" tag={`cafe_${c.slug.replace(/-/g, '_')}`} text={`Заказал в ${c.chain}? Сфоткай — тренер Formada посчитает и скажет, сколько осталось на день`} />
   {/* 23.12 SEO: в меню есть Б/Ж/У — ссылка на калькулятор БЖУ (был в очереди «поднять», 18 показов, место 17,7) */}
-  <CalcLinks lang="ru" pick={['bzhu', 'deficit-kalorii', 'belok', 'imt']} />
+  <CalcLinks lang="ru" pick={['kalorii', 'bzhu', 'deficit-kalorii', 'belok', 'imt']} />
   <section>
     <h2>Другие сети</h2>
     <ul class="chips">{others.map((x) => <li><a href={`/ru/kaloriya/kafe/${x.slug}/`}>Меню {x.chain}</a></li>)}</ul>

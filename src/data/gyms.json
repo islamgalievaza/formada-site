@@ -797,7 +797,7 @@
   "slug": "chekhov-underground",
   "brand": "Chekhov Sport Clubs",
   "name": {
-   "ru": "Chekhov Underground",
+   "ru": "Chekhov Underground (Чехов Андеграунд)",
    "uz": "Chekhov Underground"
   },
   "district": "mirzo-ulugbek",
@@ -835,7 +835,7 @@
   "prices": [],
   "source": {
    "url": "https://chekhov.uz/clubs/underground",
-   "checked": "2026-12-24"
+   "checked": "2026-12-29"
   },
   "confidence": "high",
   "geo": {
@@ -844,8 +844,8 @@
    "exact": true
   },
   "priceNote": {
-   "ru": "Первое занятие бесплатно. Цены клуб не публикует, но тарифы известны: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00.",
-   "uz": "Birinchi mashgʻulot bepul. Klub narxlarni eʼlon qilmaydi, lekin tariflar maʼlum: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00."
+   "ru": "Самый крупный клуб сети Chekhov. Первое занятие бесплатно. Цены клуб не публикует, тарифы такие: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00. В каждый входят безлимит тренажёрного зала и групповых занятий, файт-зона, заморозка до 45 дней и консультации врача.",
+   "uz": "Chekhov tarmogʻidagi eng katta klub. Birinchi mashgʻulot bepul. Klub narxlarni eʼlon qilmaydi, tariflar: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00. Har birida trenajyor zali va guruh mashgʻulotlari cheksiz, fayt-zona, 45 kungacha muzlatish va shifokor maslahati bor."
   }
  },
  {
@@ -25744,7 +25744,7 @@
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/1773-hero-park-eco-park",
-   "checked": "2026-12-14"
+   "checked": "2026-12-29"
   },
   "confidence": "medium",
   "geo": {
@@ -25754,7 +25754,11 @@
   },
   "amenities": [
    "parking"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Hero Park — площадка арчери-тага (бои луками с безопасными стрелами) в Центральном экопарке имени Бабура. Играть можно с 7 лет, опыт не нужен: снаряжение и инструктаж дают на месте. Открытая игра — до 12 игроков. Лига — по понедельникам с 19:00. Есть школа стрельбы из лука для детей 7–16 лет. Вход в сам экопарк бесплатный.",
+   "uz": "Hero Park — Bobur nomidagi Toshkent markaziy ekoparkidagi archery tag (xavfsiz oʻqli kamon jangi) maydoni. 7 yoshdan oʻynash mumkin, tajriba shart emas: jihoz va yoʻl-yoʻriq joyida beriladi. Ochiq oʻyin — 12 oʻyinchigacha. Liga — har dushanba soat 19:00 dan. 7–16 yoshli bolalar uchun kamondan otish maktabi bor. Ekoparkning oʻziga kirish bepul."
+  }
  },
  {
   "slug": "underground-gym-labzak",

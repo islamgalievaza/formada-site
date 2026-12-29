@@ -3,9 +3,10 @@
 // вели всего 24 страницы из 3 300. Текст ссылок — как люди ищут.
 import type { Lang } from '../i18n';
 interface Props { lang: Lang; pick?: string[] }
-const { lang, pick = ['imt', 'idealnyy-ves', 'deficit-kalorii', 'belok', 'pulsovye-zony', 'voda'] } = Astro.props;
+const { lang, pick = ['imt', 'kalorii', 'idealnyy-ves', 'deficit-kalorii', 'belok', 'pulsovye-zony', 'voda'] } = Astro.props;
 const T: Record<string, Record<Lang, string>> = {
   imt: { ru: 'Калькулятор ИМТ', uz: 'TVI hisoblash' },
+  kalorii: { ru: 'Калькулятор калорий', uz: 'Kaloriya kalkulyatori' },  // 29.12: на /kalkulyator/kalorii/ не было ссылки из блока
   'idealnyy-ves': { ru: 'Идеальный вес по росту', uz: 'Boʻyga koʻra ideal vazn' },
   'deficit-kalorii': { ru: 'Дефицит калорий для похудения', uz: 'Ozish uchun kaloriya kamomadi' },
   belok: { ru: 'Калькулятор белка в день', uz: 'Kuniga qancha oqsil kerak' },
