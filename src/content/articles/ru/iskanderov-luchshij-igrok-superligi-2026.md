@@ -15,7 +15,7 @@ sources:
     url: https://www.instagram.com/p/DhiDN1TAKUO/
   - title: "Instagram ФК «Нефтчи» (Фергана)"
     url: https://www.instagram.com/p/DhiEQIEAUrY/
-draft: true
+draft: false
 ---
 
 Профессиональная футбольная лига Узбекистана (ПФЛ) назвала Жамшида Искандерова лучшим игроком Суперлиги-2026. Об этом лига сообщила в своём Instagram 29 декабря.

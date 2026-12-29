@@ -15,7 +15,7 @@ sources:
     url: https://www.instagram.com/p/DhiDN1TAKUO/
   - title: "“Neftchi” (Fargʻona) Instagram sahifasi"
     url: https://www.instagram.com/p/DhiEQIEAUrY/
-draft: true
+draft: false
 ---
 
 Professional futbol ligasi (PFL) Jamshid Iskanderovni Superliga-2026 ning eng yaxshi futbolchisi deb atadi. Liga bu haqda 29-dekabr kuni Instagram sahifasida xabar berdi.
