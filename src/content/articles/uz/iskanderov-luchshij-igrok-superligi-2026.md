@@ -1,7 +1,8 @@
 ---
 lang: uz
 slug: iskanderov-luchshij-igrok-superligi-2026
-title: "Jamshid Iskanderov Superliga-2026 ning eng yaxshi futbolchisi deb topildi"
+title: "Jamshid Iskanderov Superliga-2026ning eng yaxshi futbolchisi deb topildi"
+seo_title: "Iskanderov — Superliga-2026ning eng yaxshi futbolchisi"
 description: "Professional futbol ligasi Jamshid Iskanderovni 2026-yil mavsumining eng yaxshi futbolchisi deb atadi. “Neftchi” hujumchisi 10 gol va 11 assist qildi — jami 21 samarali harakat."
 kicker: "Superliga"
 summary:

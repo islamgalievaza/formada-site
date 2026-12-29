@@ -2,6 +2,7 @@
 lang: uz
 slug: korotko-andizhan-patsatsiya-gruzin-kontrakt
 title: "«Andijon» gruziyalik yarim himoyachi Tsotne Patsatsia bilan 1,5 yillik shartnoma imzoladi"
+seo_title: "«Andijon» Patsatsia bilan 1,5 yillik shartnoma imzoladi"
 description: "«Andijon» hujumni kuchaytirdi: klub 26 yoshli gruziyalik yarim himoyachi Tsotne Patsatsianing «Meshaxte»dan oʻtganini eʼlon qildi. Shartnoma 1,5 yilga."
 kicker: "Transfer"
 summary:
