@@ -1921,6 +1921,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/alexander-geynrikh/",
+    "t": "Aleksandr Geynrix"
    }
   ]
  },
@@ -3499,6 +3503,10 @@
    {
     "u": "/uz/lyudi/eldor-shomurodov/",
     "t": "Eldor Shomurodov"
+   },
+   {
+    "u": "/uz/lyudi/alexander-geynrikh/",
+    "t": "Aleksandr Geynrix"
    }
   ]
  },
@@ -3637,6 +3645,10 @@
   ],
   "faq": [
    {
+    "q": "Geynrix yoki Genrix — qanday toʻgʻri?",
+    "a": "Toʻgʻrisi — Geynrix (Aleksandr Rudolfovich Geynrix), ruschada «Гейнрих». Nemischa familiyasi Heinrich deb yoziladi, shuning uchun «Genrix» deb ham qidirishadi."
+   },
+   {
     "q": "Aleksandr Geynrix necha yoshda?",
     "a": "U 1984-yil 6-oktabrda tugʻilgan, 2026-yil dekabr holatiga 42 yoshda."
    },
@@ -3653,6 +3665,22 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/server-djeparov/",
+    "t": "Server Jeparov"
+   },
+   {
+    "u": "/uz/lyudi/odil-ahmedov/",
+    "t": "Odil Ahmedov"
+   },
+   {
+    "u": "/uz/lyudi/maksim-shatskikh/",
+    "t": "Maksim Shatskix"
+   },
+   {
+    "u": "/uz/lyudi/vitaliy-denisov/",
+    "t": "Vitaliy Denisov"
    }
   ]
  },
@@ -3886,6 +3914,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/alexander-geynrikh/",
+    "t": "Aleksandr Geynrix"
    }
   ]
  },
@@ -3965,6 +3997,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/alexander-geynrikh/",
+    "t": "Aleksandr Geynrix"
    }
   ]
  },
@@ -4052,6 +4088,22 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/afruza-khamdamova/",
+    "t": "Afruza Hamdamova"
+   },
+   {
+    "u": "/uz/lyudi/nilufar-yakubbaeva/",
+    "t": "Nilufar Yoqubboyeva"
+   },
+   {
+    "u": "/uz/lyudi/umida-omonova/",
+    "t": "Umida Omonova"
+   },
+   {
+    "u": "/uz/lyudi/marjona-malikova/",
+    "t": "Marjona Malikova"
    }
   ],
   "name": "Gulruhbegim Toxirjonova",
@@ -4109,6 +4161,10 @@
   ],
   "faq": [
    {
+    "q": "Toxirjonova yoki Tokhirjonova — qanday yoziladi?",
+    "a": "Ikkalasi ham uchraydi: oʻzbek lotinida Toxirjonova (Gulruhbegim), inglizchada Tokhirjonova (Gulrukhbegim), ruschada «Тохирджонова». Bu bitta shaxmatchi."
+   },
+   {
     "q": "Gulruhbegim Toxirjonova necha yoshda?",
     "a": "U 1999-yil 16-iyulda tugʻilgan, 2026-yilda 27 yoshda."
    },
@@ -4131,6 +4187,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/gulrukhbegim-tokhirjonova/",
+    "t": "Gulruhbegim Toxirjonova"
    }
   ],
   "name": "Afruza Hamdamova",
@@ -6125,6 +6185,10 @@
    {
     "u": "/uz/lyudi/nodirbek-yakubboev/",
     "t": "Nodirbek Yoqubboyev"
+   },
+   {
+    "u": "/uz/lyudi/gulrukhbegim-tokhirjonova/",
+    "t": "Gulruhbegim Toxirjonova"
    }
   ]
  },
@@ -6192,6 +6256,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/gulrukhbegim-tokhirjonova/",
+    "t": "Gulruhbegim Toxirjonova"
    }
   ]
  },
@@ -6267,6 +6335,10 @@
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   },
+   {
+    "u": "/uz/lyudi/gulrukhbegim-tokhirjonova/",
+    "t": "Gulruhbegim Toxirjonova"
    }
   ]
  },
