@@ -37296,11 +37296,42 @@
    "ru": "Ташкент, улица Ислама Каримова, 98А",
    "uz": "Toshkent, Islom Karimov koʻchasi, 98A"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo,We,Fr",
+    "days": {
+     "ru": "Пн, Ср, Пт",
+     "uz": "Du, Cho, Ju"
+    },
+    "open": "15:00",
+    "close": "21:00"
+   },
+   {
+    "code": "Tu,Th,Sa",
+    "days": {
+     "ru": "Вт, Чт, Сб",
+     "uz": "Se, Pa, Sha"
+    },
+    "open": "16:30",
+    "close": "22:00"
+   }
+  ],
   "phone": "+998 99 864 31 13",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/paxtakor_fightclub/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/paxtakor_fightclub/",
+    "checked": "2026-12-29",
+    "byClub": true,
+    "note": {
+     "ru": "тренировки в течение месяца",
+     "uz": "bir oylik mashgʻulotlar"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2495-pahtakor-fight-club",
    "checked": "2026-12-14"
@@ -37314,7 +37345,11 @@
   "amenities": [
    "parking",
    "shower"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Детей берут с 4 лет. Пн, Ср, Пт: борьба 15:00–16:30 и 19:00–21:00, MMA 16:30–18:30. Вт, Чт, Сб: MMA 16:30–18:30 и 20:00–22:00, детская MMA 18:30–20:00. Воскресенье выходной.",
+   "uz": "Bolalarni 4 yoshdan qabul qilishadi. Du, Cho, Ju: kurash 15:00–16:30 va 19:00–21:00, MMA 16:30–18:30. Se, Pa, Sha: MMA 16:30–18:30 va 20:00–22:00, bolalar MMA 18:30–20:00. Yakshanba dam olish kuni."
+  }
  },
  {
   "slug": "venom-gym",
