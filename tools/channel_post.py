@@ -2,6 +2,7 @@
 Запуск: python3 -I tools/channel_post.py "<очередь.json>" [--only id1,id2] [--dry] [--edit — заменить вышедшие посты с полем "edit": message_id]
 Каждый пост: {"id", "text" (HTML Telegram), "photo": путь к картинке или null, "pin": true/false}.
 Видео (23.12): "youtube": ссылка на официальное видео — играет плеером в посте, вместо картинки; "video_key": ключ из Канал/tools/video.py (ig:… | tg:…) — файл скачается в момент выхода.
+Свой ролик (29.12): "video": путь к mp4 от папки портала (до 48 МБ) и "size": [ширина, высота, секунды] — играет в канале.
 Альбом (29.12): "photos": [2–10 путей] вместо "photo" — фото уходят одним постом, текст под ними. "vid": фото | три фото | карточки | заголовок — вид картинки, по нему novosti.py следит за чередованием.
 Опрос (23.12): "poll": {"q": вопрос, "options": [2–10 ответов], "correct": номер с нуля и "explain" — только у викторины}. Рядом с "text" — опрос уходит ответом под пост; без "text" — отдельным постом.
 Звук (23.12): всё уходит тихо; "loud": true — со звуком, не больше 3 в день; "rubric": "срочно" — всегда со звуком; с 23 до 8 — тихо.
@@ -136,6 +137,9 @@ def main():
             msg = call("sendMessage", {"chat_id": CHAT, "text": cap, "parse_mode": "HTML", "disable_notification": still, "link_preview_options": {"url": p["youtube"], "prefer_large_media": True, "show_above_text": True}})
         elif p.get("video_key"):
             msg = call("sendVideo", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "supports_streaming": "true", "disable_notification": str(still).lower()}, video_file(p["video_key"]), field="video")
+        elif p.get("video"):   # свой ролик файлом: играет прямо в канале
+            size = {k: str(v) for k, v in zip(("width", "height", "duration"), p.get("size", []))}
+            msg = call("sendVideo", {"chat_id": CHAT, "caption": cap, "parse_mode": "HTML", "supports_streaming": "true", "disable_notification": str(still).lower(), **size}, (ROOT / p["video"]).read_bytes(), field="video")
         elif p.get("photos"):
             msgs = album({"chat_id": CHAT, "caption": cap, "disable_notification": str(still).lower()}, [(ROOT / x).read_bytes() for x in p["photos"]])
             msg = msgs[0]; mark["ids"] = [m["message_id"] for m in msgs]   # снять альбом = удалить все номера
