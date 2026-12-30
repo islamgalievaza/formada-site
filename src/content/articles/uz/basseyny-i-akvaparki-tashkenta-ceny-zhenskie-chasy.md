@@ -3,6 +3,8 @@ lang: uz
 slug: basseyny-i-akvaparki-tashkenta-ceny-zhenskie-chasy
 title: "Toshkent basseynlari va akvaparklari: suzish soati qancha turadi va ayollar soatlari qayerda"
 description: "2026-yil yozi maʼlumotlariga koʻra Toshkent basseyn va akvaparklari narxlari: bir martalik kirish va abonementlar, ayollar kunlari, bir mashgʻulot narxi. Borishdan oldin nimani aniqlash kerak."
+seo_title: "Toshkent basseynlari: 2026 narxlari, abonement, ayollar soatlari"
+updated: 2026-12-30
 kicker: "Basseynlar"
 summary:
   - "Lotus Elite ayollar basseynida erkin suzish — soatiga 70 000 soʻm; 12 mashgʻulotlik abonementda bir kirish taxminan 58 000 soʻmga tushadi"
@@ -22,9 +24,9 @@ sources:
 draft: false
 ---
 
-Toshkentda suzish bir kirishga 60–200 ming soʻm turadi, ayollar soatlari va chegirmalar esa suv bor deyarli har joyda bor. Biz Milliy kutubxonaning ikki yangi sharhidan (2026-yil iyun) narxlarni yigʻdik va bitta kirish aslida qancha turishini hisobladik. Narxlar oʻzgargan boʻlishi mumkin — **borishdan oldin qoʻngʻiroq qiling yoki muassasaning Instagramiga yozing**.
+Toshkent basseynida bir soat abonementda 58 000 soʻmdan, bir martalik kirishda 150 000 soʻmgacha turadi, akvapark esa bir kunga 100–450 ming soʻm. Narxlarni Milliy kutubxonaning ikki sharhidan (2026-yil iyun) oldik va bitta kirish qancha turishini oʻzimiz hisobladik. Narxlar oʻzgargan boʻlishi mumkin, shuning uchun **borishdan oldin qoʻngʻiroq qiling yoki muassasaning Instagramiga yozing**.
 
-## Kattalar uchun basseynlar: kirish narxi boʻyicha taqqoslash
+## Basseynga bir marta kirish qancha turadi
 
 | Basseyn | Nima kiradi | Bir martalik | Abonement | Bir kirish narxi |
 |---|---|---|---|---|
@@ -33,46 +35,42 @@ Toshkentda suzish bir kirishga 60–200 ming soʻm turadi, ayollar soatlari va c
 | Women & Kids Premium (Eski Sariqul) | murabbiysiz | 150 000 | 8 — 750 000; 12 — 870 000 | 93 750 / 72 500 |
 | Women & Kids Premium, murabbiy bilan | mashgʻulot | 195 000 | 8 — 1 240 000; 12 — 1 420 000 | 155 000 / 118 300 |
 
-«Bir kirish narxi» ustuni — bizning hisobimiz: abonement narxi mashgʻulotlar soniga boʻlingan. Abonementda mashgʻulot qancha koʻp boʻlsa, har biri shuncha arzon. Lotus Elite abonementi 8 mashgʻulotga bir martalik chipta narxidan taxminan 11%, 12 mashgʻulotga taxminan 17% arzon; Women & Kids Premiumda murabbiysiz — taxminan 38% va 52%.
+Oxirgi ustunni oʻzimiz hisobladik: abonement narxini mashgʻulotlar soniga boʻldik. Mashgʻulot qancha koʻp boʻlsa, har biri shuncha arzon. Lotus Elite abonementi 8 mashgʻulotga bir martalik chiptadan taxminan 11%, 12 mashgʻulotga taxminan 17% arzon. Women & Kids Premiumda murabbiysiz chegirma kattaroq, taxminan 38% va 52%.
 
-**Lotus Elite** — Aviasozlar shaharchasi massividagi (4-kvartal, 37/1) ayollar markazi. Bolalarsiz suzish 11:00 dan 14:00 gacha mumkin.
+Lotus Elite Aviasozlar shaharchasi massivida (4-kvartal, 37/1) ayollar markazi sifatida ishlaydi. Bolasiz suzish uchun 11:00 dan 14:00 gacha vaqt ajratilgan. Women & Kids Premium (Eski Sariqul 5-tor koʻchasi, 9/1) onalar va bolalar klubi: bolalar uchun yopiq alohida basseynlar bor, bola bilan ham, yolgʻiz ham suzsa boʻladi.
 
-**Women & Kids Premium** — ayollar va bolalar klubi (Eski Sariqul 5-tor koʻchasi, 9/1): bolalar va onalar uchun alohida yopiq basseynlar, bola bilan birga ham, alohida ham suzish mumkin.
+## Faqat ayollar suzadigan joylar
 
-## Ayollar soatlari va mehmonxonalar
+Charvoqdagi Panoramic Spa Hotelda (poytaxtdan taxminan 70 km) ayollar vaqti har kuni 12:30–14:30 va 17:30–19:30. Bu soatlarda erkaklar basseyn va saunaga kiritilmaydi. Seans kattalarga 150 000, 6–12 yoshli bolalarga 100 000 soʻm, mehmonxonada turganlarga bepul.
 
-- **Panoramic Spa Hotel** (Charvoq, poytaxtdan taxminan 70 km): ayollar vaqti — har kuni 12:30–14:30 va 17:30–19:30, bu soatlarda erkaklar basseyn va saunaga kiritilmaydi. Kattalar uchun seans — 150 000, 6–12 yoshli bolalar uchun — 100 000; mehmonxonada turganlar uchun bepul.
-- **Simma Fit** (Sergeli, Navroʻz koʻchasi, 22): erkaklar va ayollar yarmi alohida. Kattalarga uch soatga — 200 000, 15 yoshgacha bolalarga — 100 000; mehmonxona mehmonlariga bepul.
+Sergelidagi Simma Fit (Navroʻz koʻchasi, 22) basseynni erkaklar va ayollar yarmiga ajratgan. Uch soat kattalarga 200 000, 15 yoshgacha bolaga 100 000 soʻm, mehmonxona mehmonlariga bepul.
 
 ## Akvaparklar: narxlar va ayollar kunlari
 
 | Akvapark | Kattalarga narxi | Ayollar kunlari va chegirmalar |
 |---|---|---|
-| Water Park Tashkent (Yunusobod) | 3 soat — 120 000; kun boʻyi — 180 000 | chorshanba — faqat ayollar va bolalar (oʻgʻil bolalar 10 yoshgacha) |
-| Atlantis (Sergeli) | kun boʻyi — 200 000 | seshanba va payshanba — ayollarga 50% chegirma |
-| «Dengiz» | ish kunlari — 350 000; dam olish kunlari — 450 000 | seshanba va payshanba — ayollarga 50% chegirma; tugʻilgan kunda kirish bepul |
-| «Quyoshli shahar» | ish kunlari — 220 000; dam olish kunlari — 270 000 | seshanba va payshanba — ayollarga 50% chegirma |
-| Aqualand (Chinobod koʻchasi) | 3 soat — 140 000; kun boʻyi — 200 000 | — |
-| Oasis (Bunyodkor shoh koʻchasi) | ish kunlari 3 soat — 170 000; kun boʻyi — 210 000 | — |
-| Monako (Qorasuv) | ish kunlari — 130 000; dam olish kunlari — 180 000 | — |
+| Water Park Tashkent (Yunusobod) | 3 soat 120 000; kun boʻyi 180 000 | chorshanba faqat ayollar va bolalar uchun (oʻgʻil bolalar 10 yoshgacha) |
+| Atlantis (Sergeli) | kun boʻyi 200 000 | seshanba va payshanba ayollarga 50% chegirma |
+| «Dengiz» | ish kunlari 350 000; dam olish kunlari 450 000 | seshanba va payshanba ayollarga 50% chegirma; tugʻilgan kunda kirish bepul |
+| «Quyoshli shahar» | ish kunlari 220 000; dam olish kunlari 270 000 | seshanba va payshanba ayollarga 50% chegirma |
+| Aqualand (Chinobod koʻchasi) | 3 soat 140 000; kun boʻyi 200 000 | yoʻq |
+| Oasis (Bunyodkor shoh koʻchasi) | ish kunlari 3 soat 170 000; kun boʻyi 210 000 | yoʻq |
+| Monako (Qorasuv) | ish kunlari 130 000; dam olish kunlari 180 000 | yoʻq |
 
-Seshanba yoki payshanba kuni 50% chegirma bilan borsangiz, «Quyoshli shahar»da ish kunlari 110 000, Atlantisda 100 000 boʻladi. Bu ham sharh narxlari boʻyicha bizning hisobimiz. Uch yoshgacha bolalar bepul (Oasis va Aqualandda — toʻrt yoshgacha, Monakoda — besh yoshgacha). Solishtirish uchun: Lotus Elite’da erkin suzishning bir soati 70 000 turadi.
+Seshanba yoki payshanba 50% chegirma bilan «Quyoshli shahar»da ish kuni 110 000, Atlantisda 100 000 boʻladi. Buni ham sharh narxlaridan oʻzimiz hisobladik. Uch yoshgacha bolalar bepul, Oasis va Aqualandda toʻrt yoshgacha, Monakoda besh yoshgacha. Solishtirish uchun, Lotus Elite’da erkin suzishning bir soati 70 000 turadi.
 
-## Katalogimizda nima bor
+## Katalogimizdagi basseynlar
 
-Joylar katalogida ochiq xaritalardan yigʻilgan Toshkentning 19 ta basseyni bor. Narxlar yoʻq, ish vaqti ham hammasida maʼlum emas. Maʼlumoti borlari:
+Joylar katalogimizda ochiq xaritalardan yigʻilgan Toshkentning 19 ta basseyni bor. Narxlar yoʻq, ish vaqti ham hammasida maʼlum emas. Maʼlumoti borlari mana bular.
 
-- [Suv sporti saroyi](/uz/mesto/suv-sport-saroyi-tashkent/) (Iftixor koʻchasi, 1): du–sha 06:00–22:00, ya 06:00–18:00; oyning oxirgi yakshanbasi dam olish kuni.
-- [Oʻzbekiston Milliy universiteti suv sport saroyi](/uz/mesto/ozbekiston-milliy-universitet-suv-sport-saroyi-tashkent/): du–sha 08:00–21:30.
-- [Aquasar](/uz/mesto/aquasar-tashkent/): 09:00–21:00, telefon +998 90 903 70 39.
+- [Suv sporti saroyi](/uz/mesto/suv-sport-saroyi-tashkent/) (Iftixor koʻchasi, 1) dushanbadan shanbagacha 06:00–22:00, yakshanba 06:00–18:00 ochiq. Oyning oxirgi yakshanbasi dam olish kuni.
+- [Oʻzbekiston Milliy universiteti suv sport saroyi](/uz/mesto/ozbekiston-milliy-universitet-suv-sport-saroyi-tashkent/) dushanbadan shanbagacha 08:00–21:30 ishlaydi.
+- [Aquasar](/uz/mesto/aquasar-tashkent/) 09:00–21:00 ochiq, telefon +998 90 903 70 39.
 
-## Birinchi borishdan oldin nimani aniqlash kerak
+## Birinchi borishdan oldin nimani soʻrash kerak
 
-1. **Joriy narxni.** Sharhlardagi maʼlumotlar 2026-yil yoziga tegishli.
-2. **Maʼlumotnoma va bosh kiyim kerakmi.** Har bir basseynning qoidasi oʻzgacha.
-3. **Bolalarsiz kattalar soatlari.** Bolalar klublarida ular qisqa boʻlishi mumkin — Lotus Elite’da 11:00–14:00.
-4. **Abonement shartlari:** amal qilish muddati va muzlatish mumkinmi.
+Avval joriy narxni aniqlang: sharhlardagi maʼlumot 2026-yil yoziga tegishli. Keyin maʼlumotnoma va bosh kiyim kerak-kerakmasligini soʻrang, har bir basseynning qoidasi oʻzgacha. Uchinchisi, bolasiz kattalar soatlari: bolalar klublarida ular qisqa boʻladi, masalan Lotus Elite’da 11:00–14:00. Va abonement shartlari, yaʼni amal qilish muddati hamda muzlatish mumkinmi.
 
-## Xulosamiz
+## Qaysi birini tanlash kerak
 
-Muntazam suzsangiz — abonement oling: bir martalik chiptaga nisbatan farq 11% dan narxning yarmigacha. Sinab koʻrmoqchi boʻlsangiz — seshanba yoki payshanba kuni 50% chegirmali akvapark (100–110 ming) Women & Kids Premiumdagi bir martalik kirishdan (150 000) arzon, lekin Lotus Elite’dagi bir soatdan (70 000) qimmat. Yopiq ayollar zonasi muhim boʻlsa — Lotus Elite, Women & Kids Premium va Panoramic Spa Hotelga qarang.
+Muntazam suzsangiz, abonement oling: u bir martalik chiptadan 11% dan narxning yarmigacha arzon. Sinab koʻrmoqchi boʻlsangiz, seshanba yoki payshanba 50% chegirmali akvaparkka boring. Bu 100–110 ming soʻm, Women & Kids Premiumdagi bir martalik kirishdan (150 000) arzon, Lotus Elite’dagi bir soatdan (70 000) qimmat. Yopiq ayollar zonasi kerak boʻlsa, Lotus Elite, Women & Kids Premium va Panoramic Spa Hotelga qarang.
