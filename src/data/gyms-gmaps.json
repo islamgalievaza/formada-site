@@ -16496,14 +16496,109 @@
    "gym"
   ],
   "address": {
-   "ru": "4,42, Qarshi, Qashqadaryo Region",
-   "uz": "4,42, Qarshi, Qashqadaryo Region"
+   "ru": "Карши, махалля Чулкувар",
+   "uz": "Qarshi, Chulkuvar MFY"
   },
   "hours": [],
-  "phone": "+998 55 405 27 73",
+  "phone": "+998 55 405 27 72",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/gymx_fitnes/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 40000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30"
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30"
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30"
+   },
+   {
+    "kind": "3m",
+    "amount": 1300000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30"
+   },
+   {
+    "kind": "6m",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 5400000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "VIP",
+     "uz": "VIP"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "для женщин",
+     "uz": "ayollar uchun"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "VIP для женщин",
+     "uz": "ayollar uchun VIP"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 700000,
+    "source": "https://www.instagram.com/stories/highlights/17996844938946350/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "VIP для женщин",
+     "uz": "ayollar uchun VIP"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Gym%20X%20fitness&query_place_id=ChIJJSy-Xd2pTj8RPBMpfz1fKJI",
    "checked": "2026-12-14"
@@ -16521,7 +16616,11 @@
    "reviews": 6,
    "checked": "2026-12-14"
   },
-  "city": "karshi"
+  "city": "karshi",
+  "priceNote": {
+   "ru": "Для женщин отдельный прайс. Тренер в зале бесплатный. Цены из профиля клуба в Instagram, они могли измениться.",
+   "uz": "Ayollar uchun alohida narxlar bor. Zalda murabbiy bepul. Narxlar klubning Instagram sahifasidan, oʻzgargan boʻlishi mumkin."
+  }
  },
  {
   "slug": "red-bull-fitness-gym",
