@@ -16,7 +16,7 @@ sources:
     url: https://kun.uz/news/2026/12/30/prezidentning-sport-boyicha-vakili-lavozimidan-ozod-etildi-67029
   - title: "Daryo: Odil Abdurahmonov prezidentning sport boʻyicha vakili lavozimidan ozod etildi"
     url: https://daryo.uz/2026/12/30/odil-abdurahmonov-prezidentning-sport-boyicha-vakili-lavozimidan-ozod-etildi-2/
-draft: true
+draft: false
 ---
 
 Odil Abdurahmonov Oʻzbekiston prezidentining sport boʻyicha vakili lavozimidan ozod etildi. Buni 30-dekabr kuni Kun.uz va Daryo prezident Shavkat Mirziyoyev farmoniga tayanib xabar qildi.

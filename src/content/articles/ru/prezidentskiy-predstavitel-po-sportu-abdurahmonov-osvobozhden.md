@@ -16,7 +16,7 @@ sources:
     url: https://kun.uz/news/2026/12/30/prezidentning-sport-boyicha-vakili-lavozimidan-ozod-etildi-67029
   - title: "Daryo: Odil Abdurahmonov prezidentning sport boʻyicha vakili lavozimidan ozod etildi"
     url: https://daryo.uz/2026/12/30/odil-abdurahmonov-prezidentning-sport-boyicha-vakili-lavozimidan-ozod-etildi-2/
-draft: true
+draft: false
 ---
 
 Одил Абдурахмонов освобождён от должности представителя президента Узбекистана по спорту. Об этом 30 декабря сообщили Kun.uz и Daryo со ссылкой на указ президента Шавката Мирзиёева.
