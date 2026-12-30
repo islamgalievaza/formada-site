@@ -24,6 +24,6 @@ draft: false
 
 **Kontekst.** Patsatsia bu qishda «Andijon»ning ikkinchi gruziyalik legioneri: ungacha jamoaga Giorgi Beridze qoʻshilgan. Ilgari «Andijon» darvozabon Yoʻldoshevni ham olgan, yigʻin Antaliyada oʻtadi.
 
-## Bu nimani anglatadi
+## «Andijon» nimaga tayanyapti
 
-Tahririyat fikricha, «Andijon» gruziyalik yoʻnalishni ataylab yigʻmoqda: Gruziya ligasi darajasi Superligaga yaqin, yarim himoyachi uchun mavsumda 7 gol va 3 assist yaxshi koʻrsatkich. Barcha raqamlar — klub maʼlumoti, biz ularni mustaqil tekshirmadik. Jamoani qanchalik kuchaytirishi Antaliyadagi sparringlardan keyin maʼlum boʻladi.
+Bizningcha, «Andijon» gruziyalik futbolchilarni ataylab yigʻyapti: Gruziya ligasi darajasi Superligaga yaqin, yarim himoyachi uchun mavsumda 7 gol va 3 assist yaxshi koʻrsatkich. Barcha raqamlar — klub maʼlumoti, biz ularni mustaqil tekshirmadik. Jamoani qanchalik kuchaytirishi Antaliyadagi sparringlardan keyin maʼlum boʻladi.

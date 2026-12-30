@@ -33,6 +33,6 @@ Ozod etish sabablari va yangi vakil kimligi hozircha eʼlon qilinmagan.
 
 Vorisni prezident alohida farmon bilan tayinlaydi. Qaror chiqqach, materialni yangilaymiz.
 
-## Federatsiyalar uchun nega muhim
+## Federatsiyalar nimani kutadi
 
 Prezidentning sport boʻyicha vakili lavozimi sohani boshqarishdagi asosiy oʻrinlardan biri, shuning uchun bu oʻrindagi almashuv federatsiyalar va klublar uchun muhim. Yaqinda Minsport [olimpiya terma jamoalari yagona markazi loyihasini](/uz/zhurnal/olimpiyskiy-centr-sbornyh-proekt/) koʻrsatdi, 13 internat esa [olimpiya mahorati maktablariga aylanadi](/uz/zhurnal/sportshkoly-internaty-shkoly-olimpijskogo-masterstva/): bu qarorlar endi yangi kuratorni kutadi. Sabab ham, voris ham maʼlum emas ekan, yoʻnalish oʻzgaradi, deyish erta: bu ikki nashrga tayanib bergan bahomiz, farmon matnini oʻzimiz koʻrmadik.

@@ -29,6 +29,6 @@ Professional futbol ligasi (PFL) Jamshid Iskanderovni Superliga-2026 ning eng ya
 
 PFL mavsum yakunlarini nominatsiyalar boʻyicha eʼlon qilmoqda: oldin liga Proliga ramziy jamoasini va shu divizionning eng yaxshi futbolchisini ham nomladi.
 
-## Bu nimani anglatadi
+## Mukofot oʻrinlimi
 
-Biz mukofotni oʻrinli deb hisoblaymiz: 21 samarali harakat hujumni ham yakunlaydigan, ham yaratadigan futbolchining koʻrsatkichi. “Neftchi” uchun bu yangi mavsum oldidan jamoa yetakchisi bilan muzokaralarda yaxshi dalil. Liga eng yaxshi futbolchini qanday tanlaganini eʼlonda aytmagan.
+Mukofot oʻrinli, deb oʻylaymiz: 21 samarali harakat hujumni ham yakunlaydigan, ham tayyorlaydigan futbolchining natijasi. “Neftchi” uchun bu yangi mavsum oldidan yetakchi bilan shartnoma gaplashishda yaxshi dalil. Liga eng yaxshi futbolchini qanday tanlaganini eʼlonda aytmagan.
