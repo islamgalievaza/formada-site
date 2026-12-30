@@ -12,13 +12,18 @@ summary:
   - "Mish-mishga bahomiz: ehtimol rost, ammo muddati nomaʼlum"
 rubric: razbor
 date: 2026-12-21
+updated: 2026-12-30
 sources:
   - title: "Sports.ru: Kannavaro «Lechche»ni boshqarishi mumkin (Sportitalia boʻyicha)"
     url: https://sports.ru/football/1117482982-kannavaro-mozhet-vozglavit-lechche-sportitalia.html
   - title: "Kursiv Media Oʻzbekiston: Kannavaro italiyalik «Lechche»ni boshqarishi mumkin"
     url: https://uz.kursiv.media/2026-12-21/trener-sbornoj-uzbekistana-kannavaro-mozhet-vozglavit-italyanskij-lechche/
+  - title: "Sportmail: Fabio Kannavaro Oʻzbekiston terma jamoasi murabbiyi boʻlib qoladi (Fabritsio Romano boʻyicha)"
+    url: https://sportmail.ru/article/football-national/72999382/
 draft: false
 ---
+
+**Yangilanish, 30.12.** Mish-mish tasdiqlanmadi. 22-dekabrda insayder Fabritsio Romano «Lechche» bilan muzokaralar toʻxtaganini va Kannavaro Oʻzbekiston terma jamoasi bosh murabbiyi boʻlib qolishini xabar qildi (Sportmail qayta yozgan). Bizning «ehtimol rost» bahomiz xato chiqdi. U kim va JCh-2026 da nima boʻlgani — [Fabio Kannavaro, Oʻzbekiston terma jamoasi murabbiyi](/uz/lyudi/fabio-cannavaro/) sahifasida.
 
 «Lechche» Fabio Kannavaroni bosh murabbiy lavozimiga koʻrib chiqmoqda. Buni 21-dekabr kuni Sportitalia xabar qildi, Sports.ru bu xabarni qayta yozdi. Klub Evzebio Di Franchesko ketganidan keyin murabbiysiz qoldi. Xuddi shu manbaga koʻra, zaxira variant — murabbiylar shtabidan Fabritsio Del Rosso.
 

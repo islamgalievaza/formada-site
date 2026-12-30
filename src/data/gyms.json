@@ -1653,7 +1653,7 @@
   "slug": "chekhov-sagban",
   "brand": "Chekhov Sport Clubs",
   "name": {
-   "ru": "Chekhov Sagban",
+   "ru": "Chekhov Sagban (Чехов Сагбан)",
    "uz": "Chekhov Sagban"
   },
   "district": "olmazor",
@@ -1672,7 +1672,7 @@
   "prices": [],
   "source": {
    "url": "https://chekhov.uz/clubs/sagban",
-   "checked": "2026-12-24"
+   "checked": "2026-12-30"
   },
   "confidence": "high",
   "geo": {
@@ -1680,7 +1680,11 @@
    "lon": 69.232432,
    "exact": true
   },
-  "phone2": "+998 55 514 77 88"
+  "phone2": "+998 55 514 77 88",
+  "priceNote": {
+   "ru": "Новый клуб сети Chekhov в Алмазарском районе. Первое занятие бесплатно. Цены клуб не публикует, тарифы такие: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00. В каждый входят безлимит тренажёрного зала и групповых занятий, заморозка до 45 дней и консультации врача.",
+   "uz": "Chekhov tarmogʻining Olmazor tumanidagi yangi klubi. Birinchi mashgʻulot bepul. Klub narxlarni eʼlon qilmaydi, tariflar: Sunrise 07:00–12:00, Siesta 12:00–17:00, VIP 07:00–23:00. Har birida trenajyor zali va guruh mashgʻulotlari cheksiz, 45 kungacha muzlatish va shifokor maslahati bor."
+  }
  },
  {
   "slug": "befit-sky",
