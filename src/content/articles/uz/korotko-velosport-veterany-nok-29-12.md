@@ -23,6 +23,6 @@ draft: true
 
 **Faxriylar bilan uchrashuv.** «Respublika Olimpiya va Paralimpiya shon-shuhrati» muzeyida yangi yil oldidan bayram tadbiri boʻldi. Unda sport vaziri oʻrinbosari Murod Ismoilov, MOQ Bosh kotibi Oybek Kasimov va Bahodir Maxsitov boshchiligidagi sport faxriylari qatnashdi.
 
-## Bu nimani anglatadi
+## Velosport uchun nima oʻzgaradi
 
-Velosport haqidagi qaror bir yarim oy oldin chiqqan, yigʻilish esa uning vazifalari ish bosqichiga oʻtayotganini koʻrsatadi. Biz konkret rejalar, muddatlar va yoʻllarni 2027-yil boshida kutish kerak, deb hisoblaymiz; hozircha natija haqida gapirish erta.
+Velosport haqidagi qaror bir yarim oy oldin chiqqan, yigʻilish esa uning vazifalari ish bosqichiga oʻtayotganini koʻrsatadi. Aniq reja, muddat va velosiped yoʻlaklari haqida 2027-yil boshida bilamiz, deb oʻylaymiz. Hozircha natija haqida gapirish erta.

@@ -2,7 +2,7 @@
 lang: uz
 slug: korotko-neftchi-torayev-ostaetsya-dzyudo-vtoroy-den
 title: "Toʻrayev «Neftchi»da 2029-yilgacha qoladi, Termizda dzyudo chempionatining ikkinchi kuni oʻtdi"
-seo_title: "Toʻrayev «Neftchi»da 2029-yilgacha; Termizda dzyudo chempionati, 2-kun"
+seo_title: "Toʻrayev «Neftchi»da 2029-yilgacha; Termizda dzyudo, 2-kun"
 description: "«Neftchi» darvozabon Akbarjon Toʻrayev shartnomasini 2029-yil 30-iyungacha uzaytirdi (sports.uz). Termizda dzyudo: toʻrt vazn."
 kicker: "Qisqacha"
 summary:
@@ -25,6 +25,6 @@ draft: true
 
 **Dzyudo — ikkinchi kun.** Milliy olimpiya qoʻmitasi xabariga koʻra, Termizda kattalar oʻrtasidagi Oʻzbekiston chempionatining ikkinchi kuni yakunlandi: sportchilar toʻrt vazn toifasida medal uchun kurashdi. Gʻolib va sovrindorlar nomi post matnida yoʻq, ular rasmlar karuselida eʼlon qilingan; birinchi kun natijalarini alohida yozgan edik.
 
-## Bu nima beradi
+## «Neftchi» nima oladi
 
 «Neftchi» uchun bu mavsum oldidan tajribali oʻyinchilarni saqlab qolish yoʻlidagi yana bir qadam. Bu klublar xabarlariga asoslangan bizning bahomiz; moliyaviy shartlar oshkor etilmagan.
