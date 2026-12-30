@@ -26,7 +26,7 @@ draft: true
 - 16-yanvar, «Motor» (Lyublin, Polsha);
 - 20-yanvar, CSKA 1948 (Sofiya, Bolgariya);
 - 24-yanvar, «Zemplin» (Mixalovse, Slovakiya);
-- 28-yanvar, «Jeleznichar» (Pancheva, Serbiya);
+- 28-yanvar, «Jeleznichar» (Panchevo, Serbiya);
 - 29-yanvar, «Rustavi» (Gruziya).
 
 **Yigʻin nima uchun.** Klub aytishicha, bu yangi mavsumga hamda OFK Elit Chempionlar Ligasidagi «Al-Ahli» (9-fevral) va «Al-Qodisiya» (15-fevral) bilan uchrashuvlarga tayyorgarlikning muhim bosqichi. Professional futbol ligasi alohida postda «Neftchi»ning yigʻindagi raqiblarini va ularning oʻz chempionatlaridagi oʻrnini eʼlon qildi.
