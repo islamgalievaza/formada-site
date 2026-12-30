@@ -44,3 +44,5 @@ Prezident Shavkat Mirziyoyev tunda telefon orqali chempionni tabrikladi va uni �
 ## Bu nimani anglatadi
 
 Bu Oʻzbekiston shaxmati uchun shu darajadagi birinchi chempionlik unvoni, va biz buni nafaqat sport uchun burilish nuqtasi deb hisoblaymiz. Mamlakatda 21 yoshli jahon chempioni paydo boʻldi, u keyingi avlod uchun mezon boʻladi. Eng yaqin savol — Sindarov unvondan qanday foydalanadi: himoya va turnirlar jadvali hali eʼlon qilinmagan. Yangiliklarni kuzatamiz.
+
+Unvon pul jihatidan qancha keltirgani — [Sindarov 2026-yilda qancha ishladi](/uz/zhurnal/sindarov-samyj-vysokooplachivaemyj-shahmatist-2026/) maqolasida: oʻyin uchun 1,45 mln dollar, yil uchun 2,04 mln.

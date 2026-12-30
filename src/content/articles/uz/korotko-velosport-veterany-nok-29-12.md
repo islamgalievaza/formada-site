@@ -2,7 +2,7 @@
 lang: uz
 slug: korotko-velosport-veterany-nok-29-12
 title: "Qisqacha: MOQ velosport rivojini muhokama qildi va sport faxriylari bilan uchrashdi"
-seo_title: "Oʻzbekistonda velosport: MOQ prezident qarori vazifalarini muhokama qildi"
+seo_title: "Oʻzbekistonda velosport: MOQ prezident qarorini muhokama qildi"
 description: "29-dekabr sport yangiliklari: MOQ 11-noyabrdagi qarorda belgilangan velosport vazifalarini muhokama qildi, shon-sharaf muzeyida faxriylar bilan uchrashuv boʻldi."
 kicker: "Sport"
 summary:

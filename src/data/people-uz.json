@@ -243,6 +243,10 @@
     "t": "Murabbiy — Toʻlqin Qilichev"
    },
    {
+    "u": "/uz/lyudi/turabek-khabibullaev/",
+    "t": "Toʻrabek Habibullayev — jahon va Osiyo oʻyinlari chempioni"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -1108,6 +1112,10 @@
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/turabek-khabibullaev/",
+    "t": "Toʻrabek Habibullayev — jahon va Osiyo oʻyinlari chempioni"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
@@ -6839,6 +6847,10 @@
     "t": "Israil Madrimov"
    },
    {
+    "u": "/uz/lyudi/turabek-khabibullaev/",
+    "t": "Toʻrabek Habibullayev — jahon va Osiyo oʻyinlari chempioni"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -7617,14 +7629,15 @@
  "turabek-khabibullaev": {
   "name": "Toʻrabek Habibullayev",
   "sport": "Boks",
-  "line": "Chinozlik 2025-yilgi boks boʻyicha jahon chempioni.",
-  "why": "World Boxing versiyasi boʻyicha 2025-yilgi jahon chempioni (90 kg gacha), 2024-yilgi Osiyo chempioni, Parij Olimpiadasi ishtirokchisi.",
-  "seo_title": "Toʻrabek Habibullayev: boks boʻyicha jahon chempioni",
-  "seo_desc": "Toʻrabek Habibullayev — World Boxing 2025 jahon chempioni (90 kg), IBA 2025 kumushi, 2024 Osiyo chempioni. 2004-yil 9-aprelda tugʻilgan, 22 yosh, boʻyi 190 sm.",
+  "line": "Chinozlik boks boʻyicha 2025-yilgi jahon va 2026-yilgi Osiyo oʻyinlari chempioni.",
+  "why": "World Boxing versiyasi boʻyicha 2025-yilgi jahon chempioni (90 kg gacha), 2026-yilgi Osiyo oʻyinlari chempioni, 2024-yilgi Osiyo chempioni, Parij Olimpiadasi ishtirokchisi.",
+  "seo_title": "Torabek Habibullayev: boks boʻyicha jahon va Osiyo chempioni",
+  "seo_desc": "Toʻrabek Habibullayev — World Boxing 2025 jahon chempioni va 2026 Osiyo oʻyinlari chempioni (90 kg). 2004-yil 9-aprelda Chinozda tugʻilgan, boʻyi 190 sm.",
   "bio": [
-   "Toʻrabek Habibullayev — oʻzbek bokschisi, 2004-yil 9-aprelda Toshkent viloyatining Chinoz shahrida tugʻilgan (inglizcha va ruscha Vikipediya boʻyicha). Boʻyi — 190 sm. Oʻrta vazndan boshlagan, hozir ogʻir vazn toifalarida chiqadi.",
+   "Toʻrabek Habibullayev — oʻzbek bokschisi, 90 kg gacha vaznda 2025-yilgi World Boxing jahon chempioni va 2026-yilgi Osiyo oʻyinlari chempioni. 2004-yil 9-aprelda Toshkent viloyatining Chinoz shahrida tugʻilgan (inglizcha va ruscha Vikipediya boʻyicha). Boʻyi — 190 sm. Oʻrta vazndan boshlagan, hozir ogʻir vazn toifalarida chiqadi.",
    "2022-yilda Ispaniyaning La-Nusiya shahrida IBA yoshlar jahon chempionatida gʻolib chiqib, nomi tanildi. Keyin Xanchjou Osiyo oʻyinlarida 80 kg gacha vaznda bronza oldi va Busto-Arsiziodagi saralash turniri orqali Olimpiada yoʻllanmasini qoʻlga kiritdi. Parijda filippinlik Eumir Marsialni yengdi, chorak finalda kubalik Arlen Lopesga 2:3 hisobida yutqazdi. Oʻsha 2024-yilda Chiangmayda Osiyo chempioni boʻldi.",
-   "2025-yil sentyabrida Liverpulda 90 kg gacha vaznda World Boxing jahon chempioni boʻldi: finalda braziliyalik Isaias Ribeyroni yengdi. Dekabrda Dubaydagi IBA jahon chempionatida kumush oldi, finalda rossiyalik Muslim Gadjimagomedovga yutqazdi."
+   "2025-yil sentyabrida Liverpulda 90 kg gacha vaznda World Boxing jahon chempioni boʻldi: finalda braziliyalik Isaias Ribeyroni yengdi. Dekabrda Dubaydagi IBA jahon chempionatida kumush oldi, finalda rossiyalik Muslim Gadjimagomedovga yutqazdi.",
+   "2026-yilda Yaponiyada Osiyo oʻyinlarini yutdi: 90 kg gacha boʻlgan bokschilar turniri 26-sentyabrdan 2-oktyabrgacha Nisio shahrida (Aychi prefekturasi) oʻtdi. 2-oktyabrdagi finalda Habibullayev xitoylik Xan Syuechjenni hakamlarning bir ovozdan qarori bilan 5:0 hisobida yengdi. Bronzani Kapil Pokxariya (Hindiston) va Parviz Karimov (Tojikiston) oldi."
   ],
   "facts": [
    {
@@ -7642,6 +7655,10 @@
    {
     "k": "Boʻyi",
     "v": "190 sm"
+   },
+   {
+    "k": "Osiyo oʻyinlari 2026 (Aychi — Nagoya)",
+    "v": "oltin, 90 kg gacha"
    },
    {
     "k": "World Boxing jahon chempionati 2025, Liverpul",
@@ -7665,13 +7682,17 @@
    },
    {
     "k": "Manba",
-    "v": "Vikipediya «Turabek Khabibullaev», «Toʻrabek Habibullayev»"
+    "v": "Vikipediya «Turabek Khabibullaev», «Toʻrabek Habibullayev», «Boxing at the 2026 Asian Games – Men's 90 kg»"
    }
   ],
   "faq": [
    {
     "q": "Toʻrabek Habibullayev necha yoshda?",
     "a": "U 2004-yil 9-aprelda tugʻilgan, 2026-yil dekabrida 22 yoshda."
+   },
+   {
+    "q": "Habibullayev 2026-yilgi Osiyo oʻyinlarini yutdimi?",
+    "a": "Ha. 2026-yil 2-oktyabrda 90 kg gacha vazndagi finalda u xitoylik Xan Syuechjenni 5:0 hisobida yengib, Osiyo oʻyinlari chempioni boʻldi."
    },
    {
     "q": "Toʻrabek Habibullayev qayerdan?",
@@ -7683,10 +7704,18 @@
    },
    {
     "q": "Toʻrabek Habibullayevning qanday unvonlari bor?",
-    "a": "2025-yilgi World Boxing jahon chempioni, 2025-yilgi IBA jahon chempionati kumushi, 2024-yilgi Osiyo chempioni, 2022 Osiyo oʻyinlari bronzasi, 2022-yilgi yoshlar jahon chempioni."
+    "a": "2026-yilgi Osiyo oʻyinlari chempioni, 2025-yilgi World Boxing jahon chempioni, 2025-yilgi IBA jahon chempionati kumushi, 2024-yilgi Osiyo chempioni, 2022 Osiyo oʻyinlari bronzasi, 2022-yilgi yoshlar jahon chempioni."
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/bakhodir-jalolov/",
+    "t": "Bahodir Jalolov"
+   },
+   {
+    "u": "/uz/lyudi/lazizbek-mullojonov/",
+    "t": "Lazizbek Mullojonov"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"

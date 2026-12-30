@@ -40,4 +40,6 @@ Sindarov FIDE 2024-yildagi voqea uchun uch yilga (bir yili shartli) diskvalifika
 
 Bizningcha, ikki oʻzbekistonlikning jahon toji uchun match orzusi har qanday reklamadan kuchli: mamlakatda doʻstlar oʻrtasidagi final paydo boʻlishi mumkin. Lekin 2028-yilgacha Abdusattorov Nomzodlar turnirini yutishi kerak, bu bizning bahomiz, vaʼda emas. Shevchenko masalasi esa bahsli boʻlib qoladi: tomoshabinlarning bir qismi halol oʻyin buzilishini kechirishga tayyor emas. Bu tahririyat fikri.
 
+Ikkalasi hozir jahon reytingida qayerda turgani — [dunyo shaxmatchilari top-5: Sindarov 4-, Abdusattorov 5-oʻrinda](/uz/zhurnal/abdusattorov-v-top-5-reytinga/) jadvalida.
+
 <small>* NOMZODLAR TURNIRI — gʻolibi jahon chempioni bilan oʻynash huquqini oladigan turnir. SEKUNDANT — shaxmatchiga debyutlarni tayyorlashda va raqib partiyalarini tahlil qilishda yordam beradigan yordamchi.</small>

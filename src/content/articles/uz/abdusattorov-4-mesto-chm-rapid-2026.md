@@ -31,3 +31,5 @@ Bu Nodirbekning bir oy ichidagi ikkinchi rapid natijasi: dekabrda u 786 ishtirok
 ## Bu nimani anglatadi
 
 Bizning fikrimizcha, bu achinarli, ammo kuchli natija: Abdusattorov magʻlubiyat tufayli emas, Karlsen bilan teng ochkoda qoʻshimcha koʻrsatkichlar farqi tufayli medalsiz qoldi. Rapidda bunday farqni koʻpincha tasodif hal qiladi, shuning uchun undan oʻyinchining formasi haqida xulosa chiqarmaslik kerak. Asosiysi — Nodirbek tezkor shaxmatda ham jahon elitasi darajasida oʻynashda davom etmoqda.
+
+Klassik shaxmatda Abdusattorov hozir dunyoda beshinchi, batafsil [Nodirbek Abdusattorov reytingi va FIDE top-10](/uz/zhurnal/abdusattorov-v-top-5-reytinga/) sahifasida.
