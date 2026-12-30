@@ -5371,11 +5371,14 @@
   },
   "district": "yashnobod",
   "types": [
-   "gym"
+   "pilates",
+   "yoga",
+   "stretching",
+   "group"
   ],
   "address": {
-   "ru": "16 этаж, Махткмкули,1 БЦ Каян, Tashkent",
-   "uz": "16 этаж, Махткмкули,1 БЦ Каян, Tashkent"
+   "ru": "Ташкент, улица Махтумкули, 1, БЦ «Каян», 16 этаж",
+   "uz": "Toshkent, Maxtumquli koʻchasi, 1, «Kayan» biznes markazi, 16-qavat"
   },
   "hours": [
    {
@@ -5408,8 +5411,209 @@
   ],
   "phone": "+998 78 555 57 57",
   "bookingUrl": null,
-  "instagram": "https://www.instagram.com/luna.womenclub?jplx=aXYwOXJ3czEybHR2",
-  "prices": [],
+  "instagram": "https://www.instagram.com/luna.womenclub/",
+  "prices": [
+   {
+    "kind": "trial",
+    "amount": 550000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "3 занятия на 7 дней для знакомства: реформер, сайклинг, группа",
+     "uz": "tanishuv uchun 7 kunga 3 ta mashgʻulot: reformer, saykling, guruh"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "пилатес на реформере, одно занятие",
+     "uz": "reformerda pilates, bitta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "пилатес на реформере, 4 занятия в месяц",
+     "uz": "reformerda pilates, oyiga 4 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 2200000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "пилатес на реформере, 8 занятий в месяц",
+     "uz": "reformerda pilates, oyiga 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "пилатес на реформере, 12 занятий в месяц",
+     "uz": "reformerda pilates, oyiga 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 4000000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "пилатес на реформере, 20 занятий на 3 месяца",
+     "uz": "reformerda pilates, 3 oyga 20 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 200000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "сайклинг, одно занятие",
+     "uz": "saykling, bitta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 700000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "сайклинг, 4 занятия в месяц",
+     "uz": "saykling, oyiga 4 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1400000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "сайклинг, 8 занятий в месяц",
+     "uz": "saykling, oyiga 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "сайклинг, 12 занятий в месяц",
+     "uz": "saykling, oyiga 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3600000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "сайклинг, 20 занятий на 3 месяца",
+     "uz": "saykling, 3 oyga 20 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 250000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "йога, стретчинг, TRX и другие группы, одно занятие",
+     "uz": "yoga, stretching, TRX va boshqa guruhlar, bitta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 950000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "йога, стретчинг, TRX и другие группы, 4 занятия в месяц",
+     "uz": "yoga, stretching, TRX va boshqa guruhlar, oyiga 4 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "йога, стретчинг, TRX и другие группы, 8 занятий в месяц",
+     "uz": "yoga, stretching, TRX va boshqa guruhlar, oyiga 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "йога, стретчинг, TRX и другие группы, 12 занятий в месяц",
+     "uz": "yoga, stretching, TRX va boshqa guruhlar, oyiga 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 3500000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "йога, стретчинг, TRX и другие группы, 20 занятий на 3 месяца",
+     "uz": "yoga, stretching, TRX va boshqa guruhlar, 3 oyga 20 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 2490000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "по 4 занятия: реформер, сайклинг, группа",
+     "uz": "4 tadan mashgʻulot: reformer, saykling, guruh"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 500000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "персонально на реформере",
+     "uz": "reformerda individual"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 450000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "персонально: йога, стретчинг и другое",
+     "uz": "individual: yoga, stretching va boshqalar"
+    }
+   },
+   {
+    "kind": "trainer",
+    "amount": 350000,
+    "source": "https://www.instagram.com/p/DaPS6YtjfXh/",
+    "checked": "2026-12-30",
+    "note": {
+     "ru": "персонально, сайклинг",
+     "uz": "individual saykling"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Luna&query_place_id=ChIJswUCzLz1rjgRwbgn-LUbnHs",
    "checked": "2026-12-14"
@@ -5426,6 +5630,11 @@
    "rating": null,
    "reviews": null,
    "checked": "2026-12-14"
+  },
+  "women": true,
+  "priceNote": {
+   "ru": "Только для женщин. Нужна запись и предоплата 50%. До 12:00 есть дневные абонементы: 8 занятий за 1 550 000. Абонемент на все направления: 12 занятий за 4 200 000. Отменить запись нужно минимум за 6 часов, иначе занятие спишут. Цены из профиля клуба в Instagram, они могли измениться.",
+   "uz": "Faqat ayollar uchun. Oldindan yozilish va 50% oldindan toʻlov kerak. Soat 12:00 gacha kunduzgi abonement bor: 8 ta mashgʻulot 1 550 000 soʻm. Barcha yoʻnalishlar uchun abonement: 12 ta mashgʻulot 4 200 000 soʻm. Yozilishni kamida 6 soat oldin bekor qilish kerak, aks holda mashgʻulot hisobdan yechiladi. Narxlar klubning Instagram sahifasidan, oʻzgargan boʻlishi mumkin."
   }
  },
  {
