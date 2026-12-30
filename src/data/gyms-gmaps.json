@@ -16212,8 +16212,8 @@
    "gym"
   ],
   "address": {
-   "ru": "Xiva, Xorazm Viloyati",
-   "uz": "Xiva, Xorazm Viloyati"
+   "ru": "Хива, Ободдиёр, 13, за рынком Шукрона, рядом с кафе Asl",
+   "uz": "Xiva, Obod diyor, 13, Shukrona bozoridan oʻtib, Asl kafe yonida"
   },
   "hours": [
    {
@@ -16226,10 +16226,40 @@
     "close": "23:00"
    }
   ],
-  "phone": "",
+  "phone": "+998 99 749 22 25",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/focus_gym_xiva",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/focus_gym_xiva/",
+    "checked": "2026-12-30",
+    "byClub": true
+   },
+   {
+    "kind": "month",
+    "amount": 200000,
+    "source": "https://www.instagram.com/focus_gym_xiva/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "через день",
+     "uz": "kunora"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/focus_gym_xiva/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "каждый день",
+     "uz": "har kuni"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Focus%20Gym%20Xiva&query_place_id=ChIJaWDwLACl30ERNP5Prlj7GR0",
    "checked": "2026-12-14"
@@ -16683,8 +16713,8 @@
    "gym"
   ],
   "address": {
-   "ru": "shahar eski bozor, Qarshi, Qashqadaryo Viloyati",
-   "uz": "shahar eski bozor, Qarshi, Qashqadaryo Viloyati"
+   "ru": "Карши, Старый город, у старого базара",
+   "uz": "Qarshi, Eski shahar, eski bozor yonida"
   },
   "hours": [
    {
@@ -16693,14 +16723,213 @@
      "ru": "Пн–Вс",
      "uz": "Du–Ya"
     },
-    "open": "07:00",
+    "open": "06:00",
     "close": "24:00"
    }
   ],
   "phone": "+998 90 077 77 67",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/maxfitkarshi",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 30000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 300000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, 15 дней посещения",
+     "uz": "erkaklar, 15 kun kelish"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, 45 дней посещения",
+     "uz": "erkaklar, 45 kun kelish"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1500000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, 90 дней посещения",
+     "uz": "erkaklar, 90 kun kelish"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, каждый день",
+     "uz": "erkaklar, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2800000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины",
+     "uz": "erkaklar"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 3200000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "мужчины, VIP",
+     "uz": "erkaklar, VIP"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 20000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины",
+     "uz": "ayollar"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 250000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, 15 дней посещения",
+     "uz": "ayollar, 15 kun kelish"
+    }
+   },
+   {
+    "kind": "women_month",
+    "amount": 350000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, каждый день",
+     "uz": "ayollar, har kuni"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 600000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, 45 дней посещения",
+     "uz": "ayollar, 45 kun kelish"
+    }
+   },
+   {
+    "kind": "3m",
+    "amount": 800000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, каждый день",
+     "uz": "ayollar, har kuni"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1000000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, 90 дней посещения",
+     "uz": "ayollar, 90 kun kelish"
+    }
+   },
+   {
+    "kind": "6m",
+    "amount": 1200000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, каждый день",
+     "uz": "ayollar, har kuni"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, 185 дней посещения",
+     "uz": "ayollar, 185 kun kelish"
+    }
+   },
+   {
+    "kind": "year",
+    "amount": 2000000,
+    "source": "https://www.instagram.com/maxfitkarshi/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "женщины, каждый день",
+     "uz": "ayollar, har kuni"
+    }
+   }
+  ],
   "source": {
    "url": "https://www.google.com/maps/search/?api=1&query=Maxfit%20Karshi&query_place_id=ChIJTw5bB5qnTj8RezMoUBauars",
    "checked": "2026-12-14"
@@ -16718,7 +16947,11 @@
    "reviews": 12,
    "checked": "2026-12-14"
   },
-  "city": "karshi"
+  "city": "karshi",
+  "priceNote": {
+   "ru": "Женщины занимаются с 6:00 до 12:00, мужчины с 12:00 до полуночи. С 12:00 до 17:00 разовый вход для мужчин стоит 20 000. Тренер входит в стоимость.",
+   "uz": "Ayollar 6:00 dan 12:00 gacha, erkaklar 12:00 dan yarim tungacha shugʻullanadi. 12:00 dan 17:00 gacha erkaklar uchun bir martalik kirish 20 000 soʻm. Murabbiy narxga kiradi."
+  }
  },
  {
   "slug": "fitness-center-27-mkr",

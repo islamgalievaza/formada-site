@@ -34846,20 +34846,153 @@
    "ru": "КСК Фазо-Тулпор",
    "uz": "KSK Fazo-Tulpor"
   },
-  "district": "yashnobod",
+  "district": "mirzo-ulugbek",
   "types": [
-   "tennis",
-   "horse"
+   "horse",
+   "tennis"
   ],
   "address": {
-   "ru": "Ташкент, махаллинский сход граждан Кухна Мевазор",
-   "uz": "Toshkent, Kuxna Mevazor mahallasining fuqarolar yigʻini"
+   "ru": "Ташкент, улица Темура Малика, 120, рядом с кафе Shirinjon",
+   "uz": "Toshkent, Temur Malik koʻchasi, 120, Shirinjon kafesi yonida"
   },
   "hours": [],
   "phone": "+998 93 544 53 89",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/fazo_tulpor/",
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 250000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 30 минут",
+     "uz": "oʻrgatish, 30 daqiqa"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 1800000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 8 занятий по 30 минут",
+     "uz": "oʻrgatish, 30 daqiqadan 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2700000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 12 занятий по 30 минут",
+     "uz": "oʻrgatish, 30 daqiqadan 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 300000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 45 минут",
+     "uz": "oʻrgatish, 45 daqiqa"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2200000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 8 занятий по 45 минут",
+     "uz": "oʻrgatish, 45 daqiqadan 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 3200000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 12 занятий по 45 минут",
+     "uz": "oʻrgatish, 45 daqiqadan 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 350000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 60 минут",
+     "uz": "oʻrgatish, 60 daqiqa"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 2500000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 8 занятий по 60 минут",
+     "uz": "oʻrgatish, 60 daqiqadan 8 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "pack",
+    "amount": 3700000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "обучение, 12 занятий по 60 минут",
+     "uz": "oʻrgatish, 60 daqiqadan 12 ta mashgʻulot"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 200000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "самостоятельная езда, 30 минут",
+     "uz": "mustaqil otda yurish, 30 daqiqa"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 250000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "самостоятельная езда, 45 минут",
+     "uz": "mustaqil otda yurish, 45 daqiqa"
+    }
+   },
+   {
+    "kind": "other",
+    "amount": 300000,
+    "source": "https://www.instagram.com/fazo_tulpor/",
+    "checked": "2026-12-30",
+    "byClub": true,
+    "note": {
+     "ru": "самостоятельная езда, 60 минут",
+     "uz": "mustaqil otda yurish, 60 daqiqa"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2363-кск-фазо-тулпор",
    "checked": "2026-12-14"
@@ -34876,7 +35009,11 @@
    "music",
    "wifi",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Самостоятельно ездят под присмотром инструктора. В Яндекс Картах место подписано как Rancho.",
+   "uz": "Mustaqil yurganda ham instruktor kuzatib turadi. Yandex Xaritada joy Rancho deb yozilgan."
+  }
  },
  {
   "slug": "impulse-pro",
