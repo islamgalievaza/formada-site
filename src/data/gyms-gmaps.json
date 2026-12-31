@@ -10537,27 +10537,36 @@
  },
  {
   "slug": "federatsiya-fehtovanii-tashkentskoy-oblasti-g-ch",
-  "brand": "Федерация Фехтовании Ташкентской области г.Чирчик",
+  "brand": "Федерация фехтования Ташкентской области, Чирчик",
   "name": {
-   "ru": "Федерация Фехтовании Ташкентской области г.Чирчик",
-   "uz": "Федерация Фехтовании Ташкентской области г.Чирчик"
+   "ru": "Федерация фехтования Ташкентской области, Чирчик",
+   "uz": "Toshkent viloyati qilichbozlik federatsiyasi, Chirchiq"
   },
   "district": "toshkent-vil",
   "types": [
-   "gym"
+   "martial"
   ],
   "address": {
-   "ru": "Улица 50, города летия, Chirchik, Tashkent Region",
-   "uz": "Улица 50, города летия, Chirchik, Tashkent Region"
+   "ru": "Чирчик, 3-й микрорайон, спортзал школы № 20",
+   "uz": "Chirchiq, 3-mikrorayon, 20-maktab sport zali"
   },
   "hours": [
    {
-    "code": "Mo-Sa",
+    "code": "Mo,We,Fr",
     "days": {
-     "ru": "Пн–Сб",
-     "uz": "Du–Sh"
+     "ru": "Пн, Ср, Пт",
+     "uz": "Du, Cho, Ju"
     },
-    "open": "10:00",
+    "open": "18:00",
+    "close": "20:00"
+   },
+   {
+    "code": "Tu,Th,Sa",
+    "days": {
+     "ru": "Вт, Чт, Сб",
+     "uz": "Se, Pa, Sha"
+    },
+    "open": "16:00",
     "close": "18:00"
    }
   ],
