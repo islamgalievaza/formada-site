@@ -44,8 +44,8 @@ const copy = ru
       title: `Сколько калорий ${x.burns} за 30 минут и час — таблица по весу — Formada`,
       desc: `${x.name}: при весе 70 кг — около ${k30} ккал за 30 минут и ${fmt(lang, k60)} ккал за час. Таблица для веса 50–100 кг${a.variants.length > 1 ? ' и разной интенсивности' : ''}, расчёт по MET (Compendium 2024).`,
       h1: `Сколько калорий ${x.burns}`,
-      answer: `Человек весом 70 кг за 30 минут ${x.gen} тратит около <b>${k30} ккал</b>, за час — около <b>${fmt(lang, k60)} ккал</b> (${low(v0.ru)}). Чем больше вес и выше темп, тем больше расход — точные цифры для своего веса смотрите в таблице.`,
-      tWeight: `${x.name}: расход по весу`, tWeightSub: `${v0.ru}, MET ${n1(met)}`, weight: 'Вес', min30: '30 минут', min60: '1 час',
+      answer: `Человек весом 70 кг за 30 минут ${x.gen} тратит около <b>${k30} ккал</b>, за 40 минут — около ${burn(met, 70, 40)} ккал, за час — около <b>${fmt(lang, k60)} ккал</b> (${low(v0.ru)}). Чем больше вес и выше темп, тем больше расход — точные цифры для своего веса смотрите в таблице.`,
+      tWeight: `${x.name}: расход по весу`, tWeightSub: `${v0.ru}, MET ${n1(met)}`, weight: 'Вес', min30: '30 минут', min40: '40 минут', min45: '45 минут', min60: '1 час',
       tVar: 'Расход при разной интенсивности (вес 70 кг)', variant: 'Вариант', code: 'Код Compendium',
       calcH: 'Посчитать для себя', calcW: 'Вес, кг', calcM: 'Время, мин', calcV: 'Интенсивность', calcOut: 'Сожжёте примерно',
       howH: 'Как мы считаем',
@@ -57,6 +57,7 @@ const copy = ru
       faqH: 'Частые вопросы',
       faq: [
         { q: `Сколько калорий ${x.burns} за 30 минут?`, a: `При весе 60 кг — около ${burn(met, 60, 30)} ккал, 70 кг — около ${k30} ккал, 80 кг — около ${burn(met, 80, 30)} ккал (${low(v0.ru)}).` },
+        { q: `Сколько калорий ${x.burns} за 40 минут?`, a: `При весе 60 кг — около ${burn(met, 60, 40)} ккал, 70 кг — около ${burn(met, 70, 40)} ккал, 80 кг — около ${burn(met, 80, 40)} ккал (${low(v0.ru)}). За 45 минут при 70 кг — около ${burn(met, 70, 45)} ккал.` },
         { q: `Сколько калорий ${x.burns} за час?`, a: `При весе 60 кг — около ${fmt(lang, burn(met, 60, 60))} ккал, 70 кг — около ${fmt(lang, k60)} ккал, 80 кг — около ${fmt(lang, burn(met, 80, 60))} ккал. ${a.variants.length > 1 ? `В зависимости от интенсивности при 70 кг — от ${fmt(lang, burn(Math.min(...a.variants.map((v) => v.met)), 70, 60))} до ${fmt(lang, burn(Math.max(...a.variants.map((v) => v.met)), 70, 60))} ккал.` : ''}` },
         ...(plov ? [{ q: `${howMuch}, чтобы сжечь тарелку плова?`, a: `Тарелка домашнего плова (${plov.p.g} г) — около ${plov.k} ккал. Человеку весом 70 кг понадобится примерно ${hm(plov.min)} (${low(v0.ru)}).` }] : []),
         { q: `Можно ли похудеть с помощью этого занятия?`, a: `Само по себе — медленно: чтобы потратить около 7700 ккал (примерно столько энергии в 1 кг жира), человеку весом 70 кг нужно около ${n1(fat)} ч такой нагрузки. Худеют за счёт дефицита калорий в питании, а движение помогает его увеличить и сохранить мышцы.` },
@@ -69,7 +70,7 @@ const copy = ru
       desc: `${x.name} kaloriya sarfi: 70 kg vaznda 30 daqiqada taxminan ${k30} kkal, 1 soatda ${fmt(lang, k60)} kkal. 50–100 kg vazn${a.variants.length > 1 ? ' va turli jadallik' : ''} uchun jadval, MET (Compendium 2024) boʻyicha.`,
       h1: `${x.name} necha kaloriya yoqadi`,
       answer: `70 kg vaznli odam 30 daqiqada taxminan <b>${k30} kkal</b>, 1 soatda taxminan <b>${fmt(lang, k60)} kkal</b> sarflaydi (${low(v0.uz)}). Vazn qancha koʻp va sur’at qancha yuqori boʻlsa, sarf shuncha koʻp — oʻz vazningiz uchun aniq raqamlar jadvalda.`.replace('sur’at', 'surʼat'),
-      tWeight: `${x.name}: vazn boʻyicha sarf`, tWeightSub: `${v0.uz}, MET ${n1(met)}`, weight: 'Vazn', min30: '30 daqiqa', min60: '1 soat',
+      tWeight: `${x.name}: vazn boʻyicha sarf`, tWeightSub: `${v0.uz}, MET ${n1(met)}`, weight: 'Vazn', min30: '30 daqiqa', min40: '40 daqiqa', min45: '45 daqiqa', min60: '1 soat',
       tVar: 'Turli jadallikda sarf (vazn 70 kg)', variant: 'Turi', code: 'Compendium kodi',
       calcH: 'Oʻzingiz uchun hisoblang', calcW: 'Vazn, kg', calcM: 'Vaqt, daqiqa', calcV: 'Jadallik', calcOut: 'Taxminan yoqasiz',
       howH: 'Qanday hisoblaymiz',
@@ -81,6 +82,7 @@ const copy = ru
       faqH: 'Koʻp soʻraladigan savollar',
       faq: [
         { q: `${x.name} 30 daqiqada necha kaloriya yoqadi?`, a: `60 kg vaznda — taxminan ${burn(met, 60, 30)} kkal, 70 kg — taxminan ${k30} kkal, 80 kg — taxminan ${burn(met, 80, 30)} kkal (${low(v0.uz)}).` },
+        { q: `${x.name} 40 daqiqada necha kaloriya yoqadi?`, a: `60 kg vaznda — taxminan ${burn(met, 60, 40)} kkal, 70 kg — taxminan ${burn(met, 70, 40)} kkal, 80 kg — taxminan ${burn(met, 80, 40)} kkal (${low(v0.uz)}). 45 daqiqada 70 kg da — taxminan ${burn(met, 70, 45)} kkal.` },
         { q: `${x.name} 1 soatda necha kaloriya yoqadi?`, a: `60 kg vaznda — taxminan ${fmt(lang, burn(met, 60, 60))} kkal, 70 kg — taxminan ${fmt(lang, k60)} kkal, 80 kg — taxminan ${fmt(lang, burn(met, 80, 60))} kkal. ${a.variants.length > 1 ? `Jadallikka qarab 70 kg da — ${fmt(lang, burn(Math.min(...a.variants.map((v) => v.met)), 70, 60))} dan ${fmt(lang, burn(Math.max(...a.variants.map((v) => v.met)), 70, 60))} kkal gacha.` : ''}` },
         ...(plov ? [{ q: `Bir likopcha oshni yoqish uchun qancha ${x.low} kerak?`, a: `Bir likopcha uy palovi (${plov.p.g} g) — taxminan ${plov.k} kkal. 70 kg vaznli odamga taxminan ${hm(plov.min)} kerak boʻladi (${low(v0.uz)}).` }] : []),
         { q: `Shu mashgʻulot bilan ozsa boʻladimi?`, a: `Oʻzi bilan — sekin: taxminan 7700 kkal sarflash uchun (1 kg yogʻda taxminan shuncha energiya bor) 70 kg vaznli odamga shunday yukdan taxminan ${n1(fat)} soat kerak. Ovqatlanishdagi kaloriya kamomadi hisobiga ozishadi, harakat esa uni oshirishga va mushakni saqlashga yordam beradi.` },
@@ -143,9 +145,9 @@ const calcData = JSON.stringify(a.variants.map((v) => v.met));
     <p class="note">{copy.tWeightSub}</p>
     <div class="tbl">
       <table>
-        <thead><tr><th>{copy.weight}</th><th class="n">{copy.min30}</th><th class="n">{copy.min60}</th></tr></thead>
+        <thead><tr><th>{copy.weight}</th><th class="n">{copy.min30}</th><th class="n">{copy.min40}</th><th class="n">{copy.min45}</th><th class="n">{copy.min60}</th></tr></thead>
         <tbody>
-          {WEIGHTS.map((w) => <tr><td>{w} {ru ? 'кг' : 'kg'}</td><td class="n">{fmt(lang, burn(met, w, 30))} {s.kcal}</td><td class="n"><b>{fmt(lang, burn(met, w, 60))}</b> {s.kcal}</td></tr>)}
+          {WEIGHTS.map((w) => <tr><td>{w} {ru ? 'кг' : 'kg'}</td><td class="n">{fmt(lang, burn(met, w, 30))} {s.kcal}</td><td class="n">{fmt(lang, burn(met, w, 40))} {s.kcal}</td><td class="n">{fmt(lang, burn(met, w, 45))} {s.kcal}</td><td class="n"><b>{fmt(lang, burn(met, w, 60))}</b> {s.kcal}</td></tr>)}
         </tbody>
       </table>
     </div>

@@ -107,8 +107,8 @@ const title1 = !gym.prices.length && latCity && title0.length + latCity.length <
 const short = (ru ? `${name}: ${gym.hours.length ? 'часы работы' : kind ? kind : 'адрес'}${gym.hours.length || kind ? ', адрес' : ''}` : `${name}: ${gym.hours.length ? 'ish vaqti' : kind ? kind : 'manzil'}${gym.hours.length || kind ? ', manzil' : ''}`);
 const title = !gym.prices.length && title1.length > 60 && short.length <= 60 ? short : title1;
 const descParts = ru
-  ? [`${name} — ${kindTxt ? kindTxt + ', ' : ''}${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
-  : [`${name} — ${kindTxt ? kindTxt + ', ' : ''}${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
+  ? [`${name} — ${gym.women ? 'только для женщин: ' : ''}${kindTxt ? kindTxt + ', ' : ''}${d.ru}, ${street}.`, hoursTxt && `Часы: ${hoursTxt}.`, mMonth && `Месяц — от ${som(lang, mMonth)}.`, gym.phone && `Тел. ${gym.phone}.`]
+  : [`${name} — ${gym.women ? 'faqat ayollar uchun: ' : ''}${kindTxt ? kindTxt + ', ' : ''}${d.uz}, ${street}.`, hoursTxt && `Ish vaqti: ${hoursTxt}.`, mMonth && `Oylik — ${som(lang, mMonth)} dan.`, gym.phone && `Tel. ${gym.phone}.`];
 const goneDate = gym.gone ? date(lang, gym.gone).replace(/\.$/, '') : '';
 const goneTxt = gym.gone ? (ru ? `${name} больше не работает: на Яндекс Картах клуб отмечен как закрытый. Проверили ${goneDate}. Ниже — действующие залы рядом.` : `${name} endi ishlamaydi: Yandex Xaritada klub yopilgan deb belgilangan. Tekshirilgan sana: ${goneDate}. Quyida — yaqin atrofdagi ishlayotgan zallar.`) : null;
 const pageTitle = gym.gone ? (ru ? `${name} закрылся: какие залы работают рядом, ${d.ru}` : `${name} yopilgan: yaqin atrofda qaysi zallar ishlaydi, ${d.uz}`) : title;

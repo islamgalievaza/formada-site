@@ -33328,11 +33328,11 @@
   ],
   "phone": "+998 93 474 03 70",
   "bookingUrl": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/ladyonly_fitnes/",
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2227-lady-only",
-   "checked": "2026-12-24"
+   "checked": "2026-12-31"
   },
   "confidence": "medium",
   "geo": {
@@ -33341,7 +33341,21 @@
    "exact": true
   },
   "women": true,
-  "phone2": "+998 99 805 22 99"
+  "phone2": "+998 99 805 22 99",
+  "amenities": [
+   "water",
+   "shower",
+   "sauna",
+   "parking",
+   "wifi",
+   "hairdryer",
+   "tea",
+   "music",
+   "towels",
+   "fitobar",
+   "kids_ok"
+  ],
+  "metro_near": true
  },
  {
   "slug": "horse-arena",
