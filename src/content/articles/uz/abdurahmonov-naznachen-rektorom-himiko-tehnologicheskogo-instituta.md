@@ -14,7 +14,7 @@ date: 2026-12-31
 sources:
   - title: "Kun.uz: Prezidentning sport boʻyicha sobiq vakili Odil Abdurahmonov rektor boʻldi"
     url: https://kun.uz/news/2026/12/31/prezidentning-sport-boyicha-sobiq-vakili-odil-abdurahmonov-rektor-boldi-67177
-draft: true
+draft: false
 ---
 
 Odil Abdurahmonov Toshkent kimyo-texnologiya instituti rektori etib tayinlandi. Bu haqda 31-dekabr kuni Kun.uz xabar berdi. U bundan oldin Oʻzbekiston prezidentining sport masalalari boʻyicha vakili lavozimida ishlagan.

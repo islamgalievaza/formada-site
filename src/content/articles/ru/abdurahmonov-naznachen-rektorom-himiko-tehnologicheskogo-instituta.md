@@ -14,7 +14,7 @@ date: 2026-12-31
 sources:
   - title: "Kun.uz: Prezidentning sport boʻyicha sobiq vakili Odil Abdurahmonov rektor boʻldi"
     url: https://kun.uz/news/2026/12/31/prezidentning-sport-boyicha-sobiq-vakili-odil-abdurahmonov-rektor-boldi-67177
-draft: true
+draft: false
 ---
 
 Одил Абдурахмонов назначен ректором Ташкентского химико-технологического института. Об этом 31 декабря сообщило издание Kun.uz. До этого он занимал пост представителя президента Узбекистана по спорту.
