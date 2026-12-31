@@ -420,7 +420,7 @@
   },
   "district": "mirzo-ulugbek",
   "types": [
-   "gym"
+   "martial"
   ],
   "address": {
    "ru": "Parkent ko'chasi 241, Toshkent",
@@ -16342,7 +16342,11 @@
    "reviews": 17,
    "checked": "2026-12-14"
   },
-  "city": "khiva"
+  "city": "khiva",
+  "priceNote": {
+   "ru": "Зал только для мужчин.",
+   "uz": "Zal faqat erkaklar uchun."
+  }
  },
  {
   "slug": "hulk-fitness-gym",
