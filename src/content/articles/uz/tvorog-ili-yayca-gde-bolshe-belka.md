@@ -2,8 +2,8 @@
 lang: uz
 slug: tvorog-ili-yayca-gde-bolshe-belka
 title: "Tvorog yoki tuxum: porsiyada va 100 kkalda qaysi birida oqsil koʻp"
-seo_title: "Tvorog yoki tuxum: qaysi birida oqsil koʻp — porsiya jadvali"
-description: "Tvorog 0%, 5%, 9% va tovuq tuxumini solishtiramiz: 100 g, porsiya va 100 kkalga oqsil. Oqsil narxini oʻz chekingiz boʻyicha hisoblash formulasi."
+seo_title: "Tvorog yoki tuxumda oqsil qancha: qaysi birida koʻp, jadval"
+description: "Tvorogda oqsil koʻproq: 100 g da 16,5–17 g, tuxumda 12,6 g. 100 g, porsiya va 100 kkalga jadval, solishtirish uchun tovuq filesi ham bor."
 kicker: "17 g va 12,6 g"
 summary:
   - "100 g da tvorog 5% da taxminan 17 g oqsil, tovuq tuxumida taxminan 12,6 g"
@@ -12,6 +12,7 @@ summary:
   - "Oqsil narxini aytmaymiz: oxiridagi formula boʻyicha oʻz chekingizdan hisoblang"
 rubric: razbor
 date: 2026-12-16
+updated: 2026-12-31
 author: "Redaksiya Formada"
 photo:
   src: /images/zhurnal/tvorog-ili-yayca-gde-bolshe-belka.jpg
@@ -24,12 +25,14 @@ photo:
 sources:
   - title: "USDA FoodData Central: Egg, whole, raw, fresh (100 g da 12,6 g oqsil va 143 kkal)"
     url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients
+  - title: "USDA FoodData Central: Chicken breast, skinless, boneless, raw (100 g da 22,5 g oqsil va 120 kkal)"
+    url: https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients
   - title: "Formada maʼlumotlari: mahsulotlar jadvali (tvorog 0%, 5%, 9% odatiy qiymat va yorliq boʻyicha)"
     url: https://formada.uz/uz/kalkulyator/belok/
 draft: false
 ---
 
-Oqsilni 100 g mahsulotga hisoblasak, tvorog 5% oldinda: taxminan 17 g, tovuq tuxumida 12,6 g. 100 kkalga hisoblasak, tvorog 0% tuxumdan 2,6 baravar oldinda. Quyida mahsulotlar jadvali boʻyicha oʻzimiz hisobladik.
+Oqsil tvorogda koʻproq: 100 g da 16,5–17 g, tovuq tuxumida esa 12,6 g. Tvorogning yogʻliligi 0% boʻladimi yoki 9%, bu farq saqlanadi. 100 kkalga hisoblasak, tvorog 0% tuxumdan 2,6 baravar oldinda. Quyida mahsulotlar jadvali boʻyicha oʻzimiz hisobladik.
 
 ## 100 g uchun jadval
 
@@ -39,8 +42,9 @@ Oqsilni 100 g mahsulotga hisoblasak, tvorog 5% oldinda: taxminan 17 g, tovuq tux
 | Tvorog 5% | 121 | 17,0 | 5,0 | 14,0 |
 | Tvorog 9% | 159 | 16,7 | 9,0 | 10,5 |
 | Tovuq tuxumi (xom) | 143 | 12,6 | 9,5 | 8,8 |
+| Tovuq filesi (xom), solishtirish uchun | 120 | 22,5 | 2,6 | 18,8 |
 
-Tuxum uchun USDA maʼlumoti, tvorog uchun odatiy qiymat va yorliq. Brendingiz qadogʻidagi raqamlar boshqacha boʻlishi mumkin. Oxirgi ustun bizning hisobimiz, oqsilni kkalga boʻlib 100 ga koʻpaytirdik.
+Tuxum va tovuq filesi uchun USDA maʼlumoti, tvorog uchun odatiy qiymat va yorliq. Brendingiz qadogʻidagi raqamlar boshqacha boʻlishi mumkin. Oxirgi ustun bizning hisobimiz, oqsilni kkalga boʻlib 100 ga koʻpaytirdik.
 
 ## Porsiya uchun jadval
 
@@ -71,6 +75,16 @@ Narxlarni aytmaymiz, ular oʻzgaradi va doʻkonga bogʻliq. Formula oddiy.
 Oʻz raqamlaringizni qoʻyib solishtiring. Koʻpincha chegirmadagi mahsulot yutadi.
 
 Maqola shifokorni almashtirmaydi. Buyrak kasalliklarida va maxsus parhezlarda oqsil me’yorini shifokor bilan kelishing.
+
+## Koʻp soʻraladigan savollar
+
+**Qaysi birida oqsil koʻp: tvorogdami yoki tuxumdami?** Tvorogda. 100 g tvorogda 16,5–17 g oqsil, 100 g tuxumda 12,6 g. 200 g lik tvorog 33–34 g oqsil beradi, bu beshtadan ortiq katta tuxumga teng.
+
+**Bitta tuxumda qancha oqsil bor?** Katta tuxumda (poʻchoqsiz taxminan 50 g) taxminan 6,3 g oqsil va 72 kkal bor.
+
+**100 g tovuq filesida qancha oqsil bor?** Xom fileda taxminan 22,5 g (USDA), qaynatilganida taxminan 29 g: qaynatganda suv chiqadi va 100 g dagi oqsil koʻpayadi. 100 kkalga file 18,8 g oqsil beradi: tvorog 0% dan kam, tuxumdan koʻp.
+
+**Oqsil uchun qaysi tvorogni olish kerak?** Oqsil boʻyicha tvorog 0%, 5% va 9% deyarli bir xil: 100 g da 16,5–17 g. Farq yogʻ va kaloriyada: 0% da 71 kkal, 9% da 159 kkal.
 
 ## Sizga qancha oqsil kerak
 

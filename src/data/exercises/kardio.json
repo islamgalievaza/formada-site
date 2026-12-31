@@ -1299,10 +1299,10 @@
       ]
     },
     "uz": {
-      "name": "Uyda tabata aylana mashgʻuloti",
-      "title": "Uyda tabata: 4–20 daqiqalik aylana mashgʻulot",
-      "desc": "Uyda jihozsiz tabata: bu nima, 8 raundlik 20/10 sxema, yangi boshlovchilar uchun tayyor mashqlar aylanasi, xatolar va haftasiga necha marta shugʻullanish.",
-      "intro": "Tabata — intervalli mashgʻulot formati: 20 soniya maksimal ish va 10 soniya dam, 8 raund, jami 4 daqiqa. Ketma-ket bir nechta shunday blok uyda toʻliq kardio mashgʻulot beradi.",
+      "name": "Tabata mashqlari: uyda aylana mashgʻulot",
+      "title": "Tabata mashqlari uyda: 20/10 sxema, 4–20 daqiqa",
+      "desc": "Tabata mashqlari: 20 soniya ish, 10 soniya dam, 8 raund — 4 daqiqa. Uyda jihozsiz 4 ta mashq aylanasi, yangi boshlovchilarga va qizlarga variant.",
+      "intro": "Tabata mashqlari — 20 soniya maksimal ish va 10 soniya dam, 8 raund, jami 4 daqiqa. Uyda choʻkkalash, otjimaniya, joyida yugurish va planka yetarli: ketma-ket 2–4 shunday blok 20–30 daqiqalik toʻliq kardio mashgʻulot beradi.",
       "main": [
         "Yurak-qon tomir tizimi",
         "Oyoq mushaklari",
@@ -1352,6 +1352,10 @@
       ],
       "faq": [
         {
+          "q": "Tabata uchun qaysi mashqlar mos?",
+          "a": "Butun tanani ishlatadigan oddiy mashqlar: choʻkkalash, otjimaniya (tizzadan ham boʻladi), joyida tizzani baland koʻtarib yugurish, planka, berpi, sakrab qoʻl-oyoqni ochish (jamping-djek). Yangi boshlovchiga sakrashsizlari: choʻkkalash, dumba koʻprigi, devorga otjimaniya, joyida qadamlar."
+        },
+        {
           "q": "Tabata ozishga yordam beradimi?",
           "a": "Tabata qisqa vaqtda energiya sarflaydi va chidamlilikni oshiradi. Ozish uchun umumiy kaloriya taqchilligi va muntazamlik muhim."
         },
@@ -1362,6 +1366,10 @@
         {
           "q": "Yangi boshlovchi tabata qilsa boʻladimi?",
           "a": "Ha, agar oddiy mashqlarni tanlab, birinchi kundan chegarada emas, oʻz tempingizda ishlasangiz."
+        },
+        {
+          "q": "Haftasiga necha marta tabata qilish kerak?",
+          "a": "Haftasiga 2–3 marta yetarli, mashgʻulotlar orasida kamida bir kun dam bering. Har kuni tabata qilish tiklanishga vaqt qoldirmaydi."
         }
       ]
     },

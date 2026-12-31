@@ -85,7 +85,7 @@ Asosiy xato — quritishda «kardio (yugurish, velosiped, uzoq yurish) va yengil
 
 Yondashuvlar: 8–12 takrordan 3–4 ta, oxirgi 1–2 takror ogʻir boʻlishi kerak. Dumba va oyoq uchun koʻproq mashqlar — [dumba mashqlari](/uz/uprazhneniya/yagoditsy/) boʻlimida.
 
-Quritishda asosiy «yogʻ yoquvchi» qadamlar. Har kungi intensiv kardiodan farqli oʻlaroq, kuniga 8–10 ming qadam tiklanishga deyarli xalaqit bermaydi.
+Quritishda asosiy «yogʻ yoquvchi» qadamlar. Har kungi intensiv kardiodan farqli oʻlaroq, kuniga 8–10 ming qadam tiklanishga deyarli xalaqit bermaydi. Qisqa va jadal kardio kerak boʻlsa, uyda [tabata mashqlari](/uz/uprazhnenie/krugovaya-trenirovka-tabata-doma/) mos: 20 soniya ish, 10 soniya dam.
 
 ## Quritishda vazn nega oʻzgarmasligi mumkin
 

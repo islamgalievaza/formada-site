@@ -94,7 +94,7 @@ Kechki payt uchun gʻoyalar «[Ozish uchun kechki ovqatga nima yeyish kerak](/uz
 
 ## Qancha harakat qilish kerak
 
-Qadamlardan boshlang: kuniga 7–10 ming, buning uchun zal shart emas. Haftada 2–3 marta kuch mashqlari qoʻshing, ular yogʻ ketayotganda mushaklarni saqlashga yordam beradi. Mashqlarni «[Mashqlar](/uz/uprazhneniya/)» boʻlimidan tanlang, yaqin atrofdagi zalni «[Zallar](/uz/sport/)» katalogidan toping. Yana haftasiga 150 daqiqa kardio qiling (JSSTning kattalar uchun tavsiyasi): tez yurish, yugurish, suzish, velosiped.
+Qadamlardan boshlang: kuniga 7–10 ming, buning uchun zal shart emas. Haftada 2–3 marta kuch mashqlari qoʻshing, ular yogʻ ketayotganda mushaklarni saqlashga yordam beradi. Mashqlarni «[Mashqlar](/uz/uprazhneniya/)» boʻlimidan tanlang, yaqin atrofdagi zalni «[Zallar](/uz/sport/)» katalogidan toping. Yana haftasiga 150 daqiqa kardio qiling (JSSTning kattalar uchun tavsiyasi): tez yurish, yugurish, suzish, velosiped. Vaqt kam boʻlsa, uyda [tabata mashqlari](/uz/uprazhnenie/krugovaya-trenirovka-tabata-doma/) qiling: 4 daqiqalik blok, jihozsiz.
 
 Sport yoqadigan kaloriya koʻrinadiganidan kam. 30 daqiqa yugurish taxminan 250–350 kkal beradi, yaʼni bir dona somsa. Asosiy ish ovqatlanishda boʻladi, harakat esa natijani mustahkamlaydi va kayfiyatni yaxshilaydi.
 

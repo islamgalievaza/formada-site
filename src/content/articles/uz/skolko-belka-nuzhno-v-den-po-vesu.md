@@ -45,7 +45,7 @@ Bizning [oqsil kalkulyatori](/uz/kalkulyator/belok/) raqamlarni JSSTdan biroz sa
 
 ## 112 gramm likopchada qanday koʻrinadi
 
-100 g qaynatilgan tovuq koʻkragida taxminan 29 g oqsil bor, 100 g tuxumda (ikkita tuxum) 12,6 g, 100 g 4% li tvorogda 11 g atrofida (USDA maʼlumotlari bizning [kaloriya jadvalimizda](/uz/kaloriya/)).
+100 g qaynatilgan tovuq koʻkragida taxminan 29 g oqsil bor, 100 g tuxumda (ikkita tuxum) 12,6 g, 100 g 4% li tvorogda 11 g atrofida (USDA maʼlumotlari bizning [kaloriya jadvalimizda](/uz/kaloriya/)). [Tvorog yoki tuxumda oqsil qancha](/uz/zhurnal/tvorog-ili-yayca-gde-bolshe-belka/), alohida hisobladik: 100 g va porsiya boʻyicha.
 
 Mashq qiladigan 70 kg odam kuni mana bunday boʻlishi mumkin. Nonushtada ikkita tuxum (12,6 g), tushlikda 150 g qaynatilgan koʻkrak (43,5 g), kechqurun 200 g tvorog (22 g). Jami taxminan 78 g. 112 gacha yana 34 g kerak, uni bir porsiya yasmiq yoki mosh, pishloq boʻlagi yoki baliq beradi. Protein kokteyli ham boʻladi, lekin majburiy emas, batafsil [protein haqida maqolada](/ru/zhurnal/protein-chto-eto-i-kak-pit/) (rus tilida).
 

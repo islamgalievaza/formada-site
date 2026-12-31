@@ -94,7 +94,7 @@ Bu ogʻriqni jarohatdan ajrating. Butun mushak boʻylab tortuvchi ogʻriq normal
 
 Kerak, lekin meʼyorida. Kuch mashgʻulotidan keyin yoʻlakcha yoki velotrenajyorda 10–20 daqiqa yoki alohida 30–40 daqiqalik sayrlar. Yurak va chidamlilik uchun shu yetarli. Yozda Toshkent jaziramasida ertalab yoki kechqurun yuring, kunduzi konditsionerli zal yaxshiroq.
 
-Maqsad ozish boʻlsa, kardio yordam beradi, lekin asosiy rolni ovqatlanish oʻynaydi. Oʻz meʼyoringizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) bilib olishingiz mumkin.
+Maqsad ozish boʻlsa, kardio yordam beradi, lekin asosiy rolni ovqatlanish oʻynaydi. Oʻz meʼyoringizni [kaloriya kalkulyatorida](/uz/kalkulyator/kalorii/) bilib olishingiz mumkin. Zalga bormagan kunlari uyda [tabata mashqlari](/uz/uprazhnenie/krugovaya-trenirovka-tabata-doma/) bilan 20 daqiqalik kardio qilish mumkin.
 
 ## Birinchi oyda nima yeyish kerak
 

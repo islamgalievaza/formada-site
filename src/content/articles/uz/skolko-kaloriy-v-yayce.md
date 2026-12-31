@@ -42,7 +42,7 @@ Qaynatilgan va pashot tuxum eng toza usullar, qoʻshimcha yoʻq va kaloriya faqa
 
 ## Kaloriya qayerda: oqi yoki sarigʻi
 
-USDA maʼlumotiga koʻra, katta tovuq tuxumida oqi taxminan 17 kkal, sarigʻi taxminan 55 kkal beradi. Yogʻning deyarli hammasi sarigʻida, oqi esa asosan oqsil va suvdan iborat.
+USDA maʼlumotiga koʻra, katta tovuq tuxumida oqi taxminan 17 kkal, sarigʻi taxminan 55 kkal beradi. Yogʻning deyarli hammasi sarigʻida, oqi esa asosan oqsil va suvdan iborat. [Tvorog yoki tuxumda oqsil koʻproq](/uz/zhurnal/tvorog-ili-yayca-gde-bolshe-belka/), alohida jadvalda solishtirdik.
 
 Sarigʻi zararli qism emas, unda A, D, B12 vitaminlari va xolin bor. Kaloriya sanasangiz va shifokor yogʻni cheklamagan boʻlsa, sarigʻini tashlash shart emas, uni kunlik meʼyorga qoʻshib hisoblang.
 

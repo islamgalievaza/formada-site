@@ -29,14 +29,18 @@ const withHours = list.filter((r) => r.g?.hours.length || r.p?.opening_hours).le
 const wom = list.filter((r) => r.g?.women);
 const h24n = list.filter((r) => r.g?.h24 || r.p?.opening_hours === '24/7').length;
 const isGym = cat === 'gym';
-const title = isGym && city !== 'tashkent' ? `Gym и тренажёрные залы ${C.in}: ${list.length} на карте, оценки` : `${K.many} ${C.in}: ${list.length} на карте — адреса и маршрут`;
-const desc = isGym && rated.length ? `${K.many} ${C.in}: ${list.length} на карте. Лучшие оценки в Google: ${rated.map(r1).join(', ')}. Адрес, часы, телефон.`.slice(0, 200) : desc0;
+// SEO-завод 31.12.2026: единоборства — разбивка по видам из наших карточек («kickboxing classes near me», «зал борьбы»)
+const KINDS: [string, string, RegExp][] = [['Бокс', 'боксом', /бокс|boks|boxing/], ['Кикбоксинг', 'кикбоксингом', /кикбокс|kickbox|kikboks/], ['ММА', 'ММА', /\bmma\b|мма|смешанн/], ['Муай-тай', 'муай-тай', /муай|muay|тайский бокс/], ['Борьба и самбо', 'борьбой', /борьб|kurash|wrestl|самбо|sambo|грэпл|grappl/], ['Дзюдо', 'дзюдо', /дзюдо|judo|dzyudo/], ['Карате', 'карате', /карате|karate/], ['Тхэквондо', 'тхэквондо', /тхэквон|taekwon|tekvondo/], ['Джиу-джитсу', 'джиу-джитсу', /джиу|jiu|bjj/]];
+const kinds = cat === 'martial' ? KINDS.map(([k, what, re]) => ({ k, what, rows: list.filter((r) => re.test(JSON.stringify([r.name, r.g?.types, r.g?.prices, r.p?.sports]).toLowerCase())) })).filter((x) => x.rows.length) : [];
+const title = kinds.length >= 2 ? `Единоборства ${C.in}: ${kinds.slice(0, 3).map((x) => (x.k === 'ММА' ? x.k : x.k.split(' ')[0].toLowerCase())).join(', ')} — ${plMest(list.length, 'ru')}` : isGym && city !== 'tashkent' ? `Gym и тренажёрные залы ${C.in}: ${list.length} на карте, оценки` : `${K.many} ${C.in}: ${list.length} на карте — адреса и маршрут`;
+const desc = kinds.length >= 2 ? `${K.many} ${C.in}: ${list.length} на карте. ${kinds.slice(0, 4).map((x) => `${x.k === "ММА" ? x.k : x.k.toLowerCase()} — ${x.rows.length}`).join(', ')}. Адрес, часы, телефон и маршрут.`.slice(0, 200) : isGym && rated.length ? `${K.many} ${C.in}: ${list.length} на карте. Лучшие оценки в Google: ${rated.map(r1).join(', ')}. Адрес, часы, телефон.`.slice(0, 200) : desc0;
 const faq = list.length >= MIN_LIST ? [
   { q: `Сколько ${isGym ? 'тренажёрных залов' : 'мест'} ${C.in}?`, a: `У нас на карте ${plMest(list.length, 'ru')} ${C.in} (раздел «${K.many}»)${withHours ? `, у ${withHours} указаны часы работы` : ''}. Реальное число может быть больше: мы добавляем места по мере проверки.` },
   ...(rated.length ? [{ q: `Какой ${isGym ? 'зал' : 'клуб'} ${C.in} с лучшими отзывами?`, a: `По оценкам в Google (от 5 отзывов): ${rated.map(r1).join('; ')}. Оценки меняются, перед визитом проверьте сами.` }] : []),
   ...(min ? [{ q: `Сколько стоит абонемент ${C.in}?`, a: `Самый дешёвый месячный абонемент из известных нам — от ${som('ru', min)}. У большинства мест цену подскажут по телефону, он есть в карточке.` }] : []),
   ...(wom.length ? [{ q: `Есть ли ${C.in} женский фитнес-клуб?`, a: `Да, для женщин: ${wom.slice(0, 4).map((r) => r.name.ru).join(', ')}${wom.length > 4 ? ` и ещё ${wom.length - 4}` : ''}. В каталоге включите фильтр «Для женщин».` }] : []),
   ...(h24n ? [{ q: `Есть ли ${C.in} круглосуточный зал?`, a: `Да, мест с режимом 24/7 у нас на карте: ${h24n}. Это указано в их карточках.` }] : []),
+  ...kinds.filter((x) => x.k !== 'Бокс').slice(0, 3).map((x) => ({ q: `Где заниматься ${x.what} ${C.in}?`, a: `${x.k} у нас на карте: ${x.rows.slice(0, 4).map((r) => (where(r) ? `${r.name.ru} (${where(r)})` : r.name.ru)).join('; ')}${x.rows.length > 4 ? ` и ещё ${x.rows.length - 4}` : ''}. Расписание и цену пробной тренировки уточните по телефону из карточки.` })),
   { q: `Как найти ${isGym ? 'зал' : 'место'} рядом со мной?`, a: `Нажмите «Рядом со мной» в каталоге: список отсортируется по расстоянию от вас. Кнопка «Маршрут» в карточке откроет дорогу в картах.` },
 ] : [];
 if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } as any);
@@ -47,6 +51,13 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
     <h1>{K.many} {C.in}</h1>
     <p class="lead">{plMest(list.length, 'ru')}{min ? `, абонемент — от ${som('ru', min)} в месяц` : ''}.{isGym && rated.length > 0 && ` Лучшие оценки в Google: ${rated.map(r1).join(', ')}.`} Адрес, часы и маршрут — в карточке.</p>
   </section>
+  {kinds.length > 0 && <section>
+    <h2>Секции по видам единоборств {C.in}</h2>
+    <table class="kinds"><thead><tr><th>Вид</th><th>Мест</th><th>Где, например</th></tr></thead><tbody>
+      {kinds.map((x) => <tr><td>{x.k}</td><td>{x.rows.length}</td><td>{x.rows.slice(0, 3).map((r, i) => <>{i > 0 && ', '}<a href={rowUrl(r, 'ru')}>{r.name.ru}</a></>)}</td></tr>)}
+    </tbody></table>
+    <p class="note">Считаем по названиям и описаниям карточек: в одном клубе часто несколько видов, поэтому сумма больше общего числа. {city === 'tashkent' && <span lang="en">Martial arts, boxing and kickboxing classes in Tashkent: {list.length} places on the map.</span>}</p>
+  </section>}
   <SportCatalog lang="ru" city={city} cat={cat} />
   {byDist.length > 0 && <section>
     <h2>{K.many} по районам Ташкента</h2>
@@ -62,5 +73,7 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
 <style>
   .gchips{display:flex;flex-wrap:wrap;gap:8px}
   .gchips a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;color:var(--fg);background:var(--surface)}
+  .kinds{border-collapse:collapse;width:100%;margin:8px 0}
+  .kinds th,.kinds td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
   .gchips a:hover{border-color:var(--accent)}
 </style>
