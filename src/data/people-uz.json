@@ -247,6 +247,10 @@
     "t": "Toʻrabek Habibullayev — jahon va Osiyo oʻyinlari chempioni"
    },
    {
+    "u": "/uz/lyudi/murodjon-akhmadaliev/",
+    "t": "Murodjon Axmadaliyev: rekordi 15–2"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -344,6 +348,10 @@
    {
     "u": "/uz/lyudi/fabio-cannavaro/",
     "t": "Fabio Kannavaro — terma jamoa murabbiyi"
+   },
+   {
+    "u": "/uz/lyudi/otabek-shukurov/",
+    "t": "Otabek Shukurov: biografiyasi"
    }
   ]
  },
@@ -801,6 +809,10 @@
     "t": "Murabbiy — Toʻlqin Qilichev"
    },
    {
+    "u": "/uz/lyudi/murodjon-akhmadaliev/",
+    "t": "Murodjon Axmadaliyev: rekordi 15–2"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -1131,8 +1143,8 @@
   "sport": "Boks",
   "line": "Chustlik «MJ»: professional boksda Oʻzbekistonning birinchi birlashgan jahon chempioni.",
   "why": "Oʻzbekistondan professional boksdagi birinchi birlashgan jahon chempioni (WBA va IBF, 2020–2023).",
-  "seo_title": "Murodjon Axmadaliyev (MJ): WBA va IBF jahon chempioni",
-  "seo_desc": "Murodjon Axmadaliyev — Oʻzbekistondan birinchi birlashgan jahon chempioni (WBA, IBF), 2016 Olimpiada bronzasi, boʻyi 166 sm, Chustdan. Yoshi, rekordi.",
+  "seo_title": "Murodjon Axmadaliyev: rekordi 15–2, biografiyasi, WBA va IBF",
+  "seo_desc": "Murodjon Qaxarovich Axmadaliyev (MJ): rekordi 15 gʻalaba (12 nokaut), 2 magʻlubiyat. 2020–2023-yillarda WBA va IBF chempioni, 2016 Olimpiada bronzasi.",
   "bio": [
    "Murodjon Axmadaliyev (laqabi MJ, Murodjon Akhmadaliev) Namangan viloyatining Chust shahrida tugʻilgan. Boksga otasi olib kelgan, birinchi murabbiyi — Toʻlqin Qilichev. Havaskorlikda 2015-yilgi jahon chempionati kumushini, Rio-2016 Olimpiadasi bronzasini (56 kg gacha) va Toshkentdagi 2017-yilgi Osiyo chempionati oltinini olgan.",
    "Professional ringda Axmadaliyev 2018-yil martida Nyu-Yorkda debyut qildi. Sakkizinchi jangidayoq, 2020-yil 30-yanvarda Mayamida, u Deniel Romanni hakamlar ovozi boʻlingan qaror bilan yengib, ikkinchi eng yengil vazndagi WBA (Super) va IBF kamarlarini oldi — shu bilan Oʻzbekistondan birinchi birlashgan jahon chempioni boʻldi. Unvonlarni uch marta himoya qildi: Riosuke Ivasa, Xose Velaskes va Ronni Riosga qarshi.",
@@ -1182,6 +1194,10 @@
   ],
   "faq": [
    {
+    "q": "Murodjon Axmadaliyevning rekordi qanday?",
+    "a": "15 gʻalaba (12 tasi nokaut bilan) va 2 magʻlubiyat — 2023-yilda Marlon Tapalesdan va 2025-yilda Naoya Inouedan. Soʻnggi jangi — 2026-yil 29-mayda Toshkentda Hegli Moskeda ustidan texnik nokaut bilan gʻalaba."
+   },
+   {
     "q": "Murodjon Axmadaliyev necha yoshda?",
     "a": "U 1994-yil 2-noyabrda tugʻilgan, 2026-yil dekabrida 32 yoshda."
    },
@@ -1204,8 +1220,97 @@
     "t": "Murabbiy — Toʻlqin Qilichev"
    },
    {
+    "u": "/uz/lyudi/israil-madrimov/",
+    "t": "Israil Madrimov"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Axmadaliyev rekordi: soʻnggi 10 jang",
+    "head": [
+     "№",
+     "Sana",
+     "Raqib",
+     "Natija",
+     "Qayerda va nima uchun"
+    ],
+    "rows": [
+     [
+      "17",
+      "29.05.2026",
+      "Hegli Moskeda",
+      "gʻalaba, TKO, 4-raund",
+      "Toshkent, «Humo Arena»"
+     ],
+     [
+      "16",
+      "14.09.2025",
+      "Naoya Inoue",
+      "magʻlubiyat, UD, 12 raund",
+      "Nagoya — 4 kamar va The Ring uchun jang"
+     ],
+     [
+      "15",
+      "30.05.2025",
+      "Luis Kastilyo",
+      "gʻalaba, TKO, 8-raund",
+      "Gvadalaxara, Meksika"
+     ],
+     [
+      "14",
+      "14.12.2024",
+      "Rikardo Espinosa Franko",
+      "gʻalaba, TKO, 3-raund",
+      "Monte-Karlo — WBA muvaqqat kamari"
+     ],
+     [
+      "13",
+      "16.12.2023",
+      "Kevin Gonsales",
+      "gʻalaba, TKO, 8-raund",
+      "Glendeyl, AQSh"
+     ],
+     [
+      "12",
+      "08.04.2023",
+      "Marlon Tapales",
+      "magʻlubiyat, SD, 12 raund",
+      "San-Antonio — WBA va IBF kamarlarini boy berdi"
+     ],
+     [
+      "11",
+      "25.06.2022",
+      "Ronni Rios",
+      "gʻalaba, TKO, 12-raund",
+      "San-Antonio — WBA va IBF himoyasi"
+     ],
+     [
+      "10",
+      "19.11.2021",
+      "Xose Velaskes",
+      "gʻalaba, UD, 12 raund",
+      "Manchester (AQSh) — WBA va IBF himoyasi"
+     ],
+     [
+      "9",
+      "03.04.2021",
+      "Ryosuke Ivasa",
+      "gʻalaba, TKO, 5-raund",
+      "Toshkent — WBA va IBF himoyasi"
+     ],
+     [
+      "8",
+      "30.01.2020",
+      "Deniel Roman",
+      "gʻalaba, SD, 12 raund",
+      "Mayami — WBA va IBF kamarlarini qoʻlga kiritdi"
+     ]
+    ],
+    "note": "inglizcha Vikipediya «Murodjon Akhmadaliev», janglar jadvali; 1–7-janglar (2018–2019) — hammasi gʻalaba, 6 tasi muddatidan oldin. TKO — texnik nokaut, UD — hakamlarning yakdil qarori, SD — hakamlarning boʻlingan qarori"
    }
   ]
  },
@@ -1289,6 +1394,10 @@
    {
     "u": "/uz/lyudi/tulkin-kilichev/",
     "t": "Murabbiy — Toʻlqin Qilichev"
+   },
+   {
+    "u": "/uz/lyudi/murodjon-akhmadaliev/",
+    "t": "Murodjon Axmadaliyev: rekordi 15–2"
    },
    {
     "u": "/uz/lyudi/",
@@ -1463,6 +1572,10 @@
    {
     "u": "/uz/lyudi/abdukodir-khusanov/",
     "t": "Abduqodir Xusanov: boʻyi, klubi"
+   },
+   {
+    "u": "/uz/lyudi/otabek-shukurov/",
+    "t": "Otabek Shukurov: biografiyasi"
    }
   ],
   "tables": [
@@ -1712,6 +1825,10 @@
    {
     "u": "/uz/lyudi/fabio-cannavaro/",
     "t": "Fabio Kannavaro — terma jamoa murabbiyi"
+   },
+   {
+    "u": "/uz/lyudi/otabek-shukurov/",
+    "t": "Otabek Shukurov: biografiyasi"
    }
   ]
  },
@@ -1799,6 +1916,10 @@
    {
     "u": "/uz/lyudi/abdukodir-khusanov/",
     "t": "Abduqodir Xusanov: boʻyi, klubi"
+   },
+   {
+    "u": "/uz/lyudi/otabek-shukurov/",
+    "t": "Otabek Shukurov: biografiyasi"
    }
   ]
  },
@@ -1807,8 +1928,8 @@
   "sport": "Futbol",
   "line": "Oʻzbekiston terma jamoasi yarim himoyachisi, 2018-yil U-23 Osiyo chempioni.",
   "why": "Oʻzbekiston terma jamoasi yarim himoyachisi (91 oʻyin), 2018-yil U-23 Osiyo chempioni, mamlakatning birinchi jahon chempionati — 2026 ishtirokchisi.",
-  "seo_title": "Otabek Shukurov: Oʻzbekiston terma jamoasi yarim himoyachisi",
-  "seo_desc": "Otabek Shukurov — Oʻzbekiston terma jamoasi yarim himoyachisi (91 oʻyin, 10 gol), 2018-yil U-23 Osiyo chempioni, JCH-2026 tarkibida. Boʻyi 182 sm.",
+  "seo_title": "Otabek Shukurov: biografiyasi, klubi, boʻyi — terma jamoa",
+  "seo_desc": "Otabek Gʻayratovich Shukurov, 30 yosh, boʻyi 182 sm — terma jamoa yarim himoyachisi (91 oʻyin, 10 gol), 2026-yil oktyabridan Serbiyaning «Radnik»ida.",
   "bio": [
    "Otabek Shukurov — Oʻzbekiston terma jamoasining markaziy yarim himoyachisi. 1996-yil 22-iyunda Qashqadaryo viloyatining Chiroqchi shahrida tugʻilgan. Karyerasini Muborakning «Mashʼal» klubida boshlagan, keyin «Bunyodkor» va «Buxoro»da oʻynagan.",
    "Yoshlar terma jamoalari bilan ikki marta Osiyo oltinini olgan: 2012-yilgi U-16 Osiyo chempionatida va 2018-yilda Xitoyda oʻtgan U-23 Osiyo chempionatida. 2018–2022-yillarda BAAning «Sharjah» klubida, keyin Turkiyada («Fatih Karagümrük», «Kayserispor»), Saudiya Arabistonida («Al-Fayha») va yana BAAda («Baniyas») oʻynagan.",
@@ -1858,6 +1979,10 @@
   ],
   "faq": [
    {
+    "q": "Otabek Gʻayratovich Shukurov kim?",
+    "a": "Chiroqchilik Oʻzbekiston terma jamoasi yarim himoyachisi: terma jamoada 91 oʻyin va 10 gol, 2018-yil U-23 Osiyo chempioni, 2026-yilgi jahon chempionati ishtirokchisi."
+   },
+   {
     "q": "Otabek Shukurov necha yoshda?",
     "a": "U 1996-yil 22-iyunda tugʻilgan, 2026-yil dekabr holatiga 30 yoshda."
    },
@@ -1886,6 +2011,84 @@
    {
     "u": "/uz/lyudi/abdukodir-khusanov/",
     "t": "Abduqodir Xusanov: boʻyi, klubi"
+   },
+   {
+    "u": "/uz/lyudi/abbosbek-fayzullaev/",
+    "t": "Abbosbek Fayzullayev"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Otabek Shukurovning klublari",
+    "head": [
+     "Yillar",
+     "Klub",
+     "Oʻyinlar (liga)",
+     "Gollar"
+    ],
+    "rows": [
+     [
+      "2014",
+      "«Mashʼal» Muborak",
+      "4",
+      "0"
+     ],
+     [
+      "2015",
+      "«Bunyodkor»",
+      "2",
+      "0"
+     ],
+     [
+      "2015",
+      "«Buxoro»",
+      "14",
+      "2"
+     ],
+     [
+      "2016–2018",
+      "«Bunyodkor»",
+      "53",
+      "5"
+     ],
+     [
+      "2018–2022",
+      "«Sharja» (BAA)",
+      "95",
+      "10"
+     ],
+     [
+      "2022–2023",
+      "«Fatih Karagyumryuk» (Turkiya)",
+      "43",
+      "1"
+     ],
+     [
+      "2024",
+      "«Kayserispor» (Turkiya)",
+      "12",
+      "0"
+     ],
+     [
+      "2024–2025",
+      "«Al-Fayha» (Saudiya Arabistoni)",
+      "28",
+      "0"
+     ],
+     [
+      "2025–2026",
+      "«Baniyas» (BAA)",
+      "19",
+      "0"
+     ],
+     [
+      "2026-yildan",
+      "«Radnik» Surdulitsa (Serbiya)",
+      "2",
+      "0"
+     ]
+    ],
+    "note": "inglizcha Vikipediya «Otabek Shukurov», faqat chempionat oʻyinlari; barcha turnirlarda — 345 oʻyin va 22 gol"
    }
   ]
  },
@@ -6029,8 +6232,8 @@
   "sport": "Velosport",
   "line": "«Toshkent ekspressi» — uchala Gran-turda ochkolar tasnifini yutgan sprinter.",
   "why": "«Tur de Frans» ochkolar tasnifining uch karra gʻolibi — 1991, 1993 va 1994-yillardagi yashil mayka.",
-  "seo_title": "Jamoliddin Abdujaparov: velopoygachi, Tur yashil maykasi",
-  "seo_desc": "Jamoliddin Abdujaparov — toshkentlik sprinter, «Tur de Frans»da uch marta yashil mayka, Turda 9 bosqich, uchala Gran-turda ochkolar tasnifi. Yoshi, boʻyi.",
+  "seo_title": "Jamoliddin Abdujaparov (Abdoujaparov): biografiya",
+  "seo_desc": "Jamoliddin Abdujaparov (Djamolidine Abdoujaparov) — toshkentlik sprinter: «Tur de Frans»da 3 yashil mayka, Gran-turlarda 17 bosqich. Yoshi, jamoalari.",
   "bio": [
    "Jamoliddin Abdujaparov (Djamolidine Abdoujaparov) — toshkentlik shosse velopoygachisi, 1990-yillar boshidagi eng yaxshi sprinterlardan biri. Laqablari — «Toshkent ekspressi» va «Toshkent terminatori»: u keskin va kutilmagan tarzda marraga kelardi, shu sababli bir necha bor ommaviy yiqilishlar boʻlgan. Oʻzbekistonga deportatsiya qilingan qrim-tatar oilasida tugʻilgan.",
    "Abdujaparov sovet sport tizimida yetishgan: 1987-yilda guruhli poygada SSSR chempioni boʻlgan, 1988-yilgi Seul Olimpiadasida beshinchi oʻrinni olgan. 1990-yilda professionallarga oʻtgan. U «Tur de Frans»ning yashil maykasini uch marta (1991, 1993, 1994), «Vuelta» (1992) va «Jiro» (1994) ochkolar tasnifini yutgan va uchala Gran-turning ochkolar tasnifida gʻolib boʻlgan oltita poygachi qatoriga kirgan. Jami Turda 9, «Vuelta»da 7 va «Jiro»da 1 bosqichda gʻalaba qozongan.",
@@ -6080,6 +6283,10 @@
   ],
   "faq": [
    {
+    "q": "Jamoliddin Abdujaparov lotincha qanday yoziladi?",
+    "a": "Xalqaro bayonnomalarda — Djamolidine Abdoujaparov (fransuzcha yozuv). Oʻzbekcha — Jamoliddin Abdujaparov."
+   },
+   {
     "q": "Jamoliddin Abdujaparov necha yoshda?",
     "a": "U 1964-yil 28-fevralda tugʻilgan, 2026-yil dekabrida 62 yoshda."
    },
@@ -6094,12 +6301,122 @@
    {
     "q": "Abdujaparov nega faoliyatini yakunlagan?",
     "a": "1997-yilda u bir nechta doping-testdan, jumladan klenbuterol boʻyicha oʻta olmagan va shundan soʻng sportni tark etgan."
+   },
+   {
+    "q": "Abdujaparov Gran-turlarda nechta bosqichda gʻolib boʻlgan?",
+    "a": "17 ta: «Tur de Frans»da 9 ta, «Vuelta»da 7 ta va «Jiro»da 1 ta bosqich. Bundan tashqari, 1991-yilda Gent — Vevelgem klassik poygasini yutgan."
    }
   ],
   "links": [
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Abdujaparov Gran-turlarda: yillar boʻyicha bosqichlar",
+    "head": [
+     "Yil",
+     "Poyga",
+     "Bosqichdagi gʻalabalar",
+     "Tasnif"
+    ],
+    "rows": [
+     [
+      "1991",
+      "Tur de Frans",
+      "2",
+      "ochkolar (yashil mayka)"
+     ],
+     [
+      "1992",
+      "Vuelta",
+      "4",
+      "ochkolar"
+     ],
+     [
+      "1993",
+      "Tur de Frans",
+      "3",
+      "ochkolar (yashil mayka)"
+     ],
+     [
+      "1993",
+      "Vuelta",
+      "3",
+      "—"
+     ],
+     [
+      "1994",
+      "Tur de Frans",
+      "2",
+      "ochkolar (yashil mayka)"
+     ],
+     [
+      "1994",
+      "Jiro",
+      "1",
+      "ochkolar va «Intergiro»"
+     ],
+     [
+      "1995",
+      "Tur de Frans",
+      "1",
+      "—"
+     ],
+     [
+      "1996",
+      "Tur de Frans",
+      "1",
+      "—"
+     ],
+     [
+      "Jami",
+      "",
+      "17 bosqich",
+      "5 ta ochkolar tasnifi"
+     ]
+    ],
+    "note": "inglizcha Vikipediya «Djamolidine Abdoujaparov»"
+   },
+   {
+    "title": "Abdujaparovning jamoalari",
+    "head": [
+     "Yil",
+     "Jamoa"
+    ],
+    "rows": [
+     [
+      "1990",
+      "Alfa Lum"
+     ],
+     [
+      "1991–1992",
+      "Carrera Jeans–Tassoni"
+     ],
+     [
+      "1993",
+      "Lampre–Polti"
+     ],
+     [
+      "1994",
+      "Team Polti–Vaporetto"
+     ],
+     [
+      "1995",
+      "Novell–Decca–Colnago"
+     ],
+     [
+      "1996",
+      "Refin–Mobilvetta"
+     ],
+     [
+      "1997",
+      "Lotto–Mobistar–Isoglass"
+     ]
+    ],
+    "note": "inglizcha Vikipediya «Djamolidine Abdoujaparov»"
    }
   ]
  },
@@ -6559,7 +6876,7 @@
   "bio": [
    "Fabio Kannavaro — italiyalik himoyachi, 2006-yilgi jahon chempionatida gʻolib chiqqan Italiya terma jamoasining sardori. Oʻsha yili u „Oltin toʻp“ va FIFAning yilning eng yaxshi futbolchisi mukofotini olgan — bu FIFA mukofotini olgan yagona himoyachi. „Napoli“, „Parma“, „Inter“, „Yuventus“ va Madridning „Real“ klubida oʻynagan, „Real“ bilan ikki marta Ispaniya chempioni boʻlgan.",
    "Murabbiy sifatida Kannavaro Osiyoda (2019-yilda qisqa muddat Xitoy terma jamoasini boshqargan), Italiya va Xorvatiyada ishlagan. 2025-yil 6-oktyabrda Oʻzbekiston futbol assotsiatsiyasi uni mamlakat tarixidagi birinchi jahon chempionati oldidan terma jamoa bosh murabbiyi etib tayinlagan. Jamoani turnirga undan oldingi murabbiy Timur Kapadze olib chiqqan.",
-   "JCh-2026 da Oʻzbekiston K guruhiga tushgan. 17-iyun kuni Mexikoda jamoa Kolumbiyaga 1:3 hisobida yutqazgan — Abbosbek Fayzullayevning goli Oʻzbekistonning jahon chempionatlaridagi birinchi goli boʻlgan. Keyin Portugaliyaga 0:5 va KD Kongoga 1:3 hisobida magʻlubiyat: uchta magʻlubiyat va guruhda 4-oʻrin. 2026-yil dekabrida Italiya OAVlari murabbiyni A Seriyasidagi „Lechche“ chaqirayotganini yozdi. 22-dekabrda insayder Fabritsio Romano muzokaralar toʻxtaganini va Kannavaro Oʻzbekiston terma jamoasida qolishini maʼlum qildi. Jamoaning navbatdagi turniri — 2027-yilgi Osiyo kubogi (2027-yil 23-dekabr — 2028-yil 21-yanvar)."
+   "JCh-2026 da Oʻzbekiston K guruhiga tushgan. 17-iyun kuni Mexikoda jamoa Kolumbiyaga 1:3 hisobida yutqazgan — Abbosbek Fayzullayevning goli Oʻzbekistonning jahon chempionatlaridagi birinchi goli boʻlgan. Keyin Portugaliyaga 0:5 va KD Kongoga 1:3 hisobida magʻlubiyat: uchta magʻlubiyat va guruhda 4-oʻrin. 2026-yil dekabrida Italiya OAVlari murabbiyni A Seriyasidagi „Lechche“ chaqirayotganini yozdi. 22-dekabrda Sportmail insayder Fabritsio Romanoga tayanib muzokaralar toʻxtaganini yozdi, Football Italia esa jurnalist Janluka Di Martsioga tayanib klub Kannavaro bilan umuman bogʻlanmaganini xabar qildi. Ikkala holatda ham murabbiy Oʻzbekiston terma jamoasida qoladi. Jamoaning navbatdagi turniri — 2027-yilgi Osiyo kubogi (2027-yil 23-dekabr — 2028-yil 21-yanvar)."
   ],
   "facts": [
    {
@@ -6576,7 +6893,7 @@
    },
    {
     "k": "Lavozimi",
-    "v": "2025-yil 6-oktyabrdan Oʻzbekiston terma jamoasi bosh murabbiyi; 2026-yil dekabrida „Lechche“dan voz kechgan (Fabritsio Romano, 22.12.2026)"
+    "v": "2025-yil 6-oktyabrdan Oʻzbekiston terma jamoasi bosh murabbiyi; 2026-yil dekabrida „Lechche“ga oʻtmagan (Sportmail, Football Italia)"
    },
    {
     "k": "JCh-2026 Oʻzbekiston bilan",
@@ -6610,7 +6927,7 @@
    },
    {
     "q": "Kannavaro „Lechche“ga ketyaptimi?",
-    "a": "Yoʻq. 2026-yil dekabrida Italiya OAVlari „Lechche“ qiziqishi haqida yozdi, lekin 22-dekabrda Fabritsio Romano muzokaralar toʻxtaganini aytdi: murabbiy Oʻzbekiston terma jamoasida qoladi. Manbalarimizda OFA rasmiy bayonoti yoʻq."
+    "a": "Yoʻq. 2026-yil dekabrida Italiya OAVlari „Lechche“ qiziqishi haqida yozdi, keyin Sportmail Fabritsio Romanoga tayanib muzokaralar toʻxtaganini yozdi, Football Italia esa Janluka Di Martsioga tayanib „Lechche“ u bilan umuman bogʻlanmaganini xabar qildi. Murabbiy Oʻzbekiston terma jamoasida qoladi. Manbalarimizda OFA rasmiy bayonoti yoʻq."
    },
    {
     "q": "Kannavaro qachondan beri Oʻzbekiston terma jamoasini boshqaradi?",
