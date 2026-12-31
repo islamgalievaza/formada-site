@@ -27,7 +27,7 @@ Abdurahmonov bu lavozimda 2025-yil 14-iyuldan, yaʼni taxminan bir yarim yil ish
 
 Ilgari u oliy va oʻrta maxsus taʼlim vaziri birinchi oʻrinbosari hamda prezidentning fan, taʼlim, sogʻliqni saqlash va sport masalalari boʻyicha maslahatchisi boʻlgan.
 
-Ozod etish sabablari va yangi vakil kimligi hozircha eʼlon qilinmagan.
+Ozod etilish sabablari va yangi vakil kimligi hozircha eʼlon qilinmagan.
 
 ## Oʻrniga kim keladi
 

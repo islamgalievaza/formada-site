@@ -1,10 +1,10 @@
 ---
 lang: uz
 slug: abdusattorov-4-mesto-chm-rapid-2026
-title: "Abdusattorov Istanbuldagi rapid boʻyicha JCh-2026 da 4-oʻrinni egalladi: 13 dan 9,5"
-seo_title: "Abdusattorov rapid boʻyicha JCh-2026 da 4-oʻrin: 13 dan 9,5, medalsiz"
+title: "Abdusattorov Istanbuldagi rapid boʻyicha jahon chempionatida 4-oʻrinni egalladi: 13 dan 9,5"
+seo_title: "Abdusattorov rapid boʻyicha jahon chempionatida 4-oʻrin: 13 dan 9,5"
 description: "Nodirbek Abdusattorov Istanbuldagi rapid boʻyicha jahon chempionatida 13 ochkodan 9,5 tasini toʻplab, toʻrtinchi boʻldi va qoʻshimcha koʻrsatkichlar tufayli medalga yetmadi."
-kicker: "Rapid boʻyicha JCh"
+kicker: "Rapid, jahon chempionati"
 summary:
   - "Abdusattorov Istanbuldagi rapid boʻyicha jahon chempionatida 4-oʻrinni egalladi"
   - "U 13 ochkodan 9,5 ni toʻpladi — Karlsen va Sarana bilan bir xil"

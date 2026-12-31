@@ -22,10 +22,10 @@ Fargʻonaning «Neftchi» klubi Turkiyaning Antalya shahrida oʻquv-mashgʻulot 
 
 Shu vaqt ichida beshta nazorat uchrashuvi rejalashtirilgan. «Neftchi» 16-yanvar kuni Lyublinning «Motor» (Polsha), 20-yanvar kuni Sofiyaning CSKA 1948 (Bolgariya), 24-yanvar kuni Mixalovsening «Zemplin» (Slovakiya), 28-yanvar kuni Panchevoning «Jeleznichar» (Serbiya) va 29-yanvar kuni «Rustavi» (Gruziya) jamoalari bilan oʻynaydi.
 
-Klub maʼlumotiga koʻra, yigʻin yangi mavsumga hamda OFK Elita Chempionlar ligasidagi «Al-Ahli» (9-fevral) va «Al-Qodisiya» (15-fevral) bilan oʻyinlarga tayyorgarlikning muhim bosqichi boʻladi. Bu yerda klub postini aytib berdik, oʻzimizdan qoʻshganimiz yoʻq.
+Klub maʼlumotiga koʻra, yigʻin yangi mavsumga hamda OFK Elita Chempionlar ligasidagi «Al-Ahli» (9-fevral) va «Al-Qodisiya» (15-fevral) bilan oʻyinlarga tayyorgarlikning muhim bosqichi boʻladi. Bu yerda klub eʼlonini aytib berdik, oʻzimizdan hech narsa qoʻshmadik.
 
 Oʻqing: [Martin Magister](/uz/zhurnal/neftchi-magister-pomoschnik-ismoilova/).
 
 ## Tahririyat xulosasi
 
-Uch hafta ichida Yevropa jamoalari bilan beshta sparring va zich jadval — «Neftchi» bahorga jiddiy tayyorlanayotganini koʻrsatadi. Polsha, Bolgariya, Slovakiya, Serbiya va Gruziya jamoalari bilan oʻyinlar Ismoilovga yangi futbolchilar va shtabni sinab koʻrish imkonini beradi. Haqiqiy tayyorgarlik darajasini fevraldagi saudiyalik klublar bilan oʻyinlar koʻrsatadi.
+Bir oyga yaqin vaqt ichida Yevropa jamoalari bilan beshta sparring va zich jadval — «Neftchi» bahorga jiddiy tayyorlanayotganini koʻrsatadi. Polsha, Bolgariya, Slovakiya, Serbiya va Gruziya jamoalari bilan oʻyinlar Ismoilovga yangi futbolchilar va shtabni sinab koʻrish imkonini beradi. Haqiqiy tayyorgarlik darajasini fevraldagi saudiyalik klublar bilan oʻyinlar koʻrsatadi.

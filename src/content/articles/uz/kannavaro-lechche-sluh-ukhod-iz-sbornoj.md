@@ -35,7 +35,7 @@ Insayder Nikolo Skiraning aytishicha (Kursiv Media keltirgan), Kannavaro klubni 
 
 Kannavaro 2025-yil oktabridan Oʻzbekiston terma jamoasini boshqaradi. Oʻzbekiston Futbol assotsiatsiyasi u bilan «2+3» sxemasida shartnoma tuzgan. Sports.ru ham, Kursiv ham OʻFAning yangi xabarlarga javobini keltirmagan. «Lechche»ga tayinlanish va terma jamoani tark etish rasman tasdiqlanmagan.
 
-Ilgari ommaviy axborot vositalari teskarisini ham yozgan: murabbiyni kamida Osiyo kubogigacha terma jamoada qoldirish tavsiya etilgan, Oʻzbekistonda esa iste’fo haqidagi mish-mishlar rad etilgan. Batafsil: [Kannavaro va Osiyo kubogi](/uz/zhurnal/kannavaro-sbornaya-uzbekistana-do-kubka-azii-2027-sluh/).
+Ilgari nashrlar teskarisini ham yozgan: murabbiyni kamida Osiyo kubogigacha terma jamoada qoldirish tavsiya etilgan, Oʻzbekistonda esa isteʼfo haqidagi mish-mishlar rad etilgan. Batafsil: [Kannavaro va Osiyo kubogi](/uz/zhurnal/kannavaro-sbornaya-uzbekistana-do-kubka-azii-2027-sluh/).
 
 ## Biz nima deb oʻylagandik va nima chiqdi
 

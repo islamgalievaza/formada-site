@@ -23,7 +23,7 @@ draft: true
 
 **«Neftchi» — Toʻrayev.** Fargʻona klubi Instagramda darvozabon Akbarjon Toʻrayev jamoada qolishini maʼlum qildi. sports.uz 26-dekabrdagi maʼlumotiga koʻra, uning shartnomasi 2029-yil 30-iyungacha, Ubaydullayevniki 2028-yil 30-iyungacha amal qiladi. Professional futbol ligasi ham Toʻrayev va Muhsinjon Ubaydullayev bilan kelishuv uzaytirilgani haqida xabar berdi. Moliyaviy shartlar koʻrsatilmagan.
 
-**Dzyudo — ikkinchi kun.** Milliy olimpiya qoʻmitasi xabariga koʻra, Termizda kattalar oʻrtasidagi Oʻzbekiston chempionatining ikkinchi kuni yakunlandi: sportchilar toʻrt vazn toifasida medal uchun kurashdi. Gʻolib va sovrindorlar nomi post matnida yoʻq, ular rasmlar karuselida eʼlon qilingan; birinchi kun natijalarini alohida yozgan edik.
+**Dzyudo — ikkinchi kun.** Milliy olimpiya qoʻmitasi xabariga koʻra, Termizda kattalar oʻrtasidagi Oʻzbekiston chempionatining ikkinchi kuni yakunlandi: sportchilar toʻrt vazn toifasida medal uchun kurashdi. Gʻolib va sovrindorlar nomi post matnida yoʻq, ular rasmlar toʻplamida eʼlon qilingan; birinchi kun natijalarini alohida yozgan edik.
 
 ## «Neftchi» nima oladi
 

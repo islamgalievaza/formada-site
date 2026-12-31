@@ -21,7 +21,7 @@ Odil Abdurahmonov Toshkent kimyo-texnologiya instituti rektori etib tayinlandi. 
 
 ## Sport kuratori qayerga oʻtdi
 
-Bir kun oldin, 30-dekabr kuni, Abdurahmonov prezidentning sport boʻyicha vakili lavozimidan ozod etilgan edi. Oʻshanda iste'fo sabablari aytilmagan. Endi Kun.uz maʼlumotiga koʻra, uning yangi tayinlanishi maʼlum boʻldi.
+Bir kun oldin, 30-dekabr kuni, Abdurahmonov prezidentning sport boʻyicha vakili lavozimidan ozod etilgan edi. Isteʼfo sabablari oʻshanda ham aytilmagan edi. Endi Kun.uz maʼlumotiga koʻra, u qayerga tayinlangani maʼlum boʻldi.
 
 Prezidentning sport boʻyicha yangi vakili nomi hali eʼlon qilinmagan.
 

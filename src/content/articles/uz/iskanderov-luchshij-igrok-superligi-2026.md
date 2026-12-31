@@ -31,4 +31,4 @@ PFL mavsum yakunlarini nominatsiyalar boʻyicha eʼlon qilmoqda: oldin liga Prol
 
 ## Mukofot oʻrinlimi
 
-Mukofot oʻrinli, deb oʻylaymiz: 21 samarali harakat hujumni ham yakunlaydigan, ham tayyorlaydigan futbolchining natijasi. “Neftchi” uchun bu yangi mavsum oldidan yetakchi bilan shartnoma gaplashishda yaxshi dalil. Liga eng yaxshi futbolchini qanday tanlaganini eʼlonda aytmagan.
+Mukofot oʻrinli, deb oʻylaymiz: 21 samarali harakat hujumni ham yakunlaydigan, ham tayyorlaydigan futbolchining natijasi. “Neftchi” uchun bu yangi mavsum oldidan yetakchi futbolchi bilan shartnoma muzokaralarida yaxshi dalil. Liga eng yaxshi futbolchini qanday tanlaganini eʼlonda aytmagan.
