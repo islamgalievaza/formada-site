@@ -33312,20 +33312,10 @@
    "dance"
   ],
   "address": {
-   "ru": "Ташкент, улица Нукус, 27А, 3 этаж",
-   "uz": "Toshkent, Nukus koʻchasi, 27A, 3-qavat"
+   "ru": "Ташкент, улица Нукус, 27А",
+   "uz": "Toshkent, Nukus koʻchasi, 27A"
   },
-  "hours": [
-   {
-    "code": "Tu-Sa",
-    "days": {
-     "ru": "Вт–Сб",
-     "uz": "Se–Sh"
-    },
-    "open": "07:00",
-    "close": "22:00"
-   }
-  ],
+  "hours": [],
   "phone": "+998 93 474 03 70",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/ladyonly_fitnes/",
@@ -33341,7 +33331,6 @@
    "exact": true
   },
   "women": true,
-  "phone2": "+998 99 805 22 99",
   "amenities": [
    "water",
    "shower",
