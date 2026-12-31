@@ -9,7 +9,7 @@ summary:
   - "Sportitalia yozishicha, «Lechche» Evzebio Di Franchesko ketgach, 53 yoshli Fabio Kannavaroni koʻrib chiqmoqda"
   - "Insayder Nikolo Skira: Kannavaro Seriya A klubini boshqarishga tayyor"
   - "Rasmiy tasdiq yoʻq, OʻFA munosabati manbalarda topilmadi"
-  - "Mish-mishga bahomiz: ehtimol rost, ammo muddati nomaʼlum"
+  - "Mish-mish tasdiqlanmadi: Kannavaro terma jamoada qoladi"
 rubric: razbor
 date: 2026-12-21
 updated: 2026-12-31
@@ -37,6 +37,6 @@ Kannavaro 2025-yil oktabridan Oʻzbekiston terma jamoasini boshqaradi. Oʻzbekis
 
 Ilgari ommaviy axborot vositalari teskarisini ham yozgan: murabbiyni kamida Osiyo kubogigacha terma jamoada qoldirish tavsiya etilgan, Oʻzbekistonda esa iste’fo haqidagi mish-mishlar rad etilgan. Batafsil: [Kannavaro va Osiyo kubogi](/uz/zhurnal/kannavaro-sbornaya-uzbekistana-do-kubka-azii-2027-sluh/).
 
-## Ehtimol rost, lekin hozircha mish-mish
+## Biz nima deb oʻylagandik va nima chiqdi
 
-Bizning bahomiz — «ehtimol rost»: italiyalik manbalar bir xil ismni aytmoqda, klubga esa murabbiy hozir kerak. Biroq rasmiy bayonotgacha bu mish-mish: na «Lechche», na OʻFA hech narsani tasdiqlamadi. Ketish sodir boʻlsa, terma jamoa Osiyo kubogiga (u 2027-yil 23-dekabrga koʻchirilgan) taxminan bir yil qolganda yangi murabbiy topishi kerak; rasmiy soʻzlar chiqqach maqolani toʻldiramiz.
+Biz mish-mishni «ehtimol rost» deb baholagandik: italiyalik manbalar bir xil ismni aytardi, klubga esa murabbiy darhol kerak edi. Baho tasdiqlanmadi: «Lechche» izlashni davom ettirdi, OʻFA hech narsa eʼlon qilmadi. Osiyo kubogi 2027-yil 23-dekabrga koʻchirilgan va unga qadar Kannavaro bosh murabbiy boʻlib qoladi. Rasmiy soʻzlar chiqsa, maqolani toʻldiramiz.
