@@ -1626,5 +1626,41 @@
   "source_url": "https://chess-results.com/tnr1574774.aspx?lan=1",
   "source": "Chess-Results",
   "city": "samarkand"
+ },
+ {
+  "id": "night-run-40-matonat",
+  "title": "Night Run #40: 35 км в первый день года",
+  "type": "run",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "13:30",
+  "place": "Памятник «Матонат»",
+  "address": null,
+  "district": null,
+  "price_uzs": null,
+  "price_note": null,
+  "level": "advanced",
+  "desc": "Совместный забег на 35 км в первый день нового года. Сбор в 13:00, старт в 13:30.",
+  "reg_url": "https://t.me/marathon_challenge_runclub/461",
+  "source_url": "https://t.me/marathon_challenge_runclub/461",
+  "source": "Night Run Club"
+ },
+ {
+  "id": "supersport-zabeg-obeshchaniy-2027",
+  "title": "«Забег обещаний» SUPERSPORT в Ботаническом саду",
+  "type": "run",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "12:00",
+  "place": "Ботанический сад",
+  "address": null,
+  "district": null,
+  "price_uzs": null,
+  "price_note": null,
+  "level": "all",
+  "desc": "Новогодний забег клуба SUPERSPORT: начать год с обещания себе. Сбор в 11:00, старт в 12:00.",
+  "reg_url": "https://t.me/ilovesupersportuz/1168",
+  "source_url": "https://t.me/ilovesupersportuz/1168",
+  "source": "SUPERSPORT"
  }
 ]
