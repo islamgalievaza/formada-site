@@ -34855,8 +34855,18 @@
    "ru": "Ташкент, улица Темура Малика, 120, рядом с кафе Shirinjon",
    "uz": "Toshkent, Temur Malik koʻchasi, 120, Shirinjon kafesi yonida"
   },
-  "hours": [],
-  "phone": "+998 93 544 53 89",
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ],
+  "phone": "+998 93 503 99 77",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/fazo_tulpor/",
   "prices": [
