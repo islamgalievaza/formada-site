@@ -27,4 +27,4 @@ Prezidentning sport boʻyicha yangi vakili nomi hali eʼlon qilinmagan.
 
 ## Sport kuratorsiz qoladimi
 
-Bu bitta nashrga tayangan bizning bahomiz. Rektorlikka tayinlanish Abdurahmonov qayerga oʻtganini tushuntiradi va janjalli ketishdan koʻra rejali kadrlar almashinuviga oʻxshaydi. Sport sohasi uchun muhimrogʻi boshqa: vorisi boʻlmaguncha Olimpiya terma jamoalari markazi va olimpiya mahorati maktablari boʻyicha qarorlar kuratorsiz qoladi. Yangi tayinlanish haqidagi xabarlarni kuzatib boramiz: sohadagi islohotlar boʻyicha materiallar [Formada jurnali](/uz/zhurnal/)da.
+Bu bitta nashrga tayangan bizning bahomiz. Rektorlikka tayinlanish Abdurahmonov qayerga oʻtganini tushuntiradi va janjalli ketishdan koʻra rejali kadrlar almashinuviga oʻxshaydi. Sport sohasi uchun muhimrogʻi boshqa: vorisi boʻlmaguncha Olimpiya terma jamoalari markazi va olimpiya mahorati maktablari boʻyicha qarorlar kuratorsiz qoladi. Yangi tayinlanish haqidagi xabarlarni kuzatib boramiz. Sohadagi islohotlar boʻyicha materiallar [Formada jurnali](/uz/zhurnal/)da.
