@@ -20,7 +20,7 @@ photo:
   source: "Wikimedia Commons"
 rubric: opinion
 date: 2026-12-09
-updated: 2026-12-21
+updated: 2027-01-01
 author: "Formada tahririyati"
 sources:
   - title: "FIDE: 12-partiya — Sindarov tugʻilgan kunida gʻalaba qozondi"
@@ -41,6 +41,12 @@ draft: false
 | Natija | durang, 69 yurish |
 | Partiyadan keyingi hisob | 7,5 : 5,5, Sindarov foydasiga |
 | Bahs yakuni | Sindarovning 3 gʻalabasi, 9 durang, 1 magʻlubiyat |
+
+## Partiya qanday oʻtdi
+
+Gukeshga faqat gʻalaba kerak edi: durang unvonni Sindarovga berardi. Qora donalarda u debyutda (partiya boshida) ustunlikka erishdi: ikki fil va xavfli oʻtuvchi piyoda. Sindarov himoyaga oʻtdi, Gukesh esa ayrim yurishlar ustida uzoq oʻylab, soatda vaqtdan orqada qoldi. Endshpilda* Sindarov ikki piyoda evaziga otni berib, hujumni soʻndirdi. Gukesh himoyani yorib oʻtolmadi, 69-yurishdan keyin raqiblar durangga kelishdi. Batafsil tahlil: «[Sindarov jahon chempioni](/uz/zhurnal/sindarov-chempion-mira-2026/)».
+
+<i>* ENDSHPIL — partiyaning yakuniy qismi, taxtada kam dona qolganda.</i>
 
 Quyida 9-dekabr, partiya arafasida yozilgan matnimiz. Hisob-kitob toʻgʻri chiqdi, durang yetdi.
 

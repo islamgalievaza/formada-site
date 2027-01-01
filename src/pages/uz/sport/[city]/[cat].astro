@@ -17,7 +17,13 @@ const list = sportRows(city, cat, 'uz').map((r) => ({ ...r, nm: r.name.uz, openi
 const min = minMonth(city, cat);
 const byDist = city === 'tashkent' ? districts.map((d) => ({ d, n: list.filter((p) => (p.g?.district ?? (p.p as any)?.district) === d.slug).length })).filter((x) => x.n) : [];
 // Усиление 17.12.2026: цены залов Ташкента — только месячные цены с датой проверки не старше 90 дней
-const PRICE_TODAY = new Date('2026-12-17T00:00:00Z').getTime();
+// SEO-завод 01.01.2027: окно 90 дней считаем от самой свежей проверки цены (раньше — жёстко от 17.12)
+const lastCheck: string = (tashkentGyms.flatMap((g: any) => (g.prices ?? []).map((p: any) => p.checked).filter(Boolean)).sort().pop() as string | undefined) ?? '2026-12-17';
+const PRICE_TODAY = new Date(lastCheck.slice(0, 10) + 'T00:00:00Z').getTime();
+const UZM = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+const chkYear = lastCheck.slice(0, 4);
+const chkMon = `${chkYear}-yil ${UZM[Number(lastCheck.slice(5, 7)) - 1]}`;
+const chkDay = `${chkYear}-yil ${Number(lastCheck.slice(8, 10))}-${UZM[Number(lastCheck.slice(5, 7)) - 1]}`;
 const priceRows = city === 'tashkent' && cat === 'gym'
   ? tashkentGyms.map((g: any) => {
       const ps = (g.prices ?? []).filter((p: any) => p.kind === 'month' && p.checked && (PRICE_TODAY - new Date(p.checked).getTime()) / 864e5 <= 90);
@@ -25,8 +31,8 @@ const priceRows = city === 'tashkent' && cat === 'gym'
       const am = ps.map((p: any) => p.amount as number);
       const src = String(ps[0].source ?? g.source?.url ?? '');
       let host = ''; try { host = new URL(src).hostname.replace(/^www\./, ''); } catch {}
-      return { slug: g.slug, name: g.name.uz as string, d: districts.find((x) => x.slug === g.district)?.uz ?? '', lo: Math.min(...am), hi: Math.max(...am), checked: ps.map((p: any) => p.checked).sort().pop() as string, host };
-    }).filter(Boolean).sort((a: any, b: any) => a.lo - b.lo) as { slug: string; name: string; d: string; lo: number; hi: number; checked: string; host: string }[]
+      return { slug: g.slug, ds: g.district as string, name: g.name.uz as string, d: districts.find((x) => x.slug === g.district)?.uz ?? '', lo: Math.min(...am), hi: Math.max(...am), checked: ps.map((p: any) => p.checked).sort().pop() as string, host };
+    }).filter(Boolean).sort((a: any, b: any) => a.lo - b.lo) as { slug: string; ds: string; name: string; d: string; lo: number; hi: number; checked: string; host: string }[]
   : [];
 const priceLo = priceRows.length ? Math.min(...priceRows.map((r) => r.lo)) : 0;
 // SEO-завод 21.12.2026: «fitness» и «toshkentda trenajyor zali» — короткий title, ответ с ценой, FAQ из данных
@@ -34,8 +40,13 @@ const isTG = city === 'tashkent' && cat === 'gym' && priceRows.length > 0;
 const priceHi = priceRows.length ? Math.max(...priceRows.map((r) => r.hi)) : 0;
 const topDist = [...byDist].sort((a, b) => b.n - a.n)[0];
 const h24 = list.filter((p) => p.opening_hours === '24/7').length;
+// SEO-завод 01.01.2027 (план директора): таблица по районам — число залов, цена от и медиана, дата проверки
+const med = (a: number[]) => { const b = [...a].sort((x, y) => x - y); const m = Math.floor(b.length / 2); return b.length % 2 ? b[m] : Math.round((b[m - 1] + b[m]) / 2 / 1000) * 1000; };
+const priceMed = priceRows.length ? med(priceRows.map((r) => r.lo)) : 0;
+const distRows = isTG ? [...byDist].sort((a, b) => b.n - a.n).map(({ d, n }) => { const pr = priceRows.filter((r) => r.ds === d.slug); return { d, n, k: pr.length, lo: pr.length ? Math.min(...pr.map((r) => r.lo)) : 0, md: pr.length ? med(pr.map((r) => r.lo)) : 0, chk: pr.map((r) => r.checked).sort().pop() ?? '' }; }) : [];
 const faq = isTG ? [
-  { q: 'Toshkentda fitness zal narxi qancha?', a: `Ochiq manbada narxi bor ${priceRows.length} ta klubda oylik abonement ${fmt('uz', priceLo)} soʻmdan ${fmt('uz', priceHi)} soʻmgacha (2026-yil dekabr). Narx mashgʻulotlar soni, vaqti va VIP tarifga bogʻliq.` },
+  { q: 'Toshkentda fitness zal narxi qancha?', a: `Ochiq manbada narxi bor ${priceRows.length} ta klubda oylik abonement ${fmt('uz', priceLo)} soʻmdan ${fmt('uz', priceHi)} soʻmgacha (${chkMon}). Narx mashgʻulotlar soni, vaqti va VIP tarifga bogʻliq.` },
+  { q: 'Toshkentda fitness zal oʻrtacha narxi qancha?', a: `Narxi maʼlum ${priceRows.length} ta zalning eng arzon oylik tarifi boʻyicha mediana — ${fmt('uz', priceMed)} soʻm (${chkMon}). Yarmi bundan arzon, yarmi qimmat. Tumanlar boʻyicha narx — sahifadagi jadvalda.` },
   { q: 'Toshkentda eng arzon trenajyor zali qaysi?', a: `Biz tekshirgan narxlar ichida eng arzoni — ${priceRows[0].name}${priceRows[0].d ? ` (${priceRows[0].d})` : ''}: oyiga ${fmt('uz', priceRows[0].lo)} soʻmdan. Borishdan oldin narxni zalning oʻzidan soʻrang.` },
   { q: 'Toshkentda nechta trenajyor zali bor?', a: `Katalogimizda Toshkent boʻyicha ${list.length} ta fitnes va trenajyor zali bor${topDist ? `, eng koʻpi — ${topDist.d.uz} tumanida (${topDist.n} ta)` : ''}. Haqiqiy soni bundan koʻproq boʻlishi mumkin.` },
   ...(h24 > 0 ? [{ q: 'Toshkentda kecha-kunduz ishlaydigan zal bormi?', a: `Ha, ${h24} ta zal 24/7 ishlashini koʻrsatgan. Roʻyxatda «Kecha-kunduz» deb yozilgan.` }] : []),
@@ -43,24 +54,34 @@ const faq = isTG ? [
 const items = [{ name: 'Formada', url: '/uz/' }, { name: 'Sport', url: '/uz/sport/' }, { name: C.uz, url: `/uz/sport/${city}/` }, { name: KU.many }];
 const ld = [crumbsLd(Astro.site!, items, `/uz/sport/${city}/${cat}/`), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 50).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://formada.uz${rowUrl(p, 'uz')}`, name: p.nm })) }, ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])];
 ---
-<Base lang="uz" title={priceRows.length ? `Fitness va trenajyor zali Toshkentda: narxlar 2026 | Formada` : `${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={isTG ? `Toshkentda fitness: oylik abonement ${fmt('uz', priceLo)} soʻmdan. ${priceRows.length} ta zal narxi va ${list.length} ta trenajyor zali xaritada — manzil, ish vaqti.` : `${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
+<Base lang="uz" title={isTG ? `Fitness Toshkentda: ${list.length} ta zal, narxlar ${chkYear} | Formada` : `${C.uz}da ${KU.many.toLowerCase()} — xaritada ${list.length} ta manzil | Formada`} description={isTG ? `Toshkentda fitness: oylik abonement ${fmt('uz', priceLo)} soʻmdan, mediana ${fmt('uz', priceMed)} soʻm (${priceRows.length} ta zal, ${chkMon}). ${list.length} ta zal xaritada, tumanlar boʻyicha.` : `${C.uz}da ${KU.many.toLowerCase()}: ${list.slice(0, 4).map((p) => p.nm).join(', ')} va boshqalar. Manzil, ish vaqti, telefon va saytlar.`.slice(0, 200)} route={`sport/${city}/${cat}`} alts={['ru', 'uz']} noindex={list.length < MIN_LIST} jsonld={ld}>
   <section class="page-head">
     <Crumbs items={items.slice(0, -1)} />
-    <h1>{priceRows.length ? 'Toshkentda fitness va trenajyor zallari: 2026-yil narxlari' : `${C.uz}da ${KU.many.toLowerCase()}`}</h1>
-    <p class="lead">{plMest(list.length, 'uz')}{min ? `, oylik abonement — ${som('uz', min)}dan` : ''}. Manzil, ish vaqti va yoʻnalish — kartochkada.</p>
+    <h1>{isTG ? `Toshkentda fitness va trenajyor zallari: ${chkYear}-yil narxlari` : `${C.uz}da ${KU.many.toLowerCase()}`}</h1>
+    {isTG
+      ? <p class="lead">Katalogimizda Toshkentda <b>{list.length} ta</b> fitnes va trenajyor zali bor{topDist ? `, eng koʻpi — ${topDist.d.uz} tumanida (${topDist.n} ta)` : ''}. Narxi maʼlum {priceRows.length} ta zalda oylik abonement <b>{fmt('uz', priceLo)} soʻmdan</b>, mediana — {fmt('uz', priceMed)} soʻm ({chkMon} holatida). Manzil, ish vaqti va yoʻnalish — kartochkada.</p>
+      : <p class="lead">{plMest(list.length, 'uz')}{min ? `, oylik abonement — ${som('uz', min)}dan` : ''}. Manzil, ish vaqti va yoʻnalish — kartochkada.</p>}
   </section>
   <SportCatalog lang="uz" city={city} cat={cat} />
   {priceRows.length > 0 && <section>
     <h2>Toshkent zallari: oylik abonement narxi</h2>
     <p><a href="/uz/zallar/tseny/">Oʻzbekistonda fitnes narx indeksi: shahar va tumanlar boʻyicha →</a></p>
     <details class="gp-more"><summary>{priceRows.length} ta zal narxi jadvali</summary>
-    <p class="note">Faqat oxirgi 90 kunda tekshirilgan narxlar. Narx tarifga (mashgʻulotlar soni, vaqt, VIP) qarab oraliq sifatida berilgan; 2026-yil 17-dekabr holatida.</p>
+    <p class="note">Faqat oxirgi 90 kunda tekshirilgan narxlar. Narx tarifga (mashgʻulotlar soni, vaqt, VIP) qarab oraliq sifatida berilgan; {chkDay} holatida.</p>
     <div class="tbl"><table>
       <thead><tr><th>Zal</th><th>Tuman</th><th>Oylik narx, soʻm</th><th>Sana</th><th>Manba</th></tr></thead>
       <tbody>{priceRows.map((r) => <tr><td><a href={`/uz/zal/${r.slug}/`}>{r.name}</a></td><td>{r.d}</td><td>{r.lo === r.hi ? fmt('uz', r.lo) : `${fmt('uz', r.lo)} – ${fmt('uz', r.hi)}`}</td><td>{r.checked}</td><td>{r.host}</td></tr>)}</tbody>
     </table></div></details>
   </section>}
-  {byDist.length > 0 && <section>
+  {distRows.length > 0 && <section>
+    <h2>Toshkent tumanlari boʻyicha: zallar soni va narx</h2>
+    <p class="note">Zallar soni — bizning katalog ({list.length} ta). Narx — oxirgi 90 kunda tekshirilgan oylik abonement, har bir zalning eng arzon tarifi; «mediana» — oʻrtadagi qiymat. Oxirgi tekshiruv: {chkDay}.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Tuman</th><th>Zallar</th><th>Narxi maʼlum</th><th>Narx, soʻmdan</th><th>Mediana, soʻm</th><th>Tekshirilgan</th></tr></thead>
+      <tbody>{distRows.map((r) => <tr><td><a href={`/uz/zallar/${r.d.slug}/`}>{r.d.uz}</a></td><td>{r.n}</td><td>{r.k}</td><td>{r.k ? fmt('uz', r.lo) : '—'}</td><td>{r.k ? fmt('uz', r.md) : '—'}</td><td>{r.chk || '—'}</td></tr>)}</tbody>
+    </table></div>
+  </section>}
+  {byDist.length > 0 && !distRows.length && <section>
     <h2>Toshkent tumanlari boʻyicha</h2>
     <p class="gchips">{byDist.map(({ d, n }) => <a href={`/uz/zallar/${d.slug}/`}>{d.uz} · {n}</a>)}</p>
   </section>}

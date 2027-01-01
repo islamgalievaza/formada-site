@@ -167,7 +167,7 @@ export const CALCS: Calc[] = [
       h1: 'Калькулятор максимального жима лёжа (1ПМ)',
       lead: 'Максимальный жим лёжа (разовый максимум, 1ПМ) можно узнать без риска: 60 кг на 8 раз — это около 76 кг, 80 кг на 5 раз — около 93 кг, 100 кг на 5 раз — около 117 кг. Введите свой вес и повторения, калькулятор оценит максимум и рабочие веса.',
       how: 'Как считаем',
-      howText: 'Используем формулу Эпли: максимум = вес × (1 + повторения ÷ 30). Точнее всего она работает на 3–8 повторениях. Если сделали больше 10, оценка становится грубой. Рабочие веса: на 5 повторений — около 86% максимума, на 10 — около 75%. Сколько повторений можно сделать с долей от максимума (по Эпли): 95% — около 2, 90% — 3, 85% — 5, 80% — 7–8, 75% — 10, 70% — 12–13. Проверено 16.12.2026.',
+      howText: 'Используем формулу Эпли: максимум = вес × (1 + повторения ÷ 30). Точнее всего она работает на 3–8 повторениях. Если сделали больше 10, оценка становится грубой. Рабочие веса: на 5 повторений — около 86% максимума, на 10 — около 75%. Сколько повторений можно сделать с долей от максимума (по Эпли): 95% — около 2, 90% — 3, 85% — 5, 80% — 7–8, 75% — 10, 70% — 12–13. Проверено 01.01.2027.',
       faq: [
         { q: 'Как узнать свой максимум в жиме без риска?', a: 'Сделайте подход на 5–8 повторений до отказа с хорошей техникой и введите вес и повторения в калькулятор. Это безопаснее, чем пробовать предельный вес.' },
         { q: 'Подходит ли калькулятор для приседа и становой?', a: 'Да, формула одна для базовых упражнений со штангой. Для упражнений на тренажёрах и с гантелями оценка будет грубее.' },
@@ -183,7 +183,7 @@ export const CALCS: Calc[] = [
       h1: 'Yotib jim, oʻtirib-turish va stanovoy uchun maksimum kalkulyatori',
       lead: 'Yotib jimdagi maksimumni (bir martalik maksimum) xavfsiz bilish mumkin: 60 kg ni 8 marta — taxminan 76 kg, 80 kg ni 5 marta — taxminan 93 kg, 100 kg ni 5 marta — taxminan 117 kg. Vazn va takrorlarni kiriting — kalkulyator maksimum va ishchi vaznlarni baholaydi.',
       how: 'Qanday hisoblaymiz',
-      howText: 'Epli formulasidan foydalanamiz: maksimum = vazn × (1 + takrorlar ÷ 30). U 3–8 takrorda eng aniq ishlaydi. 10 dan koʻp qilgan boʻlsangiz, baho taxminiy boʻladi. Ishchi vaznlar: 5 takror uchun — maksimumning taxminan 86%, 10 takror uchun — taxminan 75%. Maksimumning ulushi bilan nechta takror qilish mumkin (Epli boʻyicha): 95% — taxminan 2, 90% — 3, 85% — 5, 80% — 7–8, 75% — 10, 70% — 12–13. Tekshirilgan: 16.12.2026.',
+      howText: 'Epli formulasidan foydalanamiz: maksimum = vazn × (1 + takrorlar ÷ 30). U 3–8 takrorda eng aniq ishlaydi. 10 dan koʻp qilgan boʻlsangiz, baho taxminiy boʻladi. Ishchi vaznlar: 5 takror uchun — maksimumning taxminan 86%, 10 takror uchun — taxminan 75%. Maksimumning ulushi bilan nechta takror qilish mumkin (Epli boʻyicha): 95% — taxminan 2, 90% — 3, 85% — 5, 80% — 7–8, 75% — 10, 70% — 12–13. Tekshirilgan: 01.01.2027.',
       faq: [
         { q: 'Jimdagi maksimumni xavfsiz qanday bilish mumkin?', a: 'Toʻgʻri texnika bilan 5–8 takrorli yondashuvni oxirigacha bajaring va vazn bilan takrorlarni kalkulyatorga kiriting. Bu eng ogʻir vaznni sinashdan xavfsizroq.' },
         { q: 'Kalkulyator oʻtirib-turish va stanovoy uchun ham mosmi?', a: 'Ha, shtangali asosiy mashqlar uchun formula bitta. Trenajyor va gantelli mashqlar uchun baho taxminiyroq boʻladi.' },
