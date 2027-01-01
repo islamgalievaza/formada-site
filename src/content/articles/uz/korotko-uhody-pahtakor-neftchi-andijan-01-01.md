@@ -2,7 +2,7 @@
 lang: uz
 slug: korotko-uhody-pahtakor-neftchi-andijan-01-01
 title: "Tojiyev «Paxtakor» bosh murabbiyligini tark etdi, Jovovich «Neftchi»dan ketdi"
-seo_title: "Tojiyev «Paxtakor» bosh murabbiyligini tark etdi, Jovovich «Neftchi»dan ketdi"
+seo_title: "Tojiyev «Paxtakor»dan, Jovovich «Neftchi»dan ketdi"
 description: "1-yanvar kuni klublar ketishlarni e’lon qildi: «Paxtakor» Kamoliddin Tojiyev bilan, «Neftchi» Jovovich bilan, «Andijon» 14 futbolchi bilan xayrlashdi."
 kicker: "Qisqacha"
 summary:
