@@ -1206,7 +1206,11 @@
      "source_url": "https://bellissimo.uz/",
      "note": "калорийность с сайта сети на 100 г, пересчитана на порцию"
     }
-   ]
+   ],
+   "kcal_note": {
+    "ru": "Калорийность записана с сайта сети в декабре 2026. Сейчас сайт закрыт для автоматической проверки, поэтому повторно цифры не сверены: точные данные уточняйте в меню на bellissimo.uz или у кассы.",
+    "uz": "Kaloriya tarmoq saytidan 2026-yil dekabrida olingan. Hozir sayt avtomatik tekshiruvga yopiq, shuning uchun raqamlar qayta solishtirilmagan: aniq maʼlumotni bellissimo.uz menyusida yoki kassada soʻrang."
+   }
   }
  ]
 }

@@ -83,7 +83,7 @@ const swaps = [...groups.values()].filter((g) => g.length > 1).map((g) => ({ fro
       <ul>{swaps.map((x) => <li><span class="was">{x.from.name}</span> → <b>{x.to.name}</b><span class="sticker">−{x.save} kkal</span></li>)}</ul>
     </section>
   )}
-  <p class="note">{official > 0 ? `${c.dishes.length} ta taomdan ${official} tasi — tarmoqning oʻz maʼlumoti, qolganlari — tahririyatning tarkib boʻyicha bahosi.` : 'Tarmoq kaloriyani eʼlon qilmaydi: barcha raqamlar — tahririyatning tarkib va menyudagi vazn boʻyicha bahosi.'} {c.site && <>Menyu: <a href={c.site} rel="nofollow noopener">{new URL(c.site).hostname}</a>.</>}</p>
+  <p class="note">{official > 0 ? `${c.dishes.length} ta taomdan ${official} tasi — tarmoqning oʻz maʼlumoti, qolganlari — tahririyatning tarkib boʻyicha bahosi.` : 'Tarmoq kaloriyani eʼlon qilmaydi: barcha raqamlar — tahririyatning tarkib va menyudagi vazn boʻyicha bahosi.'} {c.site && <>Menyu: <a href={c.site} rel="nofollow noopener">{new URL(c.site).hostname}</a>.</>}{(c as { kcal_note?: Record<string, string> }).kcal_note && <> {(c as { kcal_note?: Record<string, string> }).kcal_note!.uz}</>}</p>
   <CafeMenu slug={c.slug} chain={c.chain} lang="uz" />
   {faq.length > 0 && (
     <section class="cfaq">
