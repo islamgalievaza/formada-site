@@ -38,7 +38,7 @@ Jadvallarda kaloriya 100 g ga yoziladi, siz esa bir-ikkita tuxum yeysiz. Shuning
 | [Bedana tuxumi](/uz/kaloriya/produkt/perepelinoe-yayco/) | 158 | 13,0 | 11,1 | 0,4 | 9 g | ~14 |
 | [Oʻrdak tuxumi](/uz/kaloriya/produkt/utinoe-yayco/) | 185 | 12,8 | 13,8 | 1,5 | 70 g | ~130 |
 
-Qaynatilgan va pashot tuxum eng toza usullar, qoʻshimcha yoʻq va kaloriya faqat tuxumning oʻzidan. Aralashtirib qovurilganida kaloriya koʻproq, chunki unga sut va moy qoʻshiladi, bir osh qoshiq oʻsimlik moyi esa yana taxminan 120 kkal beradi. Bedana tuxumi 100 g da tovuq tuxumidan kaloriyaliroq, lekin 9 g keladi, shuning uchun beshta dona taxminan 70 kkal, ya'ni bitta tovuq tuxumicha. Oʻrdak tuxumi kattaroq va yogʻliroq, bittasi taxminan 130 kkal.
+Qaynatilgan va pashot tuxum eng toza usullar, qoʻshimcha yoʻq va kaloriya faqat tuxumning oʻzidan. Aralashtirib qovurilganida kaloriya koʻproq, chunki unga sut va moy qoʻshiladi, bir osh qoshiq oʻsimlik moyi esa yana taxminan 120 kkal beradi. Bedana tuxumi 100 g da tovuq tuxumidan kaloriyaliroq, lekin 9 g keladi, shuning uchun beshta dona taxminan 70 kkal, yaʼni bitta tovuq tuxumicha. Oʻrdak tuxumi kattaroq va yogʻliroq, bittasi taxminan 130 kkal.
 
 ## Kaloriya qayerda: oqi yoki sarigʻi
 
@@ -48,7 +48,7 @@ Sarigʻi zararli qism emas, unda A, D, B12 vitaminlari va xolin bor. Kaloriya sa
 
 ## Kuniga nechta tuxum yeyish mumkin
 
-Hamma uchun yagona raqam yoʻq, keng tarqalgan tavsiyalarda yoʻl-yoʻriqlar bor. Sogʻlom kattalarga odatda kuniga bitta tuxum, ya'ni haftasiga 7 ta mos keladi. Xolesterini yuqori boʻlsa, diabet yoki yurak kasalligi boʻlsa, tuxum sonini shifokor bilan kelishing, u aynan sizga belgilaydi. Ozish uchun tuxum qulay: 2 ta qaynatilgan tuxum taxminan 155 kkal va 12 g oqsil beradi, shundan keyin uzoq vaqt ovqat yegingiz kelmaydi.
+Hamma uchun yagona raqam yoʻq, keng tarqalgan tavsiyalarda yoʻl-yoʻriqlar bor. Sogʻlom kattalarga odatda kuniga bitta tuxum, yaʼni haftasiga 7 ta mos keladi. Xolesterini yuqori boʻlsa, diabet yoki yurak kasalligi boʻlsa, tuxum sonini shifokor bilan kelishing, u aynan sizga belgilaydi. Ozish uchun tuxum qulay: 2 ta qaynatilgan tuxum taxminan 155 kkal va 12 g oqsil beradi, shundan keyin uzoq vaqt ovqat yegingiz kelmaydi.
 
 ## Tuxumni ratsionda qanday hisoblash
 
