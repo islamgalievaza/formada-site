@@ -2,7 +2,7 @@
  "menus": {
   "les-ailes": {
    "url": "https://lesailes.uz/tashkent",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "sections": [
     {
      "cat": "Сеты",
@@ -586,6 +586,10 @@
        "p": 5000
       },
       {
+       "n": "Халапеньо",
+       "p": 4000
+      },
+      {
        "n": "Терияки соус",
        "p": 5000
       }
@@ -595,54 +599,39 @@
   },
   "feed-up": {
    "url": "https://feedup.uz/uz",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "sections": [
-    {
-     "cat": "Салаты",
-     "items": [
-      {
-       "n": "Salat sezar",
-       "p": 40000,
-       "g": 200
-      }
-     ]
-    },
     {
      "cat": "Закуски",
      "items": [
       {
-       "n": "Klab sendvich",
-       "p": 44000,
-       "g": 370,
-       "kcal": 969,
-       "b": 30,
-       "f": 41,
-       "c": 130
-      },
-      {
        "n": "Achchiq qanot",
        "p": 48000,
-       "g": 270
+       "g": 227
+      },
+      {
+       "n": "BBQ qanot",
+       "p": 48000,
+       "g": 227
+      },
+      {
+       "n": "Klab sendvich",
+       "p": 44000,
+       "g": 414
       },
       {
        "n": "FRI",
        "p": 19000,
-       "g": 100
-      },
-      {
-       "n": "Mini FRI",
-       "p": 10000,
-       "g": 45
+       "g": 90
       },
       {
        "n": "Jaydari kartoshka",
-       "p": 19000,
-       "g": 100
+       "p": 19000
       },
       {
-       "n": "Mini jaydari kartoshka",
-       "p": 11000,
-       "g": 45
+       "n": "Naggets",
+       "p": 25000,
+       "g": 138
       },
       {
        "n": "Pishloqli kubuk",
@@ -650,482 +639,24 @@
        "g": 115
       },
       {
-       "n": "Mini pisloqli kubik",
-       "p": 15000,
-       "g": 57
+       "n": "Mini FRI",
+       "p": 10000,
+       "g": 45
       },
       {
-       "n": "Naggets",
-       "p": 25000,
-       "g": 107
+       "n": "Mini jaydari kartoshka",
+       "p": 11000,
+       "g": 50
       },
       {
        "n": "Mini naggets",
        "p": 12000,
-       "g": 48
+       "g": 59
       },
       {
-       "n": "Oddiy qanot",
-       "p": 42000,
-       "g": 270
-      }
-     ]
-    },
-    {
-     "cat": "Комбо",
-     "items": [
-      {
-       "n": "TOP combo",
-       "p": 65000,
-       "kcal": 1116,
-       "b": 18,
-       "f": 52,
-       "c": 141
-      },
-      {
-       "n": "Toyimli combo",
-       "p": 79000,
-       "kcal": 1263,
-       "b": 22,
-       "f": 39,
-       "c": 211
-      },
-      {
-       "n": "Juftlik combo",
-       "p": 141000
-      },
-      {
-       "n": "Aylanay combo",
-       "p": 48000
-      },
-      {
-       "n": "Klassik combo",
-       "p": 66000,
-       "kcal": 1074,
-       "b": 18,
-       "f": 36,
-       "c": 167
-      },
-      {
-       "n": "Nukuscha combo",
-       "p": 48000
-      },
-      {
-       "n": "Kids combo",
-       "p": 75000,
-       "kcal": 768,
-       "b": 23,
-       "f": 41,
-       "c": 75
-      },
-      {
-       "n": "BIR shingilcombo",
-       "p": 55000
-      },
-      {
-       "n": "Baquvvat combo",
-       "p": 112000,
-       "kcal": 1767,
-       "b": 26,
-       "f": 35,
-       "c": 346
-      },
-      {
-       "n": "Mangal klassik combo",
-       "p": 64000,
-       "kcal": 1074,
-       "b": 18,
-       "f": 36,
-       "c": 167
-      },
-      {
-       "n": "Kokand combo",
-       "p": 47000
-      },
-      {
-       "n": "Kamtar combo",
-       "p": 43000,
-       "kcal": 911,
-       "b": 16,
-       "f": 37,
-       "c": 131
-      },
-      {
-       "n": "Anjanja combo",
-       "p": 42000
-      },
-      {
-       "n": "Fargonacha combo",
-       "p": 40000
-      },
-      {
-       "n": "Kreativ combo",
-       "p": 61000,
-       "kcal": 1229,
-       "b": 19,
-       "f": 58,
-       "c": 156
-      },
-      {
-       "n": "Piramida combo",
-       "p": 38000
-      },
-      {
-       "n": "Mangal aylanay combo",
-       "p": 46000,
-       "kcal": 1074,
-       "b": 18,
-       "f": 36,
-       "c": 167
-      },
-      {
-       "n": "Xorazmcha combo",
-       "p": 48000
-      }
-     ]
-    },
-    {
-     "cat": "Соусы",
-     "items": [
-      {
-       "n": "Heinz BBQ соус",
-       "p": 5000
-      },
-      {
-       "n": "Heinz кетчуп соус",
-       "p": 5000
-      },
-      {
-       "n": "Heinz сырный соус",
-       "p": 5000
-      },
-      {
-       "n": "Heinz чесночный соус",
-       "p": 5000
-      }
-     ]
-    },
-    {
-     "cat": "Другое",
-     "items": [
-      {
-       "n": "Mangal donarchi",
-       "p": 45000
-      },
-      {
-       "n": "Mangal donar",
-       "p": 40000,
-       "g": 170
-      },
-      {
-       "n": "Yangiyol kombo",
-       "p": 40000
-      },
-      {
-       "n": "Сыр",
-       "p": 3000
-      },
-      {
-       "n": "Donar (tovuqli)",
-       "p": 34000,
-       "g": 154
-      },
-      {
-       "n": "Айсти",
-       "p": 24000,
-       "g": 500
-      }
-     ]
-    },
-    {
-     "cat": "Лаваш",
-     "items": [
-      {
-       "n": "Mangal lavash",
-       "p": 45000,
-       "g": 300,
-       "kcal": 684,
-       "b": 37,
-       "f": 26,
-       "c": 77
-      },
-      {
-       "n": "Mini mangal lavash",
-       "p": 29000,
-       "g": 145,
-       "kcal": 331,
-       "b": 18,
-       "f": 13,
-       "c": 37
-      },
-      {
-       "n": "Lavash (tovuqli)",
-       "p": 39000,
-       "g": 270,
-       "kcal": 702,
-       "b": 38,
-       "f": 29,
-       "c": 77
-      },
-      {
-       "n": "Mini lavash (tovuqli)",
-       "p": 27000,
-       "g": 170,
-       "kcal": 442,
-       "b": 24,
-       "f": 18,
-       "c": 48
-      },
-      {
-       "n": "Pishloqli lavash (tovuqli)",
-       "p": 42000,
-       "g": 240,
-       "kcal": 624,
-       "b": 34,
-       "f": 26,
-       "c": 68
-      },
-      {
-       "n": "Mini lavash pishloqli (tovuqli)",
-       "p": 30000,
-       "g": 251,
-       "kcal": 665,
-       "b": 35,
-       "f": 28,
-       "c": 72
-      }
-     ]
-    },
-    {
-     "cat": "Напитки",
-     "items": [
-      {
-       "n": "Кофе Латте",
-       "p": 19000,
-       "g": 330
-      },
-      {
-       "n": "Кофе Американо",
-       "p": 17000,
-       "g": 150
-      },
-      {
-       "n": "Coffee Cappuсcino",
-       "p": 19000,
-       "g": 330
-      },
-      {
-       "n": "Кофе Эспрессо",
-       "p": 17000,
-       "g": 30
-      },
-      {
-       "n": "Pepsi (500ml)",
-       "p": 12000
-      },
-      {
-       "n": "Pepsi (400ml)",
-       "p": 11000
-      },
-      {
-       "n": "Mirinda (500ml)",
-       "p": 12000
-      },
-      {
-       "n": "Mirinda (400ml)",
-       "p": 11000
-      },
-      {
-       "n": "7UP (500ml)",
-       "p": 12000
-      },
-      {
-       "n": "7UP (400ml)",
-       "p": 11000
-      },
-      {
-       "n": "Limonad (rezavor)",
-       "p": 19000,
-       "g": 500
-      },
-      {
-       "n": "Limonad (qulipnaylik)",
-       "p": 19000,
-       "g": 500
-      },
-      {
-       "n": "Limonad (marakuya)",
-       "p": 19000,
-       "g": 500
-      },
-      {
-       "n": "Limonad (moxito)",
-       "p": 19000,
-       "g": 500
-      },
-      {
-       "n": "Choy (black)",
-       "p": 5000
-      },
-      {
-       "n": "Choy (green)",
-       "p": 5000
-      },
-      {
-       "n": "Limonli choy (black)",
-       "p": 7000,
-       "g": 28
-      },
-      {
-       "n": "Limonli choy (green)",
-       "p": 7000
-      },
-      {
-       "n": "Choy (brusnika)",
-       "p": 16000,
-       "g": 30
-      }
-     ]
-    },
-    {
-     "cat": "Хот-доги",
-     "items": [
-      {
-       "n": "HOT-DOG pishloqli",
-       "p": 32000,
-       "g": 225,
-       "kcal": 662,
-       "b": 20,
-       "f": 36,
-       "c": 67
-      },
-      {
-       "n": "HOT-DOG classik",
-       "p": 24000,
-       "g": 175,
-       "kcal": 514,
-       "b": 15,
-       "f": 28,
-       "c": 52
-      },
-      {
-       "n": "UP DOG",
-       "p": 28000,
-       "g": 154,
-       "kcal": 397,
-       "b": 11,
-       "f": 22,
-       "c": 41
-      }
-     ]
-    },
-    {
-     "cat": "Бургеры",
-     "items": [
-      {
-       "n": "XL BBQ burger",
-       "p": 41000,
-       "g": 248,
-       "kcal": 749,
-       "b": 16,
-       "f": 45,
-       "c": 68
-      },
-      {
-       "n": "XL BBQ chizburger",
-       "p": 44000,
-       "g": 270
-      },
-      {
-       "n": "XL BBQ dablchizburger",
-       "p": 61000,
-       "g": 352,
-       "kcal": 1088,
-       "b": 26,
-       "f": 72,
-       "c": 83
-      },
-      {
-       "n": "BBQ chizburger Mini",
-       "p": 29000,
-       "g": 146
-      },
-      {
-       "n": "BBQ dablchizburger Mini",
-       "p": 41000,
-       "g": 190,
-       "kcal": 589,
-       "b": 14,
-       "f": 39,
-       "c": 45
-      },
-      {
-       "n": "Chickenzinger",
-       "p": 38000,
-       "g": 310,
-       "kcal": 822,
-       "b": 20,
-       "f": 42,
-       "c": 87
-      },
-      {
-       "n": "Pishloqli chikinzinger",
-       "p": 41000,
-       "g": 310,
-       "kcal": 825,
-       "b": 21,
-       "f": 44,
-       "c": 83
-      },
-      {
-       "n": "Pishloqli chikinburger",
-       "p": 38000,
-       "g": 275,
-       "kcal": 864,
-       "b": 29,
-       "f": 52,
-       "c": 76
-      },
-      {
-       "n": "Prince burger",
-       "p": 43000,
-       "g": 270,
-       "kcal": 815,
-       "b": 18,
-       "f": 49,
-       "c": 74
-      },
-      {
-       "n": "Prince chizburger",
-       "p": 46000,
-       "g": 272
-      },
-      {
-       "n": "Prince dablchizburger",
-       "p": 62000,
-       "g": 362,
-       "kcal": 1122,
-       "b": 27,
-       "f": 74,
-       "c": 86
-      },
-      {
-       "n": "Long apper (go'shtli)",
-       "p": 58000,
-       "g": 378,
-       "kcal": 1198,
-       "b": 28,
-       "f": 78,
-       "c": 94
-      },
-      {
-       "n": "Long apper (tovuqli)",
-       "p": 41000,
-       "g": 315,
-       "kcal": 980,
-       "b": 21,
-       "f": 58,
-       "c": 90
+       "n": "Mini pisloqli kubik",
+       "p": 15000,
+       "g": 57
       }
      ]
     },
@@ -1133,32 +664,405 @@
      "cat": "Десерты",
      "items": [
       {
+       "n": "Muzqaymoqli kruassan",
+       "p": 42000,
+       "g": 45
+      },
+      {
        "n": "Bananli kruassan",
-       "p": 42000
+       "p": 42000,
+       "g": 150
       },
       {
        "n": "Qulupnayli kruassan",
-       "p": 42000
-      },
-      {
-       "n": "Shokaladniy kruassan",
-       "p": 42000
-      },
-      {
-       "n": "Mini banan kruassan",
-       "p": 27000
-      },
-      {
-       "n": "Mini qulupnay kruassan",
-       "p": 27000
-      },
-      {
-       "n": "Mini muzqaymoq kruassan",
-       "p": 27000
+       "p": 42000,
+       "g": 145
       },
       {
        "n": "Ponchik",
        "p": 21000
+      }
+     ]
+    },
+    {
+     "cat": "Лаваш",
+     "items": [
+      {
+       "n": "Lavash halapeno",
+       "p": 47000,
+       "g": 407
+      },
+      {
+       "n": "Lavash mozarella",
+       "p": 50000,
+       "g": 407
+      },
+      {
+       "n": "Lavash OLO'VLI",
+       "p": 47000,
+       "g": 412
+      },
+      {
+       "n": "Mangal lavash",
+       "p": 45000,
+       "g": 376
+      },
+      {
+       "n": "Mini mangal lavash",
+       "p": 29000,
+       "g": 179
+      },
+      {
+       "n": "Lavash (tovuqli)",
+       "p": 39000,
+       "g": 354
+      },
+      {
+       "n": "Pishloqli lavash (tovuqli)",
+       "p": 42000,
+       "g": 370
+      },
+      {
+       "n": "Mini lavash (tovuqli)",
+       "p": 27000,
+       "g": 212
+      },
+      {
+       "n": "Mini lavash pishloqli (tovuqli)",
+       "p": 30000,
+       "g": 216
+      }
+     ]
+    },
+    {
+     "cat": "Напитки",
+     "items": [
+      {
+       "n": "Limonad (marakuya)",
+       "p": 19000,
+       "g": 650
+      },
+      {
+       "n": "Choy (asal mandarin mango)",
+       "p": 16000,
+       "g": 35
+      },
+      {
+       "n": "Limonad (moxito)",
+       "p": 19000,
+       "g": 650
+      },
+      {
+       "n": "Choy (mango marakuya)",
+       "p": 16000,
+       "g": 35
+      },
+      {
+       "n": "Limonad (qulipnaylik)",
+       "p": 19000,
+       "g": 650
+      },
+      {
+       "n": "Kofe latte",
+       "p": 19000,
+       "g": 155
+      },
+      {
+       "n": "Limonad (rezavor)",
+       "p": 19000,
+       "g": 650
+      },
+      {
+       "n": "Kofe kapuchino",
+       "p": 19000,
+       "g": 155
+      },
+      {
+       "n": "Kofe espresso",
+       "p": 17000
+      },
+      {
+       "n": "Mirinda (400ml)",
+       "p": 11000
+      },
+      {
+       "n": "Kofe amerikano",
+       "p": 17000
+      },
+      {
+       "n": "Choy (brusnika)",
+       "p": 16000,
+       "g": 30
+      },
+      {
+       "n": "Mirinda (500ml)",
+       "p": 12000
+      },
+      {
+       "n": "Choy (malina)",
+       "p": 16000,
+       "g": 40
+      },
+      {
+       "n": "7UP (400ml)",
+       "p": 11000
+      },
+      {
+       "n": "7UP (500ml)",
+       "p": 12000
+      },
+      {
+       "n": "Choy (pinokolado)",
+       "p": 16000,
+       "g": 50
+      },
+      {
+       "n": "Pepsi (400ml)",
+       "p": 11000
+      },
+      {
+       "n": "Choy (qulipnaylik)",
+       "p": 16000,
+       "g": 30
+      },
+      {
+       "n": "Choy (green)",
+       "p": 5000
+      },
+      {
+       "n": "Pepsi (500ml)",
+       "p": 12000
+      },
+      {
+       "n": "Choy (black)",
+       "p": 5000,
+       "g": 20
+      },
+      {
+       "n": "Limonli choy (black)",
+       "p": 7000,
+       "g": 21
+      },
+      {
+       "n": "Limonli choy (green)",
+       "p": 7000
+      }
+     ]
+    },
+    {
+     "cat": "Бургеры",
+     "items": [
+      {
+       "n": "Prince burger",
+       "p": 43000,
+       "g": 303
+      },
+      {
+       "n": "Prince chizburger",
+       "p": 46000,
+       "g": 270
+      },
+      {
+       "n": "Prince dablchizburger",
+       "p": 62000,
+       "g": 362
+      },
+      {
+       "n": "BBQ chizburger mini",
+       "p": 29000,
+       "g": 149,
+       "kcal": 450,
+       "b": 10,
+       "f": 27,
+       "c": 41
+      },
+      {
+       "n": "Long apper (go'shtli)",
+       "p": 58000,
+       "g": 380
+      },
+      {
+       "n": "Long apper (tovuqli)",
+       "p": 41000,
+       "g": 352
+      },
+      {
+       "n": "BBQ dablchizburger mini",
+       "p": 41000,
+       "g": 192,
+       "kcal": 577,
+       "b": 13,
+       "f": 35,
+       "c": 53
+      },
+      {
+       "n": "XL BBQ chizburger",
+       "p": 44000,
+       "g": 273
+      },
+      {
+       "n": "XL BBQ dablchizburger",
+       "p": 61000,
+       "g": 365
+      },
+      {
+       "n": "Chickenzinger",
+       "p": 38000,
+       "g": 288
+      },
+      {
+       "n": "Pishloqli chikinzinger",
+       "p": 41000,
+       "g": 300
+      },
+      {
+       "n": "Pishloqli chikinburger",
+       "p": 38000,
+       "g": 268
+      }
+     ]
+    },
+    {
+     "cat": "Другое",
+     "items": [
+      {
+       "n": "Kraft paket",
+       "p": 1000
+      },
+      {
+       "n": "Mangal donar",
+       "p": 40000,
+       "g": 170
+      },
+      {
+       "n": "Donar tovuqli",
+       "p": 34000,
+       "g": 240
+      },
+      {
+       "n": "BBQ tovuqli",
+       "p": 42000,
+       "g": 227
+      },
+      {
+       "n": "Mangal donarchi",
+       "p": 45000,
+       "g": 215
+      },
+      {
+       "n": "Aysti",
+       "p": 24000,
+       "g": 40
+      }
+     ]
+    },
+    {
+     "cat": "Хот-доги",
+     "items": [
+      {
+       "n": "UP-DOG",
+       "p": 22000,
+       "g": 180
+      },
+      {
+       "n": "HOT-DOG classik",
+       "p": 24000
+      },
+      {
+       "n": "HOT-DOG pishloqli",
+       "p": 32000,
+       "g": 244
+      }
+     ]
+    },
+    {
+     "cat": "Комбо",
+     "items": [
+      {
+       "n": "Anjanja combo",
+       "p": 41000,
+       "g": 415
+      },
+      {
+       "n": "Fargonacha combo",
+       "p": 37000,
+       "g": 288
+      },
+      {
+       "n": "Kokand combo",
+       "p": 45000,
+       "g": 421
+      },
+      {
+       "n": "Piramida combo",
+       "p": 38000,
+       "g": 416
+      },
+      {
+       "n": "Kids combo",
+       "p": 51000,
+       "g": 206
+      },
+      {
+       "n": "Mangal klassik combo",
+       "p": 64000,
+       "g": 538
+      },
+      {
+       "n": "Kreativ combo",
+       "p": 61000,
+       "g": 378
+      },
+      {
+       "n": "TOP combo",
+       "p": 65000,
+       "g": 305
+      },
+      {
+       "n": "Toyimli combo",
+       "p": 79000,
+       "g": 415
+      },
+      {
+       "n": "Baquvvat combo",
+       "p": 112000,
+       "g": 841
+      },
+      {
+       "n": "Kamtar combo",
+       "p": 43000,
+       "g": 45
+      }
+     ]
+    },
+    {
+     "cat": "Соусы",
+     "items": [
+      {
+       "n": "Sous heinz BBQ",
+       "p": 5000
+      },
+      {
+       "n": "Sous heinz ketchup",
+       "p": 5000
+      },
+      {
+       "n": "Sous heinz pishloqli",
+       "p": 5000
+      },
+      {
+       "n": "Sous heinz sarimsoqli",
+       "p": 5000
+      }
+     ]
+    },
+    {
+     "cat": "Салаты",
+     "items": [
+      {
+       "n": "Salat sezar",
+       "p": 40000,
+       "g": 246
       }
      ]
     }
@@ -1166,7 +1070,7 @@
   },
   "chopar-pizza": {
    "url": "https://choparpizza.uz/tashkent",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "sections": [
     {
      "cat": "Сеты",
@@ -2680,7 +2584,7 @@
   },
   "oqtepa-lavash": {
    "url": "https://oqtepalavash.uz/",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "sections": [
     {
      "cat": "Донеры",
@@ -3128,13 +3032,13 @@
        "n": "Медовик",
        "p": 18000,
        "u": "Medovik",
-       "g": 130
+       "g": 70
       },
       {
        "n": "Чизкейк",
        "p": 18000,
        "u": "Chizkeyk",
-       "g": 120
+       "g": 70
       }
      ]
     },
@@ -3592,7 +3496,7 @@
   },
   "max-way": {
    "url": "https://maxway.uz/",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "sections": [
     {
      "cat": "Холодные напитки",
@@ -3776,40 +3680,29 @@
      "cat": "Соус",
      "items": [
       {
-       "n": "Сырный соус",
-       "p": 4000,
-       "u": "Pishloqli sous",
-       "g": 25
-      },
-      {
-       "n": "Чесночный соус",
-       "p": 4000,
-       "u": "Sarimsoqli sous",
-       "g": 25
-      },
-      {
-       "n": "Кисло-сладкий соус",
-       "p": 4000,
-       "u": "Shirin va nordon sous",
-       "g": 25
-      },
-      {
        "n": "Халапеньо",
        "p": 4000,
        "u": "Xalapeno",
        "g": 25
       },
       {
-       "n": "Кетчуп",
-       "p": 4000,
-       "u": "Ketchup",
-       "g": 25
+       "n": "Чесночный соус heinz",
+       "p": 5000,
+       "u": "Sarimsoqli sous heinz"
       },
       {
-       "n": "Кетчуп чили",
-       "p": 4000,
-       "u": "Ketchup chili",
-       "g": 25
+       "n": "BBQ heinz",
+       "p": 5000
+      },
+      {
+       "n": "Кетчуп heinz",
+       "p": 5000,
+       "u": "Ketchup heinz"
+      },
+      {
+       "n": "Сырный соус heinz",
+       "p": 5000,
+       "u": "Pishloqli sous heinz"
       }
      ]
     },
@@ -3894,6 +3787,10 @@
        "n": "Maxi Box Ретро Чикен",
        "p": 49000,
        "u": "Maxi BOX Retro Chicken"
+      },
+      {
+       "n": "Maxi Box klabjon L",
+       "p": 58000
       }
      ]
     },
@@ -3933,6 +3830,10 @@
        "n": "Super Box Ретро куриный",
        "p": 57000,
        "u": "Super BOX Retro Chicken"
+      },
+      {
+       "n": "Super Box klabjon L",
+       "p": 65000
       }
      ]
     },
@@ -3988,7 +3889,7 @@
      ]
     },
     {
-     "cat": "Qaynoqli ichimliklar",
+     "cat": "Горячие напитки",
      "items": [
       {
        "n": "Латте 300 мл",
@@ -4017,6 +3918,26 @@
        "p": 5000,
        "u": "Qora choy",
        "g": 300
+      },
+      {
+       "n": "Чай с апельсином, имбирём и мёдом",
+       "p": 17000,
+       "u": "Apelsin, imbir va asalli choy"
+      },
+      {
+       "n": "Чай манго-маракуя",
+       "p": 17000,
+       "u": "Mango va marakuyali choy"
+      },
+      {
+       "n": "Малиновый чай",
+       "p": 17000,
+       "u": "Malinali choy"
+      },
+      {
+       "n": "Кофе Гляссе",
+       "p": 22000,
+       "u": "Kofe Glyasse"
       },
       {
        "n": "Капучино 400мл",
@@ -4070,16 +3991,6 @@
     {
      "cat": "Лаваш",
      "items": [
-      {
-       "n": "Лаваш S куриный",
-       "p": 17000,
-       "u": "Lavash S tovuqli"
-      },
-      {
-       "n": "Лаваш S",
-       "p": 22000,
-       "u": "Lavash S"
-      },
       {
        "n": "Лаваш MAX куриный",
        "p": 48000,
@@ -4139,36 +4050,16 @@
        "n": "Лаваш M говяжий классик",
        "p": 35000,
        "u": "Lavash M klassik"
-      }
-     ]
-    },
-    {
-     "cat": "Бургеры",
-     "items": [
-      {
-       "n": "Донар Бургер куриный",
-       "p": 29000,
-       "u": "Donar Burger tovuqli"
       },
       {
-       "n": "Донар Бургер",
-       "p": 34000,
-       "u": "Donar Burger"
+       "n": "Лаваш S куриный",
+       "p": 17000,
+       "u": "Lavash S tovuqli"
       },
       {
-       "n": "Бигбургер",
-       "p": 57000,
-       "u": "Bigburger"
-      },
-      {
-       "n": "Чизбургер",
-       "p": 38000,
-       "u": "Chizburger"
-      },
-      {
-       "n": "Гамбургер",
-       "p": 36000,
-       "u": "Gamburger"
+       "n": "Лаваш S",
+       "p": 22000,
+       "u": "Lavash S"
       }
      ]
     },
@@ -4243,6 +4134,36 @@
      ]
     },
     {
+     "cat": "Бургеры",
+     "items": [
+      {
+       "n": "Бигбургер",
+       "p": 57000,
+       "u": "Bigburger"
+      },
+      {
+       "n": "Чизбургер",
+       "p": 38000,
+       "u": "Chizburger"
+      },
+      {
+       "n": "Гамбургер",
+       "p": 36000,
+       "u": "Gamburger"
+      },
+      {
+       "n": "Донар Бургер куриный",
+       "p": 29000,
+       "u": "Donar Burger tovuqli"
+      },
+      {
+       "n": "Донар Бургер",
+       "p": 34000,
+       "u": "Donar Burger"
+      }
+     ]
+    },
+    {
      "cat": "Хот-доги",
      "items": [
       {
@@ -4294,6 +4215,19 @@
        "n": "Хлеб",
        "p": 4000,
        "u": "Non"
+      }
+     ]
+    },
+    {
+     "cat": "Студент Box",
+     "items": [
+      {
+       "n": "Talaba BOX 1",
+       "p": 37000
+      },
+      {
+       "n": "Talaba BOX 2",
+       "p": 42000
       }
      ]
     }

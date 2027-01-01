@@ -18,7 +18,12 @@ export function getStaticPaths() {
 }
 const { p } = Astro.props as { p: any };
 const kind: Record<string, string> = { athlete: 'Sportchi', blogger: 'Bloger', coach: 'Murabbiy' };
-const others = all.filter((x) => x.slug !== p.slug).slice(0, 4);
+// 01.01.2027 SEO-завод: раньше все 93 страницы ссылались на одних и тех же 4 людей; теперь сначала тот же вид спорта, остальное — по кругу от этой страницы
+const pool = all;
+const at = pool.findIndex((x) => x.slug === p.slug);
+const ring = [...pool.slice(at + 1), ...pool.slice(0, Math.max(at, 0))].filter((x) => x.slug !== p.slug);
+const same = ring.filter((x) => x.sport === p.sport);
+const others = [...same, ...ring.filter((x) => x.sport !== p.sport)].slice(0, 4);
 const title = p.seo_title ? `${p.seo_title} | Formada` : `${p.name}: ${p.sport.toLowerCase()}, natijalar va yangiliklar | Formada`;
 const description = p.seo_desc || `${p.name} — ${kind[p.kind].toLowerCase()}, ${p.sport.toLowerCase()}. ${p.line}`.slice(0, 200);
 const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: kind[p.kind], nationality: { '@type': 'Country', name: 'Oʻzbekiston' }, image: `https://formada.uz${p.photo.src}`, description: p.why, url: `https://formada.uz/uz/lyudi/${p.slug}/`, ...(p.birth ? { birthDate: p.birth } : {}), ...(p.height_cm ? { height: { '@type': 'QuantitativeValue', value: p.height_cm, unitCode: 'CMT' } } : {}) }, ...(p.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])];

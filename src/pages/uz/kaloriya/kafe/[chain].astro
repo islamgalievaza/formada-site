@@ -29,8 +29,15 @@ const cheap = byP[0], dear = byP[byP.length - 1];
 const combos = byP.filter((i) => /комбо|сет|box/i.test(i.cat));
 const money = (x: number) => String(x).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
 const ck = m ? (m as unknown as { checked: string }).checked.split('-').reverse().join('.') : '';
+// 01.01.2027 SEO-завод: год в title — по дате проверки цен (не «2026» навсегда); вопрос о цене пиццы по размерам
+const yr = m ? (m as unknown as { checked: string }).checked.slice(0, 4) : '';
+const szM = new Map<number, number[]>();
+if (m) for (const s of m.sections as unknown as { items: { v?: number[][] }[] }[]) for (const i of s.items) for (const [d, p] of i.v ?? []) if (p > 0) szM.set(d, [...(szM.get(d) ?? []), p]);
+const sz = [...szM.entries()].sort((a, b) => a[0] - b[0]).map(([d, ps]) => ({ d, lo: Math.min(...ps) }));
+const szGain = sz.length > 1 ? Math.round((1 - (sz[sz.length - 1].lo / sz[sz.length - 1].d ** 2) / (sz[0].lo / sz[0].d ** 2)) * 100) : 0;
 const faq: { q: string; a: string }[] = m && cheap ? [
   { q: `${c.chain}da narxlar qancha?`, a: `Tarmoq saytida (${ck}): ${money(cheap.p)} soʻmdan (${cheap.nm}) ${money(dear.p)} soʻmgacha (${dear.nm}), jami ${mn} ta pozitsiya.` },
+  ...(sz.length > 1 ? [{ q: `${c.chain}da ${sz[sz.length - 1].d} sm pitsa qancha turadi?`, a: `${sz.map((x) => `${x.d} sm — ${money(x.lo)} soʻmdan`).join(', ')}.${szGain > 0 ? ` Kattasi foydaliroq: 100 sm² hisobida ${sz[sz.length - 1].d} sm pitsa ${sz[0].d} sm likdan ${szGain}% arzon.` : ''}` }] : []),
   ...(combos.length ? [{ q: `${c.chain}da kombo qancha turadi?`, a: `${money(combos[0].p)} soʻmdan (${combos[0].nm}) ${money(combos[combos.length - 1].p)} soʻmgacha (${combos[combos.length - 1].nm}).` }] : []),
   { q: `${c.chain} menyusida eng kaloriyali taom qaysi?`, a: `${heaviest.name} — ${heaviest.kcal} kkal. Eng yengili — ${lightest.name}, ${lightest.kcal} kkal.` },
   { q: `${c.chain} menyusini qayerdan koʻrish mumkin?`, a: `Toʻliq menyu narxlari bilan shu sahifada, manba — ${new URL((m as unknown as { url: string }).url).hostname}. Zalda va yetkazib berishda narx farq qilishi mumkin.` },
@@ -45,7 +52,7 @@ if (!faq.length) faq.push(
   ...main3.map((d) => ({ q: `${c.chain} ${d.name} — necha kaloriya?`, a: `${d.name}: ${d.grams} g da ${d.kcal} kkal, oqsil ${d.protein} g, yogʻ ${d.fat} g, uglevod ${d.carbs} g — 1800 kkal kunlik meʼyorning ${Math.round(d.kcal / 18)}%.${est}` })),
   { q: `Dietada ${c.chain}da nima olish mumkin?`, a: easy.length ? `500 kkal gacha va oqsilli: ${easy.map((x) => `${x.name} (${x.kcal} kkal, oqsil ${x.protein} g)`).join(', ')}. Shirin ichimlik va souslar yana 100–250 kkal qoʻshadi.` : `Eng yengili — ${lightest.name}, ${lightest.kcal} kkal.` },
 );
-const title = m ? `${c.chain} menu: menyu narxlari 2026 va kaloriyasi` : `${c.chain} kaloriyasi: menyu OYU, ${c.dishes.length} ta taom, Toshkent`;
+const title = m ? `${c.chain} menu: menyu narxlari ${yr} va kaloriyasi` : `${c.chain} kaloriyasi: menyu OYU, ${c.dishes.length} ta taom, Toshkent`;
 const desc = (m && cheap ? `${c.chain} menyusi, Toshkent: ${mn} ta pozitsiya, narxlar ${money(cheap.p)} – ${money(dear.p)} soʻm. Kaloriya, oqsil, yogʻ va uglevod: ${lightest.kcal} kkaldan (${lightest.name}) ${heaviest.kcal} kkalgacha (${heaviest.name}).` : `${c.chain} taomlarida qancha kaloriya bor: ${c.dishes.length} ta taom vazni, oqsil, yogʻ va uglevodi bilan. Eng yengili — ${lightest.name} (${lightest.kcal} kkal), eng ogʻiri — ${heaviest.name} (${heaviest.kcal} kkal).`).slice(0, 200);
 const others = cafes.chains.filter((x) => x.slug !== c.slug);
 // «Чем заменить»: внутри одного вида блюда (первое слово названия) — самое тяжёлое → самое лёгкое

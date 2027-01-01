@@ -14,12 +14,23 @@ const kk = ru ? 'ккал' : 'kkal';
 const secs = menu ? [...menu.sections].sort((a, b) => Number(DR.test(a.cat)) - Number(DR.test(b.cat))) : [];
 // 28.12 SEO-завод: сводка «раздел — сколько позиций — от/до» отвечает на «<сеть> меню цены» одной таблицей
 const sum = secs.filter((s) => s.items.some((i) => i.p > 0)).map((s) => { const ps = s.items.map((i) => i.p).filter((x) => x > 0); return { cat: ru ? s.cat : (UZ[s.cat] ?? s.cat), n: s.items.length, lo: Math.min(...ps), hi: Math.max(...ps) }; });
+// 01.01.2027 SEO-завод: у пиццы есть размеры (v: [диаметр, цена]) — таблица «размер → цена» и цена за 100 см² (запросы «<сеть> pizza narxlari / цены пиццы»)
+const sizeMap = new Map<number, number[]>();
+for (const s of secs) for (const i of s.items) for (const [d, p] of i.v ?? []) if (p > 0) sizeMap.set(d, [...(sizeMap.get(d) ?? []), p]);
+const sizes = [...sizeMap.entries()].sort((a, b) => a[0] - b[0]).map(([d, ps]) => { const lo = Math.min(...ps); return { d, n: ps.length, lo, hi: Math.max(...ps), per: Math.round(lo / (Math.PI * (d / 2) ** 2) * 100 / 100) * 100 }; });
 const date = menu ? new Date(menu.checked).toLocaleDateString(ru ? 'ru-RU' : 'uz-Latn-UZ', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
 ---
 {menu && (
   <section class="cmenu" id="menu">
     <h2>{ru ? `Меню ${chain} с ценами` : `${chain} menyusi va narxlari`}</h2>
     <p class="cmenu-d">{ru ? `Цены с сайта сети на ${date}, Ташкент. В зале и у служб доставки могут отличаться.` : `Narxlar tarmoq saytidan, ${date} holatiga, Toshkent. Zalda va yetkazib berishda farq qilishi mumkin.`} <a href={menu.url} rel="nofollow noopener">{new URL(menu.url).hostname}</a></p>
+    {sizes.length > 1 && (
+      <table class="cm-sum">
+        <caption>{ru ? `Пицца ${chain}: цена по размерам` : `${chain} pitsa narxlari oʻlcham boʻyicha`}</caption>
+        <thead><tr><th>{ru ? 'Диаметр' : 'Diametr'}</th><th>{ru ? 'Видов' : 'Turi'}</th><th>{ru ? 'Цена, сум' : 'Narx, soʻm'}</th><th>{ru ? 'Сум за 100 см² (самая дешёвая)' : '100 sm² uchun soʻm (eng arzoni)'}</th></tr></thead>
+        <tbody>{sizes.map((x) => <tr><td>{x.d} {ru ? 'см' : 'sm'}</td><td>{x.n}</td><td>{x.lo === x.hi ? money(x.lo) : `${money(x.lo)} – ${money(x.hi)}`}</td><td>{money(x.per)}</td></tr>)}</tbody>
+      </table>
+    )}
     {sum.length > 1 && (
       <table class="cm-sum">
         <caption>{ru ? `Цены ${chain} по разделам меню` : `${chain}: menyu boʻlimlari boʻyicha narxlar`}</caption>
