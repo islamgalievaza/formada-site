@@ -33,5 +33,5 @@ draft: true
 
 Shartnoma summasi va muddati aytilmagan. Keyingi qadam: klub yigʻin muddatlarini hali eʼlon qilmadi, yangi roʻyxatni bayramdan keyin kutamiz.
 
-## Bu nimani anglatadi
+## «Navbahor» nimaga tayyorlanmoqda
 «Navbahor» maydon oʻrtasi va mudofaani birdaniga kuchaytirmoqda, ustiga mamlakatning kuchli klublarida tajriba orttirgan futbolchilarni olmoqda. Bu jadval choʻqqisiga daʼvo, ammo natijani baholash erta: shartnoma raqamlari va yangi mavsum tarkibi yoʻqligida bu bizning fikrimiz, fakt emas.
