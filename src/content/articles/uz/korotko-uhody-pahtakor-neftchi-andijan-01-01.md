@@ -31,5 +31,7 @@ draft: true
 
 Keyingi qadam: klublar «Paxtakor» murabbiyi va yangi futbolchilarni e’lon qilishi kerak; yig‘in muddatlari hozircha aytilmagan.
 
-## Bu nimani anglatadi
+## Bunga nima ta’sir qiladi
 «Paxtakor»da murabbiy almashuvi, Tojiyev klub tizimida qolgani bilan, favqulodda ishdan bo‘shatish emas, balki rejali qayta qurishga o‘xshaydi. Jovovichning ketishi «Neftchi»ni hujumlardagi asosiy ijodkorlardan biridan mahrum qiladi, mavsum ko‘rinishi o‘rinbosarga bog‘liq bo‘ladi. Bu klublarning ochiq ma’lumotlariga tayangan bizning bahomiz, fakt emas.
+
+Yana shu mavzuda: [«Andijon» «Paxtakor»dan Sobirxo‘jayevni oldi](/uz/zhurnal/andijon-sobirhodzhaev-transfer-pahtakor/).
