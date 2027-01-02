@@ -6674,21 +6674,44 @@
    "ru": "Андижан, улица Машраба, 18",
    "uz": "Andijon, Mashraba koʻchasi, 18"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "10:00",
+    "close": "23:00"
+   }
+  ],
   "phone": "+998 33 940 10 00",
   "bookingUrl": null,
   "instagram": null,
   "prices": [],
   "source": {
-   "url": "https://1fit.app/ru/andijan/studios/2426-ice-rink",
-   "checked": "2026-12-14"
+   "url": "https://www.goldenpages.uz/company/?Id=103832",
+   "checked": "2027-01-02"
   },
   "confidence": "medium",
   "geo": {
    "lat": 40.747421,
    "lon": 72.352047,
    "exact": true
-  }
+  },
+  "amenities": [
+   "shower",
+   "sauna",
+   "parking",
+   "wifi",
+   "hairdryer",
+   "tea",
+   "water",
+   "music",
+   "towels",
+   "fitobar",
+   "kids_ok"
+  ]
  },
  {
   "slug": "power-house",
@@ -18337,7 +18360,7 @@
   "prices": [],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/138-level-gym",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   "confidence": "medium",
   "geo": {
@@ -18351,7 +18374,13 @@
    "hairdryer",
    "ac",
    "shower",
-   "parking"
+   "parking",
+   "sauna",
+   "prayer_room",
+   "kids_ok",
+   "bathrobes",
+   "water",
+   "tea"
   ]
  },
  {
