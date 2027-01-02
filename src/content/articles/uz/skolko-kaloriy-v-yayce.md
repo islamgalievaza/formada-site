@@ -48,7 +48,7 @@ Sarigʻi zararli qism emas, unda A, D, B12 vitaminlari va xolin bor. Kaloriya sa
 
 ## Kuniga nechta tuxum yeyish mumkin
 
-Hamma uchun yagona raqam yoʻq, keng tarqalgan tavsiyalarda yoʻl-yoʻriqlar bor. Sogʻlom kattalarga odatda kuniga bitta tuxum, yaʼni haftasiga 7 ta mos keladi. Xolesterini yuqori boʻlsa, diabet yoki yurak kasalligi boʻlsa, tuxum sonini shifokor bilan kelishing, u aynan sizga belgilaydi. Ozish uchun tuxum qulay: 2 ta qaynatilgan tuxum taxminan 155 kkal va 12 g oqsil beradi, shundan keyin uzoq vaqt ovqat yegingiz kelmaydi.
+Hamma uchun bir xil raqam yoʻq, lekin umumiy tavsiyalar bor. Sogʻlom kattalarga odatda kuniga bitta tuxum, yaʼni haftasiga 7 ta mos keladi. Xolesterini yuqori boʻlsa, diabet yoki yurak kasalligi boʻlsa, tuxum sonini shifokor bilan maslahatlashing, u aynan sizga mos meʼyorni aytadi. Ozish uchun tuxum qulay: 2 ta qaynatilgan tuxum taxminan 155 kkal va 12 g oqsil beradi, shundan keyin uzoq vaqt ovqat yegingiz kelmaydi.
 
 ## Tuxumni ratsionda qanday hisoblash
 

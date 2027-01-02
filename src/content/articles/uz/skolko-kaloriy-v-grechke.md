@@ -75,7 +75,7 @@ Jadvalda qaynatilgan yormalar 100 g va 200 g likopcha hisobida berilgan.
 | [Oq guruch](/uz/kaloriya/produkt/ris-varenyy/) | 130 | 260 | 5,4 g | 0,8 g |
 | [Makaron](/uz/kaloriya/produkt/makarony-varenye/) | 158 | 316 | 11,6 g | 3,6 g |
 
-Jadvaldan uchta narsa koʻrinadi. Grechka va bulgur odatiy garnirlar ichida eng yengili. Kletchatka* boʻyicha grechka oq guruch, kuskus va tariqdan ancha oldinda, shuning uchun u toʻyimli yorma hisoblanadi. Bir likopcha grechkada oqsil atigi taxminan 7 g, shu sababli toʻyish uchun uni tovuq, tuxum yoki qatiq bilan birga yeyish qulay.
+Jadvaldan uchta narsa koʻrinadi. Grechka va bulgur odatiy garnirlar ichida eng yengili. Kletchatka* boʻyicha grechka oq guruch, kuskus va tariqdan ancha oldinda, shuning uchun u toʻyimli yorma. Bir likopcha grechkada oqsil atigi taxminan 7 g, shu sababli toʻyish uchun uni tovuq, tuxum yoki qatiq bilan birga yeyish qulay.
 
 <small>* KLETCHATKA — oʻsimlik ovqatining organizm hazm qilmaydigan qismi, undan keyin ochlik kechroq bilinadi.</small>
 

@@ -35,6 +35,6 @@ Yigʻin 2027-yilgi mavsum uchun tarkib yangilanayotgan paytda oʻtadi: oldin klu
 
 ## Yigʻindan nimani kutish kerak
 
-Bir yarim oyda toʻqqizta sparring tarkibini almashtirayotgan klub uchun zich dastur. Bizningcha, yigʻinning asosiy natijasi hisob emas, yangi oʻyinchilarning chempionat boshlanguncha qanchalik uygʻunlashishidir. Bu — tahririyat fikri, fakt emas.
+Bir yarim oyda toʻqqizta nazorat uchrashuvi — tarkibi yangilanayotgan klub uchun zich dastur. Bizningcha, yigʻinning asosiy natijasi hisob emas, yangi oʻyinchilarning chempionat boshlanguncha qanchalik uygʻunlashishidir. Bu — tahririyat fikri, fakt emas.
 
 Oʻyin sanalarini [2027 kalendari](/ru/kalendar-2027/) va [afisha](/uz/afisha/) sahifalarida koʻring.
