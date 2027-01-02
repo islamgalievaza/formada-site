@@ -251,6 +251,10 @@
     "t": "Murodjon Axmadaliyev: rekordi 15–2"
    },
    {
+    "u": "/uz/lyudi/asadkhuja-muydinkhujaev/",
+    "t": "Asadxoʻja Moʻydinxoʻjayev — 2024 Olimpiya chempioni"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -499,6 +503,10 @@
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/davlat-bobonov/",
+    "t": "Davlat Bobonov — dzyudo boʻyicha jahon chempioni"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
@@ -813,6 +821,10 @@
     "t": "Murodjon Axmadaliyev: rekordi 15–2"
    },
    {
+    "u": "/uz/lyudi/asadkhuja-muydinkhujaev/",
+    "t": "Asadxoʻja Moʻydinxoʻjayev — 2024 Olimpiya chempioni"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -975,6 +987,10 @@
     "t": "Murabbiy — Toʻlqin Qilichev"
    },
    {
+    "u": "/uz/lyudi/asadkhuja-muydinkhujaev/",
+    "t": "Asadxoʻja Moʻydinxoʻjayev — 2024 Olimpiya chempioni"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -1031,6 +1047,10 @@
    }
   ],
   "faq": [
+   {
+    "q": "Asadxoʻja Zohidxoʻja oʻgʻli Moʻydinxoʻjayev kim?",
+    "a": "Oʻzbekistonlik bokschi, 2024-yilgi olimpiada chempioni (71 kg gacha) va uch karra jahon chempioni (2023, 2025, 2025)."
+   },
    {
     "q": "Asadxoʻja Moʻydinxoʻjayev necha yoshda?",
     "a": "U 2001-yil 8-mayda tugʻilgan, 2026-yil dekabrida 25 yoshda."
@@ -1133,6 +1153,10 @@
     "t": "Toʻrabek Habibullayev — jahon va Osiyo oʻyinlari chempioni"
    },
    {
+    "u": "/uz/lyudi/asadkhuja-muydinkhujaev/",
+    "t": "Asadxoʻja Moʻydinxoʻjayev — 2024 Olimpiya chempioni"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -1222,6 +1246,10 @@
    {
     "u": "/uz/lyudi/israil-madrimov/",
     "t": "Israil Madrimov"
+   },
+   {
+    "u": "/uz/lyudi/asadkhuja-muydinkhujaev/",
+    "t": "Asadxoʻja Moʻydinxoʻjayev — 2024 Olimpiya chempioni"
    },
    {
     "u": "/uz/lyudi/",
@@ -1398,6 +1426,10 @@
    {
     "u": "/uz/lyudi/murodjon-akhmadaliev/",
     "t": "Murodjon Axmadaliyev: rekordi 15–2"
+   },
+   {
+    "u": "/uz/lyudi/asadkhuja-muydinkhujaev/",
+    "t": "Asadxoʻja Moʻydinxoʻjayev — 2024 Olimpiya chempioni"
    },
    {
     "u": "/uz/lyudi/",
@@ -2751,7 +2783,7 @@
   "sport": "Dzyudo",
   "line": "Nurota tumanidan chiqqan, Toshkentdagi jahon chempionatida gʻolib boʻlgan dzyudochi.",
   "why": "Dzyudo boʻyicha 2022-yil jahon chempioni (90 kg gacha) va Tokio Olimpiadasining bronza sovrindori.",
-  "seo_title": "Davlat Bobonov: dzyudo boʻyicha 2022-yil jahon chempioni",
+  "seo_title": "Davlat Bobonov — dzyudochi, 2022 jahon chempioni: tarjimai holi",
   "seo_desc": "Davlat Bobonov — dzyudo boʻyicha 2022-yil jahon chempioni (90 kg gacha), Tokio Olimpiadasi bronzasi, 2021-yil Osiyo chempioni, 29 yosh. Tarjimai hol, unvonlar.",
   "bio": [
    "Davlat Bobonov — oʻzbekistonlik dzyudochi, 90 kg gacha toifada chiqadi. 2021-yilda Tokio Olimpiadasida bronza oldi, 2022-yilda esa Toshkentda boʻlib oʻtgan jahon chempionatida gʻolib boʻldi.",
@@ -2792,6 +2824,14 @@
     "v": "kumush 2023 (Xanchjou), shaxsiy va jamoaviy"
    },
    {
+    "k": "Katta dubulgʻa",
+    "v": "oltin Dyusseldorf-2020 va Toshkent-2023, yana 7 ta medal"
+   },
+   {
+    "k": "Masters",
+    "v": "bronza 2023 (Budapesht)"
+   },
+   {
     "k": "Murabbiyi",
     "v": "Nurali Qobilov"
    },
@@ -2801,6 +2841,10 @@
    }
   ],
   "faq": [
+   {
+    "q": "Davlat Bobonov qaysi vaznda chiqadi?",
+    "a": "90 kg gacha vaznda. Shu vaznda 2022-yilda Toshkentda jahon chempioni boʻlgan va Tokio Olimpiadasida bronza olgan."
+   },
    {
     "q": "Davlat Bobonov necha yoshda?",
     "a": "U 1997-yil 7-iyunda tugʻilgan, 2026-yil dekabrida 29 yoshda."
@@ -2815,6 +2859,22 @@
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/diyora-keldiyorova/",
+    "t": "Diyora Keldiyorova"
+   },
+   {
+    "u": "/uz/lyudi/muzaffarbek-turoboyev/",
+    "t": "Muzaffarbek Toʻraboyev"
+   },
+   {
+    "u": "/uz/lyudi/gulnoza-matniyazova/",
+    "t": "Gulnoza Matniyazova"
+   },
+   {
+    "u": "/uz/lyudi/alisher-yusupov/",
+    "t": "Alisher Yusupov"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
@@ -2899,6 +2959,10 @@
   ],
   "links": [
    {
+    "u": "/uz/lyudi/davlat-bobonov/",
+    "t": "Davlat Bobonov — dzyudo boʻyicha jahon chempioni"
+   },
+   {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
    }
@@ -2977,6 +3041,10 @@
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/davlat-bobonov/",
+    "t": "Davlat Bobonov — dzyudo boʻyicha jahon chempioni"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
@@ -6153,7 +6221,7 @@
   "sport": "Figurali uchish",
   "line": "Ikki Olimpiadada Oʻzbekiston nomidan chiqqan, endi chempionlarga dastur tayyorlaydigan figurachi.",
   "why": "Oʻzbekistonning eng mashhur figurachisi: Gran-pri bosqichi bronzasi, ikki Olimpiada, endi yulduzlar xoreografi.",
-  "seo_title": "Misha Ge: Oʻzbekiston figurachisi va xoreograf",
+  "seo_title": "Misha Ge — figurachi: tarjimai holi, yoshi, rafiqasi",
   "seo_desc": "Misha Ge — Oʻzbekiston terma jamoasi figurachisi, 2017 Gran-pri bronzasi, ikki Olimpiada, 4 karra mamlakat chempioni, boʻyi 175 sm. Yoshi, faoliyati.",
   "bio": [
    "Misha Ge (toʻliq ismi Mixail Szyunovich Ge) — 2010–2018-yillarda Oʻzbekiston nomidan chiqqan figurachi. U Moskvada figurali uchish murabbiylari Larisa va Szyun Ge oilasida tugʻilgan, rus, xitoy va koreys qoni bor. Oʻn yoshidan Pekinda yashagan, keyin AQShda mashq qilgan.",
@@ -6203,6 +6271,10 @@
    }
   ],
   "faq": [
+   {
+    "q": "Misha Ge qaysi davlat figurachisi?",
+    "a": "Oʻzbekiston: 2010–2018-yillarda Oʻzbekiston terma jamoasi nomidan chiqqan, undan oldin Xitoy nomidan. 1991-yil 17-mayda Moskvada tugʻilgan."
+   },
    {
     "q": "Misha Ge necha yoshda?",
     "a": "U 1991-yil 17-mayda tugʻilgan, 2026-yil dekabrida 35 yoshda."
@@ -7966,6 +8038,10 @@
    }
   ],
   "links": [
+   {
+    "u": "/uz/lyudi/davlat-bobonov/",
+    "t": "Davlat Bobonov — dzyudo boʻyicha jahon chempioni"
+   },
    {
     "u": "/uz/lyudi/",
     "t": "Oʻzbekiston sport odamlari"
