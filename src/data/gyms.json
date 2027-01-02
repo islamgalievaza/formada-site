@@ -37515,6 +37515,13 @@
      "ru": "тренировки в течение месяца",
      "uz": "bir oylik mashgʻulotlar"
     }
+   },
+   {
+    "kind": "single",
+    "amount": 50000,
+    "source": "https://www.instagram.com/paxtakor_fightclub/",
+    "checked": "2027-01-02",
+    "byClub": true
    }
   ],
   "source": {
