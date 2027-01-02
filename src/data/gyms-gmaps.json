@@ -10591,7 +10591,11 @@
    "reviews": 11,
    "checked": "2026-12-14"
   },
-  "city": "tashkent-region"
+  "city": "tashkent-region",
+  "priceNote": {
+   "ru": "Первая пробная тренировка бесплатная, экипировку на неё дают. Дальше экипировку для ребёнка покупают родители. Занятия платные, идёт набор в группы. Стоимость федерация называет только при встрече.",
+   "uz": "Birinchi sinov mashgʻuloti bepul, unga anjom-uskuna beriladi. Keyin bola uchun anjomlarni ota-onalar sotib oladi. Mashgʻulotlar pullik, guruhlarga qabul ochiq. Narxini federatsiya faqat uchrashuvda aytadi."
+  }
  },
  {
   "slug": "casl-fit-2",
