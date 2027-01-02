@@ -1,0 +1,1 @@
+import{t as e}from"./openNow.Cu1Hu7wg.js";e();
