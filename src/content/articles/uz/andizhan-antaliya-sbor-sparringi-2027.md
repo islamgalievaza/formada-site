@@ -15,7 +15,7 @@ date: 2027-01-02
 sources:
   - title: "FK «Andijon» (Instagram): Turkiya yigʻinidagi raqiblar"
     url: https://www.instagram.com/p/DhqT1N-CjnU/
-draft: true
+draft: false
 ---
 
 «Andijon» jamoasi 6-yanvardan 24-fevralgacha Turkiyaning Antalya shahrida oʻquv-mashgʻulot yigʻinini oʻtkazadi. Buni klub oʻzining Instagram sahifasida maʼlum qildi. Yigʻin ikki bosqichdan iborat, unda toʻqqizta nazorat oʻyini (sparring) rejalashtirilgan, oltita raqib nomi allaqachon maʼlum.
@@ -37,4 +37,4 @@ Yigʻin 2027-yilgi mavsum uchun tarkib yangilanayotgan paytda oʻtadi: oldin klu
 
 Bir yarim oyda toʻqqizta sparring tarkibini almashtirayotgan klub uchun zich dastur. Bizningcha, yigʻinning asosiy natijasi hisob emas, yangi oʻyinchilarning chempionat boshlanguncha qanchalik uygʻunlashishidir. Bu — tahririyat fikri, fakt emas.
 
-Oʻyin sanalarini [2027 kalendari](/uz/kalendar-2027/) va [afisha](/uz/afisha/) sahifalarida koʻring.
+Oʻyin sanalarini [2027 kalendari](/ru/kalendar-2027/) va [afisha](/uz/afisha/) sahifalarida koʻring.
