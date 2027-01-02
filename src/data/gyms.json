@@ -35730,7 +35730,20 @@
   "phone": "+998 33 008 84 34",
   "bookingUrl": null,
   "instagram": "https://www.instagram.com/revite.uz/",
-  "prices": [],
+  "prices": [
+   {
+    "kind": "single",
+    "amount": 100000,
+    "from": true,
+    "source": "https://www.instagram.com/revite.uz/",
+    "checked": "2027-01-02",
+    "byClub": true,
+    "note": {
+     "ru": "для взрослых",
+     "uz": "kattalar uchun"
+    }
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/tashkent/studios/2397-revite",
    "checked": "2026-12-14"
@@ -35753,7 +35766,11 @@
    "wifi",
    "hairdryer",
    "tea"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Пробное занятие бесплатное: 50 минут и консультация физиотерапевта. Обычное занятие для взрослых стоит 100 000–120 000 сум, со скидкой 88 000–100 000. Итоговая цена зависит от курса, его подбирает физиотерапевт.",
+   "uz": "Sinov mashgʻuloti bepul: 50 daqiqa va fizioterapevt maslahati. Kattalar uchun oddiy mashgʻulot 100 000–120 000 soʻm, chegirma bilan 88 000–100 000 soʻm. Yakuniy narx kursga bogʻliq, kursni fizioterapevt tanlaydi."
+  }
  },
  {
   "slug": "volna-uz",
