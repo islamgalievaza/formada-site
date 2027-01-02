@@ -739,7 +739,11 @@
    "parking",
    "shower",
    "water"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Самая короткая клубная карта здесь на 3 месяца. Стоимость клуб называет только при личной встрече.",
+   "uz": "Bu yerda eng qisqa klub kartasi 3 oylik. Narxini klub faqat shaxsiy uchrashuvda aytadi."
+  }
  },
  {
   "slug": "chekhov-salom",
