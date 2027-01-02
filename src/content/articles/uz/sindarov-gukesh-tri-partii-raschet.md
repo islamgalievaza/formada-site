@@ -2,6 +2,7 @@
 lang: uz
 slug: sindarov-gukesh-tri-partii-raschet
 title: "Gukesh matchni qolgan uch partiyaning 27 variantidan faqat 4 tasida yutishi mumkin — hisoblaymiz"
+seo_title: "Sindarov — Gukesh: hisob 6:5, qolgan uch partiya hisobi"
 description: "Formada tahlili: 11 partiyadan keyin Sindarov va Gukeshga qancha ochko kerak va 12-partiya natijasi nimani oʻzgartiradi. Natijalar jadvali, tay-brek va gʻalabaga eng qisqa yoʻllar."
 kicker: "Hisob"
 summary:

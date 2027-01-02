@@ -2,7 +2,7 @@
 lang: uz
 slug: uzbekistan-chm-blic-2026-suyarov-24-e
 title: "Suyarov Istanbulda blits boʻyicha jahon chempionatida 24-oʻrinda: 19 dan 12"
-seo_title: "Suyarov Istanbulda blits boʻyicha JCh 2026 da 24-oʻrin: 19 dan 12 ochko"
+seo_title: "Suyarov blits JCh 2026 da 24-oʻrin: 19 dan 12 ochko"
 description: "Muhammadzohid Suyarov Istanbuldagi blits boʻyicha jahon chempionatida 19 ochkodan 12 tasini toʻplab, 24-oʻrinni egalladi. Abdusattorov — 34-oʻrin, Karlsen 10-marta chempion."
 kicker: "Blits, jahon chempionati"
 summary:

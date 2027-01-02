@@ -2,6 +2,7 @@
 lang: uz
 slug: raschet-1450000-sindarov-chek
 title: "1 450 000 dollar: Sindarov unvon uchun qancha oldi va nega Gukesh 1 050 000 oldi"
+seo_title: "Sindarov unvon uchun qancha oldi: 1 450 000 $, Gukesh 1 050 000"
 description: "Oldingi tahlilimizdagi savolga javob: toj uchun matchning sovrin jamgʻarmasi qanday boʻlinadi. 2,5 mln dollar, partiya yutgani uchun 200 000 bonus — har bir oʻyinchi uchun hisoblaymiz."
 kicker: "1 450 000 $"
 summary:
