@@ -8618,11 +8618,62 @@
    "ru": "Фергана, проспект Алишера Навои, 32",
    "uz": "Fargʻona, Alishera Navoi shoh koʻchasi, 32"
   },
-  "hours": [],
+  "hours": [
+   {
+    "code": "Mo-Su",
+    "days": {
+     "ru": "Пн–Вс",
+     "uz": "Du–Ya"
+    },
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
   "phone": "+998 91 671 77 77",
   "bookingUrl": null,
-  "instagram": null,
-  "prices": [],
+  "instagram": "https://www.instagram.com/fergana_ladies/",
+  "prices": [
+   {
+    "kind": "month",
+    "amount": 400000,
+    "source": "https://www.instagram.com/fergana_ladies/",
+    "checked": "2027-01-02",
+    "byClub": true,
+    "note": {
+     "ru": "Silver: Пн, Ср, Вс, 8:00–15:00",
+     "uz": "Silver: Du, Cho, Ya, 8:00–15:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 500000,
+    "source": "https://www.instagram.com/fergana_ladies/",
+    "checked": "2027-01-02",
+    "byClub": true,
+    "note": {
+     "ru": "Gold: любой день, 8:00–15:00",
+     "uz": "Gold: istalgan kun, 8:00–15:00"
+    }
+   },
+   {
+    "kind": "month",
+    "amount": 600000,
+    "source": "https://www.instagram.com/fergana_ladies/",
+    "checked": "2027-01-02",
+    "byClub": true,
+    "note": {
+     "ru": "VIP: любой день, 8:00–21:00",
+     "uz": "VIP: istalgan kun, 8:00–21:00"
+    }
+   },
+   {
+    "kind": "single",
+    "amount": 70000,
+    "source": "https://www.instagram.com/fergana_ladies/",
+    "checked": "2027-01-02",
+    "byClub": true
+   }
+  ],
   "source": {
    "url": "https://1fit.app/ru/fergana/studios/223-ladies-power-gym",
    "checked": "2026-12-14"
@@ -8640,7 +8691,11 @@
    "shower",
    "wifi",
    "prayer_room"
-  ]
+  ],
+  "priceNote": {
+   "ru": "Клуб женский. Если удобно заниматься вечером, нужен тариф VIP: Silver и Gold действуют только до 15:00.",
+   "uz": "Klub faqat ayollar uchun. Kechqurun shugʻullanish uchun VIP tarifi kerak: Silver va Gold faqat 15:00 gacha amal qiladi."
+  }
  },
  {
   "slug": "crossfit-fitness-club",
